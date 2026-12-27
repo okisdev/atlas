@@ -1,0 +1,7 @@
+{
+  "BSG": {"icao":"FGBT","type":"large","name":"Bata International Airport","zh":"巴塔机场","zhHant":"巴塔機場","city":{"name":"Bata","zh":"巴塔","zhHant":"巴塔"},"position":[9.8057,1.9055]},
+  "GEM": {"icao":"FGMY","type":"medium","name":"President Obiang Nguema International Airport","zh":"奥比昂·恩圭马总统国际机场","zhHant":"奧比昂·恩圭馬總統國際機場","city":{"name":"Mongomo","zh":"蒙戈莫","zhHant":"蒙戈莫"},"position":[11.0249,1.6764]},
+  "NBN": {"icao":"FGAN","type":"small","name":"Annobón Airport","zh":"安诺本机场","zhHant":"安諾本機場","city":{"name":"San Antonio de Palé","zh":"圣安东尼奥-德帕莱","zhHant":"聖安東尼奧-德帕萊"},"position":[5.6242,-1.4086]},
+  "OCS": {"icao":"FGCO","type":"large","name":"Corisco International Airport","zh":"科里斯科国际机场","zhHant":"科里斯科國際機場","city":{"name":"Corisco Island","zh":"科里斯科岛","zhHant":"科里斯科島"},"position":[9.3303,0.9109]},
+  "SSG": {"icao":"FGSL","type":"large","name":"Malabo International Airport","zh":"马拉博机场","zhHant":"馬拉博機場","city":{"name":"Malabo","zh":"马拉博","zhHant":"馬拉博"},"position":[8.7087,3.7553]}
+}

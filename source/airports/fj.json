@@ -1,0 +1,19 @@
+{
+  "ICI": {"icao":"NFCI","type":"small","name":"Cicia Airport","zh":"锡西亚岛机场","zhHant":"錫西亞島機場","city":{"name":"Cicia","zh":"锡西亚岛","zhHant":"錫西亞島"},"position":[-179.342,-17.7433]},
+  "KDV": {"icao":"NFKD","type":"small","name":"Vunisea Airport","zh":"坎达武机场","zhHant":"坎達武機場","city":{"name":"Kadavu Island","zh":"坎达武岛","zhHant":"坎達武島"},"position":[178.157,-19.0581]},
+  "KXF": {"icao":"NFNO","type":"small","name":"Koro Island Airport","zh":"科罗岛机场","zhHant":"科羅島機場","city":{"name":"Koro Island","zh":"科罗岛","zhHant":"科羅島"},"position":[179.422,-17.3458]},
+  "LBS": {"icao":"NFNL","type":"medium","name":"Labasa Airport","zh":"拉巴萨机场","zhHant":"拉巴薩機場","city":{"name":"Labasa","zh":"拉巴萨","zhHant":"拉巴薩"},"position":[179.34,-16.4667]},
+  "LEV": {"icao":"NFNB","type":"small","name":"Levuka Airfield","zh":"莱武卡机场","zhHant":"萊武卡機場","city":{"name":"Levuka","zh":"莱武卡","zhHant":"萊武卡"},"position":[178.759,-17.7111]},
+  "LKB": {"icao":"NFNK","type":"small","name":"Lakeba Island Airport","zh":"拉肯巴岛机场","zhHant":"拉肯巴島機場","city":{"name":"Lakeba Island","zh":"拉肯巴岛","zhHant":"拉肯巴島"},"position":[-178.817,-18.1992]},
+  "MFJ": {"icao":"NFMO","type":"small","name":"Moala Airport","zh":"莫阿拉岛机场","zhHant":"莫阿拉島機場","city":{"name":"Moala Island","zh":"莫阿拉岛","zhHant":"莫阿拉島"},"position":[179.951,-18.5667]},
+  "MNF": {"icao":"NFMA","type":"small","name":"Mana Island Airport","zh":"玛那岛机场","zhHant":"瑪那島機場","city":{"name":"Mana Island","zh":"玛那岛","zhHant":"瑪那島"},"position":[177.0985,-17.6728]},
+  "NAN": {"icao":"NFFN","type":"large","name":"Nadi International Airport","zh":"楠迪国际机场","zhHant":"楠迪國際機場","city":{"name":"Nadi","zh":"楠迪","zhHant":"楠迪"},"position":[177.4378,-17.7618]},
+  "NGI": {"icao":"NFNG","type":"small","name":"Ngau Airport","zh":"恩高岛机场","zhHant":"恩高島機場","city":{"name":"Gau Island","zh":"恩高岛","zhHant":"恩高島"},"position":[179.34,-18.1156]},
+  "PTF": {"icao":"NFFO","type":"small","name":"Malolo Lailai Island Airport","zh":"Malolo Lailai Island Airport","zhHant":"Malolo Lailai Island Airport","city":{"name":"Malolo Lailai Island","zh":"Malolo Lailai Island","zhHant":"Malolo Lailai Island"},"position":[177.197,-17.7784]},
+  "RTA": {"icao":"NFNR","type":"small","name":"Rotuma Airport","zh":"罗图马机场","zhHant":"羅圖馬機場","city":{"name":"Rotuma","zh":"罗图马岛","zhHant":"羅圖馬島"},"position":[177.071,-12.4825]},
+  "SUV": {"icao":"NFNA","type":"large","name":"Nausori International Airport","zh":"瑙索里国际机场","zhHant":"瑙索里國際機場","city":{"name":"Suva","zh":"苏瓦","zhHant":"蘇瓦"},"position":[178.5615,-18.0442]},
+  "SVU": {"icao":"NFNS","type":"small","name":"Savusavu Airport","zh":"萨武萨武机场","zhHant":"薩武薩武機場","city":{"name":"Savusavu","zh":"萨武萨武","zhHant":"薩武薩武"},"position":[179.3406,-16.8034]},
+  "TVU": {"icao":"NFNM","type":"small","name":"Matei Airport","zh":"塔韦乌尼机场","zhHant":"塔韋烏尼機場","city":{"name":"Taveuni Island","zh":"塔韦乌尼岛","zhHant":"塔韋烏尼島"},"position":[-179.877,-16.6906]},
+  "VBV": {"icao":"NFVB","type":"small","name":"Vanua Balavu Airport","zh":"瓦努阿巴拉武机场","zhHant":"瓦努阿巴拉武機場","city":{"name":"Vanua Balavu","zh":"瓦努阿巴拉武","zhHant":"瓦努阿巴拉武"},"position":[-178.976,-17.269]},
+  "YAS": {"icao":"NFSW","type":"small","name":"Yasawa Island Airport","zh":"亚萨瓦岛机场","zhHant":"亞薩瓦島機場","city":{"name":"Yasawa Island","zh":"亚萨瓦岛","zhHant":"亞薩瓦島"},"position":[177.545,-16.7589]}
+}

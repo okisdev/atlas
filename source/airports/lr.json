@@ -1,0 +1,4 @@
+{
+  "MLW": {"icao":"GLMR","type":"medium","name":"Spriggs Payne Airport","zh":"Spriggs Payne Airport","zhHant":"Spriggs Payne Airport","city":{"name":"Monrovia","zh":"蒙罗维亚","zhHant":"蒙羅維亞"},"position":[-10.7587,6.2891]},
+  "ROB": {"icao":"GLRB","type":"large","name":"Roberts International Airport","zh":"罗伯茨国际机场","zhHant":"羅伯茨國際機場","city":{"name":"Monrovia","zh":"蒙罗维亚","zhHant":"蒙羅維亞"},"position":[-10.3623,6.2338]}
+}

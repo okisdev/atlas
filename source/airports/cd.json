@@ -1,0 +1,22 @@
+{
+  "BDT": {"icao":"FZFD","type":"medium","name":"Gbadolite Airport","zh":"戈巴多莱机场","zhHant":"戈巴多萊機場","city":{"name":"Gbadolite","zh":"戈巴多莱","zhHant":"戈巴多萊"},"position":[20.9753,4.2527]},
+  "BNB": {"icao":"FZGN","type":"small","name":"Boende Airport","zh":"博恩代机场","zhHant":"博恩代機場","city":{"name":"Boende","zh":"博恩代","zhHant":"博恩代"},"position":[20.8836,-0.2867]},
+  "BUX": {"icao":"FZKA","type":"medium","name":"Bunia Airport","zh":"布尼亚机场","zhHant":"布尼亞機場","city":{"name":"Bunia","zh":"布尼亚","zhHant":"布尼亞"},"position":[30.2207,1.5657]},
+  "FBM": {"icao":"FZQA","type":"large","name":"Lubumbashi International Airport","zh":"卢本巴希国际机场","zhHant":"盧本巴希國際機場","city":{"name":"Lubumbashi","zh":"卢本巴希","zhHant":"羅彭巴布"},"position":[27.5308,-11.5915]},
+  "FDU": {"icao":"FZBO","type":"medium","name":"Bandundu Airport","zh":"班顿杜机场","zhHant":"班頓杜機場","city":{"name":"Bandundu","zh":"班顿杜","zhHant":"班頓杜"},"position":[17.3817,-3.3113]},
+  "FIH": {"icao":"FZAA","type":"large","name":"Ndjili International Airport","zh":"恩吉利国际机场","zhHant":"恩吉利國際機場","city":{"name":"Kinshasa","zh":"金沙萨","zhHant":"金沙薩"},"position":[15.4446,-4.3857]},
+  "FKI": {"icao":"FZIC","type":"large","name":"Bangoka International Airport","zh":"基桑加尼国际机场","zhHant":"基桑加尼國際機場","city":{"name":"Kisangani","zh":"基桑加尼","zhHant":"基桑加尼"},"position":[25.338,0.4816]},
+  "FMI": {"icao":"FZRF","type":"medium","name":"Kalemie Airport","zh":"卡莱米机场","zhHant":"卡萊米機場","city":{"name":"Kalemie","zh":"卡莱米","zhHant":"卡萊米"},"position":[29.25,-5.8756]},
+  "GMA": {"icao":"FZFK","type":"medium","name":"Gemena Airport","zh":"盖梅纳机场","zhHant":"蓋梅納機場","city":{"name":"Gemena","zh":"盖梅纳","zhHant":"蓋梅納"},"position":[19.7713,3.2354]},
+  "GOM": {"icao":"FZNA","type":"large","name":"Goma International Airport","zh":"戈马国际机场","zhHant":"戈馬國際機場","city":{"name":"Goma","zh":"戈马","zhHant":"戈馬"},"position":[29.238,-1.6668]},
+  "INO": {"icao":"FZBA","type":"small","name":"Inongo Airport","zh":"Inongo Airport","zhHant":"Inongo Airport","city":{"name":"Inongo","zh":"Inongo","zhHant":"Inongo"},"position":[18.2858,-1.9472]},
+  "IRP": {"icao":"FZJH","type":"medium","name":"Matari Airport","zh":"伊西罗机场","zhHant":"伊西羅機場","city":{"name":"Isiro","zh":"伊西罗","zhHant":"伊西羅"},"position":[27.5883,2.8276]},
+  "KGA": {"icao":"FZUA","type":"medium","name":"Kananga Airport","zh":"卡南加机场","zhHant":"卡南加機場","city":{"name":"Kananga","zh":"卡南加","zhHant":"卡南加"},"position":[22.4692,-5.9]},
+  "KKW": {"icao":"FZCA","type":"medium","name":"Kikwit Airport","zh":"Kikwit Airport","zhHant":"Kikwit Airport","city":{"name":"Kikwit","zh":"Kikwit","zhHant":"Kikwit"},"position":[18.7856,-5.0358]},
+  "KMN": {"icao":"FZSB","type":"small","name":"Kamina City Airport","zh":"卡米纳机场","zhHant":"卡米納機場","city":{"name":"Kamina","zh":"卡米纳","zhHant":"卡米納"},"position":[24.9914,-8.7289]},
+  "KND": {"icao":"FZOA","type":"medium","name":"Kindu Airport","zh":"Kindu Airport","zhHant":"Kindu Airport","city":{"name":"Kindu","zh":"Kindu","zhHant":"Kindu"},"position":[25.9154,-2.9192]},
+  "KWZ": {"icao":"FZQM","type":"medium","name":"Kolwezi Airport","zh":"科卢韦齐机场","zhHant":"科盧韋齊機場","city":{"name":"Kolwezi","zh":"科卢韦齐","zhHant":"科盧韋齊"},"position":[25.5057,-10.7659]},
+  "MDK": {"icao":"FZEA","type":"medium","name":"Mbandaka Airport","zh":"姆班达卡机场","zhHant":"姆班達卡機場","city":{"name":"Mbandaka","zh":"姆班达卡","zhHant":"姆班達卡"},"position":[18.2887,0.0226]},
+  "MJM": {"icao":"FZWA","type":"medium","name":"Mbuji Mayi Airport","zh":"姆布吉马伊机场","zhHant":"姆布吉馬伊機場","city":{"name":"Mbuji-Mayi","zh":"姆布吉马伊","zhHant":"姆布吉馬伊"},"position":[23.569,-6.1212]},
+  "PFR": {"icao":"FZVS","type":"small","name":"Ilebo Airport","zh":"Ilebo Airport","zhHant":"Ilebo Airport","city":{"name":"Ilebo","zh":"Ilebo","zhHant":"Ilebo"},"position":[20.5901,-4.3299]}
+}

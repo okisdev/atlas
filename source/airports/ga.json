@@ -1,0 +1,8 @@
+{
+  "GAX": {"icao":"FOGX","type":"small","name":"Gamba Airport","zh":"甘巴机场","zhHant":"甘巴機場","city":{"name":"Gamba","zh":"甘巴","zhHant":"甘巴"},"position":[10.0472,-2.7853]},
+  "LBV": {"icao":"FOOL","type":"large","name":"Libreville Leon M'ba International Airport","zh":"利伯维尔国际机场","zhHant":"利伯維爾國際機場","city":{"name":"Libreville","zh":"利伯维尔","zhHant":"自由"},"position":[9.4121,0.459]},
+  "MKU": {"icao":"FOOK","type":"medium","name":"Makokou Airport","zh":"Makokou Airport","zhHant":"Makokou Airport","city":{"name":"Makokou","zh":"Makokou","zhHant":"Makokou"},"position":[12.8909,0.5792]},
+  "MVB": {"icao":"FOON","type":"medium","name":"M'Vengue El Hadj Omar Bongo Ondimba International Airport","zh":"弗朗斯维尔机场","zhHant":"弗朗斯維爾機場","city":{"name":"Franceville","zh":"弗朗斯维尔","zhHant":"弗朗斯維爾"},"position":[13.438,-1.6562]},
+  "OYE": {"icao":"FOGO","type":"medium","name":"Oyem Airport","zh":"奥耶姆机场","zhHant":"奧耶姆機場","city":{"name":"Oyem","zh":"奥耶姆","zhHant":"奧耶姆"},"position":[11.5814,1.5431]},
+  "POG": {"icao":"FOOG","type":"large","name":"Port Gentil International Airport","zh":"让蒂尔港国际机场","zhHant":"讓蒂爾港國際機場","city":{"name":"Port-Gentil","zh":"让蒂尔港","zhHant":"讓蒂爾港"},"position":[8.7544,-0.7117]}
+}
