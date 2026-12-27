@@ -5,11 +5,15 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "post-lu"
+    ],
     "asns": [
       204279
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://eltrona.lu/abonnement-mobile-gsm-luxembourg/"
     ],
     "checked": "2026-12-27"
   },
@@ -19,6 +23,9 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "orange-lu"
+    ],
     "plmns": [
       "27005"
     ],
@@ -27,7 +34,8 @@
     ],
     "sources": [
       "https://ftp.ripe.net/ripe/asnames/asn.txt",
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.internet.lu/documents/NetNeutrality.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -37,11 +45,15 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "post-lu"
+    ],
     "asns": [
       206610
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.mixvoip.com/mobile/"
     ],
     "checked": "2026-12-27"
   },

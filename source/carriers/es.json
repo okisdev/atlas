@@ -100,8 +100,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "orange-es"
+    ],
     "sources": [
-      "https://digame.es/"
+      "https://digame.es/",
+      "https://digame.es/cobertura/"
     ],
     "checked": "2026-12-27"
   },
@@ -163,8 +167,13 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "orange-es",
+      "movistar-es"
+    ],
     "sources": [
-      "https://excom.es/"
+      "https://excom.es/",
+      "https://www.excom.es/preguntas-frecuentes"
     ],
     "checked": "2026-12-27"
   },
@@ -210,8 +219,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "vodafone-es"
+    ],
     "sources": [
-      "https://goufone.com/"
+      "https://goufone.com/",
+      "https://somvera.cat/preguntes-frequents/"
     ],
     "checked": "2026-12-27"
   },
@@ -244,8 +257,13 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "orange-es",
+      "yoigo"
+    ],
     "sources": [
-      "https://hitsmobile.es/"
+      "https://hitsmobile.es/",
+      "https://www.hitsmobile.es/ayuda/movil"
     ],
     "checked": "2026-12-27"
   },
@@ -455,8 +473,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "yoigo"
+    ],
     "sources": [
-      "https://populoos.es/"
+      "https://populoos.es/",
+      "https://www.populoos.es/preguntas-frecuentes/movil/"
     ],
     "checked": "2026-12-27"
   },
@@ -491,7 +513,8 @@
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://blog.mundo-r.com/es/r-llevara-5g-lugares-muy-aislados-de-galicia/"
     ],
     "checked": "2026-12-27"
   },

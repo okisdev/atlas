@@ -226,8 +226,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "three-hk"
+    ],
     "sources": [
-      "https://esenderchina.com/"
+      "https://esenderchina.com/",
+      "https://multibyte.com/"
     ],
     "checked": "2026-12-27"
   },
@@ -302,8 +306,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "csl"
+    ],
     "sources": [
-      "https://imc-networks.com.hk/"
+      "https://imc-networks.com.hk/",
+      "https://www.imc-networks.com.hk/en/about-us"
     ],
     "checked": "2026-12-27"
   },
@@ -365,11 +373,15 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "three-hk"
+    ],
     "plmns": [
       "45424"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://multibyte.com/"
     ],
     "checked": "2026-12-27"
   },

@@ -5,11 +5,15 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "siminn"
+    ],
     "asns": [
       51896
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.hringdu.is/farsimi"
     ],
     "checked": "2026-12-27"
   },
@@ -69,10 +73,12 @@
       "broadband"
     ],
     "plmns": [
-      "27401"
+      "27401",
+      "27408"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://island.is/s/fjarskiptastofa/numer-og-vistfong"
     ],
     "checked": "2026-12-27"
   },
@@ -82,8 +88,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "siminn"
+    ],
     "sources": [
-      "https://snerpa.is/"
+      "https://snerpa.is/",
+      "https://www.snerpa.is/adstod/spurningar/Hvada_farsimakerfi_notid_thid/"
     ],
     "checked": "2026-12-27"
   },

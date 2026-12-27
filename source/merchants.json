@@ -36639,6 +36639,34 @@
         "Eutelsat Konnect Africa",
         "Skylogic"
       ]
+    },
+    "koryolink": {
+      "type": "telecom",
+      "about": "朝鲜的运营商"
+    },
+    "maxx-sg": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商"
+    },
+    "swap-mobile-sg": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商"
+    },
+    "megatel-za": {
+      "type": "telecom",
+      "about": "南非的虚拟运营商"
+    },
+    "nucel": {
+      "type": "telecom",
+      "about": "巴西的虚拟运营商"
+    },
+    "yemen-4g": {
+      "type": "telecom",
+      "about": "也门的宽带"
+    },
+    "revolut-mobile": {
+      "type": "telecom",
+      "about": "欧洲的虚拟运营商"
     }
   }
 }

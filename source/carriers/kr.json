@@ -305,8 +305,14 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "kt",
+      "sk-telecom",
+      "lg-uplus"
+    ],
     "sources": [
-      "https://woorimobile.kr/"
+      "https://woorimobile.kr/",
+      "https://woorimobile.kr/product/postpaid-sim-card-10gb4gunlimited-1mbps/38/"
     ],
     "checked": "2026-12-27"
   }

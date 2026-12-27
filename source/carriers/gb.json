@@ -4,11 +4,15 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "o2"
+    ],
     "plmns": [
       "23425"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
     ],
     "checked": "2026-12-27"
   },
@@ -121,8 +125,15 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "vodafone",
+      "o2",
+      "ee",
+      "three-gb"
+    ],
     "sources": [
-      "https://cellhire.com/"
+      "https://cellhire.com/",
+      "https://www.cellhire.com/en-gb/solutions/business-mobiles/"
     ],
     "checked": "2026-12-27"
   },
@@ -258,11 +269,15 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "three-gb"
+    ],
     "plmns": [
       "23439"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://gammagroup.co/products/gamma-business-mobile/"
     ],
     "checked": "2026-12-27"
   },
@@ -365,8 +380,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "ee"
+    ],
     "sources": [
-      "https://iqmobile.biz/"
+      "https://iqmobile.biz/",
+      "https://www.iqmobile.biz/compare/ee-business-alternative"
     ],
     "checked": "2026-12-27"
   },
@@ -525,8 +544,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "ee"
+    ],
     "sources": [
-      "https://popitmobile.com/"
+      "https://popitmobile.com/",
+      "https://www.popitmobile.com/coverage"
     ],
     "checked": "2026-12-27"
   },
@@ -592,6 +615,11 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "ee",
+      "o2",
+      "vodafone"
+    ],
     "plmns": [
       "23405",
       "23508"
@@ -599,7 +627,8 @@
     "sources": [
       "https://spitfire.co.uk/",
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1286-2024-OAS-PDF-E.pdf",
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.spitfire.co.uk/connectivity/mobile-broadband/"
     ],
     "checked": "2026-12-27"
   },
@@ -932,6 +961,16 @@
     ],
     "sources": [
       "https://zzoomm.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "revolut-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://gigs.com/press/revolut-mobile-starts-rolling-out-in-the-uk-unlimited-5g-data-calls-texts-for-an-introductory-offer-of-pound12-50-a-month"
     ],
     "checked": "2026-12-27"
   }

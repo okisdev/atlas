@@ -144,11 +144,15 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "three-se"
+    ],
     "plmns": [
       "24017"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.gotanet.se/privat/mobilt/telefoni/"
     ],
     "checked": "2026-12-27"
   },
@@ -278,8 +282,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "telenor-se"
+    ],
     "sources": [
-      "https://telavox.com/"
+      "https://telavox.com/",
+      "https://telavox.se/tackningskarta/"
     ],
     "checked": "2026-12-27"
   },
@@ -357,8 +365,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "tele2-se"
+    ],
     "sources": [
-      "https://tellusmobil.se/"
+      "https://tellusmobil.se/",
+      "https://tellusmobil.se/handla/"
     ],
     "checked": "2026-12-27"
   },

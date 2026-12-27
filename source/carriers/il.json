@@ -48,11 +48,15 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "hot-mobile-il"
+    ],
     "plmns": [
       "42526"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.annatel.co.il/en_US/apps/phone/faq"
     ],
     "checked": "2026-12-27"
   },
@@ -126,11 +130,17 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "pelephone",
+      "partner-il",
+      "hot-mobile-il"
+    ],
     "plmns": [
       "42512"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1329-2025-OAS-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1329-2025-OAS-PDF-E.pdf",
+      "https://freetelecom.co.il/"
     ],
     "checked": "2026-12-27"
   },

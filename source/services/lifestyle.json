@@ -36123,6 +36123,61 @@
       "names": [
         "africa.konnect.com"
       ]
+    },
+    {
+      "id": "koryolink",
+      "name": "Koryolink",
+      "zh": "高丽电信",
+      "zhHant": "高麗電信",
+      "category": "lifestyle"
+    },
+    {
+      "id": "maxx-sg",
+      "name": "MAXX Singapore",
+      "zh": "MAXX 新加坡",
+      "zhHant": "MAXX 新加坡",
+      "category": "lifestyle"
+    },
+    {
+      "id": "swap-mobile-sg",
+      "name": "SWAP Mobile Singapore",
+      "zh": "SWAP Mobile 新加坡",
+      "zhHant": "SWAP Mobile 新加坡",
+      "category": "lifestyle",
+      "names": [
+        "swap-mobile.com"
+      ]
+    },
+    {
+      "id": "megatel-za",
+      "name": "Megatel South Africa",
+      "zh": "Megatel 南非",
+      "zhHant": "Megatel 南非",
+      "category": "lifestyle",
+      "names": [
+        "megatelsa.co.za"
+      ]
+    },
+    {
+      "id": "nucel",
+      "name": "NuCel",
+      "zh": "NuCel",
+      "zhHant": "NuCel",
+      "category": "lifestyle"
+    },
+    {
+      "id": "yemen-4g",
+      "name": "Yemen 4G",
+      "zh": "Yemen 4G",
+      "zhHant": "Yemen 4G",
+      "category": "lifestyle"
+    },
+    {
+      "id": "revolut-mobile",
+      "name": "Revolut Mobile",
+      "zh": "Revolut Mobile",
+      "zhHant": "Revolut Mobile",
+      "category": "lifestyle"
     }
   ]
 }

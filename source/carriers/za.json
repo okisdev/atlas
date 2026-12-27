@@ -91,8 +91,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
     "sources": [
-      "https://c-connect.co.za/"
+      "https://c-connect.co.za/",
+      "https://www.cellc.co.za/cellc/CellC-MVNO"
     ],
     "checked": "2026-12-27"
   },
@@ -674,8 +678,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "mtn-za"
+    ],
     "sources": [
-      "https://tfgconnect.co.za/"
+      "https://tfgconnect.co.za/",
+      "https://tfgconnect.co.za/help/faqs"
     ],
     "checked": "2026-12-27"
   },
@@ -790,6 +798,16 @@
     ],
     "sources": [
       "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "megatel-za": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://megatelsa.co.za/"
     ],
     "checked": "2026-12-27"
   }

@@ -448,8 +448,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "telcel"
+    ],
     "sources": [
-      "https://sorianamovil.com.mx/"
+      "https://sorianamovil.com.mx/",
+      "https://sorianamovil.com.mx/cobertura.php"
     ],
     "checked": "2026-12-27"
   },

@@ -490,11 +490,15 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
     "asns": [
       262773
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://proxxima.net/sky-movel/"
     ],
     "checked": "2026-12-27"
   },
@@ -696,6 +700,19 @@
     ],
     "sources": [
       "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nucel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "claro-br"
+    ],
+    "sources": [
+      "https://nubank.com.br/contratos/contrato-nucel-plano-35-gb"
     ],
     "checked": "2026-12-27"
   }

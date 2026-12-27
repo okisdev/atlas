@@ -295,5 +295,15 @@
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1331-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
+  },
+  "revolut-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://gigs.com/press/revolut-mobile-to-shake-up-the-irish-telco-market-with-unlimited-5g-ready-plans-from-just-euro9-99-a-month"
+    ],
+    "checked": "2026-12-27"
   }
 }

@@ -366,8 +366,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
     "sources": [
-      "https://htp.net/"
+      "https://htp.net/",
+      "https://www.htp.net/mobil"
     ],
     "checked": "2026-12-27"
   },
@@ -512,8 +516,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
     "sources": [
-      "https://netaachen.de/"
+      "https://netaachen.de/",
+      "https://www.netaachen.de/privatkunden/faq/mobilfunk-unterwegs/mobiles-internet-e-mail/wie-lauten-die-apn-daten/"
     ],
     "checked": "2026-12-27"
   },
@@ -523,6 +531,9 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
     "plmns": [
       "26218"
     ],
@@ -531,7 +542,8 @@
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.netcologne.de/privatkunden/faq/mobilfunk-unterwegs/mobiles-internet-e-mail/wie-lauten-die-apn-daten/"
     ],
     "checked": "2026-12-27"
   },
@@ -591,8 +603,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
     "sources": [
-      "https://osnatel.de/"
+      "https://osnatel.de/",
+      "https://www.osnatel.de/service/faq/mobilfunk"
     ],
     "checked": "2026-12-27"
   },
@@ -756,12 +772,16 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
     "plmns": [
       "26221"
     ],
     "sources": [
       "https://spusu.de/",
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1335-2026-OAS-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1335-2026-OAS-PDF-E.pdf",
+      "https://www.spusu.de/netzabdeckung"
     ],
     "checked": "2026-12-27"
   },
@@ -867,6 +887,16 @@
     ],
     "sources": [
       "https://winsim.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "revolut-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://assets.1global.com/f/279938/x/dc547c63b0/revolut-1global-germany-service-description-en-20260909.pdf"
     ],
     "checked": "2026-12-27"
   }

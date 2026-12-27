@@ -213,11 +213,15 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "telia-ee"
+    ],
     "plmns": [
       "24804"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://topconnect.com/rates-table/"
     ],
     "checked": "2026-12-27"
   },
@@ -226,8 +230,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "telia-ee"
+    ],
     "sources": [
-      "https://travelsim.com/"
+      "https://travelsim.com/",
+      "https://travelsim.com/country/estonia/"
     ],
     "checked": "2026-12-27"
   },

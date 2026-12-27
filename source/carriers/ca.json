@@ -463,8 +463,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "bell-canada"
+    ],
     "sources": [
-      "https://hay.net/"
+      "https://hay.net/",
+      "https://hay.net/cell-plans/"
     ],
     "checked": "2026-12-27"
   },
@@ -483,8 +487,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "bell-canada"
+    ],
     "sources": [
-      "https://hurontel.on.ca/"
+      "https://hurontel.on.ca/",
+      "https://www.hurontel.on.ca/zonemap.php"
     ],
     "checked": "2026-12-27"
   },
@@ -728,8 +736,14 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "telus",
+      "bell-canada",
+      "rogers"
+    ],
     "sources": [
-      "https://gophonebox.com/"
+      "https://gophonebox.com/",
+      "https://lega.gophonebox.com/en/Help/PhoneAndSim"
     ],
     "checked": "2026-12-27"
   },

@@ -458,8 +458,14 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "telstra",
+      "optus",
+      "vodafone-au"
+    ],
     "sources": [
-      "https://m2mone.com.au/"
+      "https://m2mone.com.au/",
+      "https://m2mone.com.au/resources/multi-network-iot-sim-guide/"
     ],
     "checked": "2026-12-27"
   },

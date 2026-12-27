@@ -158,12 +158,16 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
     "plmns": [
       "44012"
     ],
     "sources": [
       "https://wainet.co.jp/",
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.wainet.co.jp/service/waimobile/"
     ],
     "checked": "2026-12-27"
   },
@@ -218,8 +222,13 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi"
+    ],
     "sources": [
-      "https://cuniq.jp/"
+      "https://cuniq.jp/",
+      "https://www.cuniq.jp/faq-view"
     ],
     "checked": "2026-12-27"
   },
@@ -280,8 +289,14 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "rakuten-mobile",
+      "ntt-docomo",
+      "softbank"
+    ],
     "sources": [
-      "https://gtn-mobile.com/"
+      "https://gtn-mobile.com/",
+      "https://www.gtn-mobile.com/s/business?language=en_US"
     ],
     "checked": "2026-12-27"
   },
@@ -291,8 +306,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
     "sources": [
-      "https://hi-ho.jp/"
+      "https://hi-ho.jp/",
+      "https://hi-ho.jp/course/hihomobile/lte/d/simarea.php"
     ],
     "checked": "2026-12-27"
   },
@@ -364,11 +383,16 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi"
+    ],
     "asns": [
       9365
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itscom.co.jp/lp/mobile-lecture.html"
     ],
     "checked": "2026-12-27"
   },
@@ -386,8 +410,13 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "au-kddi",
+      "ntt-docomo"
+    ],
     "sources": [
-      "https://japan-wireless.com/"
+      "https://japan-wireless.com/",
+      "https://www.japan-wireless.com/en/prepaidsimcard/faq"
     ],
     "checked": "2026-12-27"
   },
@@ -429,6 +458,10 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi"
+    ],
     "plmns": [
       "44018"
     ],
@@ -437,7 +470,8 @@
     ],
     "sources": [
       "https://ftp.ripe.net/ripe/asnames/asn.txt",
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.kcn.jp/service/mobile/"
     ],
     "checked": "2026-12-27"
   },
@@ -580,8 +614,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
     "sources": [
-      "https://nipponsim.jp/"
+      "https://nipponsim.jp/",
+      "https://www.nipponsim.jp/"
     ],
     "checked": "2026-12-27"
   },

@@ -97,6 +97,7 @@
       "broadband"
     ],
     "plmns": [
+      "65902",
       "65992"
     ],
     "asns": [
@@ -104,7 +105,8 @@
     ],
     "sources": [
       "https://ftp.ripe.net/ripe/asnames/asn.txt",
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000F90002MSWE.docx"
     ],
     "checked": "2026-12-27"
   },
@@ -160,6 +162,7 @@
       "broadband"
     ],
     "plmns": [
+      "65906",
       "65991"
     ],
     "asns": [
@@ -167,7 +170,8 @@
     ],
     "sources": [
       "https://ftp.ripe.net/ripe/asnames/asn.txt",
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/oth/02/02/T02020000F90002MSWE.docx"
     ],
     "checked": "2026-12-27"
   }

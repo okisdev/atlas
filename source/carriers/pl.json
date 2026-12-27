@@ -303,6 +303,7 @@
     ],
     "plmns": [
       "26006",
+      "26045",
       "26098"
     ],
     "asns": [
@@ -312,7 +313,8 @@
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://numeracja.uke.gov.pl/pl/mnc_tables/export.csv"
     ],
     "checked": "2026-12-27"
   },
@@ -473,6 +475,16 @@
     ],
     "sources": [
       "https://virginmobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "revolut-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://assets.1global.com/f/279938/x/237d3a5297/service-description-en-061025.pdf"
     ],
     "checked": "2026-12-27"
   }

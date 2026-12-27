@@ -90,11 +90,15 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "one-hu"
+    ],
     "asns": [
       8462
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://tarr.hu/lakossagi/lefedettseg"
     ],
     "checked": "2026-12-27"
   },

@@ -19,10 +19,12 @@
       "broadband"
     ],
     "plmns": [
-      "20603"
+      "20603",
+      "20613"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.bipt.be/file/6103c41969844d308979992d7f84d51e59927e1e/f46a7ab2f73beff1c5ebe2b0784a2fdd7b8266db/20260929.xlsx"
     ],
     "checked": "2026-12-27"
   },
@@ -31,8 +33,12 @@
       "mobile",
       "broadband"
     ],
+    "plmns": [
+      "20612"
+    ],
     "sources": [
-      "https://digi-belgium.be/"
+      "https://digi-belgium.be/",
+      "https://www.bipt.be/file/6103c41969844d308979992d7f84d51e59927e1e/f46a7ab2f73beff1c5ebe2b0784a2fdd7b8266db/20260929.xlsx"
     ],
     "checked": "2026-12-27"
   },
@@ -42,8 +48,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "citymesh"
+    ],
     "sources": [
-      "https://edpnet.be/"
+      "https://edpnet.be/",
+      "https://www.bipt.be/users/telephone-internet-tv/comparing-operators/comparing-offers/list-of-mobile-operators"
     ],
     "checked": "2026-12-27"
   },
@@ -53,8 +63,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "telenet-be"
+    ],
     "sources": [
-      "https://fastfiber.be/"
+      "https://fastfiber.be/",
+      "https://www.bipt.be/users/telephone-internet-tv/comparing-operators/comparing-offers/list-of-mobile-operators"
     ],
     "checked": "2026-12-27"
   },

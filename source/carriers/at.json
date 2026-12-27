@@ -21,7 +21,6 @@
     "access": [
       "mobile"
     ],
-    "virtual": true,
     "sources": [
       "https://argonet.at/"
     ],
@@ -150,11 +149,15 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "drei-at"
+    ],
     "asns": [
       8339
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.rtr.at/TKP/was_wir_tun/telekommunikation/konsumentenservice/information/informationen_fuer_konsumenten/TKKS_AnbieterMN.de.html"
     ],
     "checked": "2026-12-27"
   },
@@ -186,11 +189,16 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "magenta-at",
+      "drei-at"
+    ],
     "asns": [
       12605
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.rtr.at/TKP/was_wir_tun/telekommunikation/konsumentenservice/information/informationen_fuer_konsumenten/TKKS_AnbieterMN.de.html"
     ],
     "checked": "2026-12-27"
   },
@@ -343,8 +351,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "a1-at"
+    ],
     "sources": [
-      "https://yooopi.at/"
+      "https://yooopi.at/",
+      "https://www.rtr.at/TKP/was_wir_tun/telekommunikation/konsumentenservice/information/informationen_fuer_konsumenten/TKKS_AnbieterMN.de.html"
     ],
     "checked": "2026-12-27"
   }
