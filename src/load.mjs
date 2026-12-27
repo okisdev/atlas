@@ -2,7 +2,9 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { loadBrands } from './brands.mjs';
 import { loadCatalog, unclaimedNames } from './catalog.mjs';
+import { loadNetworks } from './facets/networks.mjs';
 import { createHostMatcher } from './matcher.mjs';
+import { networkRule } from './networks.mjs';
 import { orderRegionLists, regionName, regionRuleError } from './regions.mjs';
 import { domain, validRule } from './rules.mjs';
 import { isId, isText, validation } from './validation.mjs';
@@ -61,6 +63,7 @@ export function loadSource(directory) {
   const { fail, keys } = checks;
   const definitions = JSON.parse(readFileSync(join(directory, 'lists.json'), 'utf8'));
   if (!Array.isArray(definitions)) throw new Error('source/lists.json: must be an array');
+  const networks = loadNetworks(join(directory, 'networks'), checks);
   const listByPath = new Map();
   const declaredPaths = new Set();
   const subcategories = new Map();
@@ -126,7 +129,14 @@ export function loadSource(directory) {
     const list = createList(definition);
     listByPath.set(path, list);
     if (!Array.isArray(blocks)) fail(`${path}: blocks must be an array`);
-    else for (const block of blocks) addBlock(list, block, path);
+    else for (const block of blocks) {
+      if (block?.networks === undefined) addBlock(list, block, path);
+      else if (block.rules !== undefined || !networks.has(block.networks)) fail(`${path}: networks names a file of source/networks and replaces the rules of a block`);
+      else {
+        const { networks: name, ...rest } = block;
+        addBlock(list, { ...rest, rules: networks.get(name).map(networkRule) }, path);
+      }
+    }
   }
   for (const { path, legacy } of subcategories.values()) {
     if (legacy === undefined || !keys(legacy, ['proxy', 'direct'], `${path} legacy`)) continue;
@@ -181,6 +191,8 @@ export function loadSource(directory) {
   const protectedText = readFileSync(join(directory, 'protected.json'), 'utf8');
   checkProtected(JSON.parse(protectedText), lists, checks);
   const brands = loadBrands(directory, catalog, checks);
+  const serviceIds = new Set(catalog.services.map(({ id }) => id));
+  for (const path of networks.keys()) if (!serviceIds.has(path.slice('services/'.length))) fail(`networks: no service is called ${path.slice('services/'.length)}`);
   const unclassified = unclaimedNames(lists, domainOwner);
   const serviceNames = new Map(catalog.services.map((service) => [service.id, service.name]));
   for (const list of lists) {
@@ -196,5 +208,5 @@ export function loadSource(directory) {
     });
   }
   checks.finish();
-  return { lists, catalog, brands, protectedText, unclassified, domainCount: domainOwner.size };
+  return { lists, catalog, brands, networks, protectedText, unclassified, domainCount: domainOwner.size };
 }

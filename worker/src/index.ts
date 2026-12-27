@@ -17,7 +17,7 @@ function artifactPath(raw: string): string | undefined {
 }
 
 function contentType(path: string): string {
-  if (path.endsWith('.list')) return 'text/plain; charset=utf-8';
+  if (path.endsWith('.list') || path.endsWith('.txt')) return 'text/plain; charset=utf-8';
   if (path.endsWith('.yaml')) return 'text/yaml; charset=utf-8';
   if (path.endsWith('.json')) return 'application/json; charset=utf-8';
   if (path.endsWith('.svg')) return 'image/svg+xml';

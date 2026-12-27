@@ -1,4 +1,5 @@
 import { renderContacts } from './contacts.mjs';
+import { networkFile } from './networks.mjs';
 import { surge } from './targets/surge.mjs';
 import { mihomo } from './targets/mihomo.mjs';
 
@@ -37,6 +38,7 @@ export function buildArtifacts(source) {
   files.set('catalog/carriers.json', json({ carriers: source.brands.carriers }));
   for (const { path, content } of source.brands.icons.values()) files.set(path, content);
   for (const [path, content] of renderContacts(source.brands)) files.set(path, content);
+  for (const [path, networks] of source.networks) files.set(`networks/${path}.txt`, networkFile(networks));
   files.set('protected.json', source.protectedText);
 
   files.set('manifest.json', json({ lists }));

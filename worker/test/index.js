@@ -27,6 +27,7 @@ for (const [path, mime] of [
   ['protected.json', 'application/json'],
   ['manifest.json', 'application/json'],
   ['contacts/hk.vcf', 'text/vcard'],
+  ['networks/services/telegram.txt', 'text/plain'],
 ]) {
   test(`serves ${path} with GET and HEAD`, async () => {
     const route = `/latest/${path}`;
