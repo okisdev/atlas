@@ -2,7 +2,7 @@ import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import { ChevronLeftIcon, ChevronRightIcon, XIcon } from '@mokiea/react/icon';
 import { useMemo, type CSSProperties, type ReactNode } from 'react';
-import { aboutOf, BASE, isAt, NOWHERE, placeName, typeName, type Brand, type Directory, type Match } from './directory.ts';
+import { aboutOf, BASE, callingCode, isAt, NOWHERE, placeName, typeName, type Brand, type Directory, type Match } from './directory.ts';
 import { ALL_KINDS, kindOf, type Kind } from './kinds.ts';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
@@ -51,6 +51,7 @@ export function Kinds({ directory, route, go }: Shared) {
   const { place } = route;
   const words = useWords();
   const networks = place ? directory.networks[place] : undefined;
+  const calling = directory.callingCodes.find(({ region }) => region === place);
   const counts = useMemo(() => {
     const totals = new Map<Kind, number>();
     for (const brand of directory.brands) if (isAt(brand, place)) totals.set(kindOf(brand), (totals.get(kindOf(brand)) ?? 0) + 1);
@@ -58,7 +59,7 @@ export function Kinds({ directory, route, go }: Shared) {
   }, [directory, place]);
   return (
     <>
-      {place && <Head title={placeName(place, words)} note={networks && <a href={`/latest/networks/countries/${place}.txt`}>{words.ranges(networks)}</a>} go={go} />}
+      {place && <Head title={placeName(place, words)} note={(calling || networks) && <>{calling && callingCode(calling)}{calling && networks && ' · '}{networks && <a href={`/latest/networks/countries/${place}.txt`}>{words.ranges(networks)}</a>}</>} go={go} />}
       <nav className="chips" aria-label={words.kinds}>
         {ALL_KINDS.filter((kind) => counts.has(kind)).map((kind, index) => <Go key={kind.id} style={turn(index)} to={{ place, kind: kind.id }} go={go}>{words.kind[kind.id]}{place && <span>{counts.get(kind)}</span>}</Go>)}
       </nav>
@@ -128,7 +129,7 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
   const phones = (brand.phones ?? []).filter(({ region }) => !place || region === place);
   /** Numbers mean nothing without their country, so a brand in many places lists them by place. */
   const spread = !place && brand.regions.length > 1;
-  const sample = (code: string) => (brand.phones ?? []).find(({ region }) => region === code)?.number ?? runs.find(({ region }) => region === code)?.plmns[0] ?? flies.find(({ region }) => region === code)?.iata[0];
+  const sample = (code: string) => (brand.phones ?? []).find(({ region }) => region === code)?.shown ?? runs.find(({ region }) => region === code)?.plmns[0] ?? flies.find(({ region }) => region === code)?.iata[0];
   const back = kind ? { place, kind, type } : place && brand.regions.length > 1 ? { id: brand.id } : undefined;
   return (
     <>
@@ -136,7 +137,7 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
       <dl className="facts">
         <Fact label={words.website} values={brand.domains} href={(domain) => `https://${domain}`} />
         {!spread && <>
-          <Fact label={words.phone} values={[...new Set(phones.map(({ number }) => number))]} href={(number) => `tel:${number}`} />
+          <Fact label={words.phone} values={[...new Set(phones.map(({ number, international }) => international ?? number))]} href={(number) => `tel:${number}`} show={(number) => phones.find(({ international }) => international === number)?.shown ?? number} />
           <Fact label={words.airlineCode} values={[...new Set(flies.flatMap(({ iata, icao }) => [...iata, ...icao]))]} />
           <Fact label={words.networkCode} values={[...new Set(runs.flatMap(({ plmns }) => plmns))]} />
           <Fact label={words.asNumber} values={[...new Set(runs.flatMap(({ asns }) => asns.map((asn) => `AS${asn}`)))]} />
@@ -165,7 +166,7 @@ export function Results({ directory, matches, onPick }: { directory: Directory; 
           <Go to={routeOf(match)} go={onPick}>
             {match.brand
               ? <><Mark brand={match.brand} size={24} /><b>{match.brand[words.field]}</b><small>{match.place ? placeName(match.place, words) : aboutOf(match.brand, directory, words)}</small></>
-              : <><b>{placeName(match.place!, words)}</b><small>{words.region}</small></>}
+              : <><b>{placeName(match.place!, words)}</b><small>{match.note ?? words.region}</small></>}
           </Go>
         </li>
       ))}
