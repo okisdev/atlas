@@ -38776,10 +38776,6 @@
       "type": "airline",
       "about": "美国的货运航空公司"
     },
-    "calafia-airlines": {
-      "type": "airline",
-      "about": "墨西哥的航空公司"
-    },
     "aereo-servicio-guerrero": {
       "type": "airline",
       "about": "墨西哥的航空公司"
@@ -39831,6 +39827,10 @@
     "makers-air": {
       "type": "airline",
       "about": "美国的航空公司"
+    },
+    "awesome-cargo": {
+      "type": "airline",
+      "about": "墨西哥的货运航空公司"
     }
   }
 }

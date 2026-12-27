@@ -41355,13 +41355,6 @@
       ]
     },
     {
-      "id": "calafia-airlines",
-      "name": "Calafia Airlines",
-      "zh": "Calafia Airlines",
-      "zhHant": "Calafia Airlines",
-      "category": "lifestyle"
-    },
-    {
       "id": "aereo-servicio-guerrero",
       "name": "Aéreo Servicio Guerrero",
       "zh": "Aéreo Servicio Guerrero",
@@ -43825,6 +43818,13 @@
       "names": [
         "makersair.com"
       ]
+    },
+    {
+      "id": "awesome-cargo",
+      "name": "Awesome Cargo",
+      "zh": "Awesome Cargo",
+      "zhHant": "Awesome Cargo",
+      "category": "lifestyle"
     }
   ]
 }

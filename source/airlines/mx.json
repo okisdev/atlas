@@ -61,12 +61,12 @@
     ],
     "checked": "2026-12-27"
   },
-  "calafia-airlines": {
+  "awesome-cargo": {
+    "cargo": true,
     "iata": [
       "A7"
     ],
     "icao": [
-      "CFV",
       "WIN"
     ],
     "sources": [
