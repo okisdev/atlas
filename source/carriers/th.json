@@ -19,7 +19,8 @@
     ],
     "plmns": [
       "52001",
-      "52003"
+      "52003",
+      "52023"
     ],
     "asns": [
       45458,
@@ -130,13 +131,19 @@
       "broadband",
       "satellite"
     ],
+    "plmns": [
+      "52000",
+      "52015",
+      "52047"
+    ],
     "asns": [
       4651,
       23969,
       131090
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

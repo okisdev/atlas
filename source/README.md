@@ -54,6 +54,12 @@ Each kind of brand data has its own path and refers to services by `id`. Names, 
 
 `icons/<id>.svg` holds the official vector logo of a service or an owner. Name it `<id>.mono.svg` when it has one color and should take the text color. An SVG cannot contain scripts, embedded images or outside references. Use `<id>.png` only when the brand offers no usable vector, at most 256 pixels on each side, and record the official page it came from in `icons/sources.json`. Check that the page belongs to the brand, because unrelated companies share names. `icons/shared.json` maps a service ID to the ID whose icon it uses. An owner's icon does not apply to its services unless they are listed there.
 
+## Carrier review
+
+`unlisted.json` states why a network code in use or a large network is left out of `carriers/`, by code under `plmns` and by AS number under `asns`. Remove the entry when the code is published.
+
+Run `node scripts/carriers.mjs` to compare the carriers with their sources. It needs `pdftotext` from Poppler and prints JSON without changing files. `codes` lists what the ITU bulletins after the last one cited in `carriers/` add (`ADD`), withdraw (`SUP`) or rename (`LIR`), with the carrier that holds the code now. `networks` lists each AS number with at least one percent of a territory's users that is neither published nor in `unlisted.json`. Pass `--since` and a bulletin number to start elsewhere. Decide on each line, because a code can move to another company under the same name.
+
 ## Protected hosts
 
 Each entry in `protected.json` records a `host`, the functional reason to protect it, and optionally a `list` that must match it. Validation fails if any reject list matches the host or if its specified list misses it. Record the symptom as the `reason` when narrowing a rule after a false positive.

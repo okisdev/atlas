@@ -39,11 +39,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "24013"
+    ],
     "asns": [
       29518
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -242,10 +246,12 @@
     ],
     "virtual": true,
     "plmns": [
+      "24015",
       "24020"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1333-2026-OAS-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1333-2026-OAS-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -283,7 +289,8 @@
       "broadband"
     ],
     "plmns": [
-      "24007"
+      "24007",
+      "24014"
     ],
     "asns": [
       1257
@@ -301,7 +308,8 @@
     ],
     "plmns": [
       "24006",
-      "24008"
+      "24008",
+      "24041"
     ],
     "asns": [
       8434
@@ -330,14 +338,17 @@
       "broadband"
     ],
     "plmns": [
-      "24001"
+      "24001",
+      "24049",
+      "24058"
     ],
     "asns": [
       3301
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1331-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -356,7 +367,8 @@
       "mobile"
     ],
     "plmns": [
-      "24003"
+      "24003",
+      "24030"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -369,14 +381,16 @@
       "broadband"
     ],
     "plmns": [
-      "24002"
+      "24002",
+      "24019"
     ],
     "asns": [
       44034
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

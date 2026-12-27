@@ -60,11 +60,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "42520"
+    ],
     "asns": [
       6810
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -103,7 +107,8 @@
     ],
     "plmns": [
       "42502",
-      "42508"
+      "42508",
+      "42515"
     ],
     "asns": [
       1680
@@ -111,7 +116,8 @@
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1322-2025-OAS-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -243,14 +249,16 @@
       "mobile"
     ],
     "plmns": [
-      "42503"
+      "42503",
+      "42514"
     ],
     "asns": [
       16116
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -305,8 +313,12 @@
       "broadband"
     ],
     "virtual": true,
+    "plmns": [
+      "42521"
+    ],
     "sources": [
-      "https://xphone.co.il/"
+      "https://xphone.co.il/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   }

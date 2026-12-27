@@ -33,11 +33,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "43252"
+    ],
     "asns": [
       43754
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -71,7 +75,9 @@
       "broadband"
     ],
     "plmns": [
+      "43209",
       "43212",
+      "43213",
       "43246"
     ],
     "sources": [
@@ -166,11 +172,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "43251"
+    ],
     "asns": [
       49100
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -264,11 +274,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "43270"
+    ],
     "asns": [
       58224
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

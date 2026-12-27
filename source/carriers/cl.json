@@ -16,7 +16,8 @@
     "plmns": [
       "73003",
       "73023",
-      "73024"
+      "73024",
+      "73033"
     ],
     "asns": [
       6535
@@ -24,7 +25,8 @@
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1292-2024-OAS-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1347-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -51,14 +53,17 @@
       "73001",
       "73010",
       "73021",
-      "73026"
+      "73026",
+      "73031",
+      "73032"
     ],
     "asns": [
       27651
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1340-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -101,7 +106,9 @@
     ],
     "plmns": [
       "73002",
-      "73029"
+      "73007",
+      "73029",
+      "73030"
     ],
     "asns": [
       7418,
@@ -210,6 +217,7 @@
       "broadband"
     ],
     "plmns": [
+      "73004",
       "73009"
     ],
     "asns": [

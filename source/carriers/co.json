@@ -38,6 +38,7 @@
       "broadband"
     ],
     "plmns": [
+      "732100",
       "732101"
     ],
     "asns": [
@@ -89,11 +90,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "732099"
+    ],
     "asns": [
       10299
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -289,7 +294,9 @@
       "732001",
       "732103",
       "732111",
-      "732123"
+      "732123",
+      "732124",
+      "732165"
     ],
     "asns": [
       3816,

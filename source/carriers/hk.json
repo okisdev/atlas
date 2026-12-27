@@ -58,7 +58,9 @@
     ],
     "plmns": [
       "45412",
-      "45413"
+      "45413",
+      "45430",
+      "454383"
     ],
     "asns": [
       9231,
@@ -66,7 +68,8 @@
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -162,7 +165,10 @@
     ],
     "plmns": [
       "45400",
+      "45402",
+      "45410",
       "45416",
+      "45418",
       "45419",
       "45420"
     ],
@@ -414,7 +420,9 @@
       "broadband"
     ],
     "plmns": [
-      "45406"
+      "45406",
+      "45415",
+      "45417"
     ],
     "asns": [
       17924
@@ -457,7 +465,10 @@
       "broadband"
     ],
     "plmns": [
-      "45403"
+      "45403",
+      "45404",
+      "45405",
+      "45414"
     ],
     "asns": [
       10118

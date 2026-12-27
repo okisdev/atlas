@@ -70,7 +70,8 @@
     ],
     "plmns": [
       "27203",
-      "27207"
+      "27207",
+      "27208"
     ],
     "asns": [
       5466,
@@ -243,7 +244,8 @@
     ],
     "plmns": [
       "27202",
-      "27205"
+      "27205",
+      "27217"
     ],
     "asns": [
       13280
@@ -281,14 +283,16 @@
       "broadband"
     ],
     "plmns": [
-      "27201"
+      "27201",
+      "27226"
     ],
     "asns": [
       15502
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1331-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   }

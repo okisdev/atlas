@@ -56,11 +56,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "43706"
+    ],
     "asns": [
       12997
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1315-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -70,6 +74,7 @@
       "broadband"
     ],
     "plmns": [
+      "43704",
       "43705"
     ],
     "asns": [
@@ -111,6 +116,7 @@
       "broadband"
     ],
     "plmns": [
+      "43703",
       "43709"
     ],
     "asns": [

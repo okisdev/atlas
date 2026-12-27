@@ -102,7 +102,8 @@
       "broadband"
     ],
     "plmns": [
-      "26806"
+      "26806",
+      "26808"
     ],
     "asns": [
       3243,
@@ -111,7 +112,8 @@
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1293-2024-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -135,7 +137,8 @@
       "broadband"
     ],
     "plmns": [
-      "26803"
+      "26803",
+      "26893"
     ],
     "asns": [
       1897,
@@ -144,7 +147,8 @@
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1293-2024-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -186,14 +190,17 @@
       "broadband"
     ],
     "plmns": [
-      "26801"
+      "26801",
+      "26891",
+      "26892"
     ],
     "asns": [
       12353
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1293-2024-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

@@ -25,8 +25,12 @@
     "hosts": [
       "unn-bn"
     ],
+    "plmns": [
+      "52801"
+    ],
     "sources": [
-      "https://imagine.com.bn/"
+      "https://imagine.com.bn/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

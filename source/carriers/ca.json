@@ -39,11 +39,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "302630"
+    ],
     "asns": [
       855
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -53,7 +57,9 @@
       "broadband"
     ],
     "plmns": [
+      "302250",
       "302610",
+      "302640",
       "302660",
       "302690"
     ],
@@ -164,8 +170,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "302670"
+    ],
     "sources": [
-      "https://citywest.ca/"
+      "https://citywest.ca/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -187,12 +197,16 @@
     "hosts": [
       "telus"
     ],
+    "plmns": [
+      "302150"
+    ],
     "asns": [
       7992,
       11290
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -522,8 +536,12 @@
     "access": [
       "mobile"
     ],
+    "plmns": [
+      "302600"
+    ],
     "sources": [
-      "https://iristel.com/"
+      "https://iristel.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -803,7 +821,10 @@
       "302320",
       "302720",
       "302721",
-      "302723"
+      "302722",
+      "302723",
+      "302740",
+      "302741"
     ],
     "asns": [
       812,
@@ -823,7 +844,9 @@
     ],
     "plmns": [
       "302680",
-      "302780"
+      "302681",
+      "302780",
+      "302781"
     ],
     "asns": [
       803
@@ -948,6 +971,7 @@
       "broadband"
     ],
     "plmns": [
+      "302390",
       "302650"
     ],
     "sources": [
@@ -993,7 +1017,11 @@
     ],
     "plmns": [
       "302220",
-      "302420"
+      "302221",
+      "302222",
+      "302360",
+      "302420",
+      "302860"
     ],
     "asns": [
       852
@@ -1009,8 +1037,14 @@
     "access": [
       "satellite"
     ],
+    "plmns": [
+      "302730",
+      "302731"
+    ],
     "sources": [
-      "https://terrestarsolutions.ca/"
+      "https://terrestarsolutions.ca/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1323-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -1056,6 +1090,7 @@
       "broadband"
     ],
     "plmns": [
+      "302491",
       "302500",
       "302510",
       "302520"
@@ -1066,7 +1101,8 @@
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
       "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1333-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

@@ -221,8 +221,12 @@
     "hosts": [
       "telia-no"
     ],
+    "plmns": [
+      "24207"
+    ],
     "sources": [
-      "https://phonero.no/"
+      "https://phonero.no/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -321,7 +325,8 @@
       "broadband"
     ],
     "plmns": [
-      "24201"
+      "24201",
+      "24212"
     ],
     "asns": [
       2119

@@ -60,8 +60,12 @@
       "satellite"
     ],
     "virtual": true,
+    "plmns": [
+      "29321"
+    ],
     "sources": [
-      "https://novatel.si/"
+      "https://novatel.si/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

@@ -36,8 +36,12 @@
     "hosts": [
       "mts-rs"
     ],
+    "plmns": [
+      "22011"
+    ],
     "sources": [
-      "https://globaltel.rs/"
+      "https://globaltel.rs/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -62,11 +66,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "22007"
+    ],
     "asns": [
       9125
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

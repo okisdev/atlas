@@ -277,14 +277,17 @@
       "broadband"
     ],
     "plmns": [
-      "25503"
+      "25502",
+      "25503",
+      "255707"
     ],
     "asns": [
       15895
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1322-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -608,11 +611,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "25508"
+    ],
     "asns": [
       6849
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -632,8 +639,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "25509"
+    ],
     "sources": [
-      "https://vega.ua/"
+      "https://vega.ua/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
