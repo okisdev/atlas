@@ -1,0 +1,19 @@
+{
+  "etecsa": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "36801"
+    ],
+    "asns": [
+      27725
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

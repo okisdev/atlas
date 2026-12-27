@@ -1,0 +1,45 @@
+{
+  "digicel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      398228
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flow-caribbean": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "356110"
+    ],
+    "asns": [
+      11139,
+      14813
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "the-cable-kn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      36290
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

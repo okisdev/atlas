@@ -1,0 +1,75 @@
+{
+  "algerie-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "60309"
+    ],
+    "asns": [
+      36947,
+      327712
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "algerie-telecom-satellite": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://ats.dz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "djezzy": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60302"
+    ],
+    "asns": [
+      327931
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobilis-dz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60301"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ooredoo-dz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60303"
+    ],
+    "asns": [
+      33779
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1351-2026-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

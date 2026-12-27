@@ -56,6 +56,36 @@
       "names": [
         "faktmobile.pl"
       ]
+    },
+    {
+      "id": "free-caraibe",
+      "name": "Free Caraïbe",
+      "zh": "Free Caraïbe",
+      "zhHant": "Free Caraïbe",
+      "category": "lifestyle",
+      "names": [
+        "caraibe.free.fr"
+      ]
+    },
+    {
+      "id": "only-yt",
+      "name": "Only Mayotte",
+      "zh": "Only 马约特",
+      "zhHant": "Only 馬約特",
+      "category": "lifestyle",
+      "names": [
+        "only.yt"
+      ]
+    },
+    {
+      "id": "free-re",
+      "name": "Free Réunion",
+      "zh": "Free 留尼汪",
+      "zhHant": "Free 留尼旺",
+      "category": "lifestyle",
+      "names": [
+        "free.re"
+      ]
     }
   ]
 }

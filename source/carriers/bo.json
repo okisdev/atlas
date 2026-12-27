@@ -1,0 +1,148 @@
+{
+  "axs-bolivia": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      26210
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "comteco": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      27839
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cotas": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      25620
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cotel-bo": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cotel.bo/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digital-tv-cable": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      262159
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "entel-bo": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "73602"
+    ],
+    "asns": [
+      6568
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "golochtel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      269797
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tigo-bo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "73603"
+    ],
+    "asns": [
+      27882
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viva-bo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "73601"
+    ],
+    "asns": [
+      28024
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vuela-bo": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263242
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

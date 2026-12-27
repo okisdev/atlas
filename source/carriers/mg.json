@@ -1,0 +1,88 @@
+{
+  "airtel-mg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64601"
+    ],
+    "asns": [
+      37303
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "blueline-mg": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      328411
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-mg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64602"
+    ],
+    "asns": [
+      37037
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yas-mg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64604"
+    ],
+    "asns": [
+      37054
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

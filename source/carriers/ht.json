@@ -1,0 +1,68 @@
+{
+  "access-haiti": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      27759
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digicel": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "37202"
+    ],
+    "asns": [
+      27653
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hainet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://hainet.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "natcom-ht": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "37203"
+    ],
+    "asns": [
+      52260
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

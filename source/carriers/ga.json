@@ -1,0 +1,46 @@
+{
+  "airtel-ga": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62803"
+    ],
+    "asns": [
+      37616
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1350-2026-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "canalbox-ga": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://canalbox.ga/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "moov-africa-ga": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62801",
+      "62802"
+    ],
+    "asns": [
+      16058
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

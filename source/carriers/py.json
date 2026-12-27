@@ -1,0 +1,197 @@
+{
+  "claro-py": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "74402"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "copaco": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "74406"
+    ],
+    "asns": [
+      27768
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flytec-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      266673
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "giganet-py": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      61512
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "herkim": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      272026
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "masternet-py": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      266814
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "neo-telecom-py": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      264631
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "personal-py": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "74405"
+    ],
+    "asns": [
+      27895
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sol-py": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263717
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "startelecom-py": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      270052
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tigo-py": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "74404"
+    ],
+    "asns": [
+      23201
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ufinet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      52468
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vox-py": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "74401"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wind-net-py": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      269783
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

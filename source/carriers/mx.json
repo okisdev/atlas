@@ -1,0 +1,587 @@
+{
+  "alestra": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "334130"
+    ],
+    "asns": [
+      11172
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1287-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "altan-redes": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "334140"
+    ],
+    "asns": [
+      265540
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "att-mx": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "334050",
+      "334090"
+    ],
+    "asns": [
+      28469
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1308-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bait-mx": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://mibait.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "blue-telecomm": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bluetelecomm.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bromovil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://bromovil.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cfe-internet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://cfeinternet.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cirion": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ciriontechnologies.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dalefon": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://dalefon.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "diri": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://diri.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dish-mx": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://dish.com.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flo-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      32098
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freedompop-mx": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telcel",
+      "altan-redes"
+    ],
+    "plmns": [
+      "334180"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalstar": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://globalstar.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gold-data": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://golddata.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ientc": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "asns": [
+      28458
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ifx-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ifxnetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inten-mx": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://inten.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "izzi": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "asns": [
+      11888,
+      16960,
+      18734,
+      28509,
+      28548,
+      28554,
+      265594,
+      270161
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "megacable": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "plmns": [
+      "334220"
+    ],
+    "asns": [
+      13999
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1310-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mexfon": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://planesmexfon.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "movistar-mx": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att-mx"
+    ],
+    "plmns": [
+      "334030"
+    ],
+    "asns": [
+      7438
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netwey": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://netwey.com.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "newww": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://newww.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "on-internet": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://oninternet.com.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oui-movil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://ouimovil.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oxio": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://oxio.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oxxo-cel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telcel"
+    ],
+    "sources": [
+      "https://oxxocel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pillofon": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://pillofon.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "retemex": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://retemex.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rocketel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://rocketel.com.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-mx": {
+    "access": [
+      "satellite",
+      "broadband"
+    ],
+    "sources": [
+      "https://sky.com.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "soriana-movil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://sorianamovil.com.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telcel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "334020"
+    ],
+    "asns": [
+      28403
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telmex": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8151
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tokamovil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "sources": [
+      "https://tokamovil.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "totalplay": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      17072,
+      22884
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ufinet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ufinet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ultracel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "altan-redes"
+    ],
+    "plmns": [
+      "334150"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unefon": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att-mx"
+    ],
+    "sources": [
+      "https://unefon.com.mx/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viasat": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "334190"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-mobile-mx": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att-mx"
+    ],
+    "plmns": [
+      "334200"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1287-2024-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "weex-mx": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://weex.mx/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "digicel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "73801"
+    ],
+    "asns": [
+      52433
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "enet-gy": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "73800"
+    ],
+    "asns": [
+      52253
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "one-communications": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "738002"
+    ],
+    "asns": [
+      19863
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "quark-gy": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "738003"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

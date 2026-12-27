@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "diri-telecom",
+    "name": "Diri Telecomunicaciones",
+    "zh": "Diri Telecomunicaciones",
+    "zhHant": "Diri Telecomunicaciones"
+  },
+  "services": [
+    {
+      "id": "diri",
+      "name": "Diri Móvil",
+      "zh": "Diri Móvil",
+      "zhHant": "Diri Móvil",
+      "category": "lifestyle",
+      "names": [
+        "diri.mx"
+      ]
+    },
+    {
+      "id": "pillofon",
+      "name": "PilloFon",
+      "zh": "PilloFon",
+      "zhHant": "PilloFon",
+      "category": "lifestyle",
+      "names": [
+        "pillofon.mx"
+      ]
+    }
+  ]
+}

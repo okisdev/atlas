@@ -1,0 +1,160 @@
+{
+  "owner": {
+    "id": "airtel-group",
+    "name": "Bharti Airtel",
+    "zh": "Bharti Airtel",
+    "zhHant": "Bharti Airtel"
+  },
+  "services": [
+    {
+      "id": "airtel-in",
+      "name": "Airtel India",
+      "zh": "巴蒂电信",
+      "zhHant": "巴蒂電信",
+      "category": "lifestyle",
+      "names": [
+        "airtel.in"
+      ]
+    },
+    {
+      "id": "airtel-cd",
+      "name": "Airtel DR Congo",
+      "zh": "Airtel 刚果（金）",
+      "zhHant": "Airtel 剛果（金）",
+      "category": "lifestyle",
+      "names": [
+        "airtel.cd"
+      ]
+    },
+    {
+      "id": "airtel-cg",
+      "name": "Airtel Congo",
+      "zh": "Airtel 刚果（布）",
+      "zhHant": "Airtel 剛果（布）",
+      "category": "lifestyle",
+      "names": [
+        "airtel.cg"
+      ]
+    },
+    {
+      "id": "airtel-ga",
+      "name": "Airtel Gabon",
+      "zh": "Airtel 加蓬",
+      "zhHant": "Airtel 加蓬",
+      "category": "lifestyle",
+      "names": [
+        "airtel.ga"
+      ]
+    },
+    {
+      "id": "airtel-ke",
+      "name": "Airtel Kenya",
+      "zh": "Airtel 肯尼亚",
+      "zhHant": "Airtel 肯尼亞",
+      "category": "lifestyle",
+      "names": [
+        "airtelkenya.com"
+      ]
+    },
+    {
+      "id": "airtel-mg",
+      "name": "Airtel Madagascar",
+      "zh": "Airtel 马达加斯加",
+      "zhHant": "Airtel 馬達加斯加",
+      "category": "lifestyle",
+      "names": [
+        "airtel.mg"
+      ]
+    },
+    {
+      "id": "airtel-mw",
+      "name": "Airtel Malawi",
+      "zh": "Airtel 马拉维",
+      "zhHant": "Airtel 馬拉維",
+      "category": "lifestyle",
+      "names": [
+        "airtel.mw"
+      ]
+    },
+    {
+      "id": "airtel-ne",
+      "name": "Airtel Niger",
+      "zh": "Airtel 尼日尔",
+      "zhHant": "Airtel 尼日爾",
+      "category": "lifestyle",
+      "names": [
+        "airtel.ne"
+      ]
+    },
+    {
+      "id": "airtel-ng",
+      "name": "Airtel Nigeria",
+      "zh": "Airtel 尼日利亚",
+      "zhHant": "Airtel 尼日利亞",
+      "category": "lifestyle",
+      "names": [
+        "airtel.com.ng"
+      ]
+    },
+    {
+      "id": "airtel-rw",
+      "name": "Airtel Rwanda",
+      "zh": "Airtel 卢旺达",
+      "zhHant": "Airtel 盧旺達",
+      "category": "lifestyle",
+      "names": [
+        "airtel.co.rw"
+      ]
+    },
+    {
+      "id": "airtel-sc",
+      "name": "Airtel Seychelles",
+      "zh": "Airtel 塞舌尔",
+      "zhHant": "Airtel 塞舌爾",
+      "category": "lifestyle",
+      "names": [
+        "airtel.sc"
+      ]
+    },
+    {
+      "id": "airtel-td",
+      "name": "Airtel Chad",
+      "zh": "Airtel 乍得",
+      "zhHant": "Airtel 乍得",
+      "category": "lifestyle",
+      "names": [
+        "airtel.td"
+      ]
+    },
+    {
+      "id": "airtel-tz",
+      "name": "Airtel Tanzania",
+      "zh": "Airtel 坦桑尼亚",
+      "zhHant": "Airtel 坦桑尼亞",
+      "category": "lifestyle",
+      "names": [
+        "airtel.co.tz"
+      ]
+    },
+    {
+      "id": "airtel-ug",
+      "name": "Airtel Uganda",
+      "zh": "Airtel 乌干达",
+      "zhHant": "Airtel 烏干達",
+      "category": "lifestyle",
+      "names": [
+        "airtel.co.ug"
+      ]
+    },
+    {
+      "id": "airtel-zm",
+      "name": "Airtel Zambia",
+      "zh": "Airtel 赞比亚",
+      "zhHant": "Airtel 贊比亞",
+      "category": "lifestyle",
+      "names": [
+        "airtel.co.zm"
+      ]
+    }
+  ]
+}

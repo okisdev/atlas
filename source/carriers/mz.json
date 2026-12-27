@@ -1,0 +1,129 @@
+{
+  "conecte-mz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328223
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jenny-internet-mz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://jenny.co.mz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "movitel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64303"
+    ],
+    "asns": [
+      37342
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paratus": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://paratus.africa/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teledata-mz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      36865
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tmcel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64301"
+    ],
+    "asns": [
+      30619
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tvcabo-mz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25139
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodacom-mz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64304"
+    ],
+    "asns": [
+      37223
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

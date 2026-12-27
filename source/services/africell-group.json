@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "africell-group",
+    "name": "Africell Group",
+    "zh": "Africell Group",
+    "zhHant": "Africell Group"
+  },
+  "services": [
+    {
+      "id": "africell-ao",
+      "name": "Africell Angola",
+      "zh": "Africell 安哥拉",
+      "zhHant": "Africell 安哥拉",
+      "category": "lifestyle",
+      "names": [
+        "africell.ao"
+      ]
+    },
+    {
+      "id": "africell-cd",
+      "name": "Africell DR Congo",
+      "zh": "Africell 刚果（金）",
+      "zhHant": "Africell 剛果（金）",
+      "category": "lifestyle",
+      "names": [
+        "africell.cd"
+      ]
+    },
+    {
+      "id": "africell-gm",
+      "name": "Africell Gambia",
+      "zh": "Africell 冈比亚",
+      "zhHant": "Africell 岡比亞",
+      "category": "lifestyle",
+      "names": [
+        "africell.gm"
+      ]
+    },
+    {
+      "id": "africell-sl",
+      "name": "Africell Sierra Leone",
+      "zh": "Africell 塞拉利昂",
+      "zhHant": "Africell 塞拉利昂",
+      "category": "lifestyle",
+      "names": [
+        "africell.sl"
+      ]
+    }
+  ]
+}

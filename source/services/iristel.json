@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "iristel",
+    "name": "Iristel",
+    "zh": "Iristel",
+    "zhHant": "Iristel"
+  },
+  "services": [
+    {
+      "id": "ice-wireless",
+      "name": "Ice Wireless",
+      "zh": "Ice Wireless",
+      "zhHant": "Ice Wireless",
+      "category": "lifestyle",
+      "names": [
+        "icewireless.com"
+      ]
+    },
+    {
+      "id": "iristel",
+      "name": "Iristel",
+      "zh": "Iristel",
+      "zhHant": "Iristel",
+      "category": "lifestyle",
+      "names": [
+        "iristel.com"
+      ]
+    }
+  ]
+}

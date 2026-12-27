@@ -105,6 +105,66 @@
       "names": [
         "moche.pt"
       ]
+    },
+    {
+      "id": "sfr-caraibe",
+      "name": "SFR Caraïbe",
+      "zh": "SFR Caraïbe",
+      "zhHant": "SFR Caraïbe",
+      "category": "lifestyle",
+      "names": [
+        "sfrcaraibe.fr"
+      ]
+    },
+    {
+      "id": "altice-do",
+      "name": "Altice Dominicana",
+      "zh": "Altice Dominicana",
+      "zhHant": "Altice Dominicana",
+      "category": "lifestyle",
+      "names": [
+        "altice.com.do"
+      ]
+    },
+    {
+      "id": "sfr-re",
+      "name": "SFR Réunion",
+      "zh": "SFR 留尼汪",
+      "zhHant": "SFR 留尼旺",
+      "category": "lifestyle",
+      "names": [
+        "sfr.re"
+      ]
+    },
+    {
+      "id": "red-by-sfr-re",
+      "name": "RED by SFR Réunion",
+      "zh": "RED by SFR 留尼汪",
+      "zhHant": "RED by SFR 留尼旺",
+      "category": "lifestyle",
+      "names": [
+        "redbysfr.re"
+      ]
+    },
+    {
+      "id": "sfr-yt",
+      "name": "SFR Mayotte",
+      "zh": "SFR 马约特",
+      "zhHant": "SFR 馬約特",
+      "category": "lifestyle",
+      "names": [
+        "sfr.yt"
+      ]
+    },
+    {
+      "id": "red-by-sfr-yt",
+      "name": "RED by SFR Mayotte",
+      "zh": "RED by SFR 马约特",
+      "zhHant": "RED by SFR 馬約特",
+      "category": "lifestyle",
+      "names": [
+        "redbysfr.yt"
+      ]
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "wana-corporate",
+    "name": "Wana Corporate",
+    "zh": "Wana Corporate",
+    "zhHant": "Wana Corporate"
+  },
+  "services": [
+    {
+      "id": "inwi",
+      "name": "inwi",
+      "zh": "inwi",
+      "zhHant": "inwi",
+      "category": "lifestyle",
+      "names": [
+        "inwi.ma"
+      ]
+    },
+    {
+      "id": "win-by-inwi",
+      "name": "win by inwi",
+      "zh": "win by inwi",
+      "zhHant": "win by inwi",
+      "category": "lifestyle",
+      "names": [
+        "win.ma"
+      ]
+    }
+  ]
+}

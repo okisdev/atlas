@@ -1,0 +1,64 @@
+{
+  "moov-africa-cf": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "62301"
+    ],
+    "asns": [
+      329274
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-cf": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62303"
+    ],
+    "asns": [
+      37460
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecel-cf": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62302"
+    ],
+    "asns": [
+      328079
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

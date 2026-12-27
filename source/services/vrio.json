@@ -1,0 +1,36 @@
+{
+  "owner": {
+    "id": "vrio",
+    "name": "Vrio",
+    "zh": "Vrio",
+    "zhHant": "Vrio"
+  },
+  "services": [
+    {
+      "id": "directv-latam",
+      "name": "DIRECTV Latin America",
+      "zh": "DIRECTV Latin America",
+      "zhHant": "DIRECTV Latin America",
+      "category": "lifestyle",
+      "names": [
+        "directvla.com",
+        "directv.com.ar",
+        "directv.cl",
+        "directv.com.co",
+        "directv.com.ec",
+        "directv.com.pe",
+        "directv.com.uy"
+      ]
+    },
+    {
+      "id": "sky-br",
+      "name": "Sky Brazil",
+      "zh": "Sky 巴西",
+      "zhHant": "Sky 巴西",
+      "category": "lifestyle",
+      "names": [
+        "sky.com.br"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "air-link-tt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      61478
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "amplia": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      27924
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bmobile-tt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "37412"
+    ],
+    "asns": [
+      5639
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digicel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "374130"
+    ],
+    "asns": [
+      27800
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flow-caribbean": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      27665
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "green-dot-tt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      27789
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liberty-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://libertynetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rvr-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263222
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

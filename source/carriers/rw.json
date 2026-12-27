@@ -1,0 +1,105 @@
+{
+  "airtel-rw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63513"
+    ],
+    "asns": [
+      327707,
+      327708
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "canalbox-rw": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://canalbox.rw/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ktrn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63517"
+    ],
+    "asns": [
+      37228
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-home-rw": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://rw.liquidhome.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37006
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-rw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63510"
+    ],
+    "asns": [
+      36890
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

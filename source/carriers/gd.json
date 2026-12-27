@@ -1,0 +1,54 @@
+{
+  "digicel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      395561
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flow-caribbean": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "352110"
+    ],
+    "asns": [
+      46650
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liberty-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      23520
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spice-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://aislecom.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

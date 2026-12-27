@@ -1,0 +1,60 @@
+{
+  "owner": {
+    "id": "axian",
+    "name": "AXIAN Telecom",
+    "zh": "AXIAN Telecom",
+    "zhHant": "AXIAN Telecom"
+  },
+  "services": [
+    {
+      "id": "yas-km",
+      "name": "Yas Comoros",
+      "zh": "Yas 科摩罗",
+      "zhHant": "Yas 科摩羅",
+      "category": "lifestyle",
+      "names": [
+        "yas.km"
+      ]
+    },
+    {
+      "id": "yas-mg",
+      "name": "Yas Madagascar",
+      "zh": "Yas 马达加斯加",
+      "zhHant": "Yas 馬達加斯加",
+      "category": "lifestyle",
+      "names": [
+        "yas.mg"
+      ]
+    },
+    {
+      "id": "yas-sn",
+      "name": "Yas Senegal",
+      "zh": "Yas 塞内加尔",
+      "zhHant": "Yas 塞內加爾",
+      "category": "lifestyle",
+      "names": [
+        "yas.sn"
+      ]
+    },
+    {
+      "id": "yas-tg",
+      "name": "Yas Togo",
+      "zh": "Yas 多哥",
+      "zhHant": "Yas 多哥",
+      "category": "lifestyle",
+      "names": [
+        "yas.tg"
+      ]
+    },
+    {
+      "id": "yas-tz",
+      "name": "Yas Tanzania",
+      "zh": "Yas 坦桑尼亚",
+      "zhHant": "Yas 坦桑尼亞",
+      "category": "lifestyle",
+      "names": [
+        "yas.co.tz"
+      ]
+    }
+  ]
+}

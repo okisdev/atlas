@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "puntonet",
+    "name": "Puntonet",
+    "zh": "Puntonet",
+    "zhHant": "Puntonet"
+  },
+  "services": [
+    {
+      "id": "puntonet",
+      "name": "Puntonet",
+      "zh": "Puntonet",
+      "zhHant": "Puntonet",
+      "category": "lifestyle",
+      "names": [
+        "puntonet.ec"
+      ]
+    },
+    {
+      "id": "celerity-ec",
+      "name": "Celerity",
+      "zh": "Celerity",
+      "zhHant": "Celerity",
+      "category": "lifestyle",
+      "names": [
+        "celerity.ec"
+      ]
+    }
+  ]
+}

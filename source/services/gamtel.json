@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "gamtel",
+    "name": "Gamtel",
+    "zh": "Gamtel",
+    "zhHant": "Gamtel"
+  },
+  "services": [
+    {
+      "id": "gamcel",
+      "name": "Gamcel",
+      "zh": "Gamcel",
+      "zhHant": "Gamcel",
+      "category": "lifestyle",
+      "names": [
+        "gamcel.gm"
+      ]
+    },
+    {
+      "id": "gamtel",
+      "name": "Gamtel",
+      "zh": "Gamtel",
+      "zhHant": "Gamtel",
+      "category": "lifestyle",
+      "names": [
+        "gamtel.gm"
+      ]
+    }
+  ]
+}

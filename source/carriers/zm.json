@@ -1,0 +1,144 @@
+{
+  "airtel-zm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64501"
+    ],
+    "asns": [
+      37287
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jenny-internet-zm": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://jenny.co.zm/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-home-zm": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://zm.liquidhome.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      30844
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-zm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64502"
+    ],
+    "asns": [
+      36962
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paratus": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://paratus.africa/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simba-fiber-zm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328817
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zamtel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64503"
+    ],
+    "asns": [
+      37154
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zuku-zm": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://zuku.co.zm/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

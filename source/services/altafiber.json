@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "altafiber",
+    "name": "altafiber",
+    "zh": "altafiber",
+    "zhHant": "altafiber"
+  },
+  "services": [
+    {
+      "id": "altafiber",
+      "name": "altafiber",
+      "zh": "altafiber",
+      "zhHant": "altafiber",
+      "category": "lifestyle",
+      "names": [
+        "altafiber.com"
+      ]
+    },
+    {
+      "id": "hawaiian-telcom",
+      "name": "Hawaiian Telcom",
+      "zh": "Hawaiian Telcom",
+      "zhHant": "Hawaiian Telcom",
+      "category": "lifestyle",
+      "names": [
+        "hawaiiantel.com"
+      ]
+    }
+  ]
+}

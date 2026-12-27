@@ -1,0 +1,140 @@
+{
+  "owner": {
+    "id": "bce",
+    "name": "BCE",
+    "zh": "BCE",
+    "zhHant": "BCE"
+  },
+  "services": [
+    {
+      "id": "bell-mts",
+      "name": "Bell MTS",
+      "zh": "Bell MTS",
+      "zhHant": "Bell MTS",
+      "category": "lifestyle",
+      "names": [
+        "bellmts.ca"
+      ]
+    },
+    {
+      "id": "bell-aliant",
+      "name": "Bell Aliant",
+      "zh": "Bell Aliant",
+      "zhHant": "Bell Aliant",
+      "category": "lifestyle",
+      "names": [
+        "aliant.bell.ca"
+      ]
+    },
+    {
+      "id": "virgin-plus",
+      "name": "Virgin Plus",
+      "zh": "Virgin Plus",
+      "zhHant": "Virgin Plus",
+      "category": "lifestyle",
+      "names": [
+        "virginplus.ca"
+      ]
+    },
+    {
+      "id": "lucky-mobile",
+      "name": "Lucky Mobile",
+      "zh": "Lucky Mobile",
+      "zhHant": "Lucky Mobile",
+      "category": "lifestyle",
+      "names": [
+        "luckymobile.ca"
+      ]
+    },
+    {
+      "id": "ebox",
+      "name": "EBOX",
+      "zh": "EBOX",
+      "zhHant": "EBOX",
+      "category": "lifestyle",
+      "names": [
+        "ebox.ca"
+      ]
+    },
+    {
+      "id": "distributel",
+      "name": "Distributel",
+      "zh": "Distributel",
+      "zhHant": "Distributel",
+      "category": "lifestyle",
+      "names": [
+        "distributel.ca"
+      ]
+    },
+    {
+      "id": "primus-ca",
+      "name": "Primus Canada",
+      "zh": "Primus 加拿大",
+      "zhHant": "Primus 加拿大",
+      "category": "lifestyle",
+      "names": [
+        "primus.ca"
+      ]
+    },
+    {
+      "id": "oricom",
+      "name": "Oricom Internet",
+      "zh": "Oricom Internet",
+      "zhHant": "Oricom Internet",
+      "category": "lifestyle",
+      "names": [
+        "oricom.ca"
+      ]
+    },
+    {
+      "id": "telebec",
+      "name": "Télébec",
+      "zh": "Télébec",
+      "zhHant": "Télébec",
+      "category": "lifestyle",
+      "names": [
+        "telebec.com"
+      ]
+    },
+    {
+      "id": "ziply-fiber",
+      "name": "Ziply Fiber",
+      "zh": "Ziply Fiber",
+      "zhHant": "Ziply Fiber",
+      "category": "lifestyle",
+      "names": [
+        "ziplyfiber.com"
+      ]
+    },
+    {
+      "id": "acanac",
+      "name": "Acanac",
+      "zh": "Acanac",
+      "zhHant": "Acanac",
+      "category": "lifestyle",
+      "names": [
+        "acanac.com"
+      ]
+    },
+    {
+      "id": "cablevision-qc",
+      "name": "Cablevision du Nord de Québec",
+      "zh": "Cablevision du Nord de Québec",
+      "zhHant": "Cablevision du Nord de Québec",
+      "category": "lifestyle",
+      "names": [
+        "cablevision.qc.ca"
+      ]
+    },
+    {
+      "id": "maskatel",
+      "name": "Maskatel",
+      "zh": "Maskatel",
+      "zhHant": "Maskatel",
+      "category": "lifestyle",
+      "names": [
+        "maskatel.ca"
+      ]
+    }
+  ]
+}

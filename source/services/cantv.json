@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "cantv",
+    "name": "CANTV",
+    "zh": "CANTV",
+    "zhHant": "CANTV"
+  },
+  "services": [
+    {
+      "id": "movilnet",
+      "name": "Movilnet",
+      "zh": "Movilnet",
+      "zhHant": "Movilnet",
+      "category": "lifestyle",
+      "names": [
+        "movilnet.com.ve"
+      ]
+    },
+    {
+      "id": "cantv",
+      "name": "CANTV",
+      "zh": "CANTV",
+      "zhHant": "CANTV",
+      "category": "lifestyle",
+      "names": [
+        "cantv.com.ve"
+      ]
+    }
+  ]
+}

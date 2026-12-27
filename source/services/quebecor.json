@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "quebecor",
+    "name": "Quebecor",
+    "zh": "Quebecor",
+    "zhHant": "Quebecor"
+  },
+  "services": [
+    {
+      "id": "videotron",
+      "name": "Vidéotron",
+      "zh": "Vidéotron",
+      "zhHant": "Vidéotron",
+      "category": "lifestyle",
+      "names": [
+        "videotron.com"
+      ]
+    },
+    {
+      "id": "fizz",
+      "name": "Fizz",
+      "zh": "Fizz",
+      "zhHant": "Fizz",
+      "category": "lifestyle",
+      "names": [
+        "fizz.ca"
+      ]
+    },
+    {
+      "id": "vmedia",
+      "name": "VMedia",
+      "zh": "VMedia",
+      "zhHant": "VMedia",
+      "category": "lifestyle",
+      "names": [
+        "vmedia.ca"
+      ]
+    }
+  ]
+}

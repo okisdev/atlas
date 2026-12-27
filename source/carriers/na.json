@@ -1,0 +1,63 @@
+{
+  "mtc-na": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64901"
+    ],
+    "asns": [
+      37009
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-na": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://mtnbusiness.co.na/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paratus": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "64904"
+    ],
+    "asns": [
+      33763
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecom-namibia": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64903"
+    ],
+    "asns": [
+      36996,
+      36999
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

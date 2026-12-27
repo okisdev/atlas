@@ -1,0 +1,224 @@
+{
+  "cirion": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ciriontechnologies.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "claro-cl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "73003",
+      "73023",
+      "73024"
+    ],
+    "asns": [
+      6535
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1292-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "directv-latam": {
+    "access": [
+      "satellite",
+      "broadband"
+    ],
+    "asns": [
+      273019
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "entel-cl": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "73001",
+      "73010",
+      "73021",
+      "73026"
+    ],
+    "asns": [
+      27651
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gtd-cl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      18822
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ifx-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ifxnetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "internexa": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://internexa.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "movistar-cl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "73002",
+      "73029"
+    ],
+    "asns": [
+      7418,
+      16629
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1340-2026-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mundo-cl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      27901
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telsur": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "73006"
+    ],
+    "asns": [
+      14117
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ufinet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ufinet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-mobile-cl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "movistar-cl"
+    ],
+    "plmns": [
+      "73013"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vtr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "claro-cl"
+    ],
+    "plmns": [
+      "73008"
+    ],
+    "asns": [
+      22047
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wom-cl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "73009"
+    ],
+    "asns": [
+      52341
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

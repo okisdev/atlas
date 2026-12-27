@@ -55,6 +55,16 @@
       "names": [
         "sure.com"
       ]
+    },
+    {
+      "id": "sure-sh",
+      "name": "Sure Saint Helena",
+      "zh": "Sure Saint Helena",
+      "zhHant": "Sure Saint Helena",
+      "category": "lifestyle",
+      "names": [
+        "sure.co.sh"
+      ]
     }
   ]
 }

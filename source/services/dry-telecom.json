@@ -1,0 +1,180 @@
+{
+  "owner": {
+    "id": "dry-telecom",
+    "name": "Dry Telecom",
+    "zh": "Dry Telecom",
+    "zhHant": "Dry Telecom"
+  },
+  "services": [
+    {
+      "id": "dry-telecom",
+      "name": "Dry Telecom",
+      "zh": "Dry Telecom",
+      "zhHant": "Dry Telecom",
+      "category": "lifestyle",
+      "names": [
+        "drytelecom.com.br"
+      ]
+    },
+    {
+      "id": "laricel",
+      "name": "LariCel",
+      "zh": "LariCel",
+      "zhHant": "LariCel",
+      "category": "lifestyle",
+      "names": [
+        "laricel.com.br"
+      ]
+    },
+    {
+      "id": "tricolor-chip",
+      "name": "Tricolor Chip",
+      "zh": "Tricolor Chip",
+      "zhHant": "Tricolor Chip",
+      "category": "lifestyle",
+      "names": [
+        "tricolorchip.com.br"
+      ]
+    },
+    {
+      "id": "alo-social",
+      "name": "Alô Social",
+      "zh": "Alô Social",
+      "zhHant": "Alô Social",
+      "category": "lifestyle",
+      "names": [
+        "alosocialcelular.com.br"
+      ]
+    },
+    {
+      "id": "barbosa-chip",
+      "name": "Barbosa Chip",
+      "zh": "Barbosa Chip",
+      "zhHant": "Barbosa Chip",
+      "category": "lifestyle",
+      "names": [
+        "barbosachip.com.br"
+      ]
+    },
+    {
+      "id": "cartola-chip",
+      "name": "Cartola Chip",
+      "zh": "Cartola Chip",
+      "zhHant": "Cartola Chip",
+      "category": "lifestyle",
+      "names": [
+        "cartolachip.com.br"
+      ]
+    },
+    {
+      "id": "chip-do-vascao",
+      "name": "Chip do Vascão",
+      "zh": "Chip do Vascão",
+      "zhHant": "Chip do Vascão",
+      "category": "lifestyle",
+      "names": [
+        "chipdovascao.com.br"
+      ]
+    },
+    {
+      "id": "chipeixao",
+      "name": "Chipeixão",
+      "zh": "Chipeixão",
+      "zhHant": "Chipeixão",
+      "category": "lifestyle",
+      "names": [
+        "chipeixao.com.br"
+      ]
+    },
+    {
+      "id": "city-mais-celular",
+      "name": "City Mais Celular",
+      "zh": "City Mais Celular",
+      "zhHant": "City Mais Celular",
+      "category": "lifestyle",
+      "names": [
+        "citymaiscelular.com.br"
+      ]
+    },
+    {
+      "id": "cruzeiro-celular",
+      "name": "Cruzeiro Celular",
+      "zh": "Cruzeiro Celular",
+      "zhHant": "Cruzeiro Celular",
+      "category": "lifestyle",
+      "names": [
+        "cruzeirocelular.com.br"
+      ]
+    },
+    {
+      "id": "esquadrao-celular",
+      "name": "Esquadrão Celular",
+      "zh": "Esquadrão Celular",
+      "zhHant": "Esquadrão Celular",
+      "category": "lifestyle",
+      "names": [
+        "esquadraocelular.com.br"
+      ]
+    },
+    {
+      "id": "fala-mangueira",
+      "name": "Fala Mangueira",
+      "zh": "Fala Mangueira",
+      "zhHant": "Fala Mangueira",
+      "category": "lifestyle",
+      "names": [
+        "falamangueira.com.br"
+      ]
+    },
+    {
+      "id": "flumobile",
+      "name": "Flumobile",
+      "zh": "Flumobile",
+      "zhHant": "Flumobile",
+      "category": "lifestyle",
+      "names": [
+        "flumobile.com.br"
+      ]
+    },
+    {
+      "id": "lusa-fone",
+      "name": "Lusa Fone",
+      "zh": "Lusa Fone",
+      "zhHant": "Lusa Fone",
+      "category": "lifestyle",
+      "names": [
+        "lusafone.com.br"
+      ]
+    },
+    {
+      "id": "paraisopolis-celular",
+      "name": "Paraisópolis Celular",
+      "zh": "Paraisópolis Celular",
+      "zhHant": "Paraisópolis Celular",
+      "category": "lifestyle",
+      "names": [
+        "paraisopoliscelular.com.br"
+      ]
+    },
+    {
+      "id": "vozao-phone",
+      "name": "Vozão Phone",
+      "zh": "Vozão Phone",
+      "zhHant": "Vozão Phone",
+      "category": "lifestyle",
+      "names": [
+        "vozaophone.com.br"
+      ]
+    },
+    {
+      "id": "enterp-mobile",
+      "name": "Enterp Mobile",
+      "zh": "Enterp Mobile",
+      "zhHant": "Enterp Mobile",
+      "category": "lifestyle",
+      "names": [
+        "enterpmobile.com.br"
+      ]
+    }
+  ]
+}

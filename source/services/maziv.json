@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "maziv",
+    "name": "Maziv",
+    "zh": "Maziv",
+    "zhHant": "Maziv"
+  },
+  "services": [
+    {
+      "id": "sadv",
+      "name": "SADV",
+      "zh": "SADV",
+      "zhHant": "SADV",
+      "category": "lifestyle",
+      "names": [
+        "sadv.co.za"
+      ]
+    },
+    {
+      "id": "vuma-za",
+      "name": "Vuma",
+      "zh": "Vuma",
+      "zhHant": "Vuma",
+      "category": "lifestyle",
+      "names": [
+        "vumatel.co.za"
+      ]
+    },
+    {
+      "id": "dark-fibre-africa",
+      "name": "Dark Fibre Africa",
+      "zh": "Dark Fibre Africa",
+      "zhHant": "Dark Fibre Africa",
+      "category": "lifestyle",
+      "names": [
+        "dfafrica.co.za"
+      ]
+    }
+  ]
+}

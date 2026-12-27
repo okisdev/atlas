@@ -1,0 +1,138 @@
+{
+  "africell-gm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60702"
+    ],
+    "asns": [
+      37524
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "comium-gm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60703"
+    ],
+    "asns": [
+      37552
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dk-telecom-gm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328488
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gamcel": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "60701"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gamtel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25250
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "insist-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328140
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netpage": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "60706"
+    ],
+    "asns": [
+      37323
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qcell-gm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60704"
+    ],
+    "asns": [
+      37309
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

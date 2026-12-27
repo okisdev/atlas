@@ -1,0 +1,699 @@
+{
+  "alares-br": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      28220
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "algar-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "72432",
+      "72433",
+      "72434"
+    ],
+    "asns": [
+      16735,
+      53006
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "alo-social": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://alosocialcelular.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "barbosa-chip": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://barbosachip.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "brisanet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "72477"
+    ],
+    "asns": [
+      28126
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cartola-chip": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://cartolachip.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chip-do-vascao": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://chipdovascao.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chipeixao": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://chipeixao.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cirion": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ciriontechnologies.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "city-mais-celular": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://citymaiscelular.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "claro-br": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "72405",
+      "72438"
+    ],
+    "asns": [
+      4230,
+      22085,
+      28573
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "correios-celular": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://correioscelular.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cruzeiro-celular": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://cruzeirocelular.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "datora": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "72418"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "desktop-br": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      28649
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dry-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://drytelecom.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dtel-br": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263073
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "enterp-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://enterpmobile.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "esquadrao-celular": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://esquadraocelular.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "evo-br": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      28198,
+      262907
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fala-mangueira": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://falamangueira.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fluke-br": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vivo-br"
+    ],
+    "sources": [
+      "https://flu.ke/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flumobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://flumobile.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "giga-mais-fibra": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      28210,
+      28598
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalstar": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://globalstar.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hughesnet-br": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://hughesnet.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ifx-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ifxnetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "intercel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vivo-br"
+    ],
+    "sources": [
+      "https://inter.co/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "internexa": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://internexa.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "laricel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://laricel.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "leste-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://lestetelecom.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ligga": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      14868
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ligue-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "72421"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lusa-fone": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://lusafone.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mhnet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      28146
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nio-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://niointernet.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nlt-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "72413"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paraisopolis-celular": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://paraisopoliscelular.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "proxxima": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      262773
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sercomtel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "72415"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-br": {
+    "access": [
+      "satellite",
+      "broadband"
+    ],
+    "sources": [
+      "https://sky.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "surf-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "plmns": [
+      "72417"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecall": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://telecall.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tely-br": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://tely.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tim-br": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "72402",
+      "72403",
+      "72404"
+    ],
+    "asns": [
+      26615
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tricolor-chip": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://tricolorchip.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ufinet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ufinet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unifique": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "72429"
+    ],
+    "asns": [
+      28343
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "veek": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://veek.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viasat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://viasatinternet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vivo-br": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "72406",
+      "72410",
+      "72411",
+      "72423"
+    ],
+    "asns": [
+      18881,
+      19182,
+      26599,
+      27699
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vozao-phone": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-br"
+    ],
+    "sources": [
+      "https://vozaophone.com.br/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vtal": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7738,
+      8167
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

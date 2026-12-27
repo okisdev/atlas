@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "grupo-salinas",
+    "name": "Grupo Salinas",
+    "zh": "Grupo Salinas",
+    "zhHant": "Grupo Salinas"
+  },
+  "services": [
+    {
+      "id": "totalplay",
+      "name": "Totalplay",
+      "zh": "Totalplay",
+      "zhHant": "Totalplay",
+      "category": "lifestyle",
+      "names": [
+        "totalplay.com.mx"
+      ]
+    },
+    {
+      "id": "oui-movil",
+      "name": "Oui Móvil",
+      "zh": "Oui Móvil",
+      "zhHant": "Oui Móvil",
+      "category": "lifestyle",
+      "names": [
+        "ouimovil.com"
+      ]
+    },
+    {
+      "id": "azteca-comunicaciones",
+      "name": "Azteca Comunicaciones Colombia",
+      "zh": "Azteca Comunicaciones 哥伦比亚",
+      "zhHant": "Azteca Comunicaciones 哥倫比亞",
+      "category": "lifestyle",
+      "names": [
+        "aztecacomunicaciones.com"
+      ]
+    }
+  ]
+}

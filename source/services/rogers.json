@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "rogers",
+    "name": "Rogers Communications",
+    "zh": "Rogers Communications",
+    "zhHant": "Rogers Communications"
+  },
+  "services": [
+    {
+      "id": "fido",
+      "name": "Fido",
+      "zh": "Fido",
+      "zhHant": "Fido",
+      "category": "lifestyle",
+      "names": [
+        "fido.ca"
+      ]
+    },
+    {
+      "id": "chatr",
+      "name": "chatr",
+      "zh": "chatr",
+      "zhHant": "chatr",
+      "category": "lifestyle",
+      "names": [
+        "chatrwireless.com"
+      ]
+    },
+    {
+      "id": "comwave",
+      "name": "Comwave",
+      "zh": "Comwave",
+      "zhHant": "Comwave",
+      "category": "lifestyle",
+      "names": [
+        "comwave.net"
+      ]
+    }
+  ]
+}

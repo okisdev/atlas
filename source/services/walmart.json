@@ -27,6 +27,16 @@
         "samsclub.com",
         "samsclub.cn"
       ]
+    },
+    {
+      "id": "bait-mx",
+      "name": "BAIT",
+      "zh": "BAIT",
+      "zhHant": "BAIT",
+      "category": "lifestyle",
+      "names": [
+        "mibait.com"
+      ]
     }
   ]
 }

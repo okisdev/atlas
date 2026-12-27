@@ -1,0 +1,155 @@
+{
+  "cabelnet-gt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      266755,
+      267828
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cable-color-gt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      22869
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "claro-gt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "70401",
+      "70403"
+    ],
+    "asns": [
+      14754
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "intercable-gt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      273871
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liberty-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://libertynetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "megared-gt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263763
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nortevision-gt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      270036
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "red-intelfon-gt": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://red.com.gt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sistecom-gt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      273884
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tigo-gt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "70402"
+    ],
+    "asns": [
+      23243,
+      26617,
+      52362
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ufinet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      52276,
+      52468
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

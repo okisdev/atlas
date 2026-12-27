@@ -1,0 +1,301 @@
+{
+  "bitel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "71615"
+    ],
+    "asns": [
+      262210
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cable-vision-pe": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263224
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cirion": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ciriontechnologies.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "claro-pe": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "71610"
+    ],
+    "asns": [
+      12252
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "conex-tv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      273133
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cuy-movil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "claro-pe"
+    ],
+    "sources": [
+      "https://cuy.pe/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "directv-latam": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://directvla.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "entel-pe": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "71617"
+    ],
+    "asns": [
+      21575
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fiberpro-pe": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      271835
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fibramas-pe": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fibramas.com.pe/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gilat-pe": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://gilat.com.pe/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "global-fiber-pe": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      266757
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gpon-pe": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gpon.pe/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gtd-pe": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gtdperu.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ifx-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ifxnetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "internexa": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      18678
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "loa-network": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      273067
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mifibra-pe": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      272836
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "movistar-pe": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "71606"
+    ],
+    "asns": [
+      6147
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nextnet-pe": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      271814
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telcotel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      267749
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ufinet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ufinet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "win-pe": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      265691
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wow-pe": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      270068
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

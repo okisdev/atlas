@@ -1,0 +1,777 @@
+{
+  "123net-za": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://123net.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "afrihost": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37611
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airmobile-za": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mtn-za"
+    ],
+    "sources": [
+      "https://airmobile.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "axxess-za": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://axxess.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bayobab": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bayobab.africa/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bestie-connect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mtn-za"
+    ],
+    "sources": [
+      "https://bestieconnect.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "boxercom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://boxer.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "broadband-infraco": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://infraco.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "c-connect-za": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://c-connect.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "capitec-connect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://capitecbank.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cell-c": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65507"
+    ],
+    "asns": [
+      37168
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "clientele-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://clientelemobi.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "comsol-za": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "65576"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cool-ideas": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37680
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cybersmart-za": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cybersmart.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dark-fibre-africa": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://dfafrica.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "echo-sp": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      327693
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "evotel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://evotel.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fibertime": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329126
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fnb-connect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c",
+      "mtn-za"
+    ],
+    "sources": [
+      "https://fnb.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "frogfoot": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://frogfoot.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hello-mobile-za": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://hellomobile.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "herotel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328471
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "home-connect-za": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://home-connect.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ikeja": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328510
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jenny-internet-za": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      327750
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "knect-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://shoprite.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "letaba-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328638
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "level-7": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      327901
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "link-africa": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://linkafrica.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      36937
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "me-and-you-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://meandyoumobile.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "megsapp": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mtn-za"
+    ],
+    "sources": [
+      "https://megsapp.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "melon-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mtn-za"
+    ],
+    "sources": [
+      "https://melonmobile.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "metrofibre": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      327782
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mr-price-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://mrpmoney.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-za": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65510"
+    ],
+    "asns": [
+      12091,
+      16637
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mweb": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://mweb.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "net99-za": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328961
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ntt-data": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      20011
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "octotel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://octotel.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "old-mutual-connect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://oldmutual.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "openserve": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://openserve.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paratus": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://paratus.africa/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pi-by-mtn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mtn-za"
+    ],
+    "sources": [
+      "https://pi.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pnp-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mtn-za"
+    ],
+    "sources": [
+      "https://pnp.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rain-za": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65519"
+    ],
+    "asns": [
+      37105
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rocketnet-za": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://rocketnet.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rsaweb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37053
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sadv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37049
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sentech": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://sentech.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spar-mobile-za": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://sparmobile.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "standard-bank-connect": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://standardbank.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "supersonic-za": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://supersonic.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telkom-za": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65502"
+    ],
+    "asns": [
+      5713,
+      37457
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tfg-connect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://tfgconnect.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "too-much-wifi": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://toomuchwifi.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "trace-mobile-za": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://tracemobile.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uconnect-za": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cell-c"
+    ],
+    "sources": [
+      "https://uconnect.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodacom-za": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65501"
+    ],
+    "asns": [
+      29975,
+      36994
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vox-za": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      11845
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vuma-za": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://vumatel.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "web-squad": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://websquad.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "webafrica": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://webafrica.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wirulink": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wiru.co.za/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

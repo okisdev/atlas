@@ -1,0 +1,400 @@
+{
+  "4net-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      271951
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airtek": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      61461
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "boom-solutions": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      269946
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cantv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8048
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cirion": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ciriontechnologies.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "colnetwork": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      271907
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "datalink-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      264837
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "datanet-vzla": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      273155
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digitel-ve": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "73402"
+    ],
+    "asns": [
+      27717,
+      264731
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fibex-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      264628
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fibra360": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      267809
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "full-data-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      269820
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "g-network-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      272122
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gala-telecom-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263767
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "galanet-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      266841
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gold-data": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      394684
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ifx-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8053
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inter-ve": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      21826
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mds-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      269832
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "movilnet": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "73406"
+    ],
+    "asns": [
+      27889
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "movistar-ve": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "73404"
+    ],
+    "asns": [
+      6306
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netcom-plus-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      269749
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netuno": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      11562
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "norte-conecta": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      271791
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "power-link-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      272134
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "servitel-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      270026
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simple-ve": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      263806
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "techpre": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      273039
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tecnoven": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      269730
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "thundernet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      272809
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "totalcom-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      264778
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vnet-ve": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263703
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

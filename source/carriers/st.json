@@ -1,0 +1,44 @@
+{
+  "cst-st": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62601"
+    ],
+    "asns": [
+      328191
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unitel-st": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      327725
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

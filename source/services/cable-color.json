@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "cable-color",
+    "name": "Grupo Cable Color",
+    "zh": "Grupo Cable Color",
+    "zhHant": "Grupo Cable Color"
+  },
+  "services": [
+    {
+      "id": "cable-color-gt",
+      "name": "Cable Color Guatemala",
+      "zh": "Cable Color 危地马拉",
+      "zhHant": "Cable Color 危地馬拉",
+      "category": "lifestyle",
+      "names": [
+        "cablecolor.com.gt"
+      ]
+    },
+    {
+      "id": "cable-color-hn",
+      "name": "Cable Color Honduras",
+      "zh": "Cable Color 洪都拉斯",
+      "zhHant": "Cable Color 洪都拉斯",
+      "category": "lifestyle",
+      "names": [
+        "cablecolor.hn"
+      ]
+    },
+    {
+      "id": "cable-color-sv",
+      "name": "Cable Color El Salvador",
+      "zh": "Cable Color 萨尔瓦多",
+      "zhHant": "Cable Color 薩爾瓦多",
+      "category": "lifestyle",
+      "names": [
+        "cablecolor.com.sv"
+      ]
+    }
+  ]
+}

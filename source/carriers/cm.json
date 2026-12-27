@@ -1,0 +1,84 @@
+{
+  "camtel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      15964
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-cm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62401"
+    ],
+    "asns": [
+      30992
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nexttel": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "62404"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-cm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62402"
+    ],
+    "asns": [
+      36912
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yoomee-cm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "camtel"
+    ],
+    "sources": [
+      "https://yoomee.cm/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

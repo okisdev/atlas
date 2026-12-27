@@ -1,0 +1,99 @@
+{
+  "africell-sl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "61903",
+      "61905"
+    ],
+    "asns": [
+      36988
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "k3-telecom-sl": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328581
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-sl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "61901"
+    ],
+    "asns": [
+      37164
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qcell-sl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "61907"
+    ],
+    "asns": [
+      328297
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smart-telecom-sl": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329561
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ultra-one": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ultraone.io/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

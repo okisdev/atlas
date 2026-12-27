@@ -1,0 +1,1185 @@
+{
+  "acanac": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://acanac.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "access-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://myaccess.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "altima-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://altimatel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "beanfield": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://beanfield.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bell-aliant": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      855
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bell-canada": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302610",
+      "302660",
+      "302690"
+    ],
+    "asns": [
+      577
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bell-mts": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7122
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bravo-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bravotelecom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cablevision-qc": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cablevision.qc.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "can-com": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://can-com.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "canadiansim": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "rogers"
+    ],
+    "sources": [
+      "https://canadiansim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "carrytel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "sources": [
+      "https://carrytel.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chatr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "rogers"
+    ],
+    "sources": [
+      "https://chatrwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cik-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "sources": [
+      "https://ciktel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "citywest": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://citywest.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coextro": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://coextro.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cogeco": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "asns": [
+      7992,
+      11290
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cogent": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      174
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "comwave": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://comwave.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ctexcel-ca": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "sources": [
+      "https://ctexcel.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dci-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "sources": [
+      "https://dcitelecom.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "diallog": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://diallog.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "distributel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://distributel.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eastlink": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302270"
+    ],
+    "asns": [
+      11260
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ebox": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      1403
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eeyou-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://eeyoumobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "execulink": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bell-canada"
+    ],
+    "plmns": [
+      "302340"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eyesurf": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "sources": [
+      "https://eyesurf.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fido": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "rogers"
+    ],
+    "plmns": [
+      "302370"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fizz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "videotron",
+      "freedom-mobile"
+    ],
+    "sources": [
+      "https://fizz.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flexnetworks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://flexnetworks.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fongo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "rogers"
+    ],
+    "sources": [
+      "https://fongo.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fonus": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://fonusmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freedom-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302490"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1333-2026-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalstar": {
+    "access": [
+      "mobile",
+      "satellite"
+    ],
+    "plmns": [
+      "302710"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "good2go-mobile-ca": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "sources": [
+      "https://good2gomobile.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gtt": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gtt.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hay-communications": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://hay.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "high-speed-crow": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://highspeedcrow.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hurontel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://hurontel.on.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hurricane-electric": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6939
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ice-wireless": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302620"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inmarsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://inmarsat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iridium": {
+    "access": [
+      "mobile",
+      "satellite"
+    ],
+    "sources": [
+      "https://iridium.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iristel": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://iristel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kini-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "sources": [
+      "https://kinimobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "knet-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302380",
+      "302530"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "koodo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "sources": [
+      "https://koodomobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kore-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "rogers"
+    ],
+    "sources": [
+      "https://korewireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lucky-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bell-canada"
+    ],
+    "sources": [
+      "https://luckymobile.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lum-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sasktel"
+    ],
+    "sources": [
+      "https://lum.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lumen": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://lumen.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "maskatel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://maskatel.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mornington": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://mornington.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netcrawler": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://netcrawler.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "no-name-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bell-canada"
+    ],
+    "sources": [
+      "https://nonamemobile.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "northwestel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://nwtel.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "novus-ca": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://novusnow.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oricom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://oricom.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oxio-ca": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://oxio.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pc-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bell-canada"
+    ],
+    "sources": [
+      "https://pcmobile.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "phonebox": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://gophonebox.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "primus-ca": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://primus.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "public-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "plmns": [
+      "302760"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "purple-cow": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "sources": [
+      "https://purplecowinternet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qiniq": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302480"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1339-2026-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "quadro": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bell-canada"
+    ],
+    "plmns": [
+      "302590"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rally-ca": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://rally.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rogers": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "302320",
+      "302720",
+      "302721",
+      "302723"
+    ],
+    "asns": [
+      812,
+      6327
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1303-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sasktel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302680",
+      "302780"
+    ],
+    "asns": [
+      803
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sogetel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://sogetel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "speakout-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "rogers"
+    ],
+    "sources": [
+      "https://speakout7eleven.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spot-satellite": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://findmespot.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ssi-canada": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ssicanada.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "standard-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://standardbroadband.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "start-ca": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://start.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "storm-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://storm.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sunwire": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://sunwire.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "surf-internet-ca": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://surfinternet.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tamaani": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://tamaani.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tbaytel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302650"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teksavvy": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      5645,
+      20375
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telebec": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://telebec.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telesat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://telesat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telus": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302220",
+      "302420"
+    ],
+    "asns": [
+      852
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1315-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "terrestar-solutions": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://terrestarsolutions.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uniserve": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://uniserve.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "valley-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://valleyfiber.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vianet-ca": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://vianet.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viasat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://viasatinternet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "videotron": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "302500",
+      "302510",
+      "302520"
+    ],
+    "asns": [
+      5769
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-plus": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bell-canada"
+    ],
+    "sources": [
+      "https://virginplus.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vmedia": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://vmedia.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "westman": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://westmancom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wightman": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telus"
+    ],
+    "plmns": [
+      "302940"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wtc-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wtccommunications.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wundle": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "rogers",
+      "bell-canada"
+    ],
+    "sources": [
+      "https://wundle.ca/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "xplore": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "302131",
+      "302790"
+    ],
+    "asns": [
+      22995
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1302-2024-OAS-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1340-2026-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zayo": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15290
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zid-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://zid.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

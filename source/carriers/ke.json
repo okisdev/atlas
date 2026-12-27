@@ -1,0 +1,301 @@
+{
+  "airtel-ke": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63903"
+    ],
+    "asns": [
+      36926
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bayobab": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9129
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "equitel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "airtel-ke"
+    ],
+    "plmns": [
+      "63906"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "faiba": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63910"
+    ],
+    "asns": [
+      36866
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "icon-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329101
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-home-ke": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ke.liquidhome.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://liquid.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mawingu": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      327972
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ntt-data": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15808
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "onsite-africa": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329535
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "poa-internet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328331
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "safaricom-ke": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63901",
+      "63902"
+    ],
+    "asns": [
+      33771,
+      37061
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simbanet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://simbanet.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "syokinet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328271
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telkom-ke": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63907"
+    ],
+    "asns": [
+      12455
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unwired-ke": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328490
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "v-squared-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328856
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "veenet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329437
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vilcom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329014
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wavex-ke": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328977
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zuku-ke": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15399
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "digicel": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://digicelgroup.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eutel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      28104
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flamingo-tv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      27694
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flow-caribbean": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://discoverflow.co/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "satel-bq": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://satelnv.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telbo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      27745
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

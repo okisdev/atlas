@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "somcable",
+    "name": "SomCable",
+    "zh": "SomCable",
+    "zhHant": "SomCable"
+  },
+  "services": [
+    {
+      "id": "somcable",
+      "name": "SomCable",
+      "zh": "SomCable",
+      "zhHant": "SomCable",
+      "category": "lifestyle",
+      "names": [
+        "somcablesubnet.com"
+      ]
+    },
+    {
+      "id": "so-gasho",
+      "name": "SO!",
+      "zh": "SO!",
+      "zhHant": "SO!",
+      "category": "lifestyle",
+      "names": [
+        "sogasho.com"
+      ]
+    }
+  ]
+}

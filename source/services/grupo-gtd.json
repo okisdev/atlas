@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "grupo-gtd",
+    "name": "Grupo Gtd",
+    "zh": "Grupo Gtd",
+    "zhHant": "Grupo Gtd"
+  },
+  "services": [
+    {
+      "id": "gtd-pe",
+      "name": "Gtd Peru",
+      "zh": "Gtd 秘鲁",
+      "zhHant": "Gtd 秘魯",
+      "category": "lifestyle",
+      "names": [
+        "gtdperu.com"
+      ]
+    },
+    {
+      "id": "telsur",
+      "name": "Telsur",
+      "zh": "Telsur",
+      "zhHant": "Telsur",
+      "category": "lifestyle",
+      "names": [
+        "telsur.cl"
+      ]
+    },
+    {
+      "id": "gtd-cl",
+      "name": "Gtd Chile",
+      "zh": "Gtd 智利",
+      "zhHant": "Gtd 智利",
+      "category": "lifestyle",
+      "names": [
+        "gtd.cl"
+      ]
+    },
+    {
+      "id": "gtd-co",
+      "name": "Gtd Colombia",
+      "zh": "Gtd 哥伦比亚",
+      "zhHant": "Gtd 哥倫比亞",
+      "category": "lifestyle",
+      "names": [
+        "gtdcolombia.com"
+      ]
+    }
+  ]
+}

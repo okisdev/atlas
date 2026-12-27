@@ -1,0 +1,182 @@
+{
+  "airtel-tz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64005"
+    ],
+    "asns": [
+      37133
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "habari-node": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      36909
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "halotel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64009"
+    ],
+    "asns": [
+      327885
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-home-tz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://liquidhome.co.tz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      30844
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "savanna-fibre-tz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329530
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simbanet": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://simbanet.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ttcl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64007"
+    ],
+    "asns": [
+      33765
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodacom-tz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64004"
+    ],
+    "asns": [
+      36908
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wia-tz": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "64006"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yas-tz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64002",
+      "64003"
+    ],
+    "asns": [
+      37035
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zuku-tz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://zuku.co.tz/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

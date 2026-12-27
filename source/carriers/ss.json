@@ -1,0 +1,166 @@
+{
+  "deltanet-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328610
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digitel-ss": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      328755
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fast-network-ss": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37584
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "horizon-it-ss": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328586
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iptec": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      36892
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "juba-network": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328535
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://liquid.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-ss": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      37594
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rcs-communication": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      37406
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smart-network-ss": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328697
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zain-ss": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      37376
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

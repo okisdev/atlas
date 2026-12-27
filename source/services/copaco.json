@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "copaco",
+    "name": "Copaco",
+    "zh": "Copaco",
+    "zhHant": "Copaco"
+  },
+  "services": [
+    {
+      "id": "vox-py",
+      "name": "Vox Paraguay",
+      "zh": "Vox 巴拉圭",
+      "zhHant": "Vox 巴拉圭",
+      "category": "lifestyle",
+      "names": [
+        "vox.com.py"
+      ]
+    },
+    {
+      "id": "copaco",
+      "name": "Copaco",
+      "zh": "Copaco",
+      "zhHant": "Copaco",
+      "category": "lifestyle",
+      "names": [
+        "copaco.com.py"
+      ]
+    }
+  ]
+}
