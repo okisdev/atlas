@@ -1,0 +1,33 @@
+{
+  "flyaden": {
+    "iata": [
+      "DH"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hadhramout-airways": {
+    "iata": [
+      "HN"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yemenia": {
+    "iata": [
+      "IY"
+    ],
+    "icao": [
+      "IYE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IY"
+    ],
+    "checked": "2026-12-27"
+  }
+}

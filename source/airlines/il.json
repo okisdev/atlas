@@ -1,4 +1,39 @@
 {
+  "air-haifa": {
+    "iata": [
+      "E2"
+    ],
+    "icao": [
+      "HFA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=E2"
+    ],
+    "checked": "2026-12-27"
+  },
+  "arkia": {
+    "iata": [
+      "IZ"
+    ],
+    "icao": [
+      "AIZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ayit-aviation-and-tourism": {
+    "icao": [
+      "AYT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
   "challenge-airlines": {
     "cargo": true,
     "iata": [
@@ -10,6 +45,32 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=5C"
+    ],
+    "checked": "2026-12-27"
+  },
+  "el-al": {
+    "iata": [
+      "LY"
+    ],
+    "icao": [
+      "ELY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LY"
+    ],
+    "checked": "2026-12-27"
+  },
+  "israir-airlines": {
+    "iata": [
+      "6H"
+    ],
+    "icao": [
+      "ISR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6H"
     ],
     "checked": "2026-12-27"
   }

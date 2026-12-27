@@ -1,0 +1,94 @@
+{
+  "airlink-za": {
+    "iata": [
+      "4Z"
+    ],
+    "icao": [
+      "LNK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4Z"
+    ],
+    "checked": "2026-12-27"
+  },
+  "allegiance-air": {
+    "icao": [
+      "ANJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cemair": {
+    "iata": [
+      "5Z"
+    ],
+    "icao": [
+      "KEM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5Z"
+    ],
+    "checked": "2026-12-27"
+  },
+  "federal-air": {
+    "iata": [
+      "7V"
+    ],
+    "icao": [
+      "FDR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7V"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flysafair": {
+    "iata": [
+      "FA"
+    ],
+    "icao": [
+      "SFR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "global-aviation": {
+    "icao": [
+      "GBB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lift-za": {
+    "iata": [
+      "GE"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "south-african-airways": {
+    "iata": [
+      "SA"
+    ],
+    "icao": [
+      "SAA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SA"
+    ],
+    "checked": "2026-12-27"
+  }
+}

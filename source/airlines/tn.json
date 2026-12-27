@@ -1,0 +1,64 @@
+{
+  "express-air-cargo": {
+    "cargo": true,
+    "iata": [
+      "7A"
+    ],
+    "icao": [
+      "XRC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7A"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nouvelair": {
+    "iata": [
+      "BJ"
+    ],
+    "icao": [
+      "LBT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BJ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tunisair": {
+    "iata": [
+      "TU"
+    ],
+    "icao": [
+      "TAR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tunisair-express": {
+    "iata": [
+      "UG"
+    ],
+    "icao": [
+      "TUX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UG"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tunisavia": {
+    "icao": [
+      "TAJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}

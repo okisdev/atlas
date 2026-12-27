@@ -41804,6 +41804,1561 @@
       "names": [
         "flyestelar.com"
       ]
+    },
+    {
+      "id": "el-al",
+      "name": "EL AL",
+      "zh": "以色列航空",
+      "zhHant": "以色列航空",
+      "category": "lifestyle",
+      "names": [
+        "elal.co.il"
+      ]
+    },
+    {
+      "id": "iran-air",
+      "name": "Iran Air",
+      "zh": "伊朗航空",
+      "zhHant": "伊朗航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "zanair",
+      "name": "ZanAir",
+      "zh": "ZanAir",
+      "zhHant": "ZanAir",
+      "category": "lifestyle",
+      "names": [
+        "zanair.com"
+      ]
+    },
+    {
+      "id": "air-tanzania",
+      "name": "Air Tanzania",
+      "zh": "坦桑尼亚航空",
+      "zhHant": "坦桑尼亞航空",
+      "category": "lifestyle",
+      "names": [
+        "airtanzania.co.tz"
+      ]
+    },
+    {
+      "id": "south-african-airways",
+      "name": "South African Airways",
+      "zh": "南非航空",
+      "zhHant": "南非航空",
+      "category": "lifestyle",
+      "names": [
+        "flysaa.com"
+      ]
+    },
+    {
+      "id": "nouvelair",
+      "name": "Nouvelair",
+      "zh": "Nouvelair",
+      "zhHant": "Nouvelair",
+      "category": "lifestyle",
+      "names": [
+        "nouvelair.com"
+      ]
+    },
+    {
+      "id": "rwandair",
+      "name": "RwandAir",
+      "zh": "卢旺达航空",
+      "zhHant": "盧旺達航空",
+      "category": "lifestyle",
+      "names": [
+        "rwandair.com"
+      ]
+    },
+    {
+      "id": "air-cote-divoire",
+      "name": "Air Côte d'Ivoire",
+      "zh": "科特迪瓦航空",
+      "zhHant": "科特迪瓦航空",
+      "category": "lifestyle",
+      "names": [
+        "aircotedivoire.com"
+      ]
+    },
+    {
+      "id": "arkia",
+      "name": "Arkia",
+      "zh": "阿基亚以色列航空",
+      "zhHant": "阿基亞以色列航空",
+      "category": "lifestyle",
+      "names": [
+        "arkia.com"
+      ]
+    },
+    {
+      "id": "tunisair-express",
+      "name": "Tunisair Express",
+      "zh": "Tunisair Express",
+      "zhHant": "Tunisair Express",
+      "category": "lifestyle",
+      "names": [
+        "tunisairexpress.net"
+      ]
+    },
+    {
+      "id": "almasria-universal-airlines",
+      "name": "AlMasria Universal Airlines",
+      "zh": "AlMasria Universal Airlines",
+      "zhHant": "AlMasria Universal Airlines",
+      "category": "lifestyle",
+      "names": [
+        "almasriaairlines.com"
+      ]
+    },
+    {
+      "id": "salamair",
+      "name": "SalamAir",
+      "zh": "萨拉姆航空",
+      "zhHant": "薩拉姆航空",
+      "category": "lifestyle",
+      "names": [
+        "salamair.com"
+      ]
+    },
+    {
+      "id": "libyan-wings",
+      "name": "Libyan Wings",
+      "zh": "利比亚之翼",
+      "zhHant": "利比亞之翼",
+      "category": "lifestyle",
+      "names": [
+        "libyanwings.ly"
+      ]
+    },
+    {
+      "id": "ceiba-intercontinental",
+      "name": "CEIBA Intercontinental",
+      "zh": "CEIBA Intercontinental",
+      "zhHant": "CEIBA Intercontinental",
+      "category": "lifestyle"
+    },
+    {
+      "id": "max-air",
+      "name": "Max Air",
+      "zh": "Max Air",
+      "zhHant": "Max Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "malawi-airlines",
+      "name": "Malawi Airlines",
+      "zh": "马拉维航空",
+      "zhHant": "馬拉維航空",
+      "category": "lifestyle",
+      "names": [
+        "malawian-airlines.com"
+      ]
+    },
+    {
+      "id": "meraj-airlines",
+      "name": "Meraj Airlines",
+      "zh": "Meraj Airlines",
+      "zhHant": "Meraj Airlines",
+      "category": "lifestyle"
+    },
+    {
+      "id": "payam-air",
+      "name": "Payam Air",
+      "zh": "Payam Air",
+      "zhHant": "Payam Air",
+      "category": "lifestyle",
+      "names": [
+        "payamaviation.ir"
+      ]
+    },
+    {
+      "id": "precision-air",
+      "name": "Precision Air",
+      "zh": "Precision Air",
+      "zhHant": "Precision Air",
+      "category": "lifestyle",
+      "names": [
+        "precisionairtz.com"
+      ]
+    },
+    {
+      "id": "africa-world-airlines",
+      "name": "Africa World Airlines",
+      "zh": "Africa World Airlines",
+      "zhHant": "Africa World Airlines",
+      "category": "lifestyle",
+      "names": [
+        "flyafricaworld.com"
+      ]
+    },
+    {
+      "id": "daallo-airlines",
+      "name": "Daallo Airlines",
+      "zh": "Daallo Airlines",
+      "zhHant": "Daallo Airlines",
+      "category": "lifestyle",
+      "names": [
+        "daallo.biz"
+      ]
+    },
+    {
+      "id": "lam-mozambique-airlines",
+      "name": "LAM Mozambique Airlines",
+      "zh": "莫桑比克航空",
+      "zhHant": "莫桑比克航空",
+      "category": "lifestyle",
+      "names": [
+        "lam.co.mz"
+      ]
+    },
+    {
+      "id": "flydubai",
+      "name": "flydubai",
+      "zh": "迪拜航空",
+      "zhHant": "迪拜航空",
+      "category": "lifestyle",
+      "names": [
+        "flydubai.com"
+      ]
+    },
+    {
+      "id": "taban-air",
+      "name": "Taban Air",
+      "zh": "Taban Air",
+      "zhHant": "Taban Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "ecair",
+      "name": "ECAir",
+      "zh": "ECAir",
+      "zhHant": "ECAir",
+      "category": "lifestyle",
+      "names": [
+        "flyecair.com"
+      ]
+    },
+    {
+      "id": "flyplus",
+      "name": "Flyplus",
+      "zh": "Flyplus",
+      "zhHant": "Flyplus",
+      "category": "lifestyle",
+      "names": [
+        "flyplus.com"
+      ]
+    },
+    {
+      "id": "air-seychelles",
+      "name": "Air Seychelles",
+      "zh": "塞舌尔航空",
+      "zhHant": "塞舌爾航空",
+      "category": "lifestyle",
+      "names": [
+        "airseychelles.com"
+      ]
+    },
+    {
+      "id": "air-zimbabwe",
+      "name": "Air Zimbabwe",
+      "zh": "津巴布韦航空",
+      "zhHant": "津巴布韋航空",
+      "category": "lifestyle",
+      "names": [
+        "airzimbabwe.aero"
+      ]
+    },
+    {
+      "id": "airkenya-express",
+      "name": "Airkenya Express",
+      "zh": "Airkenya Express",
+      "zhHant": "Airkenya Express",
+      "category": "lifestyle",
+      "names": [
+        "airkenya.com"
+      ]
+    },
+    {
+      "id": "airlink-za",
+      "name": "Airlink",
+      "zh": "Airlink",
+      "zhHant": "Airlink",
+      "category": "lifestyle",
+      "names": [
+        "flyairlink.com"
+      ]
+    },
+    {
+      "id": "gulf-air",
+      "name": "Gulf Air",
+      "zh": "海湾航空",
+      "zhHant": "海灣航空",
+      "category": "lifestyle",
+      "names": [
+        "gulfair.com"
+      ]
+    },
+    {
+      "id": "air-algerie",
+      "name": "Air Algérie",
+      "zh": "阿尔及利亚航空",
+      "zhHant": "阿爾及利亞航空",
+      "category": "lifestyle",
+      "names": [
+        "airalgerie.dz"
+      ]
+    },
+    {
+      "id": "air-arabia",
+      "name": "Air Arabia",
+      "zh": "阿拉伯航空",
+      "zhHant": "阿拉伯航空",
+      "category": "lifestyle",
+      "names": [
+        "airarabia.com"
+      ]
+    },
+    {
+      "id": "air-botswana",
+      "name": "Air Botswana",
+      "zh": "博茨瓦纳航空",
+      "zhHant": "博茨瓦納航空",
+      "category": "lifestyle",
+      "names": [
+        "airbotswana.co.bw"
+      ]
+    },
+    {
+      "id": "air-burkina",
+      "name": "Air Burkina",
+      "zh": "布基纳航空",
+      "zhHant": "布基納航空",
+      "category": "lifestyle",
+      "names": [
+        "air-burkina.com"
+      ]
+    },
+    {
+      "id": "air-excel",
+      "name": "Air Excel",
+      "zh": "Air Excel",
+      "zhHant": "Air Excel",
+      "category": "lifestyle",
+      "names": [
+        "airexcelonline.com"
+      ]
+    },
+    {
+      "id": "air-libya",
+      "name": "Air Libya",
+      "zh": "Air Libya",
+      "zhHant": "Air Libya",
+      "category": "lifestyle",
+      "names": [
+        "airlibya.aero"
+      ]
+    },
+    {
+      "id": "air-mauritius",
+      "name": "Air Mauritius",
+      "zh": "毛里求斯航空",
+      "zhHant": "毛里求斯航空",
+      "category": "lifestyle",
+      "names": [
+        "airmauritius.com"
+      ]
+    },
+    {
+      "id": "aero-contractors",
+      "name": "Aero Contractors",
+      "zh": "Aero Contractors",
+      "zhHant": "Aero Contractors",
+      "category": "lifestyle",
+      "names": [
+        "flyaero.com"
+      ]
+    },
+    {
+      "id": "asky-airlines",
+      "name": "ASKY Airlines",
+      "zh": "ASKY Airlines",
+      "zhHant": "ASKY Airlines",
+      "category": "lifestyle",
+      "names": [
+        "flyasky.com"
+      ]
+    },
+    {
+      "id": "madagascar-airlines",
+      "name": "Madagascar Airlines",
+      "zh": "马达加斯加航空",
+      "zhHant": "馬達加斯加航空",
+      "category": "lifestyle",
+      "names": [
+        "madagascarairlines.com"
+      ]
+    },
+    {
+      "id": "nile-air",
+      "name": "Nile Air",
+      "zh": "Nile Air",
+      "zhHant": "Nile Air",
+      "category": "lifestyle",
+      "names": [
+        "nileair.com"
+      ]
+    },
+    {
+      "id": "israir-airlines",
+      "name": "Israir Airlines",
+      "zh": "Israir Airlines",
+      "zhHant": "Israir Airlines",
+      "category": "lifestyle",
+      "names": [
+        "israir.co.il"
+      ]
+    },
+    {
+      "id": "eagle-air",
+      "name": "Eagle Air",
+      "zh": "Eagle Air",
+      "zhHant": "Eagle Air",
+      "category": "lifestyle",
+      "names": [
+        "eagleair-ug.com"
+      ]
+    },
+    {
+      "id": "jordan-aviation",
+      "name": "Jordan Aviation",
+      "zh": "Jordan Aviation",
+      "zhHant": "Jordan Aviation",
+      "category": "lifestyle",
+      "names": [
+        "jordanaviation.jo"
+      ]
+    },
+    {
+      "id": "petroleum-air-services",
+      "name": "Petroleum Air Services",
+      "zh": "Petroleum Air Services",
+      "zhHant": "Petroleum Air Services",
+      "category": "lifestyle",
+      "names": [
+        "pas.com.eg"
+      ]
+    },
+    {
+      "id": "safarilink-aviation",
+      "name": "Safarilink Aviation",
+      "zh": "Safarilink Aviation",
+      "zhHant": "Safarilink Aviation",
+      "category": "lifestyle",
+      "names": [
+        "flysafarilink.com"
+      ]
+    },
+    {
+      "id": "kenya-airways",
+      "name": "Kenya Airways",
+      "zh": "肯尼亚航空",
+      "zhHant": "肯尼亞航空",
+      "category": "lifestyle",
+      "names": [
+        "kenya-airways.com"
+      ]
+    },
+    {
+      "id": "air-djibouti",
+      "name": "Air Djibouti",
+      "zh": "Air Djibouti",
+      "zhHant": "Air Djibouti",
+      "category": "lifestyle",
+      "names": [
+        "air-djibouti.com"
+      ]
+    },
+    {
+      "id": "arik-air",
+      "name": "Arik Air",
+      "zh": "Arik Air",
+      "zhHant": "Arik Air",
+      "category": "lifestyle",
+      "names": [
+        "arikair.com"
+      ]
+    },
+    {
+      "id": "yemenia",
+      "name": "Yemenia",
+      "zh": "也门航空",
+      "zhHant": "也門航空",
+      "category": "lifestyle",
+      "names": [
+        "yemenia.com"
+      ]
+    },
+    {
+      "id": "cabo-verde-airlines",
+      "name": "Cabo Verde Airlines",
+      "zh": "佛得角航空",
+      "zhHant": "佛得角航空",
+      "category": "lifestyle",
+      "names": [
+        "caboverdeairlines.com"
+      ]
+    },
+    {
+      "id": "tunisair",
+      "name": "Tunisair",
+      "zh": "突尼斯航空",
+      "zhHant": "突尼斯航空",
+      "category": "lifestyle",
+      "names": [
+        "tunisair.com"
+      ]
+    },
+    {
+      "id": "mid-airlines",
+      "name": "Mid Airlines",
+      "zh": "Mid Airlines",
+      "zhHant": "Mid Airlines",
+      "category": "lifestyle",
+      "names": [
+        "midairlines.com"
+      ]
+    },
+    {
+      "id": "buraq-air",
+      "name": "Buraq Air",
+      "zh": "Buraq Air",
+      "zhHant": "Buraq Air",
+      "category": "lifestyle",
+      "names": [
+        "buraq.aero"
+      ]
+    },
+    {
+      "id": "overland-airways",
+      "name": "Overland Airways",
+      "zh": "Overland Airways",
+      "zhHant": "Overland Airways",
+      "category": "lifestyle",
+      "names": [
+        "overlandairways.com"
+      ]
+    },
+    {
+      "id": "coastal-aviation",
+      "name": "Coastal Aviation",
+      "zh": "Coastal Aviation",
+      "zhHant": "Coastal Aviation",
+      "category": "lifestyle",
+      "names": [
+        "coastal.co.tz"
+      ]
+    },
+    {
+      "id": "tarco-aviation",
+      "name": "Tarco Aviation",
+      "zh": "Tarco Aviation",
+      "zhHant": "Tarco Aviation",
+      "category": "lifestyle",
+      "names": [
+        "tarcoair.co"
+      ]
+    },
+    {
+      "id": "tunisavia",
+      "name": "Tunisavia",
+      "zh": "Tunisavia",
+      "zhHant": "Tunisavia",
+      "category": "lifestyle",
+      "names": [
+        "tunisavia.com.tn"
+      ]
+    },
+    {
+      "id": "uganda-air-cargo",
+      "name": "Uganda Air Cargo",
+      "zh": "Uganda Air Cargo",
+      "zhHant": "Uganda Air Cargo",
+      "category": "lifestyle",
+      "names": [
+        "ugandaaircargo.com"
+      ]
+    },
+    {
+      "id": "mombasa-air-safari",
+      "name": "Mombasa Air Safari",
+      "zh": "Mombasa Air Safari",
+      "zhHant": "Mombasa Air Safari",
+      "category": "lifestyle",
+      "names": [
+        "mombasaairsafari.com"
+      ]
+    },
+    {
+      "id": "camair-co",
+      "name": "Camair-Co",
+      "zh": "喀麦隆航空",
+      "zhHant": "喀麥隆航空",
+      "category": "lifestyle",
+      "names": [
+        "camair-co.cm"
+      ]
+    },
+    {
+      "id": "regional-air-services",
+      "name": "Regional Air Services",
+      "zh": "Regional Air Services",
+      "zhHant": "Regional Air Services",
+      "category": "lifestyle",
+      "names": [
+        "regionaltanzania.com"
+      ]
+    },
+    {
+      "id": "badr-airlines",
+      "name": "Badr Airlines",
+      "zh": "Badr Airlines",
+      "zhHant": "Badr Airlines",
+      "category": "lifestyle",
+      "names": [
+        "badrairlines.com"
+      ]
+    },
+    {
+      "id": "bay-air-aviation",
+      "name": "Bay Air Aviation",
+      "zh": "Bay Air Aviation",
+      "zhHant": "Bay Air Aviation",
+      "category": "lifestyle",
+      "names": [
+        "bay-air.com"
+      ]
+    },
+    {
+      "id": "equaflight",
+      "name": "Equaflight",
+      "zh": "Equaflight",
+      "zhHant": "Equaflight",
+      "category": "lifestyle",
+      "names": [
+        "equaflight.com"
+      ]
+    },
+    {
+      "id": "qeshm-fars-air",
+      "name": "Qeshm Fars Air",
+      "zh": "Qeshm Fars Air",
+      "zhHant": "Qeshm Fars Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "flightlink",
+      "name": "Flightlink",
+      "zh": "Flightlink",
+      "zhHant": "Flightlink",
+      "category": "lifestyle"
+    },
+    {
+      "id": "medsky-airways",
+      "name": "Medsky Airways",
+      "zh": "Medsky Airways",
+      "zhHant": "Medsky Airways",
+      "category": "lifestyle",
+      "names": [
+        "medsky.aero"
+      ]
+    },
+    {
+      "id": "fly-oya",
+      "name": "Fly Oya",
+      "zh": "Fly Oya",
+      "zhHant": "Fly Oya",
+      "category": "lifestyle",
+      "names": [
+        "oya.aero"
+      ]
+    },
+    {
+      "id": "global-aviation",
+      "name": "Global Aviation",
+      "zh": "Global Aviation",
+      "zhHant": "Global Aviation",
+      "category": "lifestyle",
+      "names": [
+        "g-airways.com"
+      ]
+    },
+    {
+      "id": "westair-aviation",
+      "name": "Westair Aviation",
+      "zh": "Westair Aviation",
+      "zhHant": "Westair Aviation",
+      "category": "lifestyle",
+      "names": [
+        "westair.com.na"
+      ]
+    },
+    {
+      "id": "proflight-zambia",
+      "name": "Proflight Zambia",
+      "zh": "Proflight Zambia",
+      "zhHant": "Proflight Zambia",
+      "category": "lifestyle",
+      "names": [
+        "flyzambia.com"
+      ]
+    },
+    {
+      "id": "cronos-airlines",
+      "name": "Cronos Airlines",
+      "zh": "Cronos Airlines",
+      "zhHant": "Cronos Airlines",
+      "category": "lifestyle",
+      "names": [
+        "cronosair.com"
+      ]
+    },
+    {
+      "id": "fly540",
+      "name": "Fly540",
+      "zh": "Fly540",
+      "zhHant": "Fly540",
+      "category": "lifestyle",
+      "names": [
+        "fly540.com"
+      ]
+    },
+    {
+      "id": "global-air-transport",
+      "name": "Global Air Transport",
+      "zh": "Global Air Transport",
+      "zhHant": "Global Air Transport",
+      "category": "lifestyle",
+      "names": [
+        "global-aviationgroup.com"
+      ]
+    },
+    {
+      "id": "nova-airways",
+      "name": "Nova Airways",
+      "zh": "Nova Airways",
+      "zhHant": "Nova Airways",
+      "category": "lifestyle",
+      "names": [
+        "novaairways.com"
+      ]
+    },
+    {
+      "id": "flysafair",
+      "name": "FlySafair",
+      "zh": "FlySafair",
+      "zhHant": "FlySafair",
+      "category": "lifestyle",
+      "names": [
+        "flysafair.co.za",
+        "safairoperations.com"
+      ]
+    },
+    {
+      "id": "royal-jordanian",
+      "name": "Royal Jordanian",
+      "zh": "皇家约旦航空",
+      "zhHant": "皇家約旦航空",
+      "category": "lifestyle",
+      "names": [
+        "rj.com"
+      ]
+    },
+    {
+      "id": "iraqi-airways",
+      "name": "Iraqi Airways",
+      "zh": "伊拉克航空",
+      "zhHant": "伊拉克航空",
+      "category": "lifestyle",
+      "names": [
+        "iraqiairways.com.iq"
+      ]
+    },
+    {
+      "id": "syrian-air",
+      "name": "Syrian Air",
+      "zh": "叙利亚航空",
+      "zhHant": "敍利亞航空",
+      "category": "lifestyle",
+      "names": [
+        "syrian-airlines.net"
+      ]
+    },
+    {
+      "id": "middle-east-airlines",
+      "name": "Middle East Airlines",
+      "zh": "中东航空",
+      "zhHant": "中東航空",
+      "category": "lifestyle",
+      "names": [
+        "mea.com.lb"
+      ]
+    },
+    {
+      "id": "oman-air",
+      "name": "Oman Air",
+      "zh": "阿曼航空",
+      "zhHant": "阿曼航空",
+      "category": "lifestyle",
+      "names": [
+        "omanair.com"
+      ]
+    },
+    {
+      "id": "kuwait-airways",
+      "name": "Kuwait Airways",
+      "zh": "科威特航空",
+      "zhHant": "科威特航空",
+      "category": "lifestyle",
+      "names": [
+        "kuwaitairways.com"
+      ]
+    },
+    {
+      "id": "sudan-airways",
+      "name": "Sudan Airways",
+      "zh": "苏丹航空",
+      "zhHant": "蘇丹航空",
+      "category": "lifestyle",
+      "names": [
+        "sudanair.com"
+      ]
+    },
+    {
+      "id": "royal-air-maroc",
+      "name": "Royal Air Maroc",
+      "zh": "摩洛哥皇家航空",
+      "zhHant": "摩洛哥皇家航空",
+      "category": "lifestyle",
+      "names": [
+        "royalairmaroc.com"
+      ]
+    },
+    {
+      "id": "bluebird-aviation",
+      "name": "Bluebird Aviation",
+      "zh": "Bluebird Aviation",
+      "zhHant": "Bluebird Aviation",
+      "category": "lifestyle",
+      "names": [
+        "bluebirdaviation.com"
+      ]
+    },
+    {
+      "id": "caspian-airlines",
+      "name": "Caspian Airlines",
+      "zh": "里海航空",
+      "zhHant": "里海航空",
+      "category": "lifestyle",
+      "names": [
+        "caspianairlines.com"
+      ]
+    },
+    {
+      "id": "ayit-aviation-and-tourism",
+      "name": "Ayit Aviation and Tourism",
+      "zh": "Ayit Aviation and Tourism",
+      "zhHant": "Ayit Aviation and Tourism",
+      "category": "lifestyle",
+      "names": [
+        "ayit.co.il"
+      ]
+    },
+    {
+      "id": "mack-air",
+      "name": "Mack Air",
+      "zh": "Mack Air",
+      "zhHant": "Mack Air",
+      "category": "lifestyle",
+      "names": [
+        "mackair.co.bw"
+      ]
+    },
+    {
+      "id": "cabo-verde-express",
+      "name": "Cabo Verde Express",
+      "zh": "Cabo Verde Express",
+      "zhHant": "Cabo Verde Express",
+      "category": "lifestyle",
+      "names": [
+        "caboverdeexpress.com"
+      ]
+    },
+    {
+      "id": "jambojet",
+      "name": "Jambojet",
+      "zh": "Jambojet",
+      "zhHant": "Jambojet",
+      "category": "lifestyle",
+      "names": [
+        "jambojet.com"
+      ]
+    },
+    {
+      "id": "air-peace",
+      "name": "Air Peace",
+      "zh": "Air Peace",
+      "zhHant": "Air Peace",
+      "category": "lifestyle",
+      "names": [
+        "flyairpeace.com"
+      ]
+    },
+    {
+      "id": "azman-air",
+      "name": "Azman Air",
+      "zh": "Azman Air",
+      "zhHant": "Azman Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "niger-airlines",
+      "name": "Niger Airlines",
+      "zh": "Niger Airlines",
+      "zhHant": "Niger Airlines",
+      "category": "lifestyle",
+      "names": [
+        "nigerairlines.net"
+      ]
+    },
+    {
+      "id": "pouya-air",
+      "name": "Pouya Air",
+      "zh": "Pouya Air",
+      "zhHant": "Pouya Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "qeshm-air",
+      "name": "Qeshm Air",
+      "zh": "Qeshm Air",
+      "zhHant": "Qeshm Air",
+      "category": "lifestyle",
+      "names": [
+        "qeshm-air.com"
+      ]
+    },
+    {
+      "id": "mauritania-airlines",
+      "name": "Mauritania Airlines",
+      "zh": "Mauritania Airlines",
+      "zhHant": "Mauritania Airlines",
+      "category": "lifestyle",
+      "names": [
+        "mauritaniaairlines.mr"
+      ]
+    },
+    {
+      "id": "allegiance-air",
+      "name": "Allegiance Air",
+      "zh": "Allegiance Air",
+      "zhHant": "Allegiance Air",
+      "category": "lifestyle",
+      "names": [
+        "allegiance-air.com"
+      ]
+    },
+    {
+      "id": "cemair",
+      "name": "CemAir",
+      "zh": "CemAir",
+      "zhHant": "CemAir",
+      "category": "lifestyle",
+      "names": [
+        "cemair.co.za"
+      ]
+    },
+    {
+      "id": "allied-air",
+      "name": "Allied Air",
+      "zh": "Allied Air",
+      "zhHant": "Allied Air",
+      "category": "lifestyle",
+      "names": [
+        "alliedairng.com"
+      ]
+    },
+    {
+      "id": "taag-angola-airlines",
+      "name": "TAAG Angola Airlines",
+      "zh": "安哥拉航空",
+      "zhHant": "安哥拉航空",
+      "category": "lifestyle",
+      "names": [
+        "taag.com"
+      ]
+    },
+    {
+      "id": "congo-airways",
+      "name": "Congo Airways",
+      "zh": "Congo Airways",
+      "zhHant": "Congo Airways",
+      "category": "lifestyle",
+      "names": [
+        "congoairways.com"
+      ]
+    },
+    {
+      "id": "fastjet",
+      "name": "Fastjet",
+      "zh": "Fastjet",
+      "zhHant": "Fastjet",
+      "category": "lifestyle",
+      "names": [
+        "fastjet.com"
+      ]
+    },
+    {
+      "id": "flyadeal",
+      "name": "flyadeal",
+      "zh": "flyadeal",
+      "zhHant": "flyadeal",
+      "category": "lifestyle",
+      "names": [
+        "flyadeal.com"
+      ]
+    },
+    {
+      "id": "ata-airlines-ir",
+      "name": "ATA Airlines",
+      "zh": "ATA Airlines",
+      "zhHant": "ATA Airlines",
+      "category": "lifestyle",
+      "names": [
+        "ataair.ir"
+      ]
+    },
+    {
+      "id": "smart-aviation-company",
+      "name": "Smart Aviation Company",
+      "zh": "Smart Aviation Company",
+      "zhHant": "Smart Aviation Company",
+      "category": "lifestyle",
+      "names": [
+        "smartaviation.com.eg"
+      ]
+    },
+    {
+      "id": "chabahar-airlines",
+      "name": "Chabahar Airlines",
+      "zh": "Chabahar Airlines",
+      "zhHant": "Chabahar Airlines",
+      "category": "lifestyle"
+    },
+    {
+      "id": "petro-air",
+      "name": "Petro Air",
+      "zh": "Petro Air",
+      "zhHant": "Petro Air",
+      "category": "lifestyle",
+      "names": [
+        "petroair.ly"
+      ]
+    },
+    {
+      "id": "skyward-airlines",
+      "name": "Skyward Airlines",
+      "zh": "Skyward Airlines",
+      "zhHant": "Skyward Airlines",
+      "category": "lifestyle",
+      "names": [
+        "skywardairlines.co.ke"
+      ]
+    },
+    {
+      "id": "express-air-cargo",
+      "name": "Express Air Cargo",
+      "zh": "Express Air Cargo",
+      "zhHant": "Express Air Cargo",
+      "category": "lifestyle",
+      "names": [
+        "express-aircargo.com"
+      ]
+    },
+    {
+      "id": "sepehran-airlines",
+      "name": "Sepehran Airlines",
+      "zh": "Sepehran Airlines",
+      "zhHant": "Sepehran Airlines",
+      "category": "lifestyle",
+      "names": [
+        "flysepehran.ir"
+      ]
+    },
+    {
+      "id": "libyan-airlines",
+      "name": "Libyan Airlines",
+      "zh": "利比亚航空",
+      "zhHant": "利比亞航空",
+      "category": "lifestyle",
+      "names": [
+        "libyanairlines.aero"
+      ]
+    },
+    {
+      "id": "jazeera-airways",
+      "name": "Jazeera Airways",
+      "zh": "半岛航空",
+      "zhHant": "半島航空",
+      "category": "lifestyle",
+      "names": [
+        "jazeeraairways.com"
+      ]
+    },
+    {
+      "id": "caa-congo",
+      "name": "CAA Congo",
+      "zh": "CAA Congo",
+      "zhHant": "CAA Congo",
+      "category": "lifestyle",
+      "names": [
+        "caacongo.com"
+      ]
+    },
+    {
+      "id": "auric-air",
+      "name": "Auric Air",
+      "zh": "Auric Air",
+      "zhHant": "Auric Air",
+      "category": "lifestyle",
+      "names": [
+        "auricair.com"
+      ]
+    },
+    {
+      "id": "blue-sky-aviation-services",
+      "name": "Blue Sky Aviation Services",
+      "zh": "Blue Sky Aviation Services",
+      "zhHant": "Blue Sky Aviation Services",
+      "category": "lifestyle",
+      "names": [
+        "blueskyaviation.co.ke"
+      ]
+    },
+    {
+      "id": "air-senegal",
+      "name": "Air Senegal",
+      "zh": "塞内加尔航空",
+      "zhHant": "塞內加爾航空",
+      "category": "lifestyle",
+      "names": [
+        "flyairsenegal.com"
+      ]
+    },
+    {
+      "id": "passionair",
+      "name": "PassionAir",
+      "zh": "PassionAir",
+      "zhHant": "PassionAir",
+      "category": "lifestyle",
+      "names": [
+        "flypassionair.com"
+      ]
+    },
+    {
+      "id": "uganda-airlines",
+      "name": "Uganda Airlines",
+      "zh": "乌干达航空",
+      "zhHant": "烏干達航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "air-cairo",
+      "name": "Air Cairo",
+      "zh": "开罗航空",
+      "zhHant": "開羅航空",
+      "category": "lifestyle",
+      "names": [
+        "aircairo.com"
+      ]
+    },
+    {
+      "id": "mahan-air",
+      "name": "Mahan Air",
+      "zh": "马汉航空",
+      "zhHant": "馬漢航空",
+      "category": "lifestyle",
+      "names": [
+        "mahan.aero"
+      ]
+    },
+    {
+      "id": "iran-aseman-airlines",
+      "name": "Iran Aseman Airlines",
+      "zh": "Iran Aseman Airlines",
+      "zhHant": "Iran Aseman Airlines",
+      "category": "lifestyle",
+      "names": [
+        "iaa.ir"
+      ]
+    },
+    {
+      "id": "flynas",
+      "name": "flynas",
+      "zh": "纳斯航空",
+      "zhHant": "納斯航空",
+      "category": "lifestyle",
+      "names": [
+        "flynas.com"
+      ]
+    },
+    {
+      "id": "varesh-airlines",
+      "name": "Varesh Airlines",
+      "zh": "Varesh Airlines",
+      "zhHant": "Varesh Airlines",
+      "category": "lifestyle"
+    },
+    {
+      "id": "flypersia",
+      "name": "FlyPersia",
+      "zh": "FlyPersia",
+      "zhHant": "FlyPersia",
+      "category": "lifestyle"
+    },
+    {
+      "id": "serve-air",
+      "name": "Serve Air",
+      "zh": "Serve Air",
+      "zhHant": "Serve Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "air-ghana",
+      "name": "Air Ghana",
+      "zh": "Air Ghana",
+      "zhHant": "Air Ghana",
+      "category": "lifestyle",
+      "names": [
+        "airghana.com"
+      ]
+    },
+    {
+      "id": "pars-air",
+      "name": "Pars Air",
+      "zh": "Pars Air",
+      "zhHant": "Pars Air",
+      "category": "lifestyle",
+      "names": [
+        "parsair.ir"
+      ]
+    },
+    {
+      "id": "egyptair-cargo",
+      "name": "EgyptAir Cargo",
+      "zh": "埃及航空货运",
+      "zhHant": "埃及航空貨運",
+      "category": "lifestyle",
+      "names": [
+        "egyptair-cargo.com"
+      ]
+    },
+    {
+      "id": "stp-airways",
+      "name": "STP Airways",
+      "zh": "STP Airways",
+      "zhHant": "STP Airways",
+      "category": "lifestyle"
+    },
+    {
+      "id": "kish-air",
+      "name": "Kish Air",
+      "zh": "基什航空",
+      "zhHant": "基什航空",
+      "category": "lifestyle",
+      "names": [
+        "kishairline.com"
+      ]
+    },
+    {
+      "id": "iran-air-tours",
+      "name": "Iran Air Tours",
+      "zh": "Iran Air Tours",
+      "zhHant": "Iran Air Tours",
+      "category": "lifestyle",
+      "names": [
+        "iranairtour.ir"
+      ]
+    },
+    {
+      "id": "federal-air",
+      "name": "Federal Air",
+      "zh": "Federal Air",
+      "zhHant": "Federal Air",
+      "category": "lifestyle",
+      "names": [
+        "fedair.com"
+      ]
+    },
+    {
+      "id": "ur-airlines",
+      "name": "UR Airlines",
+      "zh": "UR Airlines",
+      "zhHant": "UR Airlines",
+      "category": "lifestyle",
+      "names": [
+        "urairlines.com"
+      ]
+    },
+    {
+      "id": "renegade-air",
+      "name": "Renegade Air",
+      "zh": "Renegade Air",
+      "zhHant": "Renegade Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "riyadh-air",
+      "name": "Riyadh Air",
+      "zh": "利雅得航空",
+      "zhHant": "利雅得航空",
+      "category": "lifestyle",
+      "names": [
+        "riyadhair.com"
+      ]
+    },
+    {
+      "id": "valuejet",
+      "name": "ValueJet",
+      "zh": "ValueJet",
+      "zhHant": "ValueJet",
+      "category": "lifestyle",
+      "names": [
+        "flyvaluejet.com"
+      ]
+    },
+    {
+      "id": "jubba-airways",
+      "name": "Jubba Airways",
+      "zh": "Jubba Airways",
+      "zhHant": "Jubba Airways",
+      "category": "lifestyle",
+      "names": [
+        "jubbaairways.com"
+      ]
+    },
+    {
+      "id": "kaya-airlines",
+      "name": "Kaya Airlines",
+      "zh": "Kaya Airlines",
+      "zhHant": "Kaya Airlines",
+      "category": "lifestyle"
+    },
+    {
+      "id": "safari-express-cargo",
+      "name": "Safari Express Cargo",
+      "zh": "Safari Express Cargo",
+      "zhHant": "Safari Express Cargo",
+      "category": "lifestyle"
+    },
+    {
+      "id": "air-haifa",
+      "name": "Air Haifa",
+      "zh": "Air Haifa",
+      "zhHant": "Air Haifa",
+      "category": "lifestyle",
+      "names": [
+        "airhaifa.com"
+      ]
+    },
+    {
+      "id": "air-congo",
+      "name": "Air Congo",
+      "zh": "Air Congo",
+      "zhHant": "Air Congo",
+      "category": "lifestyle",
+      "names": [
+        "air-congo.com"
+      ]
+    },
+    {
+      "id": "air1air",
+      "name": "Air1Air",
+      "zh": "Air1Air",
+      "zhHant": "Air1Air",
+      "category": "lifestyle",
+      "names": [
+        "air1air.com"
+      ]
+    },
+    {
+      "id": "748-air-services",
+      "name": "748 Air Services",
+      "zh": "748 Air Services",
+      "zhHant": "748 Air Services",
+      "category": "lifestyle",
+      "names": [
+        "748airservices.com"
+      ]
+    },
+    {
+      "id": "blue-bird-aviation",
+      "name": "Blue Bird Aviation",
+      "zh": "Blue Bird Aviation",
+      "zhHant": "Blue Bird Aviation",
+      "category": "lifestyle",
+      "names": [
+        "bluebirdsudan.com"
+      ]
+    },
+    {
+      "id": "canair-congo",
+      "name": "Canair Congo",
+      "zh": "Canair Congo",
+      "zhHant": "Canair Congo",
+      "category": "lifestyle",
+      "names": [
+        "canaircongo.com"
+      ]
+    },
+    {
+      "id": "astral-aviation",
+      "name": "Astral Aviation",
+      "zh": "Astral Aviation",
+      "zhHant": "Astral Aviation",
+      "category": "lifestyle",
+      "names": [
+        "astral-aviation.com"
+      ]
+    },
+    {
+      "id": "als-ke",
+      "name": "ALS",
+      "zh": "ALS",
+      "zhHant": "ALS",
+      "category": "lifestyle",
+      "names": [
+        "als.co.ke"
+      ]
+    },
+    {
+      "id": "qatar-airways-cargo",
+      "name": "Qatar Airways Cargo",
+      "zh": "卡塔尔航空货运",
+      "zhHant": "卡塔爾航空貨運",
+      "category": "lifestyle",
+      "names": [
+        "qrcargo.com"
+      ]
+    },
+    {
+      "id": "ibom-air",
+      "name": "Ibom Air",
+      "zh": "Ibom Air",
+      "zhHant": "Ibom Air",
+      "category": "lifestyle",
+      "names": [
+        "ibomair.com"
+      ]
+    },
+    {
+      "id": "united-nigeria-airlines",
+      "name": "United Nigeria Airlines",
+      "zh": "United Nigeria Airlines",
+      "zhHant": "United Nigeria Airlines",
+      "category": "lifestyle",
+      "names": [
+        "flyunitednigeria.com"
+      ]
+    },
+    {
+      "id": "lift-za",
+      "name": "Lift",
+      "zh": "Lift",
+      "zhHant": "Lift",
+      "category": "lifestyle",
+      "names": [
+        "lift.co.za"
+      ]
+    },
+    {
+      "id": "fly-erbil",
+      "name": "Fly Erbil",
+      "zh": "Fly Erbil",
+      "zhHant": "Fly Erbil",
+      "category": "lifestyle",
+      "names": [
+        "flyerbil.com"
+      ]
+    },
+    {
+      "id": "aerolink-uganda",
+      "name": "Aerolink Uganda",
+      "zh": "Aerolink Uganda",
+      "zhHant": "Aerolink Uganda",
+      "category": "lifestyle",
+      "names": [
+        "aerolinkuganda.com"
+      ]
+    },
+    {
+      "id": "hadhramout-airways",
+      "name": "Hadhramout Airways",
+      "zh": "Hadhramout Airways",
+      "zhHant": "Hadhramout Airways",
+      "category": "lifestyle"
+    },
+    {
+      "id": "flyaden",
+      "name": "FlyAden",
+      "zh": "FlyAden",
+      "zhHant": "FlyAden",
+      "category": "lifestyle",
+      "names": [
+        "flyaden.com"
+      ]
+    },
+    {
+      "id": "berniq-airways",
+      "name": "Berniq Airways",
+      "zh": "Berniq Airways",
+      "zhHant": "Berniq Airways",
+      "category": "lifestyle",
+      "names": [
+        "berniq.ly"
+      ]
+    },
+    {
+      "id": "freedom-airline-express",
+      "name": "Freedom Airline Express",
+      "zh": "Freedom Airline Express",
+      "zhHant": "Freedom Airline Express",
+      "category": "lifestyle"
+    },
+    {
+      "id": "flynamibia",
+      "name": "FlyNamibia",
+      "zh": "FlyNamibia",
+      "zhHant": "FlyNamibia",
+      "category": "lifestyle",
+      "names": [
+        "flynamibia.com.na"
+      ]
+    },
+    {
+      "id": "enugu-air",
+      "name": "Enugu Air",
+      "zh": "Enugu Air",
+      "zhHant": "Enugu Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "amazone-airlines",
+      "name": "Amazone Airlines",
+      "zh": "Amazone Airlines",
+      "zhHant": "Amazone Airlines",
+      "category": "lifestyle"
     }
   ]
 }

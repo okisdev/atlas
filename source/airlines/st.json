@@ -1,0 +1,15 @@
+{
+  "stp-airways": {
+    "iata": [
+      "8F"
+    ],
+    "icao": [
+      "STP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8F"
+    ],
+    "checked": "2026-12-27"
+  }
+}

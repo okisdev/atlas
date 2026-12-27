@@ -1,4 +1,20 @@
 {
+  "air-arabia": {
+    "iata": [
+      "G9",
+      "3L"
+    ],
+    "icao": [
+      "ABY",
+      "ADY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=G9",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3L"
+    ],
+    "checked": "2026-12-27"
+  },
   "emirates": {
     "iata": [
       "EK"
@@ -22,6 +38,19 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=EY"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flydubai": {
+    "iata": [
+      "FZ"
+    ],
+    "icao": [
+      "FDB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FZ"
     ],
     "checked": "2026-12-27"
   }

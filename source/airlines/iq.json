@@ -1,0 +1,37 @@
+{
+  "fly-erbil": {
+    "iata": [
+      "BB"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iraqi-airways": {
+    "iata": [
+      "IA"
+    ],
+    "icao": [
+      "IAW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ur-airlines": {
+    "iata": [
+      "UD"
+    ],
+    "icao": [
+      "UBD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UD"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "jazeera-airways": {
+    "iata": [
+      "J9"
+    ],
+    "icao": [
+      "JZR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=J9"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kuwait-airways": {
+    "iata": [
+      "KU"
+    ],
+    "icao": [
+      "KAC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KU"
+    ],
+    "checked": "2026-12-27"
+  }
+}

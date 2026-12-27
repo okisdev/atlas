@@ -1,0 +1,20 @@
+{
+  "air-djibouti": {
+    "iata": [
+      "DJ"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DJ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "daallo-airlines": {
+    "iata": [
+      "D3"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=D3"
+    ],
+    "checked": "2026-12-27"
+  }
+}

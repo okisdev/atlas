@@ -38955,6 +38955,654 @@
     "estelar-ve": {
       "type": "airline",
       "about": "委内瑞拉的航空公司"
+    },
+    "el-al": {
+      "type": "airline",
+      "about": "以色列的航空公司"
+    },
+    "iran-air": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "zanair": {
+      "type": "airline",
+      "about": "坦桑尼亚的航空公司"
+    },
+    "air-tanzania": {
+      "type": "airline",
+      "about": "坦桑尼亚的航空公司"
+    },
+    "south-african-airways": {
+      "type": "airline",
+      "about": "南非的航空公司"
+    },
+    "nouvelair": {
+      "type": "airline",
+      "about": "突尼斯的航空公司"
+    },
+    "rwandair": {
+      "type": "airline",
+      "about": "卢旺达的航空公司"
+    },
+    "air-cote-divoire": {
+      "type": "airline",
+      "about": "科特迪瓦的航空公司"
+    },
+    "arkia": {
+      "type": "airline",
+      "about": "以色列的航空公司"
+    },
+    "tunisair-express": {
+      "type": "airline",
+      "about": "突尼斯的航空公司"
+    },
+    "almasria-universal-airlines": {
+      "type": "airline",
+      "about": "埃及的航空公司"
+    },
+    "salamair": {
+      "type": "airline",
+      "about": "阿曼的航空公司"
+    },
+    "libyan-wings": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "ceiba-intercontinental": {
+      "type": "airline",
+      "about": "赤道几内亚的航空公司"
+    },
+    "max-air": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "malawi-airlines": {
+      "type": "airline",
+      "about": "马拉维的航空公司"
+    },
+    "meraj-airlines": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "payam-air": {
+      "type": "airline",
+      "about": "伊朗的货运航空公司"
+    },
+    "precision-air": {
+      "type": "airline",
+      "about": "坦桑尼亚的航空公司"
+    },
+    "africa-world-airlines": {
+      "type": "airline",
+      "about": "加纳的航空公司"
+    },
+    "daallo-airlines": {
+      "type": "airline",
+      "about": "吉布提的航空公司"
+    },
+    "lam-mozambique-airlines": {
+      "type": "airline",
+      "about": "莫桑比克的航空公司"
+    },
+    "flydubai": {
+      "type": "airline",
+      "about": "阿联酋的航空公司"
+    },
+    "taban-air": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "ecair": {
+      "type": "airline",
+      "about": "刚果布的航空公司"
+    },
+    "flyplus": {
+      "type": "airline",
+      "about": "埃及的航空公司"
+    },
+    "air-seychelles": {
+      "type": "airline",
+      "about": "塞舌尔的航空公司"
+    },
+    "air-zimbabwe": {
+      "type": "airline",
+      "about": "津巴布韦的航空公司"
+    },
+    "airkenya-express": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "airlink-za": {
+      "type": "airline",
+      "about": "南非的航空公司"
+    },
+    "gulf-air": {
+      "type": "airline",
+      "about": "巴林的航空公司"
+    },
+    "air-algerie": {
+      "type": "airline",
+      "about": "阿尔及利亚的航空公司"
+    },
+    "air-arabia": {
+      "type": "airline",
+      "about": "阿联酋的航空公司"
+    },
+    "air-botswana": {
+      "type": "airline",
+      "about": "博茨瓦纳的航空公司"
+    },
+    "air-burkina": {
+      "type": "airline",
+      "about": "布基纳法索的航空公司"
+    },
+    "air-excel": {
+      "type": "airline",
+      "about": "坦桑尼亚的航空公司"
+    },
+    "air-libya": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "air-mauritius": {
+      "type": "airline",
+      "about": "毛里求斯的航空公司"
+    },
+    "aero-contractors": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "asky-airlines": {
+      "type": "airline",
+      "about": "多哥的航空公司"
+    },
+    "madagascar-airlines": {
+      "type": "airline",
+      "about": "马达加斯加的航空公司"
+    },
+    "nile-air": {
+      "type": "airline",
+      "about": "埃及的航空公司"
+    },
+    "israir-airlines": {
+      "type": "airline",
+      "about": "以色列的航空公司"
+    },
+    "eagle-air": {
+      "type": "airline",
+      "about": "乌干达的航空公司"
+    },
+    "jordan-aviation": {
+      "type": "airline",
+      "about": "约旦的航空公司"
+    },
+    "petroleum-air-services": {
+      "type": "airline",
+      "about": "埃及的航空公司"
+    },
+    "safarilink-aviation": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "kenya-airways": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "air-djibouti": {
+      "type": "airline",
+      "about": "吉布提的航空公司"
+    },
+    "arik-air": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "yemenia": {
+      "type": "airline",
+      "about": "也门的航空公司"
+    },
+    "cabo-verde-airlines": {
+      "type": "airline",
+      "about": "佛得角的航空公司"
+    },
+    "tunisair": {
+      "type": "airline",
+      "about": "突尼斯的航空公司"
+    },
+    "mid-airlines": {
+      "type": "airline",
+      "about": "苏丹的航空公司"
+    },
+    "buraq-air": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "overland-airways": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "coastal-aviation": {
+      "type": "airline",
+      "about": "坦桑尼亚的航空公司"
+    },
+    "tarco-aviation": {
+      "type": "airline",
+      "about": "苏丹的航空公司"
+    },
+    "tunisavia": {
+      "type": "airline",
+      "about": "突尼斯的航空公司"
+    },
+    "uganda-air-cargo": {
+      "type": "airline",
+      "about": "乌干达的货运航空公司"
+    },
+    "mombasa-air-safari": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "camair-co": {
+      "type": "airline",
+      "about": "喀麦隆的航空公司"
+    },
+    "regional-air-services": {
+      "type": "airline",
+      "about": "坦桑尼亚的航空公司"
+    },
+    "badr-airlines": {
+      "type": "airline",
+      "about": "苏丹的航空公司"
+    },
+    "bay-air-aviation": {
+      "type": "airline",
+      "about": "纳米比亚的航空公司"
+    },
+    "equaflight": {
+      "type": "airline",
+      "about": "刚果布的航空公司"
+    },
+    "qeshm-fars-air": {
+      "type": "airline",
+      "about": "伊朗的货运航空公司"
+    },
+    "flightlink": {
+      "type": "airline",
+      "about": "坦桑尼亚的航空公司"
+    },
+    "medsky-airways": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "fly-oya": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "global-aviation": {
+      "type": "airline",
+      "about": "南非的航空公司"
+    },
+    "westair-aviation": {
+      "type": "airline",
+      "about": "纳米比亚的航空公司"
+    },
+    "proflight-zambia": {
+      "type": "airline",
+      "about": "赞比亚的航空公司"
+    },
+    "cronos-airlines": {
+      "type": "airline",
+      "about": "赤道几内亚的航空公司"
+    },
+    "fly540": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "global-air-transport": {
+      "type": "airline",
+      "about": "利比亚的货运航空公司"
+    },
+    "nova-airways": {
+      "type": "airline",
+      "about": "苏丹的航空公司"
+    },
+    "flysafair": {
+      "type": "airline",
+      "about": "南非的航空公司"
+    },
+    "royal-jordanian": {
+      "type": "airline",
+      "about": "约旦的航空公司"
+    },
+    "iraqi-airways": {
+      "type": "airline",
+      "about": "伊拉克的航空公司"
+    },
+    "syrian-air": {
+      "type": "airline",
+      "about": "叙利亚的航空公司"
+    },
+    "middle-east-airlines": {
+      "type": "airline",
+      "about": "黎巴嫩的航空公司"
+    },
+    "oman-air": {
+      "type": "airline",
+      "about": "阿曼的航空公司"
+    },
+    "kuwait-airways": {
+      "type": "airline",
+      "about": "科威特的航空公司"
+    },
+    "sudan-airways": {
+      "type": "airline",
+      "about": "苏丹的航空公司"
+    },
+    "royal-air-maroc": {
+      "type": "airline",
+      "about": "摩洛哥的航空公司"
+    },
+    "bluebird-aviation": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "caspian-airlines": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "ayit-aviation-and-tourism": {
+      "type": "airline",
+      "about": "以色列的航空公司"
+    },
+    "mack-air": {
+      "type": "airline",
+      "about": "博茨瓦纳的航空公司"
+    },
+    "cabo-verde-express": {
+      "type": "airline",
+      "about": "佛得角的航空公司"
+    },
+    "jambojet": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "air-peace": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "azman-air": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "niger-airlines": {
+      "type": "airline",
+      "about": "尼日尔的航空公司"
+    },
+    "pouya-air": {
+      "type": "airline",
+      "about": "伊朗的货运航空公司"
+    },
+    "qeshm-air": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "mauritania-airlines": {
+      "type": "airline",
+      "about": "毛里塔尼亚的航空公司"
+    },
+    "allegiance-air": {
+      "type": "airline",
+      "about": "南非的航空公司"
+    },
+    "cemair": {
+      "type": "airline",
+      "about": "南非的航空公司"
+    },
+    "allied-air": {
+      "type": "airline",
+      "about": "尼日利亚的货运航空公司"
+    },
+    "taag-angola-airlines": {
+      "type": "airline",
+      "about": "安哥拉的航空公司"
+    },
+    "congo-airways": {
+      "type": "airline",
+      "about": "刚果金的航空公司"
+    },
+    "fastjet": {
+      "type": "airline",
+      "about": "津巴布韦的航空公司"
+    },
+    "flyadeal": {
+      "type": "airline",
+      "about": "沙特的航空公司"
+    },
+    "ata-airlines-ir": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "smart-aviation-company": {
+      "type": "airline",
+      "about": "埃及的航空公司"
+    },
+    "chabahar-airlines": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "petro-air": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "skyward-airlines": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "express-air-cargo": {
+      "type": "airline",
+      "about": "突尼斯的货运航空公司"
+    },
+    "sepehran-airlines": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "libyan-airlines": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "jazeera-airways": {
+      "type": "airline",
+      "about": "科威特的航空公司"
+    },
+    "caa-congo": {
+      "type": "airline",
+      "about": "刚果金的航空公司"
+    },
+    "auric-air": {
+      "type": "airline",
+      "about": "坦桑尼亚的航空公司"
+    },
+    "blue-sky-aviation-services": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "air-senegal": {
+      "type": "airline",
+      "about": "塞内加尔的航空公司"
+    },
+    "passionair": {
+      "type": "airline",
+      "about": "加纳的航空公司"
+    },
+    "uganda-airlines": {
+      "type": "airline",
+      "about": "乌干达的航空公司"
+    },
+    "air-cairo": {
+      "type": "airline",
+      "about": "埃及的航空公司"
+    },
+    "mahan-air": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "iran-aseman-airlines": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "flynas": {
+      "type": "airline",
+      "about": "沙特的航空公司"
+    },
+    "varesh-airlines": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "flypersia": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "serve-air": {
+      "type": "airline",
+      "about": "刚果金的货运航空公司"
+    },
+    "air-ghana": {
+      "type": "airline",
+      "about": "加纳的货运航空公司"
+    },
+    "pars-air": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "egyptair-cargo": {
+      "type": "airline",
+      "about": "埃及的货运航空公司"
+    },
+    "stp-airways": {
+      "type": "airline",
+      "about": "圣多美和普林西比的航空公司"
+    },
+    "kish-air": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "iran-air-tours": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "federal-air": {
+      "type": "airline",
+      "about": "南非的航空公司"
+    },
+    "ur-airlines": {
+      "type": "airline",
+      "about": "伊拉克的航空公司"
+    },
+    "renegade-air": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "riyadh-air": {
+      "type": "airline",
+      "about": "沙特的航空公司"
+    },
+    "valuejet": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "jubba-airways": {
+      "type": "airline",
+      "about": "索马里的航空公司"
+    },
+    "kaya-airlines": {
+      "type": "airline",
+      "about": "莫桑比克的航空公司"
+    },
+    "safari-express-cargo": {
+      "type": "airline",
+      "about": "肯尼亚的货运航空公司"
+    },
+    "air-haifa": {
+      "type": "airline",
+      "about": "以色列的航空公司"
+    },
+    "air-congo": {
+      "type": "airline",
+      "about": "刚果金的航空公司"
+    },
+    "air1air": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "748-air-services": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "blue-bird-aviation": {
+      "type": "airline",
+      "about": "苏丹的航空公司"
+    },
+    "canair-congo": {
+      "type": "airline",
+      "about": "刚果布的航空公司"
+    },
+    "astral-aviation": {
+      "type": "airline",
+      "about": "肯尼亚的货运航空公司"
+    },
+    "als-ke": {
+      "type": "airline",
+      "about": "肯尼亚的航空公司"
+    },
+    "qatar-airways-cargo": {
+      "type": "airline",
+      "about": "卡塔尔的货运航空公司"
+    },
+    "ibom-air": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "united-nigeria-airlines": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "lift-za": {
+      "type": "airline",
+      "about": "南非的航空公司"
+    },
+    "fly-erbil": {
+      "type": "airline",
+      "about": "伊拉克的航空公司"
+    },
+    "aerolink-uganda": {
+      "type": "airline",
+      "about": "乌干达的航空公司"
+    },
+    "hadhramout-airways": {
+      "type": "airline",
+      "about": "也门的航空公司"
+    },
+    "flyaden": {
+      "type": "airline",
+      "about": "也门的航空公司"
+    },
+    "berniq-airways": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "freedom-airline-express": {
+      "type": "airline",
+      "about": "索马里的航空公司"
+    },
+    "flynamibia": {
+      "type": "airline",
+      "about": "纳米比亚的航空公司"
+    },
+    "enugu-air": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "amazone-airlines": {
+      "type": "airline",
+      "about": "贝宁的航空公司"
     }
   }
 }

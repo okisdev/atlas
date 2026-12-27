@@ -1,0 +1,43 @@
+{
+  "aerolink-uganda": {
+    "iata": [
+      "A8"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A8"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eagle-air": {
+    "icao": [
+      "EGU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uganda-air-cargo": {
+    "cargo": true,
+    "icao": [
+      "UCC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uganda-airlines": {
+    "iata": [
+      "UR"
+    ],
+    "icao": [
+      "UGD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UR"
+    ],
+    "checked": "2026-12-27"
+  }
+}
