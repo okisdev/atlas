@@ -38,5 +38,15 @@
       "source": "https://sparktech.ly/",
       "checked": "2026-12-27"
     }
+  ],
+  "almadar": [
+    {
+      "number": "1211",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.almadar.ly/ar/Pages/Support/ContactUs.aspx",
+      "checked": "2026-12-27"
+    }
   ]
 }

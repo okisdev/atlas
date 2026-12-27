@@ -16,5 +16,35 @@
       "source": "https://www.airtel.lk/support/",
       "checked": "2026-12-27"
     }
+  ],
+  "dialog-lk": [
+    {
+      "number": "1777",
+      "use": [
+        "support"
+      ],
+      "source": "https://dialog.lk/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hutch-lk": [
+    {
+      "number": "1788",
+      "use": [
+        "support"
+      ],
+      "source": "https://hutch.lk/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "slt-mobitel": [
+    {
+      "number": "1212",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.slt.lk/en/contact-us/general-feed-back",
+      "checked": "2026-12-27"
+    }
   ]
 }

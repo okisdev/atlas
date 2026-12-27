@@ -56,5 +56,87 @@
       "source": "https://alma.plus/",
       "checked": "2026-12-27"
     }
+  ],
+  "altel-kz": [
+    {
+      "number": "116",
+      "use": [
+        "support"
+      ],
+      "source": "https://altel.kz/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "87008000880",
+      "use": [
+        "support"
+      ],
+      "source": "https://altel.kz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "beeline-kz": [
+    {
+      "number": "116",
+      "use": [
+        "support"
+      ],
+      "source": "https://beeline.kz/kk",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "87273500500",
+      "use": [
+        "support"
+      ],
+      "source": "https://beeline.kz/kk",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kazakhtelecom": [
+    {
+      "number": "160",
+      "use": [
+        "support"
+      ],
+      "source": "https://telecom.kz/ru",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kcell": [
+    {
+      "number": "3030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kcell.kz/ru/home",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "87010003030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kcell.kz/ru/home",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tele2-kz": [
+    {
+      "number": "116",
+      "use": [
+        "support"
+      ],
+      "source": "https://tele2.kz/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "87070000707",
+      "use": [
+        "support"
+      ],
+      "source": "https://tele2.kz/",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -106,5 +106,33 @@
       "source": "https://www.zeltazivtina.lv/palidziba#kontakti",
       "checked": "2026-12-27"
     }
+  ],
+  "lmt": [
+    {
+      "number": "80768076",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lmt.lv/kontakti",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tele2-lv": [
+    {
+      "number": "1600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tele2.lv/palidziba/#kontakti",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "29560600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tele2.lv/palidziba/#kontakti",
+      "checked": "2026-12-27"
+    }
   ]
 }

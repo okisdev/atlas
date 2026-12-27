@@ -118,5 +118,15 @@
       "source": "https://newtek-hn.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "hondutel": [
+    {
+      "number": "22095900",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hondutel.hn/",
+      "checked": "2026-12-27"
+    }
   ]
 }

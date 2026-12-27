@@ -48,5 +48,15 @@
       "source": "https://snerpa.is/",
       "checked": "2026-12-27"
     }
+  ],
+  "nova-is": [
+    {
+      "number": "5191919",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nova.is/baksvids/verslanir",
+      "checked": "2026-12-27"
+    }
   ]
 }

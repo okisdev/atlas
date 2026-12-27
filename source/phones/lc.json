@@ -1,0 +1,20 @@
+{
+  "digicel": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/lc/en/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "7587283400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/lc/en/contact",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -8,5 +8,33 @@
       "source": "https://teleceliberia.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "lonestar-cell-mtn": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://lonestarcell.com/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0880500000",
+      "use": [
+        "support"
+      ],
+      "source": "https://lonestarcell.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-lr": [
+    {
+      "number": "0777777507",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.orange.myorange.olr&hl=en&gl=lr",
+      "checked": "2026-12-27"
+    }
   ]
 }

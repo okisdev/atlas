@@ -28,5 +28,23 @@
       "source": "https://damamax.jo/en/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "orange-jo": [
+    {
+      "number": "1777",
+      "use": [
+        "support"
+      ],
+      "source": "https://orange.jo/ar/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0777700177",
+      "use": [
+        "support"
+      ],
+      "source": "https://orange.jo/ar/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

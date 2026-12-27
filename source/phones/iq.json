@@ -114,5 +114,15 @@
       "source": "https://tarik-althuraya.net/contact",
       "checked": "2026-12-27"
     }
+  ],
+  "fastlink-iq": [
+    {
+      "number": "066121",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=pl.dotsystems.fastlink&hl=ar&gl=iq",
+      "checked": "2026-12-27"
+    }
   ]
 }

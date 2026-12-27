@@ -8,5 +8,33 @@
       "source": "https://www.virginmobile.com.kw/en/",
       "checked": "2026-12-27"
     }
+  ],
+  "ooredoo-kw": [
+    {
+      "number": "121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ooredoo.com.kw/portal/en/prpolicy",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "66300121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ooredoo.com.kw/portal/en/prpolicy",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stc-kw": [
+    {
+      "number": "102",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.stc.com.kw/en/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

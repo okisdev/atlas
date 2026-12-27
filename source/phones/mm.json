@@ -136,5 +136,23 @@
       "source": "https://www.myanmarnet.com/product/",
       "checked": "2026-12-27"
     }
+  ],
+  "mytel": [
+    {
+      "number": "966",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.mytel.myid&hl=en&gl=mm",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "09690000966",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.mytel.myid&hl=en&gl=mm",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "maroc-telecom": [
+    {
+      "number": "777",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.MT.selfCare&hl=fr&gl=ma",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-ma": [
+    {
+      "number": "121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.ma/Contactez-nous",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0663121121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.ma/Contactez-nous",
+      "checked": "2026-12-27"
+    }
+  ]
+}

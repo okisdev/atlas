@@ -326,5 +326,23 @@
       "source": "https://www.vianova.it/contattaci/",
       "checked": "2026-12-27"
     }
+  ],
+  "vodafone-it": [
+    {
+      "number": "190",
+      "use": [
+        "support"
+      ],
+      "source": "https://privati.vodafone.it/privati/area-supporto/contattaci",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "800100195",
+      "use": [
+        "support"
+      ],
+      "source": "https://privati.vodafone.it/privati/area-supporto/contattaci",
+      "checked": "2026-12-27"
+    }
   ]
 }

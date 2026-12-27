@@ -54,5 +54,43 @@
       "source": "https://netfone.hu/kapcsolat",
       "checked": "2026-12-27"
     }
+  ],
+  "magyar-telekom": [
+    {
+      "number": "1414",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telekom.hu/lakossagi/ugyintezes/elerhetosegek/telefonos/1414",
+      "checked": "2026-12-27"
+    }
+  ],
+  "one-hu": [
+    {
+      "number": "1270",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.one.hu/ugyintezes/kapcsolat/elerhetosegeink",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yettel-hu": [
+    {
+      "number": "1220",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yettel.hu/ugyfelszolgalat/elerhetoseg",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "06202000000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yettel.hu/ugyfelszolgalat/elerhetoseg",
+      "checked": "2026-12-27"
+    }
   ]
 }

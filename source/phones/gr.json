@@ -84,5 +84,15 @@
       "source": "https://www.vodafonecu.gr/upiresies-cu/customer-support",
       "checked": "2026-12-27"
     }
+  ],
+  "telekom-gr": [
+    {
+      "number": "13888",
+      "use": [
+        "support"
+      ],
+      "source": "https://telekom-gr-legal.web.app/privacy-policy",
+      "checked": "2026-12-27"
+    }
   ]
 }

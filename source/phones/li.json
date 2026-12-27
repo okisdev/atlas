@@ -48,5 +48,25 @@
       "source": "https://supra.net/kontakt/",
       "checked": "2026-12-27"
     }
+  ],
+  "7acht": [
+    {
+      "number": "7872248",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.7acht.li/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fl1": [
+    {
+      "number": "2377400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fl1.li/",
+      "checked": "2026-12-27"
+    }
   ]
 }

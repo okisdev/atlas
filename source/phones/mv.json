@@ -8,5 +8,23 @@
       "source": "https://satlinkonline.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "ooredoo-mv": [
+    {
+      "number": "929",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ooredoo.mv/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "9613929",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ooredoo.mv/support",
+      "checked": "2026-12-27"
+    }
   ]
 }

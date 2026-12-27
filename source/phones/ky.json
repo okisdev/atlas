@@ -18,5 +18,15 @@
       "source": "https://logic.ky/",
       "checked": "2026-12-27"
     }
+  ],
+  "digicel": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/ky/en/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

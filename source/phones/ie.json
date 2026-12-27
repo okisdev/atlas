@@ -120,5 +120,15 @@
       "source": "https://www.enet.ie/contact-directory/",
       "checked": "2026-12-27"
     }
+  ],
+  "eir": [
+    {
+      "number": "1901",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.eir.ie/about/contact/",
+      "checked": "2026-12-27"
+    }
   ]
 }

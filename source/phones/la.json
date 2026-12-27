@@ -18,5 +18,43 @@
       "source": "https://planet.com.la/",
       "checked": "2026-12-27"
     }
+  ],
+  "best-telecom-la": [
+    {
+      "number": "1833",
+      "use": [
+        "support"
+      ],
+      "source": "https://besttelecom.la/home",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tplus-la": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://tplus.la/help",
+      "checked": "2026-12-27"
+    }
+  ],
+  "unitel-la": [
+    {
+      "number": "109",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.unitel.com.la/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "021999888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.unitel.com.la/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

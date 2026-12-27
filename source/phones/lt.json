@@ -104,5 +104,23 @@
       "source": "https://www.mediafon.com/contact",
       "checked": "2026-12-27"
     }
+  ],
+  "tele2-lt": [
+    {
+      "number": "117",
+      "use": [
+        "support"
+      ],
+      "source": "https://tele2.lt/kontaktai",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "068400117",
+      "use": [
+        "support"
+      ],
+      "source": "https://tele2.lt/kontaktai",
+      "checked": "2026-12-27"
+    }
   ]
 }

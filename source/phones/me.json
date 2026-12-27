@@ -18,5 +18,25 @@
       "source": "https://telemach.me/",
       "checked": "2026-12-27"
     }
+  ],
+  "crnogorski-telekom": [
+    {
+      "number": "1500",
+      "use": [
+        "support"
+      ],
+      "source": "https://telekom.me/o-kompaniji/kontakti",
+      "checked": "2026-12-27"
+    }
+  ],
+  "one-me": [
+    {
+      "number": "1700",
+      "use": [
+        "support"
+      ],
+      "source": "https://1.me/cg/privatni/podrska",
+      "checked": "2026-12-27"
+    }
   ]
 }

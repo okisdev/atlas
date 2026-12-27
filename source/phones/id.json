@@ -156,5 +156,33 @@
       "source": "https://www.telkomsel.com/support/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "smartfren": [
+    {
+      "number": "08811223344",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.smartfren.com/connect-with-us/support/faq/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tri-id": [
+    {
+      "number": "132",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.linkit.bimatri&hl=en&gl=id",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "089644000123",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.linkit.bimatri&hl=en&gl=id",
+      "checked": "2026-12-27"
+    }
   ]
 }
