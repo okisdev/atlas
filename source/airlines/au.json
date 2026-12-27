@@ -1,4 +1,75 @@
 {
+  "airlines-of-tasmania": {
+    "icao": [
+      "ATM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airnorth": {
+    "iata": [
+      "TL"
+    ],
+    "icao": [
+      "ANO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TL"
+    ],
+    "checked": "2026-12-27"
+  },
+  "alliance-airlines-au": {
+    "iata": [
+      "QQ"
+    ],
+    "icao": [
+      "UTY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asl-airlines-australia": {
+    "cargo": true,
+    "iata": [
+      "PH"
+    ],
+    "icao": [
+      "PHA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flypelican": {
+    "iata": [
+      "FP"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hinterland-aviation": {
+    "iata": [
+      "OI"
+    ],
+    "icao": [
+      "HND"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OI"
+    ],
+    "checked": "2026-12-27"
+  },
   "jetstar": {
     "iata": [
       "JQ"
@@ -8,7 +79,47 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q767627"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "link-airways": {
+    "iata": [
+      "FC"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FC"
+    ],
+    "checked": "2026-12-27"
+  },
+  "national-jet-express": {
+    "iata": [
+      "WO"
+    ],
+    "icao": [
+      "JTE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WO"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nexus-airlines": {
+    "iata": [
+      "GD"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GD"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pel-air": {
+    "icao": [
+      "PFY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   },
@@ -22,8 +133,61 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q32491",
-      "https://www.wikidata.org/wiki/Q877284"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QF"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rex-airlines": {
+    "iata": [
+      "ZL"
+    ],
+    "icao": [
+      "RXA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZL"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sharp-airlines": {
+    "iata": [
+      "SH"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skippers-aviation": {
+    "iata": [
+      "HK"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skytrans": {
+    "iata": [
+      "QN"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tasman-cargo-airlines": {
+    "cargo": true,
+    "iata": [
+      "HJ"
+    ],
+    "icao": [
+      "TMN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HJ"
     ],
     "checked": "2026-12-27"
   },
@@ -36,7 +200,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q608421"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VA"
     ],
     "checked": "2026-12-27"
   }

@@ -8,7 +8,73 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q69906"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-india-express": {
+    "iata": [
+      "IX"
+    ],
+    "icao": [
+      "AXB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IX"
+    ],
+    "checked": "2026-12-27"
+  },
+  "akasa-air": {
+    "iata": [
+      "QP"
+    ],
+    "icao": [
+      "AKJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "alliance-air-in": {
+    "iata": [
+      "9I"
+    ],
+    "icao": [
+      "LLR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9I"
+    ],
+    "checked": "2026-12-27"
+  },
+  "blue-dart-aviation": {
+    "cargo": true,
+    "iata": [
+      "BZ"
+    ],
+    "icao": [
+      "BDA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fly91": {
+    "iata": [
+      "IC"
+    ],
+    "icao": [
+      "GOA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IC"
     ],
     "checked": "2026-12-27"
   },
@@ -21,7 +87,47 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1057110"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6E"
+    ],
+    "checked": "2026-12-27"
+  },
+  "quikjet-airlines": {
+    "cargo": true,
+    "iata": [
+      "QO"
+    ],
+    "icao": [
+      "FQA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QO"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spicejet": {
+    "iata": [
+      "SG"
+    ],
+    "icao": [
+      "SEJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SG"
+    ],
+    "checked": "2026-12-27"
+  },
+  "star-air-in": {
+    "iata": [
+      "S5"
+    ],
+    "icao": [
+      "SDG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S5"
     ],
     "checked": "2026-12-27"
   }

@@ -8,7 +8,30 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q745971"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airfast-indonesia": {
+    "iata": [
+      "FS"
+    ],
+    "icao": [
+      "AFE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FS"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asia-cargo-airlines": {
+    "cargo": true,
+    "icao": [
+      "TMG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   },
@@ -21,7 +44,33 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q618960"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ID"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bbn-airlines-indonesia": {
+    "iata": [
+      "0B"
+    ],
+    "icao": [
+      "BBL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=0B"
+    ],
+    "checked": "2026-12-27"
+  },
+  "citilink": {
+    "iata": [
+      "QG"
+    ],
+    "icao": [
+      "CTV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QG"
     ],
     "checked": "2026-12-27"
   },
@@ -34,7 +83,148 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q512468"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "indonesia-air-transport": {
+    "icao": [
+      "IDA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lion-air": {
+    "iata": [
+      "JT"
+    ],
+    "icao": [
+      "LNI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "my-indo-airlines": {
+    "cargo": true,
+    "iata": [
+      "3Y"
+    ],
+    "icao": [
+      "MYU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3Y"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nam-air": {
+    "iata": [
+      "IN"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pelita-air-service": {
+    "iata": [
+      "IP"
+    ],
+    "icao": [
+      "PAS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sriwijaya-air": {
+    "iata": [
+      "SJ"
+    ],
+    "icao": [
+      "SJY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SJ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "super-air-jet": {
+    "iata": [
+      "IU"
+    ],
+    "icao": [
+      "SJV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "susi-air": {
+    "icao": [
+      "SQS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transnusa-air-services": {
+    "iata": [
+      "8B"
+    ],
+    "icao": [
+      "TNU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8B"
+    ],
+    "checked": "2026-12-27"
+  },
+  "travira-air": {
+    "icao": [
+      "TVV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "trigana-air-service": {
+    "iata": [
+      "IL"
+    ],
+    "icao": [
+      "TGN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IL"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wings-air": {
+    "iata": [
+      "IW"
+    ],
+    "icao": [
+      "WON"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IW"
     ],
     "checked": "2026-12-27"
   }

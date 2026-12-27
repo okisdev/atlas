@@ -1,0 +1,43 @@
+{
+  "azerbaijan-airlines": {
+    "iata": [
+      "J2"
+    ],
+    "icao": [
+      "AHY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=J2"
+    ],
+    "checked": "2026-12-27"
+  },
+  "silk-way-airlines": {
+    "cargo": true,
+    "iata": [
+      "ZP"
+    ],
+    "icao": [
+      "AZQ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "silk-way-west-airlines": {
+    "cargo": true,
+    "iata": [
+      "7L"
+    ],
+    "icao": [
+      "AZG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7L"
+    ],
+    "checked": "2026-12-27"
+  }
+}

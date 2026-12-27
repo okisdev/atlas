@@ -8,7 +8,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q51756"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CI"
     ],
     "checked": "2026-12-27"
   },
@@ -21,7 +21,20 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q715113"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mandarin-airlines": {
+    "iata": [
+      "AE"
+    ],
+    "icao": [
+      "MDA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AE"
     ],
     "checked": "2026-12-27"
   },
@@ -34,7 +47,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q28056940"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JX"
     ],
     "checked": "2026-12-27"
   },
@@ -47,7 +60,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q15434492"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IT"
     ],
     "checked": "2026-12-27"
   },
@@ -60,7 +73,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q701761"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=B7"
     ],
     "checked": "2026-12-27"
   }

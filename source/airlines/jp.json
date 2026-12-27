@@ -1,4 +1,30 @@
 {
+  "air-do": {
+    "iata": [
+      "HD"
+    ],
+    "icao": [
+      "ADO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HD"
+    ],
+    "checked": "2026-12-27"
+  },
+  "amakusa-airlines": {
+    "iata": [
+      "MZ"
+    ],
+    "icao": [
+      "AHX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MZ"
+    ],
+    "checked": "2026-12-27"
+  },
   "ana": {
     "iata": [
       "NH"
@@ -8,7 +34,55 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q204284"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ana-wings": {
+    "iata": [
+      "EH"
+    ],
+    "icao": [
+      "AKX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fuji-dream-airlines": {
+    "iata": [
+      "JH"
+    ],
+    "icao": [
+      "FDA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hokkaido-air-system": {
+    "icao": [
+      "NTH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ibex-airlines": {
+    "iata": [
+      "FW"
+    ],
+    "icao": [
+      "IBX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FW"
     ],
     "checked": "2026-12-27"
   },
@@ -21,7 +95,29 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q213140"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JL"
+    ],
+    "checked": "2026-12-27"
+  },
+  "japan-air-commuter": {
+    "icao": [
+      "JAC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "japan-transocean-air": {
+    "iata": [
+      "NU"
+    ],
+    "icao": [
+      "JTA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NU"
     ],
     "checked": "2026-12-27"
   },
@@ -34,7 +130,43 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q117433"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "new-japan-aviation": {
+    "icao": [
+      "NJA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nippon-cargo-airlines": {
+    "cargo": true,
+    "iata": [
+      "KZ"
+    ],
+    "icao": [
+      "NCA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oriental-air-bridge": {
+    "iata": [
+      "OC"
+    ],
+    "icao": [
+      "ORC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OC"
     ],
     "checked": "2026-12-27"
   },
@@ -47,7 +179,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1376634"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MM"
     ],
     "checked": "2026-12-27"
   },
@@ -60,7 +192,55 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q735664"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BC"
+    ],
+    "checked": "2026-12-27"
+  },
+  "solaseed-air": {
+    "iata": [
+      "6J"
+    ],
+    "icao": [
+      "SNJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6J"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spring-japan": {
+    "iata": [
+      "IJ"
+    ],
+    "icao": [
+      "SJO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IJ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starflyer": {
+    "iata": [
+      "7G"
+    ],
+    "icao": [
+      "SFJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7G"
+    ],
+    "checked": "2026-12-27"
+  },
+  "toki-air": {
+    "iata": [
+      "BV"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BV"
     ],
     "checked": "2026-12-27"
   },
@@ -73,7 +253,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q59186361"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZG"
     ],
     "checked": "2026-12-27"
   }

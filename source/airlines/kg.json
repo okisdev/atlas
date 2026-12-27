@@ -1,0 +1,64 @@
+{
+  "aero-nomad-airlines": {
+    "iata": [
+      "KA"
+    ],
+    "icao": [
+      "ANK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aerostan": {
+    "cargo": true,
+    "iata": [
+      "KW"
+    ],
+    "icao": [
+      "BSC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KW"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asman-airlines": {
+    "iata": [
+      "MN"
+    ],
+    "icao": [
+      "KGN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "avia-traffic-company": {
+    "iata": [
+      "YK"
+    ],
+    "icao": [
+      "AVJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tezjet": {
+    "icao": [
+      "TEZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}

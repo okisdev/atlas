@@ -1,0 +1,67 @@
+{
+  "buddha-air": {
+    "iata": [
+      "U4"
+    ],
+    "icao": [
+      "BHA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=U4"
+    ],
+    "checked": "2026-12-27"
+  },
+  "himalaya-airlines": {
+    "iata": [
+      "H9"
+    ],
+    "icao": [
+      "HIM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=H9"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nepal-airlines": {
+    "iata": [
+      "RA"
+    ],
+    "icao": [
+      "RNA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "shree-airlines": {
+    "iata": [
+      "N9"
+    ],
+    "icao": [
+      "SHA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=N9"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yeti-airlines": {
+    "iata": [
+      "YT"
+    ],
+    "icao": [
+      "NYT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YT"
+    ],
+    "checked": "2026-12-27"
+  }
+}

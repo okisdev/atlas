@@ -1,0 +1,41 @@
+{
+  "aero-mongolia": {
+    "iata": [
+      "M0"
+    ],
+    "icao": [
+      "MNG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=M0"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hunnu-air": {
+    "iata": [
+      "MR"
+    ],
+    "icao": [
+      "MML"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "miat-mongolian-airlines": {
+    "iata": [
+      "OM"
+    ],
+    "icao": [
+      "MGL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OM"
+    ],
+    "checked": "2026-12-27"
+  }
+}

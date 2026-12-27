@@ -12400,6 +12400,7 @@
       "zhHant": "德威航空",
       "category": "lifestyle",
       "names": [
+        "trinityairways.com",
         "twayair.com"
       ]
     },
@@ -36178,6 +36179,1812 @@
       "zh": "Revolut Mobile",
       "zhHant": "Revolut Mobile",
       "category": "lifestyle"
+    },
+    {
+      "id": "air-hong-kong",
+      "name": "Air Hong Kong",
+      "zh": "香港华民航空",
+      "zhHant": "香港華民航空",
+      "category": "lifestyle",
+      "names": [
+        "airhongkong.com.hk"
+      ]
+    },
+    {
+      "id": "air-niugini",
+      "name": "Air Niugini",
+      "zh": "新几内亚航空",
+      "zhHant": "新幾內亞航空",
+      "category": "lifestyle",
+      "names": [
+        "airniugini.com.pg"
+      ]
+    },
+    {
+      "id": "asia-cargo-airlines",
+      "name": "Asia Cargo Airlines",
+      "zh": "Asia Cargo Airlines",
+      "zhHant": "Asia Cargo Airlines",
+      "category": "lifestyle"
+    },
+    {
+      "id": "airblue",
+      "name": "Airblue",
+      "zh": "Airblue",
+      "zhHant": "Airblue",
+      "category": "lifestyle",
+      "names": [
+        "airblue.com"
+      ]
+    },
+    {
+      "id": "suparna-airlines",
+      "name": "Suparna Airlines",
+      "zh": "金鹏航空",
+      "zhHant": "金鵬航空",
+      "category": "lifestyle",
+      "names": [
+        "yzr.com.cn"
+      ]
+    },
+    {
+      "id": "himalaya-airlines",
+      "name": "Himalaya Airlines",
+      "zh": "喜马拉雅航空",
+      "zhHant": "喜馬拉雅航空",
+      "category": "lifestyle",
+      "names": [
+        "himalaya-airlines.com"
+      ]
+    },
+    {
+      "id": "azerbaijan-airlines",
+      "name": "Azerbaijan Airlines",
+      "zh": "阿塞拜疆航空",
+      "zhHant": "阿塞拜疆航空",
+      "category": "lifestyle",
+      "names": [
+        "azal.az"
+      ]
+    },
+    {
+      "id": "asian-express-airline",
+      "name": "Asian Express Airline",
+      "zh": "亚洲快运航空",
+      "zhHant": "亞洲快運航空",
+      "category": "lifestyle",
+      "names": [
+        "asian-express-airline.com"
+      ]
+    },
+    {
+      "id": "nauru-airlines",
+      "name": "Nauru Airlines",
+      "zh": "瑙鲁航空",
+      "zhHant": "瑙魯航空",
+      "category": "lifestyle",
+      "names": [
+        "nauruair.com"
+      ]
+    },
+    {
+      "id": "air-china-cargo",
+      "name": "Air China Cargo",
+      "zh": "中国国际货运航空",
+      "zhHant": "中國國際貨運航空",
+      "category": "lifestyle",
+      "names": [
+        "airchinacargo.com"
+      ]
+    },
+    {
+      "id": "alliance-airlines-au",
+      "name": "Alliance Airlines",
+      "zh": "联盟航空公司",
+      "zhHant": "聯盟航空公司",
+      "category": "lifestyle",
+      "names": [
+        "allianceairlines.com.au"
+      ]
+    },
+    {
+      "id": "vietjet-qazaqstan",
+      "name": "Vietjet Qazaqstan",
+      "zh": "Vietjet Qazaqstan",
+      "zhHant": "Vietjet Qazaqstan",
+      "category": "lifestyle",
+      "names": [
+        "vietjetqazaqstan.kz"
+      ]
+    },
+    {
+      "id": "spring-japan",
+      "name": "Spring Japan",
+      "zh": "春秋航空日本",
+      "zhHant": "春秋航空日本",
+      "category": "lifestyle"
+    },
+    {
+      "id": "beijing-airlines",
+      "name": "Beijing Airlines",
+      "zh": "北京航空",
+      "zhHant": "北京航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "lanexang-airways-international",
+      "name": "Lanexang Airways International",
+      "zh": "澜沧国际航空",
+      "zhHant": "瀾滄國際航空",
+      "category": "lifestyle",
+      "names": [
+        "lxairways.com"
+      ]
+    },
+    {
+      "id": "transnusa-air-services",
+      "name": "TransNusa Air Services",
+      "zh": "翎亚航空",
+      "zhHant": "翎亞航空",
+      "category": "lifestyle",
+      "names": [
+        "transnusa.co.id"
+      ]
+    },
+    {
+      "id": "georgian-airways",
+      "name": "Georgian Airways",
+      "zh": "格鲁吉亚航空",
+      "zhHant": "格魯吉亞航空",
+      "category": "lifestyle",
+      "names": [
+        "georgian-airways.com"
+      ]
+    },
+    {
+      "id": "dalian-airlines",
+      "name": "Dalian Airlines",
+      "zh": "大连航空",
+      "zhHant": "大連航空",
+      "category": "lifestyle",
+      "names": [
+        "dalianair-china.com"
+      ]
+    },
+    {
+      "id": "yeti-airlines",
+      "name": "Yeti Airlines",
+      "zh": "雪人航空",
+      "zhHant": "雪人航空",
+      "category": "lifestyle",
+      "names": [
+        "yetiairlines.com"
+      ]
+    },
+    {
+      "id": "silk-way-airlines",
+      "name": "Silk Way Airlines",
+      "zh": "丝绸之路航空",
+      "zhHant": "絲綢之路航空",
+      "category": "lifestyle",
+      "names": [
+        "silkwayairlines.com"
+      ]
+    },
+    {
+      "id": "pelita-air-service",
+      "name": "Pelita Air Service",
+      "zh": "Pelita Air Service",
+      "zhHant": "Pelita Air Service",
+      "category": "lifestyle",
+      "names": [
+        "pelita-air.com"
+      ]
+    },
+    {
+      "id": "fiji-airways",
+      "name": "Fiji Airways",
+      "zh": "斐济航空",
+      "zhHant": "斐濟航空",
+      "category": "lifestyle",
+      "names": [
+        "fijiairways.com"
+      ]
+    },
+    {
+      "id": "air-rarotonga",
+      "name": "Air Rarotonga",
+      "zh": "拉罗汤加航空",
+      "zhHant": "拉羅湯加航空",
+      "category": "lifestyle",
+      "names": [
+        "airraro.com"
+      ]
+    },
+    {
+      "id": "air-vanuatu",
+      "name": "Air Vanuatu",
+      "zh": "瓦努阿图航空",
+      "zhHant": "瓦努阿圖航空",
+      "category": "lifestyle",
+      "names": [
+        "airvanuatu.com"
+      ]
+    },
+    {
+      "id": "airfast-indonesia",
+      "name": "Airfast Indonesia",
+      "zh": "Airfast Indonesia",
+      "zhHant": "Airfast Indonesia",
+      "category": "lifestyle",
+      "names": [
+        "airfastindonesia.com"
+      ]
+    },
+    {
+      "id": "png-air",
+      "name": "PNG Air",
+      "zh": "巴布亚新几内亚航空",
+      "zhHant": "巴布亞新幾內亞航空",
+      "category": "lifestyle",
+      "names": [
+        "apng.com"
+      ]
+    },
+    {
+      "id": "airnorth",
+      "name": "Airnorth",
+      "zh": "Airnorth",
+      "zhHant": "Airnorth",
+      "category": "lifestyle",
+      "names": [
+        "airnorth.com.au"
+      ]
+    },
+    {
+      "id": "amakusa-airlines",
+      "name": "Amakusa Airlines",
+      "zh": "天草航空",
+      "zhHant": "天草航空",
+      "category": "lifestyle",
+      "names": [
+        "amx.co.jp"
+      ]
+    },
+    {
+      "id": "eastar-jet",
+      "name": "Eastar Jet",
+      "zh": "易斯达航空",
+      "zhHant": "易斯達航空",
+      "category": "lifestyle",
+      "names": [
+        "eastarjet.com"
+      ]
+    },
+    {
+      "id": "air-astana",
+      "name": "Air Astana",
+      "zh": "阿斯塔纳航空",
+      "zhHant": "阿斯塔納航空",
+      "category": "lifestyle",
+      "names": [
+        "airastana.com"
+      ]
+    },
+    {
+      "id": "air-chathams",
+      "name": "Air Chathams",
+      "zh": "查塔姆航空",
+      "zhHant": "查塔姆航空",
+      "category": "lifestyle",
+      "names": [
+        "airchathams.co.nz"
+      ]
+    },
+    {
+      "id": "air-india-express",
+      "name": "Air India Express",
+      "zh": "印度快运航空",
+      "zhHant": "印度快運航空",
+      "category": "lifestyle",
+      "names": [
+        "airindiaexpress.in"
+      ]
+    },
+    {
+      "id": "air-kiribati",
+      "name": "Air Kiribati",
+      "zh": "基里巴斯航空",
+      "zhHant": "基里巴斯航空",
+      "category": "lifestyle",
+      "names": [
+        "airkiribati.com.ki"
+      ]
+    },
+    {
+      "id": "ana-wings",
+      "name": "ANA Wings",
+      "zh": "ANA Wings",
+      "zhHant": "ANA Wings",
+      "category": "lifestyle",
+      "names": [
+        "anawings.co.jp"
+      ]
+    },
+    {
+      "id": "air-cambodia",
+      "name": "Air Cambodia",
+      "zh": "Air Cambodia",
+      "zhHant": "Air Cambodia",
+      "category": "lifestyle",
+      "names": [
+        "aircambodia.com"
+      ]
+    },
+    {
+      "id": "aero-mongolia",
+      "name": "Aero Mongolia",
+      "zh": "Aero Mongolia",
+      "zhHant": "Aero Mongolia",
+      "category": "lifestyle",
+      "names": [
+        "aeromongolia.mn"
+      ]
+    },
+    {
+      "id": "pakistan-international-airlines",
+      "name": "Pakistan International Airlines",
+      "zh": "巴基斯坦国际航空",
+      "zhHant": "巴基斯坦國際航空",
+      "category": "lifestyle",
+      "names": [
+        "piac.com.pk"
+      ]
+    },
+    {
+      "id": "blue-dart-aviation",
+      "name": "Blue Dart Aviation",
+      "zh": "Blue Dart Aviation",
+      "zhHant": "Blue Dart Aviation",
+      "category": "lifestyle",
+      "names": [
+        "bluedartaviation.com"
+      ]
+    },
+    {
+      "id": "bhutan-airlines",
+      "name": "Bhutan Airlines",
+      "zh": "不丹航空",
+      "zhHant": "不丹航空",
+      "category": "lifestyle",
+      "names": [
+        "bhutanairlines.bt"
+      ]
+    },
+    {
+      "id": "air-koryo",
+      "name": "Air Koryo",
+      "zh": "高丽航空",
+      "zhHant": "高麗航空",
+      "category": "lifestyle",
+      "names": [
+        "airkoryo.com.kp"
+      ]
+    },
+    {
+      "id": "tajik-air",
+      "name": "Tajik Air",
+      "zh": "塔吉克航空",
+      "zhHant": "塔吉克航空",
+      "category": "lifestyle",
+      "names": [
+        "tajikair.tj"
+      ]
+    },
+    {
+      "id": "miat-mongolian-airlines",
+      "name": "MIAT Mongolian Airlines",
+      "zh": "蒙古民航",
+      "zhHant": "蒙古民航",
+      "category": "lifestyle",
+      "names": [
+        "miat.com"
+      ]
+    },
+    {
+      "id": "japan-transocean-air",
+      "name": "Japan Transocean Air",
+      "zh": "日本越洋航空",
+      "zhHant": "日本越洋航空",
+      "category": "lifestyle",
+      "names": [
+        "jta-okinawa.com"
+      ]
+    },
+    {
+      "id": "nepal-airlines",
+      "name": "Nepal Airlines",
+      "zh": "尼泊尔航空",
+      "zhHant": "尼泊爾航空",
+      "category": "lifestyle",
+      "names": [
+        "nepalairlines.com.np"
+      ]
+    },
+    {
+      "id": "kam-air",
+      "name": "Kam Air",
+      "zh": "卡姆航空",
+      "zhHant": "卡姆航空",
+      "category": "lifestyle",
+      "names": [
+        "kamair.com"
+      ]
+    },
+    {
+      "id": "uzbekistan-airways",
+      "name": "Uzbekistan Airways",
+      "zh": "乌兹别克斯坦航空",
+      "zhHant": "烏茲別克斯坦航空",
+      "category": "lifestyle",
+      "names": [
+        "uzairways.com"
+      ]
+    },
+    {
+      "id": "sriwijaya-air",
+      "name": "Sriwijaya Air",
+      "zh": "三佛齐航空",
+      "zhHant": "三佛齊航空",
+      "category": "lifestyle",
+      "names": [
+        "sriwijayaair.co.id"
+      ]
+    },
+    {
+      "id": "k-mile-air",
+      "name": "K-Mile Air",
+      "zh": "K-Mile Air",
+      "zhHant": "K-Mile Air",
+      "category": "lifestyle",
+      "names": [
+        "k-mile.co.th"
+      ]
+    },
+    {
+      "id": "shree-airlines",
+      "name": "Shree Airlines",
+      "zh": "Shree Airlines",
+      "zhHant": "Shree Airlines",
+      "category": "lifestyle",
+      "names": [
+        "shreeairlines.com"
+      ]
+    },
+    {
+      "id": "skyjet",
+      "name": "SkyJet",
+      "zh": "SkyJet",
+      "zhHant": "SkyJet",
+      "category": "lifestyle",
+      "names": [
+        "skyjetair.com"
+      ]
+    },
+    {
+      "id": "sky-shuttle",
+      "name": "Sky Shuttle",
+      "zh": "空中快线直升机",
+      "zhHant": "空中快線直升機",
+      "category": "lifestyle",
+      "names": [
+        "skyshuttlehk.com"
+      ]
+    },
+    {
+      "id": "scat-airlines",
+      "name": "SCAT Airlines",
+      "zh": "SCAT Airlines",
+      "zhHant": "SCAT Airlines",
+      "category": "lifestyle",
+      "names": [
+        "scat.kz"
+      ]
+    },
+    {
+      "id": "ariana-afghan-airlines",
+      "name": "Ariana Afghan Airlines",
+      "zh": "阿里亚纳阿富汗航空",
+      "zhHant": "阿里亞納阿富汗航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "air-thanlwin",
+      "name": "Air Thanlwin",
+      "zh": "Air Thanlwin",
+      "zhHant": "Air Thanlwin",
+      "category": "lifestyle",
+      "names": [
+        "yangonair.com",
+        "airthanlwin.com"
+      ]
+    },
+    {
+      "id": "somon-air",
+      "name": "Somon Air",
+      "zh": "索蒙航空",
+      "zhHant": "索蒙航空",
+      "category": "lifestyle",
+      "names": [
+        "somonair.com"
+      ]
+    },
+    {
+      "id": "quikjet-airlines",
+      "name": "Quikjet Airlines",
+      "zh": "Quikjet Airlines",
+      "zhHant": "Quikjet Airlines",
+      "category": "lifestyle",
+      "names": [
+        "quikjet.co.in"
+      ]
+    },
+    {
+      "id": "cinnamon-air",
+      "name": "Cinnamon Air",
+      "zh": "肉桂航空",
+      "zhHant": "肉桂航空",
+      "category": "lifestyle",
+      "names": [
+        "cinnamonair.com"
+      ]
+    },
+    {
+      "id": "lao-skyway",
+      "name": "Lao Skyway",
+      "zh": "老挝天空航空",
+      "zhHant": "老撾天空航空",
+      "category": "lifestyle",
+      "names": [
+        "laoskyway.com"
+      ]
+    },
+    {
+      "id": "my-jet-xpress-airlines",
+      "name": "MY Jet Xpress Airlines",
+      "zh": "MY Jet Xpress Airlines",
+      "zhHant": "MY Jet Xpress Airlines",
+      "category": "lifestyle",
+      "names": [
+        "neptuneair.com"
+      ]
+    },
+    {
+      "id": "buddha-air",
+      "name": "Buddha Air",
+      "zh": "佛陀航空",
+      "zhHant": "佛陀航空",
+      "category": "lifestyle",
+      "names": [
+        "buddhaair.com"
+      ]
+    },
+    {
+      "id": "lao-airlines",
+      "name": "Lao Airlines",
+      "zh": "老挝航空",
+      "zhHant": "老撾航空",
+      "category": "lifestyle",
+      "names": [
+        "laoairlines.com"
+      ]
+    },
+    {
+      "id": "airborneo",
+      "name": "AirBorneo",
+      "zh": "AirBorneo",
+      "zhHant": "AirBorneo",
+      "category": "lifestyle",
+      "names": [
+        "airborneo.com"
+      ]
+    },
+    {
+      "id": "rex-airlines",
+      "name": "Rex Airlines",
+      "zh": "区域快线航空",
+      "zhHant": "區域快線航空",
+      "category": "lifestyle",
+      "names": [
+        "rex.com.au"
+      ]
+    },
+    {
+      "id": "turkmenistan-airlines",
+      "name": "Turkmenistan Airlines",
+      "zh": "土库曼斯坦航空",
+      "zhHant": "土庫曼斯坦航空",
+      "category": "lifestyle",
+      "names": [
+        "turkmenistanairlines.tm"
+      ]
+    },
+    {
+      "id": "flyme",
+      "name": "FlyMe",
+      "zh": "FlyMe",
+      "zhHant": "FlyMe",
+      "category": "lifestyle",
+      "names": [
+        "flyme.mv"
+      ]
+    },
+    {
+      "id": "jiangsu-jd-cargo-airlines",
+      "name": "Jiangsu JD Cargo Airlines",
+      "zh": "江苏京东货运航空",
+      "zhHant": "江蘇京東貨運航空",
+      "category": "lifestyle",
+      "names": [
+        "jdairlines.com"
+      ]
+    },
+    {
+      "id": "sum-air",
+      "name": "SUM Air",
+      "zh": "SUM Air",
+      "zhHant": "SUM Air",
+      "category": "lifestyle",
+      "names": [
+        "sumair.kr"
+      ]
+    },
+    {
+      "id": "tasman-cargo-airlines",
+      "name": "Tasman Cargo Airlines",
+      "zh": "塔斯曼货运航空",
+      "zhHant": "塔斯曼貨運航空",
+      "category": "lifestyle",
+      "names": [
+        "tasmancargo.com"
+      ]
+    },
+    {
+      "id": "airzeta",
+      "name": "AirZeta",
+      "zh": "AirZeta",
+      "zhHant": "AirZeta",
+      "category": "lifestyle",
+      "names": [
+        "airzeta.com"
+      ]
+    },
+    {
+      "id": "new-japan-aviation",
+      "name": "New Japan Aviation",
+      "zh": "New Japan Aviation",
+      "zhHant": "New Japan Aviation",
+      "category": "lifestyle",
+      "names": [
+        "newj.co.jp"
+      ]
+    },
+    {
+      "id": "hinterland-aviation",
+      "name": "Hinterland Aviation",
+      "zh": "Hinterland Aviation",
+      "zhHant": "Hinterland Aviation",
+      "category": "lifestyle",
+      "names": [
+        "hinterlandaviation.com.au"
+      ]
+    },
+    {
+      "id": "thai-lion-air",
+      "name": "Thai Lion Air",
+      "zh": "泰国狮航",
+      "zhHant": "泰國獅航",
+      "category": "lifestyle",
+      "names": [
+        "lionairthai.com"
+      ]
+    },
+    {
+      "id": "nam-air",
+      "name": "NAM Air",
+      "zh": "NAM Air",
+      "zhHant": "NAM Air",
+      "category": "lifestyle",
+      "names": [
+        "flynamair.com"
+      ]
+    },
+    {
+      "id": "fuzhou-airlines",
+      "name": "Fuzhou Airlines",
+      "zh": "福州航空",
+      "zhHant": "福州航空",
+      "category": "lifestyle",
+      "names": [
+        "fuzhou-air.cn"
+      ]
+    },
+    {
+      "id": "mann-yatanarpon-airlines",
+      "name": "Mann Yatanarpon Airlines",
+      "zh": "Mann Yatanarpon Airlines",
+      "zhHant": "Mann Yatanarpon Airlines",
+      "category": "lifestyle",
+      "names": [
+        "airmyp.com"
+      ]
+    },
+    {
+      "id": "us-bangla-airlines",
+      "name": "US-Bangla Airlines",
+      "zh": "US-Bangla Airlines",
+      "zhHant": "US-Bangla Airlines",
+      "category": "lifestyle",
+      "names": [
+        "us-bangla.com",
+        "usbair.com"
+      ]
+    },
+    {
+      "id": "berjaya-air",
+      "name": "Berjaya Air",
+      "zh": "成功航空",
+      "zhHant": "成功航空",
+      "category": "lifestyle",
+      "names": [
+        "berjaya-air.com"
+      ]
+    },
+    {
+      "id": "biman-bangladesh-airlines",
+      "name": "Biman Bangladesh Airlines",
+      "zh": "孟加拉航空",
+      "zhHant": "孟加拉航空",
+      "category": "lifestyle",
+      "names": [
+        "biman-airlines.com"
+      ]
+    },
+    {
+      "id": "hunnu-air",
+      "name": "Hunnu Air",
+      "zh": "匈奴航空",
+      "zhHant": "匈奴航空",
+      "category": "lifestyle",
+      "names": [
+        "hunnuair.com"
+      ]
+    },
+    {
+      "id": "drukair",
+      "name": "Drukair",
+      "zh": "不丹皇家航空",
+      "zhHant": "不丹皇家航空",
+      "category": "lifestyle",
+      "names": [
+        "drukair.com.bt"
+      ]
+    },
+    {
+      "id": "fitsair",
+      "name": "FitsAir",
+      "zh": "FitsAir",
+      "zhHant": "FitsAir",
+      "category": "lifestyle",
+      "names": [
+        "fitsair.com"
+      ]
+    },
+    {
+      "id": "susi-air",
+      "name": "Susi Air",
+      "zh": "Susi Air",
+      "zhHant": "Susi Air",
+      "category": "lifestyle",
+      "names": [
+        "susiair.com"
+      ]
+    },
+    {
+      "id": "indonesia-air-transport",
+      "name": "Indonesia Air Transport",
+      "zh": "Indonesia Air Transport",
+      "zhHant": "Indonesia Air Transport",
+      "category": "lifestyle",
+      "names": [
+        "indonesia-air.com"
+      ]
+    },
+    {
+      "id": "travira-air",
+      "name": "Travira Air",
+      "zh": "Travira Air",
+      "zhHant": "Travira Air",
+      "category": "lifestyle",
+      "names": [
+        "travira-air.com"
+      ]
+    },
+    {
+      "id": "bismillah-airlines",
+      "name": "Bismillah Airlines",
+      "zh": "Bismillah Airlines",
+      "zhHant": "Bismillah Airlines",
+      "category": "lifestyle",
+      "names": [
+        "bismillahairlines.net"
+      ]
+    },
+    {
+      "id": "urumqi-air",
+      "name": "Urumqi Air",
+      "zh": "乌鲁木齐航空",
+      "zhHant": "烏魯木齊航空",
+      "category": "lifestyle",
+      "names": [
+        "urumqi-air.com"
+      ]
+    },
+    {
+      "id": "jiangxi-air",
+      "name": "Jiangxi Air",
+      "zh": "江西航空",
+      "zhHant": "江西航空",
+      "category": "lifestyle",
+      "names": [
+        "airjiangxi.com"
+      ]
+    },
+    {
+      "id": "silk-way-west-airlines",
+      "name": "Silk Way West Airlines",
+      "zh": "丝绸之路西部航空",
+      "zhHant": "絲綢之路西部航空",
+      "category": "lifestyle",
+      "names": [
+        "silkwaywest.com"
+      ]
+    },
+    {
+      "id": "avia-traffic-company",
+      "name": "Avia Traffic Company",
+      "zh": "Avia Traffic Company",
+      "zhHant": "Avia Traffic Company",
+      "category": "lifestyle",
+      "names": [
+        "aero.kg"
+      ]
+    },
+    {
+      "id": "trans-maldivian-airways",
+      "name": "Trans Maldivian Airways",
+      "zh": "Trans Maldivian Airways",
+      "zhHant": "Trans Maldivian Airways",
+      "category": "lifestyle",
+      "names": [
+        "transmaldivian.com"
+      ]
+    },
+    {
+      "id": "spicejet",
+      "name": "SpiceJet",
+      "zh": "香料航空",
+      "zhHant": "香料航空",
+      "category": "lifestyle",
+      "names": [
+        "spicejet.com"
+      ]
+    },
+    {
+      "id": "air-do",
+      "name": "Air Do",
+      "zh": "北海道国际航空",
+      "zhHant": "北海道國際航空",
+      "category": "lifestyle",
+      "names": [
+        "airdo.jp"
+      ]
+    },
+    {
+      "id": "samoa-airways",
+      "name": "Samoa Airways",
+      "zh": "萨摩亚航空",
+      "zhHant": "薩摩亞航空",
+      "category": "lifestyle",
+      "names": [
+        "samoaairways.com"
+      ]
+    },
+    {
+      "id": "royal-brunei-airlines",
+      "name": "Royal Brunei Airlines",
+      "zh": "文莱皇家航空",
+      "zhHant": "文萊皇家航空",
+      "category": "lifestyle",
+      "names": [
+        "flyroyalbrunei.com"
+      ]
+    },
+    {
+      "id": "sky-angkor-airlines",
+      "name": "Sky Angkor Airlines",
+      "zh": "天翼亚洲航空",
+      "zhHant": "天翼亞洲航空",
+      "category": "lifestyle",
+      "names": [
+        "skywingsair.com"
+      ]
+    },
+    {
+      "id": "lion-air",
+      "name": "Lion Air",
+      "zh": "狮子航空",
+      "zhHant": "獅子航空",
+      "category": "lifestyle",
+      "names": [
+        "lionair.co.id"
+      ]
+    },
+    {
+      "id": "gx-airlines",
+      "name": "GX Airlines",
+      "zh": "北部湾航空",
+      "zhHant": "北部灣航空",
+      "category": "lifestyle",
+      "names": [
+        "gxairlines.com"
+      ]
+    },
+    {
+      "id": "yto-cargo-airlines",
+      "name": "YTO Cargo Airlines",
+      "zh": "圆通航空",
+      "zhHant": "圓通航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "colorful-guizhou-airlines",
+      "name": "Colorful Guizhou Airlines",
+      "zh": "多彩贵州航空",
+      "zhHant": "多彩貴州航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "flypelican",
+      "name": "FlyPelican",
+      "zh": "FlyPelican",
+      "zhHant": "FlyPelican",
+      "category": "lifestyle"
+    },
+    {
+      "id": "air-travel",
+      "name": "Air Travel",
+      "zh": "湖南航空",
+      "zhHant": "湖南航空",
+      "category": "lifestyle",
+      "names": [
+        "a6air.com"
+      ]
+    },
+    {
+      "id": "air-guilin",
+      "name": "Air Guilin",
+      "zh": "桂林航空",
+      "zhHant": "桂林航空",
+      "category": "lifestyle",
+      "names": [
+        "airguilin.com"
+      ]
+    },
+    {
+      "id": "air-seoul",
+      "name": "Air Seoul",
+      "zh": "首尔航空",
+      "zhHant": "首爾航空",
+      "category": "lifestyle",
+      "names": [
+        "flyairseoul.com"
+      ]
+    },
+    {
+      "id": "my-indo-airlines",
+      "name": "My Indo Airlines",
+      "zh": "My Indo Airlines",
+      "zhHant": "My Indo Airlines",
+      "category": "lifestyle"
+    },
+    {
+      "id": "sf-airlines",
+      "name": "SF Airlines",
+      "zh": "顺丰航空",
+      "zhHant": "順豐航空",
+      "category": "lifestyle",
+      "names": [
+        "sf-airlines.com"
+      ]
+    },
+    {
+      "id": "longjiang-airlines",
+      "name": "Longjiang Airlines",
+      "zh": "龙江航空",
+      "zhHant": "龍江航空",
+      "category": "lifestyle",
+      "names": [
+        "longjianghk.com"
+      ]
+    },
+    {
+      "id": "airlines-of-tasmania",
+      "name": "Airlines of Tasmania",
+      "zh": "塔斯马尼亚航空",
+      "zhHant": "塔斯馬尼亞航空",
+      "category": "lifestyle",
+      "names": [
+        "airtasmania.com.au"
+      ]
+    },
+    {
+      "id": "air-changan",
+      "name": "Air Changan",
+      "zh": "长安航空",
+      "zhHant": "長安航空",
+      "category": "lifestyle",
+      "names": [
+        "airchangan.com"
+      ]
+    },
+    {
+      "id": "china-cargo-airlines",
+      "name": "China Cargo Airlines",
+      "zh": "中国货运航空",
+      "zhHant": "中國貨運航空",
+      "category": "lifestyle",
+      "names": [
+        "ckair.com"
+      ]
+    },
+    {
+      "id": "china-express-airlines",
+      "name": "China Express Airlines",
+      "zh": "华夏航空",
+      "zhHant": "華夏航空",
+      "category": "lifestyle",
+      "names": [
+        "chinaexpressair.com"
+      ]
+    },
+    {
+      "id": "china-postal-airlines",
+      "name": "China Postal Airlines",
+      "zh": "中国邮政航空",
+      "zhHant": "中國郵政航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "chongqing-airlines",
+      "name": "Chongqing Airlines",
+      "zh": "重庆航空",
+      "zhHant": "重慶航空",
+      "category": "lifestyle",
+      "names": [
+        "flycq.com"
+      ]
+    },
+    {
+      "id": "citilink",
+      "name": "Citilink",
+      "zh": "Citilink",
+      "zhHant": "Citilink",
+      "category": "lifestyle",
+      "names": [
+        "citilink.co.id"
+      ]
+    },
+    {
+      "id": "air-safaris",
+      "name": "Air Safaris",
+      "zh": "Air Safaris",
+      "zhHant": "Air Safaris",
+      "category": "lifestyle",
+      "names": [
+        "airsafaris.co.nz"
+      ]
+    },
+    {
+      "id": "airsial",
+      "name": "AirSial",
+      "zh": "AirSial",
+      "zhHant": "AirSial",
+      "category": "lifestyle",
+      "names": [
+        "airsial.com"
+      ]
+    },
+    {
+      "id": "china-central-longhao-airlines",
+      "name": "China Central Longhao Airlines",
+      "zh": "中原龙浩航空",
+      "zhHant": "中原龍浩航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "bamboo-airways",
+      "name": "Bamboo Airways",
+      "zh": "越竹航空",
+      "zhHant": "越竹航空",
+      "category": "lifestyle",
+      "names": [
+        "bambooairways.com"
+      ]
+    },
+    {
+      "id": "myway-airlines",
+      "name": "MyWay Airlines",
+      "zh": "MyWay Airlines",
+      "zhHant": "MyWay Airlines",
+      "category": "lifestyle",
+      "names": [
+        "mywayairlines.com"
+      ]
+    },
+    {
+      "id": "cambodia-airways",
+      "name": "Cambodia Airways",
+      "zh": "柬埔寨航空",
+      "zhHant": "柬埔寨航空",
+      "category": "lifestyle",
+      "names": [
+        "cambodia-airways.com"
+      ]
+    },
+    {
+      "id": "genghis-khan-airlines",
+      "name": "Genghis Khan Airlines",
+      "zh": "天骄航空",
+      "zhHant": "天驕航空",
+      "category": "lifestyle",
+      "names": [
+        "tianjiao-air.com"
+      ]
+    },
+    {
+      "id": "manta-air",
+      "name": "Manta Air",
+      "zh": "Manta Air",
+      "zhHant": "Manta Air",
+      "category": "lifestyle",
+      "names": [
+        "mantaair.mv"
+      ]
+    },
+    {
+      "id": "armenia-airways",
+      "name": "Armenia Airways",
+      "zh": "亚美尼亚航空",
+      "zhHant": "亞美尼亞航空",
+      "category": "lifestyle",
+      "names": [
+        "armeniaairways.am"
+      ]
+    },
+    {
+      "id": "mandarin-airlines",
+      "name": "Mandarin Airlines",
+      "zh": "华信航空",
+      "zhHant": "華信航空",
+      "category": "lifestyle",
+      "names": [
+        "mandarin-airlines.com"
+      ]
+    },
+    {
+      "id": "oriental-air-bridge",
+      "name": "Oriental Air Bridge",
+      "zh": "东方空桥",
+      "zhHant": "東方空橋",
+      "category": "lifestyle",
+      "names": [
+        "orc-air.co.jp"
+      ]
+    },
+    {
+      "id": "pacific-airlines",
+      "name": "Pacific Airlines",
+      "zh": "太平洋航空",
+      "zhHant": "太平洋航空",
+      "category": "lifestyle",
+      "names": [
+        "pacificairlines.com"
+      ]
+    },
+    {
+      "id": "hokkaido-air-system",
+      "name": "Hokkaido Air System",
+      "zh": "北海道空中系统",
+      "zhHant": "北海道空中系統",
+      "category": "lifestyle",
+      "names": [
+        "hac-air.co.jp"
+      ]
+    },
+    {
+      "id": "wings-air",
+      "name": "Wings Air",
+      "zh": "Wings Air",
+      "zhHant": "Wings Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "japan-air-commuter",
+      "name": "Japan Air Commuter",
+      "zh": "日本空中通勤",
+      "zhHant": "日本空中通勤",
+      "category": "lifestyle",
+      "names": [
+        "jac.co.jp"
+      ]
+    },
+    {
+      "id": "fuji-dream-airlines",
+      "name": "Fuji Dream Airlines",
+      "zh": "富士梦幻航空",
+      "zhHant": "富士夢幻航空",
+      "category": "lifestyle",
+      "names": [
+        "fujidreamairlines.com"
+      ]
+    },
+    {
+      "id": "aero-k",
+      "name": "Aero K",
+      "zh": "Aero K",
+      "zhHant": "Aero K",
+      "category": "lifestyle",
+      "names": [
+        "aerok.com"
+      ]
+    },
+    {
+      "id": "parata-air",
+      "name": "Parata Air",
+      "zh": "Parata Air",
+      "zhHant": "Parata Air",
+      "category": "lifestyle",
+      "names": [
+        "parataair.com"
+      ]
+    },
+    {
+      "id": "asl-airlines-australia",
+      "name": "ASL Airlines Australia",
+      "zh": "ASL Airlines Australia",
+      "zhHant": "ASL Airlines Australia",
+      "category": "lifestyle"
+    },
+    {
+      "id": "central-airlines",
+      "name": "Central Airlines",
+      "zh": "中州航空",
+      "zhHant": "中州航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "myanmar-national-airlines",
+      "name": "Myanmar National Airlines",
+      "zh": "缅甸国家航空",
+      "zhHant": "緬甸國家航空",
+      "category": "lifestyle",
+      "names": [
+        "flymna.com"
+      ]
+    },
+    {
+      "id": "aerostan",
+      "name": "Aerostan",
+      "zh": "Aerostan",
+      "zhHant": "Aerostan",
+      "category": "lifestyle"
+    },
+    {
+      "id": "toki-air",
+      "name": "Toki Air",
+      "zh": "Toki Air",
+      "zhHant": "Toki Air",
+      "category": "lifestyle",
+      "names": [
+        "tokiair.com"
+      ]
+    },
+    {
+      "id": "ibex-airlines",
+      "name": "Ibex Airlines",
+      "zh": "Ibex Airlines",
+      "zhHant": "Ibex Airlines",
+      "category": "lifestyle",
+      "names": [
+        "ibexair.co.jp"
+      ]
+    },
+    {
+      "id": "starflyer",
+      "name": "StarFlyer",
+      "zh": "星悦航空",
+      "zhHant": "星悦航空",
+      "category": "lifestyle",
+      "names": [
+        "starflyer.jp"
+      ]
+    },
+    {
+      "id": "nippon-cargo-airlines",
+      "name": "Nippon Cargo Airlines",
+      "zh": "日本货物航空",
+      "zhHant": "日本貨物航空",
+      "category": "lifestyle",
+      "names": [
+        "nca.aero"
+      ]
+    },
+    {
+      "id": "solaseed-air",
+      "name": "Solaseed Air",
+      "zh": "Solaseed Air",
+      "zhHant": "Solaseed Air",
+      "category": "lifestyle",
+      "names": [
+        "solaseedair.jp"
+      ]
+    },
+    {
+      "id": "raya-airways",
+      "name": "Raya Airways",
+      "zh": "Raya Airways",
+      "zhHant": "Raya Airways",
+      "category": "lifestyle",
+      "names": [
+        "rayaairways.com"
+      ]
+    },
+    {
+      "id": "vasco",
+      "name": "VASCO",
+      "zh": "越南航空服务公司",
+      "zhHant": "越南航空服務公司",
+      "category": "lifestyle",
+      "names": [
+        "vasco.com.vn"
+      ]
+    },
+    {
+      "id": "alliance-air-in",
+      "name": "Alliance Air",
+      "zh": "联盟航空",
+      "zhHant": "聯盟航空",
+      "category": "lifestyle",
+      "names": [
+        "allianceair.in"
+      ]
+    },
+    {
+      "id": "firefly",
+      "name": "Firefly",
+      "zh": "飞萤航空",
+      "zhHant": "飛螢航空",
+      "category": "lifestyle",
+      "names": [
+        "fireflyz.com.my"
+      ]
+    },
+    {
+      "id": "akasa-air",
+      "name": "Akasa Air",
+      "zh": "阿卡萨航空",
+      "zhHant": "阿卡薩航空",
+      "category": "lifestyle",
+      "names": [
+        "akasaair.com"
+      ]
+    },
+    {
+      "id": "flyone-armenia",
+      "name": "FlyOne Armenia",
+      "zh": "FlyOne Armenia",
+      "zhHant": "FlyOne Armenia",
+      "category": "lifestyle"
+    },
+    {
+      "id": "air-astra",
+      "name": "Air Astra",
+      "zh": "Air Astra",
+      "zhHant": "Air Astra",
+      "category": "lifestyle",
+      "names": [
+        "airastra.com"
+      ]
+    },
+    {
+      "id": "pel-air",
+      "name": "Pel-Air",
+      "zh": "Pel-Air",
+      "zhHant": "Pel-Air",
+      "category": "lifestyle",
+      "names": [
+        "pelair.com.au"
+      ]
+    },
+    {
+      "id": "national-jet-express",
+      "name": "National Jet Express",
+      "zh": "National Jet Express",
+      "zhHant": "National Jet Express",
+      "category": "lifestyle"
+    },
+    {
+      "id": "grand-china-air",
+      "name": "Grand China Air",
+      "zh": "大新华航空",
+      "zhHant": "大新華航空",
+      "category": "lifestyle",
+      "names": [
+        "grandchinaair.com"
+      ]
+    },
+    {
+      "id": "fly91",
+      "name": "Fly91",
+      "zh": "Fly91",
+      "zhHant": "Fly91",
+      "category": "lifestyle",
+      "names": [
+        "fly91.in"
+      ]
+    },
+    {
+      "id": "lulutai-airlines",
+      "name": "Lulutai Airlines",
+      "zh": "Lulutai Airlines",
+      "zhHant": "Lulutai Airlines",
+      "category": "lifestyle"
+    },
+    {
+      "id": "texel-air-australasia",
+      "name": "Texel Air Australasia",
+      "zh": "Texel Air Australasia",
+      "zhHant": "Texel Air Australasia",
+      "category": "lifestyle",
+      "names": [
+        "texelair.co.nz"
+      ]
+    },
+    {
+      "id": "silk-avia",
+      "name": "Silk Avia",
+      "zh": "Silk Avia",
+      "zhHant": "Silk Avia",
+      "category": "lifestyle"
+    },
+    {
+      "id": "centrum-air",
+      "name": "Centrum Air",
+      "zh": "Centrum Air",
+      "zhHant": "Centrum Air",
+      "category": "lifestyle",
+      "names": [
+        "centrum-air.com"
+      ]
+    },
+    {
+      "id": "air-samarkand",
+      "name": "Air Samarkand",
+      "zh": "撒马尔罕航空",
+      "zhHant": "撒馬爾罕航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "asman-airlines",
+      "name": "Asman Airlines",
+      "zh": "Asman Airlines",
+      "zhHant": "Asman Airlines",
+      "category": "lifestyle"
+    },
+    {
+      "id": "north-western-cargo-international-airlines",
+      "name": "North-Western Cargo International Airlines",
+      "zh": "西北国际货运航空",
+      "zhHant": "西北國際貨運航空",
+      "category": "lifestyle",
+      "names": [
+        "nwairlines.com.cn"
+      ]
+    },
+    {
+      "id": "sun-phuquoc-airways",
+      "name": "Sun PhuQuoc Airways",
+      "zh": "太阳富国航空",
+      "zhHant": "太陽富國航空",
+      "category": "lifestyle",
+      "names": [
+        "sunphuquocairways.com"
+      ]
+    },
+    {
+      "id": "maldivian",
+      "name": "Maldivian",
+      "zh": "马尔代夫航空",
+      "zhHant": "馬爾代夫航空",
+      "category": "lifestyle",
+      "names": [
+        "maldivian.aero"
+      ]
+    },
+    {
+      "id": "solomon-airlines",
+      "name": "Solomon Airlines",
+      "zh": "所罗门航空",
+      "zhHant": "所羅門航空",
+      "category": "lifestyle",
+      "names": [
+        "flysolomons.com"
+      ]
+    },
+    {
+      "id": "myanmar-airways-international",
+      "name": "Myanmar Airways International",
+      "zh": "缅甸国际航空",
+      "zhHant": "緬甸國際航空",
+      "category": "lifestyle",
+      "names": [
+        "maiair.com"
+      ]
+    },
+    {
+      "id": "qanot-sharq",
+      "name": "Qanot Sharq",
+      "zh": "Qanot Sharq",
+      "zhHant": "Qanot Sharq",
+      "category": "lifestyle",
+      "names": [
+        "qanotsharq.com"
+      ]
+    },
+    {
+      "id": "trigana-air-service",
+      "name": "Trigana Air Service",
+      "zh": "Trigana Air Service",
+      "zhHant": "Trigana Air Service",
+      "category": "lifestyle",
+      "names": [
+        "trigana-air.com"
+      ]
+    },
+    {
+      "id": "mingalar-aviation-services",
+      "name": "Mingalar Aviation Services",
+      "zh": "Mingalar Aviation Services",
+      "zhHant": "Mingalar Aviation Services",
+      "category": "lifestyle",
+      "names": [
+        "airkbz.com"
+      ]
+    },
+    {
+      "id": "sharp-airlines",
+      "name": "Sharp Airlines",
+      "zh": "Sharp Airlines",
+      "zhHant": "Sharp Airlines",
+      "category": "lifestyle",
+      "names": [
+        "sharpairlines.com.au"
+      ]
+    },
+    {
+      "id": "flyarystan",
+      "name": "FlyArystan",
+      "zh": "FlyArystan",
+      "zhHant": "FlyArystan",
+      "category": "lifestyle",
+      "names": [
+        "flyarystan.com"
+      ]
+    },
+    {
+      "id": "skippers-aviation",
+      "name": "Skippers Aviation",
+      "zh": "Skippers Aviation",
+      "zhHant": "Skippers Aviation",
+      "category": "lifestyle",
+      "names": [
+        "skippers.com.au"
+      ]
+    },
+    {
+      "id": "link-airways",
+      "name": "Link Airways",
+      "zh": "Link Airways",
+      "zhHant": "Link Airways",
+      "category": "lifestyle",
+      "names": [
+        "linkairways.com"
+      ]
+    },
+    {
+      "id": "nexus-airlines",
+      "name": "Nexus Airlines",
+      "zh": "Nexus Airlines",
+      "zhHant": "Nexus Airlines",
+      "category": "lifestyle",
+      "names": [
+        "nexusairlines.com.au"
+      ]
+    },
+    {
+      "id": "super-air-jet",
+      "name": "Super Air Jet",
+      "zh": "Super Air Jet",
+      "zhHant": "Super Air Jet",
+      "category": "lifestyle",
+      "names": [
+        "superairjet.com"
+      ]
+    },
+    {
+      "id": "hong-kong-air-cargo",
+      "name": "Hong Kong Air Cargo",
+      "zh": "香港货运航空",
+      "zhHant": "香港貨運航空",
+      "category": "lifestyle",
+      "names": [
+        "hkaircargo.com"
+      ]
+    },
+    {
+      "id": "star-air-in",
+      "name": "Star Air",
+      "zh": "Star Air",
+      "zhHant": "Star Air",
+      "category": "lifestyle",
+      "names": [
+        "starair.in"
+      ]
+    },
+    {
+      "id": "fly-jinnah",
+      "name": "Fly Jinnah",
+      "zh": "Fly Jinnah",
+      "zhHant": "Fly Jinnah",
+      "category": "lifestyle",
+      "names": [
+        "flyjinnah.com"
+      ]
+    },
+    {
+      "id": "sunlight-air",
+      "name": "Sunlight Air",
+      "zh": "Sunlight Air",
+      "zhHant": "Sunlight Air",
+      "category": "lifestyle",
+      "names": [
+        "sunlightair.ph"
+      ]
+    },
+    {
+      "id": "vietravel-airlines",
+      "name": "Vietravel Airlines",
+      "zh": "越旅航空",
+      "zhHant": "越旅航空",
+      "category": "lifestyle",
+      "names": [
+        "vietravelairlines.com"
+      ]
+    },
+    {
+      "id": "bbn-airlines-indonesia",
+      "name": "BBN Airlines Indonesia",
+      "zh": "BBN Airlines Indonesia",
+      "zhHant": "BBN Airlines Indonesia",
+      "category": "lifestyle"
+    },
+    {
+      "id": "shirak-avia",
+      "name": "Shirak Avia",
+      "zh": "Shirak Avia",
+      "zhHant": "Shirak Avia",
+      "category": "lifestyle",
+      "names": [
+        "shirakavia.am"
+      ]
+    },
+    {
+      "id": "pattaya-airways",
+      "name": "Pattaya Airways",
+      "zh": "Pattaya Airways",
+      "zhHant": "Pattaya Airways",
+      "category": "lifestyle",
+      "names": [
+        "pattayaairways.com"
+      ]
+    },
+    {
+      "id": "tianjin-air-cargo",
+      "name": "Tianjin Air Cargo",
+      "zh": "天津货运航空",
+      "zhHant": "天津貨運航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "beond",
+      "name": "Beond",
+      "zh": "Beond",
+      "zhHant": "Beond",
+      "category": "lifestyle",
+      "names": [
+        "flybeond.com"
+      ]
+    },
+    {
+      "id": "geo-sky",
+      "name": "Geo Sky",
+      "zh": "Geo Sky",
+      "zhHant": "Geo Sky",
+      "category": "lifestyle",
+      "names": [
+        "geosky.ge"
+      ]
+    },
+    {
+      "id": "camex-airlines",
+      "name": "Camex Airlines",
+      "zh": "Camex Airlines",
+      "zhHant": "Camex Airlines",
+      "category": "lifestyle",
+      "names": [
+        "camexairlines.com"
+      ]
+    },
+    {
+      "id": "humo-air",
+      "name": "Humo Air",
+      "zh": "Humo Air",
+      "zhHant": "Humo Air",
+      "category": "lifestyle",
+      "names": [
+        "humoair.uz"
+      ]
+    },
+    {
+      "id": "tezjet",
+      "name": "TezJet",
+      "zh": "TezJet",
+      "zhHant": "TezJet",
+      "category": "lifestyle",
+      "names": [
+        "tezjet.kg"
+      ]
+    },
+    {
+      "id": "skytrans",
+      "name": "Skytrans",
+      "zh": "Skytrans",
+      "zhHant": "Skytrans",
+      "category": "lifestyle",
+      "names": [
+        "skytrans.com.au"
+      ]
+    },
+    {
+      "id": "aero-nomad-airlines",
+      "name": "Aero Nomad Airlines",
+      "zh": "Aero Nomad Airlines",
+      "zhHant": "Aero Nomad Airlines",
+      "category": "lifestyle",
+      "names": [
+        "aeronomad.kg"
+      ]
     }
   ]
 }

@@ -1,0 +1,72 @@
+{
+  "air-samarkand": {
+    "iata": [
+      "9S"
+    ],
+    "icao": [
+      "UZS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9S"
+    ],
+    "checked": "2026-12-27"
+  },
+  "centrum-air": {
+    "iata": [
+      "C6"
+    ],
+    "icao": [
+      "MFX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=C6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "humo-air": {
+    "icao": [
+      "USW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qanot-sharq": {
+    "iata": [
+      "HH"
+    ],
+    "icao": [
+      "QNT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "silk-avia": {
+    "icao": [
+      "USA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uzbekistan-airways": {
+    "iata": [
+      "HY"
+    ],
+    "icao": [
+      "UZB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HY"
+    ],
+    "checked": "2026-12-27"
+  }
+}

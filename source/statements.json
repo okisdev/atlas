@@ -276,14 +276,14 @@
     "^加拿大航空"
   ],
   "air-china": [
-    "^AIR CHINA",
+    "^AIR CHINA(?! ?CARGO)",
     "^中国国际航空"
   ],
   "air-france": [
     "^AIR FRANCE"
   ],
   "air-india": [
-    "^AIR ?INDIA\\b",
+    "^AIR ?INDIA\\b(?! ?EXPRESS)",
     "^印度航空"
   ],
   "air-macau": [
@@ -2015,7 +2015,7 @@
     "^中海物业"
   ],
   "china-post": [
-    "^中国邮政(?!储蓄|速递)"
+    "^中国邮政(?!储蓄|速递|航空)"
   ],
   "china-railway": [
     "12306",
@@ -5410,7 +5410,7 @@
     "^网银国际购",
     "JINGDONG",
     "^JD\\b(?! (SPORTS|HEALTH|BAITIAO|JINGXI|CLOUD|AUTO|LOGISTICS|MOBILE))",
-    "^江苏京东"
+    "^江苏京东(?!货运航空)"
   ],
   "jd-auto": [
     "^【?京东养车"
@@ -9442,7 +9442,7 @@
     "^旧金山纪事报"
   ],
   "sf-express": [
-    "^顺丰(?!优选)",
+    "^顺丰(?!优选|航空)",
     "深圳市顺丰"
   ],
   "sfbest": [
@@ -9954,7 +9954,7 @@
   ],
   "spring-airlines": [
     "^SPRING AIR",
-    "^春秋航空"
+    "^春秋航空(?!日本)"
   ],
   "springer-nature": [
     "^(SPRINGER|NATURE PUB)"
@@ -11447,7 +11447,7 @@
     "(?:^维也纳(国际|智好|好眠)?酒店)(?!.*(停车|车场))"
   ],
   "vietjet": [
-    "^VIETJET"
+    "^VIETJET(?! ?QAZAQSTAN)"
   ],
   "vietnam-airlines": [
     "^VIETNAM AIR"
@@ -12040,7 +12040,7 @@
     "^西贝"
   ],
   "ximalaya": [
-    "^喜马拉雅"
+    "^喜马拉雅(?!航空)"
   ],
   "xin-rong-ji": [
     "^XIN ?RONG ?JI\\b",
@@ -12300,7 +12300,7 @@
     "^有赞"
   ],
   "yto": [
-    "^圆通"
+    "^圆通(?!航空)"
   ],
   "yu-you": [
     "^YU ?YOU\\b",

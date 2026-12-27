@@ -8,7 +8,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q822614"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AS"
     ],
     "checked": "2026-12-27"
   },
@@ -21,7 +21,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1319601"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=G4"
     ],
     "checked": "2026-12-27"
   },
@@ -34,7 +34,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q32396"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AA"
     ],
     "checked": "2026-12-27"
   },
@@ -47,7 +47,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q8045045"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XP"
     ],
     "checked": "2026-12-27"
   },
@@ -60,7 +60,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q55641146"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MX"
     ],
     "checked": "2026-12-27"
   },
@@ -73,7 +73,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q188920"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DL"
     ],
     "checked": "2026-12-27"
   },
@@ -86,7 +86,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1139541"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=F9"
     ],
     "checked": "2026-12-27"
   },
@@ -99,7 +99,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q642610"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HA"
     ],
     "checked": "2026-12-27"
   },
@@ -112,7 +112,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q161086"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=B6"
     ],
     "checked": "2026-12-27"
   },
@@ -125,7 +125,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q503308"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WN"
     ],
     "checked": "2026-12-27"
   },
@@ -138,7 +138,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q174769"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UA"
     ],
     "checked": "2026-12-27"
   }

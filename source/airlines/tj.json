@@ -1,0 +1,37 @@
+{
+  "asian-express-airline": {
+    "icao": [
+      "TXP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "somon-air": {
+    "iata": [
+      "SZ"
+    ],
+    "icao": [
+      "SMR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tajik-air": {
+    "iata": [
+      "7J"
+    ],
+    "icao": [
+      "TJK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7J"
+    ],
+    "checked": "2026-12-27"
+  }
+}
