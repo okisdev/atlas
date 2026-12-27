@@ -2,7 +2,7 @@ import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import { ChevronLeftIcon, ChevronRightIcon, XIcon } from '@mokiea/react/icon';
 import { useMemo, type CSSProperties, type ReactNode } from 'react';
-import { aboutOf, isAt, NOWHERE, placeName, typeName, type Brand, type Directory, type Match } from './directory.ts';
+import { aboutOf, BASE, isAt, NOWHERE, placeName, typeName, type Brand, type Directory, type Match } from './directory.ts';
 import { ALL_KINDS, kindOf, type Kind } from './kinds.ts';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
@@ -50,6 +50,7 @@ export function Head({ title, note, mark, back, go }: { title: string; note?: Re
 export function Kinds({ directory, route, go }: Shared) {
   const { place } = route;
   const words = useWords();
+  const networks = place ? directory.networks[place] : undefined;
   const counts = useMemo(() => {
     const totals = new Map<Kind, number>();
     for (const brand of directory.brands) if (isAt(brand, place)) totals.set(kindOf(brand), (totals.get(kindOf(brand)) ?? 0) + 1);
@@ -57,7 +58,7 @@ export function Kinds({ directory, route, go }: Shared) {
   }, [directory, place]);
   return (
     <>
-      {place && <Head title={placeName(place, words)} go={go} />}
+      {place && <Head title={placeName(place, words)} note={networks && <a href={`/latest/networks/countries/${place}.txt`}>{words.ranges(networks)}</a>} go={go} />}
       <nav className="chips" aria-label={words.kinds}>
         {ALL_KINDS.filter((kind) => counts.has(kind)).map((kind, index) => <Go key={kind.id} style={turn(index)} to={{ place, kind: kind.id }} go={go}>{words.kind[kind.id]}{place && <span>{counts.get(kind)}</span>}</Go>)}
       </nav>
@@ -138,6 +139,7 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
           <Fact label={words.networkCode} values={[...new Set(runs.flatMap(({ plmns }) => plmns))]} />
           <Fact label={words.asNumber} values={[...new Set(runs.flatMap(({ asns }) => asns.map((asn) => `AS${asn}`)))]} />
         </>}
+        <Fact label={words.addresses} values={(brand.networks ?? []).map(({ file }) => `${BASE}${file}`)} href={(address) => address.replace(BASE, '/latest/')} show={(address) => words.ranges(brand.networks!.find(({ file }) => address.endsWith(file))!.total)} />
       </dl>
       {spread && (
         <section>

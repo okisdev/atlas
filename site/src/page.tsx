@@ -3,6 +3,7 @@ import { SearchIcon, XIcon } from '@mokiea/react/icon';
 import { Kbd, useShortcut } from '@mokiea/react/kbd';
 import * as Menu from '@mokiea/react/menu';
 import { lazy, Suspense, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import { Address, addressIn } from './address.tsx';
 import { Contacts, Files } from './files.tsx';
 import { search, type Directory } from './directory.ts';
 import { Fold } from './fold.tsx';
@@ -37,7 +38,8 @@ export function Page() {
   const [failed, setFailed] = useState(false);
   const field = useRef<HTMLInputElement>(null);
   const settled = useDeferredValue(query);
-  const matches = useMemo(() => (directory ? search(directory, settled) : []), [directory, settled]);
+  const ip = addressIn(settled);
+  const matches = useMemo(() => (directory && !ip ? search(directory, settled) : []), [directory, ip, settled]);
   const brand = useMemo(() => (route.id ? directory?.brands.find(({ id }) => id === route.id) : undefined), [directory, route.id]);
   const kind = ALL_KINDS.find(({ id }) => id === route.kind);
 
@@ -67,7 +69,7 @@ export function Page() {
     : !directory
       ? undefined
       : settled.trim()
-        ? <Results directory={directory} matches={matches} onPick={visit} />
+        ? ip ? <Address ip={ip} directory={directory} onPick={visit} /> : <Results directory={directory} matches={matches} onPick={visit} />
         : route.data
           ? route.data === 'contacts' ? <Contacts {...shared} /> : <Files {...shared} />
           : brand
