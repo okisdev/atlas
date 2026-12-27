@@ -1,0 +1,7 @@
+{
+  "BBM": {"icao":"VDBG","type":"medium","name":"Battambang Airport","zh":"马德望机场","zhHant":"馬德望機場","city":{"name":"Battambang","zh":"马德望","zhHant":"馬德望"},"position":[103.224,13.0956]},
+  "DSY": {"icao":"VDDS","type":"large","name":"Dara Sakor International Airport","zh":"七星海国际机场","zhHant":"七星海國際機場","city":{"name":"Koh Kong","zh":"戈公","zhHant":"戈公"},"position":[103.2267,10.9142]},
+  "KOS": {"icao":"VDSV","type":"large","name":"Sihanouk International Airport","zh":"西哈努克国际机场","zhHant":"西哈努克國際機場","city":{"name":"Sihanoukville","zh":"西哈努克港","zhHant":"西哈努克港"},"position":[103.6321,10.5706]},
+  "KTI": {"icao":"VDTI","type":"large","name":"Techo International Airport","zh":"德崇国际机场","zhHant":"德崇國際機場","city":{"name":"Phnom Penh","zh":"金边","zhHant":"金邊"},"position":[104.9213,11.36]},
+  "SAI": {"icao":"VDSA","type":"large","name":"Siem Reap-Angkor International Airport","zh":"暹粒吴哥国际机场","zhHant":"暹粒吳哥國際機場","city":{"name":"Siem Reap","zh":"暹粒","zhHant":"暹粒"},"position":[104.2238,13.3697]}
+}
