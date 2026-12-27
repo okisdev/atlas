@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "eutelsat-group",
+    "name": "Eutelsat Group",
+    "zh": "Eutelsat Group",
+    "zhHant": "Eutelsat Group"
+  },
+  "services": [
+    {
+      "id": "eutelsat",
+      "name": "Eutelsat",
+      "zh": "欧洲通信卫星公司",
+      "zhHant": "歐洲通信衛星公司",
+      "category": "lifestyle",
+      "names": [
+        "eutelsat.com"
+      ]
+    },
+    {
+      "id": "konnect",
+      "name": "Eutelsat Konnect",
+      "zh": "Eutelsat Konnect",
+      "zhHant": "Eutelsat Konnect",
+      "category": "lifestyle",
+      "names": [
+        "konnect.com"
+      ]
+    }
+  ]
+}

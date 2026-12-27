@@ -45,6 +45,16 @@
       "names": [
         "sure.io"
       ]
+    },
+    {
+      "id": "sure",
+      "name": "Sure",
+      "zh": "Sure",
+      "zhHant": "Sure",
+      "category": "lifestyle",
+      "names": [
+        "sure.com"
+      ]
     }
   ]
 }

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "post-lu",
+    "name": "POST Luxembourg",
+    "zh": "POST Luxembourg",
+    "zhHant": "POST Luxembourg"
+  },
+  "services": [
+    {
+      "id": "post-lu",
+      "name": "POST Luxembourg",
+      "zh": "POST 卢森堡",
+      "zhHant": "POST 盧森堡",
+      "category": "lifestyle",
+      "names": [
+        "post.lu"
+      ]
+    },
+    {
+      "id": "visual-online",
+      "name": "Visual Online",
+      "zh": "Visual Online",
+      "zhHant": "Visual Online",
+      "category": "lifestyle",
+      "names": [
+        "vo.lu"
+      ]
+    }
+  ]
+}

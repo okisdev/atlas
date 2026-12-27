@@ -1,0 +1,904 @@
+{
+  "12-ru": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://12.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "alfa-mobile-ru": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "beeline-ru"
+    ],
+    "plmns": [
+      "25019"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "altegrosky": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://altegrosky.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "arctic-telecom-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42521
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "baikal-teleport": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      59616
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bclan": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25591
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "beeline-ru": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25099"
+    ],
+    "asns": [
+      8402
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bezlimit": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "beeline-ru"
+    ],
+    "sources": [
+      "https://bezlimit.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bobr-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      204735
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "capital-telecom-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      48249
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dantser": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      52015
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dom-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      20807,
+      50498
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ekran-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      196742
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "elektrosvyaz-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      44391
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "elit-tv-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      58096
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "export-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43598
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gazprom-space-systems": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://gazpromcosmos.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gazprombank-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t2-ru"
+    ],
+    "sources": [
+      "https://gpbmobile.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hasnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      57990
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "home-telecom-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      201624
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "homenet-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43714
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inetcom-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35598
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "infolan": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      48416
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iridium": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://iridium.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kolpinonet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      47211
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "komfort-21-vek": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      197152
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kvant-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43727
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lancronix": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      48209
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "letai": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://letai.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mastertel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      29226
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "matrix-mobile-ru": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://matrixmobile.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mcn-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t2-ru"
+    ],
+    "sources": [
+      "https://mcn.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "megafon": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25002"
+    ],
+    "asns": [
+      12714,
+      20632,
+      31163
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "metroset": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      50923
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mgts": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mts-ru"
+    ],
+    "asns": [
+      25513
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "miatel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "25016"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "motiv-ru": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://motivtelecom.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mts-ru": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25001"
+    ],
+    "asns": [
+      8359,
+      49350
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtt-ru": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://mtt.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nauka-svyaz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8641
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "neo-telekom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://neotele.com.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netone-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      196695
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "next-mobile-ru": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://nextmobile.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pochta-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "beeline-ru"
+    ],
+    "sources": [
+      "https://pochta.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "r-line-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      47895
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "recom-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43521
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "redcom-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8749
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "reinfocom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43465
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rostelecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t2-ru"
+    ],
+    "asns": [
+      12389,
+      34974,
+      42610
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "russkaya-kompaniya": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15493
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ryadkom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      215247
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sbermobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t2-ru",
+      "megafon"
+    ],
+    "plmns": [
+      "25050"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sensat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://sensat.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "seven-sky": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      29124
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sever-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      60139
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sibirskiy-medved": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      210616
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-engineering": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      50254
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skylink-ru": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://skylink.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "solidarnost-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "beeline-ru"
+    ],
+    "sources": [
+      "https://solidarnost.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink-moscow": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      34602
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "t-bank-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t2-ru",
+      "mts-ru",
+      "beeline-ru"
+    ],
+    "plmns": [
+      "25062"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "t2-ru": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25020"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "technet-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      58006
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecorp-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      210447
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teleport-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8334
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "terabit-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      206803
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "thuraya": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://thuraya.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ttk-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      16285
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vainakh-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://vt.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vtb-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t2-ru"
+    ],
+    "plmns": [
+      "25026"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vtc-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://voentelecom.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yota": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "megafon"
+    ],
+    "plmns": [
+      "25011"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zencom-ru": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      28736
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

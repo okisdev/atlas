@@ -1,0 +1,418 @@
+{
+  "avonet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://avonet.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bleskmobil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-cz"
+    ],
+    "sources": [
+      "https://bleskmobil.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cd-telematika": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25512
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cetin-cz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      28725
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coop-mobil-cz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-cz"
+    ],
+    "sources": [
+      "https://coopmobil.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cra-cz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25248
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cznet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cznet.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dragon-internet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15614
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "edera": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42306
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fayn": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://fayn.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freetel-cz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8251
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gomobil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile-cz"
+    ],
+    "sources": [
+      "https://gomobil.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ha-loo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://ha-loo.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "isp-alliance": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      47232
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kaktus-cz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile-cz"
+    ],
+    "sources": [
+      "https://mujkaktus.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lama-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-cz"
+    ],
+    "sources": [
+      "https://lamamobile.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "m-soft": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      28972
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobil-cz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile-cz"
+    ],
+    "sources": [
+      "https://mobil.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobil-od-cez": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-cz"
+    ],
+    "sources": [
+      "https://cez.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nej-cz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://nej.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nordic-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23004"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "o2-cz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23002"
+    ],
+    "asns": [
+      5610,
+      16246
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "odorik": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile-cz"
+    ],
+    "sources": [
+      "https://odorik.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oskarta": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-cz"
+    ],
+    "sources": [
+      "https://oskarta.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "poda": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23005"
+    ],
+    "asns": [
+      30764,
+      196735
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "quantcom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      29208
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starnet-cz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      44489
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "t-mobile-cz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23001",
+      "23007"
+    ],
+    "asns": [
+      13036
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tesco-mobile-cz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-cz"
+    ],
+    "sources": [
+      "https://tescomobile.cz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tlapnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      204666
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "united-networks-cz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      197296
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-cz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23003"
+    ],
+    "asns": [
+      16019
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

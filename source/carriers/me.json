@@ -1,0 +1,65 @@
+{
+  "crnogorski-telekom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29702"
+    ],
+    "asns": [
+      8585
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtel-me": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29703"
+    ],
+    "asns": [
+      43940
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "one-me": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29701"
+    ],
+    "asns": [
+      15397
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telemach-me": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43846
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

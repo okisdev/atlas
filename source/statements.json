@@ -592,7 +592,7 @@
     "盛捷.*服务公寓"
   ],
   "asda": [
-    "^ASDA\\b"
+    "^ASDA\\b(?! MOBILE)"
   ],
   "ashley": [
     "^ASHLEY (FURN|HOME)"
@@ -644,7 +644,7 @@
     "^亚朵"
   ],
   "att": [
-    "^AT ?& ?T\\b",
+    "^AT ?& ?T\\b(?! (MEXICO|墨西哥|PUERTO))",
     "^ATT\\*"
   ],
   "au-kddi": [
@@ -1731,7 +1731,7 @@
     "^CAROUSELL"
   ],
   "carrefour": [
-    "^CARREFOUR",
+    "^CARREFOUR(?! MOBILE)",
     "^家乐福"
   ],
   "carsome": [
@@ -2044,7 +2044,7 @@
     "^国家金库"
   ],
   "china-telecom": [
-    "^中国电信(?!香港|澳门|国际)"
+    "^中国电信(?!香港|澳门|国际|加拿大)"
   ],
   "china-tobacco": [
     "^CHINA ?TOBACCO\\b",
@@ -2202,7 +2202,7 @@
     "^东荟城(?!.*(停车|车场))"
   ],
   "cityline": [
-    "^CITYLINE"
+    "^CITYLINE(?! MARIUPOL)"
   ],
   "citypass": [
     "^CITYPASS"
@@ -2932,7 +2932,7 @@
     "^蒂普提克"
   ],
   "directv": [
-    "^DIRECTV"
+    "^DIRECTV(?! (LATIN|PUERTO|波多黎各|VENEZUELA))"
   ],
   "discogs": [
     "^DISCOGS"
@@ -4972,7 +4972,7 @@
     "^HOTTO ?MOTTO\\b"
   ],
   "hotwire": [
-    "^HOTWIRE"
+    "^HOTWIRE(?! COMMUNICATIONS)"
   ],
   "house730": [
     "^HOUSE730\\b"
@@ -5977,7 +5977,7 @@
     "^KRISPY KREME"
   ],
   "kroger": [
-    "^KROGER\\b"
+    "^KROGER\\b(?! WIRELESS)"
   ],
   "kuaidi100": [
     "^快递100"
@@ -6314,7 +6314,7 @@
     "^立白(集团|官方)"
   ],
   "lidl": [
-    "^LIDL\\b"
+    "^LIDL\\b(?! CONNECT)"
   ],
   "liepin": [
     "^猎聘"
@@ -7212,7 +7212,7 @@
     "^MOONPIG\\b"
   ],
   "moov": [
-    "^MOOV\\b"
+    "^MOOV\\b(?! (AFRICA|GABON))"
   ],
   "morgan-stanley": [
     "^MORGAN ?STANLEY\\b",
@@ -7706,7 +7706,7 @@
     "^诺和诺德"
   ],
   "novotel": [
-    "^NOVOTEL\\b",
+    "^NOVOTEL\\b(?! BOSNIA)",
     "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*诺富特"
   ],
   "now-tv": [
@@ -9297,7 +9297,7 @@
     "^盛宝银行"
   ],
   "sbb": [
-    "^SBB\\b"
+    "^SBB\\b(?! (SERBIA|塞尔维亚|塞爾維亞))"
   ],
   "sbi-securities": [
     "^SBI ?SECURITIES\\b"
@@ -9428,7 +9428,7 @@
     "^SETAPP"
   ],
   "seven-eleven": [
-    "^7-? ?ELEVEN",
+    "^7-? ?ELEVEN(?! SPEAKOUT)",
     "^SEVEN-? ?ELEVEN",
     "^KOREA SEVEN",
     "赛壹便利"
@@ -9610,7 +9610,7 @@
     "^SHOPIFY\\*"
   ],
   "shoprite": [
-    "^SHOPRITE"
+    "^SHOPRITE(?! K'?NECT)"
   ],
   "shouqi": [
     "^首汽约车"
@@ -10049,7 +10049,7 @@
     "^STARLING ?BANK\\b"
   ],
   "starlink": [
-    "^STARLINK"
+    "^STARLINK(?! MOSCOW)"
   ],
   "starlux": [
     "^STARLUX"
@@ -10250,7 +10250,7 @@
     "^SUPERCUTS\\b"
   ],
   "superdrug": [
-    "^SUPERDRUG\\b"
+    "^SUPERDRUG\\b(?! MOBILE)"
   ],
   "superdry": [
     "^SUPERDRY\\b",
@@ -10356,7 +10356,7 @@
     "^深圳大学(?!.*(出版|医院|附属))"
   ],
   "t-mobile": [
-    "^T-?MOBILE"
+    "^T-?MOBILE\\b(?! (CZECH|POLAND|POLSKA|捷克|波兰|波蘭|NETHERLANDS|NEDERLAND|AUSTRIA|CROATIA|HUNGARY|SLOVAKIA|MACEDONIA|MONTENEGRO|ALBANIA|ROMANIA))"
   ],
   "t-rowe-price": [
     "^T\\. ?ROWE ?PRICE\\b"
@@ -10572,7 +10572,7 @@
     "^TERMINIX"
   ],
   "tesco": [
-    "^TESCO\\b"
+    "^TESCO\\b(?! MOBILE)"
   ],
   "tesla": [
     "特斯拉",
@@ -11515,7 +11515,7 @@
   ],
   "vodafone": [
     "^VODAFONE\\b(?! (?!UK\\b|LTD\\b|LIMITED\\b)\\p{L})",
-    "^沃达丰"
+    "^沃达丰(?!\\p{Script=Han})"
   ],
   "vogue": [
     "^VOGUE (MAG|SUB)"
@@ -11598,7 +11598,7 @@
   ],
   "walmart": [
     "^沃尔玛",
-    "^WAL-?MART"
+    "^WAL-?MART(?! FAMILY MOBILE)"
   ],
   "walt-disney-world": [
     "^(WALT )?DISNEY ?WORLD"
@@ -11978,7 +11978,7 @@
     "^XERO\\b"
   ],
   "xfinity": [
-    "^(COMCAST|XFINITY)"
+    "^(COMCAST|XFINITY)(?! SRL)"
   ],
   "xgimi": [
     "^XGIMI",

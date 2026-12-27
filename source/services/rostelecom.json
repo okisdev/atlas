@@ -1,0 +1,52 @@
+{
+  "owner": {
+    "id": "rostelecom",
+    "name": "Rostelecom",
+    "zh": "Rostelecom",
+    "zhHant": "Rostelecom"
+  },
+  "services": [
+    {
+      "id": "skylink-ru",
+      "name": "Skylink Russia",
+      "zh": "Skylink 俄罗斯",
+      "zhHant": "Skylink 俄羅斯",
+      "category": "lifestyle",
+      "names": [
+        "skylink.ru"
+      ]
+    },
+    {
+      "id": "t2-ru",
+      "name": "t2 Russia",
+      "zh": "t2 俄罗斯",
+      "zhHant": "t2 俄羅斯",
+      "category": "lifestyle",
+      "names": [
+        "t2.ru"
+      ]
+    },
+    {
+      "id": "rostelecom",
+      "name": "Rostelecom",
+      "zh": "俄罗斯电信",
+      "zhHant": "俄羅斯電信",
+      "category": "lifestyle",
+      "names": [
+        "rt.ru",
+        "rostelecom.ru"
+      ]
+    },
+    {
+      "id": "sensat",
+      "name": "SenSat",
+      "zh": "SenSat",
+      "zhHant": "SenSat",
+      "category": "lifestyle",
+      "names": [
+        "sensat.ru",
+        "rtcomm.ru"
+      ]
+    }
+  ]
+}

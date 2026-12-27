@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "netcologne",
+    "name": "NetCologne",
+    "zh": "NetCologne",
+    "zhHant": "NetCologne"
+  },
+  "services": [
+    {
+      "id": "netcologne",
+      "name": "NetCologne",
+      "zh": "NetCologne",
+      "zhHant": "NetCologne",
+      "category": "lifestyle",
+      "names": [
+        "netcologne.de"
+      ]
+    },
+    {
+      "id": "net-aachen",
+      "name": "NetAachen",
+      "zh": "NetAachen",
+      "zhHant": "NetAachen",
+      "category": "lifestyle",
+      "names": [
+        "netaachen.de"
+      ]
+    }
+  ]
+}

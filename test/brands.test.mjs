@@ -183,7 +183,6 @@ for (const [name, path, change, message] of [
   ['a carrier that is no telecom brand', 'carriers/hk.json', (value) => { value.ikea = carrier(); }, /ikea: needs a merchant entry of type telecom/],
   ['a network code of two carriers', 'carriers/hk.json', (value) => { value.hkbn.plmns = ['45406']; }, /PLMN 45406 already belongs to/],
   ['an AS number of two carriers', 'carriers/hk.json', (value) => { value.smartone.asns = [9808]; }, /AS9808 already belongs to/],
-  ['a network code that starts another', 'carriers/hk.json', (value) => { value.smartone.plmns.push('454060'); }, /45406 is the start of PLMN 454060/],
   ['a network code written as a number', 'carriers/hk.json', (value) => { value.smartone.plmns = [45406]; }, /plmns must be distinct strings/],
   ['a network code of another territory', 'carriers/hk.json', (value) => { value.smartone.plmns = ['46099']; }, /46099 has a country code of another territory/],
   ['hosts of a network operator', 'carriers/hk.json', (value) => { value.smartone.hosts = ['csl']; }, /only a virtual operator has hosts/],

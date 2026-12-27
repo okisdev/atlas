@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "proximus-group",
+    "name": "Proximus Group",
+    "zh": "Proximus Group",
+    "zhHant": "Proximus Group"
+  },
+  "services": [
+    {
+      "id": "proximus",
+      "name": "Proximus",
+      "zh": "Proximus",
+      "zhHant": "Proximus",
+      "category": "lifestyle",
+      "names": [
+        "proximus.be"
+      ]
+    },
+    {
+      "id": "mobile-vikings-be",
+      "name": "Mobile Vikings Belgium",
+      "zh": "Mobile Vikings 比利时",
+      "zhHant": "Mobile Vikings 比利時",
+      "category": "lifestyle",
+      "names": [
+        "mobilevikings.be"
+      ]
+    },
+    {
+      "id": "scarlet-be",
+      "name": "Scarlet Belgium",
+      "zh": "Scarlet 比利时",
+      "zhHant": "Scarlet 比利時",
+      "category": "lifestyle",
+      "names": [
+        "scarlet.be"
+      ]
+    },
+    {
+      "id": "tango-lu",
+      "name": "Tango Luxembourg",
+      "zh": "Tango 卢森堡",
+      "zhHant": "Tango 盧森堡",
+      "category": "lifestyle",
+      "names": [
+        "tango.lu"
+      ]
+    }
+  ]
+}

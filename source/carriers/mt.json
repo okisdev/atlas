@@ -1,0 +1,62 @@
+{
+  "epic-mt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "27801"
+    ],
+    "asns": [
+      33874
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "go-mt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "27821"
+    ],
+    "asns": [
+      15735
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "melita": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "27877"
+    ],
+    "asns": [
+      12709
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

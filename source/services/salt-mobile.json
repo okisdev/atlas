@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "salt-mobile",
+    "name": "Salt Mobile",
+    "zh": "Salt Mobile",
+    "zhHant": "Salt Mobile"
+  },
+  "services": [
+    {
+      "id": "salt-ch",
+      "name": "Salt Switzerland",
+      "zh": "Salt 瑞士",
+      "zhHant": "Salt 瑞士",
+      "category": "lifestyle",
+      "names": [
+        "salt.ch"
+      ]
+    },
+    {
+      "id": "gomo-ch",
+      "name": "GoMo Switzerland",
+      "zh": "GoMo 瑞士",
+      "zhHant": "GoMo 瑞士",
+      "category": "lifestyle",
+      "names": [
+        "go-mo.ch"
+      ]
+    },
+    {
+      "id": "7acht",
+      "name": "7acht",
+      "zh": "7acht",
+      "zhHant": "7acht",
+      "category": "lifestyle",
+      "names": [
+        "7acht.li"
+      ]
+    }
+  ]
+}

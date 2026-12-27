@@ -1,0 +1,117 @@
+{
+  "cablenet-cy": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28022"
+    ],
+    "asns": [
+      35432
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cosmos-wireless": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      204592
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cyta": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28001"
+    ],
+    "asns": [
+      6866
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "epic-cy": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28010"
+    ],
+    "asns": [
+      15805
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kktcell": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      47883
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "primetel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28020"
+    ],
+    "asns": [
+      8544
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telsim-cy": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      62211
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

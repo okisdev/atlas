@@ -25,6 +25,16 @@
       "names": [
         "superonline.net"
       ]
+    },
+    {
+      "id": "kktcell",
+      "name": "Kuzey Kıbrıs Turkcell",
+      "zh": "Kuzey Kıbrıs Turkcell",
+      "zhHant": "Kuzey Kıbrıs Turkcell",
+      "category": "lifestyle",
+      "names": [
+        "kktcell.com"
+      ]
     }
   ]
 }

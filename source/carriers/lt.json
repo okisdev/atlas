@@ -1,0 +1,251 @@
+{
+  "balticum": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39007
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bite-lt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24602"
+    ],
+    "asns": [
+      13194
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cgates": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      21412,
+      34857
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "csc-telecom-lt": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://csc.lt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ecofon": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      62179
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ezys": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telia-lt"
+    ],
+    "sources": [
+      "https://ezys.lt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fastlink-lt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43700
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "init-lt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24852,
+      24877
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kis-lt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25190
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kli-lt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43627
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "labas": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bite-lt"
+    ],
+    "sources": [
+      "https://labas.lt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "magnetukas": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://magnetukas.lt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mediafon": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://mediafon.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "penki": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      21211
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pildyk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tele2-lt"
+    ],
+    "sources": [
+      "https://pildyk.lt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "splius": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25406
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tele2-lt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24603"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teledema": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bite-lt"
+    ],
+    "sources": [
+      "https://teledema.lt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telia-lt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24601"
+    ],
+    "asns": [
+      8764
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

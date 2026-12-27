@@ -1,0 +1,331 @@
+{
+  "owner": {
+    "id": "orange-group",
+    "name": "Orange Group",
+    "zh": "Orange 集团",
+    "zhHant": "Orange 集團"
+  },
+  "services": [
+    {
+      "id": "orange-jo",
+      "name": "Orange Jordan",
+      "zh": "Orange 约旦",
+      "zhHant": "Orange 約旦",
+      "category": "lifestyle",
+      "names": [
+        "orange.jo"
+      ]
+    },
+    {
+      "id": "voo",
+      "name": "VOO",
+      "zh": "VOO",
+      "zhHant": "VOO",
+      "category": "lifestyle",
+      "names": [
+        "voo.be"
+      ]
+    },
+    {
+      "id": "orange-be",
+      "name": "Orange Belgium",
+      "zh": "Orange 比利时",
+      "zhHant": "Orange 比利時",
+      "category": "lifestyle",
+      "names": [
+        "orange.be"
+      ]
+    },
+    {
+      "id": "hey-telecom",
+      "name": "hey! telecom",
+      "zh": "hey! telecom",
+      "zhHant": "hey! telecom",
+      "category": "lifestyle",
+      "names": [
+        "heytelecom.be"
+      ]
+    },
+    {
+      "id": "orange-es",
+      "name": "Orange Spain",
+      "zh": "Orange 西班牙",
+      "zhHant": "Orange 西班牙",
+      "category": "lifestyle",
+      "names": [
+        "orange.es"
+      ]
+    },
+    {
+      "id": "yoigo",
+      "name": "Yoigo",
+      "zh": "Yoigo",
+      "zhHant": "Yoigo",
+      "category": "lifestyle",
+      "names": [
+        "yoigo.com"
+      ]
+    },
+    {
+      "id": "euskaltel",
+      "name": "Euskaltel",
+      "zh": "Euskaltel",
+      "zhHant": "Euskaltel",
+      "category": "lifestyle",
+      "names": [
+        "euskaltel.com"
+      ]
+    },
+    {
+      "id": "telecable-es",
+      "name": "Telecable Spain",
+      "zh": "Telecable 西班牙",
+      "zhHant": "Telecable 西班牙",
+      "category": "lifestyle",
+      "names": [
+        "telecable.es"
+      ]
+    },
+    {
+      "id": "r-galicia",
+      "name": "R",
+      "zh": "R",
+      "zhHant": "R",
+      "category": "lifestyle",
+      "names": [
+        "mundo-r.com"
+      ]
+    },
+    {
+      "id": "simyo-es",
+      "name": "simyo Spain",
+      "zh": "simyo 西班牙",
+      "zhHant": "simyo 西班牙",
+      "category": "lifestyle",
+      "names": [
+        "simyo.es"
+      ]
+    },
+    {
+      "id": "masmovil-es",
+      "name": "MÁSMÓVIL Spain",
+      "zh": "MÁSMÓVIL 西班牙",
+      "zhHant": "MÁSMÓVIL 西班牙",
+      "category": "lifestyle",
+      "names": [
+        "masmovil.es"
+      ]
+    },
+    {
+      "id": "jazztel",
+      "name": "Jazztel",
+      "zh": "Jazztel",
+      "zhHant": "Jazztel",
+      "category": "lifestyle",
+      "names": [
+        "jazztel.com"
+      ]
+    },
+    {
+      "id": "pepephone",
+      "name": "Pepephone",
+      "zh": "Pepephone",
+      "zhHant": "Pepephone",
+      "category": "lifestyle",
+      "names": [
+        "pepephone.com"
+      ]
+    },
+    {
+      "id": "lebara-es",
+      "name": "Lebara Spain",
+      "zh": "Lebara 西班牙",
+      "zhHant": "Lebara 西班牙",
+      "category": "lifestyle",
+      "names": [
+        "lebara.es",
+        "lebaraspain.es"
+      ]
+    },
+    {
+      "id": "llamaya",
+      "name": "Llamaya",
+      "zh": "Llamaya",
+      "zhHant": "Llamaya",
+      "category": "lifestyle",
+      "names": [
+        "llamaya.com"
+      ]
+    },
+    {
+      "id": "guuk",
+      "name": "Guuk",
+      "zh": "Guuk",
+      "zhHant": "Guuk",
+      "category": "lifestyle",
+      "names": [
+        "guuk.com"
+      ]
+    },
+    {
+      "id": "embou",
+      "name": "Embou",
+      "zh": "Embou",
+      "zhHant": "Embou",
+      "category": "lifestyle",
+      "names": [
+        "embou.com"
+      ]
+    },
+    {
+      "id": "hits-mobile",
+      "name": "Hits Mobile",
+      "zh": "Hits Mobile",
+      "zhHant": "Hits Mobile",
+      "category": "lifestyle",
+      "names": [
+        "hitsmobile.es"
+      ]
+    },
+    {
+      "id": "sosh",
+      "name": "Sosh",
+      "zh": "Sosh",
+      "zhHant": "Sosh",
+      "category": "lifestyle",
+      "names": [
+        "sosh.fr"
+      ]
+    },
+    {
+      "id": "nordnet-fr",
+      "name": "Nordnet France",
+      "zh": "Nordnet 法国",
+      "zhHant": "Nordnet 法國",
+      "category": "lifestyle",
+      "names": [
+        "nordnet.com"
+      ]
+    },
+    {
+      "id": "orange-business",
+      "name": "Orange Business",
+      "zh": "Orange Business",
+      "zhHant": "Orange Business",
+      "category": "lifestyle",
+      "names": [
+        "orange-business.com"
+      ]
+    },
+    {
+      "id": "orange-lu",
+      "name": "Orange Luxembourg",
+      "zh": "Orange 卢森堡",
+      "zhHant": "Orange 盧森堡",
+      "category": "lifestyle",
+      "names": [
+        "orange.lu"
+      ]
+    },
+    {
+      "id": "populoos",
+      "name": "Populoos",
+      "zh": "Populoos",
+      "zhHant": "Populoos",
+      "category": "lifestyle",
+      "names": [
+        "populoos.es"
+      ]
+    },
+    {
+      "id": "orange-md",
+      "name": "Orange Moldova",
+      "zh": "Orange 摩尔多瓦",
+      "zhHant": "Orange 摩爾多瓦",
+      "category": "lifestyle",
+      "names": [
+        "orange.md"
+      ]
+    },
+    {
+      "id": "orange-ro",
+      "name": "Orange Romania",
+      "zh": "Orange 罗马尼亚",
+      "zhHant": "Orange 羅馬尼亞",
+      "category": "lifestyle",
+      "names": [
+        "orange.ro"
+      ]
+    },
+    {
+      "id": "yoxo-ro",
+      "name": "YOXO Romania",
+      "zh": "YOXO 罗马尼亚",
+      "zhHant": "YOXO 羅馬尼亞",
+      "category": "lifestyle",
+      "names": [
+        "yoxo.ro"
+      ]
+    },
+    {
+      "id": "nextgen-ro",
+      "name": "NextGen Communications",
+      "zh": "NextGen Communications",
+      "zhHant": "NextGen Communications",
+      "category": "lifestyle",
+      "names": [
+        "next-gen.ro"
+      ]
+    },
+    {
+      "id": "orange-sk",
+      "name": "Orange Slovakia",
+      "zh": "Orange 斯洛伐克",
+      "zhHant": "Orange 斯洛伐克",
+      "category": "lifestyle",
+      "names": [
+        "orange.sk"
+      ]
+    },
+    {
+      "id": "funfon",
+      "name": "FunFón",
+      "zh": "FunFón",
+      "zhHant": "FunFón",
+      "category": "lifestyle",
+      "names": [
+        "funfon.sk"
+      ]
+    },
+    {
+      "id": "orange-pl",
+      "name": "Orange Poland",
+      "zh": "Orange 波兰",
+      "zhHant": "Orange 波蘭",
+      "category": "lifestyle",
+      "names": [
+        "orange.pl"
+      ]
+    },
+    {
+      "id": "nju-mobile",
+      "name": "nju mobile",
+      "zh": "nju mobile",
+      "zhHant": "nju mobile",
+      "category": "lifestyle",
+      "names": [
+        "njumobile.pl"
+      ]
+    },
+    {
+      "id": "orange-flex",
+      "name": "Orange Flex",
+      "zh": "Orange Flex",
+      "zhHant": "Orange Flex",
+      "category": "lifestyle",
+      "names": [
+        "flex.orange.pl"
+      ]
+    }
+  ]
+}

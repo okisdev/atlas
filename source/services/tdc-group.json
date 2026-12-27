@@ -1,0 +1,71 @@
+{
+  "owner": {
+    "id": "tdc-group",
+    "name": "TDC Group",
+    "zh": "TDC Group",
+    "zhHant": "TDC Group"
+  },
+  "services": [
+    {
+      "id": "tdc",
+      "name": "TDC",
+      "zh": "TDC",
+      "zhHant": "TDC",
+      "category": "lifestyle",
+      "names": [
+        "tdc.dk",
+        "tdcnet.dk"
+      ]
+    },
+    {
+      "id": "yousee",
+      "name": "YouSee",
+      "zh": "YouSee",
+      "zhHant": "YouSee",
+      "category": "lifestyle",
+      "names": [
+        "yousee.dk"
+      ]
+    },
+    {
+      "id": "hiper-dk",
+      "name": "Hiper",
+      "zh": "Hiper",
+      "zhHant": "Hiper",
+      "category": "lifestyle",
+      "names": [
+        "hiper.dk"
+      ]
+    },
+    {
+      "id": "telmore",
+      "name": "Telmore",
+      "zh": "Telmore",
+      "zhHant": "Telmore",
+      "category": "lifestyle",
+      "names": [
+        "telmore.dk"
+      ]
+    },
+    {
+      "id": "eesy",
+      "name": "eesy",
+      "zh": "eesy",
+      "zhHant": "eesy",
+      "category": "lifestyle",
+      "names": [
+        "eesy.dk"
+      ]
+    },
+    {
+      "id": "relatel",
+      "name": "Relatel",
+      "zh": "Relatel",
+      "zhHant": "Relatel",
+      "category": "lifestyle",
+      "names": [
+        "relatel.dk"
+      ]
+    }
+  ]
+}

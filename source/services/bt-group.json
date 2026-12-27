@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "bt-group",
+    "name": "BT Group",
+    "zh": "英国电信集团",
+    "zhHant": "英國電信集團"
+  },
+  "services": [
+    {
+      "id": "bt-onephone",
+      "name": "BT One Phone",
+      "zh": "BT One Phone",
+      "zhHant": "BT One Phone",
+      "category": "lifestyle",
+      "names": [
+        "business.bt.com"
+      ]
+    },
+    {
+      "id": "plusnet",
+      "name": "Plusnet",
+      "zh": "Plusnet",
+      "zhHant": "Plusnet",
+      "category": "lifestyle",
+      "names": [
+        "plus.net"
+      ]
+    },
+    {
+      "id": "openreach",
+      "name": "Openreach",
+      "zh": "Openreach",
+      "zhHant": "Openreach",
+      "category": "lifestyle",
+      "names": [
+        "openreach.com"
+      ]
+    }
+  ]
+}

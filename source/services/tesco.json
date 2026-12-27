@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "tesco",
+    "name": "Tesco",
+    "zh": "乐购",
+    "zhHant": "樂購"
+  },
+  "services": [
+    {
+      "id": "tesco-mobile-gb",
+      "name": "Tesco Mobile UK",
+      "zh": "Tesco Mobile 英国",
+      "zhHant": "Tesco Mobile 英國",
+      "category": "lifestyle",
+      "names": [
+        "tescomobile.com"
+      ]
+    },
+    {
+      "id": "tesco-mobile-ie",
+      "name": "Tesco Mobile Ireland",
+      "zh": "Tesco Mobile 爱尔兰",
+      "zhHant": "Tesco Mobile 愛爾蘭",
+      "category": "lifestyle",
+      "names": [
+        "tescomobile.ie"
+      ]
+    }
+  ]
+}

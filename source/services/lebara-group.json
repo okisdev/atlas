@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "lebara-group",
+    "name": "Lebara",
+    "zh": "Lebara",
+    "zhHant": "Lebara"
+  },
+  "services": [
+    {
+      "id": "lebara-de",
+      "name": "Lebara Germany",
+      "zh": "Lebara 德国",
+      "zhHant": "Lebara 德國",
+      "category": "lifestyle",
+      "names": [
+        "lebara.de"
+      ]
+    },
+    {
+      "id": "lebara-fr",
+      "name": "Lebara France",
+      "zh": "Lebara 法国",
+      "zhHant": "Lebara 法國",
+      "category": "lifestyle",
+      "names": [
+        "lebara.fr"
+      ]
+    },
+    {
+      "id": "lebara-gb",
+      "name": "Lebara UK",
+      "zh": "Lebara 英国",
+      "zhHant": "Lebara 英國",
+      "category": "lifestyle",
+      "names": [
+        "lebara.co.uk"
+      ]
+    },
+    {
+      "id": "lebara-nl",
+      "name": "Lebara Netherlands",
+      "zh": "Lebara 荷兰",
+      "zhHant": "Lebara 荷蘭",
+      "category": "lifestyle",
+      "names": [
+        "lebara.nl"
+      ]
+    }
+  ]
+}

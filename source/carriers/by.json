@@ -1,0 +1,88 @@
+{
+  "a1-by": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25701"
+    ],
+    "asns": [
+      42772
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "becloud": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "25706"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "beltelecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6697
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cosmos-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      31143
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "life-by": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "25704"
+    ],
+    "asns": [
+      44087
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mts-by": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25702"
+    ],
+    "asns": [
+      25106
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

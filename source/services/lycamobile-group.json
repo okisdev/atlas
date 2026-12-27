@@ -1,0 +1,170 @@
+{
+  "owner": {
+    "id": "lycamobile-group",
+    "name": "Lyca Mobile Group",
+    "zh": "Lyca Mobile Group",
+    "zhHant": "Lyca Mobile Group"
+  },
+  "services": [
+    {
+      "id": "lycamobile-au",
+      "name": "Lyca Mobile Australia",
+      "zh": "Lyca Mobile 澳大利亚",
+      "zhHant": "Lyca Mobile 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.com.au"
+      ]
+    },
+    {
+      "id": "lycamobile-at",
+      "name": "Lyca Mobile Austria",
+      "zh": "Lyca Mobile 奥地利",
+      "zhHant": "Lyca Mobile 奧地利",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.at"
+      ]
+    },
+    {
+      "id": "lycamobile-be",
+      "name": "Lyca Mobile Belgium",
+      "zh": "Lyca Mobile 比利时",
+      "zhHant": "Lyca Mobile 比利時",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.be"
+      ]
+    },
+    {
+      "id": "lycamobile-ch",
+      "name": "Lyca Mobile Switzerland",
+      "zh": "Lyca Mobile 瑞士",
+      "zhHant": "Lyca Mobile 瑞士",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.ch"
+      ]
+    },
+    {
+      "id": "lycamobile-de",
+      "name": "Lyca Mobile Germany",
+      "zh": "Lyca Mobile 德国",
+      "zhHant": "Lyca Mobile 德國",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.de"
+      ]
+    },
+    {
+      "id": "lycamobile-dk",
+      "name": "Lyca Mobile Denmark",
+      "zh": "Lyca Mobile 丹麦",
+      "zhHant": "Lyca Mobile 丹麥",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.dk"
+      ]
+    },
+    {
+      "id": "lycamobile-fr",
+      "name": "Lyca Mobile France",
+      "zh": "Lyca Mobile 法国",
+      "zhHant": "Lyca Mobile 法國",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.fr"
+      ]
+    },
+    {
+      "id": "lycamobile-gb",
+      "name": "Lyca Mobile UK",
+      "zh": "Lyca Mobile 英国",
+      "zhHant": "Lyca Mobile 英國",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.co.uk"
+      ]
+    },
+    {
+      "id": "lycamobile-ie",
+      "name": "Lyca Mobile Ireland",
+      "zh": "Lyca Mobile 爱尔兰",
+      "zhHant": "Lyca Mobile 愛爾蘭",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.ie"
+      ]
+    },
+    {
+      "id": "lycamobile-it",
+      "name": "Lyca Mobile Italy",
+      "zh": "Lyca Mobile 意大利",
+      "zhHant": "Lyca Mobile 意大利",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.it"
+      ]
+    },
+    {
+      "id": "lycamobile-nl",
+      "name": "Lyca Mobile Netherlands",
+      "zh": "Lyca Mobile 荷兰",
+      "zhHant": "Lyca Mobile 荷蘭",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.nl"
+      ]
+    },
+    {
+      "id": "lycamobile-no",
+      "name": "Lyca Mobile Norway",
+      "zh": "Lyca Mobile 挪威",
+      "zhHant": "Lyca Mobile 挪威",
+      "category": "lifestyle",
+      "names": [
+        "lyca-mobile.no"
+      ]
+    },
+    {
+      "id": "lycamobile-pt",
+      "name": "Lyca Mobile Portugal",
+      "zh": "Lyca Mobile 葡萄牙",
+      "zhHant": "Lyca Mobile 葡萄牙",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.pt"
+      ]
+    },
+    {
+      "id": "lycamobile-se",
+      "name": "Lyca Mobile Sweden",
+      "zh": "Lyca Mobile 瑞典",
+      "zhHant": "Lyca Mobile 瑞典",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.se"
+      ]
+    },
+    {
+      "id": "lycamobile-pl",
+      "name": "Lyca Mobile Poland",
+      "zh": "Lyca Mobile 波兰",
+      "zhHant": "Lyca Mobile 波蘭",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.pl"
+      ]
+    },
+    {
+      "id": "lycamobile-ua",
+      "name": "Lyca Mobile Ukraine",
+      "zh": "Lyca Mobile 乌克兰",
+      "zhHant": "Lyca Mobile 烏克蘭",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.ua"
+      ]
+    }
+  ]
+}

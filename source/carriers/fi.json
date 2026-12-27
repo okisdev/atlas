@@ -1,0 +1,185 @@
+{
+  "blc-fi": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://blc.fi/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cinia": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cinia.fi/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dna-fi": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24403",
+      "24412"
+    ],
+    "asns": [
+      16086
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "elisa-fi": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24405",
+      "24421"
+    ],
+    "asns": [
+      719
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globetel-fi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telia-fi"
+    ],
+    "sources": [
+      "https://globetel.fi/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jnt-fi": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24751
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kuuskaista": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://kuuskaista.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lounea": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39699,
+      49826,
+      52056
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "moi-mobiili": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "dna-fi"
+    ],
+    "sources": [
+      "https://moi.fi/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skydsl": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skydsl.eu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "suomen-yhteisverkko": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "24436"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telia-fi": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24491"
+    ],
+    "asns": [
+      1759
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "valokuitunen": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://valokuitunen.fi/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "valoo": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      202246
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

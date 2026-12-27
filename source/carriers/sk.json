@@ -1,0 +1,236 @@
+{
+  "4ka": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23103"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "antik": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42841
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cetin-sk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23151"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dsi-data": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35328
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "energotel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      31117
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "funfon": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-sk"
+    ],
+    "sources": [
+      "https://funfon.sk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gemernet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      50925
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "juro-sk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "slovak-telekom"
+    ],
+    "sources": [
+      "https://juro.sk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "o2-business-sk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      28952
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "o2-sk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23106"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-sk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23101",
+      "23105"
+    ],
+    "asns": [
+      15962
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "radost-sk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-sk"
+    ],
+    "sources": [
+      "https://radost.sk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "slovak-telekom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23102",
+      "23104"
+    ],
+    "asns": [
+      6855
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "slovanet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8257,
+      8290,
+      43451
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swan-sk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      5578
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tesco-mobile-sk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-sk"
+    ],
+    "sources": [
+      "https://tescomobile.sk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "upc-sk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      213609
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

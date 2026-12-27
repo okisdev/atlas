@@ -1,0 +1,192 @@
+{
+  "abissnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35047
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "apt-cable": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      209277
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "atu-al": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      198279
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digicom-al": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35444
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fastnet-al": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      209442
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ibc-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      57388
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobitel-al": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      60471
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "next-tv-al": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      205244
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nisatel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      29238
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "one-al": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "27601",
+      "27603"
+    ],
+    "asns": [
+      42313,
+      50616
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1353-2026-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-elbasan": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      210003
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teleco-al": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      199276
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tring": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      47394
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-al": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "27602"
+    ],
+    "asns": [
+      21183,
+      50973
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1353-2026-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

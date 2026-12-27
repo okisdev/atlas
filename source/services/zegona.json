@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "zegona",
+    "name": "Zegona Communications",
+    "zh": "Zegona Communications",
+    "zhHant": "Zegona Communications"
+  },
+  "services": [
+    {
+      "id": "vodafone-es",
+      "name": "Vodafone Spain",
+      "zh": "Vodafone 西班牙",
+      "zhHant": "Vodafone 西班牙",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.es"
+      ]
+    },
+    {
+      "id": "lowi",
+      "name": "Lowi",
+      "zh": "Lowi",
+      "zhHant": "Lowi",
+      "category": "lifestyle",
+      "names": [
+        "lowi.es"
+      ]
+    }
+  ]
+}

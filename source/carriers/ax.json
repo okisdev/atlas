@@ -1,0 +1,28 @@
+{
+  "alcom-ax": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24414"
+    ],
+    "asns": [
+      3238
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

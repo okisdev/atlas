@@ -1,0 +1,190 @@
+{
+  "a1-bg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28401"
+    ],
+    "asns": [
+      8717,
+      12716,
+      13124,
+      29580
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bergon": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12436
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cetin-bg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      29244
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "comnet-bg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      29084
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cooolbox": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9070
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dcc-bg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51582
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "escom-bg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25374
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netsurf-bg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      20911
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "optisprint": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      197897
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sprintnet-bg": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://sprintnet.bg/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telekabel-bg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      29030
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ultranet-bg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39184
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vivacom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28403"
+    ],
+    "asns": [
+      8866
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yettel-bg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28405"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  }
+}

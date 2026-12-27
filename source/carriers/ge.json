@@ -1,19 +1,27 @@
 {
   "a-mobile-ge": {
     "access": [
-      "mobile"
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      50257
     ],
     "sources": [
-      "https://a-mobile.biz/"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
     ],
     "checked": "2026-12-27"
   },
   "aquafon": {
     "access": [
-      "mobile"
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      44491
     ],
     "sources": [
-      "https://aquafon.com/"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
     ],
     "checked": "2026-12-27"
   },
@@ -57,6 +65,18 @@
     ],
     "checked": "2026-12-27"
   },
+  "gagra-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      213937
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
   "georgian-airlink": {
     "access": [
       "broadband"
@@ -79,6 +99,18 @@
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "goodnet-ge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42938
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
     ],
     "checked": "2026-12-27"
   },
@@ -125,6 +157,18 @@
     ],
     "checked": "2026-12-27"
   },
+  "oss-ge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51112
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
   "roamingo": {
     "access": [
       "mobile"
@@ -154,6 +198,18 @@
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sistema-ge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      57354
+    ],
+    "sources": [
       "https://ftp.ripe.net/ripe/asnames/asn.txt"
     ],
     "checked": "2026-12-27"

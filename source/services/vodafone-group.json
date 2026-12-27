@@ -1,0 +1,210 @@
+{
+  "owner": {
+    "id": "vodafone-group",
+    "name": "Vodafone Group",
+    "zh": "沃达丰集团",
+    "zhHant": "沃達豐集團"
+  },
+  "services": [
+    {
+      "id": "vodafone-tr",
+      "name": "Vodafone Turkey",
+      "zh": "Vodafone 土耳其",
+      "zhHant": "Vodafone 土耳其",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.com.tr"
+      ]
+    },
+    {
+      "id": "vodafone-de",
+      "name": "Vodafone Germany",
+      "zh": "Vodafone 德国",
+      "zhHant": "Vodafone 德國",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.de"
+      ]
+    },
+    {
+      "id": "otelo-de",
+      "name": "otelo",
+      "zh": "otelo",
+      "zhHant": "otelo",
+      "category": "lifestyle",
+      "names": [
+        "otelo.de"
+      ]
+    },
+    {
+      "id": "simon-mobile",
+      "name": "SIMon mobile",
+      "zh": "SIMon mobile",
+      "zhHant": "SIMon mobile",
+      "category": "lifestyle",
+      "names": [
+        "simonmobile.de"
+      ]
+    },
+    {
+      "id": "three-gb",
+      "name": "Three UK",
+      "zh": "Three 英国",
+      "zhHant": "Three 英國",
+      "category": "lifestyle",
+      "names": [
+        "three.co.uk"
+      ]
+    },
+    {
+      "id": "talkmobile",
+      "name": "Talkmobile",
+      "zh": "Talkmobile",
+      "zhHant": "Talkmobile",
+      "category": "lifestyle",
+      "names": [
+        "talkmobile.co.uk"
+      ]
+    },
+    {
+      "id": "voxi",
+      "name": "VOXI",
+      "zh": "VOXI",
+      "zhHant": "VOXI",
+      "category": "lifestyle",
+      "names": [
+        "voxi.co.uk"
+      ]
+    },
+    {
+      "id": "smarty-gb",
+      "name": "SMARTY",
+      "zh": "SMARTY",
+      "zhHant": "SMARTY",
+      "category": "lifestyle",
+      "names": [
+        "smarty.co.uk"
+      ]
+    },
+    {
+      "id": "vodafone-ie",
+      "name": "Vodafone Ireland",
+      "zh": "Vodafone 爱尔兰",
+      "zhHant": "Vodafone 愛爾蘭",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.ie"
+      ]
+    },
+    {
+      "id": "clear-mobile-ie",
+      "name": "Clear Mobile",
+      "zh": "Clear Mobile",
+      "zhHant": "Clear Mobile",
+      "category": "lifestyle",
+      "names": [
+        "clearmobile.ie"
+      ]
+    },
+    {
+      "id": "vodafone-pt",
+      "name": "Vodafone Portugal",
+      "zh": "Vodafone 葡萄牙",
+      "zhHant": "Vodafone 葡萄牙",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.pt"
+      ]
+    },
+    {
+      "id": "amigo-pt",
+      "name": "amigo Portugal",
+      "zh": "amigo 葡萄牙",
+      "zhHant": "amigo 葡萄牙",
+      "category": "lifestyle",
+      "names": [
+        "oteuamigo.pt"
+      ]
+    },
+    {
+      "id": "yorn",
+      "name": "Yorn",
+      "zh": "Yorn",
+      "zhHant": "Yorn",
+      "category": "lifestyle",
+      "names": [
+        "yorn.net"
+      ]
+    },
+    {
+      "id": "vodafone-al",
+      "name": "Vodafone Albania",
+      "zh": "Vodafone 阿尔巴尼亚",
+      "zhHant": "Vodafone 阿爾巴尼亞",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.al"
+      ]
+    },
+    {
+      "id": "telsim-cy",
+      "name": "Telsim Cyprus",
+      "zh": "Telsim 塞浦路斯",
+      "zhHant": "Telsim 塞浦路斯",
+      "category": "lifestyle",
+      "names": [
+        "kktctelsim.com"
+      ]
+    },
+    {
+      "id": "vodafone-cz",
+      "name": "Vodafone Czech Republic",
+      "zh": "Vodafone 捷克",
+      "zhHant": "Vodafone 捷克",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.cz"
+      ]
+    },
+    {
+      "id": "oskarta",
+      "name": "Oskarta",
+      "zh": "Oskarta",
+      "zhHant": "Oskarta",
+      "category": "lifestyle",
+      "names": [
+        "oskarta.cz"
+      ]
+    },
+    {
+      "id": "vodafone-gr",
+      "name": "Vodafone Greece",
+      "zh": "Vodafone 希腊",
+      "zhHant": "Vodafone 希臘",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.gr"
+      ]
+    },
+    {
+      "id": "vodafone-cu",
+      "name": "Vodafone CU",
+      "zh": "Vodafone CU",
+      "zhHant": "Vodafone CU",
+      "category": "lifestyle",
+      "names": [
+        "vodafonecu.gr"
+      ]
+    },
+    {
+      "id": "vodafone-ro",
+      "name": "Vodafone Romania",
+      "zh": "Vodafone 罗马尼亚",
+      "zhHant": "Vodafone 羅馬尼亞",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.ro"
+      ]
+    }
+  ]
+}

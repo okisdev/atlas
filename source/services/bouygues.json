@@ -1,0 +1,80 @@
+{
+  "owner": {
+    "id": "bouygues",
+    "name": "Bouygues Telecom",
+    "zh": "Bouygues Telecom",
+    "zhHant": "Bouygues Telecom"
+  },
+  "services": [
+    {
+      "id": "bouygues-telecom",
+      "name": "Bouygues Telecom",
+      "zh": "布依格电信",
+      "zhHant": "布依格電信",
+      "category": "lifestyle",
+      "names": [
+        "bouyguestelecom.fr"
+      ]
+    },
+    {
+      "id": "nrj-mobile",
+      "name": "NRJ Mobile",
+      "zh": "NRJ Mobile",
+      "zhHant": "NRJ Mobile",
+      "category": "lifestyle",
+      "names": [
+        "nrjmobile.fr"
+      ]
+    },
+    {
+      "id": "source-mobile",
+      "name": "Source Mobile",
+      "zh": "Source Mobile",
+      "zhHant": "Source Mobile",
+      "category": "lifestyle",
+      "names": [
+        "sourcemobile.fr"
+      ]
+    },
+    {
+      "id": "la-poste-mobile",
+      "name": "La Poste Mobile",
+      "zh": "La Poste Mobile",
+      "zhHant": "La Poste Mobile",
+      "category": "lifestyle",
+      "names": [
+        "lapostemobile.fr"
+      ]
+    },
+    {
+      "id": "auchan-telecom",
+      "name": "Auchan Telecom",
+      "zh": "Auchan Telecom",
+      "zhHant": "Auchan Telecom",
+      "category": "lifestyle",
+      "names": [
+        "auchantelecom.fr"
+      ]
+    },
+    {
+      "id": "cdiscount-mobile",
+      "name": "Cdiscount Mobile",
+      "zh": "Cdiscount Mobile",
+      "zhHant": "Cdiscount Mobile",
+      "category": "lifestyle",
+      "names": [
+        "cdiscountmobile.com"
+      ]
+    },
+    {
+      "id": "keyyo",
+      "name": "Keyyo",
+      "zh": "Keyyo",
+      "zhHant": "Keyyo",
+      "category": "lifestyle",
+      "names": [
+        "keyyo.com"
+      ]
+    }
+  ]
+}

@@ -45,6 +45,36 @@
       "names": [
         "azertelecom.az"
       ]
+    },
+    {
+      "id": "vodafone-ua",
+      "name": "Vodafone Ukraine",
+      "zh": "Vodafone 乌克兰",
+      "zhHant": "Vodafone 烏克蘭",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.ua"
+      ]
+    },
+    {
+      "id": "vega-ua",
+      "name": "Vega Telecom Ukraine",
+      "zh": "Vega Telecom 乌克兰",
+      "zhHant": "Vega Telecom 烏克蘭",
+      "category": "lifestyle",
+      "names": [
+        "vega.ua"
+      ]
+    },
+    {
+      "id": "freenet-ua",
+      "name": "Freenet Ukraine",
+      "zh": "Freenet 乌克兰",
+      "zhHant": "Freenet 烏克蘭",
+      "category": "lifestyle",
+      "names": [
+        "o3.ua"
+      ]
     }
   ]
 }

@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "norlys",
+    "name": "Norlys",
+    "zh": "Norlys",
+    "zhHant": "Norlys"
+  },
+  "services": [
+    {
+      "id": "norlys",
+      "name": "Norlys",
+      "zh": "Norlys",
+      "zhHant": "Norlys",
+      "category": "lifestyle",
+      "names": [
+        "norlys.dk"
+      ]
+    },
+    {
+      "id": "sinal-dk",
+      "name": "Sinal",
+      "zh": "Sinal",
+      "zhHant": "Sinal",
+      "category": "lifestyle",
+      "names": [
+        "sinal.dk"
+      ]
+    },
+    {
+      "id": "call-me-dk",
+      "name": "Call me",
+      "zh": "Call me",
+      "zhHant": "Call me",
+      "category": "lifestyle",
+      "names": [
+        "callme.dk"
+      ]
+    }
+  ]
+}

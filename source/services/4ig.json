@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "4ig",
+    "name": "4iG",
+    "zh": "4iG",
+    "zhHant": "4iG"
+  },
+  "services": [
+    {
+      "id": "one-al",
+      "name": "One Albania",
+      "zh": "One 阿尔巴尼亚",
+      "zhHant": "One 阿爾巴尼亞",
+      "category": "lifestyle",
+      "names": [
+        "one.al"
+      ]
+    },
+    {
+      "id": "one-hu",
+      "name": "One Hungary",
+      "zh": "One 匈牙利",
+      "zhHant": "One 匈牙利",
+      "category": "lifestyle",
+      "names": [
+        "one.hu"
+      ]
+    },
+    {
+      "id": "2connect-hu",
+      "name": "2Connect Hungary",
+      "zh": "2Connect 匈牙利",
+      "zhHant": "2Connect 匈牙利",
+      "category": "lifestyle",
+      "names": [
+        "2connect.hu"
+      ]
+    },
+    {
+      "id": "one-me",
+      "name": "One Montenegro",
+      "zh": "One 黑山",
+      "zhHant": "One 黑山",
+      "category": "lifestyle",
+      "names": [
+        "1.me"
+      ]
+    }
+  ]
+}

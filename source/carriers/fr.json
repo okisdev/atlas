@@ -1,0 +1,517 @@
+{
+  "1global": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20812"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airmob": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-telecom",
+      "sfr",
+      "bouygues-telecom"
+    ],
+    "plmns": [
+      "20828"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "auchan-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bouygues-telecom"
+    ],
+    "sources": [
+      "https://auchantelecom.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bazile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
+    "sources": [
+      "https://bazile.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bouygues-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20820",
+      "20888"
+    ],
+    "asns": [
+      5410
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "carrefour-mobile-fr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
+    "sources": [
+      "https://forfait-mobile.carrefour.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cdiscount-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bouygues-telecom"
+    ],
+    "sources": [
+      "https://cdiscountmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cellhire": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20834"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coriolis-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sfr"
+    ],
+    "plmns": [
+      "20827"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cubic-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20829"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eutelsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://eutelsat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "free-fr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20815",
+      "20816"
+    ],
+    "asns": [
+      12322,
+      51207
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalstar": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "20805"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "k-net-fr": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://k-net.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "keyyo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bouygues-telecom"
+    ],
+    "sources": [
+      "https://keyyo.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kiwi-fibre": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://kiwi-fibre.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "la-poste-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bouygues-telecom"
+    ],
+    "sources": [
+      "https://lapostemobile.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "le-french-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
+    "sources": [
+      "https://lefrenchmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lebara-fr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sfr"
+    ],
+    "plmns": [
+      "20838"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "legos-fr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20817"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-fr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bouygues-telecom"
+    ],
+    "plmns": [
+      "20825"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nordnet-fr": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
+    "sources": [
+      "https://nordnet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nrj-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bouygues-telecom"
+    ],
+    "plmns": [
+      "20826"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-business": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
+    "sources": [
+      "https://orange-business.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20801",
+      "20802"
+    ],
+    "asns": [
+      3215
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "prixtel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sfr"
+    ],
+    "sources": [
+      "https://prixtel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "red-by-sfr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sfr"
+    ],
+    "sources": [
+      "https://red-by-sfr.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "reglo-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sfr"
+    ],
+    "sources": [
+      "https://reglomobile.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sfr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20808",
+      "20809",
+      "20810",
+      "20811",
+      "20813"
+    ],
+    "asns": [
+      15557
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sierra-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20824"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skydsl": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skydsl.eu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sosh": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
+    "sources": [
+      "https://sosh.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "source-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "bouygues-telecom"
+    ],
+    "sources": [
+      "https://sourcemobile.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "syma-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sfr"
+    ],
+    "plmns": [
+      "20830"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transatel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20822"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "youprice": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-telecom",
+      "sfr",
+      "bouygues-telecom"
+    ],
+    "sources": [
+      "https://youprice.fr/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

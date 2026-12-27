@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "ukrtelecom",
+    "name": "Ukrtelecom",
+    "zh": "Ukrtelecom",
+    "zhHant": "Ukrtelecom"
+  },
+  "services": [
+    {
+      "id": "u-mobile-ua",
+      "name": "U Mobile Ukraine",
+      "zh": "U Mobile 乌克兰",
+      "zhHant": "U Mobile 烏克蘭",
+      "category": "lifestyle",
+      "names": [
+        "umobile.ua"
+      ]
+    },
+    {
+      "id": "ukrtelecom",
+      "name": "Ukrtelecom",
+      "zh": "Ukrtelecom",
+      "zhHant": "Ukrtelecom",
+      "category": "lifestyle",
+      "names": [
+        "ukrtelecom.ua"
+      ]
+    }
+  ]
+}

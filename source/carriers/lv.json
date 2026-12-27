@@ -1,0 +1,191 @@
+{
+  "balticom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24651
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bite-lv": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24705"
+    ],
+    "asns": [
+      20910
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "csc-telecom-lv": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://csc.lv/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "elektrons-k": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      44483
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "livas": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      34001
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lmt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24701"
+    ],
+    "asns": [
+      24921
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ostkom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      41563
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tele2-lv": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24702"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telenet-lv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24589
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tet-lv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12578
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "triatel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "24703"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ventamobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "24708"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "xomobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "24709"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zelta-zivtina": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tele2-lv"
+    ],
+    "sources": [
+      "https://zeltazivtina.lv/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

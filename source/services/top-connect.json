@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "top-connect",
+    "name": "Top Connect",
+    "zh": "Top Connect",
+    "zhHant": "Top Connect"
+  },
+  "services": [
+    {
+      "id": "travelsim",
+      "name": "TravelSim",
+      "zh": "TravelSim",
+      "zhHant": "TravelSim",
+      "category": "lifestyle",
+      "names": [
+        "travelsim.com"
+      ]
+    },
+    {
+      "id": "top-connect",
+      "name": "Top Connect",
+      "zh": "Top Connect",
+      "zhHant": "Top Connect",
+      "category": "lifestyle",
+      "names": [
+        "topconnect.com"
+      ]
+    }
+  ]
+}

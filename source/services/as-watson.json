@@ -89,6 +89,16 @@
       "names": [
         "greatfoodhall.com"
       ]
+    },
+    {
+      "id": "superdrug-mobile",
+      "name": "Superdrug Mobile",
+      "zh": "Superdrug Mobile",
+      "zhHant": "Superdrug Mobile",
+      "category": "lifestyle",
+      "names": [
+        "superdrugmobile.com"
+      ]
     }
   ]
 }

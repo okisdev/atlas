@@ -1,0 +1,175 @@
+{
+  "bh-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "21890"
+    ],
+    "asns": [
+      9146
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "haloo-ba": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ht-eronet"
+    ],
+    "sources": [
+      "https://haloo.ba/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ht-eronet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "21803"
+    ],
+    "asns": [
+      20875
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "logosoft": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mtel-ba"
+    ],
+    "asns": [
+      16178
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "missnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      57869
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtel-ba": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "21805"
+    ],
+    "asns": [
+      25144
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "novotel-ba": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mtel-ba"
+    ],
+    "sources": [
+      "https://novotel.ba/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "supernova-ba": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mtel-ba"
+    ],
+    "asns": [
+      21107
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telemach-ba": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42560
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telesat-ba": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      57888
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "txtv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      202632
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zona-ba": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      35567
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

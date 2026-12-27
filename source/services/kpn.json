@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "kpn",
+    "name": "KPN",
+    "zh": "KPN",
+    "zhHant": "KPN"
+  },
+  "services": [
+    {
+      "id": "kpn",
+      "name": "KPN",
+      "zh": "KPN",
+      "zhHant": "KPN",
+      "category": "lifestyle",
+      "names": [
+        "kpn.com"
+      ]
+    },
+    {
+      "id": "solcon",
+      "name": "Solcon",
+      "zh": "Solcon",
+      "zhHant": "Solcon",
+      "category": "lifestyle",
+      "names": [
+        "solcon.nl"
+      ]
+    },
+    {
+      "id": "simyo-nl",
+      "name": "Simyo Netherlands",
+      "zh": "Simyo 荷兰",
+      "zhHant": "Simyo 荷蘭",
+      "category": "lifestyle",
+      "names": [
+        "simyo.nl"
+      ]
+    },
+    {
+      "id": "youfone-nl",
+      "name": "Youfone Netherlands",
+      "zh": "Youfone 荷兰",
+      "zhHant": "Youfone 荷蘭",
+      "category": "lifestyle",
+      "names": [
+        "youfone.nl"
+      ]
+    }
+  ]
+}

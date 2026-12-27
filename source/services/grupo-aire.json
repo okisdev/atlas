@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "grupo-aire",
+    "name": "Grupo Aire",
+    "zh": "Grupo Aire",
+    "zhHant": "Grupo Aire"
+  },
+  "services": [
+    {
+      "id": "aire-networks",
+      "name": "Aire Networks",
+      "zh": "Aire Networks",
+      "zhHant": "Aire Networks",
+      "category": "lifestyle",
+      "names": [
+        "airenetworks.es"
+      ]
+    },
+    {
+      "id": "ion-mobile",
+      "name": "ion mobile",
+      "zh": "ion mobile",
+      "zhHant": "ion mobile",
+      "category": "lifestyle",
+      "names": [
+        "ionmobile.es"
+      ]
+    }
+  ]
+}

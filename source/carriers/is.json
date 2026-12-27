@@ -1,0 +1,112 @@
+{
+  "hringdu": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      51896
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hringidan": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://hringidan.is/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ljosleidarinn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12969
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mila-is": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6677
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nova-is": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "27411"
+    ],
+    "asns": [
+      44735
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "siminn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "27401"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "snerpa": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://snerpa.is/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "syn-is": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "27402"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "elisa",
+    "name": "Elisa",
+    "zh": "Elisa",
+    "zhHant": "Elisa"
+  },
+  "services": [
+    {
+      "id": "elisa-fi",
+      "name": "Elisa Finland",
+      "zh": "Elisa 芬兰",
+      "zhHant": "Elisa 芬蘭",
+      "category": "lifestyle",
+      "names": [
+        "elisa.fi"
+      ]
+    },
+    {
+      "id": "elisa-ee",
+      "name": "Elisa Estonia",
+      "zh": "Elisa 爱沙尼亚",
+      "zhHant": "Elisa 愛沙尼亞",
+      "category": "lifestyle",
+      "names": [
+        "elisa.ee"
+      ]
+    }
+  ]
+}

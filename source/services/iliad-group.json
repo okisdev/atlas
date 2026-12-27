@@ -1,0 +1,61 @@
+{
+  "owner": {
+    "id": "iliad-group",
+    "name": "Iliad Group",
+    "zh": "Iliad Group",
+    "zhHant": "Iliad Group"
+  },
+  "services": [
+    {
+      "id": "free-fr",
+      "name": "Free France",
+      "zh": "Free 法国",
+      "zhHant": "Free 法國",
+      "category": "lifestyle",
+      "names": [
+        "free.fr",
+        "mobile.free.fr"
+      ]
+    },
+    {
+      "id": "iliad-it",
+      "name": "Iliad Italy",
+      "zh": "Iliad 意大利",
+      "zhHant": "Iliad 意大利",
+      "category": "lifestyle",
+      "names": [
+        "iliad.it"
+      ]
+    },
+    {
+      "id": "play-pl",
+      "name": "Play Poland",
+      "zh": "Play 波兰",
+      "zhHant": "Play 波蘭",
+      "category": "lifestyle",
+      "names": [
+        "play.pl"
+      ]
+    },
+    {
+      "id": "virgin-mobile-pl",
+      "name": "Virgin Mobile Poland",
+      "zh": "Virgin Mobile 波兰",
+      "zhHant": "Virgin Mobile 波蘭",
+      "category": "lifestyle",
+      "names": [
+        "virginmobile.pl"
+      ]
+    },
+    {
+      "id": "fakt-mobile",
+      "name": "Fakt Mobile",
+      "zh": "Fakt Mobile",
+      "zhHant": "Fakt Mobile",
+      "category": "lifestyle",
+      "names": [
+        "faktmobile.pl"
+      ]
+    }
+  ]
+}

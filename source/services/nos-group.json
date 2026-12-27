@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "nos-group",
+    "name": "NOS",
+    "zh": "NOS",
+    "zhHant": "NOS"
+  },
+  "services": [
+    {
+      "id": "nos-pt",
+      "name": "NOS Portugal",
+      "zh": "NOS 葡萄牙",
+      "zhHant": "NOS 葡萄牙",
+      "category": "lifestyle",
+      "names": [
+        "nos.pt"
+      ]
+    },
+    {
+      "id": "woo-pt",
+      "name": "WOO Portugal",
+      "zh": "WOO 葡萄牙",
+      "zhHant": "WOO 葡萄牙",
+      "category": "lifestyle",
+      "names": [
+        "woo.pt"
+      ]
+    },
+    {
+      "id": "wtf-pt",
+      "name": "WTF Portugal",
+      "zh": "WTF 葡萄牙",
+      "zhHant": "WTF 葡萄牙",
+      "category": "lifestyle",
+      "names": [
+        "wtf.pt"
+      ]
+    }
+  ]
+}

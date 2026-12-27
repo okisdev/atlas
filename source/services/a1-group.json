@@ -1,0 +1,120 @@
+{
+  "owner": {
+    "id": "a1-group",
+    "name": "A1 Group",
+    "zh": "A1 Group",
+    "zhHant": "A1 Group"
+  },
+  "services": [
+    {
+      "id": "a1-at",
+      "name": "A1 Austria",
+      "zh": "A1 奥地利",
+      "zhHant": "A1 奧地利",
+      "category": "lifestyle",
+      "names": [
+        "a1.net"
+      ]
+    },
+    {
+      "id": "bob-at",
+      "name": "bob Austria",
+      "zh": "bob 奥地利",
+      "zhHant": "bob 奧地利",
+      "category": "lifestyle",
+      "names": [
+        "bob.at"
+      ]
+    },
+    {
+      "id": "yesss",
+      "name": "yesss!",
+      "zh": "yesss!",
+      "zhHant": "yesss!",
+      "category": "lifestyle",
+      "names": [
+        "yesss.at"
+      ]
+    },
+    {
+      "id": "a1-bg",
+      "name": "A1 Bulgaria",
+      "zh": "A1 保加利亚",
+      "zhHant": "A1 保加利亞",
+      "category": "lifestyle",
+      "names": [
+        "a1.bg"
+      ]
+    },
+    {
+      "id": "a1-by",
+      "name": "A1 Belarus",
+      "zh": "A1 白俄罗斯",
+      "zhHant": "A1 白俄羅斯",
+      "category": "lifestyle",
+      "names": [
+        "a1.by"
+      ]
+    },
+    {
+      "id": "a1-hr",
+      "name": "A1 Croatia",
+      "zh": "A1 克罗地亚",
+      "zhHant": "A1 克羅地亞",
+      "category": "lifestyle",
+      "names": [
+        "a1.hr"
+      ]
+    },
+    {
+      "id": "tomato-hr",
+      "name": "Tomato Croatia",
+      "zh": "Tomato 克罗地亚",
+      "zhHant": "Tomato 克羅地亞",
+      "category": "lifestyle",
+      "names": [
+        "tomato.com.hr"
+      ]
+    },
+    {
+      "id": "a1-mk",
+      "name": "A1 North Macedonia",
+      "zh": "A1 北马其顿",
+      "zhHant": "A1 北馬其頓",
+      "category": "lifestyle",
+      "names": [
+        "a1.mk"
+      ]
+    },
+    {
+      "id": "a1-rs",
+      "name": "A1 Serbia",
+      "zh": "A1 塞尔维亚",
+      "zhHant": "A1 塞爾維亞",
+      "category": "lifestyle",
+      "names": [
+        "a1.rs"
+      ]
+    },
+    {
+      "id": "a1-si",
+      "name": "A1 Slovenia",
+      "zh": "A1 斯洛文尼亚",
+      "zhHant": "A1 斯洛文尼亞",
+      "category": "lifestyle",
+      "names": [
+        "a1.si"
+      ]
+    },
+    {
+      "id": "bob-si",
+      "name": "bob Slovenia",
+      "zh": "bob 斯洛文尼亚",
+      "zhHant": "bob 斯洛文尼亞",
+      "category": "lifestyle",
+      "names": [
+        "bob.si"
+      ]
+    }
+  ]
+}

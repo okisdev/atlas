@@ -1,0 +1,346 @@
+{
+  "a1-at": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23201"
+    ],
+    "asns": [
+      8447
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "argonet-at": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://argonet.at/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bob-at": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "a1-at"
+    ],
+    "plmns": [
+      "23211"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cablelink": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8445
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "drei-at": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23205",
+      "23210"
+    ],
+    "asns": [
+      8437,
+      25255
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "educom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "drei-at"
+    ],
+    "sources": [
+      "https://educom.at/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "energie-ag": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      49808
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fonira": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51184
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "help-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "drei-at"
+    ],
+    "sources": [
+      "https://helpm.at/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hot-at": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "magenta-at",
+      "drei-at"
+    ],
+    "plmns": [
+      "23207"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kabelplus": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      8339
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lidl-connect-at": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "drei-at"
+    ],
+    "sources": [
+      "https://lidl-connect.at/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liwest": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      12605
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-at": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "a1-at"
+    ],
+    "plmns": [
+      "23208"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "magenta-at": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23203",
+      "23213"
+    ],
+    "asns": [
+      8412
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtel-at": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "a1-at"
+    ],
+    "plmns": [
+      "23220"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mynet-at": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      31543
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "s-budget-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "magenta-at"
+    ],
+    "sources": [
+      "https://s-budget-mobile.at/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skydsl": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skydsl.eu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spusu-at": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "drei-at"
+    ],
+    "plmns": [
+      "23217"
+    ],
+    "asns": [
+      51265
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tchibo-mobil-at": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "drei-at"
+    ],
+    "sources": [
+      "https://tchibo.at/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yesss": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "a1-at"
+    ],
+    "plmns": [
+      "23212"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yooopi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://yooopi.at/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

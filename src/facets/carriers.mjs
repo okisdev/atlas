@@ -72,10 +72,6 @@ export function loadCarriers(directory, { fail, keys }) {
     }
   }
 
-  const plmns = [...claimed.keys()].filter((key) => key.startsWith('PLMN ')).sort();
-  for (const [index, plmn] of plmns.entries()) {
-    if (plmns[index + 1]?.startsWith(plmn)) fail(`carriers: ${plmn} is the start of ${plmns[index + 1]}, so neither can be told apart`);
-  }
   for (const [id, entries] of carriers) {
     for (const { region, hosts } of entries) {
       for (const host of hosts ?? []) {

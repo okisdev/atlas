@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "ewe-group",
+    "name": "EWE",
+    "zh": "EWE",
+    "zhHant": "EWE"
+  },
+  "services": [
+    {
+      "id": "ewe",
+      "name": "EWE",
+      "zh": "EWE",
+      "zhHant": "EWE",
+      "category": "lifestyle",
+      "names": [
+        "ewe.de"
+      ]
+    },
+    {
+      "id": "osnatel",
+      "name": "osnatel",
+      "zh": "osnatel",
+      "zhHant": "osnatel",
+      "category": "lifestyle",
+      "names": [
+        "osnatel.de"
+      ]
+    }
+  ]
+}

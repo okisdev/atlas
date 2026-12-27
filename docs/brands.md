@@ -30,7 +30,7 @@ Fetch the whole directory and match names locally. Requesting one brand at a tim
 - `plmns` holds the mobile country and network codes and `asns` the AS numbers. Both may be empty.
 - `sources` and `checked` state where the codes were read and when.
 
-A modem or a SIM reports a PLMN and an IP lookup gives an AS number. Each leads to one `id`. A virtual operator without a code of its own appears as its host, so the code names the network and not always the brand on the bill. A code that is absent is unknown, not invalid.
+A modem or a SIM reports a PLMN and an IP lookup gives an AS number. Each leads to one `id`. Compare the whole PLMN, because in some countries one code is the start of another. A virtual operator without a code of its own appears as its host, so the code names the network and not always the brand on the bill. A code that is absent is unknown, not invalid.
 
 The choice of networks draws on the per network user estimates of APNIC Labs.
 
