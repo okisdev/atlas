@@ -72,6 +72,10 @@ Run `node scripts/airlines.mjs` to read who holds each code in `airlines/` now. 
 
 `airports/<region>.json` maps an IATA code to an airport with scheduled flights, one per line. `icao`, `type`, `name`, `zh`, `zhHant`, `city` and `position` are described in the [brand directory](../docs/brands.md#airports). `brand` names a service of merchant type `airport` that runs it. List an airport only when the code search of IATA knows its code. A code that moved to a new airport moves with it, because travelers mean the airport that the code leads to now. Take a Chinese name from the airport, an authority or common use, and repeat the English one otherwise.
 
+## Airport review
+
+Run `node scripts/airports.mjs` to compare `airports/` with OurAirports. It prints JSON without changing files. `gone` lists the airports that closed or lost their scheduled flights there, `moved` a new ICAO code, territory or position, and `missing` those with scheduled flights and a code that IATA knows. Pass regions, such as `node scripts/airports.mjs hk jp`, to also read who holds each of their codes at IATA now, under `holders`. Keep an airport that has only closed for a while, and change one after its own site or an authority confirms the change.
+
 ## Networks
 
 `networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Never edit these files. Run `node scripts/networks.mjs` to read them again from the pages of the services, which `scripts/networks.mjs` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
