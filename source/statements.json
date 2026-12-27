@@ -715,7 +715,7 @@
     "^雅漾"
   ],
   "avianca": [
-    "^AVIANCA\\b",
+    "^AVIANCA\\b(?! ?CARGO)",
     "^哥伦比亚航空"
   ],
   "avis": [
@@ -6139,7 +6139,7 @@
     "^LASTPASS"
   ],
   "latam": [
-    "^LATAM\\b"
+    "^LATAM\\b(?! ?CARGO)"
   ],
   "latepost": [
     "^LATEPOST\\b"

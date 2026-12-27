@@ -1,0 +1,16 @@
+{
+  "asia-pacific-airlines": {
+    "cargo": true,
+    "iata": [
+      "P9"
+    ],
+    "icao": [
+      "MGE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=P9"
+    ],
+    "checked": "2026-12-27"
+  }
+}

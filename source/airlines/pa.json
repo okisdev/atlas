@@ -1,4 +1,17 @@
 {
+  "air-panama": {
+    "iata": [
+      "7P"
+    ],
+    "icao": [
+      "PST"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7P"
+    ],
+    "checked": "2026-12-27"
+  },
   "copa": {
     "iata": [
       "CM"
@@ -9,6 +22,20 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CM"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dhl": {
+    "cargo": true,
+    "iata": [
+      "D5"
+    ],
+    "icao": [
+      "DAE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=D5"
     ],
     "checked": "2026-12-27"
   }

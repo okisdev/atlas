@@ -1,14 +1,70 @@
 {
-  "latam": {
+  "dap-airlines": {
     "iata": [
-      "LA"
+      "V5"
     ],
     "icao": [
-      "LAN"
+      "DAP"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LA"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=V5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jetsmart": {
+    "iata": [
+      "JA"
+    ],
+    "icao": [
+      "JAT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "latam": {
+    "iata": [
+      "LA",
+      "LU"
+    ],
+    "icao": [
+      "LAN",
+      "LXP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LA",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "latam-cargo": {
+    "cargo": true,
+    "iata": [
+      "UC"
+    ],
+    "icao": [
+      "LCO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UC"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-airline": {
+    "iata": [
+      "H2"
+    ],
+    "icao": [
+      "SKU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=H2"
     ],
     "checked": "2026-12-27"
   }

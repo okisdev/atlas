@@ -1,0 +1,42 @@
+{
+  "avianca": {
+    "iata": [
+      "GU"
+    ],
+    "icao": [
+      "GUG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dhl": {
+    "cargo": true,
+    "iata": [
+      "L3"
+    ],
+    "icao": [
+      "JOS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=L3"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tag-airlines": {
+    "iata": [
+      "5U"
+    ],
+    "icao": [
+      "TGU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5U"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "blue-wing-airlines": {
+    "icao": [
+      "BWI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fly-all-ways": {
+    "iata": [
+      "8W"
+    ],
+    "icao": [
+      "EDR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8W"
+    ],
+    "checked": "2026-12-27"
+  },
+  "surinam-airways": {
+    "iata": [
+      "PY"
+    ],
+    "icao": [
+      "SLM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PY"
+    ],
+    "checked": "2026-12-27"
+  }
+}

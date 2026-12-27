@@ -1,0 +1,28 @@
+{
+  "maya-island-air": {
+    "iata": [
+      "2M"
+    ],
+    "icao": [
+      "MYD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2M"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tropic-air": {
+    "iata": [
+      "9N"
+    ],
+    "icao": [
+      "TOS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9N"
+    ],
+    "checked": "2026-12-27"
+  }
+}

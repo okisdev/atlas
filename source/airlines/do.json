@@ -1,0 +1,63 @@
+{
+  "air-century": {
+    "iata": [
+      "Y2"
+    ],
+    "icao": [
+      "CEY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Y2"
+    ],
+    "checked": "2026-12-27"
+  },
+  "arajet": {
+    "iata": [
+      "DM"
+    ],
+    "icao": [
+      "DWI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DM"
+    ],
+    "checked": "2026-12-27"
+  },
+  "red-air-do": {
+    "iata": [
+      "L5"
+    ],
+    "icao": [
+      "REA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=L5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-high-do": {
+    "iata": [
+      "DO"
+    ],
+    "icao": [
+      "SHH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DO"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sunrise-airways": {
+    "iata": [
+      "D6"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=D6"
+    ],
+    "checked": "2026-12-27"
+  }
+}

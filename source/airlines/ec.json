@@ -1,4 +1,17 @@
 {
+  "aeroregional": {
+    "iata": [
+      "6G"
+    ],
+    "icao": [
+      "RER"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6G"
+    ],
+    "checked": "2026-12-27"
+  },
   "avianca": {
     "iata": [
       "2K"

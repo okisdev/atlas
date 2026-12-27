@@ -1,4 +1,39 @@
 {
+  "avion-express": {
+    "icao": [
+      "AEB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "azul-airlines": {
+    "iata": [
+      "AD"
+    ],
+    "icao": [
+      "AZU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AD"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gol-airlines": {
+    "iata": [
+      "G3"
+    ],
+    "icao": [
+      "GLO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=G3"
+    ],
+    "checked": "2026-12-27"
+  },
   "latam": {
     "iata": [
       "JJ"
@@ -9,6 +44,43 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=JJ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "latam-cargo": {
+    "cargo": true,
+    "iata": [
+      "M3"
+    ],
+    "icao": [
+      "LTG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=M3"
+    ],
+    "checked": "2026-12-27"
+  },
+  "modern-logistics": {
+    "cargo": true,
+    "iata": [
+      "WD"
+    ],
+    "icao": [
+      "MWM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WD"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sideral-linhas-aereas": {
+    "icao": [
+      "SID"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   }

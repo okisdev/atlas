@@ -1,14 +1,66 @@
 {
-  "avianca": {
+  "aercaribe": {
     "iata": [
-      "AV"
+      "JK"
     ],
     "icao": [
-      "AVA"
+      "ACL"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AV"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "avianca": {
+    "iata": [
+      "AV",
+      "EX"
+    ],
+    "icao": [
+      "AVA",
+      "AVR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AV",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EX"
+    ],
+    "checked": "2026-12-27"
+  },
+  "avianca-cargo": {
+    "cargo": true,
+    "iata": [
+      "QT"
+    ],
+    "icao": [
+      "TPA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "clic-air": {
+    "iata": [
+      "VE"
+    ],
+    "icao": [
+      "EFY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jetsmart": {
+    "icao": [
+      "JEC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   },
@@ -22,6 +74,55 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=4C"
+    ],
+    "checked": "2026-12-27"
+  },
+  "latam-cargo": {
+    "cargo": true,
+    "iata": [
+      "L7"
+    ],
+    "icao": [
+      "LAE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=L7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "satena": {
+    "iata": [
+      "9R"
+    ],
+    "icao": [
+      "NSE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9R"
+    ],
+    "checked": "2026-12-27"
+  },
+  "searca": {
+    "icao": [
+      "SRC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wingo": {
+    "iata": [
+      "P5"
+    ],
+    "icao": [
+      "RPB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=P5"
     ],
     "checked": "2026-12-27"
   }
