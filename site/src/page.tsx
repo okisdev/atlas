@@ -71,10 +71,10 @@ export function Page() {
         : route.data
           ? route.data === 'contacts' ? <Contacts {...shared} /> : <Files {...shared} />
           : brand
-          ? <Profile {...shared} brand={brand} />
-          : kind
-            ? <Listing {...shared} kind={kind} />
-            : (route.place || active) && <Kinds {...shared} />;
+            ? <Profile {...shared} brand={brand} />
+            : kind
+              ? <Listing {...shared} kind={kind} />
+              : (route.place || active) && <Kinds {...shared} />;
   const steps = [route.place, route.kind, route.type, route.id, route.data, route.data === 'contacts' ? 'deeper' : undefined];
   const view = !content ? undefined : settled.trim() ? 'search' : `at ${steps.join(' ')}`;
   return (
@@ -107,7 +107,7 @@ export function Page() {
           <input
             ref={field} type="text" value={query} aria-label={words.search} placeholder={words.hint}
             onChange={(event) => setQuery(event.target.value)} onFocus={() => setActive(true)} onBlur={() => setActive(false)}
-            onKeyDown={(event) => event.key === 'Escape' && (query ? setQuery('') : visit({}))}
+            onKeyDown={(event) => event.key === 'Escape' && !event.nativeEvent.isComposing && (query ? setQuery('') : visit({}))}
             data-1p-ignore data-lpignore="true" autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="search"
           />
           {query ? <IconButton label={words.clear} size="sm" icon={<XIcon />} onClick={() => { setQuery(''); field.current?.focus(); }} /> : <Kbd keys="/" size="sm" />}
