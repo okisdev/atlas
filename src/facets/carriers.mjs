@@ -27,7 +27,7 @@ const countryCodes = new Map(`
 `.trim().split(/,\s+/).map((entry) => entry.split(' ')).map(([region, ...codes]) => [region, codes]));
 const access = ['mobile', 'broadband', 'satellite'];
 
-const isCarrierRegion = (region) => isRegion(region) || countryCodes.has(region);
+export const isCarrierRegion = (region) => isRegion(region) || countryCodes.has(region);
 const isList = (value, accepts) =>
   Array.isArray(value) && value.length > 0 && new Set(value).size === value.length && value.every(accepts);
 

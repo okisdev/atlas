@@ -29,6 +29,7 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm run build
+      - run: node scripts/tables.mjs
       - run: node --test
       - run: pnpm exec tsc -p worker --noEmit
       - run: pnpm exec tsc -p site --noEmit

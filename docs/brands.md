@@ -34,6 +34,16 @@ A modem or a SIM reports a PLMN and an IP lookup gives an AS number. Each leads 
 
 The choice of networks draws on the per network user estimates of APNIC Labs.
 
+## Networks
+
+`networks/countries/<region>.txt` holds the addresses in use in a territory. `networks/carriers/<id>.txt` holds those that the `asns` of a carrier announce, in all its territories together. `networks/services/<id>.txt` holds those that a service publishes as its own. Each line is one CIDR, IPv4 first, and the ranges of a file never overlap.
+
+- A country is an estimate from routing records and from what networks declare about themselves. It says where an address is used, never where a person is.
+- The networks of a carrier include those of companies that connect through it. An address there identifies the network and not the subscriber.
+- A carrier has no file when it has no AS number or its AS numbers announce nothing, which is common for virtual operators. Use the file of its host.
+
+The country and AS tables are in the public domain. The files follow them weekly.
+
 ## Contacts
 
 The cards cover mainland China and Hong Kong, so that an address book is not filled with numbers from the rest of the world. Those are in the brand directory only. `contacts/all.vcf` holds one card per brand with a number in either region. `contacts/cn.vcf` and `contacts/hk.vcf` hold the brands with a number in that region. A card is the same in every file and carries the numbers of its brand in both regions. Import one file, because importing two repeats the brands they share.
