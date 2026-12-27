@@ -1,7 +1,7 @@
 {
   "AGH": {"icao":"ESTA","type":"medium","name":"Ängelholm-Helsingborg Airport","zh":"恩厄尔霍尔姆-赫尔辛堡机场","zhHant":"恩厄爾霍爾姆-赫爾辛堡機場","city":{"name":"Ängelholm","zh":"恩厄尔霍尔姆","zhHant":"恩厄爾霍爾姆"},"position":[12.8471,56.2961]},
   "AJR": {"icao":"ESNX","type":"medium","name":"Arvidsjaur Airport","zh":"阿尔维斯尧尔机场","zhHant":"阿爾維斯堯爾機場","city":{"name":"Arvidsjaur","zh":"阿尔维斯尧尔","zhHant":"阿爾維斯堯爾"},"position":[19.2819,65.5903]},
-  "ARN": {"icao":"ESSA","type":"large","name":"Stockholm-Arlanda Airport","zh":"斯德哥尔摩阿兰达机场","zhHant":"斯德哥爾摩阿蘭達機場","city":{"name":"Stockholm","zh":"斯德哥尔摩","zhHant":"斯德哥爾摩"},"position":[17.9288,59.6485]},
+  "ARN": {"icao":"ESSA","type":"hub","name":"Stockholm-Arlanda Airport","zh":"斯德哥尔摩阿兰达机场","zhHant":"斯德哥爾摩阿蘭達機場","city":{"name":"Stockholm","zh":"斯德哥尔摩","zhHant":"斯德哥爾摩"},"position":[17.9288,59.6485]},
   "BLE": {"icao":"ESSD","type":"medium","name":"Dala Airport","zh":"达拉机场","zhHant":"達拉機場","city":{"name":"Borlange","zh":"博伦厄","zhHant":"博倫厄"},"position":[15.5152,60.422]},
   "BMA": {"icao":"ESSB","type":"medium","name":"Stockholm-Bromma Airport","zh":"斯德哥尔摩布罗马机场","zhHant":"斯德哥爾摩布羅馬機場","city":{"name":"Stockholm","zh":"斯德哥尔摩","zhHant":"斯德哥爾摩"},"position":[17.9417,59.3544]},
   "EVG": {"icao":"ESND","type":"small","name":"Sveg Airport","zh":"斯韦格机场","zhHant":"斯韋格機場","city":{"name":"Sveg","zh":"斯韦格","zhHant":"斯韋格"},"position":[14.4229,62.0478]},

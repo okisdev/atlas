@@ -28,6 +28,16 @@ export interface Airline {
   iata: string[];
   icao: string[];
 }
+export interface Airport extends Texts {
+  iata: string;
+  icao?: string;
+  region: string;
+  type: 'hub' | 'large' | 'medium' | 'small' | 'heliport' | 'seaplane';
+  city: Texts;
+  position: [longitude: number, latitude: number];
+  /** The brand that runs it. */
+  brand?: string;
+}
 export interface CallingCode {
   region: string;
   code: string;
@@ -39,6 +49,7 @@ export interface Directory {
   brands: Brand[];
   carriers: Carrier[];
   airlines: Airline[];
+  airports: Airport[];
   callingCodes: CallingCode[];
   books: Record<string, number>;
   /** How many address ranges each place has. */
@@ -63,9 +74,17 @@ export const isAt = ({ regions }: Brand, place: string | undefined) =>
 export interface Match {
   place?: string;
   brand?: Brand;
+  airport?: Airport;
   /** The number or code that matched. */
   note?: string;
 }
+
+const SIZES: Airport['type'][] = ['hub', 'large', 'medium', 'small', 'seaplane', 'heliport'];
+/** The place of an airport in a list, from the largest. */
+export const sizeOf = ({ type }: Airport) => SIZES.indexOf(type);
+export const airportsAt = ({ airports }: Directory, place: string | undefined) => (place ? airports.filter(({ region }) => region === place) : airports);
+/** Brands that only stand for an airport of the directory, which is listed instead. */
+export const operators = ({ airports }: Directory) => new Set(airports.map(({ brand }) => brand));
 
 function byDomain({ brands }: Directory, host: string): Brand | undefined {
   let best: Brand | undefined;
@@ -99,7 +118,7 @@ function byFlight({ airlines }: Directory, query: string, brands: Map<string, Br
 
 const LIMIT = 40;
 
-/** Reads any text as a domain, a network code, a number, a calling code, an AS number, a flight, a place or a name. */
+/** Reads any text as a domain, a network code, a number, a calling code, an AS number, a flight, an airport, a place or a name. */
 export function search(directory: Directory, text: string): Match[] {
   const query = text.trim();
   if (!query) return [];
@@ -128,16 +147,34 @@ export function search(directory: Directory, text: string): Match[] {
     if (brand) return [{ brand, note: host }];
   }
   const wanted = query.toLowerCase();
-  const rank = (names: string[]) => {
+  const rank = (names: string[], text = wanted) => {
     const lower = names.map((name) => name.toLowerCase());
-    return lower.includes(wanted) ? 0 : lower.some((name) => name.startsWith(wanted)) ? 1 : wanted.length > 1 && lower.some((name) => name.includes(wanted)) ? 2 : 3;
+    return lower.includes(text) ? 0 : lower.some((name) => name.startsWith(text)) ? 1 : text.length > 1 && lower.some((name) => name.includes(text)) ? 2 : 3;
   };
+  /* People add the word to the city: `tokyo airport`, `东京机场`. */
+  const city = wanted.replace(/\s*(airport|机场|機場)$/, '') || wanted;
+  const upper = query.toUpperCase();
+  const coded: Match[] = directory.airports.filter(({ iata, icao }) => iata === upper || icao === upper).map((airport) => ({ airport, place: airport.region, note: airport.iata }));
   const spellings = (code: string) => LANGUAGES.flatMap((words) => [placeName(code, words), standard(code, words)]);
-  const codes = [...new Set(directory.brands.flatMap(({ regions }) => regions))];
+  const codes = [...new Set([...directory.brands.flatMap(({ regions }) => regions), ...directory.airports.map(({ region }) => region)])];
   const found = [
     ...codes.map((place) => ({ match: { place } as Match, weight: 300, rank: rank(spellings(place)) })),
     ...directory.brands.map((brand) => ({ match: { brand } as Match, weight: brand.regions.length, rank: rank([brand.name, brand.zh, brand.zhHant, brand.id, ...(brand.aliases ?? [])]) })),
+    ...directory.airports.map((airport) => ({
+      match: { airport, place: airport.region, note: airport.iata } as Match, weight: 60 - 15 * sizeOf(airport),
+      rank: Math.min(rank([airport.name, airport.zh, airport.zhHant]), rank([airport.city.name, airport.city.zh, airport.city.zhHant], city) + 1),
+    })),
   ];
-  const named = found.filter((entry) => entry.rank < 3).sort((a, b) => a.rank - b.rank || b.weight - a.weight).map(({ match }) => match);
-  return [...flights, ...named.filter(({ brand }) => !brand || !flights.some((flight) => flight.brand === brand))].slice(0, LIMIT);
+  const named = found.filter((entry) => entry.rank < 3).sort((a, b) => a.rank - b.rank || b.weight - a.weight);
+  const exact = named.filter((entry) => entry.match.brand && !entry.rank).map(({ match }) => match);
+  /* A code of three letters is often the name of a brand too, and the name is what people mean. */
+  const all = [...exact, ...coded, ...flights, ...named.map(({ match }) => match)];
+  const run = new Set(all.map(({ airport }) => airport?.brand));
+  const seen = new Set<Brand | Airport | string | undefined>();
+  return all.filter(({ brand, airport, place }) => {
+    const subject = airport ?? brand ?? place;
+    if (seen.has(subject) || (brand && run.has(brand.id))) return false;
+    seen.add(subject);
+    return true;
+  }).slice(0, LIMIT);
 }

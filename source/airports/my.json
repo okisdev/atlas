@@ -10,7 +10,7 @@
   "KCH": {"icao":"WBGG","type":"large","name":"Kuching International Airport","zh":"古晋国际机场","zhHant":"古晉國際機場","city":{"name":"Kuching","zh":"古晋","zhHant":"古晉"},"position":[110.3529,1.4874]},
   "KUA": {"icao":"WMKD","type":"medium","name":"Kuantan Airport","zh":"关丹机场","zhHant":"關丹機場","city":{"name":"Kuantan","zh":"关丹","zhHant":"關丹"},"position":[103.209,3.7754]},
   "KUD": {"icao":"WBKT","type":"small","name":"Kudat Airport","zh":"古达机场","zhHant":"古達機場","city":{"name":"Kudat","zh":"古达","zhHant":"古達"},"position":[116.8371,6.9241]},
-  "KUL": {"icao":"WMKK","type":"large","name":"Kuala Lumpur International Airport","zh":"吉隆坡国际机场","zhHant":"吉隆坡國際機場","city":{"name":"Kuala Lumpur","zh":"吉隆坡","zhHant":"吉隆坡"},"position":[101.71,2.7456]},
+  "KUL": {"icao":"WMKK","type":"hub","name":"Kuala Lumpur International Airport","zh":"吉隆坡国际机场","zhHant":"吉隆坡國際機場","city":{"name":"Kuala Lumpur","zh":"吉隆坡","zhHant":"吉隆坡"},"position":[101.71,2.7456]},
   "LBP": {"type":"small","name":"Long Banga Airport","zh":"弄邦加机场","zhHant":"弄邦加機場","city":{"name":"Long Banga","zh":"弄邦加","zhHant":"弄邦加"},"position":[115.4018,3.2021]},
   "LBU": {"icao":"WBKL","type":"medium","name":"Labuan Airport","zh":"纳闽机场","zhHant":"納閩機場","city":{"name":"Labuan","zh":"纳闽","zhHant":"納閩"},"position":[115.2483,5.3017]},
   "LDU": {"icao":"WBKD","type":"medium","name":"Lahad Datu Airport","zh":"拿笃机场","zhHant":"拿篤機場","city":{"name":"Lahad Datu","zh":"拿笃","zhHant":"拿篤"},"position":[118.3238,5.0324]},

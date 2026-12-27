@@ -25,7 +25,7 @@
   "KSH": {"icao":"OICC","type":"medium","name":"Shahid Ashrafi Esfahani Airport","zh":"克尔曼沙赫机场","zhHant":"克爾曼沙赫機場","city":{"name":"Kermanshah","zh":"克尔曼沙赫","zhHant":"克爾曼沙赫"},"position":[47.1581,34.3459]},
   "LFM": {"icao":"OISR","type":"medium","name":"Lamerd Airport","zh":"拉默尔德机场","zhHant":"拉默爾德機場","city":{"name":"Lamerd","zh":"拉默尔德","zhHant":"拉默爾德"},"position":[53.1888,27.3727]},
   "LRR": {"icao":"OISL","type":"medium","name":"Lar Airport","zh":"拉尔机场","zhHant":"拉爾機場","city":{"name":"Lar","zh":"拉尔","zhHant":"拉爾"},"position":[54.3833,27.6747]},
-  "MHD": {"icao":"OIMM","type":"large","name":"Mashhad International Airport","zh":"沙希德·哈希米内贾德国际机场","zhHant":"沙希德·哈希米內賈德國際機場","city":{"name":"Mashhad","zh":"马什哈德","zhHant":"馬什哈德"},"position":[59.6429,36.2348]},
+  "MHD": {"icao":"OIMM","type":"hub","name":"Mashhad International Airport","zh":"沙希德·哈希米内贾德国际机场","zhHant":"沙希德·哈希米內賈德國際機場","city":{"name":"Mashhad","zh":"马什哈德","zhHant":"馬什哈德"},"position":[59.6429,36.2348]},
   "MRX": {"icao":"OIAM","type":"medium","name":"Mahshahr Airport","zh":"马赫夏赫尔机场","zhHant":"馬赫夏赫爾機場","city":{"name":"Mahshahr","zh":"马赫沙赫尔港","zhHant":"馬赫夏赫爾港"},"position":[49.1519,30.5562]},
   "NSH": {"icao":"OINN","type":"medium","name":"Nowshahr Airport","zh":"诺沙尔机场","zhHant":"諾沙爾機場","city":{"name":"Now Shahr","zh":"诺沙尔","zhHant":"諾沙爾"},"position":[51.4627,36.6643]},
   "OMH": {"icao":"OITR","type":"medium","name":"Urmia Airport","zh":"乌尔米耶机场","zhHant":"烏爾米耶機場","city":{"name":"Urmia","zh":"乌尔米耶","zhHant":"烏爾米耶"},"position":[45.0687,37.6681]},
@@ -40,7 +40,7 @@
   "SRY": {"icao":"OINZ","type":"medium","name":"Sari Dasht-e Naz International Airport","zh":"萨里机场","zhHant":"薩里機場","city":{"name":"Sari","zh":"萨里","zhHant":"薩里"},"position":[53.1888,36.6444]},
   "SYZ": {"icao":"OISS","type":"large","name":"Shiraz Shahid Dastghaib International Airport","zh":"沙希德·阿亚图拉·达斯特盖卜国际机场","zhHant":"沙希德·阿亞圖拉·達斯特蓋卜國際機場","city":{"name":"Shiraz","zh":"设拉子","zhHant":"西菈子"},"position":[52.5898,29.5392]},
   "TBZ": {"icao":"OITT","type":"large","name":"Tabriz International Airport","zh":"大不里士国际机场","zhHant":"大不里士國際機場","city":{"name":"Tabriz","zh":"大不里士","zhHant":"大不里士"},"position":[46.235,38.1339]},
-  "THR": {"icao":"OIII","type":"large","name":"Mehrabad International Airport","zh":"梅赫拉巴德国际机场","zhHant":"梅赫拉巴德國際機場","city":{"name":"Tehran","zh":"德黑兰","zhHant":"德黑蘭"},"position":[51.3144,35.6892]},
+  "THR": {"icao":"OIII","type":"hub","name":"Mehrabad International Airport","zh":"梅赫拉巴德国际机场","zhHant":"梅赫拉巴德國際機場","city":{"name":"Tehran","zh":"德黑兰","zhHant":"德黑蘭"},"position":[51.3144,35.6892]},
   "XBJ": {"icao":"OIMB","type":"large","name":"Birjand International Airport","zh":"比尔詹德国际机场","zhHant":"比爾詹德國際機場","city":{"name":"Birjand","zh":"比尔詹德","zhHant":"比爾詹德"},"position":[59.2813,32.8965]},
   "ZAH": {"icao":"OIZH","type":"large","name":"Zahedan International Airport","zh":"扎黑丹机场","zhHant":"扎黑丹機場","city":{"name":"Zahedan","zh":"扎黑丹","zhHant":"扎黑丹"},"position":[60.9062,29.4757]},
   "ZBR": {"icao":"OIZC","type":"medium","name":"Chabahar Konarak International Airport","zh":"恰赫巴哈尔机场","zhHant":"恰赫巴哈爾機場","city":{"name":"Chabahar","zh":"恰赫巴哈尔","zhHant":"恰赫巴哈爾"},"position":[60.3822,25.4432]}

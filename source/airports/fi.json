@@ -1,6 +1,6 @@
 {
   "ENF": {"icao":"EFET","type":"medium","name":"Enontekio Airport","zh":"埃农泰基厄机场","zhHant":"埃農泰基厄機場","city":{"name":"Enontekio","zh":"埃农泰基厄","zhHant":"埃農泰基厄"},"position":[23.4243,68.3626]},
-  "HEL": {"icao":"EFHK","type":"large","name":"Helsinki Vantaa Airport","zh":"赫尔辛基-万塔机场","zhHant":"赫爾辛基-萬塔機場","city":{"name":"Helsinki","zh":"赫尔辛基","zhHant":"赫爾辛基"},"position":[24.9633,60.3184]},
+  "HEL": {"icao":"EFHK","type":"hub","name":"Helsinki Vantaa Airport","zh":"赫尔辛基-万塔机场","zhHant":"赫爾辛基-萬塔機場","city":{"name":"Helsinki","zh":"赫尔辛基","zhHant":"赫爾辛基"},"position":[24.9633,60.3184]},
   "IVL": {"icao":"EFIV","type":"large","name":"Ivalo Airport","zh":"伊瓦洛机场","zhHant":"伊瓦洛機場","city":{"name":"Ivalo","zh":"伊瓦洛","zhHant":"伊瓦洛"},"position":[27.4053,68.6073]},
   "JOE": {"icao":"EFJO","type":"medium","name":"Joensuu Airport","zh":"约恩苏机场","zhHant":"約恩蘇機場","city":{"name":"Joensuu","zh":"约恩苏","zhHant":"約恩蘇"},"position":[29.6194,62.6588]},
   "JYV": {"icao":"EFJY","type":"medium","name":"Jyväskylä Airport","zh":"于韦斯屈莱机场","zhHant":"于韋斯屈萊機場","city":{"name":"Jyvaskyla","zh":"于韦斯屈莱","zhHant":"于韋斯屈萊"},"position":[25.6783,62.3995]},

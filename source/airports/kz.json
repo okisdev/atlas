@@ -1,6 +1,6 @@
 {
   "AKX": {"icao":"UATT","type":"large","name":"Aktobe International Airport","zh":"阿克托比机场","zhHant":"阿克托比","city":{"name":"Aktobe","zh":"阿克托别","zhHant":"阿克托別"},"position":[57.2041,50.2481]},
-  "ALA": {"icao":"UAAA","type":"large","name":"Almaty International Airport","zh":"阿拉木图国际机场","zhHant":"阿拉木圖國際機場","city":{"name":"Almaty","zh":"阿拉木图","zhHant":"阿拉木圖"},"position":[77.0428,43.3543]},
+  "ALA": {"icao":"UAAA","type":"hub","name":"Almaty International Airport","zh":"阿拉木图国际机场","zhHant":"阿拉木圖國際機場","city":{"name":"Almaty","zh":"阿拉木图","zhHant":"阿拉木圖"},"position":[77.0428,43.3543]},
   "BXH": {"icao":"UAAH","type":"medium","name":"Balkhash Airport","zh":"巴尔喀什机场","zhHant":"巴爾喀什機場","city":{"name":"Balkhash","zh":"巴尔喀什","zhHant":"巴爾喀什"},"position":[75.0045,46.8942]},
   "BXY": {"icao":"UAOL","type":"large","name":"Baikonur Krayniy International Airport","zh":"拜科努尔机场","zhHant":"拜科努爾機場","city":{"name":"Baikonur","zh":"拜科努尔","zhHant":"拜科努爾"},"position":[63.2108,45.622]},
   "CIT": {"icao":"UAII","type":"large","name":"Shymkent International Airport","zh":"奇姆肯特国际机场","zhHant":"奇姆肯特國際機場","city":{"name":"Shymkent","zh":"希姆肯特","zhHant":"奇姆肯特"},"position":[69.4756,42.365]},

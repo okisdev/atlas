@@ -1,3 +1,3 @@
 {
-  "HKG": {"icao":"VHHH","type":"large","name":"Hong Kong International Airport","zh":"香港国际机场","zhHant":"香港國際機場","city":{"name":"Hong Kong","zh":"香港","zhHant":"香港"},"position":[113.9149,22.3118],"brand":"hkia"}
+  "HKG": {"icao":"VHHH","type":"hub","name":"Hong Kong International Airport","zh":"香港国际机场","zhHant":"香港國際機場","city":{"name":"Hong Kong","zh":"香港","zhHant":"香港"},"position":[113.9149,22.3118],"brand":"hkia"}
 }

@@ -13,7 +13,7 @@
   "JAE": {"icao":"SPJE","type":"medium","name":"Shumba Airport","zh":"哈恩机场","zhHant":"哈恩機場","city":{"name":"Jaén","zh":"哈恩","zhHant":"哈恩"},"position":[-78.774,-5.5925]},
   "JAU": {"icao":"SPJJ","type":"medium","name":"Francisco Carle Airport","zh":"弗朗西斯科·卡尔机场","zhHant":"弗朗西斯科·卡爾機場","city":{"name":"Jauja","zh":"豪哈","zhHant":"豪哈"},"position":[-75.4734,-11.7831]},
   "JUL": {"icao":"SPJL","type":"large","name":"Inca Manco Capac International Airport","zh":"印加曼卡·卡帕克国际机场","zhHant":"印加曼卡·卡帕克國際機場","city":{"name":"Juliaca","zh":"胡利亚卡","zhHant":"胡利亞卡"},"position":[-70.1565,-15.4677]},
-  "LIM": {"icao":"SPJC","type":"large","name":"Jorge Chávez International Airport","zh":"豪尔赫·查韦斯国际机场","zhHant":"豪爾赫·查韋斯國際機場","city":{"name":"Lima","zh":"利马","zhHant":"利馬"},"position":[-77.1143,-12.0219]},
+  "LIM": {"icao":"SPJC","type":"hub","name":"Jorge Chávez International Airport","zh":"豪尔赫·查韦斯国际机场","zhHant":"豪爾赫·查韋斯國際機場","city":{"name":"Lima","zh":"利马","zhHant":"利馬"},"position":[-77.1143,-12.0219]},
   "NZC": {"icao":"SPZA","type":"medium","name":"Maria Reiche Neuman Airport","zh":"纳斯卡机场","zhHant":"納斯卡機場","city":{"name":"Nazca","zh":"纳斯卡","zhHant":"納斯卡"},"position":[-74.9615,-14.854]},
   "PCL": {"icao":"SPCL","type":"large","name":"Cap FAP David Abenzur Rengifo International Airport","zh":"普卡尔帕国际机场","zhHant":"普卡爾帕國際機場","city":{"name":"Pucallpa","zh":"普卡尔帕","zhHant":"普卡爾帕"},"position":[-74.5745,-8.3781]},
   "PEM": {"icao":"SPTU","type":"medium","name":"Padre Aldamiz International Airport","zh":"马尔多纳多港","zhHant":"馬爾多納多港","city":{"name":"Puerto Maldonado","zh":"马尔多纳多港","zhHant":"馬爾多納多港"},"position":[-69.2286,-12.6136]},

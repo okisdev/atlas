@@ -2,7 +2,7 @@
   "BZL": {"icao":"VGBR","type":"medium","name":"Barisal Airport","zh":"巴里萨尔机场","zhHant":"巴里薩爾機場","city":{"name":"Barisal","zh":"巴里萨尔","zhHant":"巴里薩爾"},"position":[90.3012,22.801]},
   "CGP": {"icao":"VGEG","type":"large","name":"Shah Amanat International Airport","zh":"沙赫阿马纳国际机场","zhHant":"沙阿·阿馬納特國際機場","city":{"name":"Chittagong","zh":"吉大港","zhHant":"吉大港"},"position":[91.8133,22.2496]},
   "CXB": {"icao":"VGCB","type":"medium","name":"Cox's Bazar Airport","zh":"科克斯巴扎尔机场","zhHant":"科克斯巴扎爾機場機場","city":{"name":"Cox's Bazar","zh":"科克斯巴扎尔","zhHant":"科克斯巴扎爾"},"position":[91.9633,21.4575]},
-  "DAC": {"icao":"VGHS","type":"large","name":"Hazrat Shahjalal International Airport","zh":"沙阿贾拉勒国际机场","zhHant":"沙阿賈拉勒國際機場","city":{"name":"Dhaka","zh":"达卡","zhHant":"達卡"},"position":[90.3978,23.8433]},
+  "DAC": {"icao":"VGHS","type":"hub","name":"Hazrat Shahjalal International Airport","zh":"沙阿贾拉勒国际机场","zhHant":"沙阿賈拉勒國際機場","city":{"name":"Dhaka","zh":"达卡","zhHant":"達卡"},"position":[90.3978,23.8433]},
   "JSR": {"icao":"VGJR","type":"medium","name":"Jessore Airport","zh":"杰索尔机场","zhHant":"傑索爾機場","city":{"name":"Jashore","zh":"杰索尔","zhHant":"傑索爾"},"position":[89.1608,23.1838]},
   "RJH": {"icao":"VGRJ","type":"medium","name":"Shah Makhdum Airport","zh":"沙马赫杜机场","zhHant":"沙馬赫杜機場","city":{"name":"Rajshahi","zh":"拉杰沙希","zhHant":"拉傑沙希"},"position":[88.6165,24.4372]},
   "SPD": {"icao":"VGSD","type":"medium","name":"Saidpur Airport","zh":"赛德普尔机场","zhHant":"賽德普爾機場","city":{"name":"Saidpur","zh":"赛德普尔","zhHant":"賽德普爾"},"position":[88.9089,25.7592]},

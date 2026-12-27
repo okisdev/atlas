@@ -36,6 +36,7 @@ function directory() {
   const { types, brands } = json('catalog/brands.json');
   const { carriers } = json('catalog/carriers.json');
   const { airlines } = json('catalog/airlines.json');
+  const { airports } = json('catalog/airports.json');
   const { callingCodes } = json('catalog/calling-codes.json');
   const { books } = json('contacts/cards.json');
   const carried = new Map();
@@ -54,6 +55,7 @@ function directory() {
     }),
     carriers: carriers.map(({ id, region, plmns, asns }) => ({ id, region, plmns, asns })),
     airlines: airlines.map(({ id, region, iata, icao }) => ({ id, region, iata, icao })),
+    airports,
     callingCodes,
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),
     networks: Object.fromEntries([...ranges(tables, 'countries')].map(([code, { total }]) => [code, total])),

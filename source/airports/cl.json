@@ -13,7 +13,7 @@
   "PMC": {"icao":"SCTE","type":"large","name":"El Tepual International Airport","zh":"特珀国际机场","zhHant":"特珀國際機場","city":{"name":"Puerto Montt","zh":"蒙特港","zhHant":"蒙特港"},"position":[-73.0941,-41.4431]},
   "PNT": {"icao":"SCNT","type":"medium","name":"Lieutenant Julio Gallardo Airport","zh":"纳塔莱斯港机场","zhHant":"納塔萊斯港機場","city":{"name":"Puerto Natales","zh":"纳塔莱斯港","zhHant":"納塔萊斯港"},"position":[-72.5291,-51.6707]},
   "PUQ": {"icao":"SCCI","type":"large","name":"President Carlos Ibáñez International Airport","zh":"卡洛斯·伊巴涅斯·德尔坎普总统国际机场","zhHant":"卡洛斯·伊巴涅斯·德爾坎普總統國際機場","city":{"name":"Punta Arenas","zh":"蓬塔阿雷纳斯","zhHant":"蓬塔阿雷納斯"},"position":[-70.8546,-53.0026]},
-  "SCL": {"icao":"SCEL","type":"large","name":"Comodoro Arturo Merino Benítez International Airport","zh":"阿图罗·梅里诺·贝尼特斯准将国际机场","zhHant":"阿圖羅·梅里諾·貝尼特斯准將國際機場","city":{"name":"Santiago","zh":"圣地亚哥","zhHant":"聖地牙哥"},"position":[-70.7947,-33.3903]},
+  "SCL": {"icao":"SCEL","type":"hub","name":"Comodoro Arturo Merino Benítez International Airport","zh":"阿图罗·梅里诺·贝尼特斯准将国际机场","zhHant":"阿圖羅·梅里諾·貝尼特斯准將國際機場","city":{"name":"Santiago","zh":"圣地亚哥","zhHant":"聖地牙哥"},"position":[-70.7947,-33.3903]},
   "ZAL": {"icao":"SCVD","type":"medium","name":"Pichoy Airport","zh":"瓦尔迪维亚机场","zhHant":"瓦爾迪維亞機場","city":{"name":"Valdivia","zh":"瓦尔迪维亚","zhHant":"瓦爾迪維亞"},"position":[-73.0861,-39.65]},
   "ZCO": {"icao":"SCQP","type":"large","name":"La Araucanía International Airport","zh":"特木科机场","zhHant":"特木科機場","city":{"name":"Temuco","zh":"特木科","zhHant":"特木科"},"position":[-72.6515,-38.9259]},
   "ZOS": {"icao":"SCJO","type":"medium","name":"Cañal Bajo Carlos Hott Siebert Airport","zh":"奥索尔诺机场","zhHant":"奧索爾諾機場","city":{"name":"Osorno","zh":"奥索尔诺","zhHant":"奧索爾諾"},"position":[-73.061,-40.6112]},

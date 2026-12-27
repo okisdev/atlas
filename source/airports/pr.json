@@ -5,6 +5,6 @@
   "NRR": {"icao":"TJRV","type":"medium","name":"José Aponte de la Torre Airport","zh":"塞瓦机场","zhHant":"塞瓦機場","city":{"name":"Ceiba","zh":"塞瓦","zhHant":"塞瓦"},"position":[-65.6398,18.2473]},
   "PSE": {"icao":"TJPS","type":"medium","name":"Mercedita International Airport","zh":"庞塞机场","zhHant":"龐塞機場","city":{"name":"Ponce","zh":"庞塞","zhHant":"龐塞"},"position":[-66.563,18.0083]},
   "SIG": {"icao":"TJIG","type":"medium","name":"Fernando Luis Ribas Dominicci Airport","zh":"Fernando Luis Ribas Dominicci Airport","zhHant":"Fernando Luis Ribas Dominicci Airport","city":{"name":"San Juan","zh":"圣胡安","zhHant":"聖胡安"},"position":[-66.0981,18.4568]},
-  "SJU": {"icao":"TJSJ","type":"large","name":"Luis Munoz Marin International Airport","zh":"路易斯·穆尼奥斯·马林国际机场","zhHant":"路易斯·穆尼奧斯·馬林國際機場","city":{"name":"San Juan","zh":"圣胡安","zhHant":"聖胡安"},"position":[-66.0018,18.4394]},
+  "SJU": {"icao":"TJSJ","type":"hub","name":"Luis Munoz Marin International Airport","zh":"路易斯·穆尼奥斯·马林国际机场","zhHant":"路易斯·穆尼奧斯·馬林國際機場","city":{"name":"San Juan","zh":"圣胡安","zhHant":"聖胡安"},"position":[-66.0018,18.4394]},
   "VQS": {"icao":"TJVQ","type":"medium","name":"Antonio Rivera Rodriguez Airport","zh":"别克斯岛机场","zhHant":"別克斯島機場","city":{"name":"Vieques","zh":"别克斯岛","zhHant":"別克斯島"},"position":[-65.4936,18.1348]}
 }

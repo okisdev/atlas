@@ -22,6 +22,9 @@ export const KINDS: Kind[] = [
   { id: 'public', types: ['government', 'healthcare', 'pharmacy', 'medicine', 'education', 'utility', 'courier', 'charity'] },
   { id: 'life', types: ['home-service', 'property', 'rental', 'real-estate', 'salon', 'automaker', 'car-dealer', 'car-care', 'motorcycle', 'jobs', 'professional-service', 'industrial', 'power-bank', 'vending'] },
 ];
+/** Holds the airports of the directory next to its brands. */
+export const TRAVEL = KINDS.find(({ id }) => id === 'travel')!;
+export const AIRPORT = 'airport';
 /** Catches every type that has no kind yet, so nothing in the catalog goes missing. */
 const OTHER: Kind = { id: 'other', types: [] };
 export const ALL_KINDS = [...KINDS, OTHER];

@@ -2,7 +2,7 @@
   "AGA": {"icao":"GMAD","type":"large","name":"Al Massira Airport","zh":"阿加迪尔机场","zhHant":"阿加迪爾機場","city":{"name":"Agadir","zh":"阿加迪尔","zhHant":"阿加迪爾"},"position":[-9.412,30.3225]},
   "AHU": {"icao":"GMTA","type":"medium","name":"Cherif Al Idrissi Airport","zh":"谢里夫·伊德里斯西机场","zhHant":"謝里夫·伊德里斯西機場","city":{"name":"Al Hoceima","zh":"胡塞马","zhHant":"胡塞馬"},"position":[-3.8395,35.1771]},
   "BEM": {"icao":"GMMD","type":"large","name":"Beni Mellal Airport","zh":"贝尼迈拉勒机场","zhHant":"貝尼邁拉勒機場","city":{"name":"Beni Mellal","zh":"贝尼迈拉勒","zhHant":"貝尼邁拉勒"},"position":[-6.3159,32.4019]},
-  "CMN": {"icao":"GMMN","type":"large","name":"Mohammed V International Airport","zh":"穆罕默德五世国际机场","zhHant":"穆罕默德五世國際機場","city":{"name":"Casablanca","zh":"卡萨布兰卡","zhHant":"卡薩布蘭卡"},"position":[-7.59,33.3675]},
+  "CMN": {"icao":"GMMN","type":"hub","name":"Mohammed V International Airport","zh":"穆罕默德五世国际机场","zhHant":"穆罕默德五世國際機場","city":{"name":"Casablanca","zh":"卡萨布兰卡","zhHant":"卡薩布蘭卡"},"position":[-7.59,33.3675]},
   "ERH": {"icao":"GMFK","type":"medium","name":"Moulay Ali Cherif Airport","zh":"拉希迪耶机场","zhHant":"拉希迪耶機場","city":{"name":"Errachidia","zh":"拉希迪耶","zhHant":"拉希迪耶"},"position":[-4.3983,31.9475]},
   "ESU": {"icao":"GMMI","type":"medium","name":"Essaouira-Mogador Airport","zh":"索维拉机场","zhHant":"索維拉機場機場","city":{"name":"Essaouira","zh":"索维拉","zhHant":"索維拉"},"position":[-9.6817,31.3975]},
   "FEZ": {"icao":"GMFF","type":"large","name":"Fes Saïss International Airport","zh":"非斯机场","zhHant":"非斯機場","city":{"name":"Fes","zh":"非斯","zhHant":"非斯"},"position":[-4.978,33.9273]},

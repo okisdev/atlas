@@ -1,5 +1,5 @@
 {
-  "AKL": {"icao":"NZAA","type":"large","name":"Auckland International Airport","zh":"奥克兰机场","zhHant":"奧克蘭機場","city":{"name":"Auckland","zh":"奥克兰","zhHant":"奧克蘭"},"position":[174.7863,-37.012]},
+  "AKL": {"icao":"NZAA","type":"hub","name":"Auckland International Airport","zh":"奥克兰机场","zhHant":"奧克蘭機場","city":{"name":"Auckland","zh":"奥克兰","zhHant":"奧克蘭"},"position":[174.7863,-37.012]},
   "BHE": {"icao":"NZWB","type":"medium","name":"Woodbourne Airport","zh":"布伦亨机场","zhHant":"布倫亨機場","city":{"name":"Blenheim","zh":"布伦亨","zhHant":"布倫亨"},"position":[173.87,-41.5183]},
   "CHC": {"icao":"NZCH","type":"large","name":"Christchurch International Airport","zh":"克赖斯特彻奇国际机场","zhHant":"基督城國際機場","city":{"name":"Christchurch","zh":"克赖斯特彻奇","zhHant":"基督城"},"position":[172.5321,-43.489]},
   "CHT": {"icao":"NZCI","type":"medium","name":"Inia William Tuuta Memorial Airport","zh":"查塔姆群岛机场","zhHant":"查塔姆群島機場","city":{"name":"Chatham Islands","zh":"查塔姆群岛","zhHant":"查塔姆群島"},"position":[-176.4651,-43.8119]},
