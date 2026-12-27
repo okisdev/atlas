@@ -1,4 +1,27 @@
 {
+  "enter-air": {
+    "iata": [
+      "E4"
+    ],
+    "icao": [
+      "ENT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=E4"
+    ],
+    "checked": "2026-12-27"
+  },
+  "exin": {
+    "cargo": true,
+    "icao": [
+      "EXN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
   "lot": {
     "iata": [
       "LO"
@@ -22,6 +45,46 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=RR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skytaxi": {
+    "cargo": true,
+    "iata": [
+      "TE"
+    ],
+    "icao": [
+      "IGA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smartwings": {
+    "iata": [
+      "3Z"
+    ],
+    "icao": [
+      "TVP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3Z"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sprintair": {
+    "iata": [
+      "P8"
+    ],
+    "icao": [
+      "SRN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=P8"
     ],
     "checked": "2026-12-27"
   }

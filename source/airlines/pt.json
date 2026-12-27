@@ -1,14 +1,94 @@
 {
-  "tap-portugal": {
+  "azores-airlines": {
     "iata": [
-      "TP"
+      "SP",
+      "S4"
     ],
     "icao": [
-      "TAP"
+      "SAT",
+      "RZO"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TP"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SP",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S4"
+    ],
+    "checked": "2026-12-27"
+  },
+  "euroatlantic-airways": {
+    "iata": [
+      "YU"
+    ],
+    "icao": [
+      "MMZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hi-fly": {
+    "iata": [
+      "5K"
+    ],
+    "icao": [
+      "HFY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5K"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iberojet": {
+    "iata": [
+      "6O"
+    ],
+    "icao": [
+      "OBS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6O"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sevenair": {
+    "icao": [
+      "RVP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tap-portugal": {
+    "iata": [
+      "TP",
+      "NI"
+    ],
+    "icao": [
+      "TAP",
+      "PGA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TP",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "world2fly": {
+    "iata": [
+      "3P"
+    ],
+    "icao": [
+      "WPT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3P"
     ],
     "checked": "2026-12-27"
   }

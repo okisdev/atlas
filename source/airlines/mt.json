@@ -1,10 +1,164 @@
 {
-  "ryanair": {
+  "air-atlanta-icelandic": {
+    "iata": [
+      "CT"
+    ],
     "icao": [
-      "MAY"
+      "AAE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-horizont": {
+    "iata": [
+      "HT"
+    ],
+    "icao": [
+      "HAT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airhub-airlines": {
+    "iata": [
+      "RE"
+    ],
+    "icao": [
+      "GJM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "avion-express": {
+    "iata": [
+      "4X"
+    ],
+    "icao": [
+      "MLH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4X"
+    ],
+    "checked": "2026-12-27"
+  },
+  "challenge-airlines": {
+    "cargo": true,
+    "iata": [
+      "X6"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=X6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "corendon-airlines": {
+    "iata": [
+      "XR"
+    ],
+    "icao": [
+      "CXI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eurowings": {
+    "iata": [
+      "E6"
+    ],
+    "icao": [
+      "EWL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=E6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freebird-airlines": {
+    "iata": [
+      "MI"
+    ],
+    "icao": [
+      "FHM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hi-fly": {
+    "icao": [
+      "HFM"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "km-malta-airlines": {
+    "iata": [
+      "KM"
+    ],
+    "icao": [
+      "KMM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KM"
+    ],
+    "checked": "2026-12-27"
+  },
+  "luxwing": {
+    "iata": [
+      "BN"
+    ],
+    "icao": [
+      "LWG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ryanair": {
+    "iata": [
+      "LW"
+    ],
+    "icao": [
+      "MAY",
+      "LDA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LW"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skyup": {
+    "iata": [
+      "U5"
+    ],
+    "icao": [
+      "SEU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=U5"
     ],
     "checked": "2026-12-27"
   },

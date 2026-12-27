@@ -1,0 +1,72 @@
+{
+  "carpatair": {
+    "iata": [
+      "V3"
+    ],
+    "icao": [
+      "KRP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=V3"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dan-air": {
+    "iata": [
+      "DN"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fly-lili": {
+    "icao": [
+      "LIL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hellojets": {
+    "iata": [
+      "H3"
+    ],
+    "icao": [
+      "HLJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=H3"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hisky": {
+    "iata": [
+      "H4"
+    ],
+    "icao": [
+      "HYS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=H4"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tarom": {
+    "iata": [
+      "RO"
+    ],
+    "icao": [
+      "ROT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RO"
+    ],
+    "checked": "2026-12-27"
+  }
+}

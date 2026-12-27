@@ -1,4 +1,150 @@
 {
+  "act-airlines": {
+    "cargo": true,
+    "iata": [
+      "9T"
+    ],
+    "icao": [
+      "RUN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9T"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-anka": {
+    "iata": [
+      "6K"
+    ],
+    "icao": [
+      "TAH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6K"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bbn-airlines-turkiye": {
+    "iata": [
+      "B5"
+    ],
+    "icao": [
+      "BBT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=B5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "corendon-airlines": {
+    "iata": [
+      "XC"
+    ],
+    "icao": [
+      "CAI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XC"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freebird-airlines": {
+    "iata": [
+      "FH"
+    ],
+    "icao": [
+      "FHY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mavi-gok-airlines": {
+    "cargo": true,
+    "iata": [
+      "4M"
+    ],
+    "icao": [
+      "MGH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4M"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mng-airlines": {
+    "cargo": true,
+    "iata": [
+      "MB"
+    ],
+    "icao": [
+      "MNB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pegasus-airlines": {
+    "iata": [
+      "PC"
+    ],
+    "icao": [
+      "PGT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PC"
+    ],
+    "checked": "2026-12-27"
+  },
+  "southwind-airlines": {
+    "iata": [
+      "2S"
+    ],
+    "icao": [
+      "STW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2S"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sunexpress": {
+    "iata": [
+      "XQ"
+    ],
+    "icao": [
+      "SXS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tailwind-airlines": {
+    "iata": [
+      "TI"
+    ],
+    "icao": [
+      "TWI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TI"
+    ],
+    "checked": "2026-12-27"
+  },
   "turkish-airlines": {
     "iata": [
       "TK"
@@ -9,6 +155,20 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uls-airlines-cargo": {
+    "cargo": true,
+    "iata": [
+      "GO"
+    ],
+    "icao": [
+      "KZU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GO"
     ],
     "checked": "2026-12-27"
   }

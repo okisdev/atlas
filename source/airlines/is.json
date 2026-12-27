@@ -1,0 +1,37 @@
+{
+  "air-atlanta-icelandic": {
+    "iata": [
+      "CC"
+    ],
+    "icao": [
+      "ABD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CC"
+    ],
+    "checked": "2026-12-27"
+  },
+  "icelandair": {
+    "iata": [
+      "FI"
+    ],
+    "icao": [
+      "ICE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "norlandair": {
+    "icao": [
+      "FNA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}

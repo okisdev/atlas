@@ -1,0 +1,80 @@
+{
+  "aegean-airlines": {
+    "iata": [
+      "A3"
+    ],
+    "icao": [
+      "AEE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A3"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-mediterranean": {
+    "iata": [
+      "MV"
+    ],
+    "icao": [
+      "MAR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MV"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bluebird-airways": {
+    "iata": [
+      "BZ"
+    ],
+    "icao": [
+      "BBG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "marathon-airlines": {
+    "iata": [
+      "O8"
+    ],
+    "icao": [
+      "MTO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=O8"
+    ],
+    "checked": "2026-12-27"
+  },
+  "olympic-air": {
+    "iata": [
+      "OA"
+    ],
+    "icao": [
+      "OAL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-express-gr": {
+    "iata": [
+      "GQ"
+    ],
+    "icao": [
+      "SEH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GQ"
+    ],
+    "checked": "2026-12-27"
+  }
+}

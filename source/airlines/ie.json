@@ -4,11 +4,35 @@
       "EI"
     ],
     "icao": [
-      "EIN"
+      "EIN",
+      "EAI"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=EI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asl-airlines": {
+    "cargo": true,
+    "icao": [
+      "ABR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cityjet": {
+    "iata": [
+      "WX"
+    ],
+    "icao": [
+      "BCY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WX"
     ],
     "checked": "2026-12-27"
   },

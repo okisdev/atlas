@@ -1,0 +1,65 @@
+{
+  "aerotranscargo": {
+    "cargo": true,
+    "iata": [
+      "F5"
+    ],
+    "icao": [
+      "ATG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=F5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flyone": {
+    "iata": [
+      "5F"
+    ],
+    "icao": [
+      "FIA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5F"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hisky": {
+    "iata": [
+      "H7"
+    ],
+    "icao": [
+      "HYM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=H7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skyup": {
+    "iata": [
+      "4V"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4V"
+    ],
+    "checked": "2026-12-27"
+  },
+  "terra-avia": {
+    "cargo": true,
+    "iata": [
+      "T8"
+    ],
+    "icao": [
+      "TVR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=T8"
+    ],
+    "checked": "2026-12-27"
+  }
+}

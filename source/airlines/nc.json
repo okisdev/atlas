@@ -1,0 +1,28 @@
+{
+  "air-caledonie": {
+    "iata": [
+      "TY"
+    ],
+    "icao": [
+      "TPC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TY"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aircalin": {
+    "iata": [
+      "SB"
+    ],
+    "icao": [
+      "ACI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SB"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -11,5 +11,376 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SU"
     ],
     "checked": "2026-12-27"
+  },
+  "alrosa-airlines": {
+    "iata": [
+      "6R"
+    ],
+    "icao": [
+      "DRU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6R"
+    ],
+    "checked": "2026-12-27"
+  },
+  "atran": {
+    "cargo": true,
+    "iata": [
+      "V8"
+    ],
+    "icao": [
+      "VAS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=V8"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aurora": {
+    "iata": [
+      "HZ"
+    ],
+    "icao": [
+      "SHU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aviacon-zitotrans": {
+    "cargo": true,
+    "iata": [
+      "ZR"
+    ],
+    "icao": [
+      "AZS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aviastar-tu": {
+    "cargo": true,
+    "iata": [
+      "4B"
+    ],
+    "icao": [
+      "TUP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4B"
+    ],
+    "checked": "2026-12-27"
+  },
+  "azimuth": {
+    "iata": [
+      "A4"
+    ],
+    "icao": [
+      "MUT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A4"
+    ],
+    "checked": "2026-12-27"
+  },
+  "azur-air": {
+    "iata": [
+      "ZF"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZF"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gazpromavia": {
+    "iata": [
+      "4G"
+    ],
+    "icao": [
+      "GZP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4G"
+    ],
+    "checked": "2026-12-27"
+  },
+  "i-fly": {
+    "icao": [
+      "RSY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iraero": {
+    "iata": [
+      "IO"
+    ],
+    "icao": [
+      "IAE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IO"
+    ],
+    "checked": "2026-12-27"
+  },
+  "komiaviatrans": {
+    "icao": [
+      "KMA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "krasavia": {
+    "iata": [
+      "KV"
+    ],
+    "icao": [
+      "KRS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KV"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nordstar": {
+    "iata": [
+      "Y7"
+    ],
+    "icao": [
+      "TYA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Y7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nordwind-airlines": {
+    "iata": [
+      "N4"
+    ],
+    "icao": [
+      "NWS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=N4"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pegas-fly": {
+    "icao": [
+      "KAR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pobeda": {
+    "iata": [
+      "DP"
+    ],
+    "icao": [
+      "PBD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "polar-airlines": {
+    "icao": [
+      "RKA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "red-wings-airlines": {
+    "iata": [
+      "WZ"
+    ],
+    "icao": [
+      "RWZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rossiya": {
+    "iata": [
+      "FV"
+    ],
+    "icao": [
+      "SDM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FV"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rusline": {
+    "iata": [
+      "7R"
+    ],
+    "icao": [
+      "RLU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7R"
+    ],
+    "checked": "2026-12-27"
+  },
+  "s7-airlines": {
+    "iata": [
+      "S7"
+    ],
+    "icao": [
+      "SBI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "severstal-avia": {
+    "iata": [
+      "D2"
+    ],
+    "icao": [
+      "SSF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=D2"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-gates-airlines": {
+    "cargo": true,
+    "iata": [
+      "U3"
+    ],
+    "icao": [
+      "SAY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=U3"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smartavia": {
+    "iata": [
+      "5N"
+    ],
+    "icao": [
+      "AUL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5N"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ural-airlines": {
+    "iata": [
+      "U6"
+    ],
+    "icao": [
+      "SVR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=U6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "utair": {
+    "iata": [
+      "UT"
+    ],
+    "icao": [
+      "UTA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uvt-aero": {
+    "iata": [
+      "RT"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "volga-dnepr-airlines": {
+    "cargo": true,
+    "iata": [
+      "VI"
+    ],
+    "icao": [
+      "VDA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yakutia-airlines": {
+    "iata": [
+      "R3"
+    ],
+    "icao": [
+      "SYL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=R3"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yamal-airlines": {
+    "iata": [
+      "YC"
+    ],
+    "icao": [
+      "LLM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YC"
+    ],
+    "checked": "2026-12-27"
   }
 }
