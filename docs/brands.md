@@ -16,9 +16,19 @@ An `icon` is a path relative to the base URL. A path ending in `.mono.svg` is a 
 
 `statements` holds regular expressions for how bank and card statements write the brand. Match each with the `i` and `u` flags against the merchant on the statement. When none matches, compare the merchant with the names and aliases.
 
-Each phone has a `region`, a national `number` as dialled inside it, its `use`, the `source` that publishes it and the date it was `checked`. Outside mainland China a number of three to six digits works only from the brand's own network and several brands may share it.
+Each phone has a `region`, a national `number` as dialled inside it, the `international` form with the calling code such as `+85222333000`, its `use`, the `source` that publishes it and the date it was `checked`. Outside mainland China a number of three to six digits works only from the brand's own network and several brands may share it. A number without an `international` form works only inside its region. For a service number of mainland China, such as `+8695588`, the form is what a phone shows for an incoming call, and networks abroad may not connect it.
 
 Fetch the whole directory and match names locally. Requesting one brand at a time reveals which merchants a person uses.
+
+## Calling codes
+
+`catalog/calling-codes.json` lists under `callingCodes` one entry per territory.
+
+- `region` is a lowercase territory code.
+- `code` holds the digits after the plus sign, `852` for Hong Kong.
+- `areas` holds what a number starts with after the code when the territory shares the code with a larger one, `658` and `876` for Jamaica under `1`. It is empty for a territory with a code of its own, for the one that a shared code is named after, and where the numbers do not tell the territories apart.
+
+Territories that share a code follow each other, with the one the code is named after first. To place a number, take the entries whose `code` and one of the `areas` start it, and otherwise those of its `code` without `areas`. More than one can remain, such as the United States and Canada. Codes without a territory, such as those of satellite networks, are left out.
 
 ## Carriers
 

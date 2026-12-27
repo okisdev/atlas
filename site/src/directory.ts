@@ -11,7 +11,8 @@ export interface Brand extends Texts {
   about?: Texts;
   icon?: string;
   regions: string[];
-  phones?: { region: string; number: string }[];
+  /** A number without an international form works only inside its region. */
+  phones?: { region: string; number: string; international?: string; shown: string }[];
   /** The files of its address ranges, with how many each holds. */
   networks?: { file: string; total: number }[];
 }
@@ -27,11 +28,18 @@ export interface Airline {
   iata: string[];
   icao: string[];
 }
+export interface CallingCode {
+  region: string;
+  code: string;
+  /** What its numbers start with when other places share the code. */
+  areas: string[];
+}
 export interface Directory {
   types: Record<string, Texts>;
   brands: Brand[];
   carriers: Carrier[];
   airlines: Airline[];
+  callingCodes: CallingCode[];
   books: Record<string, number>;
   /** How many address ranges each place has. */
   networks: Record<string, number>;
@@ -70,6 +78,17 @@ function byDomain({ brands }: Directory, host: string): Brand | undefined {
   return best;
 }
 
+/** North America tells its members apart by area code, so theirs belongs to the calling code. */
+export const callingCode = ({ code, areas }: CallingCode) => `+${code}${code === '1' && areas.length ? ` ${areas.join(', ')}` : ''}`;
+
+/** The places that a full number, or the start of one, can belong to. */
+function byCallingCode({ callingCodes }: Directory, digits: string): Match[] {
+  const sharing = callingCodes.filter(({ code }) => digits.startsWith(code));
+  const inside = sharing.filter(({ code, areas }) => areas.some((area) => digits.startsWith(code + area)));
+  const found = inside.length ? inside : sharing.filter(({ code, areas }) => !areas.length || digits === code);
+  return found.map((entry) => ({ place: entry.region, note: callingCode(entry) }));
+}
+
 /** Reads a code of an airline, alone or at the front of a flight number. */
 function byFlight({ airlines }: Directory, query: string, brands: Map<string, Brand>): Match[] {
   const code = /^((?=.?[A-Z])[A-Z\d]{2}|[A-Z]{3})(?:[ -]?\d{1,4}[A-Z]?)?$/.exec(query.toUpperCase())?.[1];
@@ -80,7 +99,7 @@ function byFlight({ airlines }: Directory, query: string, brands: Map<string, Br
 
 const LIMIT = 40;
 
-/** Reads any text as a domain, a network code, a number, an AS number, a flight, a place or a name. */
+/** Reads any text as a domain, a network code, a number, a calling code, an AS number, a flight, a place or a name. */
 export function search(directory: Directory, text: string): Match[] {
   const query = text.trim();
   if (!query) return [];
@@ -94,9 +113,14 @@ export function search(directory: Directory, text: string): Match[] {
   if (/^\+?[\d\s()-]+$/.test(query)) {
     const digits = query.replace(/\D/g, '');
     const networks: Match[] = directory.carriers.filter(({ plmns }) => plmns.includes(digits)).map(({ id, region }) => ({ brand: brands.get(id), place: region ?? undefined, note: digits }));
-    const same = (number: string) => number === digits || (query.startsWith('+') && number.length > 4 && digits.endsWith(number.replace(/^0/, '')));
-    const phones: Match[] = directory.brands.flatMap((brand) => (brand.phones ?? []).filter(({ number }) => same(number)).map(({ region, number }) => ({ brand, place: region, note: number })));
-    if (networks.length || phones.length) return [...networks, ...phones].slice(0, LIMIT);
+    const abroad = /^(\+|00)/.test(query);
+    const full = abroad ? digits.replace(/^00/, '') : digits;
+    const codes = new Map(directory.callingCodes.map(({ region, code }) => [region, code]));
+    const same = ({ region, number, international }: { region: string; number: string; international?: string }) =>
+      (!query.startsWith('+') && number === digits) || full === (international?.slice(1) ?? `${codes.get(region)}${number}`);
+    const places = abroad || directory.callingCodes.some(({ code }) => code === digits) ? byCallingCode(directory, full) : [];
+    const phones: Match[] = directory.brands.flatMap((brand) => (brand.phones ?? []).filter(same).map(({ region, number }) => ({ brand, place: region, note: number })));
+    if (networks.length || phones.length || places.length) return [...networks, ...phones, ...places].slice(0, LIMIT);
   }
   const host = query.toLowerCase().replace(/^[a-z][\w+.-]*:\/\//, '').replace(/^[^/@]*@/, '').replace(/[/?#].*$/, '').replace(/:\d+$/, '').replace(/\.$/, '');
   if (/^([a-z\d_-]+\.)+[a-z][a-z\d-]+$/.test(host)) {

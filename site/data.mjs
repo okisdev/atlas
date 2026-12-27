@@ -2,6 +2,7 @@ import { cpSync, createReadStream, existsSync, readFileSync, readdirSync, statSy
 import { extname, join, normalize, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Converter } from 'opencc-js/cn2t';
+import { spaced } from '../src/facets/phones.mjs';
 import { handleLookup, isLookupPath } from '../worker/src/lookup.ts';
 import trades from './trades.json' with { type: 'json' };
 import { partsOf, regionsOf } from './regions.mjs';
@@ -35,6 +36,7 @@ function directory() {
   const { types, brands } = json('catalog/brands.json');
   const { carriers } = json('catalog/carriers.json');
   const { airlines } = json('catalog/airlines.json');
+  const { callingCodes } = json('catalog/calling-codes.json');
   const { books } = json('contacts/cards.json');
   const carried = new Map();
   for (const { id, region } of [...carriers, ...airlines]) if (region) carried.set(id, [...(carried.get(id) ?? []), region]);
@@ -46,12 +48,13 @@ function directory() {
         id, name, zh, zhHant, aliases, domains, type, icon,
         about: about && describe(about),
         regions: regionsOf(brand, carried.get(id) ?? []),
-        phones: phones?.map(({ region, number }) => ({ region, number })),
+        phones: phones?.map(({ region, number, international }) => ({ region, number, international, shown: international ? spaced(international) : number })),
         networks: owned.some((files) => files.has(id)) ? owned.flatMap((files) => files.get(id) ?? []) : undefined,
       };
     }),
     carriers: carriers.map(({ id, region, plmns, asns }) => ({ id, region, plmns, asns })),
     airlines: airlines.map(({ id, region, iata, icao }) => ({ id, region, iata, icao })),
+    callingCodes,
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),
     networks: Object.fromEntries([...ranges(tables, 'countries')].map(([code, { total }]) => [code, total])),
   };

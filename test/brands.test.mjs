@@ -4,7 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, before, test } from 'node:test';
 import { fileURLToPath } from 'node:url';
-import { callerNumbers } from '../src/facets/phones.mjs';
+import { callerNumbers, spaced } from '../src/facets/phones.mjs';
 import { loadSource } from '../src/load.mjs';
 import { buildArtifacts } from '../src/manifest.mjs';
 
@@ -137,6 +137,35 @@ test('other numbers lose their trunk prefix abroad and short codes stay as they 
   assert.deepEqual(callerNumbers({ region: 'de', number: '08003301000' }), ['+498003301000']);
   assert.deepEqual(callerNumbers({ region: 'us', number: '8009220204' }), ['+18009220204']);
   for (const number of ['1033', '1833123']) assert.deepEqual(callerNumbers({ region: 'hk', number }), [number]);
+});
+
+test('a number is published with its calling code unless it only works at home', () => {
+  const { brands } = JSON.parse(files.get('catalog/brands.json'));
+  const { callingCodes } = JSON.parse(files.get('catalog/calling-codes.json'));
+  const codes = new Map(callingCodes.map(({ region, code }) => [region, code]));
+  const phones = brands.flatMap(({ phones = [] }) => phones);
+  for (const { region, number, international } of phones) {
+    if (international) assert.ok(international.startsWith(`+${codes.get(region)}`), `${region} ${number}`);
+    else assert.ok(number.length < 7 || (region === 'hk' && /^1\d{6}$/.test(number)), `${region} ${number}`);
+    if (international) assert.equal(spaced(international).replace(/[^+\d]/g, ''), international);
+  }
+  assert.equal(phones.find(({ region, number }) => region === 'cn' && number === '95588').international, '+8695588');
+  assert.equal(spaced('+85222333000'), '+852 2233 3000');
+  assert.equal(spaced('+8695588'), '+86 95588');
+});
+
+test('every territory has one calling code and shared ones start with the territory they are named after', () => {
+  const { callingCodes } = JSON.parse(files.get('catalog/calling-codes.json'));
+  assert.equal(new Set(callingCodes.map(({ region }) => region)).size, callingCodes.length);
+  assert.ok(callingCodes.length > 240);
+  for (const { region, code } of callingCodes) assert.ok(/^[a-z]{2}$/.test(region) && /^[1-9]\d{0,2}$/.test(code), region);
+  const of = (region) => callingCodes.find((entry) => entry.region === region);
+  assert.deepEqual([of('hk').code, of('mo').code, of('tw').code, of('pn').code], ['852', '853', '886', '64']);
+  assert.deepEqual(of('jm').areas, ['658', '876']);
+  assert.deepEqual(of('do').areas, ['809', '829', '849']);
+  for (const [code, region] of [['1', 'us'], ['7', 'ru'], ['44', 'gb'], ['39', 'it']]) {
+    assert.deepEqual(callingCodes.find((entry) => entry.code === code), { region, code, areas: [] });
+  }
 });
 
 test('carriers of one region may share a short code', () => {
