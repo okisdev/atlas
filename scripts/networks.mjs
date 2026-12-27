@@ -85,6 +85,18 @@ export function readTable(text) {
   return rows;
 }
 
+/** The name behind each AS number of the network table. */
+export function readNames(text) {
+  const names = new Map();
+  for (const line of text.split('\n')) {
+    const [, , asn] = line.split(',', 3);
+    if (!asn || names.has(asn)) continue;
+    const name = line.split(',').slice(3).join(',');
+    names.set(asn, name.startsWith('"') ? name.slice(1, -1).replaceAll('""', '"') : name);
+  }
+  return names;
+}
+
 export function countryRanges(rows, country) {
   return mergeRanges(rows.filter(({ value }) => value === country));
 }
