@@ -19,6 +19,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Carriers | `catalog/carriers.json` | Find the operator behind a mobile network code or an AS number |
 | Service networks | `networks/services/telegram.txt` | Read the addresses that a service publishes, one CIDR per line |
 | Airlines | `catalog/airlines.json` | Find the airline behind an IATA or ICAO code |
+| Airports | `catalog/airports.json` | Find an airport, its city and its position by IATA or ICAO code |
 | Country networks | `networks/countries/hk.txt` | Read the addresses in use in a territory, one CIDR per line |
 | Carrier networks | `networks/carriers/hkt.txt` | Read the addresses that the AS numbers of a carrier announce, one CIDR per line |
 | Address lookup | `https://ruleset.harisfox.com/ip/203.198.7.66` | Find the country, the network, the carrier and the service of an address |

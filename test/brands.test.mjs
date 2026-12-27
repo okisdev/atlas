@@ -217,6 +217,16 @@ test('a flight code leads to the airline and its territory', () => {
   for (const { id, region, iata, icao } of airlines) assert.ok(/^[a-z]{2}$/.test(region) && iata.length + icao.length > 0, id);
 });
 
+test('an airport code leads to one airport with a position', () => {
+  const { airports } = JSON.parse(files.get('catalog/airports.json'));
+  const { brands } = JSON.parse(files.get('catalog/brands.json'));
+  const hongKong = airports.find(({ iata }) => iata === 'HKG');
+  assert.deepEqual([hongKong.icao, hongKong.region, hongKong.zh, hongKong.zhHant, hongKong.brand], ['VHHH', 'hk', '香港国际机场', '香港國際機場', 'hkia']);
+  assert.equal(new Set(airports.map(({ iata }) => iata)).size, airports.length);
+  const linked = new Set(airports.map(({ brand }) => brand));
+  for (const id of ['hkia', 'bcia', 'haneda']) assert.ok(linked.has(id) && brands.some((brand) => brand.id === id), id);
+});
+
 const airline = (rest) => ({ iata: ['ZZ'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
 const carrier = (rest) => ({ access: ['mobile'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
 
@@ -255,6 +265,10 @@ for (const [name, path, change, message] of [
   ['an airline without a code', 'airlines/hk.json', (value) => { value['hk-express'] = airline({ iata: undefined }); }, /needs a code/],
   ['a flight code of digits', 'airlines/hk.json', (value) => { value['hk-express'].iata = ['99']; }, /codes of two characters/],
   ['an ICAO code of two airlines', 'airlines/hk.json', (value) => { value['hk-express'].icao = ['CPA']; }, /CPA already belongs to/],
+  ['an airport of a brand that runs none', 'airports/hk.json', (value) => { value.HKG.brand = 'ikea'; }, /ikea is not a brand of type airport/],
+  ['an airport code of two territories', 'airports/hk.json', (value) => { value.PEK = value.HKG; }, /already belongs to/],
+  ['an airport at an impossible place', 'airports/hk.json', (value) => { value.HKG.position = [22.3, 113.9]; }, /position is a longitude and a latitude/],
+  ['an airport without a city', 'airports/hk.json', (value) => { delete value.HKG.city; }, /city: must be an object/],
   ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'nobody', name: 'Nobody', zh: 'Nobody', zhHant: 'Nobody', category: 'lifestyle' }); }, /nobody: needs a domain/],
 ]) {
   test(`rejects ${name}`, () => assert.throws(broken(path, change), message));
