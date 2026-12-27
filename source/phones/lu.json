@@ -8,5 +8,35 @@
       "source": "https://www.mtxc.eu/en/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "eltrona": [
+    {
+      "number": "499466888",
+      "use": [
+        "support"
+      ],
+      "source": "https://eltrona.lu/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "luxembourg-online": [
+    {
+      "number": "27990000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.internet.lu/fr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mixvoip": [
+    {
+      "number": "20333300",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mixvoip.com/contact/support/",
+      "checked": "2026-12-27"
+    }
   ]
 }

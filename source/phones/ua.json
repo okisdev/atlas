@@ -248,5 +248,35 @@
       "source": "https://www.lycamobile.ua/uk/",
       "checked": "2026-12-27"
     }
+  ],
+  "mks-luhansk": [
+    {
+      "number": "959",
+      "use": [
+        "support"
+      ],
+      "source": "https://mcs.ooo/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "homenet-ua": [
+    {
+      "number": "0931700700",
+      "use": [
+        "support"
+      ],
+      "source": "https://homenet.ua/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mclaut": [
+    {
+      "number": "0990520520",
+      "use": [
+        "support"
+      ],
+      "source": "https://mclaut.com/",
+      "checked": "2026-12-27"
+    }
   ]
 }

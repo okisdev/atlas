@@ -1,0 +1,92 @@
+{
+  "icon-fiber": [
+    {
+      "number": "0111039000",
+      "use": [
+        "support"
+      ],
+      "source": "https://iconfiber.co.ke/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "liquid-home-ke": [
+    {
+      "number": "0205000500",
+      "use": [
+        "support"
+      ],
+      "source": "https://ke.liquidhome.tech/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "onsite-africa": [
+    {
+      "number": "0706700070",
+      "use": [
+        "support"
+      ],
+      "source": "https://onsite.co.ke/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "simbanet": [
+    {
+      "number": "0207650000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simbanet.net/contact-simbanet",
+      "checked": "2026-12-27"
+    }
+  ],
+  "syokinet": [
+    {
+      "number": "0111018400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.syokinet.co.ke/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "unwired-ke": [
+    {
+      "number": "0700422083",
+      "use": [
+        "support"
+      ],
+      "source": "https://unwired.co.ke/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "veenet": [
+    {
+      "number": "0709180888",
+      "use": [
+        "support"
+      ],
+      "source": "https://veenet.africa/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wavex-ke": [
+    {
+      "number": "0709791000",
+      "use": [
+        "support"
+      ],
+      "source": "https://wavex.co.ke/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zuku-ke": [
+    {
+      "number": "0205205205",
+      "use": [
+        "support"
+      ],
+      "source": "https://zuku.co.ke/contact",
+      "checked": "2026-12-27"
+    }
+  ]
+}

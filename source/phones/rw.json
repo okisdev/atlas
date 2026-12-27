@@ -28,5 +28,15 @@
       "source": "https://rw.liquidhome.tech/",
       "checked": "2026-12-27"
     }
+  ],
+  "mtn-rw": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.co.rw/",
+      "checked": "2026-12-27"
+    }
   ]
 }

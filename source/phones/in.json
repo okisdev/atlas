@@ -334,5 +334,35 @@
       "source": "https://www.zeonet.co.in/",
       "checked": "2026-12-27"
     }
+  ],
+  "one-broadband-in": [
+    {
+      "number": "18002684966",
+      "use": [
+        "support"
+      ],
+      "source": "https://onebroadband.in/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vi-in": [
+    {
+      "number": "199",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.myvi.in/help-support/vi-customer-care-number",
+      "checked": "2026-12-27"
+    }
+  ],
+  "you-broadband": [
+    {
+      "number": "1800121222",
+      "use": [
+        "support"
+      ],
+      "source": "https://youbroadband.in/contactus/help_office.php",
+      "checked": "2026-12-27"
+    }
   ]
 }

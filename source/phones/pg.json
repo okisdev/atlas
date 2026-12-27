@@ -54,5 +54,15 @@
       "source": "https://vodafone.com.pg/help",
       "checked": "2026-12-27"
     }
+  ],
+  "datec-pg": [
+    {
+      "number": "3031333",
+      "use": [
+        "support"
+      ],
+      "source": "https://datec.com.pg/",
+      "checked": "2026-12-27"
+    }
   ]
 }

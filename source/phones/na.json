@@ -18,5 +18,15 @@
       "source": "https://paratus.africa/contact-us/",
       "checked": "2026-12-27"
     }
+  ],
+  "telecom-namibia": [
+    {
+      "number": "11000",
+      "use": [
+        "support"
+      ],
+      "source": "https://telecom.na/",
+      "checked": "2026-12-27"
+    }
   ]
 }

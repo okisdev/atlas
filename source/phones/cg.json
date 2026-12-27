@@ -8,5 +8,15 @@
       "source": "https://www.canalbox.cg/contact/",
       "checked": "2026-12-27"
     }
+  ],
+  "mtn-cg": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.cg/contact/",
+      "checked": "2026-12-27"
+    }
   ]
 }

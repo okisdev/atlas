@@ -166,5 +166,25 @@
       "source": "https://www.onexox.my/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "ix-telecom": [
+    {
+      "number": "0386868888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ixtelecom.net/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "measat": [
+    {
+      "number": "0382132288",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.measat.com/services/support/",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -54,5 +54,35 @@
       "source": "https://www.intertelecom.gr/contact",
       "checked": "2026-12-27"
     }
+  ],
+  "nova-gr": [
+    {
+      "number": "13800",
+      "use": [
+        "support"
+      ],
+      "source": "https://nova.gr/eksipiretisi-pelatwn/epikoinonia",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-gr": [
+    {
+      "number": "13830",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.gr/epikoinonia",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-cu": [
+    {
+      "number": "13830",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafonecu.gr/upiresies-cu/customer-support",
+      "checked": "2026-12-27"
+    }
   ]
 }

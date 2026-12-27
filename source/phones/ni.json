@@ -38,5 +38,15 @@
       "source": "https://yota.com.ni/contacto.php",
       "checked": "2026-12-27"
     }
+  ],
+  "ideay": [
+    {
+      "number": "22559755",
+      "use": [
+        "support"
+      ],
+      "source": "https://ideay.com/",
+      "checked": "2026-12-27"
+    }
   ]
 }

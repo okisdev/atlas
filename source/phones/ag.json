@@ -1,0 +1,30 @@
+{
+  "digicel": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/ag/en/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "8883444235",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/ag/en/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "apua-inet": [
+    {
+      "number": "611",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.apua.ag/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

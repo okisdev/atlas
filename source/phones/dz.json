@@ -8,5 +8,33 @@
       "source": "https://www.ooredoo.dz/fr/particuliers/contactez-nous",
       "checked": "2026-12-27"
     }
+  ],
+  "djezzy": [
+    {
+      "number": "0770857777",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.djezzy.internet&hl=en&gl=dz",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.arpce.dz/fr/service/infos",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mobilis-dz": [
+    {
+      "number": "0660600888",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=dz.mobilis.mcare&hl=en&gl=dz",
+      "checked": "2026-12-27"
+    }
   ]
 }

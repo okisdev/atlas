@@ -106,5 +106,25 @@
       "source": "https://shatelmobile.ir/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "mci-ir": [
+    {
+      "number": "9990",
+      "use": [
+        "support"
+      ],
+      "source": "https://mci.ir/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pars-online": [
+    {
+      "number": "1565",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.parsonline.com/contact-us/",
+      "checked": "2026-12-27"
+    }
   ]
 }

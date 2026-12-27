@@ -1,0 +1,22 @@
+{
+  "laosat": [
+    {
+      "number": "0309522939",
+      "use": [
+        "support"
+      ],
+      "source": "https://laosat.la/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "planet-online-la": [
+    {
+      "number": "021218972",
+      "use": [
+        "support"
+      ],
+      "source": "https://planet.com.la/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

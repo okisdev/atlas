@@ -1,0 +1,110 @@
+{
+  "balticom": [
+    {
+      "number": "29205155",
+      "use": [
+        "support"
+      ],
+      "source": "https://balticom.lv/kontakti/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "csc-telecom-lv": [
+    {
+      "number": "8844",
+      "use": [
+        "support"
+      ],
+      "source": "https://csc.lv/lv/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "elektrons-k": [
+    {
+      "number": "63433049",
+      "use": [
+        "support"
+      ],
+      "source": "https://elektrons-k.lv/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "livas": [
+    {
+      "number": "20555559",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.livas.lv/lv/kontakti/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ostkom": [
+    {
+      "number": "22000088",
+      "use": [
+        "support"
+      ],
+      "source": "https://ostkom.lv/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telenet-lv": [
+    {
+      "number": "27230303",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telenet.lv/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tet-lv": [
+    {
+      "number": "67000177",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tet.lv/par-mums/kontakti",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ventamobile": [
+    {
+      "number": "25181852",
+      "use": [
+        "support"
+      ],
+      "source": "https://ventamobile.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "xomobile": [
+    {
+      "number": "67305080",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.xomobile.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zelta-zivtina": [
+    {
+      "number": "29560676",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zeltazivtina.lv/palidziba#kontakti",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1676",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zeltazivtina.lv/palidziba#kontakti",
+      "checked": "2026-12-27"
+    }
+  ]
+}

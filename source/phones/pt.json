@@ -114,5 +114,23 @@
       "source": "https://www.wtf.pt/contactos",
       "checked": "2026-12-27"
     }
+  ],
+  "uzo": [
+    {
+      "number": "213580277",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.uzo.pt/contactos",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "16205",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.uzo.pt/contactos",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -1,0 +1,20 @@
+{
+  "airtel-lk": [
+    {
+      "number": "1755",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.airtel.lk/support/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.airtel.lk/support/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

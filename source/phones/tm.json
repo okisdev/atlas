@@ -18,5 +18,25 @@
       "source": "https://telecom.tm/en/",
       "checked": "2026-12-27"
     }
+  ],
+  "agts-tm": [
+    {
+      "number": "427222",
+      "use": [
+        "support"
+      ],
+      "source": "https://astu.tm/en/about",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tm-cell": [
+    {
+      "number": "812932026",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.gozleg.mytmcell&hl=en&gl=tm",
+      "checked": "2026-12-27"
+    }
   ]
 }

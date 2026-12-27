@@ -38,5 +38,53 @@
       "source": "https://www.penguinsim.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "dtac": [
+    {
+      "number": "1678",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dtac.co.th/home.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "my-by-nt": [
+    {
+      "number": "024012222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mybynt.com/th/Service_FAQ.php",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ntplc.co.th/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "true-th": [
+    {
+      "number": "1242",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.true.th/trueonline/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "3bb": [
+    {
+      "number": "1530",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fiber.3bb.co.th/main/about-us/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

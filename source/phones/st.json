@@ -8,5 +8,15 @@
       "source": "https://cst.st/PT/sobre-nos/contactos",
       "checked": "2026-12-27"
     }
+  ],
+  "unitel-st": [
+    {
+      "number": "19000",
+      "use": [
+        "support"
+      ],
+      "source": "https://unitel.st/contactos.php",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -1,0 +1,60 @@
+{
+  "nls-kz": [
+    {
+      "number": "87273397777",
+      "use": [
+        "support"
+      ],
+      "source": "https://nls.kz/contacts",
+      "checked": "2026-12-27"
+    }
+  ],
+  "qmobile-kz": [
+    {
+      "number": "87272377777",
+      "use": [
+        "support"
+      ],
+      "source": "https://qmobile.kz/ru",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "4545",
+      "use": [
+        "support"
+      ],
+      "source": "https://qmobile.kz/ru",
+      "checked": "2026-12-27"
+    }
+  ],
+  "transtelecom-kz": [
+    {
+      "number": "191",
+      "use": [
+        "support"
+      ],
+      "source": "https://ttc.kz/ru/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "viza-2": [
+    {
+      "number": "87051849000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.baikonur.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "almaplus": [
+    {
+      "number": "87013000501",
+      "use": [
+        "support"
+      ],
+      "source": "https://alma.plus/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

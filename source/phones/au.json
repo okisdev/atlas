@@ -442,5 +442,83 @@
       "source": "https://www.yomojo.com.au/",
       "checked": "2026-12-27"
     }
+  ],
+  "pivotel-au": [
+    {
+      "number": "1300305305",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pivotel.com.au/knowledge-base/resources/consumer-complaint-handling-policy.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-au": [
+    {
+      "number": "1300650410",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.com.au/support/notify/complaints",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.com.au/support/notify/complaints",
+      "checked": "2026-12-27"
+    }
+  ],
+  "redtrain": [
+    {
+      "number": "1300787178",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.redtrain.com.au/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "skymesh": [
+    {
+      "number": "1300759637",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.skymesh.net.au/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "konec-mobile": [
+    {
+      "number": "1300456632",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.konec.com.au/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "m2m-one-au": [
+    {
+      "number": "0383782700",
+      "use": [
+        "support"
+      ],
+      "source": "https://m2mone.com.au/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vocus-au": [
+    {
+      "number": "1300889988",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vocus.com.au/help-and-support/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

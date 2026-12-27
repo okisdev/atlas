@@ -28,5 +28,43 @@
       "source": "https://www.gd.tt/",
       "checked": "2026-12-27"
     }
+  ],
+  "digicel": [
+    {
+      "number": "8683999999",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/tt/en/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/tt/en/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "amplia": [
+    {
+      "number": "8688004663",
+      "use": [
+        "support"
+      ],
+      "source": "https://amplia.co.tt/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "rvr-networks": [
+    {
+      "number": "8682264787",
+      "use": [
+        "support"
+      ],
+      "source": "https://rvrnetworks.com/contact-support/",
+      "checked": "2026-12-27"
+    }
   ]
 }

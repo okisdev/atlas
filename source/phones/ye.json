@@ -26,5 +26,25 @@
       "source": "https://yemenmobile.com.ye/",
       "checked": "2026-12-27"
     }
+  ],
+  "you-ye": [
+    {
+      "number": "0733111111",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.you.ymrthree&hl=en&gl=ye",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yemennet": [
+    {
+      "number": "01331313",
+      "use": [
+        "support"
+      ],
+      "source": "https://yemen.net.ye/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

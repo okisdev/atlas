@@ -18,5 +18,33 @@
       "source": "https://tvcabo.ao/pt/contactos",
       "checked": "2026-12-27"
     }
+  ],
+  "movicel": [
+    {
+      "number": "19191",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.movicel.co.ao/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "unitel-ao": [
+    {
+      "number": "19192",
+      "use": [
+        "support"
+      ],
+      "source": "https://unitel.ao/contactos/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "923119192",
+      "use": [
+        "support"
+      ],
+      "source": "https://unitel.ao/contactos/",
+      "checked": "2026-12-27"
+    }
   ]
 }

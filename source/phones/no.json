@@ -220,5 +220,25 @@
       "source": "https://unifon.no/kontakt/",
       "checked": "2026-12-27"
     }
+  ],
+  "telenor-no": [
+    {
+      "number": "91509000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telenor.no/kundeservice/kontakt-oss/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "onecall-no": [
+    {
+      "number": "04300",
+      "use": [
+        "support"
+      ],
+      "source": "https://onecall.no/kundeservice/kontakt-oss",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -46,5 +46,23 @@
       "source": "https://www.telbo.net/contact/",
       "checked": "2026-12-27"
     }
+  ],
+  "digicel": [
+    {
+      "number": "145",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/bq/en/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "7174400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/bq/en/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

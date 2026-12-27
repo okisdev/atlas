@@ -124,5 +124,15 @@
       "source": "https://www.tizeti.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "t2mobile": [
+    {
+      "number": "08090000300",
+      "use": [
+        "support"
+      ],
+      "source": "https://t2mobile.com.ng/faq",
+      "checked": "2026-12-27"
+    }
   ]
 }

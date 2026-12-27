@@ -142,5 +142,35 @@
       "source": "https://www.symamobile.com/contact?psav=true",
       "checked": "2026-12-27"
     }
+  ],
+  "airmob": [
+    {
+      "number": "0582993171",
+      "use": [
+        "support"
+      ],
+      "source": "https://airmob.net/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cellhire": [
+    {
+      "number": "0141437940",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cellhire.com/fr-fr/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "coriolis-telecom": [
+    {
+      "number": "901",
+      "use": [
+        "support"
+      ],
+      "source": "https://coriolis.com/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

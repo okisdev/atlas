@@ -94,5 +94,15 @@
       "source": "https://ss.zain.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "juba-network": [
+    {
+      "number": "0929200201",
+      "use": [
+        "support"
+      ],
+      "source": "https://jubanetwork.com/contact-us/",
+      "checked": "2026-12-27"
+    }
   ]
 }

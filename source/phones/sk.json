@@ -144,5 +144,35 @@
       "source": "https://tescomobile.sk/",
       "checked": "2026-12-27"
     }
+  ],
+  "o2-sk": [
+    {
+      "number": "0949949949",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=sk.o2.mojeo2&hl=en&gl=sk",
+      "checked": "2026-12-27"
+    }
+  ],
+  "slovak-telekom": [
+    {
+      "number": "0800123456",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telekom.sk/kontakt/zakaznicka-linka",
+      "checked": "2026-12-27"
+    }
+  ],
+  "o2-business-sk": [
+    {
+      "number": "0940990099",
+      "use": [
+        "support"
+      ],
+      "source": "https://business.o2.sk/kontakt",
+      "checked": "2026-12-27"
+    }
   ]
 }

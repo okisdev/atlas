@@ -18,5 +18,15 @@
       "source": "https://fintel.com.fj/contact-us/",
       "checked": "2026-12-27"
     }
+  ],
+  "telecom-fiji": [
+    {
+      "number": "112233",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telecom.com.fj/contact-us/",
+      "checked": "2026-12-27"
+    }
   ]
 }

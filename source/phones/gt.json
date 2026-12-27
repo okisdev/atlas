@@ -38,5 +38,15 @@
       "source": "https://www.nortevision.net/",
       "checked": "2026-12-27"
     }
+  ],
+  "tigo-gt": [
+    {
+      "number": "24280000",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.juvomobileinc.tigoshop.gt&hl=en&gl=gt",
+      "checked": "2026-12-27"
+    }
   ]
 }

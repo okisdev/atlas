@@ -18,5 +18,25 @@
       "source": "https://www.getesa.gq/",
       "checked": "2026-12-27"
     }
+  ],
+  "muni-gq": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.muni-eg.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "conexxia-gq": [
+    {
+      "number": "222216712",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.conexxiaeg.com/",
+      "checked": "2026-12-27"
+    }
   ]
 }

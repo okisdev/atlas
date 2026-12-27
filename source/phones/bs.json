@@ -26,5 +26,15 @@
       "source": "https://www.rev.bs/",
       "checked": "2026-12-27"
     }
+  ],
+  "btc-bs": [
+    {
+      "number": "2422255282",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mybtcbahamas.com/docs/privacy-policy-eng.html",
+      "checked": "2026-12-27"
+    }
   ]
 }

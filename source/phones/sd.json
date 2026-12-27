@@ -18,5 +18,25 @@
       "source": "https://sudani.sd/",
       "checked": "2026-12-27"
     }
+  ],
+  "zain-sd": [
+    {
+      "number": "0912300000",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.zain.sd.zainapp&hl=en&gl=sd",
+      "checked": "2026-12-27"
+    }
+  ],
+  "canar": [
+    {
+      "number": "15000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.canar.sd/",
+      "checked": "2026-12-27"
+    }
   ]
 }

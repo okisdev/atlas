@@ -8,5 +8,133 @@
       "source": "https://bsmart-isp.net/",
       "checked": "2026-12-27"
     }
+  ],
+  "dataprolinks": [
+    {
+      "number": "01851051",
+      "use": [
+        "support"
+      ],
+      "source": "https://dataprolinks.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "energy-bridge": [
+    {
+      "number": "01495431",
+      "use": [
+        "support"
+      ],
+      "source": "https://energybridge.net/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1586",
+      "use": [
+        "support"
+      ],
+      "source": "https://energybridge.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "farah-net": [
+    {
+      "number": "01310050",
+      "use": [
+        "support"
+      ],
+      "source": "https://farahnet.net.lb/contacts/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mnets-lb": [
+    {
+      "number": "03851519",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mnets.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "net360-lb": [
+    {
+      "number": "06444101",
+      "use": [
+        "support"
+      ],
+      "source": "https://net360.net.lb/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ogero": [
+    {
+      "number": "1515",
+      "use": [
+        "support"
+      ],
+      "source": "https://ogero.gov.lb/contact.php",
+      "checked": "2026-12-27"
+    }
+  ],
+  "smart-networks-lb": [
+    {
+      "number": "01487275",
+      "use": [
+        "support"
+      ],
+      "source": "https://smartnetworkslb.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sodetel": [
+    {
+      "number": "1278",
+      "use": [
+        "support"
+      ],
+      "source": "https://sodetel.net.lb/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "terranet-lb": [
+    {
+      "number": "1293",
+      "use": [
+        "support"
+      ],
+      "source": "https://terra.net.lb/isp/customer-care",
+      "checked": "2026-12-27"
+    }
+  ],
+  "th-global-vision": [
+    {
+      "number": "01311911",
+      "use": [
+        "support"
+      ],
+      "source": "https://thgv.net.lb/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "visp-lb": [
+    {
+      "number": "01242587",
+      "use": [
+        "support"
+      ],
+      "source": "https://visp.net.lb/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wavenet-lb": [
+    {
+      "number": "76156060",
+      "use": [
+        "support"
+      ],
+      "source": "https://wavenet-lb.net/",
+      "checked": "2026-12-27"
+    }
   ]
 }

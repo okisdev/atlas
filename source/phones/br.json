@@ -126,5 +126,125 @@
       "source": "https://www.telecall.com/contato/",
       "checked": "2026-12-27"
     }
+  ],
+  "claro-br": [
+    {
+      "number": "1052",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.claro.com.br/atendimento",
+      "checked": "2026-12-27"
+    }
+  ],
+  "desktop-br": [
+    {
+      "number": "10344",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.desktop.com.br/atendimento/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "correios-celular": [
+    {
+      "number": "10543",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.correioscelular.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dry-telecom": [
+    {
+      "number": "10543",
+      "use": [
+        "support"
+      ],
+      "source": "https://drytelecom.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "alo-social": [
+    {
+      "number": "10543",
+      "use": [
+        "support"
+      ],
+      "source": "https://alosocialcelular.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "barbosa-chip": [
+    {
+      "number": "10543",
+      "use": [
+        "support"
+      ],
+      "source": "https://barbosachip.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "chipeixao": [
+    {
+      "number": "10543",
+      "use": [
+        "support"
+      ],
+      "source": "https://chipeixao.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fala-mangueira": [
+    {
+      "number": "10543",
+      "use": [
+        "support"
+      ],
+      "source": "https://falamangueira.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "laricel": [
+    {
+      "number": "10543",
+      "use": [
+        "support"
+      ],
+      "source": "https://laricel.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lusa-fone": [
+    {
+      "number": "10543",
+      "use": [
+        "support"
+      ],
+      "source": "https://lusafone.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tricolor-chip": [
+    {
+      "number": "10543",
+      "use": [
+        "support"
+      ],
+      "source": "https://tricolorchip.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mhnet": [
+    {
+      "number": "08000500800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mhnet.com.br/contatos",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -96,5 +96,33 @@
       "source": "https://k2telecom.ug/",
       "checked": "2026-12-27"
     }
+  ],
+  "lycamobile-ug": [
+    {
+      "number": "0726100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lycamobile.ug/en/help/contact-us/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lycamobile.ug/en/help/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "utel-ug": [
+    {
+      "number": "0800222777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.utcl.co.ug/",
+      "checked": "2026-12-27"
+    }
   ]
 }

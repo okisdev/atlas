@@ -284,5 +284,25 @@
       "source": "https://www.youfone.nl/contactpagina",
       "checked": "2026-12-27"
     }
+  ],
+  "kpn": [
+    {
+      "number": "08000402",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kpn.com/service/administratie/opzeggen",
+      "checked": "2026-12-27"
+    }
+  ],
+  "budget-thuis": [
+    {
+      "number": "0202055555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.budgetthuis.nl/internet/klantenservice",
+      "checked": "2026-12-27"
+    }
   ]
 }

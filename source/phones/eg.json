@@ -44,5 +44,23 @@
       "source": "https://www.te.eg/web/guest/about-te/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "vodafone-eg": [
+    {
+      "number": "16888",
+      "use": [
+        "support"
+      ],
+      "source": "https://web.vodafone.com.eg/en/call-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "888",
+      "use": [
+        "support"
+      ],
+      "source": "https://web.vodafone.com.eg/en/call-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -264,5 +264,35 @@
       "source": "https://www.telmore.dk/om-telmore/kontakt",
       "checked": "2026-12-27"
     }
+  ],
+  "norlys": [
+    {
+      "number": "80404040",
+      "use": [
+        "support"
+      ],
+      "source": "https://norlys.dk/kontakt/mobil/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telenor-dk": [
+    {
+      "number": "72100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telenor.dk/kundeservice/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bolignet": [
+    {
+      "number": "70277067",
+      "use": [
+        "support"
+      ],
+      "source": "https://bolignet.dk/kundeservice/",
+      "checked": "2026-12-27"
+    }
   ]
 }

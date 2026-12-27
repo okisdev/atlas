@@ -8,5 +8,23 @@
       "source": "https://aislecom.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "digicel": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/gd/en/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "4734234500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/gd/en/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -134,5 +134,25 @@
       "source": "https://www.super.ee/kontaktid",
       "checked": "2026-12-27"
     }
+  ],
+  "telia-ee": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telia.ee/kontaktid",
+      "checked": "2026-12-27"
+    }
+  ],
+  "uus-programm": [
+    {
+      "number": "3371064",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.up.ee/est/cont.html",
+      "checked": "2026-12-27"
+    }
   ]
 }

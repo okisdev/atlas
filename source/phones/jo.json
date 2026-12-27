@@ -18,5 +18,15 @@
       "source": "https://www.vtel.jo/Personal/ar",
       "checked": "2026-12-27"
     }
+  ],
+  "damamax": [
+    {
+      "number": "065777740",
+      "use": [
+        "support"
+      ],
+      "source": "https://damamax.jo/en/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -128,5 +128,15 @@
       "source": "https://vtelecom.am/",
       "checked": "2026-12-27"
     }
+  ],
+  "team-am": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telecomarmenia.am/hy/",
+      "checked": "2026-12-27"
+    }
   ]
 }

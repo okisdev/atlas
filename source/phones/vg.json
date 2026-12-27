@@ -8,5 +8,15 @@
       "source": "https://cctbvi.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "digicel": [
+    {
+      "number": "2843003444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/vg/en/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

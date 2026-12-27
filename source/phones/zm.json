@@ -56,5 +56,33 @@
       "source": "https://zuku.co.zm/",
       "checked": "2026-12-27"
     }
+  ],
+  "liquid-home-zm": [
+    {
+      "number": "400",
+      "use": [
+        "support"
+      ],
+      "source": "https://zm.liquidhome.tech/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zamtel": [
+    {
+      "number": "0211333152",
+      "use": [
+        "support"
+      ],
+      "source": "https://zamtel.zm/international-roaming",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://zamtel.zm/international-roaming",
+      "checked": "2026-12-27"
+    }
   ]
 }

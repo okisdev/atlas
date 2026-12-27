@@ -28,5 +28,23 @@
       "source": "https://next-tv.al/",
       "checked": "2026-12-27"
     }
+  ],
+  "vodafone-al": [
+    {
+      "number": "069140",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.al/na-kontaktoni",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "140",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.al/na-kontaktoni",
+      "checked": "2026-12-27"
+    }
   ]
 }

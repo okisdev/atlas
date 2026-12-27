@@ -74,5 +74,53 @@
       "source": "https://www.yoin.be/nl/contact",
       "checked": "2026-12-27"
     }
+  ],
+  "digi-be": [
+    {
+      "number": "028704141",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digi-belgium.be/en/contact-client-service",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-be": [
+    {
+      "number": "027459500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.be/fr/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "5000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.be/fr/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "proximus": [
+    {
+      "number": "080055800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.proximus.be/support/en/id_cr_contact/personal/support/contact-proximus-customer-service.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telenet-be": [
+    {
+      "number": "015666666",
+      "use": [
+        "support"
+      ],
+      "source": "https://www2.telenet.be/residential/nl/contact/andere-vraag/",
+      "checked": "2026-12-27"
+    }
   ]
 }

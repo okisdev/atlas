@@ -1,0 +1,108 @@
+{
+  "balticum": [
+    {
+      "number": "070055540",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.balticum.lt/kontaktai/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "csc-telecom-lt": [
+    {
+      "number": "052101790",
+      "use": [
+        "support"
+      ],
+      "source": "https://csc.lt/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "117",
+      "use": [
+        "support"
+      ],
+      "source": "https://csc.lt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fastlink-lt": [
+    {
+      "number": "052484449",
+      "use": [
+        "support"
+      ],
+      "source": "https://fastlink.lt/lt/kontaktai/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "init-lt": [
+    {
+      "number": "19123",
+      "use": [
+        "support"
+      ],
+      "source": "https://init.lt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "penki": [
+    {
+      "number": "052664555",
+      "use": [
+        "support"
+      ],
+      "source": "https://penki.lt/privatiems/kontaktai/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "splius": [
+    {
+      "number": "19955",
+      "use": [
+        "support"
+      ],
+      "source": "https://splius.lt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ezys": [
+    {
+      "number": "064181817",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ezys.lt/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1544",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ezys.lt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "magnetukas": [
+    {
+      "number": "060021955",
+      "use": [
+        "support"
+      ],
+      "source": "https://magnetukas.lt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mediafon": [
+    {
+      "number": "052390901",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mediafon.com/contact",
+      "checked": "2026-12-27"
+    }
+  ]
+}

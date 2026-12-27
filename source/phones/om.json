@@ -36,5 +36,33 @@
       "source": "https://www.redbullmobile.om/ar",
       "checked": "2026-12-27"
     }
+  ],
+  "omantel": [
+    {
+      "number": "1234",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.omantel.om/en/personal/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "friendi-om": [
+    {
+      "number": "98400000",
+      "use": [
+        "support"
+      ],
+      "source": "https://friendi.om/en/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1252",
+      "use": [
+        "support"
+      ],
+      "source": "https://friendi.om/en/",
+      "checked": "2026-12-27"
+    }
   ]
 }

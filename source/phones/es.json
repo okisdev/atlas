@@ -270,5 +270,15 @@
       "source": "https://somconnexio.coop/",
       "checked": "2026-12-27"
     }
+  ],
+  "cablemovil": [
+    {
+      "number": "800007703",
+      "use": [
+        "support"
+      ],
+      "source": "https://cablemovil.es/ayuda",
+      "checked": "2026-12-27"
+    }
   ]
 }

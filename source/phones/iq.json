@@ -104,5 +104,15 @@
       "source": "https://www.iq.zain.com/ar/support/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "tarik-al-thuraya": [
+    {
+      "number": "6017",
+      "use": [
+        "support"
+      ],
+      "source": "https://tarik-althuraya.net/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

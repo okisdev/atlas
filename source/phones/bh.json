@@ -1,0 +1,32 @@
+{
+  "stc-bh": [
+    {
+      "number": "124",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.stc.com.bh/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kalaam-telecom": [
+    {
+      "number": "16100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://kalaam-telecom.com/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zain-bh": [
+    {
+      "number": "107",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bh.zain.com/sites/default/files/ImagesDir/2025-09/Code%20of%20Practice.pdf",
+      "checked": "2026-12-27"
+    }
+  ]
+}

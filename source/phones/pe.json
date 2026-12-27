@@ -114,5 +114,25 @@
       "source": "https://wowperu.pe/",
       "checked": "2026-12-27"
     }
+  ],
+  "cable-vision-pe": [
+    {
+      "number": "016174400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cablevisionperu.pe/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gilat-pe": [
+    {
+      "number": "080070789",
+      "use": [
+        "support"
+      ],
+      "source": "https://gilat.com.pe/contacto/",
+      "checked": "2026-12-27"
+    }
   ]
 }

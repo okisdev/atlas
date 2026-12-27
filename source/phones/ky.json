@@ -1,0 +1,22 @@
+{
+  "c3-ky": [
+    {
+      "number": "3453333333",
+      "use": [
+        "support"
+      ],
+      "source": "https://c3.ky/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "logic-ky": [
+    {
+      "number": "3457455555",
+      "use": [
+        "support"
+      ],
+      "source": "https://logic.ky/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

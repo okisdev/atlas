@@ -8,5 +8,35 @@
       "source": "https://hlc.ly/contact/",
       "checked": "2026-12-27"
     }
+  ],
+  "aljeel": [
+    {
+      "number": "0212221474",
+      "use": [
+        "support"
+      ],
+      "source": "https://aljeel.ly/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ozon-ly": [
+    {
+      "number": "0910580101",
+      "use": [
+        "support"
+      ],
+      "source": "https://ozon.ly/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "spark-net-ly": [
+    {
+      "number": "0914241616",
+      "use": [
+        "support"
+      ],
+      "source": "https://sparktech.ly/",
+      "checked": "2026-12-27"
+    }
   ]
 }

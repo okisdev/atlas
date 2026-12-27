@@ -38,5 +38,15 @@
       "source": "https://www.vuela.bo/e-contacto/",
       "checked": "2026-12-27"
     }
+  ],
+  "cotas": [
+    {
+      "number": "103",
+      "use": [
+        "support"
+      ],
+      "source": "https://cotas.com/hogar/contacto/",
+      "checked": "2026-12-27"
+    }
   ]
 }

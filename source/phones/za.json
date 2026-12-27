@@ -268,5 +268,43 @@
       "source": "https://www.tracemobile.co.za/support/",
       "checked": "2026-12-27"
     }
+  ],
+  "mtn-za": [
+    {
+      "number": "083135",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.co.za/home/help",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "135",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.co.za/home/help",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telkom-za": [
+    {
+      "number": "081180",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telkom.co.za/help-guide",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodacom-za": [
+    {
+      "number": "082135",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodacom.co.za/vodacom/help/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }
