@@ -88,7 +88,8 @@
     ],
     "plmns": [
       "23400",
-      "23476"
+      "23476",
+      "23577"
     ],
     "asns": [
       2856
@@ -197,8 +198,13 @@
     ],
     "plmns": [
       "23430",
+      "23431",
+      "23432",
       "23433",
-      "23434"
+      "23434",
+      "23486",
+      "23501",
+      "23502"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -586,8 +592,14 @@
       "broadband"
     ],
     "virtual": true,
+    "plmns": [
+      "23405",
+      "23508"
+    ],
     "sources": [
-      "https://spitfire.co.uk/"
+      "https://spitfire.co.uk/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1286-2024-OAS-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -746,7 +758,9 @@
       "broadband"
     ],
     "plmns": [
-      "23420"
+      "23420",
+      "23503",
+      "23594"
     ],
     "asns": [
       206067
@@ -802,11 +816,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "23438"
+    ],
     "asns": [
       5089
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -816,7 +834,9 @@
       "broadband"
     ],
     "plmns": [
-      "23415"
+      "23415",
+      "23477",
+      "23591"
     ],
     "asns": [
       5378,

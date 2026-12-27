@@ -116,14 +116,17 @@
       "broadband"
     ],
     "plmns": [
-      "21601"
+      "21601",
+      "21620",
+      "21625"
     ],
     "asns": [
       213155
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1304-2024-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

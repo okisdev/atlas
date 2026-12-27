@@ -172,7 +172,9 @@
       "broadband"
     ],
     "plmns": [
-      "26201"
+      "26201",
+      "26206",
+      "26278"
     ],
     "asns": [
       3320
@@ -220,11 +222,8 @@
       "broadband"
     ],
     "virtual": true,
-    "plmns": [
-      "26220"
-    ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+      "https://enreach.de/"
     ],
     "checked": "2026-12-27"
   },
@@ -569,7 +568,12 @@
     ],
     "plmns": [
       "26203",
-      "26207"
+      "26205",
+      "26207",
+      "26208",
+      "26211",
+      "26212",
+      "26220"
     ],
     "asns": [
       6805
@@ -717,10 +721,11 @@
       "o2-de"
     ],
     "plmns": [
-      "26212"
+      "26222"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -751,8 +756,12 @@
       "mobile"
     ],
     "virtual": true,
+    "plmns": [
+      "26221"
+    ],
     "sources": [
-      "https://spusu.de/"
+      "https://spusu.de/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1335-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -794,7 +803,9 @@
     ],
     "plmns": [
       "26202",
-      "26209"
+      "26204",
+      "26209",
+      "26242"
     ],
     "asns": [
       3209

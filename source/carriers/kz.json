@@ -49,7 +49,8 @@
       "broadband"
     ],
     "plmns": [
-      "40101"
+      "40101",
+      "40104"
     ],
     "asns": [
       21299,
@@ -57,7 +58,8 @@
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1326-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -65,11 +67,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "40110"
+    ],
     "asns": [
       58172
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1300-2024-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

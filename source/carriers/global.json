@@ -4,8 +4,12 @@
       "mobile"
     ],
     "virtual": true,
+    "plmns": [
+      "90190"
+    ],
     "sources": [
-      "https://1global.com/"
+      "https://1global.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -130,8 +134,12 @@
       "mobile"
     ],
     "virtual": true,
+    "plmns": [
+      "90173"
+    ],
     "sources": [
-      "https://cubic3.com/"
+      "https://cubic3.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -162,8 +170,12 @@
     "access": [
       "satellite"
     ],
+    "plmns": [
+      "90150"
+    ],
     "sources": [
-      "https://echostarmobile.com/"
+      "https://echostarmobile.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -197,8 +209,12 @@
       "mobile"
     ],
     "virtual": true,
+    "plmns": [
+      "90182"
+    ],
     "sources": [
-      "https://eseye.com/"
+      "https://eseye.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -259,8 +275,12 @@
     "access": [
       "satellite"
     ],
+    "plmns": [
+      "90160"
+    ],
     "sources": [
-      "https://eutelsat.com/"
+      "https://eutelsat.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -309,11 +329,8 @@
       "mobile"
     ],
     "virtual": true,
-    "plmns": [
-      "90175"
-    ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1321-2025-OAS-PDF-E.pdf"
+      "https://gi-de.com/"
     ],
     "checked": "2026-12-27"
   },
@@ -479,10 +496,12 @@
     ],
     "virtual": true,
     "plmns": [
-      "90162"
+      "90162",
+      "90196"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1314-2025-OAS-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1314-2025-OAS-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -653,8 +672,12 @@
     "access": [
       "satellite"
     ],
+    "plmns": [
+      "90197"
+    ],
     "sources": [
-      "https://sateliot.space/"
+      "https://sateliot.space/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -662,8 +685,12 @@
     "access": [
       "satellite"
     ],
+    "plmns": [
+      "90194"
+    ],
     "sources": [
-      "https://ses.com/"
+      "https://ses.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -755,8 +782,12 @@
       "mobile",
       "broadband"
     ],
+    "plmns": [
+      "90171"
+    ],
     "sources": [
-      "https://tampnet.com/"
+      "https://tampnet.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -914,8 +945,12 @@
     "hosts": [
       "orange-telecom"
     ],
+    "plmns": [
+      "90101"
+    ],
     "sources": [
-      "https://webbingsolutions.com/"
+      "https://webbingsolutions.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

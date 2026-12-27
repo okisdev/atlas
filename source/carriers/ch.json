@@ -338,8 +338,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "22872"
+    ],
     "sources": [
-      "https://solnet.ch/"
+      "https://solnet.ch/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1294-2024-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -374,7 +378,10 @@
       "broadband"
     ],
     "plmns": [
-      "22802"
+      "22802",
+      "22808",
+      "22812",
+      "22860"
     ],
     "asns": [
       6730

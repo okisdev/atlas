@@ -196,8 +196,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "313440"
+    ],
     "sources": [
-      "https://arvig.com/"
+      "https://arvig.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -249,12 +253,16 @@
     "hosts": [
       "t-mobile"
     ],
+    "plmns": [
+      "314290"
+    ],
     "asns": [
       6079,
       11404
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -264,16 +272,29 @@
       "broadband"
     ],
     "plmns": [
+      "310016",
       "310070",
       "310080",
       "310090",
       "310150",
       "310170",
+      "310280",
+      "310380",
       "310410",
+      "310670",
       "310680",
       "310950",
       "311070",
-      "311090"
+      "311090",
+      "311180",
+      "311190",
+      "312090",
+      "312680",
+      "313030",
+      "313210",
+      "314260",
+      "314270",
+      "314390"
     ],
     "asns": [
       6389,
@@ -360,8 +381,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "314010"
+    ],
     "sources": [
-      "https://boingo.com/"
+      "https://boingo.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -387,8 +412,12 @@
     "hosts": [
       "att"
     ],
+    "plmns": [
+      "314800"
+    ],
     "sources": [
-      "https://boostmobile.com/"
+      "https://boostmobile.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -458,7 +487,9 @@
       "broadband"
     ],
     "plmns": [
-      "311230"
+      "311230",
+      "311630",
+      "314400"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -479,8 +510,16 @@
       "mobile"
     ],
     "virtual": true,
+    "plmns": [
+      "314560",
+      "314630",
+      "314640",
+      "314650",
+      "314660"
+    ],
     "sources": [
-      "https://cape.co/"
+      "https://cape.co/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -490,6 +529,9 @@
       "broadband"
     ],
     "plmns": [
+      "310510",
+      "310600",
+      "310620",
       "311840",
       "311850"
     ],
@@ -514,11 +556,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "313330"
+    ],
     "asns": [
       209
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -540,6 +586,7 @@
       "broadband"
     ],
     "plmns": [
+      "310630",
       "311040",
       "311320",
       "311550",
@@ -621,6 +668,7 @@
       "broadband"
     ],
     "plmns": [
+      "310930",
       "312380"
     ],
     "sources": [
@@ -646,7 +694,8 @@
       "broadband"
     ],
     "plmns": [
-      "313060"
+      "313060",
+      "313061"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -662,11 +711,15 @@
     "hosts": [
       "verizon"
     ],
+    "plmns": [
+      "314420"
+    ],
     "asns": [
       22773
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -703,7 +756,8 @@
     ],
     "plmns": [
       "311140",
-      "312030"
+      "312030",
+      "313010"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -730,7 +784,8 @@
     ],
     "plmns": [
       "312040",
-      "312950"
+      "312950",
+      "313220"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -971,7 +1026,11 @@
     ],
     "plmns": [
       "312670",
-      "313100"
+      "313100",
+      "313110",
+      "313120",
+      "313130",
+      "313140"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -1151,8 +1210,12 @@
       "t-mobile",
       "verizon"
     ],
+    "plmns": [
+      "312580"
+    ],
     "sources": [
-      "https://fi.google.com/"
+      "https://fi.google.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -1384,6 +1447,7 @@
       "broadband"
     ],
     "plmns": [
+      "310580",
       "313820"
     ],
     "sources": [
@@ -1455,11 +1519,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "313780"
+    ],
     "asns": [
       7029
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -1593,11 +1661,15 @@
     "hosts": [
       "verizon"
     ],
+    "plmns": [
+      "311570"
+    ],
     "asns": [
       30036
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -1640,8 +1712,12 @@
       "att",
       "verizon"
     ],
+    "plmns": [
+      "314470"
+    ],
     "sources": [
-      "https://mettel.net/"
+      "https://mettel.net/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -1671,7 +1747,8 @@
       "broadband"
     ],
     "plmns": [
-      "313550"
+      "313550",
+      "316700"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -1748,7 +1825,9 @@
     ],
     "plmns": [
       "311350",
-      "312330"
+      "312330",
+      "312480",
+      "312600"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -1876,8 +1955,12 @@
       "mobile"
     ],
     "virtual": true,
+    "plmns": [
+      "314720"
+    ],
     "sources": [
-      "https://oxio.com/"
+      "https://oxio.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -1976,8 +2059,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "313610"
+    ],
     "sources": [
-      "https://point-broadband.com/"
+      "https://point-broadband.com/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -2202,11 +2289,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "313690"
+    ],
     "asns": [
       4922
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -2425,7 +2516,9 @@
       "broadband"
     ],
     "plmns": [
-      "311860"
+      "310960",
+      "311860",
+      "312290"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -2843,9 +2936,68 @@
     "plmns": [
       "310010",
       "310012",
+      "310013",
+      "310180",
+      "310350",
+      "310590",
+      "310591",
+      "310592",
+      "310593",
+      "310594",
+      "310595",
+      "310596",
+      "310597",
+      "310598",
+      "310599",
+      "310820",
+      "310890",
+      "310891",
+      "310892",
+      "310893",
+      "310894",
+      "310895",
+      "310896",
+      "310897",
+      "310898",
+      "310899",
+      "310910",
+      "311110",
+      "311270",
+      "311271",
+      "311272",
+      "311273",
+      "311274",
+      "311275",
+      "311276",
+      "311277",
+      "311278",
+      "311279",
+      "311280",
+      "311281",
+      "311282",
+      "311283",
+      "311284",
+      "311285",
+      "311286",
+      "311287",
+      "311288",
+      "311289",
+      "311390",
+      "311440",
       "311480",
+      "311481",
+      "311482",
+      "311483",
+      "311484",
+      "311485",
+      "311486",
+      "311487",
+      "311488",
+      "311489",
+      "311590",
       "311800",
-      "311810"
+      "311810",
+      "312770"
     ],
     "asns": [
       701,

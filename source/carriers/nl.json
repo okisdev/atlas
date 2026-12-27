@@ -169,7 +169,8 @@
     ],
     "virtual": true,
     "plmns": [
-      "20423"
+      "20423",
+      "20430"
     ],
     "sources": [
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
@@ -183,7 +184,8 @@
     ],
     "plmns": [
       "20408",
-      "20410"
+      "20410",
+      "20469"
     ],
     "asns": [
       1136
@@ -353,8 +355,12 @@
       "mobile"
     ],
     "virtual": true,
+    "plmns": [
+      "20426"
+    ],
     "sources": [
-      "https://speakup.nl/"
+      "https://speakup.nl/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

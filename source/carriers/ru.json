@@ -76,6 +76,7 @@
       "broadband"
     ],
     "plmns": [
+      "25028",
       "25099"
     ],
     "asns": [
@@ -592,13 +593,17 @@
     "hosts": [
       "t2-ru"
     ],
+    "plmns": [
+      "25039"
+    ],
     "asns": [
       12389,
       34974,
       42610
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

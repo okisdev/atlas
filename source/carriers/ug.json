@@ -125,8 +125,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "64105"
+    ],
     "sources": [
-      "https://roketelkom.co.ug/"
+      "https://roketelkom.co.ug/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1344-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -134,11 +138,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "64106"
+    ],
     "asns": [
       329415
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1344-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -158,8 +166,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "64116"
+    ],
     "sources": [
-      "https://simbanet.net/"
+      "https://simbanet.net/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

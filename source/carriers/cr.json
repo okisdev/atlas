@@ -52,11 +52,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "71210"
+    ],
     "asns": [
       263762
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1348-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -64,11 +68,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "71208"
+    ],
     "asns": [
       262145
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1342-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -76,11 +84,15 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "71209"
+    ],
     "asns": [
       265636
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1346-2026-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -145,8 +157,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "71220"
+    ],
     "sources": [
-      "https://racsa.go.cr/"
+      "https://racsa.go.cr/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1293-2024-OAS-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },

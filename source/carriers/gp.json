@@ -40,8 +40,12 @@
     "access": [
       "mobile"
     ],
+    "plmns": [
+      "34009"
+    ],
     "sources": [
-      "https://caraibe.free.fr/"
+      "https://caraibe.free.fr/",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
   },
