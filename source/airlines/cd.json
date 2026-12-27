@@ -1,0 +1,43 @@
+{
+  "air-congo": {
+    "iata": [
+      "4H"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4H"
+    ],
+    "checked": "2026-12-27"
+  },
+  "caa-congo": {
+    "iata": [
+      "BU"
+    ],
+    "icao": [
+      "DBP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "congo-airways": {
+    "iata": [
+      "8Z"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8Z"
+    ],
+    "checked": "2026-12-27"
+  },
+  "serve-air": {
+    "cargo": true,
+    "iata": [
+      "V6"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=V6"
+    ],
+    "checked": "2026-12-27"
+  }
+}

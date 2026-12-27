@@ -1,0 +1,116 @@
+{
+  "air-libya": {
+    "iata": [
+      "7I"
+    ],
+    "icao": [
+      "TLR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7I"
+    ],
+    "checked": "2026-12-27"
+  },
+  "berniq-airways": {
+    "iata": [
+      "NB"
+    ],
+    "icao": [
+      "BNL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "buraq-air": {
+    "iata": [
+      "UZ"
+    ],
+    "icao": [
+      "BRQ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fly-oya": {
+    "iata": [
+      "YI"
+    ],
+    "icao": [
+      "OYA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "global-air-transport": {
+    "cargo": true,
+    "iata": [
+      "5S"
+    ],
+    "icao": [
+      "GAK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5S"
+    ],
+    "checked": "2026-12-27"
+  },
+  "libyan-airlines": {
+    "iata": [
+      "LN"
+    ],
+    "icao": [
+      "LAA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "libyan-wings": {
+    "iata": [
+      "YL"
+    ],
+    "icao": [
+      "LWA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YL"
+    ],
+    "checked": "2026-12-27"
+  },
+  "medsky-airways": {
+    "iata": [
+      "BM"
+    ],
+    "icao": [
+      "MNS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BM"
+    ],
+    "checked": "2026-12-27"
+  },
+  "petro-air": {
+    "icao": [
+      "PEO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,4 +1,43 @@
 {
+  "air-arabia": {
+    "iata": [
+      "E5"
+    ],
+    "icao": [
+      "RBG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=E5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-cairo": {
+    "iata": [
+      "SM"
+    ],
+    "icao": [
+      "MSC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SM"
+    ],
+    "checked": "2026-12-27"
+  },
+  "almasria-universal-airlines": {
+    "iata": [
+      "UJ"
+    ],
+    "icao": [
+      "LMU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UJ"
+    ],
+    "checked": "2026-12-27"
+  },
   "egyptair": {
     "iata": [
       "MS"
@@ -9,6 +48,68 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MS"
+    ],
+    "checked": "2026-12-27"
+  },
+  "egyptair-cargo": {
+    "cargo": true,
+    "iata": [
+      "MS"
+    ],
+    "icao": [
+      "MSX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MS"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flyplus": {
+    "iata": [
+      "NE"
+    ],
+    "icao": [
+      "NMA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nile-air": {
+    "iata": [
+      "NP"
+    ],
+    "icao": [
+      "NIA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "petroleum-air-services": {
+    "iata": [
+      "UF"
+    ],
+    "icao": [
+      "PER"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UF"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smart-aviation-company": {
+    "icao": [
+      "SME"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   }

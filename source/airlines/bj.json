@@ -1,0 +1,11 @@
+{
+  "amazone-airlines": {
+    "iata": [
+      "PL"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PL"
+    ],
+    "checked": "2026-12-27"
+  }
+}

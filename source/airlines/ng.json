@@ -1,0 +1,134 @@
+{
+  "aero-contractors": {
+    "iata": [
+      "N2"
+    ],
+    "icao": [
+      "NIG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=N2"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-peace": {
+    "iata": [
+      "P4"
+    ],
+    "icao": [
+      "APK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=P4"
+    ],
+    "checked": "2026-12-27"
+  },
+  "allied-air": {
+    "cargo": true,
+    "iata": [
+      "4W"
+    ],
+    "icao": [
+      "AJK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4W"
+    ],
+    "checked": "2026-12-27"
+  },
+  "arik-air": {
+    "iata": [
+      "W3"
+    ],
+    "icao": [
+      "ARA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=W3"
+    ],
+    "checked": "2026-12-27"
+  },
+  "azman-air": {
+    "icao": [
+      "AZM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "enugu-air": {
+    "iata": [
+      "EE"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ibom-air": {
+    "iata": [
+      "QI"
+    ],
+    "icao": [
+      "IAN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "max-air": {
+    "iata": [
+      "VM"
+    ],
+    "icao": [
+      "NGL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VM"
+    ],
+    "checked": "2026-12-27"
+  },
+  "overland-airways": {
+    "iata": [
+      "OF"
+    ],
+    "icao": [
+      "OLA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OF"
+    ],
+    "checked": "2026-12-27"
+  },
+  "united-nigeria-airlines": {
+    "iata": [
+      "UN"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "valuejet": {
+    "iata": [
+      "VK"
+    ],
+    "icao": [
+      "FVJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VK"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "748-air-services": {
+    "icao": [
+      "IHO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airkenya-express": {
+    "iata": [
+      "P2"
+    ],
+    "icao": [
+      "XAK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=P2"
+    ],
+    "checked": "2026-12-27"
+  },
+  "als-ke": {
+    "iata": [
+      "A7"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "astral-aviation": {
+    "cargo": true,
+    "iata": [
+      "8V"
+    ],
+    "icao": [
+      "ACP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8V"
+    ],
+    "checked": "2026-12-27"
+  },
+  "blue-sky-aviation-services": {
+    "icao": [
+      "SBK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bluebird-aviation": {
+    "icao": [
+      "BBZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fly540": {
+    "icao": [
+      "FFV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jambojet": {
+    "iata": [
+      "JM"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JM"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kenya-airways": {
+    "iata": [
+      "KQ"
+    ],
+    "icao": [
+      "KQA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mombasa-air-safari": {
+    "icao": [
+      "RRV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "renegade-air": {
+    "icao": [
+      "RNG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "safari-express-cargo": {
+    "cargo": true,
+    "iata": [
+      "ZF"
+    ],
+    "icao": [
+      "SXY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZF"
+    ],
+    "checked": "2026-12-27"
+  },
+  "safarilink-aviation": {
+    "iata": [
+      "F2"
+    ],
+    "icao": [
+      "XLK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=F2"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skyward-airlines": {
+    "iata": [
+      "OW"
+    ],
+    "icao": [
+      "SEW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OW"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "air-excel": {
+    "icao": [
+      "XLL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-tanzania": {
+    "iata": [
+      "TC"
+    ],
+    "icao": [
+      "ATC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TC"
+    ],
+    "checked": "2026-12-27"
+  },
+  "auric-air": {
+    "iata": [
+      "UI"
+    ],
+    "icao": [
+      "AUK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coastal-aviation": {
+    "iata": [
+      "CQ"
+    ],
+    "icao": [
+      "CSV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flightlink": {
+    "iata": [
+      "YS"
+    ],
+    "icao": [
+      "FLZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YS"
+    ],
+    "checked": "2026-12-27"
+  },
+  "precision-air": {
+    "iata": [
+      "PW"
+    ],
+    "icao": [
+      "PRF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PW"
+    ],
+    "checked": "2026-12-27"
+  },
+  "regional-air-services": {
+    "iata": [
+      "8N"
+    ],
+    "icao": [
+      "REG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8N"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zanair": {
+    "icao": [
+      "TAN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}

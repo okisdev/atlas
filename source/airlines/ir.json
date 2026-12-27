@@ -1,0 +1,200 @@
+{
+  "air1air": {
+    "icao": [
+      "INA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ata-airlines-ir": {
+    "icao": [
+      "TBZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "caspian-airlines": {
+    "icao": [
+      "CPN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chabahar-airlines": {
+    "icao": [
+      "IRU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flypersia": {
+    "icao": [
+      "FPI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iran-air": {
+    "iata": [
+      "IR"
+    ],
+    "icao": [
+      "IRA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iran-air-tours": {
+    "iata": [
+      "B9"
+    ],
+    "icao": [
+      "IRB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=B9"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iran-aseman-airlines": {
+    "iata": [
+      "EP"
+    ],
+    "icao": [
+      "IRC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kish-air": {
+    "icao": [
+      "KIS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mahan-air": {
+    "iata": [
+      "W5"
+    ],
+    "icao": [
+      "IRM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=W5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "meraj-airlines": {
+    "icao": [
+      "MRJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pars-air": {
+    "icao": [
+      "PRS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "payam-air": {
+    "cargo": true,
+    "icao": [
+      "IRP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pouya-air": {
+    "cargo": true,
+    "icao": [
+      "PYA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qeshm-air": {
+    "iata": [
+      "QB"
+    ],
+    "icao": [
+      "QSM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qeshm-fars-air": {
+    "cargo": true,
+    "icao": [
+      "QFZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sepehran-airlines": {
+    "iata": [
+      "IS"
+    ],
+    "icao": [
+      "SHI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IS"
+    ],
+    "checked": "2026-12-27"
+  },
+  "taban-air": {
+    "icao": [
+      "TBN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "varesh-airlines": {
+    "icao": [
+      "VRH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}

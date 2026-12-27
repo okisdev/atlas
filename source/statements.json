@@ -3270,8 +3270,8 @@
     "^EGL TOUR"
   ],
   "egyptair": [
-    "^EGYPTAIR\\b",
-    "^埃及航空"
+    "^EGYPTAIR\\b(?! ?CARGO)",
+    "^埃及航空(?!货运|貨運)"
   ],
   "ehi": [
     "^一嗨"
@@ -8617,7 +8617,7 @@
     "^QANTAS"
   ],
   "qatar-airways": [
-    "^QATAR AIR"
+    "^QATAR AIR(?!WAYS CARGO)"
   ],
   "qb-house": [
     "^QB ?HOUSE"
@@ -11748,7 +11748,7 @@
     "^文远知行"
   ],
   "west-air": [
-    "^WEST ?AIR\\b",
+    "^WEST ?AIR\\b(?! AVIATION)",
     "^西部航空"
   ],
   "west-china-hospital": [

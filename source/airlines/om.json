@@ -1,0 +1,28 @@
+{
+  "oman-air": {
+    "iata": [
+      "WY"
+    ],
+    "icao": [
+      "OMA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WY"
+    ],
+    "checked": "2026-12-27"
+  },
+  "salamair": {
+    "iata": [
+      "OV"
+    ],
+    "icao": [
+      "OMS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OV"
+    ],
+    "checked": "2026-12-27"
+  }
+}

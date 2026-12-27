@@ -1,4 +1,52 @@
 {
+  "air-arabia": {
+    "iata": [
+      "4P"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4P"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flyadeal": {
+    "iata": [
+      "F3"
+    ],
+    "icao": [
+      "FAD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=F3"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flynas": {
+    "iata": [
+      "XY"
+    ],
+    "icao": [
+      "KNE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XY"
+    ],
+    "checked": "2026-12-27"
+  },
+  "riyadh-air": {
+    "iata": [
+      "RX"
+    ],
+    "icao": [
+      "RXI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RX"
+    ],
+    "checked": "2026-12-27"
+  },
   "saudia": {
     "iata": [
       "SV"

@@ -1,0 +1,68 @@
+{
+  "badr-airlines": {
+    "iata": [
+      "J4"
+    ],
+    "icao": [
+      "BDR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=J4"
+    ],
+    "checked": "2026-12-27"
+  },
+  "blue-bird-aviation": {
+    "icao": [
+      "BLB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mid-airlines": {
+    "icao": [
+      "NYL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nova-airways": {
+    "icao": [
+      "NOV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sudan-airways": {
+    "iata": [
+      "SD"
+    ],
+    "icao": [
+      "SUD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SD"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tarco-aviation": {
+    "iata": [
+      "3T"
+    ],
+    "icao": [
+      "TQQ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3T"
+    ],
+    "checked": "2026-12-27"
+  }
+}

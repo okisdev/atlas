@@ -1,0 +1,24 @@
+{
+  "cabo-verde-airlines": {
+    "iata": [
+      "VR"
+    ],
+    "icao": [
+      "TCV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cabo-verde-express": {
+    "icao": [
+      "CVE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}
