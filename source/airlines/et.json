@@ -1,0 +1,15 @@
+{
+  "ethiopian": {
+    "iata": [
+      "ET"
+    ],
+    "icao": [
+      "ETH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q245233"
+    ],
+    "checked": "2026-12-27"
+  }
+}

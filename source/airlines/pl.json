@@ -1,0 +1,28 @@
+{
+  "lot": {
+    "iata": [
+      "LO"
+    ],
+    "icao": [
+      "LOT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q204268"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ryanair": {
+    "iata": [
+      "RR"
+    ],
+    "icao": [
+      "RYS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q55165235"
+    ],
+    "checked": "2026-12-27"
+  }
+}

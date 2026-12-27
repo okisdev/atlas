@@ -1,0 +1,54 @@
+{
+  "cathay-pacific": {
+    "iata": [
+      "CX"
+    ],
+    "icao": [
+      "CPA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q32141"
+    ],
+    "checked": "2026-12-27"
+  },
+  "greater-bay-airlines": {
+    "iata": [
+      "HB"
+    ],
+    "icao": [
+      "HGB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.hongkongairport.com/flightinfo-rest/rest/flights/past?date=2026-12-26&arrival=false&lang=en&cargo=false"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hk-express": {
+    "iata": [
+      "UO"
+    ],
+    "icao": [
+      "HKE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1365358"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hong-kong-airlines": {
+    "iata": [
+      "HX"
+    ],
+    "icao": [
+      "CRK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1035195"
+    ],
+    "checked": "2026-12-27"
+  }
+}

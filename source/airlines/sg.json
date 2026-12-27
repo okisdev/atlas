@@ -1,0 +1,28 @@
+{
+  "scoot": {
+    "iata": [
+      "TR"
+    ],
+    "icao": [
+      "TGW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1319404"
+    ],
+    "checked": "2026-12-27"
+  },
+  "singapore-airlines": {
+    "iata": [
+      "SQ"
+    ],
+    "icao": [
+      "SIA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q32245"
+    ],
+    "checked": "2026-12-27"
+  }
+}

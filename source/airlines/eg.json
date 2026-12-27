@@ -1,0 +1,15 @@
+{
+  "egyptair": {
+    "iata": [
+      "MS"
+    ],
+    "icao": [
+      "MSR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q374740"
+    ],
+    "checked": "2026-12-27"
+  }
+}

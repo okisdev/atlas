@@ -180,6 +180,15 @@ test('a network code leads to one carrier and a virtual operator to its host', (
   }
 });
 
+test('a flight code leads to the airline and its territory', () => {
+  const { airlines } = JSON.parse(files.get('catalog/airlines.json'));
+  const holders = (kind, code) => airlines.filter((airline) => airline[kind].includes(code)).map(({ id, region }) => `${region} ${id}`);
+  assert.deepEqual(holders('iata', 'CX'), ['hk cathay-pacific']);
+  assert.deepEqual(holders('icao', 'AIQ'), ['th airasia']);
+  for (const { id, region, iata, icao } of airlines) assert.ok(/^[a-z]{2}$/.test(region) && iata.length + icao.length > 0, id);
+});
+
+const airline = (rest) => ({ iata: ['ZZ'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
 const carrier = (rest) => ({ access: ['mobile'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
 
 for (const [name, path, change, message] of [
@@ -213,6 +222,10 @@ for (const [name, path, change, message] of [
   ['hosts of a network operator', 'carriers/hk.json', (value) => { value.smartone.hosts = ['csl']; }, /only a virtual operator has hosts/],
   ['a host without a network', 'carriers/hk.json', (value) => { value.hkbn = carrier({ virtual: true, hosts: ['ikea'] }); }, /ikea runs no network there/],
   ['a carrier without a source', 'carriers/hk.json', (value) => { delete value.smartone.sources; }, /needs https sources/],
+  ['an airline of another type', 'airlines/hk.json', (value) => { value.ikea = airline(); }, /ikea: needs a merchant entry of type airline/],
+  ['an airline without a code', 'airlines/hk.json', (value) => { value['hk-express'] = airline({ iata: undefined }); }, /needs a code/],
+  ['a flight code of digits', 'airlines/hk.json', (value) => { value['hk-express'].iata = ['99']; }, /codes of two characters/],
+  ['an ICAO code of two airlines', 'airlines/hk.json', (value) => { value['hk-express'].icao = ['CPA']; }, /CPA already belongs to/],
   ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'nobody', name: 'Nobody', zh: 'Nobody', zhHant: 'Nobody', category: 'lifestyle' }); }, /nobody: needs a domain/],
 ]) {
   test(`rejects ${name}`, () => assert.throws(broken(path, change), message));

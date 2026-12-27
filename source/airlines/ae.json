@@ -1,0 +1,28 @@
+{
+  "emirates": {
+    "iata": [
+      "EK"
+    ],
+    "icao": [
+      "UAE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q180432"
+    ],
+    "checked": "2026-12-27"
+  },
+  "etihad": {
+    "iata": [
+      "EY"
+    ],
+    "icao": [
+      "ETD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q212304"
+    ],
+    "checked": "2026-12-27"
+  }
+}

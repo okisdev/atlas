@@ -1,0 +1,93 @@
+{
+  "air-busan": {
+    "iata": [
+      "BX"
+    ],
+    "icao": [
+      "ABL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q406932"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-premia": {
+    "iata": [
+      "YP"
+    ],
+    "icao": [
+      "APZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q106504531"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asiana": {
+    "iata": [
+      "OZ"
+    ],
+    "icao": [
+      "AAR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q211165"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jeju-air": {
+    "iata": [
+      "7C"
+    ],
+    "icao": [
+      "JJA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q482642"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jin-air": {
+    "iata": [
+      "LJ"
+    ],
+    "icao": [
+      "JNA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q484872"
+    ],
+    "checked": "2026-12-27"
+  },
+  "korean-air": {
+    "iata": [
+      "KE"
+    ],
+    "icao": [
+      "KAL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q213147"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tway": {
+    "iata": [
+      "TW"
+    ],
+    "icao": [
+      "TWB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q494775"
+    ],
+    "checked": "2026-12-27"
+  }
+}

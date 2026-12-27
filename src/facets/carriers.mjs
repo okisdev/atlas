@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { isRegion } from '../regions.mjs';
-import { isDate, isOfficialSource } from '../validation.mjs';
+import { isDate, isList, isOfficialSource } from '../validation.mjs';
 
 /** The mobile country codes in use in each territory. Neighbors under one administration share codes. */
 const countryCodes = new Map(`
@@ -28,8 +28,6 @@ const countryCodes = new Map(`
 const access = ['mobile', 'broadband', 'satellite'];
 
 export const isCarrierRegion = (region) => isRegion(region) || countryCodes.has(region);
-const isList = (value, accepts) =>
-  Array.isArray(value) && value.length > 0 && new Set(value).size === value.length && value.every(accepts);
 
 export function loadCarriers(directory, { fail, keys }) {
   const carriers = new Map();

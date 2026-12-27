@@ -21,10 +21,17 @@ export interface Carrier {
   plmns: string[];
   asns: number[];
 }
+export interface Airline {
+  id: string;
+  region: string;
+  iata: string[];
+  icao: string[];
+}
 export interface Directory {
   types: Record<string, Texts>;
   brands: Brand[];
   carriers: Carrier[];
+  airlines: Airline[];
   books: Record<string, number>;
   /** How many address ranges each place has. */
   networks: Record<string, number>;
@@ -63,17 +70,26 @@ function byDomain({ brands }: Directory, host: string): Brand | undefined {
   return best;
 }
 
+/** Reads a code of an airline, alone or at the front of a flight number. */
+function byFlight({ airlines }: Directory, query: string, brands: Map<string, Brand>): Match[] {
+  const code = /^((?=.?[A-Z])[A-Z\d]{2}|[A-Z]{3})(?:[ -]?\d{1,4}[A-Z]?)?$/.exec(query.toUpperCase())?.[1];
+  if (!code) return [];
+  const matches = airlines.filter(({ iata, icao }) => iata.includes(code) || icao.includes(code));
+  return matches.map(({ id, region }) => ({ brand: brands.get(id), place: region, note: code }));
+}
+
 const LIMIT = 40;
 
-/** Reads any text as a domain, a network code, a number, an AS number, a place or a name. */
+/** Reads any text as a domain, a network code, a number, an AS number, a flight, a place or a name. */
 export function search(directory: Directory, text: string): Match[] {
   const query = text.trim();
   if (!query) return [];
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
+  const flights = byFlight(directory, query, brands);
   const asn = /^as\s?(\d+)$/i.exec(query)?.[1];
   if (asn) {
-    const matches = directory.carriers.filter(({ asns }) => asns.includes(Number(asn)));
-    if (matches.length) return matches.map(({ id, region }) => ({ brand: brands.get(id), place: region ?? undefined, note: `AS${asn}` }));
+    const matches: Match[] = directory.carriers.filter(({ asns }) => asns.includes(Number(asn))).map(({ id, region }) => ({ brand: brands.get(id), place: region ?? undefined, note: `AS${asn}` }));
+    if (matches.length) return [...matches, ...flights];
   }
   if (/^\+?[\d\s()-]+$/.test(query)) {
     const digits = query.replace(/\D/g, '');
@@ -98,5 +114,6 @@ export function search(directory: Directory, text: string): Match[] {
     ...codes.map((place) => ({ match: { place } as Match, weight: 300, rank: rank(spellings(place)) })),
     ...directory.brands.map((brand) => ({ match: { brand } as Match, weight: brand.regions.length, rank: rank([brand.name, brand.zh, brand.zhHant, brand.id, ...(brand.aliases ?? [])]) })),
   ];
-  return found.filter((entry) => entry.rank < 3).sort((a, b) => a.rank - b.rank || b.weight - a.weight).slice(0, LIMIT).map(({ match }) => match);
+  const named = found.filter((entry) => entry.rank < 3).sort((a, b) => a.rank - b.rank || b.weight - a.weight).map(({ match }) => match);
+  return [...flights, ...named.filter(({ brand }) => !brand || !flights.some((flight) => flight.brand === brand))].slice(0, LIMIT);
 }

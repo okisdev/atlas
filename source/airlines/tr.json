@@ -1,0 +1,15 @@
+{
+  "turkish-airlines": {
+    "iata": [
+      "TK"
+    ],
+    "icao": [
+      "THY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q4548"
+    ],
+    "checked": "2026-12-27"
+  }
+}

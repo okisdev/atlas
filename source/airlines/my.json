@@ -1,0 +1,44 @@
+{
+  "airasia": {
+    "iata": [
+      "AK",
+      "D7"
+    ],
+    "icao": [
+      "AXM",
+      "XAX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q406643",
+      "https://www.wikidata.org/wiki/Q406632"
+    ],
+    "checked": "2026-12-27"
+  },
+  "batik-air": {
+    "iata": [
+      "OD"
+    ],
+    "icao": [
+      "MXD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q6743729"
+    ],
+    "checked": "2026-12-27"
+  },
+  "malaysia-airlines": {
+    "iata": [
+      "MH"
+    ],
+    "icao": [
+      "MAS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q308952"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,80 @@
+{
+  "ana": {
+    "iata": [
+      "NH"
+    ],
+    "icao": [
+      "ANA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q204284"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jal": {
+    "iata": [
+      "JL"
+    ],
+    "icao": [
+      "JAL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q213140"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jetstar": {
+    "iata": [
+      "GK"
+    ],
+    "icao": [
+      "JJP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q117433"
+    ],
+    "checked": "2026-12-27"
+  },
+  "peach": {
+    "iata": [
+      "MM"
+    ],
+    "icao": [
+      "APJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1376634"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skymark": {
+    "iata": [
+      "BC"
+    ],
+    "icao": [
+      "SKY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q735664"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zipair": {
+    "iata": [
+      "ZG"
+    ],
+    "icao": [
+      "TZP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q59186361"
+    ],
+    "checked": "2026-12-27"
+  }
+}

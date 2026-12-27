@@ -34,6 +34,17 @@ A modem or a SIM reports a PLMN and an IP lookup gives an AS number. Each leads 
 
 The choice of networks draws on the per network user estimates of APNIC Labs.
 
+## Airlines
+
+`catalog/airlines.json` lists under `airlines` one entry per airline and the territory that licenses it. Its `id` is the brand's. An airline with subsidiaries abroad, such as AirAsia, has an entry for each.
+
+- `iata` holds the codes of two characters that start a flight number on a ticket, `CX` in `CX888`.
+- `icao` holds the codes of three letters that flight trackers use, `CPA` in `CPA888`. Either list may be empty.
+- `cargo` is `true` for an airline that carries no passengers.
+- `sources` and `checked` state where the codes were read and when.
+
+An ICAO code leads to one `id`. IATA lets two airlines share a code when their routes do not meet, so a lookup by it can give more than one. A flight number names the airline that sells the flight, which may not be the one that flies it.
+
 ## Networks
 
 `networks/countries/<region>.txt` holds the addresses in use in a territory. `networks/carriers/<id>.txt` holds those that the `asns` of a carrier announce, in all its territories together. `networks/services/<id>.txt` holds those that a service publishes as its own. Each line is one CIDR, IPv4 first, and the ranges of a file never overlap.

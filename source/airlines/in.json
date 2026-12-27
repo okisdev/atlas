@@ -1,0 +1,28 @@
+{
+  "air-india": {
+    "iata": [
+      "AI"
+    ],
+    "icao": [
+      "AIC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q69906"
+    ],
+    "checked": "2026-12-27"
+  },
+  "indigo": {
+    "iata": [
+      "6E"
+    ],
+    "icao": [
+      "IGO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1057110"
+    ],
+    "checked": "2026-12-27"
+  }
+}

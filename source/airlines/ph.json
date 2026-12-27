@@ -1,0 +1,44 @@
+{
+  "airasia": {
+    "iata": [
+      "Z2"
+    ],
+    "icao": [
+      "APG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1319117"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cebu-pacific": {
+    "iata": [
+      "5J"
+    ],
+    "icao": [
+      "CEB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q995151"
+    ],
+    "checked": "2026-12-27"
+  },
+  "philippine-airlines": {
+    "iata": [
+      "PR",
+      "2P"
+    ],
+    "icao": [
+      "PAL",
+      "GAP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q846910",
+      "https://www.wikidata.org/wiki/Q408955"
+    ],
+    "checked": "2026-12-27"
+  }
+}

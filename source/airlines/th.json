@@ -1,0 +1,70 @@
+{
+  "airasia": {
+    "iata": [
+      "FD",
+      "XJ"
+    ],
+    "icao": [
+      "AIQ",
+      "TAX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1148568",
+      "https://www.wikidata.org/wiki/Q16308074"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bangkok-airways": {
+    "iata": [
+      "PG"
+    ],
+    "icao": [
+      "BKP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q806487"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nok-air": {
+    "iata": [
+      "DD"
+    ],
+    "icao": [
+      "NOK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1065088"
+    ],
+    "checked": "2026-12-27"
+  },
+  "thai-airways": {
+    "iata": [
+      "TG"
+    ],
+    "icao": [
+      "THA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q188710"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vietjet": {
+    "iata": [
+      "VZ"
+    ],
+    "icao": [
+      "TVJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q23899316"
+    ],
+    "checked": "2026-12-27"
+  }
+}

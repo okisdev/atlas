@@ -1,6 +1,9 @@
 export const isText = (value) => typeof value === 'string' && value.trim() !== '' && !/[\r\n|]/.test(value);
 export const isId = (value) => typeof value === 'string' && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(value);
 
+export const isList = (value, accepts) =>
+  Array.isArray(value) && value.length > 0 && new Set(value).size === value.length && value.every((item) => accepts(item));
+
 /** English, Simplified Chinese and Traditional Chinese each have a field. A brand without a Chinese name repeats the one it uses. */
 export function nameError({ name, zh, zhHant }) {
   if (![name, zh, zhHant].every(isText)) return 'name, zh and zhHant are each required as one line of text';

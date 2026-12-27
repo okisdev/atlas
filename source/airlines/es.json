@@ -1,0 +1,28 @@
+{
+  "iberia": {
+    "iata": [
+      "IB"
+    ],
+    "icao": [
+      "IBE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q187972"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vueling": {
+    "iata": [
+      "VY"
+    ],
+    "icao": [
+      "VLG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q646741"
+    ],
+    "checked": "2026-12-27"
+  }
+}

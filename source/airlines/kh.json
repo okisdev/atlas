@@ -1,0 +1,15 @@
+{
+  "airasia": {
+    "iata": [
+      "KT"
+    ],
+    "icao": [
+      "KTC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q115882421"
+    ],
+    "checked": "2026-12-27"
+  }
+}

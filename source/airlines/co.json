@@ -1,0 +1,28 @@
+{
+  "avianca": {
+    "iata": [
+      "AV"
+    ],
+    "icao": [
+      "AVA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q308911"
+    ],
+    "checked": "2026-12-27"
+  },
+  "latam": {
+    "iata": [
+      "4C"
+    ],
+    "icao": [
+      "ARE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q408655"
+    ],
+    "checked": "2026-12-27"
+  }
+}

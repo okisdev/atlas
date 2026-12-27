@@ -1,4 +1,5 @@
 import { join } from 'node:path';
+import { loadAirlines } from './facets/airlines.mjs';
 import { loadCarriers } from './facets/carriers.mjs';
 import { loadIcons } from './facets/icons.mjs';
 import { loadMerchants } from './facets/merchants.mjs';
@@ -11,6 +12,7 @@ export function loadBrands(directory, catalog, checks) {
   const { types, merchants } = loadMerchants(join(directory, 'merchants.json'), checks);
   const statements = loadStatements(join(directory, 'statements.json'), checks);
   const carriers = loadCarriers(join(directory, 'carriers'), checks);
+  const airlines = loadAirlines(join(directory, 'airlines'), checks);
   const icons = loadIcons(join(directory, 'icons'), checks);
 
   const services = new Set(catalog.services.map(({ id }) => id));
@@ -20,6 +22,7 @@ export function loadBrands(directory, catalog, checks) {
     ['merchants', merchants, [services]],
     ['statements', statements, [services]],
     ['carriers', carriers, [services]],
+    ['airlines', airlines, [services]],
     ['icons', icons, [services, owners]],
   ]) {
     for (const id of entries.keys()) if (!known.some((ids) => ids.has(id))) fail(`${facet}: no service is called ${id}`);
@@ -30,6 +33,10 @@ export function loadBrands(directory, catalog, checks) {
 
   for (const id of carriers.keys()) {
     if (!['telecom', 'utility'].includes(merchants.get(id)?.type)) fail(`carriers ${id}: needs a merchant entry of type telecom or utility`);
+  }
+
+  for (const id of airlines.keys()) {
+    if (!['airline', 'courier'].includes(merchants.get(id)?.type)) fail(`airlines ${id}: needs a merchant entry of type airline or courier`);
   }
 
   for (const { id, name, zh, zhHant } of catalog.services) {
@@ -52,6 +59,7 @@ export function loadBrands(directory, catalog, checks) {
   return {
     icons,
     carriers: [...carriers].flatMap(([id, entries]) => entries.map(({ plmns = [], asns = [], ...entry }) => ({ id, ...entry, plmns, asns }))),
+    airlines: [...airlines].flatMap(([id, entries]) => entries.map(({ iata = [], icao = [], ...entry }) => ({ id, ...entry, iata, icao }))),
     directory: {
       types,
       owners: catalog.owners.map(withIcon),

@@ -1,0 +1,24 @@
+{
+  "ryanair": {
+    "icao": [
+      "MAY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wizz-air": {
+    "iata": [
+      "W4"
+    ],
+    "icao": [
+      "WMT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q113637091"
+    ],
+    "checked": "2026-12-27"
+  }
+}
