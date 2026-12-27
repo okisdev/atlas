@@ -333,7 +333,7 @@
     "^ALAMO DRAFT"
   ],
   "alaska-airlines": [
-    "^ALASKA AIR"
+    "^ALASKA AIR(?! TRANSIT)"
   ],
   "albertsons": [
     "^ALBERTSONS"

@@ -12,6 +12,15 @@
     ],
     "checked": "2026-12-27"
   },
+  "andes-lineas-aereas": {
+    "iata": [
+      "O4"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=O4"
+    ],
+    "checked": "2026-12-27"
+  },
   "jetsmart": {
     "iata": [
       "WJ"

@@ -1,4 +1,13 @@
 {
+  "aercaribe": {
+    "iata": [
+      "EF"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EF"
+    ],
+    "checked": "2026-12-27"
+  },
   "atsa-peru": {
     "iata": [
       "4A"

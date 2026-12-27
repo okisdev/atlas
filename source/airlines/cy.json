@@ -12,6 +12,15 @@
     ],
     "checked": "2026-12-27"
   },
+  "euroavia-airlines": {
+    "iata": [
+      "M8"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=M8"
+    ],
+    "checked": "2026-12-27"
+  },
   "tus-airways": {
     "iata": [
       "U8"

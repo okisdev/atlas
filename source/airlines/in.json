@@ -1,4 +1,14 @@
 {
+  "afcom": {
+    "cargo": true,
+    "iata": [
+      "O9"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=O9"
+    ],
+    "checked": "2026-12-27"
+  },
   "air-india": {
     "iata": [
       "AI"

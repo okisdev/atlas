@@ -51,6 +51,16 @@
     ],
     "checked": "2026-12-27"
   },
+  "bridges-air-cargo": {
+    "cargo": true,
+    "iata": [
+      "5B"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5B"
+    ],
+    "checked": "2026-12-27"
+  },
   "challenge-airlines": {
     "cargo": true,
     "iata": [
@@ -101,11 +111,15 @@
     "checked": "2026-12-27"
   },
   "hi-fly": {
+    "iata": [
+      "3L"
+    ],
     "icao": [
       "HFM"
     ],
     "sources": [
-      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3L"
     ],
     "checked": "2026-12-27"
   },
@@ -137,7 +151,8 @@
   },
   "ryanair": {
     "iata": [
-      "LW"
+      "LW",
+      "MW"
     ],
     "icao": [
       "MAY",
@@ -145,7 +160,8 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LW"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LW",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MW"
     ],
     "checked": "2026-12-27"
   },
@@ -159,6 +175,24 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=U5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "titan-airways": {
+    "iata": [
+      "TM"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TM"
+    ],
+    "checked": "2026-12-27"
+  },
+  "valletta-airlines": {
+    "icao": [
+      "HOT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   },

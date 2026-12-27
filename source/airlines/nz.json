@@ -34,13 +34,26 @@
     ],
     "checked": "2026-12-27"
   },
+  "sounds-air": {
+    "iata": [
+      "S8"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S8"
+    ],
+    "checked": "2026-12-27"
+  },
   "texel-air-australasia": {
     "cargo": true,
+    "iata": [
+      "TT"
+    ],
     "icao": [
       "TNZ"
     ],
     "sources": [
-      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TT"
     ],
     "checked": "2026-12-27"
   }

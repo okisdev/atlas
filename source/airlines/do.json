@@ -59,5 +59,14 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=D6"
     ],
     "checked": "2026-12-27"
+  },
+  "volo-airways": {
+    "iata": [
+      "DC"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DC"
+    ],
+    "checked": "2026-12-27"
   }
 }

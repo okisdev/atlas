@@ -47,12 +47,34 @@
     ],
     "checked": "2026-12-27"
   },
+  "seair-international": {
+    "iata": [
+      "XO"
+    ],
+    "icao": [
+      "SGD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XO"
+    ],
+    "checked": "2026-12-27"
+  },
   "skyjet": {
     "icao": [
       "MSJ"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skyway-airlines": {
+    "iata": [
+      "SR"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SR"
     ],
     "checked": "2026-12-27"
   },

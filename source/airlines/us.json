@@ -91,6 +91,15 @@
     ],
     "checked": "2026-12-27"
   },
+  "alaska-air-transit": {
+    "iata": [
+      "JN"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JN"
+    ],
+    "checked": "2026-12-27"
+  },
   "alaska-airlines": {
     "iata": [
       "AS"
@@ -115,6 +124,15 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=KO"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aleutian-airways": {
+    "iata": [
+      "VC"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VC"
     ],
     "checked": "2026-12-27"
   },
@@ -233,6 +251,19 @@
     ],
     "checked": "2026-12-27"
   },
+  "aztec-airways": {
+    "iata": [
+      "AJ"
+    ],
+    "icao": [
+      "AZY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AJ"
+    ],
+    "checked": "2026-12-27"
+  },
   "baron-aviation-services": {
     "cargo": true,
     "icao": [
@@ -301,6 +332,16 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MX"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bringer-air-cargo": {
+    "cargo": true,
+    "iata": [
+      "E6"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=E6"
     ],
     "checked": "2026-12-27"
   },
@@ -677,6 +718,15 @@
     ],
     "checked": "2026-12-27"
   },
+  "makers-air": {
+    "icao": [
+      "WMA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
   "martinaire": {
     "cargo": true,
     "icao": [
@@ -875,6 +925,15 @@
     ],
     "checked": "2026-12-27"
   },
+  "smokey-bay-air": {
+    "iata": [
+      "2E"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2E"
+    ],
+    "checked": "2026-12-27"
+  },
   "southern-airways-express": {
     "iata": [
       "9X"
@@ -949,6 +1008,16 @@
     ],
     "checked": "2026-12-27"
   },
+  "transair-hawaii": {
+    "cargo": true,
+    "iata": [
+      "R9"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=R9"
+    ],
+    "checked": "2026-12-27"
+  },
   "tropic-ocean-airways": {
     "iata": [
       "TI"
@@ -1009,6 +1078,20 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=4W"
+    ],
+    "checked": "2026-12-27"
+  },
+  "western-global-airlines": {
+    "cargo": true,
+    "iata": [
+      "KD"
+    ],
+    "icao": [
+      "WGN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KD"
     ],
     "checked": "2026-12-27"
   },

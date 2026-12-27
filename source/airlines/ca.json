@@ -225,6 +225,16 @@
     ],
     "checked": "2026-12-27"
   },
+  "kf-cargo": {
+    "cargo": true,
+    "iata": [
+      "FK"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FK"
+    ],
+    "checked": "2026-12-27"
+  },
   "morningstar-air-express": {
     "cargo": true,
     "icao": [
@@ -360,6 +370,15 @@
     ],
     "sources": [
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=4T"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skyjet-ca": {
+    "iata": [
+      "DU"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DU"
     ],
     "checked": "2026-12-27"
   },

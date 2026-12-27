@@ -39603,6 +39603,234 @@
     "amazone-airlines": {
       "type": "airline",
       "about": "贝宁的航空公司"
+    },
+    "bermudair": {
+      "type": "airline",
+      "about": "百慕大的航空公司"
+    },
+    "compass-cargo-airlines": {
+      "type": "airline",
+      "about": "保加利亚的货运航空公司"
+    },
+    "skyjet-ca": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "kf-cargo": {
+      "type": "airline",
+      "about": "加拿大的货运航空公司"
+    },
+    "cvsky": {
+      "type": "airline",
+      "about": "佛得角的航空公司"
+    },
+    "aerosucre": {
+      "type": "airline",
+      "about": "哥伦比亚的货运航空公司"
+    },
+    "royal-airways-td": {
+      "type": "airline",
+      "about": "乍得的航空公司"
+    },
+    "euroavia-airlines": {
+      "type": "airline",
+      "about": "塞浦路斯的航空公司"
+    },
+    "maersk-air-cargo": {
+      "type": "airline",
+      "about": "丹麦的货运航空公司"
+    },
+    "volo-airways": {
+      "type": "airline",
+      "about": "多米尼加共和国的航空公司"
+    },
+    "sky-vision-airlines": {
+      "type": "airline",
+      "about": "埃及的航空公司"
+    },
+    "red-sea-airlines": {
+      "type": "airline",
+      "about": "埃及的航空公司"
+    },
+    "air-master": {
+      "type": "airline",
+      "about": "埃及的货运航空公司"
+    },
+    "guyane-fly": {
+      "type": "airline",
+      "about": "法属圭亚那的航空公司"
+    },
+    "georgian-airlines": {
+      "type": "airline",
+      "about": "格鲁吉亚的航空公司"
+    },
+    "afcom": {
+      "type": "airline",
+      "about": "印度的货运航空公司"
+    },
+    "flyjaya": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "black-stone-airlines": {
+      "type": "airline",
+      "about": "印度尼西亚的货运航空公司"
+    },
+    "klasjet": {
+      "type": "airline",
+      "about": "立陶宛的航空公司"
+    },
+    "libyan-express": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "fly-ghadames": {
+      "type": "airline",
+      "about": "利比亚的航空公司"
+    },
+    "world-cargo-airlines": {
+      "type": "airline",
+      "about": "马来西亚的货运航空公司"
+    },
+    "mjets-air": {
+      "type": "airline",
+      "about": "马来西亚的货运航空公司"
+    },
+    "bridges-air-cargo": {
+      "type": "airline",
+      "about": "马耳他的货运航空公司"
+    },
+    "mexicana": {
+      "type": "airline",
+      "about": "墨西哥的航空公司"
+    },
+    "fly-pro": {
+      "type": "airline",
+      "about": "摩尔多瓦的航空公司"
+    },
+    "solenta-mozambique": {
+      "type": "airline",
+      "about": "莫桑比克的航空公司"
+    },
+    "transafrican-air": {
+      "type": "airline",
+      "about": "肯尼亚的货运航空公司"
+    },
+    "sounds-air": {
+      "type": "airline",
+      "about": "新西兰的航空公司"
+    },
+    "star-marianas-air": {
+      "type": "airline",
+      "about": "北马里亚纳群岛的航空公司"
+    },
+    "green-africa": {
+      "type": "airline",
+      "about": "尼日利亚的航空公司"
+    },
+    "skyway-airlines": {
+      "type": "airline",
+      "about": "菲律宾的航空公司"
+    },
+    "seair-international": {
+      "type": "airline",
+      "about": "菲律宾的航空公司"
+    },
+    "white-airways": {
+      "type": "airline",
+      "about": "葡萄牙的航空公司"
+    },
+    "romcargo": {
+      "type": "airline",
+      "about": "罗马尼亚的货运航空公司"
+    },
+    "solitair": {
+      "type": "airline",
+      "about": "阿联酋的货运航空公司"
+    },
+    "constanta-airline": {
+      "type": "airline",
+      "about": "乌克兰的航空公司"
+    },
+    "bringer-air-cargo": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "western-global-airlines": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "aleutian-airways": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "aztec-airways": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "transair-hawaii": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "alaska-air-transit": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "smokey-bay-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "fly-khiva": {
+      "type": "airline",
+      "about": "乌兹别克斯坦的航空公司"
+    },
+    "tashkent-air": {
+      "type": "airline",
+      "about": "乌兹别克斯坦的航空公司"
+    },
+    "sky-guard": {
+      "type": "airline",
+      "about": "乌兹别克斯坦的货运航空公司"
+    },
+    "zambia-airways": {
+      "type": "airline",
+      "about": "赞比亚的航空公司"
+    },
+    "abakan-air": {
+      "type": "airline",
+      "about": "俄罗斯的货运航空公司"
+    },
+    "hya-iq": {
+      "type": "airline",
+      "about": "伊拉克的航空公司"
+    },
+    "sky-air-bd": {
+      "type": "airline",
+      "about": "孟加拉国的航空公司"
+    },
+    "andes-lineas-aereas": {
+      "type": "airline",
+      "about": "阿根廷的航空公司"
+    },
+    "novoair": {
+      "type": "airline",
+      "about": "孟加拉国的航空公司"
+    },
+    "zagros-airlines": {
+      "type": "airline",
+      "about": "伊朗的航空公司"
+    },
+    "valletta-airlines": {
+      "type": "airline",
+      "about": "马耳他的航空公司"
+    },
+    "panellenic-airlines": {
+      "type": "airline",
+      "about": "希腊的航空公司"
+    },
+    "makers-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
     }
   }
 }

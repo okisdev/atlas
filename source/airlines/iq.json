@@ -8,6 +8,15 @@
     ],
     "checked": "2026-12-27"
   },
+  "hya-iq": {
+    "iata": [
+      "HD"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HD"
+    ],
+    "checked": "2026-12-27"
+  },
   "iraqi-airways": {
     "iata": [
       "IA"

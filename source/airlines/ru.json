@@ -1,4 +1,18 @@
 {
+  "abakan-air": {
+    "cargo": true,
+    "iata": [
+      "S5"
+    ],
+    "icao": [
+      "NKP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S5"
+    ],
+    "checked": "2026-12-27"
+  },
   "aeroflot": {
     "iata": [
       "SU"
@@ -85,7 +99,7 @@
       "A4"
     ],
     "icao": [
-      "MUT"
+      "AZO"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
@@ -116,11 +130,15 @@
     "checked": "2026-12-27"
   },
   "i-fly": {
+    "iata": [
+      "F7"
+    ],
     "icao": [
       "RSY"
     ],
     "sources": [
-      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=F7"
     ],
     "checked": "2026-12-27"
   },

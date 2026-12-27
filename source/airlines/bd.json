@@ -35,6 +35,28 @@
     ],
     "checked": "2026-12-27"
   },
+  "novoair": {
+    "iata": [
+      "VQ"
+    ],
+    "icao": [
+      "NVQ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-air-bd": {
+    "iata": [
+      "S8"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S8"
+    ],
+    "checked": "2026-12-27"
+  },
   "us-bangla-airlines": {
     "iata": [
       "BS"

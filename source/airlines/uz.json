@@ -25,6 +25,28 @@
     ],
     "checked": "2026-12-27"
   },
+  "fly-khiva": {
+    "iata": [
+      "2U"
+    ],
+    "icao": [
+      "FKH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2U"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flyone": {
+    "iata": [
+      "7Q"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7Q"
+    ],
+    "checked": "2026-12-27"
+  },
   "humo-air": {
     "icao": [
       "USW"
@@ -53,6 +75,29 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-guard": {
+    "cargo": true,
+    "iata": [
+      "Y9"
+    ],
+    "icao": [
+      "SGA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Y9"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tashkent-air": {
+    "iata": [
+      "U7"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=U7"
     ],
     "checked": "2026-12-27"
   },
