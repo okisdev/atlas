@@ -1,0 +1,26 @@
+{
+  "name": "ruleset-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build"
+  },
+  "devDependencies": {
+    "@maplibre/geojson-vt": "7.1.1",
+    "@maplibre/vt-pbf": "4.3.5",
+    "@mokiea/fonts": "0.0.0-beta.41",
+    "@mokiea/fonts-cjk": "0.0.0-beta.41",
+    "@mokiea/inspect": "0.0.0-beta.41",
+    "@mokiea/react": "0.0.0-beta.41",
+    "@types/geojson": "7946.0.16",
+    "@types/react": "19.3.4",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.4.0",
+    "maplibre-gl": "6.23.1",
+    "opencc-js": "1.4.2",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
+    "vite": "8.3.8"
+  }
+}

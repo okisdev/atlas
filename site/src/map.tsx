@@ -1,0 +1,141 @@
+import 'maplibre-gl/dist/maplibre-gl.css';
+import { Map as MapLibre, setWorkerUrl, type GeoJSONSource, type LngLatBoundsLike, type MapMouseEvent } from 'maplibre-gl';
+import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
+import { useEffect, useRef, useState } from 'react';
+import { placeName } from './directory.ts';
+import type { Kind } from './kinds.ts';
+import { useWords } from './language.ts';
+import land from './places.json';
+import { DARK, labelsOf, LIGHT, styleOf } from './style.ts';
+import type { Words } from './words/en.ts';
+
+setWorkerUrl(worker);
+
+const dark = matchMedia('(prefers-color-scheme: dark)');
+const still = matchMedia('(prefers-reduced-motion: reduce)');
+const narrow = matchMedia('(max-width: 759px)');
+const byCode = new Map(land.map((place) => [place.code, place]));
+/** The whole world where it fits, and a phone starts on one half of it. */
+const world = () => (narrow.matches ? { center: [70, 26] as [number, number], zoom: 0.9 } : { center: [11, 28] as [number, number], zoom: Math.log2(innerWidth / 512) });
+/** The bar and its card take the bottom of the map. */
+const room = () => (narrow.matches ? { top: 64, right: 24, bottom: innerHeight * 0.55, left: 24 } : { top: 72, right: 72, bottom: Math.min(400, innerHeight * 0.42), left: 72 });
+
+interface WorldMapProps {
+  /** What each place holds, drawn as a number when `counted`. */
+  totals: Map<string, number>;
+  counted: boolean;
+  /** The places in question: the open one, or every home of the open brand. */
+  chosen: string[];
+  layers: Kind['layers'];
+  onPlace: (code: string | undefined) => void;
+}
+
+const shareOf = (total: number, most: number) => Math.sqrt(total / most);
+
+function pointsOf(totals: Map<string, number>, counted: boolean, words: Words): GeoJSON.FeatureCollection {
+  const most = Math.max(1, ...totals.values());
+  return {
+    type: 'FeatureCollection',
+    features: land.filter(({ code }) => totals.has(code)).map(({ code, center, size }) => {
+      const total = totals.get(code)!;
+      return {
+        type: 'Feature',
+        properties: { code, size, name: placeName(code, words), weight: counted ? total : size, count: counted ? total : 0, major: size > 2 || (counted ? shareOf(total, most) > 0.3 : total > 100), share: shareOf(total, most) },
+        geometry: { type: 'Point', coordinates: center },
+      };
+    }),
+  };
+}
+
+export default function WorldMap({ totals, counted, chosen, layers, onPlace }: WorldMapProps) {
+  const element = useRef<HTMLDivElement>(null);
+  const [map, setMap] = useState<MapLibre>();
+  const [ready, setReady] = useState(0);
+  const words = useWords();
+  const latest = useRef({ totals, counted, words, onPlace });
+  latest.current = { totals, counted, words, onPlace };
+
+  useEffect(() => {
+    const draw = () => styleOf(dark.matches ? DARK : LIGHT, pointsOf(latest.current.totals, latest.current.counted, latest.current.words), latest.current.words);
+    const created = new MapLibre({
+      container: element.current!, style: draw(), ...world(),
+      attributionControl: false, dragRotate: false, pitchWithRotate: false, maxPitch: 0, minZoom: 0.6, maxZoom: 9, fadeDuration: still.matches ? 0 : 260,
+      locale: { 'Map.Title': latest.current.words.map },
+    });
+    created.touchZoomRotate.disableRotation();
+    created.on('style.load', () => setReady((count) => count + 1));
+
+    let hover: string | undefined;
+    const light = (code: string | undefined) => {
+      if (code === hover) return;
+      if (hover) created.setFeatureState({ source: 'ground', sourceLayer: 'territory', id: hover }, { hover: false });
+      if (code) created.setFeatureState({ source: 'ground', sourceLayer: 'territory', id: code }, { hover: true });
+      hover = code;
+      created.getCanvas().style.cursor = code ? 'pointer' : '';
+    };
+    const under = ({ point: { x, y } }: MapMouseEvent): string | undefined => {
+      if (!created.getLayer('territory')) return;
+      const near = created.queryRenderedFeatures([[x - 7, y - 7], [x + 7, y + 7]], { layers: ['place-name', 'place-dot', 'place-spot'] })[0];
+      return (near ?? created.queryRenderedFeatures([x, y], { layers: ['territory'] })[0])?.properties.code;
+    };
+    created.on('mousemove', (event) => light(under(event)));
+    created.on('mouseout', () => light(undefined));
+    created.on('click', (event) => latest.current.onPlace(under(event)));
+    const flip = () => {
+      created.setStyle(draw());
+      setReady((count) => count + 1);
+    };
+    dark.addEventListener('change', flip);
+    setMap(created);
+    return () => {
+      dark.removeEventListener('change', flip);
+      created.remove();
+    };
+  }, []);
+
+  useEffect(() => {
+    if (ready) map!.getSource<GeoJSONSource>('places')?.setData(pointsOf(totals, counted, words));
+  }, [map, ready, totals, counted, words]);
+  useEffect(() => {
+    if (!ready || !map!.getLayer('town')) return;
+    map!.getCanvas().setAttribute('aria-label', words.map);
+    for (const [layer, property, value] of labelsOf(words)) map!.setLayoutProperty(layer, property, value);
+  }, [map, ready, words]);
+  /** Two layers take turns, so that one kind fades into the next. */
+  const turn = useRef<'a' | 'b'>('a');
+  useEffect(() => {
+    if (!ready || !map!.getLayer('heat-a')) return;
+    const before = turn.current;
+    if (counted) {
+      turn.current = before === 'a' ? 'b' : 'a';
+      const most = Math.max(1, ...totals.values());
+      for (const { code } of land) map!.setFeatureState({ source: 'ground', sourceLayer: 'territory', id: code }, { [turn.current]: shareOf(totals.get(code) ?? 0, most) });
+    }
+    map!.setPaintProperty(`heat-${before}`, 'fill-opacity', 0);
+    if (counted) map!.setPaintProperty(`heat-${turn.current}`, 'fill-opacity', 1);
+  }, [map, ready, totals, counted]);
+  useEffect(() => {
+    if (!ready) return;
+    for (const layer of ['rail', 'airport'] as const) if (map!.getLayer(layer)) map!.setLayoutProperty(layer, 'visibility', layers?.includes(layer) ? 'visible' : 'none');
+  }, [map, ready, layers]);
+
+  const key = chosen.join(' ');
+  useEffect(() => {
+    if (!ready || !map!.getSource('places')) return;
+    for (const { code } of land) {
+      const on = chosen.includes(code);
+      map!.setFeatureState({ source: 'ground', sourceLayer: 'territory', id: code }, { on });
+      map!.setFeatureState({ source: 'places', id: code }, { on });
+    }
+  }, [map, ready, key]);
+  useEffect(() => {
+    if (!map) return;
+    const motion = { duration: still.matches ? 0 : 900 };
+    const frames = chosen.flatMap((code) => byCode.get(code) ?? []).map(({ frame }) => frame);
+    if (!frames.length) return void map.flyTo({ ...world(), ...motion, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
+    const bounds: LngLatBoundsLike = [Math.min(...frames.map(([west]) => west)), Math.min(...frames.map(([, south]) => south)), Math.max(...frames.map(([, , east]) => east)), Math.max(...frames.map(([, , , north]) => north))];
+    map.fitBounds(bounds, { padding: room(), maxZoom: 8, ...motion });
+  }, [map, key]);
+
+  return <div className="map" ref={element} />;
+}

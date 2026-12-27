@@ -42,6 +42,17 @@ export default {
     if (isContactsPath(request.url)) return handleContacts(request, env.ASSETS);
     if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
 
+    const { pathname } = new URL(request.url);
+    if (pathname === '/') return env.ASSETS.fetch(request);
+    if (pathname.startsWith('/assets/')) {
+      const asset = await env.ASSETS.fetch(request);
+      /* A page and its files can come from two deployments for a moment, and a miss must not outlive that. */
+      if (!asset.ok && asset.status !== 304) return errorResponse(method, 404);
+      const response = new Response(asset.body, asset);
+      response.headers.set('Cache-Control', 'public, max-age=31536000, immutable');
+      return response;
+    }
+
     const route = /^https?:\/\/[^/?#]+\/latest\/([^?#]+)/.exec(request.url);
     if (!route) return errorResponse(method, 404);
     const path = artifactPath(route[1]);

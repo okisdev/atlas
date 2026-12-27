@@ -40,4 +40,4 @@ The cards cover mainland China and Hong Kong, so that an address book is not fil
 
 A CardDAV account stays current and can be removed without touching other contacts. On an iPhone, add a CardDAV account with the server `ruleset.harisfox.com`. For one region, use `https://ruleset.harisfox.com/dav/cn/` or `https://ruleset.harisfox.com/dav/hk/` as the account URL. The server is read only and has no accounts, so any user name and password work.
 
-A name on an incoming call means only that the number matches. Callers can forge a number. For anything about money or verification codes, hang up and dial the brand yourself.
+A name on an incoming call means only that the number matches. Callers can forge a number.

@@ -59,10 +59,29 @@ test('preserves a conditional asset response and its cache headers', async () =>
   assert.equal(response.headers.get('Access-Control-Allow-Origin'), '*');
 });
 
+test('serves the site at the root for any query', async () => {
+  const binding = assets({ '/': '<!doctype html>' });
+  for (const path of ['/', '/?place=hk&kind=telecom']) {
+    const response = await worker.fetch(new Request(origin + path), { ASSETS: binding });
+    assert.equal(response.status, 200);
+    assert.equal(await response.text(), '<!doctype html>');
+  }
+  assert.equal((await worker.fetch(new Request(origin + '/', { method: 'PROPFIND' }), { ASSETS: binding })).status, 405);
+});
+
+test('keeps the hashed files of the site for good and never a miss', async () => {
+  const binding = assets({ '/assets/index-abc.js': 'code' });
+  const found = await worker.fetch(new Request(origin + '/assets/index-abc.js'), { ASSETS: binding });
+  assert.equal(found.headers.get('Cache-Control'), 'public, max-age=31536000, immutable');
+  const missing = await worker.fetch(new Request(origin + '/assets/index-old.js'), { ASSETS: binding });
+  assert.equal(missing.status, 404);
+  assert.equal(missing.headers.get('Cache-Control'), null);
+});
+
 test('rejects invalid routes and traversal before fetching assets', async () => {
   const binding = assets();
   for (const path of [
-    '/', '/latest', '/latest/', '/v/012345abcdef/manifest.json', '/manifest.json',
+    '/latest', '/index.html', '/latest/', '/v/012345abcdef/manifest.json', '/manifest.json',
     '/latest//a.list', '/latest/a/../manifest.json', '/latest/./manifest.json',
     '/latest/%2e%2E/manifest.json', '/latest/a%2fb.list', '/latest/a%5cb.list',
     '/latest/%252e%252e/manifest.json', '/latest/bad%zz.list', '/latest/%00.list',

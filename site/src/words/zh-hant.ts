@@ -1,0 +1,66 @@
+import { after } from './han.ts';
+import type { Words } from './en.ts';
+
+const number = new Intl.NumberFormat('zh-Hant-HK');
+
+export const zhHant: Words = {
+  tag: 'zh-Hant-HK',
+  self: '繁體中文',
+  field: 'zhHant',
+  fonts: () => Promise.all([import('@mokiea/fonts-cjk/hk/400.css'), import('@mokiea/fonts-cjk/hk/600.css')]),
+  stack: ['Mokiea Sans', 'Mokiea Sans HK', 'PingFang HK', 'PingFang TC', 'Microsoft JhengHei', 'Noto Sans HK', 'sans-serif'],
+  description: '在地圖上看各個國家和地區的品牌、營運商和航空公司，查一個域名、號碼或網絡代碼屬於誰。',
+
+  search: '搜尋',
+  hint: '國家、品牌、域名、電話',
+  clear: '清除',
+  back: '返回',
+  close: '關閉',
+  language: '語言',
+  map: '世界地圖',
+  failed: '資料未能載入。',
+  reload: '重新載入',
+
+  kinds: '類別',
+  types: '細分',
+  empty: '這裏還沒有收錄。',
+  missing: '找不到。可以輸入國家、品牌、域名、電話、網絡代碼或 AS 號碼。',
+  region: '國家和地區',
+  brands: (total) => `${number.format(total)} 家`,
+  regions: (total) => `${number.format(total)} 個國家和地區`,
+
+  website: '網站',
+  phone: '電話',
+  networkCode: '網絡代碼',
+  asNumber: 'AS 號碼',
+  copy: (value) => after('複製', value),
+  copied: (value) => after('已複製', value),
+  copyFailed: '未能複製',
+
+  data: {
+    title: '資料',
+    brands: '品牌',
+    carriers: '營運商',
+    domains: '域名',
+    link: '連結',
+    command: 'curl 指令',
+    download: '下載',
+    view: '在新分頁開啟',
+    contacts: '通訊錄',
+    calls: '來電時顯示名稱和圖示',
+    anyone: '用戶名稱和密碼可隨意填寫',
+    signIn: '登入',
+    file: '檔案',
+    book: '地區',
+    books: { all: '全部', cn: '中國內地', hk: '香港' },
+  },
+
+  kind: { telecom: '通訊', travel: '出行', stay: '住宿', money: '金融', food: '餐飲', shop: '購物', fun: '文娛', software: '軟件', public: '公共服務', life: '生活', other: '其他' },
+  type: { telecom: '營運商', airline: '航空公司', railway: '鐵路', streaming: '影音', 'online-shopping': '網店', parking: '停車和過路' },
+  place: { hk: '香港', mo: '澳門', cn: '中國內地', cd: '剛果（金）', cg: '剛果（布）', mm: '緬甸', ps: '巴勒斯坦', none: '不分地區' },
+
+  kit: {
+    common: { close: '關閉' },
+    form: { copy: '複製', copyOf: (label) => `複製 ${label}`, copied: '已複製', copyFailed: '未能複製' },
+  },
+};

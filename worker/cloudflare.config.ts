@@ -7,7 +7,7 @@ export default defineConfig({
     entrypoint: './src/index.ts',
     domains: ['ruleset.harisfox.com'],
     workersDev: false,
-    assets: { basePath: '/latest', runWorkerFirst: true },
+    assets: { runWorkerFirst: ['/*', '!/ground/*'] },
     env: {
       ASSETS: bindings.assets(),
     },
