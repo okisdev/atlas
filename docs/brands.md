@@ -55,6 +55,22 @@ The choice of networks draws on the per network user estimates of APNIC Labs.
 
 An ICAO code leads to one `id`. IATA lets two airlines share a code when their routes do not meet, so a lookup by it can give more than one. A flight number names the airline that sells the flight, which may not be the one that flies it.
 
+## Airports
+
+`catalog/airports.json` lists under `airports` the airports with scheduled flights that have an IATA code, one entry each.
+
+- `iata` is the code of three letters on a ticket, `HKG`. It is unique in the file.
+- `icao` is the code of four characters that pilots and flight trackers use, `VHHH`. It is absent when the airport has none.
+- `region` is the lowercase code of the territory it stands in.
+- `type` is `large`, `medium`, `small`, `heliport` or `seaplane`.
+- `name`, `zh` and `zhHant` name the airport. `city` holds the same three names for the city it serves, which can lie in another municipality or a neighboring country. A Chinese name that is not known repeats the English one.
+- `position` is a longitude and a latitude.
+- `brand` is the `id` of the operator in the brand directory, when it has an entry there.
+
+An airport that has closed for a while, such as those of Ukraine, stays in the file. A listed airport is no promise that flights run today.
+
+The positions and codes start from OurAirports and the Chinese names from Wikidata, both free of copyright. Every IATA code was confirmed in the code search of IATA.
+
 ## Networks
 
 `networks/countries/<region>.txt` holds the addresses in use in a territory. `networks/carriers/<id>.txt` holds those that the `asns` of a carrier announce, in all its territories together. `networks/services/<id>.txt` holds those that a service publishes as its own. Each line is one CIDR, IPv4 first, and the ranges of a file never overlap.

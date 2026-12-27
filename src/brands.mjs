@@ -1,5 +1,6 @@
 import { join } from 'node:path';
 import { loadAirlines } from './facets/airlines.mjs';
+import { loadAirports } from './facets/airports.mjs';
 import { loadCarriers } from './facets/carriers.mjs';
 import { loadIcons } from './facets/icons.mjs';
 import { loadMerchants } from './facets/merchants.mjs';
@@ -13,6 +14,7 @@ export function loadBrands(directory, catalog, checks) {
   const statements = loadStatements(join(directory, 'statements.json'), checks);
   const carriers = loadCarriers(join(directory, 'carriers'), checks);
   const airlines = loadAirlines(join(directory, 'airlines'), checks);
+  const airports = loadAirports(join(directory, 'airports'), checks);
   const icons = loadIcons(join(directory, 'icons'), checks);
 
   const services = new Set(catalog.services.map(({ id }) => id));
@@ -39,6 +41,10 @@ export function loadBrands(directory, catalog, checks) {
     if (!['airline', 'courier'].includes(merchants.get(id)?.type)) fail(`airlines ${id}: needs a merchant entry of type airline or courier`);
   }
 
+  for (const { region, iata, brand } of airports) {
+    if (brand !== undefined && merchants.get(brand)?.type !== 'airport') fail(`airports ${region} ${iata}: ${brand} is not a brand of type airport`);
+  }
+
   for (const { id, name, zh, zhHant } of catalog.services) {
     const names = [name, zh, zhHant].map((value) => value.toLowerCase());
     const repeated = merchants.get(id)?.aliases?.find((alias) => names.includes(alias.toLowerCase()));
@@ -60,6 +66,7 @@ export function loadBrands(directory, catalog, checks) {
     icons,
     carriers: [...carriers].flatMap(([id, entries]) => entries.map(({ plmns = [], asns = [], ...entry }) => ({ id, ...entry, plmns, asns }))),
     airlines: [...airlines].flatMap(([id, entries]) => entries.map(({ iata = [], icao = [], ...entry }) => ({ id, ...entry, iata, icao }))),
+    airports,
     directory: {
       types,
       owners: catalog.owners.map(withIcon),

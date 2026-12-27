@@ -68,6 +68,10 @@ Run `node scripts/carriers.mjs` to compare the carriers with their sources. It n
 
 Run `node scripts/airlines.mjs` to read who holds each code in `airlines/` now. It prints JSON without changing files and accepts regions, such as `node scripts/airlines.mjs hk jp`, to read only those. `lost` lists the airlines with a code that nobody holds any more, which often means that they stopped flying or merged. `entries` gives the holder of every code. Compare each with the airline, because a code can pass to another company.
 
+## Airports
+
+`airports/<region>.json` maps an IATA code to an airport with scheduled flights, one per line. `icao`, `type`, `name`, `zh`, `zhHant`, `city` and `position` are described in the [brand directory](../docs/brands.md#airports). `brand` names a service of merchant type `airport` that runs it. List an airport only when the code search of IATA knows its code. A code that moved to a new airport moves with it, because travelers mean the airport that the code leads to now. Take a Chinese name from the airport, an authority or common use, and repeat the English one otherwise.
+
 ## Networks
 
 `networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Never edit these files. Run `node scripts/networks.mjs` to read them again from the pages of the services, which `scripts/networks.mjs` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
@@ -91,6 +95,6 @@ Each entry in `protected.json` records a `host`, the functional reason to protec
 
 For each routing list, the build emits a Surge list under `dist/surge/` and a classical YAML provider under `dist/mihomo/`. Both retain rule order and address options. The build also emits `dist/catalog/services.json` and copies `protected.json` verbatim.
 
-It joins the brand data into `dist/catalog/brands.json`, writes the carriers to `dist/catalog/carriers.json` and the airlines to `dist/catalog/airlines.json`, copies the icons and renders `dist/contacts/`. [Brand directory](../docs/brands.md)
+It joins the brand data into `dist/catalog/brands.json`, writes the carriers to `dist/catalog/carriers.json`, the airlines to `dist/catalog/airlines.json` and the airports to `dist/catalog/airports.json`, copies the icons and renders `dist/contacts/`. [Brand directory](../docs/brands.md)
 
 `dist/manifest.json` lists both client paths in profile order. Entries generated from a `region` declaration also contain the `subcategory` ID and the lowercase `region` code. The direct list has `region` set to `null`. Resolve each path against the published base URL. [Published rulesets](../README.md#published-rulesets)
