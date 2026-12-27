@@ -1,0 +1,103 @@
+{
+  "bh-air": {
+    "iata": [
+      "8H"
+    ],
+    "icao": [
+      "BGH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8H"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bul-air": {
+    "iata": [
+      "LB"
+    ],
+    "icao": [
+      "BVL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bulgaria-air": {
+    "iata": [
+      "FB"
+    ],
+    "icao": [
+      "LZB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cargo-air-bg": {
+    "cargo": true,
+    "icao": [
+      "CGF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "electra-airways": {
+    "iata": [
+      "3E"
+    ],
+    "icao": [
+      "EAF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3E"
+    ],
+    "checked": "2026-12-27"
+  },
+  "european-air-charter": {
+    "iata": [
+      "H6"
+    ],
+    "icao": [
+      "BUC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=H6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fly2sky": {
+    "iata": [
+      "F6"
+    ],
+    "icao": [
+      "VAW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=F6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gp-aviation": {
+    "iata": [
+      "IV"
+    ],
+    "icao": [
+      "GPX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IV"
+    ],
+    "checked": "2026-12-27"
+  }
+}

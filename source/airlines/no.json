@@ -12,5 +12,18 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=DY"
     ],
     "checked": "2026-12-27"
+  },
+  "wideroe": {
+    "iata": [
+      "WF"
+    ],
+    "icao": [
+      "WIF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WF"
+    ],
+    "checked": "2026-12-27"
   }
 }

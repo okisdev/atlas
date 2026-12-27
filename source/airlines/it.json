@@ -1,0 +1,109 @@
+{
+  "aeroitalia": {
+    "iata": [
+      "XZ"
+    ],
+    "icao": [
+      "AEZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-dolomiti": {
+    "iata": [
+      "EN"
+    ],
+    "icao": [
+      "DLA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cargolux": {
+    "cargo": true,
+    "iata": [
+      "C8"
+    ],
+    "icao": [
+      "ICV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=C8"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ita-airways": {
+    "iata": [
+      "AZ"
+    ],
+    "icao": [
+      "ITY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "msc-air-cargo": {
+    "cargo": true,
+    "iata": [
+      "CP"
+    ],
+    "icao": [
+      "LSI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "neos": {
+    "iata": [
+      "NO"
+    ],
+    "icao": [
+      "NOS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NO"
+    ],
+    "checked": "2026-12-27"
+  },
+  "poste-air-cargo": {
+    "cargo": true,
+    "iata": [
+      "M4"
+    ],
+    "icao": [
+      "MSA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=M4"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-alps": {
+    "iata": [
+      "BQ"
+    ],
+    "icao": [
+      "SWU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BQ"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "avion-express": {
+    "iata": [
+      "X9"
+    ],
+    "icao": [
+      "NVD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=X9"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dat": {
+    "iata": [
+      "R6"
+    ],
+    "icao": [
+      "DNU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=R6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "getjet-airlines": {
+    "iata": [
+      "GW"
+    ],
+    "icao": [
+      "GJT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GW"
+    ],
+    "checked": "2026-12-27"
+  },
+  "heston-airlines": {
+    "iata": [
+      "HN"
+    ],
+    "icao": [
+      "HST"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transaviabaltika": {
+    "icao": [
+      "KTB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}

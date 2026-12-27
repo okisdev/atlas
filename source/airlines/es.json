@@ -1,4 +1,67 @@
 {
+  "air-europa": {
+    "iata": [
+      "UX"
+    ],
+    "icao": [
+      "AEA",
+      "OVA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UX"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-nostrum": {
+    "iata": [
+      "YW"
+    ],
+    "icao": [
+      "ANE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YW"
+    ],
+    "checked": "2026-12-27"
+  },
+  "binter-canarias": {
+    "iata": [
+      "NT"
+    ],
+    "icao": [
+      "IBB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "canaryfly": {
+    "iata": [
+      "PM"
+    ],
+    "icao": [
+      "CNF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PM"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cygnus-air": {
+    "cargo": true,
+    "icao": [
+      "RGN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
   "iberia": {
     "iata": [
       "IB"
@@ -12,6 +75,84 @@
     ],
     "checked": "2026-12-27"
   },
+  "iberia-express": {
+    "iata": [
+      "I2"
+    ],
+    "icao": [
+      "IBS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=I2"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iberojet": {
+    "iata": [
+      "E9"
+    ],
+    "icao": [
+      "EVE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=E9"
+    ],
+    "checked": "2026-12-27"
+  },
+  "level": {
+    "iata": [
+      "LL"
+    ],
+    "icao": [
+      "LVL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LL"
+    ],
+    "checked": "2026-12-27"
+  },
+  "privilege-style": {
+    "iata": [
+      "P6"
+    ],
+    "icao": [
+      "PVG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=P6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swiftair": {
+    "iata": [
+      "WT"
+    ],
+    "icao": [
+      "SWT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "volotea": {
+    "iata": [
+      "V7"
+    ],
+    "icao": [
+      "VOE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=V7"
+    ],
+    "checked": "2026-12-27"
+  },
   "vueling": {
     "iata": [
       "VY"
@@ -22,6 +163,32 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=VY"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wamos-air": {
+    "iata": [
+      "EB"
+    ],
+    "icao": [
+      "PLM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "world2fly": {
+    "iata": [
+      "2W"
+    ],
+    "icao": [
+      "WFL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2W"
     ],
     "checked": "2026-12-27"
   }

@@ -1,0 +1,77 @@
+{
+  "air-urga": {
+    "iata": [
+      "3N"
+    ],
+    "icao": [
+      "URG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3N"
+    ],
+    "checked": "2026-12-27"
+  },
+  "motor-sich-airlines": {
+    "iata": [
+      "M9"
+    ],
+    "icao": [
+      "MSI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=M9"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skyline-express-airlines": {
+    "iata": [
+      "QU"
+    ],
+    "icao": [
+      "UTN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skyup": {
+    "iata": [
+      "PQ"
+    ],
+    "icao": [
+      "SQP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ukraine-air-alliance": {
+    "cargo": true,
+    "icao": [
+      "UKL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "windrose-airlines": {
+    "iata": [
+      "7W"
+    ],
+    "icao": [
+      "WRC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7W"
+    ],
+    "checked": "2026-12-27"
+  }
+}

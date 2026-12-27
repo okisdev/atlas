@@ -37415,6 +37415,834 @@
     "aero-nomad-airlines": {
       "type": "airline",
       "about": "吉尔吉斯斯坦的航空公司"
+    },
+    "asl-airlines": {
+      "type": "airline",
+      "about": "爱尔兰的货运航空公司"
+    },
+    "neos": {
+      "type": "airline",
+      "about": "意大利的航空公司"
+    },
+    "amapola-flyg": {
+      "type": "airline",
+      "about": "瑞典的航空公司"
+    },
+    "hahn-air": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "tarom": {
+      "type": "airline",
+      "about": "罗马尼亚的航空公司"
+    },
+    "condor": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "helvetic-airways": {
+      "type": "airline",
+      "about": "瑞士的航空公司"
+    },
+    "air-dolomiti": {
+      "type": "airline",
+      "about": "意大利的航空公司"
+    },
+    "brussels-airlines": {
+      "type": "airline",
+      "about": "比利时的航空公司"
+    },
+    "euroatlantic-airways": {
+      "type": "airline",
+      "about": "葡萄牙的航空公司"
+    },
+    "croatia-airlines": {
+      "type": "airline",
+      "about": "克罗地亚的航空公司"
+    },
+    "ural-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "airbaltic": {
+      "type": "airline",
+      "about": "拉脱维亚的航空公司"
+    },
+    "tui-fly-netherlands": {
+      "type": "airline",
+      "about": "荷兰的航空公司"
+    },
+    "eurowings": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "air-europa": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "corendon-airlines": {
+      "type": "airline",
+      "about": "土耳其的航空公司"
+    },
+    "uls-airlines-cargo": {
+      "type": "airline",
+      "about": "土耳其的货运航空公司"
+    },
+    "tailwind-airlines": {
+      "type": "airline",
+      "about": "土耳其的航空公司"
+    },
+    "rossiya": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "s7-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "belavia": {
+      "type": "airline",
+      "about": "白俄罗斯的航空公司"
+    },
+    "european-air-charter": {
+      "type": "airline",
+      "about": "保加利亚的航空公司"
+    },
+    "cayman-airways": {
+      "type": "airline",
+      "about": "开曼群岛的航空公司"
+    },
+    "skyline-express-airlines": {
+      "type": "airline",
+      "about": "乌克兰的航空公司"
+    },
+    "sunexpress": {
+      "type": "airline",
+      "about": "土耳其的航空公司"
+    },
+    "pegas-fly": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "yakutia-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "iberia-express": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "smartwings": {
+      "type": "airline",
+      "about": "捷克的航空公司"
+    },
+    "poste-air-cargo": {
+      "type": "airline",
+      "about": "意大利的货运航空公司"
+    },
+    "iraero": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "severstal-avia": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "azores-airlines": {
+      "type": "airline",
+      "about": "葡萄牙的航空公司"
+    },
+    "air-saint-pierre": {
+      "type": "airline",
+      "about": "圣皮埃尔和密克隆群岛的航空公司"
+    },
+    "airbus-transport-international": {
+      "type": "airline",
+      "about": "法国的货运航空公司"
+    },
+    "aircalin": {
+      "type": "airline",
+      "about": "新喀里多尼亚的航空公司"
+    },
+    "martinair": {
+      "type": "airline",
+      "about": "荷兰的货运航空公司"
+    },
+    "air-serbia": {
+      "type": "airline",
+      "about": "塞尔维亚的航空公司"
+    },
+    "corsair-air": {
+      "type": "airline",
+      "about": "法国的航空公司"
+    },
+    "air-atlanta-icelandic": {
+      "type": "airline",
+      "about": "冰岛的航空公司"
+    },
+    "air-austral": {
+      "type": "airline",
+      "about": "留尼汪的航空公司"
+    },
+    "air-caledonie": {
+      "type": "airline",
+      "about": "新喀里多尼亚的航空公司"
+    },
+    "air-caraibes": {
+      "type": "airline",
+      "about": "瓜德罗普的航空公司"
+    },
+    "air-corsica": {
+      "type": "airline",
+      "about": "法国的航空公司"
+    },
+    "air-greenland": {
+      "type": "airline",
+      "about": "格陵兰的航空公司"
+    },
+    "air-nostrum": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "act-airlines": {
+      "type": "airline",
+      "about": "土耳其的货运航空公司"
+    },
+    "cargo-air-bg": {
+      "type": "airline",
+      "about": "保加利亚的货运航空公司"
+    },
+    "sylt-air": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "german-airways": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "air-tahiti-nui": {
+      "type": "airline",
+      "about": "法属波利尼西亚的航空公司"
+    },
+    "aegean-airlines": {
+      "type": "airline",
+      "about": "希腊的航空公司"
+    },
+    "aerologic": {
+      "type": "airline",
+      "about": "德国的货运航空公司"
+    },
+    "atlantic-airways": {
+      "type": "airline",
+      "about": "法罗群岛的航空公司"
+    },
+    "nordstar": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "titan-airways": {
+      "type": "airline",
+      "about": "英国的航空公司"
+    },
+    "cityjet": {
+      "type": "airline",
+      "about": "爱尔兰的航空公司"
+    },
+    "air-tahiti": {
+      "type": "airline",
+      "about": "法属波利尼西亚的航空公司"
+    },
+    "icelandair": {
+      "type": "airline",
+      "about": "冰岛的航空公司"
+    },
+    "transavia": {
+      "type": "airline",
+      "about": "荷兰的航空公司"
+    },
+    "lufthansa-cargo": {
+      "type": "airline",
+      "about": "德国的货运航空公司"
+    },
+    "bh-air": {
+      "type": "airline",
+      "about": "保加利亚的航空公司"
+    },
+    "hi-fly": {
+      "type": "airline",
+      "about": "葡萄牙的航空公司"
+    },
+    "tui-fly": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "smartavia": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "tui-fly-belgium": {
+      "type": "airline",
+      "about": "比利时的航空公司"
+    },
+    "avanti-air": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "olympic-air": {
+      "type": "airline",
+      "about": "希腊的航空公司"
+    },
+    "norlandair": {
+      "type": "airline",
+      "about": "冰岛的航空公司"
+    },
+    "komiaviatrans": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "west-atlantic": {
+      "type": "airline",
+      "about": "瑞典的货运航空公司"
+    },
+    "krasavia": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "privilege-style": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "raf-avia": {
+      "type": "airline",
+      "about": "拉脱维亚的货运航空公司"
+    },
+    "edelweiss-air": {
+      "type": "airline",
+      "about": "瑞士的航空公司"
+    },
+    "aviastar-tu": {
+      "type": "airline",
+      "about": "俄罗斯的货运航空公司"
+    },
+    "polar-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "aviacon-zitotrans": {
+      "type": "airline",
+      "about": "俄罗斯的货运航空公司"
+    },
+    "coyne-airways": {
+      "type": "airline",
+      "about": "英国的货运航空公司"
+    },
+    "solinair": {
+      "type": "airline",
+      "about": "斯洛文尼亚的货运航空公司"
+    },
+    "vi-airlink": {
+      "type": "airline",
+      "about": "英属维尔京群岛的航空公司"
+    },
+    "van-air-europe": {
+      "type": "airline",
+      "about": "捷克的航空公司"
+    },
+    "lyddair": {
+      "type": "airline",
+      "about": "英国的航空公司"
+    },
+    "luxair": {
+      "type": "airline",
+      "about": "卢森堡的航空公司"
+    },
+    "volga-dnepr-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的货运航空公司"
+    },
+    "aurigny": {
+      "type": "airline",
+      "about": "英国的航空公司"
+    },
+    "avion-express": {
+      "type": "airline",
+      "about": "立陶宛的航空公司"
+    },
+    "sprintair": {
+      "type": "airline",
+      "about": "波兰的航空公司"
+    },
+    "bbn-airlines-turkiye": {
+      "type": "airline",
+      "about": "土耳其的航空公司"
+    },
+    "wideroe": {
+      "type": "airline",
+      "about": "挪威的航空公司"
+    },
+    "cygnus-air": {
+      "type": "airline",
+      "about": "西班牙的货运航空公司"
+    },
+    "alrosa-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "airest": {
+      "type": "airline",
+      "about": "爱沙尼亚的货运航空公司"
+    },
+    "exin": {
+      "type": "airline",
+      "about": "波兰的货运航空公司"
+    },
+    "bluebird-airways": {
+      "type": "airline",
+      "about": "希腊的航空公司"
+    },
+    "zimex-aviation": {
+      "type": "airline",
+      "about": "瑞士的航空公司"
+    },
+    "go2sky": {
+      "type": "airline",
+      "about": "斯洛伐克的航空公司"
+    },
+    "canaryfly": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "aurora": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "alsie-express": {
+      "type": "airline",
+      "about": "丹麦的航空公司"
+    },
+    "ewa-air": {
+      "type": "airline",
+      "about": "马约特的航空公司"
+    },
+    "iberojet": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "ruby-star": {
+      "type": "airline",
+      "about": "白俄罗斯的货运航空公司"
+    },
+    "bulgaria-air": {
+      "type": "airline",
+      "about": "保加利亚的航空公司"
+    },
+    "carpatair": {
+      "type": "airline",
+      "about": "罗马尼亚的航空公司"
+    },
+    "base-airlines": {
+      "type": "airline",
+      "about": "匈牙利的航空公司"
+    },
+    "binter-canarias": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "peoples-air": {
+      "type": "airline",
+      "about": "奥地利的航空公司"
+    },
+    "twin-jet": {
+      "type": "airline",
+      "about": "法国的航空公司"
+    },
+    "air-urga": {
+      "type": "airline",
+      "about": "乌克兰的航空公司"
+    },
+    "la-compagnie": {
+      "type": "airline",
+      "about": "法国的航空公司"
+    },
+    "pobeda": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "fleet-air-international": {
+      "type": "airline",
+      "about": "匈牙利的货运航空公司"
+    },
+    "caicos-express-airways": {
+      "type": "airline",
+      "about": "特克斯和凯科斯群岛的航空公司"
+    },
+    "chair-airlines": {
+      "type": "airline",
+      "about": "瑞士的航空公司"
+    },
+    "air-horizont": {
+      "type": "airline",
+      "about": "马耳他的航空公司"
+    },
+    "sevenair": {
+      "type": "airline",
+      "about": "葡萄牙的航空公司"
+    },
+    "z-air": {
+      "type": "airline",
+      "about": "库拉索的航空公司"
+    },
+    "loganair": {
+      "type": "airline",
+      "about": "英国的航空公司"
+    },
+    "windrose-airlines": {
+      "type": "airline",
+      "about": "乌克兰的航空公司"
+    },
+    "yamal-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "cargolux": {
+      "type": "airline",
+      "about": "卢森堡的货运航空公司"
+    },
+    "tus-airways": {
+      "type": "airline",
+      "about": "塞浦路斯的航空公司"
+    },
+    "uvt-aero": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "french-bee": {
+      "type": "airline",
+      "about": "法国的航空公司"
+    },
+    "flyone": {
+      "type": "airline",
+      "about": "摩尔多瓦的航空公司"
+    },
+    "sundair": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "bul-air": {
+      "type": "airline",
+      "about": "保加利亚的航空公司"
+    },
+    "cyprus-airways": {
+      "type": "airline",
+      "about": "塞浦路斯的航空公司"
+    },
+    "level": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "azimuth": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "getjet-airlines": {
+      "type": "airline",
+      "about": "立陶宛的航空公司"
+    },
+    "utair": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "pegasus-airlines": {
+      "type": "airline",
+      "about": "土耳其的航空公司"
+    },
+    "fly-montserrat": {
+      "type": "airline",
+      "about": "蒙特塞拉特的航空公司"
+    },
+    "rusline": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "jet2": {
+      "type": "airline",
+      "about": "英国的航空公司"
+    },
+    "atran": {
+      "type": "airline",
+      "about": "俄罗斯的货运航空公司"
+    },
+    "air-mediterranean": {
+      "type": "airline",
+      "about": "希腊的航空公司"
+    },
+    "transaviabaltika": {
+      "type": "airline",
+      "about": "立陶宛的航空公司"
+    },
+    "skyup": {
+      "type": "airline",
+      "about": "乌克兰的航空公司"
+    },
+    "electra-airways": {
+      "type": "airline",
+      "about": "保加利亚的航空公司"
+    },
+    "sky-gates-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的货运航空公司"
+    },
+    "fly2sky": {
+      "type": "airline",
+      "about": "保加利亚的航空公司"
+    },
+    "aerotranscargo": {
+      "type": "airline",
+      "about": "摩尔多瓦的货运航空公司"
+    },
+    "sun-air": {
+      "type": "airline",
+      "about": "丹麦的航空公司"
+    },
+    "tui-fly-nordic": {
+      "type": "airline",
+      "about": "瑞典的航空公司"
+    },
+    "tui-airways": {
+      "type": "airline",
+      "about": "英国的航空公司"
+    },
+    "dat": {
+      "type": "airline",
+      "about": "丹麦的航空公司"
+    },
+    "sunclass-airlines": {
+      "type": "airline",
+      "about": "丹麦的航空公司"
+    },
+    "wamos-air": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "nyxair": {
+      "type": "airline",
+      "about": "爱沙尼亚的航空公司"
+    },
+    "hisky": {
+      "type": "airline",
+      "about": "摩尔多瓦的航空公司"
+    },
+    "terra-avia": {
+      "type": "airline",
+      "about": "摩尔多瓦的货运航空公司"
+    },
+    "sky-alps": {
+      "type": "airline",
+      "about": "意大利的航空公司"
+    },
+    "novair": {
+      "type": "airline",
+      "about": "亚美尼亚的航空公司"
+    },
+    "discover-airlines": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "world2fly": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "air-montenegro": {
+      "type": "airline",
+      "about": "黑山的航空公司"
+    },
+    "enter-air": {
+      "type": "airline",
+      "about": "波兰的航空公司"
+    },
+    "i-fly": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "red-wings-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "isles-of-scilly-skybus": {
+      "type": "airline",
+      "about": "英国的航空公司"
+    },
+    "heston-airlines": {
+      "type": "airline",
+      "about": "立陶宛的航空公司"
+    },
+    "ita-airways": {
+      "type": "airline",
+      "about": "意大利的航空公司"
+    },
+    "etf-airways": {
+      "type": "airline",
+      "about": "克罗地亚的航空公司"
+    },
+    "msc-air-cargo": {
+      "type": "airline",
+      "about": "意大利的货运航空公司"
+    },
+    "cma-cgm-air-cargo": {
+      "type": "airline",
+      "about": "法国的货运航空公司"
+    },
+    "leav-aviation": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "aeroitalia": {
+      "type": "airline",
+      "about": "意大利的航空公司"
+    },
+    "mavi-gok-airlines": {
+      "type": "airline",
+      "about": "土耳其的货运航空公司"
+    },
+    "luxwing": {
+      "type": "airline",
+      "about": "马耳他的航空公司"
+    },
+    "airhub-airlines": {
+      "type": "airline",
+      "about": "马耳他的航空公司"
+    },
+    "gp-aviation": {
+      "type": "airline",
+      "about": "保加利亚的航空公司"
+    },
+    "southwind-airlines": {
+      "type": "airline",
+      "about": "土耳其的航空公司"
+    },
+    "air-anka": {
+      "type": "airline",
+      "about": "土耳其的航空公司"
+    },
+    "marathon-airlines": {
+      "type": "airline",
+      "about": "希腊的航空公司"
+    },
+    "marabu-airlines": {
+      "type": "airline",
+      "about": "爱沙尼亚的航空公司"
+    },
+    "lufthansa-city-airlines": {
+      "type": "airline",
+      "about": "德国的航空公司"
+    },
+    "dan-air": {
+      "type": "airline",
+      "about": "罗马尼亚的航空公司"
+    },
+    "nordic-regional-airlines": {
+      "type": "airline",
+      "about": "芬兰的航空公司"
+    },
+    "freebird-airlines": {
+      "type": "airline",
+      "about": "土耳其的航空公司"
+    },
+    "trade-air": {
+      "type": "airline",
+      "about": "克罗地亚的航空公司"
+    },
+    "sky-express-gr": {
+      "type": "airline",
+      "about": "希腊的航空公司"
+    },
+    "swiftair": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "one-air": {
+      "type": "airline",
+      "about": "英国的货运航空公司"
+    },
+    "fly-lili": {
+      "type": "airline",
+      "about": "罗马尼亚的航空公司"
+    },
+    "km-malta-airlines": {
+      "type": "airline",
+      "about": "马耳他的航空公司"
+    },
+    "hellojets": {
+      "type": "airline",
+      "about": "罗马尼亚的航空公司"
+    },
+    "frost-air": {
+      "type": "airline",
+      "about": "丹麦的航空公司"
+    },
+    "azur-air": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "st-barth-commuter": {
+      "type": "airline",
+      "about": "圣巴泰勒米的航空公司"
+    },
+    "motor-sich-airlines": {
+      "type": "airline",
+      "about": "乌克兰的航空公司"
+    },
+    "nordwind-airlines": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "mng-airlines": {
+      "type": "airline",
+      "about": "土耳其的货运航空公司"
+    },
+    "ukraine-air-alliance": {
+      "type": "airline",
+      "about": "乌克兰的货运航空公司"
+    },
+    "skytaxi": {
+      "type": "airline",
+      "about": "波兰的货运航空公司"
+    },
+    "volotea": {
+      "type": "airline",
+      "about": "西班牙的航空公司"
+    },
+    "ais-airlines": {
+      "type": "airline",
+      "about": "荷兰的航空公司"
+    },
+    "chalair-aviation": {
+      "type": "airline",
+      "about": "法国的航空公司"
+    },
+    "finistair": {
+      "type": "airline",
+      "about": "法国的航空公司"
+    },
+    "gazpromavia": {
+      "type": "airline",
+      "about": "俄罗斯的航空公司"
+    },
+    "bra-braathens-regional-airlines": {
+      "type": "airline",
+      "about": "瑞典的航空公司"
+    },
+    "amelia-fr": {
+      "type": "airline",
+      "about": "法国的航空公司"
+    },
+    "ascend-airways": {
+      "type": "airline",
+      "about": "英国的航空公司"
+    },
+    "challenge-airlines": {
+      "type": "airline",
+      "about": "以色列的货运航空公司"
     }
   }
 }

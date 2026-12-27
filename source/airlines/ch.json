@@ -1,4 +1,17 @@
 {
+  "chair-airlines": {
+    "iata": [
+      "CS"
+    ],
+    "icao": [
+      "CSW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CS"
+    ],
+    "checked": "2026-12-27"
+  },
   "easyjet": {
     "iata": [
       "DS"
@@ -12,6 +25,32 @@
     ],
     "checked": "2026-12-27"
   },
+  "edelweiss-air": {
+    "iata": [
+      "WK"
+    ],
+    "icao": [
+      "EDW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "helvetic-airways": {
+    "iata": [
+      "2L"
+    ],
+    "icao": [
+      "OAW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2L"
+    ],
+    "checked": "2026-12-27"
+  },
   "swiss": {
     "iata": [
       "LX"
@@ -22,6 +61,19 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LX"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zimex-aviation": {
+    "iata": [
+      "XM"
+    ],
+    "icao": [
+      "IMX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XM"
     ],
     "checked": "2026-12-27"
   }

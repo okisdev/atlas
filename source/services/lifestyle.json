@@ -12045,7 +12045,8 @@
       "zhHant": "葡萄牙航空",
       "category": "lifestyle",
       "names": [
-        "flytap.com"
+        "flytap.com",
+        "portugalia-airlines.pt"
       ]
     },
     {
@@ -12076,7 +12077,8 @@
       "zhHant": "瑞安航空",
       "category": "lifestyle",
       "names": [
-        "ryanair.com"
+        "ryanair.com",
+        "lauda-europe.com"
       ]
     },
     {
@@ -37984,6 +37986,2058 @@
       "category": "lifestyle",
       "names": [
         "aeronomad.kg"
+      ]
+    },
+    {
+      "id": "asl-airlines",
+      "name": "ASL Airlines",
+      "zh": "ASL Airlines",
+      "zhHant": "ASL Airlines",
+      "category": "lifestyle",
+      "names": [
+        "aslairlines.ie",
+        "aslairlines.be",
+        "aslairlines.fr"
+      ]
+    },
+    {
+      "id": "neos",
+      "name": "Neos",
+      "zh": "尼奥斯航空",
+      "zhHant": "尼奧斯航空",
+      "category": "lifestyle",
+      "names": [
+        "neosair.com"
+      ]
+    },
+    {
+      "id": "amapola-flyg",
+      "name": "Amapola Flyg",
+      "zh": "Amapola Flyg",
+      "zhHant": "Amapola Flyg",
+      "category": "lifestyle",
+      "names": [
+        "amapola.nu"
+      ]
+    },
+    {
+      "id": "hahn-air",
+      "name": "Hahn Air",
+      "zh": "汉亚航空",
+      "zhHant": "漢亞航空",
+      "category": "lifestyle",
+      "names": [
+        "hahnair.com"
+      ]
+    },
+    {
+      "id": "tarom",
+      "name": "TAROM",
+      "zh": "罗马尼亚航空",
+      "zhHant": "羅馬尼亞航空",
+      "category": "lifestyle",
+      "names": [
+        "tarom.ro"
+      ]
+    },
+    {
+      "id": "condor",
+      "name": "Condor",
+      "zh": "神鹰航空",
+      "zhHant": "神鷹航空",
+      "category": "lifestyle",
+      "names": [
+        "condor.com"
+      ]
+    },
+    {
+      "id": "helvetic-airways",
+      "name": "Helvetic Airways",
+      "zh": "赫维提克航空",
+      "zhHant": "赫維提克航空",
+      "category": "lifestyle",
+      "names": [
+        "helvetic.com"
+      ]
+    },
+    {
+      "id": "air-dolomiti",
+      "name": "Air Dolomiti",
+      "zh": "多洛米蒂航空",
+      "zhHant": "多洛米蒂航空",
+      "category": "lifestyle",
+      "names": [
+        "airdolomiti.de",
+        "airdolomiti.eu",
+        "airdolomiti.it"
+      ]
+    },
+    {
+      "id": "brussels-airlines",
+      "name": "Brussels Airlines",
+      "zh": "布鲁塞尔航空",
+      "zhHant": "布魯塞爾航空",
+      "category": "lifestyle",
+      "names": [
+        "brusselsairlines.com"
+      ]
+    },
+    {
+      "id": "euroatlantic-airways",
+      "name": "EuroAtlantic Airways",
+      "zh": "欧洲大西洋航空",
+      "zhHant": "歐洲大西洋航空",
+      "category": "lifestyle",
+      "names": [
+        "flyeuroatlantic.pt"
+      ]
+    },
+    {
+      "id": "croatia-airlines",
+      "name": "Croatia Airlines",
+      "zh": "克罗地亚航空",
+      "zhHant": "克羅地亞航空",
+      "category": "lifestyle",
+      "names": [
+        "croatiaairlines.com"
+      ]
+    },
+    {
+      "id": "ural-airlines",
+      "name": "Ural Airlines",
+      "zh": "乌拉尔航空",
+      "zhHant": "烏拉爾航空",
+      "category": "lifestyle",
+      "names": [
+        "uralairlines.ru"
+      ]
+    },
+    {
+      "id": "airbaltic",
+      "name": "AirBaltic",
+      "zh": "波罗的海航空",
+      "zhHant": "波羅的海航空",
+      "category": "lifestyle",
+      "names": [
+        "airbaltic.com"
+      ]
+    },
+    {
+      "id": "tui-fly-netherlands",
+      "name": "TUI fly Netherlands",
+      "zh": "TUI fly 荷兰",
+      "zhHant": "TUI fly 荷蘭",
+      "category": "lifestyle",
+      "names": [
+        "tui.nl"
+      ]
+    },
+    {
+      "id": "eurowings",
+      "name": "Eurowings",
+      "zh": "欧洲之翼",
+      "zhHant": "歐洲之翼",
+      "category": "lifestyle",
+      "names": [
+        "eurowings.com"
+      ]
+    },
+    {
+      "id": "air-europa",
+      "name": "Air Europa",
+      "zh": "欧罗巴航空",
+      "zhHant": "歐羅巴航空",
+      "category": "lifestyle",
+      "names": [
+        "aireuropa.com",
+        "aeronova.eu"
+      ]
+    },
+    {
+      "id": "corendon-airlines",
+      "name": "Corendon Airlines",
+      "zh": "Corendon Airlines",
+      "zhHant": "Corendon Airlines",
+      "category": "lifestyle",
+      "names": [
+        "corendon-airlines.com",
+        "corendonairlines.com",
+        "corendon.nl"
+      ]
+    },
+    {
+      "id": "uls-airlines-cargo",
+      "name": "ULS Airlines Cargo",
+      "zh": "ULS Airlines Cargo",
+      "zhHant": "ULS Airlines Cargo",
+      "category": "lifestyle",
+      "names": [
+        "ulsairlines.com"
+      ]
+    },
+    {
+      "id": "tailwind-airlines",
+      "name": "Tailwind Airlines",
+      "zh": "Tailwind Airlines",
+      "zhHant": "Tailwind Airlines",
+      "category": "lifestyle",
+      "names": [
+        "tailwind.com.tr"
+      ]
+    },
+    {
+      "id": "rossiya",
+      "name": "Rossiya",
+      "zh": "罗西亚航空",
+      "zhHant": "羅西亞航空",
+      "category": "lifestyle",
+      "names": [
+        "rossiya-airlines.com"
+      ]
+    },
+    {
+      "id": "s7-airlines",
+      "name": "S7 Airlines",
+      "zh": "西伯利亚航空",
+      "zhHant": "西伯利亞航空",
+      "category": "lifestyle",
+      "names": [
+        "s7.ru"
+      ]
+    },
+    {
+      "id": "belavia",
+      "name": "Belavia",
+      "zh": "白俄罗斯国家航空",
+      "zhHant": "白俄羅斯國家航空",
+      "category": "lifestyle",
+      "names": [
+        "belavia.by"
+      ]
+    },
+    {
+      "id": "european-air-charter",
+      "name": "European Air Charter",
+      "zh": "European Air Charter",
+      "zhHant": "European Air Charter",
+      "category": "lifestyle",
+      "names": [
+        "euaircharter.com"
+      ]
+    },
+    {
+      "id": "cayman-airways",
+      "name": "Cayman Airways",
+      "zh": "开曼航空",
+      "zhHant": "開曼航空",
+      "category": "lifestyle",
+      "names": [
+        "caymanairways.com"
+      ]
+    },
+    {
+      "id": "skyline-express-airlines",
+      "name": "Skyline Express Airlines",
+      "zh": "Skyline Express Airlines",
+      "zhHant": "Skyline Express Airlines",
+      "category": "lifestyle",
+      "names": [
+        "skylineexpress.aero"
+      ]
+    },
+    {
+      "id": "sunexpress",
+      "name": "SunExpress",
+      "zh": "SunExpress",
+      "zhHant": "SunExpress",
+      "category": "lifestyle",
+      "names": [
+        "sunexpress.com"
+      ]
+    },
+    {
+      "id": "pegas-fly",
+      "name": "Pegas Fly",
+      "zh": "Pegas Fly",
+      "zhHant": "Pegas Fly",
+      "category": "lifestyle",
+      "names": [
+        "pegasfly.com"
+      ]
+    },
+    {
+      "id": "yakutia-airlines",
+      "name": "Yakutia Airlines",
+      "zh": "雅库茨克航空",
+      "zhHant": "雅庫茨克航空",
+      "category": "lifestyle",
+      "names": [
+        "yakutia.aero"
+      ]
+    },
+    {
+      "id": "iberia-express",
+      "name": "Iberia Express",
+      "zh": "伊比利亚快捷航空",
+      "zhHant": "伊比利亞快捷航空",
+      "category": "lifestyle",
+      "names": [
+        "iberiaexpress.com"
+      ]
+    },
+    {
+      "id": "smartwings",
+      "name": "Smartwings",
+      "zh": "Smartwings",
+      "zhHant": "Smartwings",
+      "category": "lifestyle",
+      "names": [
+        "smartwings.com"
+      ]
+    },
+    {
+      "id": "poste-air-cargo",
+      "name": "Poste Air Cargo",
+      "zh": "Poste Air Cargo",
+      "zhHant": "Poste Air Cargo",
+      "category": "lifestyle",
+      "names": [
+        "posteaircargo.it"
+      ]
+    },
+    {
+      "id": "iraero",
+      "name": "IrAero",
+      "zh": "伊尔库茨克航空",
+      "zhHant": "伊爾庫茨克航空",
+      "category": "lifestyle",
+      "names": [
+        "iraero.ru"
+      ]
+    },
+    {
+      "id": "severstal-avia",
+      "name": "Severstal Avia",
+      "zh": "Severstal Avia",
+      "zhHant": "Severstal Avia",
+      "category": "lifestyle",
+      "names": [
+        "severstal-avia.ru"
+      ]
+    },
+    {
+      "id": "azores-airlines",
+      "name": "Azores Airlines",
+      "zh": "亚速尔航空",
+      "zhHant": "亞速爾航空",
+      "category": "lifestyle",
+      "names": [
+        "azoresairlines.pt"
+      ]
+    },
+    {
+      "id": "air-saint-pierre",
+      "name": "Air Saint-Pierre",
+      "zh": "圣皮埃尔航空",
+      "zhHant": "聖皮埃爾航空",
+      "category": "lifestyle",
+      "names": [
+        "airsaintpierre.com"
+      ]
+    },
+    {
+      "id": "airbus-transport-international",
+      "name": "Airbus Transport International",
+      "zh": "Airbus Transport International",
+      "zhHant": "Airbus Transport International",
+      "category": "lifestyle"
+    },
+    {
+      "id": "aircalin",
+      "name": "Aircalin",
+      "zh": "喀里多尼亚国际航空",
+      "zhHant": "喀里多尼亞國際航空",
+      "category": "lifestyle",
+      "names": [
+        "aircalin.com"
+      ]
+    },
+    {
+      "id": "martinair",
+      "name": "Martinair",
+      "zh": "马丁航空",
+      "zhHant": "馬丁航空",
+      "category": "lifestyle",
+      "names": [
+        "martinair.com"
+      ]
+    },
+    {
+      "id": "air-serbia",
+      "name": "Air Serbia",
+      "zh": "塞尔维亚航空",
+      "zhHant": "塞爾維亞航空",
+      "category": "lifestyle",
+      "names": [
+        "airserbia.com"
+      ]
+    },
+    {
+      "id": "corsair-air",
+      "name": "Corsair",
+      "zh": "科西嘉国际航空",
+      "zhHant": "科西嘉國際航空",
+      "category": "lifestyle",
+      "names": [
+        "flycorsair.com"
+      ]
+    },
+    {
+      "id": "air-atlanta-icelandic",
+      "name": "Air Atlanta Icelandic",
+      "zh": "Air Atlanta Icelandic",
+      "zhHant": "Air Atlanta Icelandic",
+      "category": "lifestyle",
+      "names": [
+        "airatlanta.com"
+      ]
+    },
+    {
+      "id": "air-austral",
+      "name": "Air Austral",
+      "zh": "留尼汪南方航空",
+      "zhHant": "留尼汪南方航空",
+      "category": "lifestyle",
+      "names": [
+        "air-austral.com"
+      ]
+    },
+    {
+      "id": "air-caledonie",
+      "name": "Air Calédonie",
+      "zh": "喀里多尼亚航空",
+      "zhHant": "喀里多尼亞航空",
+      "category": "lifestyle",
+      "names": [
+        "air-caledonie.nc"
+      ]
+    },
+    {
+      "id": "air-caraibes",
+      "name": "Air Caraïbes",
+      "zh": "加勒比航空",
+      "zhHant": "加勒比航空",
+      "category": "lifestyle",
+      "names": [
+        "aircaraibes.com"
+      ]
+    },
+    {
+      "id": "air-corsica",
+      "name": "Air Corsica",
+      "zh": "科西嘉航空",
+      "zhHant": "科西嘉航空",
+      "category": "lifestyle",
+      "names": [
+        "aircorsica.com"
+      ]
+    },
+    {
+      "id": "air-greenland",
+      "name": "Air Greenland",
+      "zh": "格陵兰航空",
+      "zhHant": "格陵蘭航空",
+      "category": "lifestyle",
+      "names": [
+        "airgreenland.com"
+      ]
+    },
+    {
+      "id": "air-nostrum",
+      "name": "Air Nostrum",
+      "zh": "诺斯特鲁姆航空",
+      "zhHant": "諾斯特魯姆航空",
+      "category": "lifestyle",
+      "names": [
+        "airnostrum.es"
+      ]
+    },
+    {
+      "id": "act-airlines",
+      "name": "ACT Airlines",
+      "zh": "ACT Airlines",
+      "zhHant": "ACT Airlines",
+      "category": "lifestyle",
+      "names": [
+        "actairlines.com"
+      ]
+    },
+    {
+      "id": "cargo-air-bg",
+      "name": "Cargo Air",
+      "zh": "Cargo Air",
+      "zhHant": "Cargo Air",
+      "category": "lifestyle",
+      "names": [
+        "cargoair.bg"
+      ]
+    },
+    {
+      "id": "sylt-air",
+      "name": "Sylt Air",
+      "zh": "Sylt Air",
+      "zhHant": "Sylt Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "german-airways",
+      "name": "German Airways",
+      "zh": "German Airways",
+      "zhHant": "German Airways",
+      "category": "lifestyle",
+      "names": [
+        "germanairways.com"
+      ]
+    },
+    {
+      "id": "air-tahiti-nui",
+      "name": "Air Tahiti Nui",
+      "zh": "大溪地航空",
+      "zhHant": "大溪地航空",
+      "category": "lifestyle",
+      "names": [
+        "airtahitinui.com"
+      ]
+    },
+    {
+      "id": "aegean-airlines",
+      "name": "Aegean Airlines",
+      "zh": "爱琴海航空",
+      "zhHant": "愛琴海航空",
+      "category": "lifestyle",
+      "names": [
+        "aegeanair.com"
+      ]
+    },
+    {
+      "id": "aerologic",
+      "name": "AeroLogic",
+      "zh": "AeroLogic",
+      "zhHant": "AeroLogic",
+      "category": "lifestyle",
+      "names": [
+        "aerologic.aero"
+      ]
+    },
+    {
+      "id": "atlantic-airways",
+      "name": "Atlantic Airways",
+      "zh": "大西洋航空",
+      "zhHant": "大西洋航空",
+      "category": "lifestyle",
+      "names": [
+        "atlantic.fo"
+      ]
+    },
+    {
+      "id": "nordstar",
+      "name": "NordStar",
+      "zh": "NordStar",
+      "zhHant": "NordStar",
+      "category": "lifestyle",
+      "names": [
+        "nordstar.ru"
+      ]
+    },
+    {
+      "id": "titan-airways",
+      "name": "Titan Airways",
+      "zh": "泰坦航空",
+      "zhHant": "泰坦航空",
+      "category": "lifestyle",
+      "names": [
+        "titan-airways.com"
+      ]
+    },
+    {
+      "id": "cityjet",
+      "name": "CityJet",
+      "zh": "CityJet",
+      "zhHant": "CityJet",
+      "category": "lifestyle",
+      "names": [
+        "cityjet.com"
+      ]
+    },
+    {
+      "id": "air-tahiti",
+      "name": "Air Tahiti",
+      "zh": "塔希提航空",
+      "zhHant": "塔希提航空",
+      "category": "lifestyle",
+      "names": [
+        "airtahiti.com"
+      ]
+    },
+    {
+      "id": "icelandair",
+      "name": "Icelandair",
+      "zh": "冰岛航空",
+      "zhHant": "冰島航空",
+      "category": "lifestyle",
+      "names": [
+        "icelandair.com"
+      ]
+    },
+    {
+      "id": "transavia",
+      "name": "Transavia",
+      "zh": "泛航航空",
+      "zhHant": "泛航航空",
+      "category": "lifestyle",
+      "names": [
+        "transavia.com"
+      ]
+    },
+    {
+      "id": "lufthansa-cargo",
+      "name": "Lufthansa Cargo",
+      "zh": "汉莎货运航空",
+      "zhHant": "漢莎貨運航空",
+      "category": "lifestyle",
+      "names": [
+        "lufthansa-cargo.com"
+      ]
+    },
+    {
+      "id": "bh-air",
+      "name": "BH Air",
+      "zh": "BH Air",
+      "zhHant": "BH Air",
+      "category": "lifestyle",
+      "names": [
+        "bhairlines.com"
+      ]
+    },
+    {
+      "id": "hi-fly",
+      "name": "Hi Fly",
+      "zh": "Hi Fly",
+      "zhHant": "Hi Fly",
+      "category": "lifestyle",
+      "names": [
+        "hifly.aero"
+      ]
+    },
+    {
+      "id": "tui-fly",
+      "name": "TUI fly",
+      "zh": "TUI fly 德国",
+      "zhHant": "TUI fly 德國",
+      "category": "lifestyle",
+      "names": [
+        "tuifly.com"
+      ]
+    },
+    {
+      "id": "smartavia",
+      "name": "Smartavia",
+      "zh": "Smartavia",
+      "zhHant": "Smartavia",
+      "category": "lifestyle",
+      "names": [
+        "flysmartavia.com"
+      ]
+    },
+    {
+      "id": "tui-fly-belgium",
+      "name": "TUI fly Belgium",
+      "zh": "TUI fly 比利时",
+      "zhHant": "TUI fly 比利時",
+      "category": "lifestyle",
+      "names": [
+        "tuifly.be"
+      ]
+    },
+    {
+      "id": "avanti-air",
+      "name": "Avanti Air",
+      "zh": "Avanti Air",
+      "zhHant": "Avanti Air",
+      "category": "lifestyle",
+      "names": [
+        "avantiair.com"
+      ]
+    },
+    {
+      "id": "olympic-air",
+      "name": "Olympic Air",
+      "zh": "奥林匹克航空",
+      "zhHant": "奧林匹克航空",
+      "category": "lifestyle",
+      "names": [
+        "olympicair.com"
+      ]
+    },
+    {
+      "id": "norlandair",
+      "name": "Norlandair",
+      "zh": "Norlandair",
+      "zhHant": "Norlandair",
+      "category": "lifestyle",
+      "names": [
+        "norlandair.is"
+      ]
+    },
+    {
+      "id": "komiaviatrans",
+      "name": "Komiaviatrans",
+      "zh": "Komiaviatrans",
+      "zhHant": "Komiaviatrans",
+      "category": "lifestyle",
+      "names": [
+        "komiaviatrans.ru"
+      ]
+    },
+    {
+      "id": "west-atlantic",
+      "name": "West Atlantic",
+      "zh": "West Atlantic",
+      "zhHant": "West Atlantic",
+      "category": "lifestyle",
+      "names": [
+        "westatlantic.eu"
+      ]
+    },
+    {
+      "id": "krasavia",
+      "name": "KrasAvia",
+      "zh": "KrasAvia",
+      "zhHant": "KrasAvia",
+      "category": "lifestyle",
+      "names": [
+        "krasavia.ru"
+      ]
+    },
+    {
+      "id": "privilege-style",
+      "name": "Privilege Style",
+      "zh": "Privilege Style",
+      "zhHant": "Privilege Style",
+      "category": "lifestyle",
+      "names": [
+        "privilegestyle.com"
+      ]
+    },
+    {
+      "id": "raf-avia",
+      "name": "RAF-Avia",
+      "zh": "RAF-Avia",
+      "zhHant": "RAF-Avia",
+      "category": "lifestyle",
+      "names": [
+        "rafavia.lv"
+      ]
+    },
+    {
+      "id": "edelweiss-air",
+      "name": "Edelweiss Air",
+      "zh": "雪绒花航空",
+      "zhHant": "雪絨花航空",
+      "category": "lifestyle",
+      "names": [
+        "flyedelweiss.com"
+      ]
+    },
+    {
+      "id": "aviastar-tu",
+      "name": "Aviastar-TU",
+      "zh": "Aviastar-TU",
+      "zhHant": "Aviastar-TU",
+      "category": "lifestyle",
+      "names": [
+        "aviastartu.ru"
+      ]
+    },
+    {
+      "id": "polar-airlines",
+      "name": "Polar Airlines",
+      "zh": "Polar Airlines",
+      "zhHant": "Polar Airlines",
+      "category": "lifestyle",
+      "names": [
+        "polarair.ru"
+      ]
+    },
+    {
+      "id": "aviacon-zitotrans",
+      "name": "Aviacon Zitotrans",
+      "zh": "Aviacon Zitotrans",
+      "zhHant": "Aviacon Zitotrans",
+      "category": "lifestyle",
+      "names": [
+        "aviacon.ru"
+      ]
+    },
+    {
+      "id": "coyne-airways",
+      "name": "Coyne Airways",
+      "zh": "Coyne Airways",
+      "zhHant": "Coyne Airways",
+      "category": "lifestyle",
+      "names": [
+        "coyneair.com"
+      ]
+    },
+    {
+      "id": "solinair",
+      "name": "Solinair",
+      "zh": "Solinair",
+      "zhHant": "Solinair",
+      "category": "lifestyle",
+      "names": [
+        "solinair.si"
+      ]
+    },
+    {
+      "id": "vi-airlink",
+      "name": "VI Airlink",
+      "zh": "VI Airlink",
+      "zhHant": "VI Airlink",
+      "category": "lifestyle",
+      "names": [
+        "viairlink.com"
+      ]
+    },
+    {
+      "id": "van-air-europe",
+      "name": "Van Air Europe",
+      "zh": "Van Air Europe",
+      "zhHant": "Van Air Europe",
+      "category": "lifestyle"
+    },
+    {
+      "id": "lyddair",
+      "name": "LyddAir",
+      "zh": "LyddAir",
+      "zhHant": "LyddAir",
+      "category": "lifestyle",
+      "names": [
+        "lyddair.com"
+      ]
+    },
+    {
+      "id": "luxair",
+      "name": "Luxair",
+      "zh": "卢森堡航空",
+      "zhHant": "盧森堡航空",
+      "category": "lifestyle",
+      "names": [
+        "luxair.lu"
+      ]
+    },
+    {
+      "id": "volga-dnepr-airlines",
+      "name": "Volga-Dnepr Airlines",
+      "zh": "伏尔加第聂伯航空",
+      "zhHant": "伏爾加第聶伯航空",
+      "category": "lifestyle",
+      "names": [
+        "volga-dnepr.com"
+      ]
+    },
+    {
+      "id": "aurigny",
+      "name": "Aurigny",
+      "zh": "奥里尼航空",
+      "zhHant": "奧里尼航空",
+      "category": "lifestyle",
+      "names": [
+        "aurigny.com"
+      ]
+    },
+    {
+      "id": "avion-express",
+      "name": "Avion Express",
+      "zh": "Avion Express",
+      "zhHant": "Avion Express",
+      "category": "lifestyle",
+      "names": [
+        "avionexpress.aero",
+        "avionexpressmalta.aero"
+      ]
+    },
+    {
+      "id": "sprintair",
+      "name": "SprintAir",
+      "zh": "SprintAir",
+      "zhHant": "SprintAir",
+      "category": "lifestyle",
+      "names": [
+        "sprintair.eu"
+      ]
+    },
+    {
+      "id": "bbn-airlines-turkiye",
+      "name": "BBN Airlines Türkiye",
+      "zh": "BBN Airlines Türkiye",
+      "zhHant": "BBN Airlines Türkiye",
+      "category": "lifestyle",
+      "names": [
+        "bbnairlines.aero"
+      ]
+    },
+    {
+      "id": "wideroe",
+      "name": "Widerøe",
+      "zh": "维德罗航空",
+      "zhHant": "維德羅航空",
+      "category": "lifestyle",
+      "names": [
+        "wideroe.no"
+      ]
+    },
+    {
+      "id": "cygnus-air",
+      "name": "Cygnus Air",
+      "zh": "Cygnus Air",
+      "zhHant": "Cygnus Air",
+      "category": "lifestyle",
+      "names": [
+        "cygnusair.com"
+      ]
+    },
+    {
+      "id": "alrosa-airlines",
+      "name": "ALROSA Airlines",
+      "zh": "阿尔罗莎米尔内航空",
+      "zhHant": "阿爾羅莎米爾內航空",
+      "category": "lifestyle",
+      "names": [
+        "alrosa.ru"
+      ]
+    },
+    {
+      "id": "airest",
+      "name": "Airest",
+      "zh": "Airest",
+      "zhHant": "Airest",
+      "category": "lifestyle",
+      "names": [
+        "airest.aero"
+      ]
+    },
+    {
+      "id": "exin",
+      "name": "Exin",
+      "zh": "Exin",
+      "zhHant": "Exin",
+      "category": "lifestyle",
+      "names": [
+        "exin.pl"
+      ]
+    },
+    {
+      "id": "bluebird-airways",
+      "name": "Bluebird Airways",
+      "zh": "Bluebird Airways",
+      "zhHant": "Bluebird Airways",
+      "category": "lifestyle",
+      "names": [
+        "bluebirdair.com"
+      ]
+    },
+    {
+      "id": "zimex-aviation",
+      "name": "Zimex Aviation",
+      "zh": "Zimex Aviation",
+      "zhHant": "Zimex Aviation",
+      "category": "lifestyle",
+      "names": [
+        "zimex.ch"
+      ]
+    },
+    {
+      "id": "go2sky",
+      "name": "Go2Sky",
+      "zh": "Go2Sky",
+      "zhHant": "Go2Sky",
+      "category": "lifestyle",
+      "names": [
+        "go2sky.aero"
+      ]
+    },
+    {
+      "id": "canaryfly",
+      "name": "Canaryfly",
+      "zh": "Canaryfly",
+      "zhHant": "Canaryfly",
+      "category": "lifestyle",
+      "names": [
+        "canaryfly.es"
+      ]
+    },
+    {
+      "id": "aurora",
+      "name": "Aurora",
+      "zh": "阿芙罗拉航空",
+      "zhHant": "阿芙羅拉航空",
+      "category": "lifestyle",
+      "names": [
+        "flyaurora.ru"
+      ]
+    },
+    {
+      "id": "alsie-express",
+      "name": "Alsie Express",
+      "zh": "Alsie Express",
+      "zhHant": "Alsie Express",
+      "category": "lifestyle",
+      "names": [
+        "alsieexpress.dk"
+      ]
+    },
+    {
+      "id": "ewa-air",
+      "name": "Ewa Air",
+      "zh": "Ewa Air",
+      "zhHant": "Ewa Air",
+      "category": "lifestyle",
+      "names": [
+        "ewa-air.com"
+      ]
+    },
+    {
+      "id": "iberojet",
+      "name": "Iberojet",
+      "zh": "Iberojet",
+      "zhHant": "Iberojet",
+      "category": "lifestyle",
+      "names": [
+        "iberojet.com",
+        "orbest.com"
+      ]
+    },
+    {
+      "id": "ruby-star",
+      "name": "Ruby Star",
+      "zh": "Ruby Star",
+      "zhHant": "Ruby Star",
+      "category": "lifestyle",
+      "names": [
+        "rubystar.by"
+      ]
+    },
+    {
+      "id": "bulgaria-air",
+      "name": "Bulgaria Air",
+      "zh": "保加利亚航空",
+      "zhHant": "保加利亞航空",
+      "category": "lifestyle",
+      "names": [
+        "air.bg"
+      ]
+    },
+    {
+      "id": "carpatair",
+      "name": "Carpatair",
+      "zh": "卡帕特航空",
+      "zhHant": "卡帕特航空",
+      "category": "lifestyle",
+      "names": [
+        "carpatair.com"
+      ]
+    },
+    {
+      "id": "base-airlines",
+      "name": "BASe Airlines",
+      "zh": "BASe Airlines",
+      "zhHant": "BASe Airlines",
+      "category": "lifestyle",
+      "names": [
+        "baseairlines.hu"
+      ]
+    },
+    {
+      "id": "binter-canarias",
+      "name": "Binter Canarias",
+      "zh": "宾特航空",
+      "zhHant": "賓特航空",
+      "category": "lifestyle",
+      "names": [
+        "bintercanarias.com"
+      ]
+    },
+    {
+      "id": "peoples-air",
+      "name": "People's",
+      "zh": "People's",
+      "zhHant": "People's",
+      "category": "lifestyle",
+      "names": [
+        "peoples.ch"
+      ]
+    },
+    {
+      "id": "twin-jet",
+      "name": "Twin Jet",
+      "zh": "Twin Jet",
+      "zhHant": "Twin Jet",
+      "category": "lifestyle",
+      "names": [
+        "twinjet.fr"
+      ]
+    },
+    {
+      "id": "air-urga",
+      "name": "Air Urga",
+      "zh": "Air Urga",
+      "zhHant": "Air Urga",
+      "category": "lifestyle",
+      "names": [
+        "urga.com.ua"
+      ]
+    },
+    {
+      "id": "la-compagnie",
+      "name": "La Compagnie",
+      "zh": "La Compagnie",
+      "zhHant": "La Compagnie",
+      "category": "lifestyle",
+      "names": [
+        "lacompagnie.com"
+      ]
+    },
+    {
+      "id": "pobeda",
+      "name": "Pobeda",
+      "zh": "胜利航空",
+      "zhHant": "勝利航空",
+      "category": "lifestyle",
+      "names": [
+        "pobeda.aero"
+      ]
+    },
+    {
+      "id": "fleet-air-international",
+      "name": "Fleet Air International",
+      "zh": "Fleet Air International",
+      "zhHant": "Fleet Air International",
+      "category": "lifestyle",
+      "names": [
+        "fleetair.eu"
+      ]
+    },
+    {
+      "id": "caicos-express-airways",
+      "name": "Caicos Express Airways",
+      "zh": "Caicos Express Airways",
+      "zhHant": "Caicos Express Airways",
+      "category": "lifestyle",
+      "names": [
+        "caicosexpress.com"
+      ]
+    },
+    {
+      "id": "chair-airlines",
+      "name": "Chair Airlines",
+      "zh": "Chair Airlines",
+      "zhHant": "Chair Airlines",
+      "category": "lifestyle",
+      "names": [
+        "chair.ch"
+      ]
+    },
+    {
+      "id": "air-horizont",
+      "name": "Air Horizont",
+      "zh": "Air Horizont",
+      "zhHant": "Air Horizont",
+      "category": "lifestyle",
+      "names": [
+        "airhorizont.com"
+      ]
+    },
+    {
+      "id": "sevenair",
+      "name": "Sevenair",
+      "zh": "Sevenair",
+      "zhHant": "Sevenair",
+      "category": "lifestyle",
+      "names": [
+        "sevenair.com"
+      ]
+    },
+    {
+      "id": "z-air",
+      "name": "Z Air",
+      "zh": "Z Air",
+      "zhHant": "Z Air",
+      "category": "lifestyle",
+      "names": [
+        "flyzair.com"
+      ]
+    },
+    {
+      "id": "loganair",
+      "name": "Loganair",
+      "zh": "洛根航空",
+      "zhHant": "洛根航空",
+      "category": "lifestyle",
+      "names": [
+        "loganair.co.uk"
+      ]
+    },
+    {
+      "id": "windrose-airlines",
+      "name": "Windrose Airlines",
+      "zh": "风图航空",
+      "zhHant": "風圖航空",
+      "category": "lifestyle",
+      "names": [
+        "windrose.aero"
+      ]
+    },
+    {
+      "id": "yamal-airlines",
+      "name": "Yamal Airlines",
+      "zh": "亚马尔航空",
+      "zhHant": "亞馬爾航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "cargolux",
+      "name": "Cargolux",
+      "zh": "卢森堡货运航空",
+      "zhHant": "盧森堡貨運航空",
+      "category": "lifestyle",
+      "names": [
+        "cargolux.com",
+        "cargolux-italia.com"
+      ]
+    },
+    {
+      "id": "tus-airways",
+      "name": "Tus Airways",
+      "zh": "图斯航空",
+      "zhHant": "圖斯航空",
+      "category": "lifestyle",
+      "names": [
+        "tusairways.com"
+      ]
+    },
+    {
+      "id": "uvt-aero",
+      "name": "UVT Aero",
+      "zh": "UVT航空",
+      "zhHant": "UVT航空",
+      "category": "lifestyle",
+      "names": [
+        "uvtaero.ru"
+      ]
+    },
+    {
+      "id": "french-bee",
+      "name": "French Bee",
+      "zh": "French Bee",
+      "zhHant": "French Bee",
+      "category": "lifestyle",
+      "names": [
+        "frenchbee.com"
+      ]
+    },
+    {
+      "id": "flyone",
+      "name": "FlyOne",
+      "zh": "FlyOne",
+      "zhHant": "FlyOne",
+      "category": "lifestyle",
+      "names": [
+        "flyone.aero"
+      ]
+    },
+    {
+      "id": "sundair",
+      "name": "Sundair",
+      "zh": "Sundair",
+      "zhHant": "Sundair",
+      "category": "lifestyle",
+      "names": [
+        "sundair.com"
+      ]
+    },
+    {
+      "id": "bul-air",
+      "name": "Bul Air",
+      "zh": "Bul Air",
+      "zhHant": "Bul Air",
+      "category": "lifestyle",
+      "names": [
+        "bulair.bg"
+      ]
+    },
+    {
+      "id": "cyprus-airways",
+      "name": "Cyprus Airways",
+      "zh": "塞浦路斯航空",
+      "zhHant": "塞浦路斯航空",
+      "category": "lifestyle",
+      "names": [
+        "cyprusairways.com"
+      ]
+    },
+    {
+      "id": "level",
+      "name": "LEVEL",
+      "zh": "LEVEL",
+      "zhHant": "LEVEL",
+      "category": "lifestyle",
+      "names": [
+        "flylevel.com"
+      ]
+    },
+    {
+      "id": "azimuth",
+      "name": "Azimuth",
+      "zh": "Azimuth",
+      "zhHant": "Azimuth",
+      "category": "lifestyle",
+      "names": [
+        "azimuth.ru"
+      ]
+    },
+    {
+      "id": "getjet-airlines",
+      "name": "GetJet Airlines",
+      "zh": "GetJet Airlines",
+      "zhHant": "GetJet Airlines",
+      "category": "lifestyle",
+      "names": [
+        "getjet.aero"
+      ]
+    },
+    {
+      "id": "utair",
+      "name": "Utair",
+      "zh": "Utair",
+      "zhHant": "Utair",
+      "category": "lifestyle",
+      "names": [
+        "utair.ru"
+      ]
+    },
+    {
+      "id": "pegasus-airlines",
+      "name": "Pegasus Airlines",
+      "zh": "飞马航空",
+      "zhHant": "飛馬航空",
+      "category": "lifestyle",
+      "names": [
+        "flypgs.com"
+      ]
+    },
+    {
+      "id": "fly-montserrat",
+      "name": "Fly Montserrat",
+      "zh": "Fly Montserrat",
+      "zhHant": "Fly Montserrat",
+      "category": "lifestyle",
+      "names": [
+        "flymontserrat.com"
+      ]
+    },
+    {
+      "id": "rusline",
+      "name": "RusLine",
+      "zh": "RusLine",
+      "zhHant": "RusLine",
+      "category": "lifestyle",
+      "names": [
+        "rusline.aero"
+      ]
+    },
+    {
+      "id": "jet2",
+      "name": "Jet2",
+      "zh": "Jet2",
+      "zhHant": "Jet2",
+      "category": "lifestyle",
+      "names": [
+        "jet2.com"
+      ]
+    },
+    {
+      "id": "atran",
+      "name": "ATRAN",
+      "zh": "ATRAN",
+      "zhHant": "ATRAN",
+      "category": "lifestyle",
+      "names": [
+        "atran.ru"
+      ]
+    },
+    {
+      "id": "air-mediterranean",
+      "name": "Air Mediterranean",
+      "zh": "Air Mediterranean",
+      "zhHant": "Air Mediterranean",
+      "category": "lifestyle",
+      "names": [
+        "air-mediterranean.com"
+      ]
+    },
+    {
+      "id": "transaviabaltika",
+      "name": "Transaviabaltika",
+      "zh": "Transaviabaltika",
+      "zhHant": "Transaviabaltika",
+      "category": "lifestyle",
+      "names": [
+        "transaviabaltika.lt"
+      ]
+    },
+    {
+      "id": "skyup",
+      "name": "SkyUp",
+      "zh": "SkyUp",
+      "zhHant": "SkyUp",
+      "category": "lifestyle",
+      "names": [
+        "skyup.aero"
+      ]
+    },
+    {
+      "id": "electra-airways",
+      "name": "Electra Airways",
+      "zh": "Electra Airways",
+      "zhHant": "Electra Airways",
+      "category": "lifestyle",
+      "names": [
+        "electra-airways.com"
+      ]
+    },
+    {
+      "id": "sky-gates-airlines",
+      "name": "Sky Gates Airlines",
+      "zh": "Sky Gates Airlines",
+      "zhHant": "Sky Gates Airlines",
+      "category": "lifestyle"
+    },
+    {
+      "id": "fly2sky",
+      "name": "Fly2Sky",
+      "zh": "Fly2Sky",
+      "zhHant": "Fly2Sky",
+      "category": "lifestyle",
+      "names": [
+        "fly2sky.aero"
+      ]
+    },
+    {
+      "id": "aerotranscargo",
+      "name": "Aerotranscargo",
+      "zh": "Aerotranscargo",
+      "zhHant": "Aerotranscargo",
+      "category": "lifestyle",
+      "names": [
+        "atc-md.aero"
+      ]
+    },
+    {
+      "id": "sun-air",
+      "name": "Sun-Air",
+      "zh": "Sun-Air",
+      "zhHant": "Sun-Air",
+      "category": "lifestyle",
+      "names": [
+        "sun-air.dk"
+      ]
+    },
+    {
+      "id": "tui-fly-nordic",
+      "name": "TUI fly Nordic",
+      "zh": "TUI fly 北欧",
+      "zhHant": "TUI fly 北歐",
+      "category": "lifestyle",
+      "names": [
+        "tuiflynordic.se"
+      ]
+    },
+    {
+      "id": "tui-airways",
+      "name": "TUI Airways",
+      "zh": "途易航空",
+      "zhHant": "途易航空",
+      "category": "lifestyle",
+      "names": [
+        "tui.co.uk"
+      ]
+    },
+    {
+      "id": "dat",
+      "name": "DAT",
+      "zh": "DAT",
+      "zhHant": "DAT",
+      "category": "lifestyle",
+      "names": [
+        "dat.dk",
+        "dot.lt"
+      ]
+    },
+    {
+      "id": "sunclass-airlines",
+      "name": "Sunclass Airlines",
+      "zh": "Sunclass Airlines",
+      "zhHant": "Sunclass Airlines",
+      "category": "lifestyle",
+      "names": [
+        "sunclassairlines.dk"
+      ]
+    },
+    {
+      "id": "wamos-air",
+      "name": "Wamos Air",
+      "zh": "Wamos Air",
+      "zhHant": "Wamos Air",
+      "category": "lifestyle",
+      "names": [
+        "wamosair.com"
+      ]
+    },
+    {
+      "id": "nyxair",
+      "name": "Nyxair",
+      "zh": "Nyxair",
+      "zhHant": "Nyxair",
+      "category": "lifestyle",
+      "names": [
+        "flynyx.com"
+      ]
+    },
+    {
+      "id": "hisky",
+      "name": "HiSky",
+      "zh": "HiSky",
+      "zhHant": "HiSky",
+      "category": "lifestyle",
+      "names": [
+        "hisky.aero"
+      ]
+    },
+    {
+      "id": "terra-avia",
+      "name": "Terra Avia",
+      "zh": "Terra Avia",
+      "zhHant": "Terra Avia",
+      "category": "lifestyle"
+    },
+    {
+      "id": "sky-alps",
+      "name": "Sky Alps",
+      "zh": "Sky Alps",
+      "zhHant": "Sky Alps",
+      "category": "lifestyle",
+      "names": [
+        "skyalps.com"
+      ]
+    },
+    {
+      "id": "novair",
+      "name": "Novair",
+      "zh": "Novair",
+      "zhHant": "Novair",
+      "category": "lifestyle",
+      "names": [
+        "novair.am"
+      ]
+    },
+    {
+      "id": "discover-airlines",
+      "name": "Discover Airlines",
+      "zh": "欧翼探索航空",
+      "zhHant": "歐翼探索航空",
+      "category": "lifestyle",
+      "names": [
+        "discover-airlines.com"
+      ]
+    },
+    {
+      "id": "world2fly",
+      "name": "World2Fly",
+      "zh": "World2Fly",
+      "zhHant": "World2Fly",
+      "category": "lifestyle",
+      "names": [
+        "w2fly.es",
+        "w2fly.pt"
+      ]
+    },
+    {
+      "id": "air-montenegro",
+      "name": "Air Montenegro",
+      "zh": "黑山航空",
+      "zhHant": "黑山航空",
+      "category": "lifestyle",
+      "names": [
+        "airmontenegro.com"
+      ]
+    },
+    {
+      "id": "enter-air",
+      "name": "Enter Air",
+      "zh": "Enter Air",
+      "zhHant": "Enter Air",
+      "category": "lifestyle",
+      "names": [
+        "enterair.pl"
+      ]
+    },
+    {
+      "id": "i-fly",
+      "name": "I-Fly",
+      "zh": "I-Fly",
+      "zhHant": "I-Fly",
+      "category": "lifestyle",
+      "names": [
+        "iflyltd.ru"
+      ]
+    },
+    {
+      "id": "red-wings-airlines",
+      "name": "Red Wings Airlines",
+      "zh": "红翼航空",
+      "zhHant": "紅翼航空",
+      "category": "lifestyle",
+      "names": [
+        "flyredwings.com"
+      ]
+    },
+    {
+      "id": "isles-of-scilly-skybus",
+      "name": "Isles of Scilly Skybus",
+      "zh": "Isles of Scilly Skybus",
+      "zhHant": "Isles of Scilly Skybus",
+      "category": "lifestyle",
+      "names": [
+        "islesofscilly-travel.co.uk"
+      ]
+    },
+    {
+      "id": "heston-airlines",
+      "name": "Heston Airlines",
+      "zh": "Heston Airlines",
+      "zhHant": "Heston Airlines",
+      "category": "lifestyle",
+      "names": [
+        "heston.aero"
+      ]
+    },
+    {
+      "id": "ita-airways",
+      "name": "ITA Airways",
+      "zh": "意大利航空",
+      "zhHant": "意大利航空",
+      "category": "lifestyle",
+      "names": [
+        "ita-airways.com"
+      ]
+    },
+    {
+      "id": "etf-airways",
+      "name": "ETF Airways",
+      "zh": "ETF Airways",
+      "zhHant": "ETF Airways",
+      "category": "lifestyle",
+      "names": [
+        "etfairways.com"
+      ]
+    },
+    {
+      "id": "msc-air-cargo",
+      "name": "MSC Air Cargo",
+      "zh": "地中海航运航空",
+      "zhHant": "地中海航運航空",
+      "category": "lifestyle",
+      "names": [
+        "mscaircargo.com"
+      ]
+    },
+    {
+      "id": "cma-cgm-air-cargo",
+      "name": "CMA CGM Air Cargo",
+      "zh": "达飞货运航空",
+      "zhHant": "達飛貨運航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "leav-aviation",
+      "name": "Leav Aviation",
+      "zh": "Leav Aviation",
+      "zhHant": "Leav Aviation",
+      "category": "lifestyle",
+      "names": [
+        "leav.com"
+      ]
+    },
+    {
+      "id": "aeroitalia",
+      "name": "Aeroitalia",
+      "zh": "Aeroitalia",
+      "zhHant": "Aeroitalia",
+      "category": "lifestyle",
+      "names": [
+        "aeroitalia.com"
+      ]
+    },
+    {
+      "id": "mavi-gok-airlines",
+      "name": "Mavi Gök Airlines",
+      "zh": "Mavi Gök Airlines",
+      "zhHant": "Mavi Gök Airlines",
+      "category": "lifestyle",
+      "names": [
+        "mga.aero"
+      ]
+    },
+    {
+      "id": "luxwing",
+      "name": "Luxwing",
+      "zh": "Luxwing",
+      "zhHant": "Luxwing",
+      "category": "lifestyle",
+      "names": [
+        "luxwing.com"
+      ]
+    },
+    {
+      "id": "airhub-airlines",
+      "name": "Airhub Airlines",
+      "zh": "Airhub Airlines",
+      "zhHant": "Airhub Airlines",
+      "category": "lifestyle",
+      "names": [
+        "airhubairlines.com"
+      ]
+    },
+    {
+      "id": "gp-aviation",
+      "name": "GP Aviation",
+      "zh": "GP Aviation",
+      "zhHant": "GP Aviation",
+      "category": "lifestyle",
+      "names": [
+        "gp-aviation.net"
+      ]
+    },
+    {
+      "id": "southwind-airlines",
+      "name": "Southwind Airlines",
+      "zh": "Southwind Airlines",
+      "zhHant": "Southwind Airlines",
+      "category": "lifestyle",
+      "names": [
+        "southwindairlines.com"
+      ]
+    },
+    {
+      "id": "air-anka",
+      "name": "Air Anka",
+      "zh": "Air Anka",
+      "zhHant": "Air Anka",
+      "category": "lifestyle",
+      "names": [
+        "airanka.com.tr"
+      ]
+    },
+    {
+      "id": "marathon-airlines",
+      "name": "Marathon Airlines",
+      "zh": "Marathon Airlines",
+      "zhHant": "Marathon Airlines",
+      "category": "lifestyle",
+      "names": [
+        "flymarathon.aero"
+      ]
+    },
+    {
+      "id": "marabu-airlines",
+      "name": "Marabu Airlines",
+      "zh": "Marabu Airlines",
+      "zhHant": "Marabu Airlines",
+      "category": "lifestyle",
+      "names": [
+        "flymarabu.com"
+      ]
+    },
+    {
+      "id": "lufthansa-city-airlines",
+      "name": "Lufthansa City Airlines",
+      "zh": "汉莎城市航空",
+      "zhHant": "漢莎城市航空",
+      "category": "lifestyle",
+      "names": [
+        "lufthansa-city.com"
+      ]
+    },
+    {
+      "id": "dan-air",
+      "name": "Dan Air",
+      "zh": "Dan Air",
+      "zhHant": "Dan Air",
+      "category": "lifestyle",
+      "names": [
+        "danair.ro"
+      ]
+    },
+    {
+      "id": "nordic-regional-airlines",
+      "name": "Nordic Regional Airlines",
+      "zh": "北欧区域航空",
+      "zhHant": "北歐區域航空",
+      "category": "lifestyle",
+      "names": [
+        "flynorra.com"
+      ]
+    },
+    {
+      "id": "freebird-airlines",
+      "name": "Freebird Airlines",
+      "zh": "Freebird Airlines",
+      "zhHant": "Freebird Airlines",
+      "category": "lifestyle",
+      "names": [
+        "freebirdairlines.com"
+      ]
+    },
+    {
+      "id": "trade-air",
+      "name": "Trade Air",
+      "zh": "Trade Air",
+      "zhHant": "Trade Air",
+      "category": "lifestyle",
+      "names": [
+        "trade-air.com"
+      ]
+    },
+    {
+      "id": "sky-express-gr",
+      "name": "Sky Express",
+      "zh": "天空快运航空",
+      "zhHant": "天空快運航空",
+      "category": "lifestyle",
+      "names": [
+        "skyexpress.gr"
+      ]
+    },
+    {
+      "id": "swiftair",
+      "name": "Swiftair",
+      "zh": "Swiftair",
+      "zhHant": "Swiftair",
+      "category": "lifestyle",
+      "names": [
+        "swiftair.com"
+      ]
+    },
+    {
+      "id": "one-air",
+      "name": "One Air",
+      "zh": "One Air",
+      "zhHant": "One Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "fly-lili",
+      "name": "Fly Lili",
+      "zh": "Fly Lili",
+      "zhHant": "Fly Lili",
+      "category": "lifestyle",
+      "names": [
+        "flylili.com"
+      ]
+    },
+    {
+      "id": "km-malta-airlines",
+      "name": "KM Malta Airlines",
+      "zh": "KM Malta Airlines",
+      "zhHant": "KM Malta Airlines",
+      "category": "lifestyle",
+      "names": [
+        "kmmaltairlines.com"
+      ]
+    },
+    {
+      "id": "hellojets",
+      "name": "HelloJets",
+      "zh": "HelloJets",
+      "zhHant": "HelloJets",
+      "category": "lifestyle",
+      "names": [
+        "hellojets.com"
+      ]
+    },
+    {
+      "id": "frost-air",
+      "name": "Frost Air",
+      "zh": "Frost Air",
+      "zhHant": "Frost Air",
+      "category": "lifestyle",
+      "names": [
+        "frost.aero"
+      ]
+    },
+    {
+      "id": "azur-air",
+      "name": "Azur Air",
+      "zh": "Azur Air",
+      "zhHant": "Azur Air",
+      "category": "lifestyle"
+    },
+    {
+      "id": "st-barth-commuter",
+      "name": "St Barth Commuter",
+      "zh": "St Barth Commuter",
+      "zhHant": "St Barth Commuter",
+      "category": "lifestyle",
+      "names": [
+        "stbarthcommuter.com"
+      ]
+    },
+    {
+      "id": "motor-sich-airlines",
+      "name": "Motor Sich Airlines",
+      "zh": "Motor Sich Airlines",
+      "zhHant": "Motor Sich Airlines",
+      "category": "lifestyle",
+      "names": [
+        "flymotorsich.com"
+      ]
+    },
+    {
+      "id": "nordwind-airlines",
+      "name": "Nordwind Airlines",
+      "zh": "北风航空",
+      "zhHant": "北風航空",
+      "category": "lifestyle",
+      "names": [
+        "nordwindairlines.ru"
+      ]
+    },
+    {
+      "id": "mng-airlines",
+      "name": "MNG Airlines",
+      "zh": "MNG Airlines",
+      "zhHant": "MNG Airlines",
+      "category": "lifestyle",
+      "names": [
+        "mngairlines.com"
+      ]
+    },
+    {
+      "id": "ukraine-air-alliance",
+      "name": "Ukraine Air Alliance",
+      "zh": "Ukraine Air Alliance",
+      "zhHant": "Ukraine Air Alliance",
+      "category": "lifestyle",
+      "names": [
+        "uaa-avia.com"
+      ]
+    },
+    {
+      "id": "skytaxi",
+      "name": "SkyTaxi",
+      "zh": "SkyTaxi",
+      "zhHant": "SkyTaxi",
+      "category": "lifestyle",
+      "names": [
+        "skytaxi.aero"
+      ]
+    },
+    {
+      "id": "volotea",
+      "name": "Volotea",
+      "zh": "Volotea",
+      "zhHant": "Volotea",
+      "category": "lifestyle",
+      "names": [
+        "volotea.com"
+      ]
+    },
+    {
+      "id": "ais-airlines",
+      "name": "AIS Airlines",
+      "zh": "AIS Airlines",
+      "zhHant": "AIS Airlines",
+      "category": "lifestyle",
+      "names": [
+        "aisairlines.nl"
+      ]
+    },
+    {
+      "id": "chalair-aviation",
+      "name": "Chalair Aviation",
+      "zh": "Chalair Aviation",
+      "zhHant": "Chalair Aviation",
+      "category": "lifestyle",
+      "names": [
+        "chalair.fr"
+      ]
+    },
+    {
+      "id": "finistair",
+      "name": "Finist'air",
+      "zh": "Finist'air",
+      "zhHant": "Finist'air",
+      "category": "lifestyle",
+      "names": [
+        "finistair.fr"
+      ]
+    },
+    {
+      "id": "gazpromavia",
+      "name": "Gazpromavia",
+      "zh": "俄气航空",
+      "zhHant": "俄氣航空",
+      "category": "lifestyle"
+    },
+    {
+      "id": "bra-braathens-regional-airlines",
+      "name": "BRA Braathens Regional Airlines",
+      "zh": "BRA Braathens Regional Airlines",
+      "zhHant": "BRA Braathens Regional Airlines",
+      "category": "lifestyle",
+      "names": [
+        "flygbra.se"
+      ]
+    },
+    {
+      "id": "amelia-fr",
+      "name": "Amelia",
+      "zh": "Amelia",
+      "zhHant": "Amelia",
+      "category": "lifestyle",
+      "names": [
+        "flyamelia.com"
+      ]
+    },
+    {
+      "id": "ascend-airways",
+      "name": "Ascend Airways",
+      "zh": "Ascend Airways",
+      "zhHant": "Ascend Airways",
+      "category": "lifestyle",
+      "names": [
+        "ascendairways.com"
+      ]
+    },
+    {
+      "id": "challenge-airlines",
+      "name": "Challenge Airlines",
+      "zh": "Challenge Airlines",
+      "zhHant": "Challenge Airlines",
+      "category": "lifestyle",
+      "names": [
+        "challenge-group.com"
       ]
     }
   ]

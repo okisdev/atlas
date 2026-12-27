@@ -1,0 +1,67 @@
+{
+  "alsie-express": {
+    "iata": [
+      "6I"
+    ],
+    "icao": [
+      "MMD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6I"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dat": {
+    "iata": [
+      "DX"
+    ],
+    "icao": [
+      "DTR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DX"
+    ],
+    "checked": "2026-12-27"
+  },
+  "frost-air": {
+    "iata": [
+      "FT"
+    ],
+    "icao": [
+      "FRO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sun-air": {
+    "iata": [
+      "EZ"
+    ],
+    "icao": [
+      "SUS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sunclass-airlines": {
+    "iata": [
+      "DK"
+    ],
+    "icao": [
+      "VKG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DK"
+    ],
+    "checked": "2026-12-27"
+  }
+}

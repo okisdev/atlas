@@ -1,0 +1,42 @@
+{
+  "asl-airlines": {
+    "cargo": true,
+    "iata": [
+      "3V"
+    ],
+    "icao": [
+      "TAY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3V"
+    ],
+    "checked": "2026-12-27"
+  },
+  "brussels-airlines": {
+    "iata": [
+      "SN"
+    ],
+    "icao": [
+      "BEL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tui-fly-belgium": {
+    "iata": [
+      "TB"
+    ],
+    "icao": [
+      "JAF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TB"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,4 +1,119 @@
 {
+  "aerologic": {
+    "cargo": true,
+    "iata": [
+      "3S"
+    ],
+    "icao": [
+      "BOX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3S"
+    ],
+    "checked": "2026-12-27"
+  },
+  "avanti-air": {
+    "iata": [
+      "TT"
+    ],
+    "icao": [
+      "ATV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "condor": {
+    "iata": [
+      "DE"
+    ],
+    "icao": [
+      "CFG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dhl": {
+    "cargo": true,
+    "iata": [
+      "QY"
+    ],
+    "icao": [
+      "BCS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QY"
+    ],
+    "checked": "2026-12-27"
+  },
+  "discover-airlines": {
+    "iata": [
+      "4Y"
+    ],
+    "icao": [
+      "OCN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4Y"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eurowings": {
+    "iata": [
+      "EW"
+    ],
+    "icao": [
+      "EWG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EW"
+    ],
+    "checked": "2026-12-27"
+  },
+  "german-airways": {
+    "iata": [
+      "ZQ"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hahn-air": {
+    "iata": [
+      "HR"
+    ],
+    "icao": [
+      "HHN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "leav-aviation": {
+    "iata": [
+      "KK"
+    ],
+    "icao": [
+      "NGN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KK"
+    ],
+    "checked": "2026-12-27"
+  },
   "lufthansa": {
     "iata": [
       "LH"
@@ -9,6 +124,72 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lufthansa-cargo": {
+    "cargo": true,
+    "iata": [
+      "LH"
+    ],
+    "icao": [
+      "GEC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lufthansa-city-airlines": {
+    "iata": [
+      "VL"
+    ],
+    "icao": [
+      "LHX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VL"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sundair": {
+    "iata": [
+      "SR"
+    ],
+    "icao": [
+      "SDR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sylt-air": {
+    "iata": [
+      "7E"
+    ],
+    "icao": [
+      "AWU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7E"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tui-fly": {
+    "iata": [
+      "X3"
+    ],
+    "icao": [
+      "TUI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=X3"
     ],
     "checked": "2026-12-27"
   }

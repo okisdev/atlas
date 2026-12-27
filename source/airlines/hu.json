@@ -1,4 +1,40 @@
 {
+  "base-airlines": {
+    "iata": [
+      "RP"
+    ],
+    "icao": [
+      "BPS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fleet-air-international": {
+    "cargo": true,
+    "icao": [
+      "FRF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smartwings": {
+    "iata": [
+      "7O"
+    ],
+    "icao": [
+      "TVL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7O"
+    ],
+    "checked": "2026-12-27"
+  },
   "wizz-air": {
     "iata": [
       "W6"

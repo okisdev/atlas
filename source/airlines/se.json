@@ -1,4 +1,26 @@
 {
+  "amapola-flyg": {
+    "iata": [
+      "HP"
+    ],
+    "icao": [
+      "APF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bra-braathens-regional-airlines": {
+    "iata": [
+      "TF"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TF"
+    ],
+    "checked": "2026-12-27"
+  },
   "norwegian-air": {
     "iata": [
       "D8"
@@ -23,6 +45,33 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tui-fly-nordic": {
+    "iata": [
+      "6B"
+    ],
+    "icao": [
+      "BLX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6B"
+    ],
+    "checked": "2026-12-27"
+  },
+  "west-atlantic": {
+    "cargo": true,
+    "iata": [
+      "T2"
+    ],
+    "icao": [
+      "SWN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=T2"
     ],
     "checked": "2026-12-27"
   }

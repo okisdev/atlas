@@ -1,14 +1,171 @@
 {
-  "air-france": {
+  "air-corsica": {
     "iata": [
-      "AF"
+      "XK"
     ],
     "icao": [
-      "AFR"
+      "CCM"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AF"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-france": {
+    "iata": [
+      "AF",
+      "A5"
+    ],
+    "icao": [
+      "AFR",
+      "HOP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AF",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airbus-transport-international": {
+    "cargo": true,
+    "iata": [
+      "4Y"
+    ],
+    "icao": [
+      "BGA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4Y"
+    ],
+    "checked": "2026-12-27"
+  },
+  "amelia-fr": {
+    "iata": [
+      "8R"
+    ],
+    "icao": [
+      "AIA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8R"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asl-airlines": {
+    "iata": [
+      "5O"
+    ],
+    "icao": [
+      "FPO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5O"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chalair-aviation": {
+    "iata": [
+      "CE"
+    ],
+    "icao": [
+      "CLG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cma-cgm-air-cargo": {
+    "cargo": true,
+    "iata": [
+      "2C"
+    ],
+    "icao": [
+      "CMA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2C"
+    ],
+    "checked": "2026-12-27"
+  },
+  "corsair-air": {
+    "iata": [
+      "SS"
+    ],
+    "icao": [
+      "CRL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SS"
+    ],
+    "checked": "2026-12-27"
+  },
+  "finistair": {
+    "icao": [
+      "FTR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "french-bee": {
+    "iata": [
+      "BF"
+    ],
+    "icao": [
+      "FBU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BF"
+    ],
+    "checked": "2026-12-27"
+  },
+  "la-compagnie": {
+    "iata": [
+      "B0"
+    ],
+    "icao": [
+      "DJT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=B0"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transavia": {
+    "iata": [
+      "TO"
+    ],
+    "icao": [
+      "TVF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TO"
+    ],
+    "checked": "2026-12-27"
+  },
+  "twin-jet": {
+    "iata": [
+      "T7"
+    ],
+    "icao": [
+      "TJT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=T7"
     ],
     "checked": "2026-12-27"
   }
