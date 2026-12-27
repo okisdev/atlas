@@ -1,0 +1,118 @@
+import { Button, IconButton } from '@mokiea/react/button';
+import { SearchIcon, XIcon } from '@mokiea/react/icon';
+import { Kbd, useShortcut } from '@mokiea/react/kbd';
+import * as Menu from '@mokiea/react/menu';
+import { lazy, Suspense, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
+import { Contacts, Files } from './files.tsx';
+import { search, type Directory } from './directory.ts';
+import { Fold } from './fold.tsx';
+import { ALL_KINDS, kindOf } from './kinds.ts';
+import { choose, LANGUAGES, useWords } from './language.ts';
+import { Kinds, Listing, Profile, Results, routeOf } from './panel.tsx';
+import { useRoute, type Route } from './route.ts';
+
+const WorldMap = lazy(() => import('./map.tsx'));
+function Language() {
+  const words = useWords();
+  return (
+    <Menu.Root
+      label={words.language}
+      trigger={({ open, toggle }) => <button type="button" aria-label={`${words.language}: ${words.self}`} aria-haspopup="menu" aria-expanded={open} onClick={toggle}>{words.self}</button>}
+    >
+      <Menu.Content>
+        <Menu.RadioGroup value={words.tag} onValueChange={choose}>
+          {LANGUAGES.map(({ tag, self }) => <Menu.RadioItem key={tag} value={tag} lang={tag}>{self}</Menu.RadioItem>)}
+        </Menu.RadioGroup>
+      </Menu.Content>
+    </Menu.Root>
+  );
+}
+
+export function Page() {
+  const words = useWords();
+  const [route, go] = useRoute();
+  const [query, setQuery] = useState('');
+  const [active, setActive] = useState(false);
+  const [directory, setDirectory] = useState<Directory>();
+  const [failed, setFailed] = useState(false);
+  const field = useRef<HTMLInputElement>(null);
+  const settled = useDeferredValue(query);
+  const matches = useMemo(() => (directory ? search(directory, settled) : []), [directory, settled]);
+  const brand = useMemo(() => (route.id ? directory?.brands.find(({ id }) => id === route.id) : undefined), [directory, route.id]);
+  const kind = ALL_KINDS.find(({ id }) => id === route.kind);
+
+  useEffect(() => {
+    import('virtual:directory').then(({ default: loaded }) => setDirectory(loaded), () => setFailed(true));
+  }, []);
+  useShortcut('/', (event) => {
+    event.preventDefault();
+    field.current?.select();
+  });
+  const totals = useMemo(() => {
+    const counts = new Map<string, number>();
+    for (const member of directory?.brands ?? []) {
+      if (kind && (kindOf(member) !== kind || (route.type && member.type !== route.type))) continue;
+      for (const code of member.regions) counts.set(code, (counts.get(code) ?? 0) + 1);
+    }
+    return counts;
+  }, [directory, kind, route.type]);
+  const visit = (next: Route) => {
+    setQuery('');
+    field.current?.blur();
+    go(next);
+  };
+  const shared = { directory: directory!, route, go: visit };
+  const content = failed
+    ? <p className="none">{words.failed}<Button onClick={() => location.reload()}>{words.reload}</Button></p>
+    : !directory
+      ? undefined
+      : settled.trim()
+        ? <Results directory={directory} matches={matches} onPick={visit} />
+        : route.data
+          ? route.data === 'contacts' ? <Contacts {...shared} /> : <Files {...shared} />
+          : brand
+          ? <Profile {...shared} brand={brand} />
+          : kind
+            ? <Listing {...shared} kind={kind} />
+            : (route.place || active) && <Kinds {...shared} />;
+  const steps = [route.place, route.kind, route.type, route.id, route.data, route.data === 'contacts' ? 'deeper' : undefined];
+  const view = !content ? undefined : settled.trim() ? 'search' : `at ${steps.join(' ')}`;
+  return (
+    <main>
+      {directory && (
+        <Suspense>
+          <WorldMap
+            totals={totals} counted={Boolean(kind) && !brand && !route.place} chosen={route.place ? [route.place] : (brand?.regions ?? [])} layers={kind?.layers}
+            onPlace={(code) => visit(code || route.place ? { place: code, kind: route.kind, type: route.type } : {})}
+          />
+        </Suspense>
+      )}
+      <header className="top">
+        <strong>ruleset</strong>
+        {directory && <button type="button" onClick={() => visit({ data: 'files' })}>{words.data.title}</button>}
+        <a href="https://github.com/okisdev/ruleset">GitHub</a>
+        <Language />
+      </header>
+      <div className="bar">
+        {/* Pressing inside the card keeps the field focused, or the card would close under the pointer. */}
+        <Fold view={view} depth={settled.trim() ? 9 : steps.filter(Boolean).length} onMouseDown={(event) => active && event.preventDefault()}>{content}</Fold>
+        <form
+          role="search"
+          onSubmit={(event) => {
+            event.preventDefault();
+            if (matches.length) visit(routeOf(matches[0]));
+          }}
+        >
+          <SearchIcon />
+          <input
+            ref={field} type="text" value={query} aria-label={words.search} placeholder={words.hint}
+            onChange={(event) => setQuery(event.target.value)} onFocus={() => setActive(true)} onBlur={() => setActive(false)}
+            onKeyDown={(event) => event.key === 'Escape' && (query ? setQuery('') : visit({}))}
+            data-1p-ignore data-lpignore="true" autoComplete="off" autoCapitalize="off" autoCorrect="off" spellCheck={false} enterKeyHint="search"
+          />
+          {query ? <IconButton label={words.clear} size="sm" icon={<XIcon />} onClick={() => { setQuery(''); field.current?.focus(); }} /> : <Kbd keys="/" size="sm" />}
+        </form>
+      </div>
+    </main>
+  );
+}

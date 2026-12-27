@@ -1,0 +1,66 @@
+import { after } from './han.ts';
+import type { Words } from './en.ts';
+
+const number = new Intl.NumberFormat('zh-Hans');
+
+export const zhHans: Words = {
+  tag: 'zh-Hans',
+  self: '简体中文',
+  field: 'zh',
+  fonts: () => Promise.all([import('@mokiea/fonts-cjk/sc/400.css'), import('@mokiea/fonts-cjk/sc/600.css')]),
+  stack: ['Mokiea Sans', 'Mokiea Sans SC', 'PingFang SC', 'Microsoft YaHei', 'Noto Sans SC', 'sans-serif'],
+  description: '在地图上看各个国家和地区的品牌、运营商和航空公司，查一个域名、号码或网络代码属于谁。',
+
+  search: '搜索',
+  hint: '国家、品牌、域名、电话',
+  clear: '清除',
+  back: '返回',
+  close: '关闭',
+  language: '语言',
+  map: '世界地图',
+  failed: '数据没有加载成功。',
+  reload: '重新加载',
+
+  kinds: '类别',
+  types: '细分',
+  empty: '这里还没有收录。',
+  missing: '没有找到。可以输入国家、品牌、域名、电话、网络代码或 AS 号。',
+  region: '国家和地区',
+  brands: (total) => `${number.format(total)} 家`,
+  regions: (total) => `${number.format(total)} 个国家和地区`,
+
+  website: '网站',
+  phone: '电话',
+  networkCode: '网络代码',
+  asNumber: 'AS 号',
+  copy: (value) => after('复制', value),
+  copied: (value) => after('已复制', value),
+  copyFailed: '没有复制成功',
+
+  data: {
+    title: '数据',
+    brands: '品牌',
+    carriers: '运营商',
+    domains: '域名',
+    link: '链接',
+    command: 'curl 命令',
+    download: '下载',
+    view: '在新标签页打开',
+    contacts: '通讯录',
+    calls: '来电时显示名字和图标',
+    anyone: '用户名和密码随便填',
+    signIn: '登录',
+    file: '文件',
+    book: '地区',
+    books: { all: '全部', cn: '中国内地', hk: '香港' },
+  },
+
+  kind: { telecom: '通信', travel: '出行', stay: '住宿', money: '金融', food: '餐饮', shop: '购物', fun: '文娱', software: '软件', public: '公共服务', life: '生活', other: '其他' },
+  type: { telecom: '运营商', airline: '航空公司', railway: '铁路', streaming: '影音', 'online-shopping': '网店', parking: '停车和过路' },
+  place: { hk: '香港', mo: '澳门', cn: '中国内地', cd: '刚果（金）', cg: '刚果（布）', mm: '缅甸', ps: '巴勒斯坦', none: '不分地区' },
+
+  kit: {
+    common: { close: '关闭' },
+    form: { copy: '复制', copyOf: (label) => `复制 ${label}`, copied: '已复制', copyFailed: '没有复制成功' },
+  },
+};
