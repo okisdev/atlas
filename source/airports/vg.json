@@ -1,0 +1,4 @@
+{
+  "EIS": {"icao":"TUPJ","type":"large","name":"Terrance B. Lettsome International Airport","zh":"托尔托拉岛机场","zhHant":"托爾托拉島機場","city":{"name":"Tortola","zh":"托尔托拉岛","zhHant":"托爾托拉島"},"position":[-64.5417,18.4455]},
+  "VIJ": {"icao":"TUPW","type":"medium","name":"Virgin Gorda Airport","zh":"维尔京戈尔达岛机场","zhHant":"維爾京戈爾達島機場","city":{"name":"Virgin Gorda","zh":"维尔京戈尔达岛","zhHant":"維爾京戈爾達島"},"position":[-64.4279,18.4466]}
+}

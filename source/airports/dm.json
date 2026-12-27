@@ -1,0 +1,4 @@
+{
+  "DCF": {"icao":"TDCF","type":"medium","name":"Canefield Airport","zh":"坎菲尔德机场","zhHant":"坎菲爾德機場","city":{"name":"Dominica","zh":"多米尼克","zhHant":"多米尼克"},"position":[-61.3921,15.3367]},
+  "DOM": {"icao":"TDPD","type":"medium","name":"Douglas-Charles Airport","zh":"道格拉斯-查尔斯机场","zhHant":"朴茨茅斯","city":{"name":"Dominica","zh":"多米尼克","zhHant":"多米尼克"},"position":[-61.3011,15.5467]}
+}

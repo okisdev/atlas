@@ -1,0 +1,4 @@
+{
+  "ILS": {"icao":"MSSS","type":"medium","name":"Ilopango International Airport","zh":"圣萨尔瓦多-伊洛潘戈机场","zhHant":"聖薩爾瓦多-伊洛潘戈機場","city":{"name":"San Salvador","zh":"圣萨尔瓦多","zhHant":"聖薩爾瓦多"},"position":[-89.1199,13.6995]},
+  "SAL": {"icao":"MSLP","type":"large","name":"El Salvador International Airport Saint Óscar Arnulfo Romero y Galdámez","zh":"萨尔瓦多国际机场","zhHant":"聖薩爾瓦多","city":{"name":"San Salvador","zh":"圣萨尔瓦多","zhHant":"聖薩爾瓦多"},"position":[-89.0558,13.4445]}
+}

@@ -1,0 +1,5 @@
+{
+  "MVD": {"icao":"SUMU","type":"large","name":"Carrasco General Cesáreo L. Berisso International Airport","zh":"卡拉斯科国际机场","zhHant":"卡拉斯科國際機場","city":{"name":"Montevideo","zh":"蒙得维的亚","zhHant":"蒙特維多"},"position":[-56.0265,-34.8356]},
+  "PDP": {"icao":"SULS","type":"medium","name":"Capitan Corbeta CA Curbelo International Airport","zh":"埃斯特角机场","zhHant":"埃斯特角機場","city":{"name":"Punta del Este","zh":"埃斯特角城","zhHant":"埃斯特角城"},"position":[-55.0943,-34.8551]},
+  "RVY": {"icao":"SURV","type":"medium","name":"Pres. Gral. Óscar D. Gestido Binational Airport","zh":"里韦拉机场","zhHant":"里韋拉機場","city":{"name":"Rivera","zh":"里韦拉","zhHant":"里韋拉"},"position":[-55.4762,-30.9746]}
+}

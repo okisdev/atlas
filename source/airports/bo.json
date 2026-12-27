@@ -1,0 +1,17 @@
+{
+  "CBB": {"icao":"SLCB","type":"large","name":"Jorge Wilsterman International Airport","zh":"乔治·维尔斯特曼国际机场","zhHant":"喬治·維爾斯特曼國際機場","city":{"name":"Cochabamba","zh":"科恰班巴","zhHant":"科恰班巴"},"position":[-66.1771,-17.4211]},
+  "CCA": {"icao":"SLHI","type":"small","name":"Chimore Airport","zh":"奇莫雷机场","zhHant":"奇莫雷機場","city":{"name":"Chimore","zh":"奇莫雷","zhHant":"奇莫雷"},"position":[-65.1456,-16.9768]},
+  "CIJ": {"icao":"SLCO","type":"medium","name":"Capitán Aníbal Arab Airport","zh":"科维哈机场","zhHant":"科維哈機場","city":{"name":"Cobija","zh":"科维哈","zhHant":"科維哈"},"position":[-68.7828,-11.0391]},
+  "GYA": {"icao":"SLGM","type":"medium","name":"Guayaramerín Airport","zh":"瓜亚拉梅林机场","zhHant":"瓜亞拉梅林機場","city":{"name":"Guayaramerín","zh":"瓜亚拉梅林","zhHant":"瓜亞拉梅林"},"position":[-65.381,-10.8886]},
+  "LPB": {"icao":"SLLP","type":"large","name":"El Alto International Airport","zh":"奥尔托国际机场","zhHant":"奧爾托國際機場","city":{"name":"La Paz","zh":"拉巴斯","zhHant":"拉巴斯"},"position":[-68.1894,-16.5103]},
+  "ORU": {"icao":"SLOR","type":"large","name":"Juan Mendoza International Airport","zh":"胡安·门多萨机场","zhHant":"胡安·門多薩機場","city":{"name":"Oruro","zh":"奥鲁罗","zhHant":"奧魯羅"},"position":[-67.0758,-17.9562]},
+  "PSZ": {"icao":"SLPS","type":"medium","name":"Capitán Av. Salvador Ogaya G. airport","zh":"苏亚雷斯港机场","zhHant":"蘇亞雷斯港機場","city":{"name":"Puerto Suárez","zh":"苏亚雷斯港","zhHant":"蘇亞雷斯港"},"position":[-57.8206,-18.9753]},
+  "RBQ": {"icao":"SLRQ","type":"small","name":"Rurrenabaque Airport","zh":"鲁雷纳瓦克机场","zhHant":"魯雷納瓦克機場","city":{"name":"Rurrenabaque","zh":"鲁雷纳瓦克","zhHant":"魯雷納瓦克"},"position":[-67.4968,-14.4279]},
+  "RIB": {"icao":"SLRI","type":"medium","name":"Capitán Av. Selin Zeitun Lopez Airport","zh":"里韦拉尔塔机场","zhHant":"里韋拉爾塔機場","city":{"name":"Riberalta","zh":"里韦拉尔塔","zhHant":"里韋拉爾塔"},"position":[-66.0755,-11.0094]},
+  "SRE": {"icao":"SLAL","type":"large","name":"Alcantarí International Airport","zh":"苏克雷机场","zhHant":"蘇克雷機場","city":{"name":"Sucre","zh":"苏克雷","zhHant":"蘇克雷"},"position":[-65.1496,-19.2468]},
+  "SRZ": {"icao":"SLET","type":"medium","name":"El Trompillo Airport","zh":"El Trompillo Airport","zhHant":"El Trompillo Airport","city":{"name":"Santa Cruz","zh":"圣克鲁斯-德拉谢拉","zhHant":"聖克魯斯-德拉謝拉"},"position":[-63.1715,-17.8116]},
+  "TDD": {"icao":"SLTR","type":"medium","name":"Teniente Av. Jorge Henrich Arauz Airport","zh":"千里达机场","zhHant":"千里達機場","city":{"name":"Trinidad","zh":"特立尼达","zhHant":"千里達"},"position":[-64.918,-14.8187]},
+  "TJA": {"icao":"SLTJ","type":"medium","name":"Capitan Oriel Lea Plaza Airport","zh":"塔里哈机场","zhHant":"塔里哈機場","city":{"name":"Tarija","zh":"塔里哈","zhHant":"塔里哈"},"position":[-64.7013,-21.5557]},
+  "UYU": {"icao":"SLUY","type":"large","name":"Joya Andina International Airport","zh":"安第斯明珠机场","zhHant":"安第斯明珠機場","city":{"name":"Uyuni","zh":"乌尤尼","zhHant":"烏尤尼"},"position":[-66.8576,-20.4413]},
+  "VVI": {"icao":"SLVR","type":"large","name":"Viru Viru International Airport","zh":"维鲁维鲁国际机场","zhHant":"維魯維魯國際機場","city":{"name":"Santa Cruz","zh":"圣克鲁斯-德拉谢拉","zhHant":"聖克魯斯-德拉謝拉"},"position":[-63.1354,-17.6448]}
+}
