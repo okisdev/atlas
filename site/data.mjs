@@ -1,7 +1,8 @@
-import { cpSync, createReadStream, existsSync, readFileSync, statSync } from 'node:fs';
+import { cpSync, createReadStream, existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
 import { extname, join, normalize, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Converter } from 'opencc-js/cn2t';
+import { handleLookup, isLookupPath } from '../worker/src/lookup.ts';
 import trades from './trades.json' with { type: 'json' };
 import { partsOf, regionsOf } from './regions.mjs';
 
@@ -25,7 +26,12 @@ function describe(about) {
 
 const json = (path) => JSON.parse(readFileSync(join(dist, path), 'utf8'));
 
+/** The files of address ranges of one kind, with how many each holds. */
+const ranges = (root, kind) => new Map(readdirSync(join(root, kind)).map((name) =>
+  [name.slice(0, -'.txt'.length), { file: `networks/${kind}/${name}`, total: readFileSync(join(root, kind, name), 'utf8').split('\n').length - 1 }]));
+
 function directory() {
+  const owned = [ranges(tables, 'carriers'), ranges(join(dist, 'networks'), 'services')];
   const { types, brands } = json('catalog/brands.json');
   const { carriers } = json('catalog/carriers.json');
   const { books } = json('contacts/cards.json');
@@ -40,10 +46,12 @@ function directory() {
         about: about && describe(about),
         regions: regionsOf(brand, carried.get(id) ?? []),
         phones: phones?.map(({ region, number }) => ({ region, number })),
+        networks: owned.some((files) => files.has(id)) ? owned.flatMap((files) => files.get(id) ?? []) : undefined,
       };
     }),
     carriers: carriers.map(({ id, region, plmns, asns }) => ({ id, region, plmns, asns })),
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),
+    networks: Object.fromEntries([...ranges(tables, 'countries')].map(([code, { total }]) => [code, total])),
   };
 }
 
@@ -65,6 +73,17 @@ export function data() {
       cpSync(tables, join(output, 'networks'), { recursive: true });
     },
     configureServer(server) {
+      const assets = {
+        async fetch({ url }) {
+          const file = join(tables, new URL(url).pathname.replace('/latest/networks/', ''));
+          return existsSync(file) ? new Response(readFileSync(file)) : new Response(null, { status: 404 });
+        },
+      };
+      server.middlewares.use(async (request, response, next) => {
+        if (!isLookupPath(request.url)) return next();
+        const answer = await handleLookup(new Request(new URL(request.url, 'http://localhost')), assets);
+        response.writeHead(answer.status, Object.fromEntries(answer.headers)).end(await answer.text());
+      });
       server.middlewares.use('/latest/', (request, response, next) => {
         const path = normalize(decodeURIComponent(new URL(request.url, 'http://localhost').pathname));
         const file = [join(dist, path), join(tables, path.replace(/^\/networks\//, ''))].find((file) => existsSync(file) && statSync(file).isFile());

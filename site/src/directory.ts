@@ -12,6 +12,8 @@ export interface Brand extends Texts {
   icon?: string;
   regions: string[];
   phones?: { region: string; number: string }[];
+  /** The files of its address ranges, with how many each holds. */
+  networks?: { file: string; total: number }[];
 }
 export interface Carrier {
   id: string;
@@ -24,6 +26,8 @@ export interface Directory {
   brands: Brand[];
   carriers: Carrier[];
   books: Record<string, number>;
+  /** How many address ranges each place has. */
+  networks: Record<string, number>;
 }
 
 export const BASE = 'https://ruleset.harisfox.com/latest/';
