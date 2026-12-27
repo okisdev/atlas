@@ -17,6 +17,8 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Brand directory | `catalog/brands.json` | Look up a brand's type, aliases, icon and phone numbers by ID |
 | Carriers | `catalog/carriers.json` | Find the operator behind a mobile network code or an AS number |
 | Service networks | `networks/services/telegram.txt` | Read the addresses that a service publishes, one CIDR per line |
+| Country networks | `networks/countries/hk.txt` | Read the addresses in use in a territory, one CIDR per line |
+| Carrier networks | `networks/carriers/hkt.txt` | Read the addresses that the AS numbers of a carrier announce, one CIDR per line |
 | Contacts | `contacts/all.vcf` | Import brand numbers so a phone names the caller |
 | Protected hosts | `protected.json` | Identify hosts that must remain reachable and the reasons they are protected |
 
@@ -48,14 +50,16 @@ Edit the lists, services and protected hosts under `source/`. Run the build and 
 node scripts/build.mjs && node --test
 ```
 
-The build writes both client targets, the catalog, brand directory, carriers, icons, contacts, protected hosts and the manifest under `dist/`. The site build copies them next to the page under `out/`, which the Worker serves as static assets. Git ignores the generated files. Run `node scripts/build.mjs --check` to verify an existing output tree. [Source format](source/README.md)
+`node scripts/tables.mjs` writes the country and carrier networks under `.networks/latest/` from the address tables that `source/networks/snapshot.json` pins. It downloads them once.
+
+The build writes both client targets, the catalog, brand directory, carriers, icons, contacts, protected hosts and the manifest under `dist/`. The site build copies both next to the page under `out/`, which the Worker serves as static assets. Git ignores the generated files. Run `node scripts/build.mjs --check` to verify an existing output tree. [Source format](source/README.md)
 
 ## Site
 
-`site/` holds the map. It reads `dist/`, so build that first.
+`site/` holds the map. It reads `dist/` and `.networks/latest/`, so build those first.
 
 ```sh
-node scripts/build.mjs && pnpm --filter ruleset-site dev
+node scripts/build.mjs && node scripts/tables.mjs && pnpm --filter ruleset-site dev
 ```
 
 - A new subject is one more entry in `src/kinds.ts`, with map layers of its own when it has lines or points.

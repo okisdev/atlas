@@ -6,7 +6,8 @@ import trades from './trades.json' with { type: 'json' };
 import { partsOf, regionsOf } from './regions.mjs';
 
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
-const mime = { '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json', '.vcf': 'text/vcard; charset=utf-8' };
+const tables = fileURLToPath(new URL('../.networks/latest/', import.meta.url));
+const mime = { '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json', '.vcf': 'text/vcard; charset=utf-8', '.txt': 'text/plain; charset=utf-8' };
 
 const convert = Converter({ from: 'cn', to: 'hk' });
 /** Hong Kong orders the word for a carrier the other way round. */
@@ -61,12 +62,13 @@ export function data() {
     load: (id) => (id.startsWith('\0') && Object.hasOwn(modules, id.slice(1)) ? modules[id.slice(1)]() : undefined),
     writeBundle() {
       cpSync(dist, output, { recursive: true });
+      cpSync(tables, join(output, 'networks'), { recursive: true });
     },
     configureServer(server) {
       server.middlewares.use('/latest/', (request, response, next) => {
         const path = normalize(decodeURIComponent(new URL(request.url, 'http://localhost').pathname));
-        const file = join(dist, path);
-        if (path.includes('..') || !existsSync(file) || !statSync(file).isFile()) return next();
+        const file = [join(dist, path), join(tables, path.replace(/^\/networks\//, ''))].find((file) => existsSync(file) && statSync(file).isFile());
+        if (path.includes('..') || !file) return next();
         response.setHeader('Content-Type', mime[extname(file)] ?? 'application/octet-stream');
         createReadStream(file).pipe(response);
       });
