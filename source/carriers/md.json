@@ -1,0 +1,129 @@
+{
+  "arax-md": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15836
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "click-com-md": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      62013
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eurotelecom-md": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35346
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "interdnestrcom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25915"
+    ],
+    "asns": [
+      1547
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "moldcell": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25902"
+    ],
+    "asns": [
+      43925
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "moldtelecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25905",
+      "25999"
+    ],
+    "asns": [
+      8926
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-md": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25901"
+    ],
+    "asns": [
+      25454,
+      31204
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starnet-md": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      31252
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

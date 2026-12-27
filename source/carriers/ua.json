@@ -1,0 +1,728 @@
+{
+  "7telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://7telecom.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "agronet-crimea": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      50949
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "amos-tv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      209747
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "belnet-crimea": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      198338
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "best-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35362
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cityline-mariupol": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35273
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "columbus-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      16223
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "crelcom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6789
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "datagroup-ua": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      31520
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dataline-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35297
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "delta-rovenky": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      201414
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "east-net-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      50780
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "element-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      214210
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freenet-ua": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://o3.ua/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fregat": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15377
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gorizont-donetsk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39558
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "homenet-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24812,
+      47898
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inmart": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      196767
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "intertelecom-ua": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25504"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1306-2024-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ipcom-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      48882
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kameta": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      204259
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kct-crimea": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45004
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "krymtelekom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://ktkru.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kyivstar": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25503"
+    ],
+    "asns": [
+      15895
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lanet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39608
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lifecell": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25506"
+    ],
+    "asns": [
+      34058
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "luganet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39728
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lutacom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      49444
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-ua": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "u-mobile-ua"
+    ],
+    "sources": [
+      "https://lycamobile.ua/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mageal": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      30822
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "maximum-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43139
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "maxnet-ua": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://maxnet.ua/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mclaut": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25133
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mediateleset": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8753
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "megaline-luhansk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      207744
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "miranda-media": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      201776
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mks-luhansk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      47204
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "neo-telekom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43400
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "phoenix-donetsk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      214721
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "realnet-crimea": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      200702
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "soniko-svyaz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25141
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "south-transtelecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      206448
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sputnik-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      214374
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swift-trace": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12507
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tenet-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6876
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "trinity-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25299,
+      59815
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "triolan": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      13188
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "u-mobile-ua": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "25507"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uarnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      3255
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ukrtelecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6849
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "utg-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      50581
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vega-ua": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://vega.ua/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-ua": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "25501"
+    ],
+    "asns": [
+      21497
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "volia": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25229
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "volna-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://volnamobile.ru/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wildpark": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      31272
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "win-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      203451
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "x-city-ua": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51784
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yaltanet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      47939
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

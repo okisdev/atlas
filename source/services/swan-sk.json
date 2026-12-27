@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "swan-sk",
+    "name": "SWAN",
+    "zh": "SWAN",
+    "zhHant": "SWAN"
+  },
+  "services": [
+    {
+      "id": "4ka",
+      "name": "4ka",
+      "zh": "4ka",
+      "zhHant": "4ka",
+      "category": "lifestyle",
+      "names": [
+        "4ka.sk"
+      ]
+    },
+    {
+      "id": "swan-sk",
+      "name": "SWAN Slovakia",
+      "zh": "SWAN 斯洛伐克",
+      "zhHant": "SWAN 斯洛伐克",
+      "category": "lifestyle",
+      "names": [
+        "swan.sk"
+      ]
+    }
+  ]
+}

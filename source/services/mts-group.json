@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "mts-group",
+    "name": "MTS Group",
+    "zh": "MTS Group",
+    "zhHant": "MTS Group"
+  },
+  "services": [
+    {
+      "id": "mts-ru",
+      "name": "MTS Russia",
+      "zh": "俄罗斯移动电信系统公司",
+      "zhHant": "俄羅斯移動電信系統公司",
+      "category": "lifestyle",
+      "names": [
+        "mts.ru"
+      ]
+    },
+    {
+      "id": "mtt-ru",
+      "name": "MTT Russia",
+      "zh": "MTT 俄罗斯",
+      "zhHant": "MTT 俄羅斯",
+      "category": "lifestyle",
+      "names": [
+        "mtt.ru"
+      ]
+    },
+    {
+      "id": "mgts",
+      "name": "MGTS",
+      "zh": "MGTS",
+      "zhHant": "MGTS",
+      "category": "lifestyle",
+      "names": [
+        "mgts.ru"
+      ]
+    }
+  ]
+}

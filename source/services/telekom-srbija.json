@@ -1,0 +1,110 @@
+{
+  "owner": {
+    "id": "telekom-srbija",
+    "name": "Telekom Srbija",
+    "zh": "Telekom Srbija",
+    "zhHant": "Telekom Srbija"
+  },
+  "services": [
+    {
+      "id": "mtel-at",
+      "name": "MTEL Austria",
+      "zh": "MTEL 奥地利",
+      "zhHant": "MTEL 奧地利",
+      "category": "lifestyle",
+      "names": [
+        "mtel.at"
+      ]
+    },
+    {
+      "id": "mtel-ch",
+      "name": "MTEL Switzerland",
+      "zh": "MTEL 瑞士",
+      "zhHant": "MTEL 瑞士",
+      "category": "lifestyle",
+      "names": [
+        "mtel.ch"
+      ]
+    },
+    {
+      "id": "mts-xk",
+      "name": "mts Kosovo",
+      "zh": "mts 科索沃",
+      "zhHant": "mts 科索沃",
+      "category": "lifestyle",
+      "names": [
+        "mtsdoo.com"
+      ]
+    },
+    {
+      "id": "mtel-ba",
+      "name": "m:tel Bosnia and Herzegovina",
+      "zh": "m:tel Bosnia and Herzegovina",
+      "zhHant": "m:tel Bosnia and Herzegovina",
+      "category": "lifestyle",
+      "names": [
+        "mtel.ba"
+      ]
+    },
+    {
+      "id": "supernova-ba",
+      "name": "Supernova Bosnia and Herzegovina",
+      "zh": "Supernova Bosnia and Herzegovina",
+      "zhHant": "Supernova Bosnia and Herzegovina",
+      "category": "lifestyle",
+      "names": [
+        "supernovabih.ba"
+      ]
+    },
+    {
+      "id": "logosoft",
+      "name": "Logosoft",
+      "zh": "Logosoft",
+      "zhHant": "Logosoft",
+      "category": "lifestyle",
+      "names": [
+        "logosoft.ba"
+      ]
+    },
+    {
+      "id": "mtel-me",
+      "name": "m:tel Montenegro",
+      "zh": "m:tel 黑山",
+      "zhHant": "m:tel 黑山",
+      "category": "lifestyle",
+      "names": [
+        "mtel.me"
+      ]
+    },
+    {
+      "id": "mtel-mk",
+      "name": "MTEL North Macedonia",
+      "zh": "MTEL 北马其顿",
+      "zhHant": "MTEL 北馬其頓",
+      "category": "lifestyle",
+      "names": [
+        "mtel.mk"
+      ]
+    },
+    {
+      "id": "mts-rs",
+      "name": "mts Serbia",
+      "zh": "mts 塞尔维亚",
+      "zhHant": "mts 塞爾維亞",
+      "category": "lifestyle",
+      "names": [
+        "mts.rs"
+      ]
+    },
+    {
+      "id": "globaltel-rs",
+      "name": "Globaltel Serbia",
+      "zh": "Globaltel 塞尔维亚",
+      "zhHant": "Globaltel 塞爾維亞",
+      "category": "lifestyle",
+      "names": [
+        "globaltel.rs"
+      ]
+    }
+  ]
+}

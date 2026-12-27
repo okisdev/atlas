@@ -1,0 +1,262 @@
+{
+  "base-be": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telenet-be"
+    ],
+    "sources": [
+      "https://base.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "citymesh": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20603"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digi-be": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://digi-belgium.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "edpnet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://edpnet.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fastfiber-be": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://fastfiber.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hey-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-be"
+    ],
+    "sources": [
+      "https://heytelecom.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-be": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telenet-be"
+    ],
+    "plmns": [
+      "20606"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mega-mobile-be": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-be"
+    ],
+    "sources": [
+      "https://mega.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobile-vikings-be": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "proximus"
+    ],
+    "sources": [
+      "https://mobilevikings.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "neibo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-be"
+    ],
+    "sources": [
+      "https://neibo.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-be": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20610"
+    ],
+    "asns": [
+      47377
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "proximus": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20601"
+    ],
+    "asns": [
+      5432
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "scarlet-be": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "proximus"
+    ],
+    "sources": [
+      "https://scarlet.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skydsl": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skydsl.eu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telenet-be": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20605",
+      "20620"
+    ],
+    "asns": [
+      6848
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "undo-be": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-be"
+    ],
+    "sources": [
+      "https://undo.be/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "voo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-be"
+    ],
+    "plmns": [
+      "20608"
+    ],
+    "asns": [
+      12392
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yoin": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "proximus"
+    ],
+    "sources": [
+      "https://yoin.be/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

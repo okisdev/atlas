@@ -29,7 +29,7 @@ export function loadBrands(directory, catalog, checks) {
   }
 
   for (const id of carriers.keys()) {
-    if (merchants.get(id)?.type !== 'telecom') fail(`carriers ${id}: needs a merchant entry of type telecom`);
+    if (!['telecom', 'utility'].includes(merchants.get(id)?.type)) fail(`carriers ${id}: needs a merchant entry of type telecom or utility`);
   }
 
   for (const { id, name, zh, zhHant } of catalog.services) {

@@ -1,0 +1,60 @@
+{
+  "owner": {
+    "id": "mass-response",
+    "name": "Mass Response",
+    "zh": "Mass Response",
+    "zhHant": "Mass Response"
+  },
+  "services": [
+    {
+      "id": "spusu-at",
+      "name": "spusu Austria",
+      "zh": "spusu 奥地利",
+      "zhHant": "spusu 奧地利",
+      "category": "lifestyle",
+      "names": [
+        "spusu.at"
+      ]
+    },
+    {
+      "id": "spusu-ch",
+      "name": "spusu Switzerland",
+      "zh": "spusu 瑞士",
+      "zhHant": "spusu 瑞士",
+      "category": "lifestyle",
+      "names": [
+        "spusu.ch"
+      ]
+    },
+    {
+      "id": "spusu-gb",
+      "name": "spusu UK",
+      "zh": "spusu 英国",
+      "zhHant": "spusu 英國",
+      "category": "lifestyle",
+      "names": [
+        "spusu.co.uk"
+      ]
+    },
+    {
+      "id": "spusu-it",
+      "name": "spusu Italy",
+      "zh": "spusu 意大利",
+      "zhHant": "spusu 意大利",
+      "category": "lifestyle",
+      "names": [
+        "spusu.it"
+      ]
+    },
+    {
+      "id": "spusu-de",
+      "name": "spusu Germany",
+      "zh": "spusu 德国",
+      "zhHant": "spusu 德國",
+      "category": "lifestyle",
+      "names": [
+        "spusu.de"
+      ]
+    }
+  ]
+}

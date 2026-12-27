@@ -1,0 +1,118 @@
+{
+  "7acht": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29502"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cubic-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "29506"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dorfnetz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      56653
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fl1": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29505"
+    ],
+    "asns": [
+      20634
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hoi-li": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35223
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "supranet-li": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      15955
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swisscom": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "29501"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vestra-ict": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      204342
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

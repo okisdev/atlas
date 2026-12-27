@@ -1,0 +1,918 @@
+{
+  "1global": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "23425"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "1p-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "sources": [
+      "https://1pmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aa-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      20712
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://airband.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aquiss": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://aquiss.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asda-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone"
+    ],
+    "sources": [
+      "https://asdamobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "b4rn": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://b4rn.org.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "plmns": [
+      "23400",
+      "23476"
+    ],
+    "asns": [
+      2856
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bt-onephone": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "plmns": [
+      "23408"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cellhire": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://cellhire.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cityfibre": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cityfibre.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cmlink": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "sources": [
+      "https://cmlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "community-fibre": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      201838
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cuckoo-gb": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cuckoo.co/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "earth-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://earthbroadband.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ecotalk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "sources": [
+      "https://ecotalk.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ee": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23430",
+      "23433",
+      "23434"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "esim-net": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2",
+      "vodafone"
+    ],
+    "sources": [
+      "https://esim.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eutelsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://eutelsat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fibrus": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fibrus.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freedomsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://freedomsat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gamma-gb": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "23439"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "giffgaff": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2"
+    ],
+    "sources": [
+      "https://giffgaff.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gigaclear": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      56329
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gofibre": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gofibre.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hey-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://heybroadband.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "honest-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "three-gb"
+    ],
+    "sources": [
+      "https://honestmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hyperoptic": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      56478
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "id-mobile-gb": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "three-gb"
+    ],
+    "plmns": [
+      "23454"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "idnet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://idnet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iq-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://iqmobile.biz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kcom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12390
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lebara-gb": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone"
+    ],
+    "plmns": [
+      "23487"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1286-2024-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-gb": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "plmns": [
+      "23426"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mozillion": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "sources": [
+      "https://mozillion.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "national-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://national-broadband.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "now-mobile-gb": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "sources": [
+      "https://nowmobile.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "o2": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "23402",
+      "23410",
+      "23411"
+    ],
+    "asns": [
+      35228
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "onestream-gb": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://onestream.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "openreach": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://openreach.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ourcoop": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "sources": [
+      "https://broadband.yourcoop.coop/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "plusnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6871
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "popit-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://popitmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "quickline-gb": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://quickline.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rwg-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "sources": [
+      "https://rwgmobile.wales/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-gb": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2"
+    ],
+    "plmns": [
+      "23457"
+    ],
+    "asns": [
+      5607
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smarty-gb": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "three-gb"
+    ],
+    "sources": [
+      "https://smarty.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spitfire-gb": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://spitfire.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spusu-gb": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "plmns": [
+      "23440"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "squirrel-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://squirrel.uk.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "stour": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "23424"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "superdrug-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "three-gb"
+    ],
+    "sources": [
+      "https://superdrugmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "talk-home-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "sources": [
+      "https://mobile.talk-home.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "talkmobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone"
+    ],
+    "sources": [
+      "https://talkmobile.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "talktalk-gb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      13285
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tango-extend": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "23453"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tata-communications": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "23427"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telet": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "23488",
+      "23588"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tesco-mobile-gb": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2"
+    ],
+    "sources": [
+      "https://tescomobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "three-gb": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23420"
+    ],
+    "asns": [
+      206067
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "toob": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://toob.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "trooli": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://trooli.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "truespeed": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://truespeed.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "utility-warehouse": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ee"
+    ],
+    "sources": [
+      "https://uw.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-media-gb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      5089
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23415"
+    ],
+    "asns": [
+      5378,
+      25135
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "voneus": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://voneus.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "voxi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone"
+    ],
+    "sources": [
+      "https://voxi.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wifinity": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wifinity.co.uk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wightfibre": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wightfibre.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wireless-logic": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "23418"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1286-2024-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "youfibre": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51809,
+      212655
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zen-internet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      13037
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zzoomm": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://zzoomm.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

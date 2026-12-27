@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "globalconnect",
+    "name": "GlobalConnect",
+    "zh": "GlobalConnect",
+    "zhHant": "GlobalConnect"
+  },
+  "services": [
+    {
+      "id": "globalconnect-dk",
+      "name": "GlobalConnect Denmark",
+      "zh": "GlobalConnect 丹麦",
+      "zhHant": "GlobalConnect 丹麥",
+      "category": "lifestyle",
+      "names": [
+        "globalconnect.dk"
+      ]
+    },
+    {
+      "id": "globalconnect-no",
+      "name": "GlobalConnect Norway",
+      "zh": "GlobalConnect 挪威",
+      "zhHant": "GlobalConnect 挪威",
+      "category": "lifestyle",
+      "names": [
+        "globalconnect.no"
+      ]
+    },
+    {
+      "id": "globalconnect-se",
+      "name": "GlobalConnect Sweden",
+      "zh": "GlobalConnect 瑞典",
+      "zhHant": "GlobalConnect 瑞典",
+      "category": "lifestyle",
+      "names": [
+        "globalconnect.se"
+      ]
+    }
+  ]
+}

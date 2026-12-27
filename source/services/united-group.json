@@ -1,0 +1,70 @@
+{
+  "owner": {
+    "id": "united-group",
+    "name": "United Group",
+    "zh": "United Group",
+    "zhHant": "United Group"
+  },
+  "services": [
+    {
+      "id": "vivacom",
+      "name": "Vivacom",
+      "zh": "Vivacom",
+      "zhHant": "Vivacom",
+      "category": "lifestyle",
+      "names": [
+        "vivacom.bg"
+      ]
+    },
+    {
+      "id": "nova-gr",
+      "name": "Nova Greece",
+      "zh": "Nova 希腊",
+      "zhHant": "Nova 希臘",
+      "category": "lifestyle",
+      "names": [
+        "nova.gr"
+      ]
+    },
+    {
+      "id": "q-gr",
+      "name": "Q Greece",
+      "zh": "Q 希腊",
+      "zhHant": "Q 希臘",
+      "category": "lifestyle",
+      "names": [
+        "myq.gr"
+      ]
+    },
+    {
+      "id": "free2go-gr",
+      "name": "Free2Go Greece",
+      "zh": "Free2Go 希腊",
+      "zhHant": "Free2Go 希臘",
+      "category": "lifestyle",
+      "names": [
+        "f2g.gr"
+      ]
+    },
+    {
+      "id": "telemach-hr",
+      "name": "Telemach Croatia",
+      "zh": "Telemach 克罗地亚",
+      "zhHant": "Telemach 克羅地亞",
+      "category": "lifestyle",
+      "names": [
+        "telemach.hr"
+      ]
+    },
+    {
+      "id": "telemach-si",
+      "name": "Telemach Slovenia",
+      "zh": "Telemach 斯洛文尼亚",
+      "zhHant": "Telemach 斯洛文尼亞",
+      "category": "lifestyle",
+      "names": [
+        "telemach.si"
+      ]
+    }
+  ]
+}

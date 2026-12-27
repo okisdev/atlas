@@ -1,0 +1,142 @@
+{
+  "2connect-hu": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      20845,
+      21334
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "magyar-telekom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "21630"
+    ],
+    "asns": [
+      5483
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netfone-hu": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "one-hu"
+    ],
+    "sources": [
+      "https://netfone.hu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "one-hu": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "21603",
+      "21670",
+      "21671"
+    ],
+    "asns": [
+      12301
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1326-2025-OAS-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1314-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pr-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35311
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tarr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      8462
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vidanet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43529
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yettel-hu": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "21601"
+    ],
+    "asns": [
+      213155
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "znet-telekom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      57389
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

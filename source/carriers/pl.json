@@ -1,0 +1,476 @@
+{
+  "1global": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "26033"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "a2mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "sources": [
+      "https://a2mobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airmax-pl": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://airmax.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bandwidth": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://bandwidth.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "crossmobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "sources": [
+      "https://crossmobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fakt-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "play-pl"
+    ],
+    "sources": [
+      "https://faktmobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fm-mobile-pl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "sources": [
+      "https://fmmobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fonia": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-pl",
+      "plus-pl"
+    ],
+    "sources": [
+      "https://fonia.app/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "heyah": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile-pl"
+    ],
+    "sources": [
+      "https://heyah.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inea": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      13110
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "klucz-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "sources": [
+      "https://klucz.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lajt-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl",
+      "orange-pl"
+    ],
+    "sources": [
+      "https://lajtmobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-pl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "plmns": [
+      "26009"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobile-vikings-pl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "play-pl"
+    ],
+    "sources": [
+      "https://mobilevikings.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "moico": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://moico.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "move-telecom-pl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "26013"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "multimedia-pl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      21021
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netia": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "plmns": [
+      "26007"
+    ],
+    "asns": [
+      12887,
+      29167
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nju-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-pl"
+    ],
+    "sources": [
+      "https://njumobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-flex": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-pl"
+    ],
+    "sources": [
+      "https://flex.orange.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-pl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26003"
+    ],
+    "asns": [
+      5617
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "otvarta": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "sources": [
+      "https://otvarta.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "play-pl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26006"
+    ],
+    "asns": [
+      9141,
+      39603,
+      201019
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "plus-pl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26001",
+      "26011",
+      "26015",
+      "26016",
+      "26017"
+    ],
+    "asns": [
+      8374
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "plush-pl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "sources": [
+      "https://plushbezlimitu.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "polsat-box": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "plmns": [
+      "26012"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "premium-mobile-pl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl"
+    ],
+    "sources": [
+      "https://premiummobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "red-bull-mobile-pl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile-pl"
+    ],
+    "sources": [
+      "https://redbullmobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "t-mobile-pl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26002"
+    ],
+    "asns": [
+      12912
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "toya-pl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      16342
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tunz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "plus-pl",
+      "orange-pl",
+      "play-pl"
+    ],
+    "sources": [
+      "https://tunz.io/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vectra-pl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      29314
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-mobile-pl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "play-pl"
+    ],
+    "sources": [
+      "https://virginmobile.pl/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

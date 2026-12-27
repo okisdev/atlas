@@ -1,0 +1,15 @@
+{
+  "tim-sm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      15433
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

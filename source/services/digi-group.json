@@ -1,0 +1,60 @@
+{
+  "owner": {
+    "id": "digi-group",
+    "name": "DIGI Communications",
+    "zh": "DIGI Communications",
+    "zhHant": "DIGI Communications"
+  },
+  "services": [
+    {
+      "id": "digi-be",
+      "name": "DIGI Belgium",
+      "zh": "DIGI 比利时",
+      "zhHant": "DIGI 比利時",
+      "category": "lifestyle",
+      "names": [
+        "digi-belgium.be"
+      ]
+    },
+    {
+      "id": "digi-es",
+      "name": "DIGI Spain",
+      "zh": "DIGI 西班牙",
+      "zhHant": "DIGI 西班牙",
+      "category": "lifestyle",
+      "names": [
+        "digimobil.es"
+      ]
+    },
+    {
+      "id": "digi-it",
+      "name": "DIGI Italy",
+      "zh": "DIGI 意大利",
+      "zhHant": "DIGI 意大利",
+      "category": "lifestyle",
+      "names": [
+        "digi.it"
+      ]
+    },
+    {
+      "id": "digi-pt",
+      "name": "DIGI Portugal",
+      "zh": "DIGI 葡萄牙",
+      "zhHant": "DIGI 葡萄牙",
+      "category": "lifestyle",
+      "names": [
+        "digi.pt"
+      ]
+    },
+    {
+      "id": "digi-ro",
+      "name": "Digi Romania",
+      "zh": "Digi 罗马尼亚",
+      "zhHant": "Digi 羅馬尼亞",
+      "category": "lifestyle",
+      "names": [
+        "digi.ro"
+      ]
+    }
+  ]
+}

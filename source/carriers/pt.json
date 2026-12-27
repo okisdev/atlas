@@ -1,0 +1,240 @@
+{
+  "amigo-pt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-pt"
+    ],
+    "sources": [
+      "https://oteuamigo.pt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digi-pt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26802"
+    ],
+    "asns": [
+      13156,
+      20879
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1293-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "g9-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://g9.pt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "holafly": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "26807"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1293-2024-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ip-telecom-pt": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://iptelecom.pt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lazer-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://lazertelecom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ligat": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ligat.pt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-pt": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-pt"
+    ],
+    "plmns": [
+      "26804"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "meo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26806"
+    ],
+    "asns": [
+      3243,
+      15525,
+      42863
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "moche": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "meo"
+    ],
+    "sources": [
+      "https://moche.pt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nos-pt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26803"
+    ],
+    "asns": [
+      1897,
+      2860,
+      15457
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oni-pt": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://oni.pt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uzo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "meo"
+    ],
+    "sources": [
+      "https://uzo.pt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-pt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26801"
+    ],
+    "asns": [
+      12353
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "woo-pt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "nos-pt"
+    ],
+    "sources": [
+      "https://woo.pt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wtf-pt": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "nos-pt"
+    ],
+    "sources": [
+      "https://wtf.pt/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yorn": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-pt"
+    ],
+    "sources": [
+      "https://yorn.net/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

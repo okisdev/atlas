@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "rewe-group",
+    "name": "REWE Group",
+    "zh": "REWE Group",
+    "zhHant": "REWE Group"
+  },
+  "services": [
+    {
+      "id": "ja-mobil",
+      "name": "ja! mobil",
+      "zh": "ja! mobil",
+      "zhHant": "ja! mobil",
+      "category": "lifestyle",
+      "names": [
+        "jamobil.de"
+      ]
+    },
+    {
+      "id": "penny-mobil",
+      "name": "PENNY MOBIL",
+      "zh": "PENNY MOBIL",
+      "zhHant": "PENNY MOBIL",
+      "category": "lifestyle",
+      "names": [
+        "pennymobil.de"
+      ]
+    }
+  ]
+}

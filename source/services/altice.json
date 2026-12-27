@@ -25,6 +25,86 @@
       "names": [
         "hot.net.il"
       ]
+    },
+    {
+      "id": "sfr",
+      "name": "SFR",
+      "zh": "SFR",
+      "zhHant": "SFR",
+      "category": "lifestyle",
+      "names": [
+        "sfr.fr"
+      ]
+    },
+    {
+      "id": "coriolis-telecom",
+      "name": "Coriolis Télécom",
+      "zh": "Coriolis Télécom",
+      "zhHant": "Coriolis Télécom",
+      "category": "lifestyle",
+      "names": [
+        "coriolis.com"
+      ]
+    },
+    {
+      "id": "syma-mobile",
+      "name": "Syma Mobile",
+      "zh": "Syma Mobile",
+      "zhHant": "Syma Mobile",
+      "category": "lifestyle",
+      "names": [
+        "symamobile.com"
+      ]
+    },
+    {
+      "id": "red-by-sfr",
+      "name": "RED by SFR",
+      "zh": "RED by SFR",
+      "zhHant": "RED by SFR",
+      "category": "lifestyle",
+      "names": [
+        "red-by-sfr.fr"
+      ]
+    },
+    {
+      "id": "prixtel",
+      "name": "Prixtel",
+      "zh": "Prixtel",
+      "zhHant": "Prixtel",
+      "category": "lifestyle",
+      "names": [
+        "prixtel.com"
+      ]
+    },
+    {
+      "id": "meo",
+      "name": "MEO",
+      "zh": "MEO",
+      "zhHant": "MEO",
+      "category": "lifestyle",
+      "names": [
+        "meo.pt"
+      ]
+    },
+    {
+      "id": "uzo",
+      "name": "UZO",
+      "zh": "UZO",
+      "zhHant": "UZO",
+      "category": "lifestyle",
+      "names": [
+        "uzo.pt"
+      ]
+    },
+    {
+      "id": "moche",
+      "name": "MOCHE",
+      "zh": "MOCHE",
+      "zhHant": "MOCHE",
+      "category": "lifestyle",
+      "names": [
+        "moche.pt"
+      ]
     }
   ]
 }

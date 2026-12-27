@@ -1,0 +1,141 @@
+{
+  "a1-hr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "21910"
+    ],
+    "asns": [
+      12810,
+      15994,
+      31012
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bonbon-hr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "hrvatski-telekom"
+    ],
+    "sources": [
+      "https://bonbon.hr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hrvatski-telekom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "21901"
+    ],
+    "asns": [
+      5391
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iskon": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "hrvatski-telekom"
+    ],
+    "asns": [
+      13046
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtnet-hr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      44377
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pro-ping": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      62161
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telemach-hr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "21902"
+    ],
+    "asns": [
+      34594,
+      205714
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "terrakom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://terrakom.hr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tomato-hr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "a1-hr"
+    ],
+    "sources": [
+      "https://tomato.com.hr/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

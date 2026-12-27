@@ -1,0 +1,140 @@
+{
+  "a1-si": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29340"
+    ],
+    "asns": [
+      21283
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bob-si": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "a1-si"
+    ],
+    "sources": [
+      "https://bob.si/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hot-si": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "a1-si"
+    ],
+    "sources": [
+      "https://hot.si/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "megatel-si": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://megatel.si/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "novatel-si": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://novatel.si/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "softnet-si": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9119
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "t-2-si": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29364"
+    ],
+    "asns": [
+      34779
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telekom-slovenije": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29341"
+    ],
+    "asns": [
+      5603
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telemach-si": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29370"
+    ],
+    "asns": [
+      3212
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

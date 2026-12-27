@@ -1,0 +1,140 @@
+{
+  "owner": {
+    "id": "telia-company",
+    "name": "Telia Company",
+    "zh": "Telia Company",
+    "zhHant": "Telia Company"
+  },
+  "services": [
+    {
+      "id": "telia-fi",
+      "name": "Telia Finland",
+      "zh": "Telia 芬兰",
+      "zhHant": "Telia 芬蘭",
+      "category": "lifestyle",
+      "names": [
+        "telia.fi"
+      ]
+    },
+    {
+      "id": "telia-no",
+      "name": "Telia Norway",
+      "zh": "Telia 挪威",
+      "zhHant": "Telia 挪威",
+      "category": "lifestyle",
+      "names": [
+        "telia.no"
+      ]
+    },
+    {
+      "id": "onecall-no",
+      "name": "OneCall",
+      "zh": "OneCall",
+      "zhHant": "OneCall",
+      "category": "lifestyle",
+      "names": [
+        "onecall.no"
+      ]
+    },
+    {
+      "id": "mycall-no",
+      "name": "MyCall",
+      "zh": "MyCall",
+      "zhHant": "MyCall",
+      "category": "lifestyle",
+      "names": [
+        "mycall.no"
+      ]
+    },
+    {
+      "id": "phonero",
+      "name": "Phonero",
+      "zh": "Phonero",
+      "zhHant": "Phonero",
+      "category": "lifestyle",
+      "names": [
+        "phonero.no"
+      ]
+    },
+    {
+      "id": "telia-se",
+      "name": "Telia Sweden",
+      "zh": "Telia 瑞典",
+      "zhHant": "Telia 瑞典",
+      "category": "lifestyle",
+      "names": [
+        "telia.se"
+      ]
+    },
+    {
+      "id": "halebop",
+      "name": "Halebop",
+      "zh": "Halebop",
+      "zhHant": "Halebop",
+      "category": "lifestyle",
+      "names": [
+        "halebop.se"
+      ]
+    },
+    {
+      "id": "fello-se",
+      "name": "Fello",
+      "zh": "Fello",
+      "zhHant": "Fello",
+      "category": "lifestyle",
+      "names": [
+        "fello.se"
+      ]
+    },
+    {
+      "id": "telia-ee",
+      "name": "Telia Estonia",
+      "zh": "Telia 爱沙尼亚",
+      "zhHant": "Telia 愛沙尼亞",
+      "category": "lifestyle",
+      "names": [
+        "telia.ee"
+      ]
+    },
+    {
+      "id": "diil",
+      "name": "Diil",
+      "zh": "Diil",
+      "zhHant": "Diil",
+      "category": "lifestyle",
+      "names": [
+        "diil.ee"
+      ]
+    },
+    {
+      "id": "super-ee",
+      "name": "Super Estonia",
+      "zh": "Super 爱沙尼亚",
+      "zhHant": "Super 愛沙尼亞",
+      "category": "lifestyle",
+      "names": [
+        "super.ee"
+      ]
+    },
+    {
+      "id": "telia-lt",
+      "name": "Telia Lithuania",
+      "zh": "Telia 立陶宛",
+      "zhHant": "Telia 立陶宛",
+      "category": "lifestyle",
+      "names": [
+        "telia.lt"
+      ]
+    },
+    {
+      "id": "ezys",
+      "name": "Ežys",
+      "zh": "Ežys",
+      "zhHant": "Ežys",
+      "category": "lifestyle",
+      "names": [
+        "ezys.lt"
+      ]
+    }
+  ]
+}

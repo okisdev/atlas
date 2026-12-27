@@ -75,6 +75,16 @@
       "names": [
         "oq.uz"
       ]
+    },
+    {
+      "id": "kyivstar",
+      "name": "Kyivstar",
+      "zh": "Kyivstar",
+      "zhHant": "Kyivstar",
+      "category": "lifestyle",
+      "names": [
+        "kyivstar.ua"
+      ]
     }
   ]
 }

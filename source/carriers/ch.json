@@ -1,0 +1,501 @@
+{
+  "aldi-mobile-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://aldi-mobile.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "beeone": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "22858"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coop-mobile-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "swisscom"
+    ],
+    "sources": [
+      "https://coopmobile.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digital-republic": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://digitalrepublic.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "galaxus-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://abos.galaxus.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gga-maur": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://gga.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gomo-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "salt-ch"
+    ],
+    "sources": [
+      "https://go-mo.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "green-ch": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://green.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "improware": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6772
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "init7": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      13030
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iway-ch": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "22873"
+    ],
+    "asns": [
+      8758
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1296-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lebara-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://lebara.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lidl-connect-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "salt-ch"
+    ],
+    "sources": [
+      "https://lidl-connect.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "salt-ch"
+    ],
+    "plmns": [
+      "22854"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "m-budget-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "swisscom"
+    ],
+    "sources": [
+      "https://mobile.migros.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtel-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "22869"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mucho-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "swisscom"
+    ],
+    "sources": [
+      "https://muchomobile.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netplus-ch": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "22874"
+    ],
+    "asns": [
+      15547
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1306-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netvoip": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://netvoip.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nexphone": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "22865"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1287-2024-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "post-mobile-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "salt-ch"
+    ],
+    "sources": [
+      "https://post-mobile.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "quickline-ch": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      15600
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "salt-ch": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22803"
+    ],
+    "asns": [
+      15796
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sasag": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://sasag.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skydsl": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skydsl.eu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "solnet-ch": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://solnet.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spusu-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "salt-ch"
+    ],
+    "plmns": [
+      "22871"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sunrise-ch": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22802"
+    ],
+    "asns": [
+      6730
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swisscom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22801"
+    ],
+    "asns": [
+      3303
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swype-ch": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://swype.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "talktalk-ch": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://talktalk.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teleboy": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://teleboy.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecom26": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "22862"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wingo-ch": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "swisscom"
+    ],
+    "sources": [
+      "https://wingo.ch/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wwz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      8821
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yallo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sunrise-ch"
+    ],
+    "sources": [
+      "https://yallo.ch/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

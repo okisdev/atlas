@@ -36,6 +36,116 @@
       "names": [
         "etisalat.af"
       ]
+    },
+    {
+      "id": "yettel-bg",
+      "name": "Yettel Bulgaria",
+      "zh": "Yettel 保加利亚",
+      "zhHant": "Yettel 保加利亞",
+      "category": "lifestyle",
+      "names": [
+        "yettel.bg"
+      ]
+    },
+    {
+      "id": "cetin-bg",
+      "name": "CETIN Bulgaria",
+      "zh": "CETIN 保加利亚",
+      "zhHant": "CETIN 保加利亞",
+      "category": "lifestyle",
+      "names": [
+        "cetin.bg"
+      ]
+    },
+    {
+      "id": "yettel-hu",
+      "name": "Yettel Hungary",
+      "zh": "Yettel 匈牙利",
+      "zhHant": "Yettel 匈牙利",
+      "category": "lifestyle",
+      "names": [
+        "yettel.hu"
+      ]
+    },
+    {
+      "id": "yettel-rs",
+      "name": "Yettel Serbia",
+      "zh": "Yettel 塞尔维亚",
+      "zhHant": "Yettel 塞爾維亞",
+      "category": "lifestyle",
+      "names": [
+        "yettel.rs"
+      ]
+    },
+    {
+      "id": "cetin-rs",
+      "name": "CETIN Serbia",
+      "zh": "CETIN 塞尔维亚",
+      "zhHant": "CETIN 塞爾維亞",
+      "category": "lifestyle",
+      "names": [
+        "cetin.rs"
+      ]
+    },
+    {
+      "id": "sbb-rs",
+      "name": "SBB Serbia",
+      "zh": "SBB 塞尔维亚",
+      "zhHant": "SBB 塞爾維亞",
+      "category": "lifestyle",
+      "names": [
+        "sbb.rs"
+      ]
+    },
+    {
+      "id": "o2-sk",
+      "name": "O2 Slovakia",
+      "zh": "O2 斯洛伐克",
+      "zhHant": "O2 斯洛伐克",
+      "category": "lifestyle",
+      "names": [
+        "o2.sk"
+      ]
+    },
+    {
+      "id": "o2-business-sk",
+      "name": "O2 Business Services Slovakia",
+      "zh": "O2 Business Services 斯洛伐克",
+      "zhHant": "O2 Business Services 斯洛伐克",
+      "category": "lifestyle",
+      "names": [
+        "business.o2.sk"
+      ]
+    },
+    {
+      "id": "upc-sk",
+      "name": "UPC Slovakia",
+      "zh": "UPC 斯洛伐克",
+      "zhHant": "UPC 斯洛伐克",
+      "category": "lifestyle",
+      "names": [
+        "upc.sk"
+      ]
+    },
+    {
+      "id": "cetin-sk",
+      "name": "CETIN Slovakia",
+      "zh": "CETIN 斯洛伐克",
+      "zhHant": "CETIN 斯洛伐克",
+      "category": "lifestyle",
+      "names": [
+        "cetin.sk"
+      ]
+    },
+    {
+      "id": "radost-sk",
+      "name": "Radosť",
+      "zh": "Radosť",
+      "zhHant": "Radosť",
+      "category": "lifestyle",
+      "names": [
+        "radost.sk"
+      ]
     }
   ]
 }

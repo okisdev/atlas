@@ -1,0 +1,201 @@
+{
+  "owner": {
+    "id": "telekom-group",
+    "name": "Deutsche Telekom",
+    "zh": "德国电信",
+    "zhHant": "德國電信"
+  },
+  "services": [
+    {
+      "id": "magenta-at",
+      "name": "Magenta Telekom",
+      "zh": "Magenta Telekom",
+      "zhHant": "Magenta Telekom",
+      "category": "lifestyle",
+      "names": [
+        "magenta.at"
+      ]
+    },
+    {
+      "id": "congstar",
+      "name": "congstar",
+      "zh": "congstar",
+      "zhHant": "congstar",
+      "category": "lifestyle",
+      "names": [
+        "congstar.de"
+      ]
+    },
+    {
+      "id": "fraenk",
+      "name": "fraenk",
+      "zh": "fraenk",
+      "zhHant": "fraenk",
+      "category": "lifestyle",
+      "names": [
+        "fraenk.de"
+      ]
+    },
+    {
+      "id": "t-mobile-cz",
+      "name": "T-Mobile Czech Republic",
+      "zh": "T-Mobile 捷克",
+      "zhHant": "T-Mobile 捷克",
+      "category": "lifestyle",
+      "names": [
+        "t-mobile.cz"
+      ]
+    },
+    {
+      "id": "kaktus-cz",
+      "name": "Kaktus",
+      "zh": "Kaktus",
+      "zhHant": "Kaktus",
+      "category": "lifestyle",
+      "names": [
+        "mujkaktus.cz"
+      ]
+    },
+    {
+      "id": "telekom-gr",
+      "name": "Telekom Greece",
+      "zh": "Telekom 希腊",
+      "zhHant": "Telekom 希臘",
+      "category": "lifestyle",
+      "names": [
+        "telekom.gr",
+        "cosmote.gr"
+      ]
+    },
+    {
+      "id": "whats-up-gr",
+      "name": "What's Up Greece",
+      "zh": "What's Up 希腊",
+      "zhHant": "What's Up 希臘",
+      "category": "lifestyle",
+      "names": [
+        "whatsup.gr"
+      ]
+    },
+    {
+      "id": "frog-mobile",
+      "name": "Frog Mobile",
+      "zh": "Frog Mobile",
+      "zhHant": "Frog Mobile",
+      "category": "lifestyle",
+      "names": [
+        "frogmobile.gr"
+      ]
+    },
+    {
+      "id": "hrvatski-telekom",
+      "name": "Hrvatski Telekom",
+      "zh": "Hrvatski Telekom",
+      "zhHant": "Hrvatski Telekom",
+      "category": "lifestyle",
+      "names": [
+        "hrvatskitelekom.hr"
+      ]
+    },
+    {
+      "id": "bonbon-hr",
+      "name": "bonbon Croatia",
+      "zh": "bonbon 克罗地亚",
+      "zhHant": "bonbon 克羅地亞",
+      "category": "lifestyle",
+      "names": [
+        "bonbon.hr"
+      ]
+    },
+    {
+      "id": "iskon",
+      "name": "Iskon",
+      "zh": "Iskon",
+      "zhHant": "Iskon",
+      "category": "lifestyle",
+      "names": [
+        "iskon.hr"
+      ]
+    },
+    {
+      "id": "magyar-telekom",
+      "name": "Magyar Telekom",
+      "zh": "Magyar Telekom",
+      "zhHant": "Magyar Telekom",
+      "category": "lifestyle",
+      "names": [
+        "telekom.hu"
+      ]
+    },
+    {
+      "id": "vidanet",
+      "name": "Vidanet",
+      "zh": "Vidanet",
+      "zhHant": "Vidanet",
+      "category": "lifestyle",
+      "names": [
+        "vidanet.hu"
+      ]
+    },
+    {
+      "id": "crnogorski-telekom",
+      "name": "Crnogorski Telekom",
+      "zh": "Crnogorski Telekom",
+      "zhHant": "Crnogorski Telekom",
+      "category": "lifestyle",
+      "names": [
+        "telekom.me"
+      ]
+    },
+    {
+      "id": "makedonski-telekom",
+      "name": "Makedonski Telekom",
+      "zh": "Makedonski Telekom",
+      "zhHant": "Makedonski Telekom",
+      "category": "lifestyle",
+      "names": [
+        "telekom.mk"
+      ]
+    },
+    {
+      "id": "slovak-telekom",
+      "name": "Slovak Telekom",
+      "zh": "Slovak Telekom",
+      "zhHant": "Slovak Telekom",
+      "category": "lifestyle",
+      "names": [
+        "telekom.sk"
+      ]
+    },
+    {
+      "id": "juro-sk",
+      "name": "Juro",
+      "zh": "Juro",
+      "zhHant": "Juro",
+      "category": "lifestyle",
+      "names": [
+        "juro.sk"
+      ]
+    },
+    {
+      "id": "t-mobile-pl",
+      "name": "T-Mobile Poland",
+      "zh": "T-Mobile 波兰",
+      "zhHant": "T-Mobile 波蘭",
+      "category": "lifestyle",
+      "names": [
+        "t-mobile.pl"
+      ]
+    },
+    {
+      "id": "heyah",
+      "name": "Heyah",
+      "zh": "Heyah",
+      "zhHant": "Heyah",
+      "category": "lifestyle",
+      "names": [
+        "heyah.pl"
+      ]
+    }
+  ]
+}

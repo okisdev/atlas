@@ -1,0 +1,90 @@
+{
+  "digi-ro": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22605"
+    ],
+    "asns": [
+      8708
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nextgen-ro": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      48161
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-ro": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22610"
+    ],
+    "asns": [
+      8953,
+      9050
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-ro": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22601",
+      "22603"
+    ],
+    "asns": [
+      12302,
+      35725
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yoxo-ro": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-ro"
+    ],
+    "sources": [
+      "https://yoxo.ro/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

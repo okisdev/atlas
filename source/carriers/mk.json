@@ -1,0 +1,186 @@
+{
+  "a1-mk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29403"
+    ],
+    "asns": [
+      16333,
+      43612
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "green-mobile-mk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://greenmobile.mk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inel-mk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      49056
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kabelnet-mk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      44566
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "makedonski-telekom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "29401"
+    ],
+    "asns": [
+      6821
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtel-mk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "a1-mk"
+    ],
+    "plmns": [
+      "29404"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "multimedia-net-mk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      57134,
+      206666
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "multimedia-network-mk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      49914
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "neotel-mk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      34772
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "net-kabel-mk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39766
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "signal-net-mk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      213946
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telekabel-mk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "makedonski-telekom"
+    ],
+    "asns": [
+      41557
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telenet-mk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43452
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

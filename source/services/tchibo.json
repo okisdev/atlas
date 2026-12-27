@@ -1,0 +1,27 @@
+{
+  "owner": {
+    "id": "tchibo",
+    "name": "Tchibo",
+    "zh": "Tchibo",
+    "zhHant": "Tchibo"
+  },
+  "services": [
+    {
+      "id": "tchibo-mobil-at",
+      "name": "Tchibo mobil Austria",
+      "zh": "Tchibo mobil 奥地利",
+      "zhHant": "Tchibo mobil 奧地利",
+      "category": "lifestyle"
+    },
+    {
+      "id": "tchibo-mobil-de",
+      "name": "Tchibo MOBIL Germany",
+      "zh": "Tchibo MOBIL 德国",
+      "zhHant": "Tchibo MOBIL 德國",
+      "category": "lifestyle",
+      "names": [
+        "tchibo-mobil.de"
+      ]
+    }
+  ]
+}

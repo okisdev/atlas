@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "odido",
+    "name": "Odido",
+    "zh": "Odido",
+    "zhHant": "Odido"
+  },
+  "services": [
+    {
+      "id": "odido",
+      "name": "Odido",
+      "zh": "Odido",
+      "zhHant": "Odido",
+      "category": "lifestyle",
+      "names": [
+        "odido.nl"
+      ]
+    },
+    {
+      "id": "ben-nl",
+      "name": "Ben",
+      "zh": "Ben",
+      "zhHant": "Ben",
+      "category": "lifestyle",
+      "names": [
+        "ben.nl"
+      ]
+    },
+    {
+      "id": "simpel",
+      "name": "Simpel",
+      "zh": "Simpel",
+      "zhHant": "Simpel",
+      "category": "lifestyle",
+      "names": [
+        "simpel.nl"
+      ]
+    }
+  ]
+}

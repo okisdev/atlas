@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "telekom-slovenije",
+    "name": "Telekom Slovenije",
+    "zh": "Telekom Slovenije",
+    "zhHant": "Telekom Slovenije"
+  },
+  "services": [
+    {
+      "id": "ipko",
+      "name": "IPKO",
+      "zh": "IPKO",
+      "zhHant": "IPKO",
+      "category": "lifestyle",
+      "names": [
+        "ipko.com"
+      ]
+    },
+    {
+      "id": "telekom-slovenije",
+      "name": "Telekom Slovenije",
+      "zh": "Telekom Slovenije",
+      "zhHant": "Telekom Slovenije",
+      "category": "lifestyle",
+      "names": [
+        "telekom.si"
+      ]
+    }
+  ]
+}

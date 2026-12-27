@@ -1,0 +1,70 @@
+{
+  "owner": {
+    "id": "telefonica",
+    "name": "Telefónica",
+    "zh": "西班牙电信",
+    "zhHant": "西班牙電信"
+  },
+  "services": [
+    {
+      "id": "o2-de",
+      "name": "O2 Germany",
+      "zh": "O2 德国",
+      "zhHant": "O2 德國",
+      "category": "lifestyle",
+      "names": [
+        "o2online.de"
+      ]
+    },
+    {
+      "id": "fonic",
+      "name": "FONIC",
+      "zh": "FONIC",
+      "zhHant": "FONIC",
+      "category": "lifestyle",
+      "names": [
+        "fonic.de"
+      ]
+    },
+    {
+      "id": "blau-de",
+      "name": "Blau",
+      "zh": "Blau",
+      "zhHant": "Blau",
+      "category": "lifestyle",
+      "names": [
+        "blau.de"
+      ]
+    },
+    {
+      "id": "ay-yildiz",
+      "name": "AY YILDIZ",
+      "zh": "AY YILDIZ",
+      "zhHant": "AY YILDIZ",
+      "category": "lifestyle",
+      "names": [
+        "ayyildiz.de"
+      ]
+    },
+    {
+      "id": "movistar-es",
+      "name": "Movistar Spain",
+      "zh": "Movistar 西班牙",
+      "zhHant": "Movistar 西班牙",
+      "category": "lifestyle",
+      "names": [
+        "movistar.es"
+      ]
+    },
+    {
+      "id": "o2-es",
+      "name": "O2 Spain",
+      "zh": "O2 西班牙",
+      "zhHant": "O2 西班牙",
+      "category": "lifestyle",
+      "names": [
+        "o2online.es"
+      ]
+    }
+  ]
+}

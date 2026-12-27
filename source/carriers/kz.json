@@ -180,5 +180,17 @@
       "https://ftp.ripe.net/ripe/asnames/asn.txt"
     ],
     "checked": "2026-12-27"
+  },
+  "viza-2": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      49070
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
   }
 }

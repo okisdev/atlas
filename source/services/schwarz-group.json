@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "schwarz-group",
+    "name": "Schwarz Group",
+    "zh": "Schwarz Group",
+    "zhHant": "Schwarz Group"
+  },
+  "services": [
+    {
+      "id": "lidl-connect-at",
+      "name": "Lidl Connect Austria",
+      "zh": "Lidl Connect 奥地利",
+      "zhHant": "Lidl Connect 奧地利",
+      "category": "lifestyle",
+      "names": [
+        "lidl-connect.at"
+      ]
+    },
+    {
+      "id": "lidl-connect-ch",
+      "name": "Lidl Connect Switzerland",
+      "zh": "Lidl Connect 瑞士",
+      "zhHant": "Lidl Connect 瑞士",
+      "category": "lifestyle",
+      "names": [
+        "lidl-connect.ch"
+      ]
+    },
+    {
+      "id": "kaufland-mobil",
+      "name": "Kaufland mobil",
+      "zh": "Kaufland mobil",
+      "zhHant": "Kaufland mobil",
+      "category": "lifestyle",
+      "names": [
+        "kaufland-mobil.de"
+      ]
+    },
+    {
+      "id": "lidl-connect-de",
+      "name": "Lidl Connect Germany",
+      "zh": "Lidl Connect 德国",
+      "zhHant": "Lidl Connect 德國",
+      "category": "lifestyle",
+      "names": [
+        "lidl-connect.de"
+      ]
+    }
+  ]
+}

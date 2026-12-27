@@ -1,0 +1,862 @@
+{
+  "1global": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://1global.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "1und1": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26223"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "1und1-versatel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8881
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "450connect": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "26219"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aldi-talk-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://alditalk.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "amiva": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
+    "sources": [
+      "https://amiva.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ay-yildiz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://ayyildiz.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bildconnect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://bildconnect.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "blacksim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://blacksim.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "blau-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://blau.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "congstar": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom"
+    ],
+    "sources": [
+      "https://congstar.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cybersim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://cybersim.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "deutsche-glasfaser": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8899
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "deutsche-telekom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26201"
+    ],
+    "asns": [
+      3320
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dns-net": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://dns-net.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eazy-de": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://eazy.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "edeka-smart": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom"
+    ],
+    "sources": [
+      "https://edeka-smart.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "enreach-de": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "26220"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eon-highspeed": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://eon-highspeed.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ewe": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
+    "asns": [
+      9145
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fonic": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://fonic.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fraenk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom"
+    ],
+    "sources": [
+      "https://fraenk.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freenet-de": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom",
+      "vodafone-de",
+      "o2-de"
+    ],
+    "sources": [
+      "https://freenet.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freenet-funk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://freenet-funk.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gmx-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://gmx.1und1.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "handyvertrag-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://handyvertrag.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "happy-sim-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://happy-sim.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "high-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom"
+    ],
+    "sources": [
+      "https://high-mobile.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "htp-de": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://htp.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ja-mobil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom"
+    ],
+    "sources": [
+      "https://jamobil.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kaufland-mobil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom"
+    ],
+    "sources": [
+      "https://kaufland-mobil.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "klarmobil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom",
+      "vodafone-de",
+      "o2-de"
+    ],
+    "sources": [
+      "https://klarmobil.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lebara-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "plmns": [
+      "26214"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lidl-connect-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
+    "sources": [
+      "https://lidl-connect.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "plmns": [
+      "26243"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "m-net": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      8767
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "maxxim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://maxxim.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mega-sim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://mega-sim.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "net-aachen": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://netaachen.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netcologne": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "26218"
+    ],
+    "asns": [
+      8422
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nettokom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://nettokom.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "norma-connect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom"
+    ],
+    "sources": [
+      "https://norma-connect.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "o2-de": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26203",
+      "26207"
+    ],
+    "asns": [
+      6805
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "osnatel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://osnatel.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "otelo-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
+    "sources": [
+      "https://otelo.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "penny-mobil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "deutsche-telekom"
+    ],
+    "sources": [
+      "https://pennymobil.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "premiumsim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://premiumsim.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pyur": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      50436
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sim-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://sim.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sim24-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://sim24.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simon-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
+    "sources": [
+      "https://simonmobile.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simplytel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://simplytel.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simyo-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://simyo.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sipgate": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "plmns": [
+      "26212"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skydsl": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skydsl.eu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smartmobil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://smartmobil.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spusu-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://spusu.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tchibo-mobil-de": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "sources": [
+      "https://tchibo-mobil.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "thueringer-netkom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://netkom.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-de": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "26202",
+      "26209"
+    ],
+    "asns": [
+      3209
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wetell": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-de"
+    ],
+    "sources": [
+      "https://wetell.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wilhelm-tel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "o2-de"
+    ],
+    "asns": [
+      15943
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "willy-tel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://willytel.de/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "winsim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "1und1"
+    ],
+    "sources": [
+      "https://winsim.de/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

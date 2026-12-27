@@ -1,0 +1,205 @@
+{
+  "free2go-gr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "nova-gr"
+    ],
+    "sources": [
+      "https://f2g.gr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "frog-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telekom-gr"
+    ],
+    "sources": [
+      "https://frogmobile.gr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hcn-gr": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://hcn.gr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inalan": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      200736
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inter-telecom-gr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20200"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1306-2024-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nova-gr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20209",
+      "20210"
+    ],
+    "asns": [
+      1241,
+      25472
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1306-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orizon-gr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-gr"
+    ],
+    "plmns": [
+      "20221"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1354-2026-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ppc-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51505
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "q-gr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "nova-gr"
+    ],
+    "sources": [
+      "https://myq.gr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-telecom-gr": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://skytelecom.gr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telekom-gr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20201",
+      "20202"
+    ],
+    "asns": [
+      6799,
+      29247
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1306-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-cu": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-gr"
+    ],
+    "sources": [
+      "https://vodafonecu.gr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-gr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20205"
+    ],
+    "asns": [
+      3329
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1354-2026-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "whats-up-gr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telekom-gr"
+    ],
+    "sources": [
+      "https://whatsup.gr/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "homenet-ci": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://homenetci.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jt-global": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23450"
+    ],
+    "asns": [
+      8681
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "newtel-je": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      13208
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sure": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23455"
+    ],
+    "asns": [
+      8680
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

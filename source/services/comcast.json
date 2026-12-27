@@ -46,6 +46,26 @@
       "names": [
         "peacocktv.com"
       ]
+    },
+    {
+      "id": "sky-gb",
+      "name": "Sky UK and Ireland",
+      "zh": "Sky UK and 爱尔兰",
+      "zhHant": "Sky UK and 愛爾蘭",
+      "category": "lifestyle",
+      "names": [
+        "sky.com"
+      ]
+    },
+    {
+      "id": "sky-it",
+      "name": "Sky Italy",
+      "zh": "Sky 意大利",
+      "zhHant": "Sky 意大利",
+      "category": "lifestyle",
+      "names": [
+        "sky.it"
+      ]
     }
   ]
 }

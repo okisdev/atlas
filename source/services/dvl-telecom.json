@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "dvl-telecom",
+    "name": "DVL Telecom",
+    "zh": "DVL Telecom",
+    "zhHant": "DVL Telecom"
+  },
+  "services": [
+    {
+      "id": "lifecell",
+      "name": "lifecell",
+      "zh": "lifecell",
+      "zhHant": "lifecell",
+      "category": "lifestyle",
+      "names": [
+        "lifecell.ua"
+      ]
+    },
+    {
+      "id": "volia",
+      "name": "Volia",
+      "zh": "Volia",
+      "zhHant": "Volia",
+      "category": "lifestyle",
+      "names": [
+        "volia.com"
+      ]
+    },
+    {
+      "id": "datagroup-ua",
+      "name": "Datagroup Ukraine",
+      "zh": "Datagroup 乌克兰",
+      "zhHant": "Datagroup 烏克蘭",
+      "category": "lifestyle",
+      "names": [
+        "datagroup.ua"
+      ]
+    }
+  ]
+}

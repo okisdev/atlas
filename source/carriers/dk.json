@@ -1,0 +1,530 @@
+{
+  "altibox-dk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      214875
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asom-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      60111
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aura-dk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      204274
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bolignet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bolignet.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bolignet-aarhus": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      33796
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bornfiber": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24800
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "call-me-dk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "norlys"
+    ],
+    "sources": [
+      "https://callme.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cbb-mobil": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telenor-dk"
+    ],
+    "sources": [
+      "https://cbb.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cibicom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23815"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dktv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15516
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dukatale": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tn-network"
+    ],
+    "sources": [
+      "https://dukatale.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eesy": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tdc"
+    ],
+    "sources": [
+      "https://eesy.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ewii": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      204151
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fastspeed": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      209424
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fiberby": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42541
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fibia": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      44869
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flexfone": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://flexfone.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flexii": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "three-dk"
+    ],
+    "sources": [
+      "https://flexii.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalconnect-dk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      31027
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "greenspeak": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telenor-dk"
+    ],
+    "sources": [
+      "https://greenspeak.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "greentel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tn-network"
+    ],
+    "sources": [
+      "https://greentel.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hallo-dk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tdc"
+    ],
+    "sources": [
+      "https://hallo.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hiper-dk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      203953
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ipnordic": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://ipnordic.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lebara-dk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telenor-dk"
+    ],
+    "sources": [
+      "https://lebara.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-dk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "norlys"
+    ],
+    "plmns": [
+      "23812"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "norlys": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23820"
+    ],
+    "asns": [
+      3308,
+      213320
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oister": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "three-dk"
+    ],
+    "sources": [
+      "https://oister.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "onomondo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "23873"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "parknet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      197301
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "relatel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tdc"
+    ],
+    "sources": [
+      "https://relatel.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sinal-dk": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39642
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skydsl": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skydsl.eu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tdc": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23801",
+      "23810"
+    ],
+    "asns": [
+      3292
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telenor-dk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23802"
+    ],
+    "asns": [
+      9158
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telmore": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tdc"
+    ],
+    "sources": [
+      "https://telmore.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "three-dk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "23806"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tn-network": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "23866"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "waoo": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://waoo.dk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wavely": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "23842"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yousee": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tdc"
+    ],
+    "sources": [
+      "https://yousee.dk/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

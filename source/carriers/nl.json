@@ -1,0 +1,439 @@
+{
+  "1global": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20433"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "50plus-mobiel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-nl"
+    ],
+    "sources": [
+      "https://50plusmobiel.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ben-nl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "odido"
+    ],
+    "sources": [
+      "https://ben.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "budget-thuis": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kpn"
+    ],
+    "sources": [
+      "https://budgetthuis.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cai-harderwijk": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://caiharderwijk.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cheapconnect": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://cheapconnect.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "delta-nl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      15435
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "enreach-nl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20403"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fiber-nederland": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fiber.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freedom-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://freedom.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "greenet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20411"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "helden-van-nu": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://heldenvan.nu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hollandsnieuwe": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-nl"
+    ],
+    "sources": [
+      "https://hollandsnieuwe.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kliksafe": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://kliksafe.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kore-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20423"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kpn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20408",
+      "20410"
+    ],
+    "asns": [
+      1136
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "l-mobi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20427"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lebara-nl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kpn"
+    ],
+    "plmns": [
+      "20417"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-nl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kpn"
+    ],
+    "plmns": [
+      "20409"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netrebel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://netrebel.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "odido": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "20402",
+      "20416",
+      "20420"
+    ],
+    "asns": [
+      31615,
+      50266
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "online-nl": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://online.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "onvi": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://onvi.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rgtn": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20462"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simpel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "odido"
+    ],
+    "sources": [
+      "https://simpel.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simyo-nl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kpn"
+    ],
+    "sources": [
+      "https://simyo.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skydsl": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skydsl.eu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "solcon": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12414
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "speakup-nl": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://speakup.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "stipte": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://stipte.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tata-communications": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "20407"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "trined": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://trined.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-nl": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "20404"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "youfone-nl": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kpn"
+    ],
+    "sources": [
+      "https://youfone.nl/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ziggo": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      33915
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

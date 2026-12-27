@@ -1,0 +1,113 @@
+{
+  "a1-rs": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22005"
+    ],
+    "asns": [
+      44143
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cetin-rs": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15958
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globaltel-rs": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mts-rs"
+    ],
+    "sources": [
+      "https://globaltel.rs/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mts-rs": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22003"
+    ],
+    "asns": [
+      8400
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orion-telekom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9125
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sbb-rs": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://sbb.rs/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "st-cable": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      41897
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yettel-rs": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22001"
+    ],
+    "asns": [
+      31042
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,472 @@
+{
+  "1mobile-it": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-it"
+    ],
+    "sources": [
+      "https://unomobile.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "alpsim": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "windtre"
+    ],
+    "sources": [
+      "https://alpsim.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aruba-fibra": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fibra.aruba.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "broadsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://broadsat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "convergenze": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://convergenze.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coopvoce": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-it"
+    ],
+    "plmns": [
+      "22253"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "daily-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-it"
+    ],
+    "sources": [
+      "https://dailytelecom.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digi-it": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-it"
+    ],
+    "plmns": [
+      "22236"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dimensione": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://dimensione.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "enel-fibra": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      202098
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eolo": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35612
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fastweb": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22208"
+    ],
+    "asns": [
+      12874
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "feder-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-it"
+    ],
+    "sources": [
+      "https://federmobile.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fibercop": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      213677
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "go-internet-it": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gointernet.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ho-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-it"
+    ],
+    "sources": [
+      "https://ho-mobile.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iliad-it": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22250"
+    ],
+    "asns": [
+      29447
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kena-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-it"
+    ],
+    "plmns": [
+      "22207"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "linkem": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://linkem.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-it": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-it"
+    ],
+    "sources": [
+      "https://lycamobile.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "open-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      210218
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pianetafibra": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://pianetafibra.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "planetel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://planetel.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "plintron": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-it"
+    ],
+    "plmns": [
+      "22254"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "postemobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-it"
+    ],
+    "sources": [
+      "https://postemobile.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-it": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "fastweb"
+    ],
+    "asns": [
+      210278
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skydsl": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skydsl.eu/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spadhausen": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://spadhausen.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spusu-it": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "windtre"
+    ],
+    "plmns": [
+      "22256"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tim-it": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22201"
+    ],
+    "asns": [
+      3269,
+      16232
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tiscali": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tim-it"
+    ],
+    "asns": [
+      8612
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "very-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "windtre"
+    ],
+    "sources": [
+      "https://verymobile.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vianova-it": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://vianova.it/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-it": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22210"
+    ],
+    "asns": [
+      30722
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "windtre": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "22288",
+      "22299"
+    ],
+    "asns": [
+      1267,
+      24608
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}
