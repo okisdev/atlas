@@ -1,0 +1,67 @@
+{
+  "china-airlines": {
+    "iata": [
+      "CI"
+    ],
+    "icao": [
+      "CAL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q51756"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eva-air": {
+    "iata": [
+      "BR"
+    ],
+    "icao": [
+      "EVA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q715113"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlux": {
+    "iata": [
+      "JX"
+    ],
+    "icao": [
+      "SJX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q28056940"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tigerair-taiwan": {
+    "iata": [
+      "IT"
+    ],
+    "icao": [
+      "TTW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q15434492"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uni-air": {
+    "iata": [
+      "B7"
+    ],
+    "icao": [
+      "UIA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q701761"
+    ],
+    "checked": "2026-12-27"
+  }
+}

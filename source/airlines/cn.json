@@ -1,0 +1,340 @@
+{
+  "9-air": {
+    "iata": [
+      "AQ"
+    ],
+    "icao": [
+      "JYH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q17498723"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-china": {
+    "iata": [
+      "CA"
+    ],
+    "icao": [
+      "CCA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q51747"
+    ],
+    "checked": "2026-12-27"
+  },
+  "capital-airlines": {
+    "iata": [
+      "JD"
+    ],
+    "icao": [
+      "CBJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q302642"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chengdu-airlines": {
+    "iata": [
+      "EU"
+    ],
+    "icao": [
+      "UEA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1587837"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-eastern": {
+    "iata": [
+      "MU"
+    ],
+    "icao": [
+      "CES"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q291796"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-southern": {
+    "iata": [
+      "CZ"
+    ],
+    "icao": [
+      "CSN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q291090"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-united-airlines": {
+    "iata": [
+      "KN"
+    ],
+    "icao": [
+      "CUA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1073550"
+    ],
+    "checked": "2026-12-27"
+  },
+  "donghai-airlines": {
+    "iata": [
+      "DZ"
+    ],
+    "icao": [
+      "EPA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1137771"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hainan-airlines": {
+    "iata": [
+      "HU"
+    ],
+    "icao": [
+      "CHH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q292428"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hebei-airlines": {
+    "iata": [
+      "NS"
+    ],
+    "icao": [
+      "HBH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1074422"
+    ],
+    "checked": "2026-12-27"
+  },
+  "juneyao": {
+    "iata": [
+      "HO"
+    ],
+    "icao": [
+      "DKH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1713277"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kunming-airlines": {
+    "iata": [
+      "KY"
+    ],
+    "icao": [
+      "KNA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1388103"
+    ],
+    "checked": "2026-12-27"
+  },
+  "loong-air": {
+    "iata": [
+      "GJ"
+    ],
+    "icao": [
+      "CDC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q5009945"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lucky-air": {
+    "iata": [
+      "8L"
+    ],
+    "icao": [
+      "LKE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1873733"
+    ],
+    "checked": "2026-12-27"
+  },
+  "okay-airways": {
+    "iata": [
+      "BK"
+    ],
+    "icao": [
+      "OKA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q582279"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qingdao-airlines": {
+    "iata": [
+      "QW"
+    ],
+    "icao": [
+      "QDA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q15942879"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ruili-airlines": {
+    "iata": [
+      "DR"
+    ],
+    "icao": [
+      "RLH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q15927588"
+    ],
+    "checked": "2026-12-27"
+  },
+  "shandong-airlines": {
+    "iata": [
+      "SC"
+    ],
+    "icao": [
+      "CDG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1153602"
+    ],
+    "checked": "2026-12-27"
+  },
+  "shanghai-airlines": {
+    "iata": [
+      "FM"
+    ],
+    "icao": [
+      "CSH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q721994"
+    ],
+    "checked": "2026-12-27"
+  },
+  "shenzhen-airlines": {
+    "iata": [
+      "ZH"
+    ],
+    "icao": [
+      "CSZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q974899"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sichuan-airlines": {
+    "iata": [
+      "3U"
+    ],
+    "icao": [
+      "CSC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q291944"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spring-airlines": {
+    "iata": [
+      "9C"
+    ],
+    "icao": [
+      "CQH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1340408"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tianjin-airlines": {
+    "iata": [
+      "GS"
+    ],
+    "icao": [
+      "GCR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1436155"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tibet-airlines": {
+    "iata": [
+      "TV"
+    ],
+    "icao": [
+      "TBA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1090978"
+    ],
+    "checked": "2026-12-27"
+  },
+  "west-air": {
+    "iata": [
+      "PN"
+    ],
+    "icao": [
+      "CHB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1073544"
+    ],
+    "checked": "2026-12-27"
+  },
+  "xiamen-air": {
+    "iata": [
+      "MF"
+    ],
+    "icao": [
+      "CXA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q147208"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "norwegian-air": {
+    "iata": [
+      "D8"
+    ],
+    "icao": [
+      "NSZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q60456802"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sas": {
+    "iata": [
+      "SK"
+    ],
+    "icao": [
+      "SAS",
+      "SVS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q187854"
+    ],
+    "checked": "2026-12-27"
+  }
+}

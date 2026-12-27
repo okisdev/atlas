@@ -1,0 +1,37 @@
+{
+  "aer-lingus": {
+    "iata": [
+      "EI"
+    ],
+    "icao": [
+      "EIN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q83716"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ryanair": {
+    "iata": [
+      "FR"
+    ],
+    "icao": [
+      "RYR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q170614"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sas": {
+    "icao": [
+      "SZS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}

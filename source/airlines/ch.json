@@ -1,0 +1,28 @@
+{
+  "easyjet": {
+    "iata": [
+      "DS"
+    ],
+    "icao": [
+      "EZS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q1050862"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swiss": {
+    "iata": [
+      "LX"
+    ],
+    "icao": [
+      "SWR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q156776"
+    ],
+    "checked": "2026-12-27"
+  }
+}

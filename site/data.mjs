@@ -34,9 +34,10 @@ function directory() {
   const owned = [ranges(tables, 'carriers'), ranges(join(dist, 'networks'), 'services')];
   const { types, brands } = json('catalog/brands.json');
   const { carriers } = json('catalog/carriers.json');
+  const { airlines } = json('catalog/airlines.json');
   const { books } = json('contacts/cards.json');
   const carried = new Map();
-  for (const { id, region } of carriers) if (region) carried.set(id, [...(carried.get(id) ?? []), region]);
+  for (const { id, region } of [...carriers, ...airlines]) if (region) carried.set(id, [...(carried.get(id) ?? []), region]);
   return {
     types: Object.fromEntries(types.map(({ id, name, zh, zhHant }) => [id, { name, zh, zhHant }])),
     brands: brands.map((brand) => {
@@ -50,6 +51,7 @@ function directory() {
       };
     }),
     carriers: carriers.map(({ id, region, plmns, asns }) => ({ id, region, plmns, asns })),
+    airlines: airlines.map(({ id, region, iata, icao }) => ({ id, region, iata, icao })),
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),
     networks: Object.fromEntries([...ranges(tables, 'countries')].map(([code, { total }]) => [code, total])),
   };

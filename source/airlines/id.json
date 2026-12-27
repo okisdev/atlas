@@ -1,0 +1,41 @@
+{
+  "airasia": {
+    "iata": [
+      "QZ"
+    ],
+    "icao": [
+      "AWQ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q745971"
+    ],
+    "checked": "2026-12-27"
+  },
+  "batik-air": {
+    "iata": [
+      "ID"
+    ],
+    "icao": [
+      "BTK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q618960"
+    ],
+    "checked": "2026-12-27"
+  },
+  "garuda": {
+    "iata": [
+      "GA"
+    ],
+    "icao": [
+      "GIA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q512468"
+    ],
+    "checked": "2026-12-27"
+  }
+}

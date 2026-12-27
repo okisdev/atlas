@@ -1,0 +1,18 @@
+{
+  "aeromexico": {
+    "iata": [
+      "AM",
+      "5D"
+    ],
+    "icao": [
+      "AMX",
+      "SLI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q381563",
+      "https://www.wikidata.org/wiki/Q381508"
+    ],
+    "checked": "2026-12-27"
+  }
+}

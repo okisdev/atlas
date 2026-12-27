@@ -43,6 +43,7 @@ export function Files({ directory, go }: Shared) {
   const files = [
     ['brands', directory.brands.length, 'brands.json'],
     ['carriers', directory.carriers.length, 'carriers.json'],
+    ['airlines', directory.airlines.length, 'airlines.json'],
     ['domains', directory.brands.reduce((total, { domains }) => total + domains.length, 0), 'services.json'],
   ] as const;
   return (

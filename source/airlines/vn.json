@@ -1,0 +1,28 @@
+{
+  "vietjet": {
+    "iata": [
+      "VJ"
+    ],
+    "icao": [
+      "VJC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q853878"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vietnam-airlines": {
+    "iata": [
+      "VN"
+    ],
+    "icao": [
+      "HVN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q174386"
+    ],
+    "checked": "2026-12-27"
+  }
+}

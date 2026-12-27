@@ -1,0 +1,43 @@
+{
+  "jetstar": {
+    "iata": [
+      "JQ"
+    ],
+    "icao": [
+      "JST"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q767627"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qantas": {
+    "iata": [
+      "QF"
+    ],
+    "icao": [
+      "QFA",
+      "QLK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q32491",
+      "https://www.wikidata.org/wiki/Q877284"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-australia": {
+    "iata": [
+      "VA"
+    ],
+    "icao": [
+      "VOZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q608421"
+    ],
+    "checked": "2026-12-27"
+  }
+}

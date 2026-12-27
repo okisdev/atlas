@@ -1,0 +1,70 @@
+{
+  "british-airways": {
+    "iata": [
+      "BA",
+      "CJ"
+    ],
+    "icao": [
+      "BAW",
+      "CFE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q8766",
+      "https://www.wikidata.org/wiki/Q8779"
+    ],
+    "checked": "2026-12-27"
+  },
+  "easyjet": {
+    "iata": [
+      "U2"
+    ],
+    "icao": [
+      "EZY"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q191551"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ryanair": {
+    "iata": [
+      "RK"
+    ],
+    "icao": [
+      "RUK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q60521096"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-atlantic": {
+    "iata": [
+      "VS"
+    ],
+    "icao": [
+      "VIR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q32277"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wizz-air": {
+    "iata": [
+      "W9"
+    ],
+    "icao": [
+      "WUK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q55525155"
+    ],
+    "checked": "2026-12-27"
+  }
+}

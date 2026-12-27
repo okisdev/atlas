@@ -1,0 +1,28 @@
+{
+  "avianca": {
+    "iata": [
+      "2K"
+    ],
+    "icao": [
+      "GLG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q196221"
+    ],
+    "checked": "2026-12-27"
+  },
+  "latam": {
+    "iata": [
+      "XL"
+    ],
+    "icao": [
+      "LNE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q651491"
+    ],
+    "checked": "2026-12-27"
+  }
+}

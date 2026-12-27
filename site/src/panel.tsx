@@ -124,10 +124,11 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
   const home = place ?? (brand.regions.length === 1 ? brand.regions[0] : undefined);
   const about = aboutOf(brand, directory, words);
   const runs = directory.carriers.filter(({ id, region }) => id === brand.id && (!place || (region ?? NOWHERE) === place));
+  const flies = directory.airlines.filter(({ id, region }) => id === brand.id && (!place || region === place));
   const phones = (brand.phones ?? []).filter(({ region }) => !place || region === place);
   /** Numbers mean nothing without their country, so a brand in many places lists them by place. */
   const spread = !place && brand.regions.length > 1;
-  const sample = (code: string) => (brand.phones ?? []).find(({ region }) => region === code)?.number ?? runs.find(({ region }) => region === code)?.plmns[0];
+  const sample = (code: string) => (brand.phones ?? []).find(({ region }) => region === code)?.number ?? runs.find(({ region }) => region === code)?.plmns[0] ?? flies.find(({ region }) => region === code)?.iata[0];
   const back = kind ? { place, kind, type } : place && brand.regions.length > 1 ? { id: brand.id } : undefined;
   return (
     <>
@@ -136,6 +137,7 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
         <Fact label={words.website} values={brand.domains} href={(domain) => `https://${domain}`} />
         {!spread && <>
           <Fact label={words.phone} values={[...new Set(phones.map(({ number }) => number))]} href={(number) => `tel:${number}`} />
+          <Fact label={words.airlineCode} values={[...new Set(flies.flatMap(({ iata, icao }) => [...iata, ...icao]))]} />
           <Fact label={words.networkCode} values={[...new Set(runs.flatMap(({ plmns }) => plmns))]} />
           <Fact label={words.asNumber} values={[...new Set(runs.flatMap(({ asns }) => asns.map((asn) => `AS${asn}`)))]} />
         </>}

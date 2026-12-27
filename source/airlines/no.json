@@ -1,0 +1,18 @@
+{
+  "norwegian-air": {
+    "iata": [
+      "DY",
+      "DH"
+    ],
+    "icao": [
+      "NOZ",
+      "NAN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q215392",
+      "https://www.wikidata.org/wiki/Q56230193"
+    ],
+    "checked": "2026-12-27"
+  }
+}

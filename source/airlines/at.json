@@ -1,0 +1,28 @@
+{
+  "austrian": {
+    "iata": [
+      "OS"
+    ],
+    "icao": [
+      "AUA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q781770"
+    ],
+    "checked": "2026-12-27"
+  },
+  "easyjet": {
+    "iata": [
+      "EC"
+    ],
+    "icao": [
+      "EJU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.wikidata.org/wiki/Q33232651"
+    ],
+    "checked": "2026-12-27"
+  }
+}
