@@ -66,5 +66,15 @@
       "source": "https://paratus.africa/contact-us/",
       "checked": "2026-12-27"
     }
+  ],
+  "btc-bw": [
+    {
+      "number": "1333",
+      "use": [
+        "support"
+      ],
+      "source": "https://btc.bw/",
+      "checked": "2026-12-27"
+    }
   ]
 }

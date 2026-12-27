@@ -256,5 +256,15 @@
       "source": "https://virginmobile.pl/",
       "checked": "2026-12-27"
     }
+  ],
+  "vectra-pl": [
+    {
+      "number": "801080180",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vectra.pl/",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -110,5 +110,15 @@
       "source": "https://www.tescomobile.ie/",
       "checked": "2026-12-27"
     }
+  ],
+  "enet-ie": [
+    {
+      "number": "061274088",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.enet.ie/contact-directory/",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -102,5 +102,25 @@
       "source": "https://www.ibonmobile.com.tw/announcement/",
       "checked": "2026-12-27"
     }
+  ],
+  "taiwan-mobile": [
+    {
+      "number": "188",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.taiwanmobile.pt.customerservice&hl=en&gl=tw",
+      "checked": "2026-12-27"
+    }
+  ],
+  "homeplus-tw": [
+    {
+      "number": "024128811",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.homeplus.net.tw/cable/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

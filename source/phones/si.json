@@ -66,5 +66,15 @@
       "source": "https://novatel.si/",
       "checked": "2026-12-27"
     }
+  ],
+  "a1-si": [
+    {
+      "number": "040404040",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=si.mobil.info&hl=en&gl=si",
+      "checked": "2026-12-27"
+    }
   ]
 }

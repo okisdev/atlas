@@ -26,5 +26,15 @@
       "source": "https://www.vodafone.pf/",
       "checked": "2026-12-27"
     }
+  ],
+  "ora-pf": [
+    {
+      "number": "88888888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ora.pf/",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -36,5 +36,63 @@
       "source": "https://cd.liquidhome.tech/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "paratus": [
+    {
+      "number": "0834692984",
+      "use": [
+        "support"
+      ],
+      "source": "https://paratus.africa/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-cd": [
+    {
+      "number": "1999",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.cd/fr/assistance.html?filter=systemFolder:Assistance&kw=#contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodacom-cd": [
+    {
+      "number": "1111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodacom.cd/fr/particulier/contactez-nous/contact-nous",
+      "checked": "2026-12-27"
+    }
+  ],
+  "africell-cd": [
+    {
+      "number": "0910101010",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.africellcd.myafricell&hl=en&gl=cd",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1515",
+      "use": [
+        "support"
+      ],
+      "source": "https://arptc.gouv.cd/larptc-met-en-service-le-numero-court-unique-et-harmonise-1515-pour-acceder-aux-services-clients-des-operateurs-mobiles/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "airtel-cd": [
+    {
+      "number": "1515",
+      "use": [
+        "support"
+      ],
+      "source": "https://arptc.gouv.cd/larptc-met-en-service-le-numero-court-unique-et-harmonise-1515-pour-acceder-aux-services-clients-des-operateurs-mobiles/",
+      "checked": "2026-12-27"
+    }
   ]
 }

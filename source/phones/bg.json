@@ -58,5 +58,53 @@
       "source": "https://telekabel.bg/",
       "checked": "2026-12-27"
     }
+  ],
+  "a1-bg": [
+    {
+      "number": "088123",
+      "use": [
+        "support"
+      ],
+      "source": "https://help.a1.bg/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yettel-bg": [
+    {
+      "number": "089123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yettel.bg/bg/kontakti",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yettel.bg/bg/kontakti",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vivacom": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vivacom.bg/pomosht/kontakti",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ultranet-bg": [
+    {
+      "number": "0885511000",
+      "use": [
+        "support"
+      ],
+      "source": "https://ultranet.biz/",
+      "checked": "2026-12-27"
+    }
   ]
 }

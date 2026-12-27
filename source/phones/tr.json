@@ -124,5 +124,43 @@
       "source": "https://pttcell.com.tr/",
       "checked": "2026-12-27"
     }
+  ],
+  "vodafone-tr": [
+    {
+      "number": "05425420000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.com.tr/gizlilik-ve-guvenlik-politikalari",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "542",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.com.tr/gizlilik-ve-guvenlik-politikalari",
+      "checked": "2026-12-27"
+    }
+  ],
+  "teknotel": [
+    {
+      "number": "4441299",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.teknotel.com/tr/bize-ulasin/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "turkcell": [
+    {
+      "number": "532",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.turkcell.com.tr/hakkimizda/iletisim/bize-ulasin/detay",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -28,5 +28,15 @@
       "source": "https://www.mls.nc/",
       "checked": "2026-12-27"
     }
+  ],
+  "helia-nc": [
+    {
+      "number": "1000",
+      "use": [
+        "support"
+      ],
+      "source": "https://helia.nc/assistance",
+      "checked": "2026-12-27"
+    }
   ]
 }

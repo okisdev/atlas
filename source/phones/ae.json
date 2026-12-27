@@ -8,5 +8,25 @@
       "source": "https://www.virginmobile.ae/help/how-can-i-contact-virgin-mobile/",
       "checked": "2026-12-27"
     }
+  ],
+  "du-ae": [
+    {
+      "number": "155",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.du.ae/support/du-contactus",
+      "checked": "2026-12-27"
+    }
+  ],
+  "e-and-ae": [
+    {
+      "number": "101",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.eand.ae/en/c/etisalat-virtual-advisor.html",
+      "checked": "2026-12-27"
+    }
   ]
 }

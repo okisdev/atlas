@@ -332,5 +332,83 @@
       "source": "https://nextmobile.ru/",
       "checked": "2026-12-27"
     }
+  ],
+  "letai": [
+    {
+      "number": "88432222222",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=im.micro.dimm.tv.stb.tattelecomtv&hl=en&gl=ru",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mts-ru": [
+    {
+      "number": "88002500890",
+      "use": [
+        "support"
+      ],
+      "source": "https://support.mts.ru/contacts",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nauka-svyaz": [
+    {
+      "number": "84955029090",
+      "use": [
+        "support"
+      ],
+      "source": "https://naukanet.ru/contacts/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netone-ru": [
+    {
+      "number": "84956462800",
+      "use": [
+        "support"
+      ],
+      "source": "https://netone.ru/contacts",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sensat": [
+    {
+      "number": "88007070244",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sensat.ru/faq/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sever-telecom": [
+    {
+      "number": "84852316316",
+      "use": [
+        "support"
+      ],
+      "source": "https://biz.severtm.ru/contacts",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vtb-mobile": [
+    {
+      "number": "88006006800",
+      "use": [
+        "support"
+      ],
+      "source": "https://vtbmobile.ru/contacts/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "800",
+      "use": [
+        "support"
+      ],
+      "source": "https://vtbmobile.ru/contacts/",
+      "checked": "2026-12-27"
+    }
   ]
 }

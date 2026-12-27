@@ -78,5 +78,73 @@
       "source": "https://tellusmobil.se/",
       "checked": "2026-12-27"
     }
+  ],
+  "telenor-se": [
+    {
+      "number": "020222222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telenor.se/support/kontakta-oss/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telenor.se/support/kontakta-oss/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "net-at-once": [
+    {
+      "number": "0771404400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netatonce.se/kundservice",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tele2-se": [
+    {
+      "number": "90222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tele2.se/support/kontakta-oss",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bahnhof": [
+    {
+      "number": "0105100000",
+      "use": [
+        "support"
+      ],
+      "source": "https://bahnhof.se/privat/kundservice/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "comviq": [
+    {
+      "number": "0772212121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.comviq.se/hjalp/kontakta-oss",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fello-se": [
+    {
+      "number": "0770332222",
+      "use": [
+        "support"
+      ],
+      "source": "https://support.fello.se/sv/",
+      "checked": "2026-12-27"
+    }
   ]
 }

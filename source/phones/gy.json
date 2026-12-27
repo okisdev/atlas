@@ -18,5 +18,23 @@
       "source": "https://onecommgroup.com/gy/contact-us/",
       "checked": "2026-12-27"
     }
+  ],
+  "digicel": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/gy/en/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "6601000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/gy/en/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

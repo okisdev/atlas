@@ -176,5 +176,33 @@
       "source": "https://www.wmservice.com.do/",
       "checked": "2026-12-27"
     }
+  ],
+  "claro-do": [
+    {
+      "number": "8092201111",
+      "use": [
+        "support"
+      ],
+      "source": "https://soporte.claro.com.do/home",
+      "checked": "2026-12-27"
+    }
+  ],
+  "viva-do": [
+    {
+      "number": "8095037500",
+      "use": [
+        "support"
+      ],
+      "source": "https://viva.com.do/contacto/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "811",
+      "use": [
+        "support"
+      ],
+      "source": "https://viva.com.do/contacto/",
+      "checked": "2026-12-27"
+    }
   ]
 }

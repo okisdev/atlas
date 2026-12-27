@@ -294,5 +294,15 @@
       "source": "https://tescomobile.cz/",
       "checked": "2026-12-27"
     }
+  ],
+  "oskarta": [
+    {
+      "number": "800777730",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.oskarta.cz/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

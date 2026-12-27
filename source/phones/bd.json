@@ -136,5 +136,189 @@
       "source": "https://windstreamcommunication.net/",
       "checked": "2026-12-27"
     }
+  ],
+  "banglalink": [
+    {
+      "number": "01911304121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.banglalink.net/en/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "robi": [
+    {
+      "number": "01819400400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.robi.com.bd/en/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.robi.com.bd/en/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "teletalk": [
+    {
+      "number": "01500121121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.teletalk.com.bd/en/customer-care-center/call-center",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.teletalk.com.bd/en/customer-care-center/call-center",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hellotech-bd": [
+    {
+      "number": "09613100200",
+      "use": [
+        "support"
+      ],
+      "source": "https://hellotechbd.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "jadoo-broadband": [
+    {
+      "number": "16503",
+      "use": [
+        "support"
+      ],
+      "source": "https://jadoobroadband.com/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "09613016503",
+      "use": [
+        "support"
+      ],
+      "source": "https://jadoobroadband.com/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "link3": [
+    {
+      "number": "16335",
+      "use": [
+        "support"
+      ],
+      "source": "https://link3.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-communication-bd": [
+    {
+      "number": "01844088577",
+      "use": [
+        "support"
+      ],
+      "source": "https://orangebd.online/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "race-online": [
+    {
+      "number": "16590",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.race.net.bd/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "skynet-chowmuhani": [
+    {
+      "number": "01708581750",
+      "use": [
+        "support"
+      ],
+      "source": "https://skynetchowmuhani.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "skyview-online": [
+    {
+      "number": "09614310310",
+      "use": [
+        "support"
+      ],
+      "source": "https://skyviewonline.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stargate-bd": [
+    {
+      "number": "01933344499",
+      "use": [
+        "support"
+      ],
+      "source": "https://stargatebd.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "triangle-services": [
+    {
+      "number": "09666770444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.triangle.com.bd/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bracnet": [
+    {
+      "number": "16577",
+      "use": [
+        "support"
+      ],
+      "source": "https://bracnet.net/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "carnival-bd": [
+    {
+      "number": "09642363693",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.carnival.com.bd/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sam-online": [
+    {
+      "number": "09638646464",
+      "use": [
+        "support"
+      ],
+      "source": "https://samonline.com.bd/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "summit-communications": [
+    {
+      "number": "0255012664",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.summitcommunications.net/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

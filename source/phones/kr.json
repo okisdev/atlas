@@ -1,0 +1,96 @@
+{
+  "dlive-kr": [
+    {
+      "number": "16441100",
+      "use": [
+        "support"
+      ],
+      "source": "https://dlive.kr/front/home/MainAction.do?method=index",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sk-broadband": [
+    {
+      "number": "106",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bworld.co.kr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kt-m-mobile": [
+    {
+      "number": "18995000",
+      "use": [
+        "support"
+      ],
+      "source": "https://ktmmobile.com/main.do",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "114",
+      "use": [
+        "support"
+      ],
+      "source": "https://ktmmobile.com/main.do",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kt-skylife": [
+    {
+      "number": "15883002",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.skylife.co.kr/Main",
+      "checked": "2026-12-27"
+    }
+  ],
+  "liiv-m": [
+    {
+      "number": "15229999",
+      "use": [
+        "support"
+      ],
+      "source": "https://m.liivm.com/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "114",
+      "use": [
+        "support"
+      ],
+      "source": "https://m.liivm.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sk-7mobile": [
+    {
+      "number": "15990999",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sk7mobile.com/main.do",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "114",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sk7mobile.com/main.do",
+      "checked": "2026-12-27"
+    }
+  ],
+  "woori-mobile": [
+    {
+      "number": "01073721777",
+      "use": [
+        "support"
+      ],
+      "source": "https://woorimobile.kr/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

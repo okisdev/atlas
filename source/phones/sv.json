@@ -18,5 +18,15 @@
       "source": "https://movistar.com.sv/",
       "checked": "2026-12-27"
     }
+  ],
+  "tigo-sv": [
+    {
+      "number": "22074000",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.juvomobileinc.tigoshop.sv&hl=en&gl=sv",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -231,5 +231,25 @@
       "source": "https://wirelessnation.co.nz/contact-us/",
       "checked": "2026-12-27"
     }
+  ],
+  "tuatahi-first-fibre": [
+    {
+      "number": "0800342735",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tuatahifibre.co.nz/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "contact-energy": [
+    {
+      "number": "0800641502",
+      "use": [
+        "support"
+      ],
+      "source": "https://contact.co.nz/support/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

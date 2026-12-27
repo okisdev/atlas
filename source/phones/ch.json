@@ -236,5 +236,15 @@
       "source": "https://www.yallo.ch/de/contact",
       "checked": "2026-12-27"
     }
+  ],
+  "aldi-mobile-ch": [
+    {
+      "number": "0900959959",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.aldi-mobile.ch/support",
+      "checked": "2026-12-27"
+    }
   ]
 }

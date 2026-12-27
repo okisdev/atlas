@@ -8,5 +8,15 @@
       "source": "https://webstore.digicel.fr/fr/page/contactez-nous",
       "checked": "2026-12-27"
     }
+  ],
+  "dauphin-telecom": [
+    {
+      "number": "0801100555",
+      "use": [
+        "support"
+      ],
+      "source": "https://dauphintelecom.com/",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -146,5 +146,41 @@
       "source": "https://itel.vn/",
       "checked": "2026-12-27"
     }
+  ],
+  "gmobile-vn": [
+    {
+      "number": "0598247247",
+      "use": [
+        "support"
+      ],
+      "source": "https://gmobile.vn/lien-he",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1556",
+      "use": [
+        "support"
+      ],
+      "source": "https://gmobile.vn/lien-he",
+      "checked": "2026-12-27"
+    }
+  ],
+  "viettel-vn": [
+    {
+      "number": "18008098",
+      "use": [
+        "support"
+      ],
+      "source": "https://viettelstore.vn/tin-tuc/tong-dai-viettel-la-gi",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "198",
+      "use": [
+        "support"
+      ],
+      "source": "https://viettelstore.vn/tin-tuc/tong-dai-viettel-la-gi",
+      "checked": "2026-12-27"
+    }
   ]
 }

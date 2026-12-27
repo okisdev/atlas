@@ -26,5 +26,15 @@
       "source": "https://pmci.pw/",
       "checked": "2026-12-27"
     }
+  ],
+  "pncc-palau": [
+    {
+      "number": "611",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pnccpalau.com/",
+      "checked": "2026-12-27"
+    }
   ]
 }

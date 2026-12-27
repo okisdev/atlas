@@ -96,5 +96,43 @@
       "source": "https://www.selnet.az/",
       "checked": "2026-12-27"
     }
+  ],
+  "bakcell": [
+    {
+      "number": "0124988989",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bakcell.com/en/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bakcell.com/en/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nar-az": [
+    {
+      "number": "777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nar.az/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "katv1": [
+    {
+      "number": "012127",
+      "use": [
+        "support"
+      ],
+      "source": "https://katv1.az/",
+      "checked": "2026-12-27"
+    }
   ]
 }

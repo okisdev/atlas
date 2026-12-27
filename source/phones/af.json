@@ -116,5 +116,15 @@
       "source": "https://www.salaam.af/en/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "etisalat-af": [
+    {
+      "number": "888",
+      "use": [
+        "support"
+      ],
+      "source": "https://etisalat.af/index.php/en/support/customer-care",
+      "checked": "2026-12-27"
+    }
   ]
 }

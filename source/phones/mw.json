@@ -8,5 +8,15 @@
       "source": "https://www.mtl.mw/",
       "checked": "2026-12-27"
     }
+  ],
+  "simbanet": [
+    {
+      "number": "01772488",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simbanet.net/contact-simbanet",
+      "checked": "2026-12-27"
+    }
   ]
 }

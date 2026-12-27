@@ -38,5 +38,15 @@
       "source": "https://www.telone.co.zw/",
       "checked": "2026-12-27"
     }
+  ],
+  "telecel-zw": [
+    {
+      "number": "150",
+      "use": [
+        "support"
+      ],
+      "source": "https://telecel.co.zw/contact-us/",
+      "checked": "2026-12-27"
+    }
   ]
 }

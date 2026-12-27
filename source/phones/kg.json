@@ -1,0 +1,80 @@
+{
+  "aknet-kg": [
+    {
+      "number": "0312611155",
+      "use": [
+        "support"
+      ],
+      "source": "https://aknet.kg/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "elcat": [
+    {
+      "number": "0312664400",
+      "use": [
+        "support"
+      ],
+      "source": "https://elcat.kg/contacts/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "homeline-kg": [
+    {
+      "number": "0312387803",
+      "use": [
+        "support"
+      ],
+      "source": "https://homeline.kg/kontakty/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kyrgyztelecom": [
+    {
+      "number": "0997001812",
+      "use": [
+        "support"
+      ],
+      "source": "https://kt.kg/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1812",
+      "use": [
+        "support"
+      ],
+      "source": "https://kt.kg/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mega-line-kg": [
+    {
+      "number": "0312979888",
+      "use": [
+        "support"
+      ],
+      "source": "https://megaline.kg/klientam/adres-i-kontaktyi-ofisyi-prodazh/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "neotelecom-kg": [
+    {
+      "number": "0312976743",
+      "use": [
+        "support"
+      ],
+      "source": "https://neotelecom.kg/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "skynet-kg": [
+    {
+      "number": "0500794444",
+      "use": [
+        "support"
+      ],
+      "source": "https://skynet.kg/about#contacts",
+      "checked": "2026-12-27"
+    }
+  ]
+}

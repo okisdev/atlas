@@ -26,5 +26,15 @@
       "source": "https://www.yas.sn/particulier/assistance/",
       "checked": "2026-12-27"
     }
+  ],
+  "expresso-sn": [
+    {
+      "number": "301001000",
+      "use": [
+        "support"
+      ],
+      "source": "https://esales.expressotelecom.sn/osez/",
+      "checked": "2026-12-27"
+    }
   ]
 }

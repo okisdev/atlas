@@ -8,5 +8,45 @@
       "source": "https://www.swisscom.ch/en/residential.html",
       "checked": "2026-12-27"
     }
+  ],
+  "hoi-li": [
+    {
+      "number": "2331701",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hoi.li/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vestra-ict": [
+    {
+      "number": "2600101",
+      "use": [
+        "support"
+      ],
+      "source": "https://vestra.li/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dorfnetz": [
+    {
+      "number": "3773880",
+      "use": [
+        "support"
+      ],
+      "source": "https://dorfnetz.li/support/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "supranet-li": [
+    {
+      "number": "3774443",
+      "use": [
+        "support"
+      ],
+      "source": "https://supra.net/kontakt/",
+      "checked": "2026-12-27"
+    }
   ]
 }

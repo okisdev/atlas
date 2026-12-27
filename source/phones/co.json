@@ -104,5 +104,15 @@
       "source": "https://www.movilexito.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "partners-telecom-co": [
+    {
+      "number": "018000123213",
+      "use": [
+        "support"
+      ],
+      "source": "https://movilpt.co/contact/",
+      "checked": "2026-12-27"
+    }
   ]
 }

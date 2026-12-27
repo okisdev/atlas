@@ -54,5 +54,15 @@
       "source": "https://www.yoxo.ro/contact/",
       "checked": "2026-12-27"
     }
+  ],
+  "vodafone-ro": [
+    {
+      "number": "0372022222",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=ro.vodafone.mcare.android&hl=en&gl=ro",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -6,6 +6,8 @@ import { isDate, isOfficialSource } from '../validation.mjs';
 /** Mainland service numbers are outside the public numbering plan and arrive with and without the country code. */
 const mainland = /^(1\d{4}|9\d{4,7}|10\d{6}|[48]00\d{7}|0[1-9]\d{8,10})$/;
 const shortCode = /^\d{3,6}$/;
+/** Seven digit service numbers of Hong Kong, which every network connects. */
+const hongKong = /^1\d{6}$/;
 const uses = ['support', 'outbound', 'card-loss'];
 
 /** The international form of a national number, or undefined when it is not one as dialled inside the region. */
@@ -16,7 +18,9 @@ function international(region, number) {
 
 function isDialled(region, number) {
   if (typeof number !== 'string' || !/^\d+$/.test(number)) return false;
-  return region === 'cn' ? mainland.test(number) : shortCode.test(number) || international(region, number) !== undefined;
+  if (region === 'cn') return mainland.test(number);
+  if (region === 'hk' && hongKong.test(number)) return true;
+  return shortCode.test(number) || international(region, number) !== undefined;
 }
 
 /** Outside mainland China each network answers its short codes itself, so several carriers use the same one. */

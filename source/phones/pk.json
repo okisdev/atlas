@@ -182,5 +182,33 @@
       "source": "https://rox.com.pk/",
       "checked": "2026-12-27"
     }
+  ],
+  "sco-pk": [
+    {
+      "number": "355",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sco.gov.pk/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ufone": [
+    {
+      "number": "051111333200",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.ufoneselfcare&hl=en&gl=pk",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "333",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.ufoneselfcare&hl=en&gl=pk",
+      "checked": "2026-12-27"
+    }
   ]
 }

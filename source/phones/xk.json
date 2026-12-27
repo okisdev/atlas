@@ -98,5 +98,35 @@
       "source": "https://www.vistaonline.net/",
       "checked": "2026-12-27"
     }
+  ],
+  "ipko": [
+    {
+      "number": "049700700",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=tv.ipko.android&hl=en&gl=xk",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mts-xk": [
+    {
+      "number": "080019933",
+      "use": [
+        "support"
+      ],
+      "source": "https://mtsdoo.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kosnet": [
+    {
+      "number": "044592950",
+      "use": [
+        "support"
+      ],
+      "source": "https://kosnet.com/kontakti/",
+      "checked": "2026-12-27"
+    }
   ]
 }

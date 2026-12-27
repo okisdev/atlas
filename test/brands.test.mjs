@@ -136,7 +136,7 @@ test('mainland numbers are dialled both ways and Hong Kong numbers only in full'
 test('other numbers lose their trunk prefix abroad and short codes stay as they are', () => {
   assert.deepEqual(callerNumbers({ region: 'de', number: '08003301000' }), ['+498003301000']);
   assert.deepEqual(callerNumbers({ region: 'us', number: '8009220204' }), ['+18009220204']);
-  assert.deepEqual(callerNumbers({ region: 'hk', number: '1033' }), ['1033']);
+  for (const number of ['1033', '1833123']) assert.deepEqual(callerNumbers({ region: 'hk', number }), [number]);
 });
 
 test('carriers of one region may share a short code', () => {

@@ -8,5 +8,23 @@
       "source": "https://www.digicelpacific.com/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "neotel-nr": [
+    {
+      "number": "2222123",
+      "use": [
+        "support"
+      ],
+      "source": "https://neotel.nr/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://neotel.nr/",
+      "checked": "2026-12-27"
+    }
   ]
 }

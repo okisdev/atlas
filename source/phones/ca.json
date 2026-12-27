@@ -284,5 +284,381 @@
       "source": "https://www.virginplus.ca/en/support/contact-us.html",
       "checked": "2026-12-27"
     }
+  ],
+  "globalstar": [
+    {
+      "number": "8774525782",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.globalstar.com/en-ca/support-center",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ice-wireless": [
+    {
+      "number": "611",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.icewireless.com/complaints",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "8554747423",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.icewireless.com/complaints",
+      "checked": "2026-12-27"
+    }
+  ],
+  "iristel": [
+    {
+      "number": "8334747835",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.iristel.com/en-ca/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "rogers": [
+    {
+      "number": "8887643771",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.rogers.com/contact/mobile/connect-with-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sasktel": [
+    {
+      "number": "8007275835",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sasktel.com/about-us/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sogetel": [
+    {
+      "number": "8667643835",
+      "use": [
+        "support"
+      ],
+      "source": "https://sogetel.com/nous-joindre",
+      "checked": "2026-12-27"
+    }
+  ],
+  "altima-telecom": [
+    {
+      "number": "8668107940",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.altimatel.com:443/v3/contact?lang=en",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cablevision-qc": [
+    {
+      "number": "8005676353",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cablevision.qc.ca/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "can-com": [
+    {
+      "number": "8008803011",
+      "use": [
+        "support"
+      ],
+      "source": "https://can-com.com/Support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cogent": [
+    {
+      "number": "8777264368",
+      "use": [
+        "support"
+      ],
+      "source": "https://cogentco.com/en/customer-service",
+      "checked": "2026-12-27"
+    }
+  ],
+  "diallog": [
+    {
+      "number": "8884433876",
+      "use": [
+        "support"
+      ],
+      "source": "https://diallog.com/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "freedom-mobile": [
+    {
+      "number": "8779463184",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.freedommobile.ca/en-CA/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "611",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.freedommobile.ca/en-CA/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gtt": [
+    {
+      "number": "8335315110",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gtt.net/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "high-speed-crow": [
+    {
+      "number": "2044812769",
+      "use": [
+        "support"
+      ],
+      "source": "https://highspeedcrow.ca/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "northwestel": [
+    {
+      "number": "8884232333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nwtel.ca/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "qiniq": [
+    {
+      "number": "8776862888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.qiniq.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "standard-broadband": [
+    {
+      "number": "8665694147",
+      "use": [
+        "support"
+      ],
+      "source": "https://standardbroadband.ca/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "storm-internet": [
+    {
+      "number": "8662578676",
+      "use": [
+        "support"
+      ],
+      "source": "https://storm.ca/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tamaani": [
+    {
+      "number": "8888262264",
+      "use": [
+        "support"
+      ],
+      "source": "https://tamaani.ca/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "uniserve": [
+    {
+      "number": "8443953900",
+      "use": [
+        "support"
+      ],
+      "source": "https://uniserve.com/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "valley-fiber": [
+    {
+      "number": "8009585698",
+      "use": [
+        "support"
+      ],
+      "source": "https://valleyfiber.ca/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vianet-ca": [
+    {
+      "number": "8007880363",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vianet.ca/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "videotron": [
+    {
+      "number": "8773802611",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.videotron.com:443/en/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vmedia": [
+    {
+      "number": "8553338269",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vmedia.ca/en/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wtc-communications": [
+    {
+      "number": "8665476939",
+      "use": [
+        "support"
+      ],
+      "source": "https://wtccommunications.ca/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zayo": [
+    {
+      "number": "8663646033",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zayo.com/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "eeyou-mobile": [
+    {
+      "number": "8449224492",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.eeyoumobile.com/en/support/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "spot-satellite": [
+    {
+      "number": "8666517768",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.findmespot.com/en-ca/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ssi-canada": [
+    {
+      "number": "8447740060",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ssicanada.com/customer-care/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telesat": [
+    {
+      "number": "8002653074",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telesat.com/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cik-telecom": [
+    {
+      "number": "4168481517",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ciktel.com/ContactUs/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fongo": [
+    {
+      "number": "8555536646",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fongo.com/about/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hurontel": [
+    {
+      "number": "8773953800",
+      "use": [
+        "support"
+      ],
+      "source": "https://hurontel.on.ca/contactus.php",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wightman": [
+    {
+      "number": "8884772177",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wightman.ca/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wundle": [
+    {
+      "number": "8004331698",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wundle.ca/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dci-telecom": [
+    {
+      "number": "8668505679",
+      "use": [
+        "support"
+      ],
+      "source": "https://dcitelecom.ca/",
+      "checked": "2026-12-27"
+    }
   ]
 }

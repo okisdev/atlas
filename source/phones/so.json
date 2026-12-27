@@ -38,5 +38,25 @@
       "source": "https://www.hormuud.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "somtel": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://somtelnetwork.net/Contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telesom": [
+    {
+      "number": "637222222",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.innovii.mymarket.telesom&hl=en&gl=so",
+      "checked": "2026-12-27"
+    }
   ]
 }

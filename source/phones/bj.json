@@ -18,5 +18,25 @@
       "source": "https://isoceltelecom.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "mtn-bj": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.bj/helppersonal/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "celtiis": [
+    {
+      "number": "7373",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.celtiis.bj/",
+      "checked": "2026-12-27"
+    }
   ]
 }

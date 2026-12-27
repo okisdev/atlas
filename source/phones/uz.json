@@ -94,5 +94,35 @@
       "source": "https://www.oq.uz/en",
       "checked": "2026-12-27"
     }
+  ],
+  "ucell": [
+    {
+      "number": "931800000",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=uz.ucell.ucellmobile&hl=en&gl=uz",
+      "checked": "2026-12-27"
+    }
+  ],
+  "uztelecom": [
+    {
+      "number": "1099",
+      "use": [
+        "support"
+      ],
+      "source": "https://uztelecom.uz/uz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "humans-uz": [
+    {
+      "number": "1234",
+      "use": [
+        "support"
+      ],
+      "source": "https://humans.uz/uz/contacts/",
+      "checked": "2026-12-27"
+    }
   ]
 }

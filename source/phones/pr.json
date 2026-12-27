@@ -48,5 +48,35 @@
       "source": "https://osnetpr.net/",
       "checked": "2026-12-27"
     }
+  ],
+  "liberty-pr": [
+    {
+      "number": "7873553535",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.myliberty.care&hl=en&gl=pr",
+      "checked": "2026-12-27"
+    }
+  ],
+  "t-mobile": [
+    {
+      "number": "8009378997",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.t-mobilepr.com/plan-de-proteccion",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vpnet-pr": [
+    {
+      "number": "7876205950",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vpnet.net/",
+      "checked": "2026-12-27"
+    }
   ]
 }

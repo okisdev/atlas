@@ -66,5 +66,25 @@
       "source": "https://www.imowi.com.ar/",
       "checked": "2026-12-27"
     }
+  ],
+  "telecentro": [
+    {
+      "number": "08003229500",
+      "use": [
+        "support"
+      ],
+      "source": "https://ayuda.telecentro.com.ar/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "movistar-ar": [
+    {
+      "number": "08003210611",
+      "use": [
+        "support"
+      ],
+      "source": "https://ayuda.movistar.com.ar/pregunta/cuales-son-los-canales-de-contacto-con-movistar.html",
+      "checked": "2026-12-27"
+    }
   ]
 }

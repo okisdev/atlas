@@ -68,5 +68,15 @@
       "source": "https://www.racsa.go.cr/contactenos/",
       "checked": "2026-12-27"
     }
+  ],
+  "liberty-cr": [
+    {
+      "number": "1693",
+      "use": [
+        "support"
+      ],
+      "source": "https://libertycr.com/web/centro-de-ayuda/servicio-al-cliente",
+      "checked": "2026-12-27"
+    }
   ]
 }

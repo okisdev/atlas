@@ -18,5 +18,15 @@
       "source": "https://www.tigo.com.uy/empresas/emprendedores/contacto",
       "checked": "2026-12-27"
     }
+  ],
+  "claro-uy": [
+    {
+      "number": "08001611",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.claro.com.uy/personas/llamar-a-claro",
+      "checked": "2026-12-27"
+    }
   ]
 }

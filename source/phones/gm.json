@@ -54,5 +54,25 @@
       "source": "https://qcell.gm/support/",
       "checked": "2026-12-27"
     }
+  ],
+  "gamcel": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://gamcel.gm/prepaid-customers/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gamtel": [
+    {
+      "number": "4229999",
+      "use": [
+        "support"
+      ],
+      "source": "https://gamtel.gm/",
+      "checked": "2026-12-27"
+    }
   ]
 }

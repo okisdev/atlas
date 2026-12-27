@@ -202,5 +202,15 @@
       "source": "https://vnet.com.ve/servicio-al-cliente/",
       "checked": "2026-12-27"
     }
+  ],
+  "datanet-vzla": [
+    {
+      "number": "04126055300",
+      "use": [
+        "support"
+      ],
+      "source": "https://datanetvzla.com/",
+      "checked": "2026-12-27"
+    }
   ]
 }

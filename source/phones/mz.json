@@ -18,5 +18,25 @@
       "source": "https://tvcabo.mz/pt/contactos",
       "checked": "2026-12-27"
     }
+  ],
+  "movitel": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.movitel.co.mz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodacom-mz": [
+    {
+      "number": "84111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vm.co.mz/artigo/auto-megas",
+      "checked": "2026-12-27"
+    }
   ]
 }

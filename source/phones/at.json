@@ -126,5 +126,35 @@
       "source": "https://www.yooopi.at/",
       "checked": "2026-12-27"
     }
+  ],
+  "a1-at": [
+    {
+      "number": "0800664100",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=at.mobilkom.android.meina1&hl=en&gl=at",
+      "checked": "2026-12-27"
+    }
+  ],
+  "drei-at": [
+    {
+      "number": "0800303030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.drei.at/n/hilfe/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tchibo-mobil-at": [
+    {
+      "number": "06706701000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tchibo.at/c/mobilfunk",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -68,5 +68,25 @@
       "source": "https://www.yiga5.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "puntonet": [
+    {
+      "number": "1700786866",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.puntonet.ec/contacto-responsabilidad-social/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cnt-ec": [
+    {
+      "number": "1800100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=ec.gob.cnt.app.twa&hl=en&gl=ec",
+      "checked": "2026-12-27"
+    }
   ]
 }

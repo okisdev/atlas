@@ -8,5 +8,15 @@
       "source": "https://www.spmtelecom.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "globaltel-pm": [
+    {
+      "number": "400000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.globaltel-spm.com/f-q/",
+      "checked": "2026-12-27"
+    }
   ]
 }

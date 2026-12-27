@@ -730,5 +730,145 @@
       "source": "https://www.valuegb.com/service-site/ValueGB/tc/contact_us.jsp",
       "checked": "2026-12-27"
     }
+  ],
+  "three-hk": [
+    {
+      "number": "1033",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.three.com.hk/3Care/eng/index.jsp?lang=eng&appId=appCSNew",
+      "checked": "2026-12-27"
+    }
+  ],
+  "china-mobile-hk": [
+    {
+      "number": "12580",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/operators_information/telecommunications_services_providers/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "smartone": [
+    {
+      "number": "28802688",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/operators_information/telecommunications_services_providers/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hkbn": [
+    {
+      "number": "128100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/operators_information/telecommunications_services_providers/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "i-cable": [
+    {
+      "number": "1832832",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/operators_information/telecommunications_services_providers/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "club-sim": [
+    {
+      "number": "1833123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sun-mobile": [
+    {
+      "number": "1728942",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cmlink": [
+    {
+      "number": "39756662",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cuniq-hk": [
+    {
+      "number": "21221188",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "birdie-hk": [
+    {
+      "number": "21553313",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kartu-asik": [
+    {
+      "number": "171161",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "happy-telecom-hk": [
+    {
+      "number": "81991000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "shinetown": [
+    {
+      "number": "81084008",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "eaglesim": [
+    {
+      "number": "59851007",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
   ]
 }

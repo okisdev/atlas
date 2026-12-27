@@ -1,0 +1,42 @@
+{
+  "ezecom": [
+    {
+      "number": "085888181",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ezecom.com.kh/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mekongnet": [
+    {
+      "number": "015234501",
+      "use": [
+        "support"
+      ],
+      "source": "https://mekongnet.com.kh/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ppctv": [
+    {
+      "number": "023886888",
+      "use": [
+        "support"
+      ],
+      "source": "https://ppctv.com.kh/contact.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wicam": [
+    {
+      "number": "086288888",
+      "use": [
+        "support"
+      ],
+      "source": "https://wicam.com.kh/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

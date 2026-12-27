@@ -54,5 +54,15 @@
       "source": "https://ttl.tj/ru/contacts",
       "checked": "2026-12-27"
     }
+  ],
+  "zet-mobile": [
+    {
+      "number": "911110611",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.zet.ZET_MOBILE_app&hl=en&gl=tj",
+      "checked": "2026-12-27"
+    }
   ]
 }

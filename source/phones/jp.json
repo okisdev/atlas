@@ -208,5 +208,55 @@
       "source": "https://www.qtmobile.jp/",
       "checked": "2026-12-27"
     }
+  ],
+  "flets": [
+    {
+      "number": "0120116116",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ntt-west.co.jp/share/inquire.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "libmo": [
+    {
+      "number": "0120271146",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.libmo.jp/support/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mineo": [
+    {
+      "number": "0120977384",
+      "use": [
+        "support"
+      ],
+      "source": "https://support.mineo.jp/inquiry.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nuro": [
+    {
+      "number": "0570099118",
+      "use": [
+        "support"
+      ],
+      "source": "https://support.nuro.jp/faqsupport/nuro/web/knowledge6739.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sakura-mobile": [
+    {
+      "number": "0359375869",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sakuramobile.jp/contact/",
+      "checked": "2026-12-27"
+    }
   ]
 }

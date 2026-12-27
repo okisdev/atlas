@@ -1,0 +1,22 @@
+{
+  "cable-wireless-sc": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://cwseychelles.com/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "intelvision": [
+    {
+      "number": "4414243",
+      "use": [
+        "support"
+      ],
+      "source": "https://intelvision.sc/support/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

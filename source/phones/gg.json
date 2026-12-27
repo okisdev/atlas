@@ -8,5 +8,25 @@
       "source": "https://www.sure.com/guernsey/contact-us/",
       "checked": "2026-12-27"
     }
+  ],
+  "jt-global": [
+    {
+      "number": "01481882882",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jtglobal.com/jthelp/opening-hours/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "homenet-ci": [
+    {
+      "number": "01481666660",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.homenetci.com/guernsey/contact-us/",
+      "checked": "2026-12-27"
+    }
   ]
 }

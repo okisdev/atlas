@@ -122,5 +122,33 @@
       "source": "https://wifinepal.com.np/",
       "checked": "2026-12-27"
     }
+  ],
+  "ncell": [
+    {
+      "number": "9809005000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ncell.com.np/en/individual/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "9005",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ncell.com.np/en/individual/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "worldlink-np": [
+    {
+      "number": "9801523051",
+      "use": [
+        "support"
+      ],
+      "source": "https://worldlink.com.np/",
+      "checked": "2026-12-27"
+    }
   ]
 }

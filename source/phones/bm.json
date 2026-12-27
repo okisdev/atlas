@@ -28,5 +28,15 @@
       "source": "https://www.telebermuda.com/",
       "checked": "2026-12-27"
     }
+  ],
+  "digicel": [
+    {
+      "number": "4415005000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/bm/en/legal/digicelplus-price-adjustment-2026",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -48,5 +48,35 @@
       "source": "https://www.cuniq.sg/en/home/",
       "checked": "2026-12-27"
     }
+  ],
+  "starhub": [
+    {
+      "number": "68201633",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.starhub.csselfhelp&hl=en&gl=sg",
+      "checked": "2026-12-27"
+    }
+  ],
+  "circles-life": [
+    {
+      "number": "87420343",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.circles.selfcare&hl=en&gl=SG",
+      "checked": "2026-12-27"
+    }
+  ],
+  "giga-sg": [
+    {
+      "number": "88905681",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.starhub.giga&hl=en&gl=SG",
+      "checked": "2026-12-27"
+    }
   ]
 }

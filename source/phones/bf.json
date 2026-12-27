@@ -28,5 +28,15 @@
       "source": "https://www.telecelfaso.bf/assistance/",
       "checked": "2026-12-27"
     }
+  ],
+  "orange-bf": [
+    {
+      "number": "121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.bf/fr/listing-assistance.html?filter=systemFolder:Assistance&kw=",
+      "checked": "2026-12-27"
+    }
   ]
 }

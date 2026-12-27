@@ -28,5 +28,25 @@
       "source": "https://www.vox.com.py/",
       "checked": "2026-12-27"
     }
+  ],
+  "wind-net-py": [
+    {
+      "number": "0972577777",
+      "use": [
+        "support"
+      ],
+      "source": "https://windnet.com.py/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "personal-py": [
+    {
+      "number": "0212177000",
+      "use": [
+        "support"
+      ],
+      "source": "https://personalpay.com.py/",
+      "checked": "2026-12-27"
+    }
   ]
 }

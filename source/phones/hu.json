@@ -16,5 +16,43 @@
       "source": "https://2connect.hu/kapcsolat",
       "checked": "2026-12-27"
     }
+  ],
+  "vidanet": [
+    {
+      "number": "1203",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vidanet.hu/kapcsolat",
+      "checked": "2026-12-27"
+    }
+  ],
+  "znet-telekom": [
+    {
+      "number": "1277",
+      "use": [
+        "support"
+      ],
+      "source": "https://zt.hu/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netfone-hu": [
+    {
+      "number": "0618781800",
+      "use": [
+        "support"
+      ],
+      "source": "https://netfone.hu/kapcsolat",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1250",
+      "use": [
+        "support"
+      ],
+      "source": "https://netfone.hu/kapcsolat",
+      "checked": "2026-12-27"
+    }
   ]
 }

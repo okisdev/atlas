@@ -98,5 +98,15 @@
       "source": "https://globetel.fi/",
       "checked": "2026-12-27"
     }
+  ],
+  "cinia": [
+    {
+      "number": "0293008720",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cinia.fi/asiakastuki",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -460,5 +460,45 @@
       "source": "https://www.winsim.de/",
       "checked": "2026-12-27"
     }
+  ],
+  "1und1": [
+    {
+      "number": "07219600",
+      "use": [
+        "support"
+      ],
+      "source": "https://dsl.1und1.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "1und1-versatel": [
+    {
+      "number": "08008040200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1und1.net/business-kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nettokom": [
+    {
+      "number": "01771711415",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nettokom.de/service/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tchibo-mobil-de": [
+    {
+      "number": "040605900095",
+      "use": [
+        "support"
+      ],
+      "source": "https://tchibo-mobil.de/kundenservice",
+      "checked": "2026-12-27"
+    }
   ]
 }

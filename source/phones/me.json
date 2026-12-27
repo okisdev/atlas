@@ -8,5 +8,15 @@
       "source": "https://mtel.me/",
       "checked": "2026-12-27"
     }
+  ],
+  "telemach-me": [
+    {
+      "number": "1800",
+      "use": [
+        "support"
+      ],
+      "source": "https://telemach.me/",
+      "checked": "2026-12-27"
+    }
   ]
 }

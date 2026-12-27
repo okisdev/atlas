@@ -18,5 +18,15 @@
       "source": "https://stoinet.com/support",
       "checked": "2026-12-27"
     }
+  ],
+  "orange-yt": [
+    {
+      "number": "3900",
+      "use": [
+        "support"
+      ],
+      "source": "https://mayotte.orange.fr/portail/",
+      "checked": "2026-12-27"
+    }
   ]
 }

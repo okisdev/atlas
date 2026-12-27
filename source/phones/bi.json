@@ -18,5 +18,15 @@
       "source": "https://econet.bi/",
       "checked": "2026-12-27"
     }
+  ],
+  "lumitel": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://lumitel.bi/",
+      "checked": "2026-12-27"
+    }
   ]
 }

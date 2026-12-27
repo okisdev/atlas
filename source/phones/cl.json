@@ -84,5 +84,25 @@
       "source": "https://www.virginmobile.cl/",
       "checked": "2026-12-27"
     }
+  ],
+  "claro-cl": [
+    {
+      "number": "800171171",
+      "use": [
+        "support"
+      ],
+      "source": "https://centrodeayudaonline.clarochile.cl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "movistar-cl": [
+    {
+      "number": "6006003000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.subtel.gob.cl/hoy-parte-multibandasae-aca-hay-11-cosas-que-tienes-que-saber/",
+      "checked": "2026-12-27"
+    }
   ]
 }

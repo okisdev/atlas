@@ -1,0 +1,30 @@
+{
+  "safaricom-et": [
+    {
+      "number": "0799000700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.safaricom.et/en/help-and-support/support/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.safaricom.et/en/help-and-support/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ethio-telecom": [
+    {
+      "number": "0115510500",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.ethiotelecom.myethiotel&hl=en&gl=et",
+      "checked": "2026-12-27"
+    }
+  ]
+}

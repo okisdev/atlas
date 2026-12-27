@@ -18,5 +18,23 @@
       "source": "https://www.telesur.sr/contact/",
       "checked": "2026-12-27"
     }
+  ],
+  "digicel": [
+    {
+      "number": "8190000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/sr/nl/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/sr/nl/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

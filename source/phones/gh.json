@@ -18,5 +18,25 @@
       "source": "https://www.telesol.com.gh/contact-us",
       "checked": "2026-12-27"
     }
+  ],
+  "at-gh": [
+    {
+      "number": "0277551000",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.airteltigo.app&hl=en&gl=gh",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telecel-gh": [
+    {
+      "number": "0505555111",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.myvodafone.app&hl=en&gl=gh",
+      "checked": "2026-12-27"
+    }
   ]
 }
