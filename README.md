@@ -19,6 +19,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Service networks | `networks/services/telegram.txt` | Read the addresses that a service publishes, one CIDR per line |
 | Country networks | `networks/countries/hk.txt` | Read the addresses in use in a territory, one CIDR per line |
 | Carrier networks | `networks/carriers/hkt.txt` | Read the addresses that the AS numbers of a carrier announce, one CIDR per line |
+| Address lookup | `https://ruleset.harisfox.com/ip/203.198.7.66` | Find the country, the network, the carrier and the service of an address |
 | Contacts | `contacts/all.vcf` | Import brand numbers so a phone names the caller |
 | Protected hosts | `protected.json` | Identify hosts that must remain reachable and the reasons they are protected |
 

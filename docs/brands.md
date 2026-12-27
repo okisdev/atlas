@@ -42,6 +42,14 @@ The choice of networks draws on the per network user estimates of APNIC Labs.
 - The networks of a carrier include those of companies that connect through it. An address there identifies the network and not the subscriber.
 - A carrier has no file when it has no AS number or its AS numbers announce nothing, which is common for virtual operators. Use the file of its host.
 
+`https://ruleset.harisfox.com/ip/<address>` looks up one IPv4 or IPv6 address. Every field but `ip` is `null` when it is unknown, as for private addresses. Text that is not an address answers with status 400.
+
+```json
+{"ip":"203.198.7.66","country":"hk","asn":4760,"network":"HKT Limited","carrier":"hkt","service":null}
+```
+
+`network` is the name of the AS, `carrier` the `id` that holds it and `service` the `id` that publishes the address as its own. To look up addresses without sending them, read `networks/lookup/index.json`. It lists under `4` and `6` the first address of every chunk in hex. The chunk `networks/lookup/<4 or 6>-<first address>.json` holds `rows` of a first address, a country, an AS number and a service. A row lasts until the next one starts.
+
 The country and AS tables are in the public domain. The files follow them weekly.
 
 ## Contacts

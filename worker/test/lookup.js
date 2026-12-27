@@ -1,0 +1,75 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import { readNames, readTable } from '../../scripts/networks.mjs';
+import { lookupFiles } from '../../src/tables.mjs';
+import worker from '../src/index.ts';
+
+const countries = readTable('10.0.0.0,10.0.0.255,hk\n10.0.1.0,10.0.1.255,sg\n2001:db8::,2001:db8:0:ffff:ffff:ffff:ffff:ffff,jp\nffff:ffff:ffff:ffff:ffff:ffff:ffff:0,ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff,us');
+const table = '10.0.0.128,10.0.1.127,64500,"Example, Inc."\n255.255.255.0,255.255.255.255,64501,Edge';
+const services = readTable('10.0.1.0,10.0.1.0,example');
+const files = lookupFiles([countries, readTable(table), services], readNames(table), [{ id: 'example-mobile', asns: [64500] }]);
+
+const assets = (entries) => ({
+  async fetch(request) {
+    const content = entries.get(new URL(request.url).pathname.replace('/latest/networks/', ''));
+    return content === undefined ? new Response(null, { status: 404 }) : new Response(content);
+  },
+});
+const ask = (address, { entries = files, method = 'GET' } = {}) =>
+  worker.fetch(new Request(`https://ruleset.harisfox.com/ip/${address}`, { method }), { ASSETS: assets(entries) });
+
+const nothing = { country: null, asn: null, network: null, carrier: null, service: null };
+const example = { asn: 64500, network: 'Example, Inc.', carrier: 'example-mobile' };
+for (const [address, answer] of [
+  ['0.0.0.0', nothing],
+  ['10.0.0.127', { ...nothing, country: 'hk' }],
+  ['10.0.0.128', { ...nothing, country: 'hk', ...example }],
+  ['10.0.1.0', { country: 'sg', ...example, service: 'example' }],
+  ['10.0.1.1', { ...nothing, country: 'sg', ...example }],
+  ['10.0.1.128', { ...nothing, country: 'sg' }],
+  ['10.0.2.0', nothing],
+  ['255.255.255.255', { ...nothing, asn: 64501, network: 'Edge' }],
+  ['::', nothing],
+  ['2001:db8::1', { ...nothing, country: 'jp' }],
+  ['2001:db8:1::', nothing],
+  ['ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff', { ...nothing, country: 'us' }],
+]) {
+  test(`looks up ${address}`, async () => {
+    const response = await ask(address);
+    assert.equal(response.status, 200);
+    assert.equal(response.headers.get('Access-Control-Allow-Origin'), '*');
+    assert.deepEqual(await response.json(), { ip: address, ...answer });
+  });
+}
+
+test('an address may be encoded or written out in full', async () => {
+  for (const address of ['2001%3Adb8%3A%3A1', '2001:0DB8:0:0:0:0:0:1']) assert.equal((await (await ask(address)).json()).ip, '2001:db8::1');
+});
+
+test('anything else is not an address', async () => {
+  for (const text of ['', '1.2.3', '1.2.3.256', '01.2.3.4', '10.0.0.0/8', 'example.org', '::1%25en0', '%', '1::2::3']) {
+    const response = await ask(text);
+    assert.equal(response.status, 400, text);
+    assert.equal(response.headers.get('Cache-Control'), 'no-store');
+  }
+});
+
+test('missing tables are an error and not an unknown address', async () => {
+  assert.equal((await ask('10.0.0.1', { entries: new Map() })).status, 503);
+  assert.equal((await ask('10.0.0.1', { entries: new Map([['lookup/index.json', files.get('lookup/index.json')]]) })).status, 503);
+});
+
+test('HEAD answers without a body and other methods are refused', async () => {
+  assert.equal(await (await ask('10.0.0.1', { method: 'HEAD' })).text(), '');
+  assert.equal((await ask('10.0.0.1', { method: 'POST' })).status, 405);
+});
+
+test('every chunk is reached at its edges', async () => {
+  const rows = Array.from({ length: 5000 }, (_, index) => ({ family: 4, first: BigInt(index * 2), last: BigInt(index * 2), value: String(index) }));
+  const entries = lookupFiles([[], rows, []], new Map(), []);
+  assert.equal(JSON.parse(entries.get('lookup/index.json'))[4].length, 5);
+  for (const index of [0, 999, 1000, 1001, 2000, 4999]) {
+    const at = `0.0.${(index * 2) >> 8}.${(index * 2) & 255}`;
+    assert.equal((await (await ask(at, { entries })).json()).asn, index, at);
+  }
+});
