@@ -1,0 +1,108 @@
+{
+  "al-jazeera-telecom": [
+    {
+      "number": "6055",
+      "use": [
+        "support"
+      ],
+      "source": "https://jt.iq/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "asiacell": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.asiacell.com/personal/support/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "252",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.asiacell.com/personal/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "halasat": [
+    {
+      "number": "07833406960",
+      "use": [
+        "support"
+      ],
+      "source": "https://halasat.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "iq-online": [
+    {
+      "number": "07705600000",
+      "use": [
+        "support"
+      ],
+      "source": "https://iqonline.com/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kurdistan-net": [
+    {
+      "number": "07507772222",
+      "use": [
+        "support"
+      ],
+      "source": "https://knet-telecom.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nbtel-iq": [
+    {
+      "number": "6337",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nbtel.iq/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "07515321065",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nbtel.iq/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "soft-storm": [
+    {
+      "number": "07834498290",
+      "use": [
+        "support"
+      ],
+      "source": "https://stormnetwork.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "supercell-iq": [
+    {
+      "number": "6033",
+      "use": [
+        "support"
+      ],
+      "source": "https://supercell.iq/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zain-iq": [
+    {
+      "number": "107",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.iq.zain.com/ar/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ]
+}

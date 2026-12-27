@@ -1,0 +1,30 @@
+{
+  "high-speed-sy": [
+    {
+      "number": "0950535436",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.highspeed-sy.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "syriatel": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.syriatel.sy/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0933222111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.syriatel.sy/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

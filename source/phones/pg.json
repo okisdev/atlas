@@ -1,0 +1,58 @@
+{
+  "digicel-pacific": [
+    {
+      "number": "72222123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelpacific.com/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "png-dataco": [
+    {
+      "number": "3133900",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pngdataco.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telikom-png": [
+    {
+      "number": "1555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telikom.com.pg/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "76003555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telikom.com.pg/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-pg": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://vodafone.com.pg/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "81030123",
+      "use": [
+        "support"
+      ],
+      "source": "https://vodafone.com.pg/help",
+      "checked": "2026-12-27"
+    }
+  ]
+}

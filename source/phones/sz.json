@@ -1,0 +1,32 @@
+{
+  "eswatini-mobile": [
+    {
+      "number": "79011000",
+      "use": [
+        "support"
+      ],
+      "source": "https://eswatinimobile.co.sz/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "jenny-internet-sz": [
+    {
+      "number": "24113270",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jenny.co.sz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtn-sz": [
+    {
+      "number": "922",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.co.sz/contact/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

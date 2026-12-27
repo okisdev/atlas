@@ -1,0 +1,40 @@
+{
+  "canalbox-cd": [
+    {
+      "number": "0844493444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.canalbox.cd/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "konnect-africa": [
+    {
+      "number": "0892071111",
+      "use": [
+        "support"
+      ],
+      "source": "https://africa.konnect.com/en/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "liquid-home-cd": [
+    {
+      "number": "4757",
+      "use": [
+        "support"
+      ],
+      "source": "https://cd.liquidhome.tech/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0903003900",
+      "use": [
+        "support"
+      ],
+      "source": "https://cd.liquidhome.tech/contact-us",
+      "checked": "2026-12-27"
+    }
+  ]
+}

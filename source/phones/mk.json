@@ -1,0 +1,102 @@
+{
+  "inel-mk": [
+    {
+      "number": "043550550",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.inel.mk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kabelnet-mk": [
+    {
+      "number": "048550550",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kabelnet.mk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "makedonski-telekom": [
+    {
+      "number": "122",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telekom.mk/kontakt-i-servis",
+      "checked": "2026-12-27"
+    }
+  ],
+  "multimedia-network-mk": [
+    {
+      "number": "042215119",
+      "use": [
+        "support"
+      ],
+      "source": "https://multimedia.net.mk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "neotel-mk": [
+    {
+      "number": "025511155",
+      "use": [
+        "support"
+      ],
+      "source": "https://neotel.mk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "signal-net-mk": [
+    {
+      "number": "031446611",
+      "use": [
+        "support"
+      ],
+      "source": "https://signalnet.mk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telenet-mk": [
+    {
+      "number": "044520999",
+      "use": [
+        "support"
+      ],
+      "source": "https://telenet.com.mk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "green-mobile-mk": [
+    {
+      "number": "073173173",
+      "use": [
+        "support"
+      ],
+      "source": "https://greenmobile.mk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtel-mk": [
+    {
+      "number": "15010",
+      "use": [
+        "support"
+      ],
+      "source": "https://mtel.mk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telekabel-mk": [
+    {
+      "number": "074747474",
+      "use": [
+        "support"
+      ],
+      "source": "https://telekabel.com.mk/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

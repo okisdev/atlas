@@ -1,0 +1,22 @@
+{
+  "canalbox-bj": [
+    {
+      "number": "7044",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.canalbox.bj/contactez-nous/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "isocel": [
+    {
+      "number": "7227",
+      "use": [
+        "support"
+      ],
+      "source": "https://isoceltelecom.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

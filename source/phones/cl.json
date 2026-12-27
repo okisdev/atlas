@@ -1,0 +1,88 @@
+{
+  "entel-cl": [
+    {
+      "number": "103",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.entel.cl/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "6003600103",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.entel.cl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ifx-networks": [
+    {
+      "number": "224212504",
+      "use": [
+        "support"
+      ],
+      "source": "https://ifxnetworks.com/contacto",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wom-cl": [
+    {
+      "number": "6006001106",
+      "use": [
+        "support"
+      ],
+      "source": "https://wom.cl/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "103",
+      "use": [
+        "support"
+      ],
+      "source": "https://wom.cl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gtd-cl": [
+    {
+      "number": "6009505000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gtd.cl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mundo-cl": [
+    {
+      "number": "6009100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tumundo.cl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telsur": [
+    {
+      "number": "6008004000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telsur.cl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "virgin-mobile-cl": [
+    {
+      "number": "229751100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.virginmobile.cl/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

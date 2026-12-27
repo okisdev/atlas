@@ -1,0 +1,30 @@
+{
+  "sabafon": [
+    {
+      "number": "211",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sabafon.com/contact/Usefull",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0711111211",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sabafon.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yemen-mobile": [
+    {
+      "number": "0777777777",
+      "use": [
+        "support"
+      ],
+      "source": "https://yemenmobile.com.ye/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

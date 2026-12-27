@@ -1,0 +1,130 @@
+{
+  "dtel-br": [
+    {
+      "number": "08000012008",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dtel.com.br/home",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hughesnet-br": [
+    {
+      "number": "08008894000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hughesnet.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "leste-telecom": [
+    {
+      "number": "2120201300",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lestetelecom.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nio-internet": [
+    {
+      "number": "08000011000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.niointernet.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tely-br": [
+    {
+      "number": "08007312020",
+      "use": [
+        "support"
+      ],
+      "source": "https://tely.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tim-br": [
+    {
+      "number": "144",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tim.com.br/rj/ajuda",
+      "checked": "2026-12-27"
+    }
+  ],
+  "unifique": [
+    {
+      "number": "10580",
+      "use": [
+        "support"
+      ],
+      "source": "https://unifique.com.br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "viasat": [
+    {
+      "number": "08005911809",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.viasat.com/pt-br/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "datora": [
+    {
+      "number": "08008871599",
+      "use": [
+        "support"
+      ],
+      "source": "https://datora.net/en/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "intercel": [
+    {
+      "number": "30034070",
+      "use": [
+        "support"
+      ],
+      "source": "https://ajuda.inter.co/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "08009400007",
+      "use": [
+        "support"
+      ],
+      "source": "https://ajuda.inter.co/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "proxxima": [
+    {
+      "number": "08000831155",
+      "use": [
+        "support"
+      ],
+      "source": "https://proxxima.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telecall": [
+    {
+      "number": "2130301010",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telecall.com/contato/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,140 @@
+{
+  "aamra-networks": [
+    {
+      "number": "09666715715",
+      "use": [
+        "support"
+      ],
+      "source": "https://aamranetworks.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "agni-systems": [
+    {
+      "number": "16620",
+      "use": [
+        "support"
+      ],
+      "source": "https://agni.com/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "09606100206",
+      "use": [
+        "support"
+      ],
+      "source": "https://agni.com/support-form/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "amber-it": [
+    {
+      "number": "09611123123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.amberit.com.bd/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bijoy-online": [
+    {
+      "number": "09638227788",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bijoy.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "business-network-bd": [
+    {
+      "number": "01955561880",
+      "use": [
+        "support"
+      ],
+      "source": "https://bnet-bd.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "business-zone-bd": [
+    {
+      "number": "01977721358",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.businesszoneltd.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "delta-bd": [
+    {
+      "number": "09611678064",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.deltasoftwareandcommunication.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "discovery-internet-bd": [
+    {
+      "number": "09638336633",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.discoverynetbd.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dot-internet": [
+    {
+      "number": "09639121121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dotinternetbd.com/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "icc-bd": [
+    {
+      "number": "09639123123",
+      "use": [
+        "support"
+      ],
+      "source": "https://icc.com.bd/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ip-communications-bd": [
+    {
+      "number": "01958345710",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ipcommunicationsbd.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "level3-bd": [
+    {
+      "number": "08000123123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.level3carrier.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "windstream-bd": [
+    {
+      "number": "09611400200",
+      "use": [
+        "support"
+      ],
+      "source": "https://windstreamcommunication.net/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

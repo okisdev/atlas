@@ -1,0 +1,50 @@
+{
+  "eutel": [
+    {
+      "number": "3182210",
+      "use": [
+        "support"
+      ],
+      "source": "https://eutelnv.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "flamingo-tv": [
+    {
+      "number": "7178512",
+      "use": [
+        "support"
+      ],
+      "source": "https://flamingotv.com/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "satel-bq": [
+    {
+      "number": "4163211",
+      "use": [
+        "support"
+      ],
+      "source": "https://satelnv.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telbo": [
+    {
+      "number": "9212",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telbo.net/contact/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "7157070",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telbo.net/contact/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

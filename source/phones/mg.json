@@ -1,0 +1,32 @@
+{
+  "blueline-mg": [
+    {
+      "number": "0202332028",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.blueline.mg/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-mg": [
+    {
+      "number": "0323232204",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.mg/fr/assistance.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yas-mg": [
+    {
+      "number": "0340000808",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yas.mg/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "digicel-pacific": [
+    {
+      "number": "7003123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelpacific.com/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fintel": [
+    {
+      "number": "08003315718",
+      "use": [
+        "support"
+      ],
+      "source": "https://fintel.com.fj/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

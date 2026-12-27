@@ -1,0 +1,12 @@
+{
+  "telecom-niue": [
+    {
+      "number": "4000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telecomniue.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

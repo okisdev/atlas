@@ -1,0 +1,224 @@
+{
+  "fiber-sor": [
+    {
+      "number": "96757575",
+      "use": [
+        "support"
+      ],
+      "source": "https://fibersor.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "globalconnect-no": [
+    {
+      "number": "38990100",
+      "use": [
+        "support"
+      ],
+      "source": "https://globalconnect.no/kundeservice/kontakt-oss/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ice-no": [
+    {
+      "number": "21000000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ice.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lyse-no": [
+    {
+      "number": "51908090",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lyse.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nextgentel": [
+    {
+      "number": "98707979",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nextgentel.no/kontakt-oss",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nte-no": [
+    {
+      "number": "74150200",
+      "use": [
+        "support"
+      ],
+      "source": "https://nte.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "svorka": [
+    {
+      "number": "97912222",
+      "use": [
+        "support"
+      ],
+      "source": "https://svorka.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telia-no": [
+    {
+      "number": "92405050",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telia.no/hjelp/kontakt-oss/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "teneo-no": [
+    {
+      "number": "76118000",
+      "use": [
+        "support"
+      ],
+      "source": "https://teneo.no/kontakt-oss/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tussa": [
+    {
+      "number": "70046300",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tussa.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "chilimobil-no": [
+    {
+      "number": "91502445",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.chilimobil.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "com4": [
+    {
+      "number": "94049404",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.com4.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fjordkraft-mobil": [
+    {
+      "number": "55526700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fjordkraft.no/mobil/kundeservice/mobil-reparasjon/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mycall-no": [
+    {
+      "number": "06160",
+      "use": [
+        "support"
+      ],
+      "source": "https://mycall.no/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "96706160",
+      "use": [
+        "support"
+      ],
+      "source": "https://mycall.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "phonero": [
+    {
+      "number": "04500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.phonero.no/kontakt-oss",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "94004500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.phonero.no/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "plussmobil": [
+    {
+      "number": "21897789",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.plussmobil.no/kundeservice",
+      "checked": "2026-12-27"
+    }
+  ],
+  "saga-mobil": [
+    {
+      "number": "91769000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sagamobil.no/kontakt-oss-privat/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "03678",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sagamobil.no/kundeservice-priv/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telavox-no": [
+    {
+      "number": "23650001",
+      "use": [
+        "support"
+      ],
+      "source": "https://telavox.no/support/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "unifon-no": [
+    {
+      "number": "05015",
+      "use": [
+        "support"
+      ],
+      "source": "https://unifon.no/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "38603200",
+      "use": [
+        "support"
+      ],
+      "source": "https://unifon.no/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

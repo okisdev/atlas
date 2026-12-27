@@ -1,0 +1,170 @@
+{
+  "allo-my": [
+    {
+      "number": "1300388000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.allo.my/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "altel-my": [
+    {
+      "number": "0383136988",
+      "use": [
+        "support"
+      ],
+      "source": "https://altel.my/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "astro-my": [
+    {
+      "number": "0395433838",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.astro.com.my/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "celcomdigi": [
+    {
+      "number": "0163331111",
+      "use": [
+        "support"
+      ],
+      "source": "https://help.celcomdigi.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "maxis": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.maxis.com.my/en/contact-us/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1800821123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.maxis.com.my/en/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telekom-malaysia": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tm.com.my/corporate/corporate-contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0322411290",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tm.com.my/corporate/corporate-contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "unifi-my": [
+    {
+      "number": "0321063001",
+      "use": [
+        "support"
+      ],
+      "source": "https://unifi.com.my/support/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://unifi.com.my/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hotlink-my": [
+    {
+      "number": "1300820120",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hotlink.com.my/en/home/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hotlink.com.my/en/home/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mcalls": [
+    {
+      "number": "01131196886",
+      "use": [
+        "support"
+      ],
+      "source": "https://mcalls.asia/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "redone-my": [
+    {
+      "number": "1300110088",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.redonemobile.com.my/en/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tune-talk": [
+    {
+      "number": "13100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tunetalk.com/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0327717000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tunetalk.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "xox-my": [
+    {
+      "number": "0378000033",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.onexox.my/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1300888010",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.onexox.my/contact-us",
+      "checked": "2026-12-27"
+    }
+  ]
+}

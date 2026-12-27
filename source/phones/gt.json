@@ -1,0 +1,42 @@
+{
+  "cabelnet-gt": [
+    {
+      "number": "24704600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cabelnet.com.gt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "intercable-gt": [
+    {
+      "number": "24296330",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.intercableguatemala.com/contacto",
+      "checked": "2026-12-27"
+    }
+  ],
+  "megared-gt": [
+    {
+      "number": "24704700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.megared.com.gt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nortevision-gt": [
+    {
+      "number": "22147900",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nortevision.net/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

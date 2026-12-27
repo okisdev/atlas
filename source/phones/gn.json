@@ -1,0 +1,32 @@
+{
+  "areeba-gn": [
+    {
+      "number": "8800",
+      "use": [
+        "support"
+      ],
+      "source": "https://areeba.gn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "eti-gn": [
+    {
+      "number": "654840424",
+      "use": [
+        "support"
+      ],
+      "source": "https://eti.net.gn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mouna": [
+    {
+      "number": "628340101",
+      "use": [
+        "support"
+      ],
+      "source": "https://mounagroup.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

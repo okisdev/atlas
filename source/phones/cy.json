@@ -1,0 +1,60 @@
+{
+  "cablenet-cy": [
+    {
+      "number": "130",
+      "use": [
+        "support"
+      ],
+      "source": "https://cablenet.com.cy/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cosmos-wireless": [
+    {
+      "number": "138",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cosmoswireless.net/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "23250138",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cosmoswireless.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "epic-cy": [
+    {
+      "number": "80010136",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.epic.com.cy/el/page/By9vGEaa/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kktcell": [
+    {
+      "number": "533",
+      "use": [
+        "support"
+      ],
+      "source": "https://kktcell.com/hakkimizda/iletisim",
+      "checked": "2026-12-27"
+    }
+  ],
+  "primetel": [
+    {
+      "number": "22102210",
+      "use": [
+        "support"
+      ],
+      "source": "https://primetel.com.cy/contact",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "blue-telecomm": [
+    {
+      "number": "5551690000",
+      "use": [
+        "support"
+      ],
+      "source": "https://bluetelecomm.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "rocketel": [
+    {
+      "number": "5541667602",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.rocketel.com.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dalefon": [
+    {
+      "number": "8006490754",
+      "use": [
+        "support"
+      ],
+      "source": "https://dalefon.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "freedompop-mx": [
+    {
+      "number": "5591285858",
+      "use": [
+        "support"
+      ],
+      "source": "https://freedompop.mx/contacto/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "inten-mx": [
+    {
+      "number": "8001800808",
+      "use": [
+        "support"
+      ],
+      "source": "https://inten.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mexfon": [
+    {
+      "number": "8001120096",
+      "use": [
+        "support"
+      ],
+      "source": "https://planesmexfon.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netwey": [
+    {
+      "number": "5594160000",
+      "use": [
+        "support"
+      ],
+      "source": "https://site.netwey.com.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "retemex": [
+    {
+      "number": "5585265469",
+      "use": [
+        "support"
+      ],
+      "source": "https://retemex.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "soriana-movil": [
+    {
+      "number": "5050",
+      "use": [
+        "support"
+      ],
+      "source": "https://sorianamovil.com.mx/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "5547505050",
+      "use": [
+        "support"
+      ],
+      "source": "https://sorianamovil.com.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tokamovil": [
+    {
+      "number": "1010",
+      "use": [
+        "support"
+      ],
+      "source": "https://tokamovil.mx/atencion-a-clientes/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "8003001010",
+      "use": [
+        "support"
+      ],
+      "source": "https://tokamovil.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ultracel": [
+    {
+      "number": "2828",
+      "use": [
+        "support"
+      ],
+      "source": "https://ultracel.com.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "unefon": [
+    {
+      "number": "611",
+      "use": [
+        "support"
+      ],
+      "source": "https://unefon.com.mx/legales/sistema_de_atencion.php",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "8003330611",
+      "use": [
+        "support"
+      ],
+      "source": "https://unefon.com.mx/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "virgin-mobile-mx": [
+    {
+      "number": "7625",
+      "use": [
+        "support"
+      ],
+      "source": "https://virginmobile.mx/faqs/?source=footer",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "8002117625",
+      "use": [
+        "support"
+      ],
+      "source": "https://virginmobile.mx/faqs/?source=footer",
+      "checked": "2026-12-27"
+    }
+  ]
+}

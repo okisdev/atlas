@@ -1,0 +1,22 @@
+{
+  "homenet-ci": [
+    {
+      "number": "01534666660",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.homenetci.com/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "newtel-je": [
+    {
+      "number": "01534666000",
+      "use": [
+        "support"
+      ],
+      "source": "https://newtel.je/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

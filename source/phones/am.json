@@ -1,0 +1,132 @@
+{
+  "arpinet": [
+    {
+      "number": "060888888",
+      "use": [
+        "support"
+      ],
+      "source": "https://arpinet.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "delta-telecom-am": [
+    {
+      "number": "031230000",
+      "use": [
+        "support"
+      ],
+      "source": "https://deltatelecom.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fnet-am": [
+    {
+      "number": "8988",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fnet.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gsline": [
+    {
+      "number": "098399388",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gsline.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "housenet-am": [
+    {
+      "number": "060670707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.housenet.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "icn-am": [
+    {
+      "number": "012979700",
+      "use": [
+        "support"
+      ],
+      "source": "https://icn.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "inet-am": [
+    {
+      "number": "060888000",
+      "use": [
+        "support"
+      ],
+      "source": "https://inetinternet.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "isp-support-am": [
+    {
+      "number": "096681111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ispsupport.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "likenet-am": [
+    {
+      "number": "094022296",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.likenet.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ovio": [
+    {
+      "number": "060464646",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ovio.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "skynet-am": [
+    {
+      "number": "010580510",
+      "use": [
+        "support"
+      ],
+      "source": "https://skynet.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ucom-am": [
+    {
+      "number": "011444444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ucom.am/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vtelecom-am": [
+    {
+      "number": "011555000",
+      "use": [
+        "support"
+      ],
+      "source": "https://vtelecom.am/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

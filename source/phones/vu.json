@@ -1,0 +1,32 @@
+{
+  "digicel-pacific": [
+    {
+      "number": "5556001",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelpacific.com/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-vu": [
+    {
+      "number": "7781111",
+      "use": [
+        "support"
+      ],
+      "source": "https://vodafone.com.vu/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wantok": [
+    {
+      "number": "9000000",
+      "use": [
+        "support"
+      ],
+      "source": "https://wantok.vu/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

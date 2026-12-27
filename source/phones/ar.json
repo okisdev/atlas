@@ -1,0 +1,70 @@
+{
+  "ifx-networks": [
+    {
+      "number": "08003451400",
+      "use": [
+        "support"
+      ],
+      "source": "https://ifxnetworks.com/contacto",
+      "checked": "2026-12-27"
+    }
+  ],
+  "internet-para-todos-ar": [
+    {
+      "number": "08005558636",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.internetparatodos.com.ar/v2/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "personal-ar": [
+    {
+      "number": "08005553569",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.personal.com.ar/contacto",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "08008880114",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.personal.com.ar/contacto",
+      "checked": "2026-12-27"
+    }
+  ],
+  "super-ar": [
+    {
+      "number": "08102227873",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.superconectados.ar/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "westnet-ar": [
+    {
+      "number": "02614055303",
+      "use": [
+        "support"
+      ],
+      "source": "https://westnet.com.ar/contacto",
+      "checked": "2026-12-27"
+    }
+  ],
+  "imowi": [
+    {
+      "number": "08001470303",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.imowi.com.ar/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -3,6 +3,8 @@ import { Resvg } from '@resvg/resvg-js';
 import { callerNumbers } from './facets/phones.mjs';
 
 const labels = { support: '客服', outbound: '外呼', 'card-loss': '挂失' };
+/** The regions whose numbers become contact cards. Numbers of other regions are published in the brand directory only. */
+const regions = ['cn', 'hk'];
 const size = 192;
 const inset = 36;
 const font = { loadSystemFonts: false };
@@ -49,7 +51,7 @@ function fold(line) {
 function card(brand, image) {
   const name = escape(brand.zh);
   const others = [...new Set([brand.zhHant, brand.name])].filter((other) => other !== brand.zh);
-  const numbers = brand.phones.flatMap((phone) => callerNumbers(phone).map((number) => ({
+  const numbers = brand.phones.filter(({ region }) => regions.includes(region)).flatMap((phone) => callerNumbers(phone).map((number) => ({
     number, label: phone.use.map((use) => labels[use]).join('、'),
   })));
   return [
@@ -70,7 +72,7 @@ function card(brand, image) {
 
 export function renderContacts({ directory, icons }) {
   const images = new Map();
-  const cards = directory.brands.filter(({ phones }) => phones).map((brand) => {
+  const cards = directory.brands.filter(({ phones }) => phones?.some(({ region }) => regions.includes(region))).map((brand) => {
     const icon = icons.get(brand.id);
     if (icon && !images.has(icon)) images.set(icon, photo(icon.content));
     const text = card(brand, images.get(icon));
@@ -78,8 +80,8 @@ export function renderContacts({ directory, icons }) {
   });
   const files = new Map();
   const books = {};
-  for (const book of ['all', ...new Set(cards.flatMap(({ regions }) => regions))].sort()) {
-    const members = cards.filter(({ regions }) => book === 'all' || regions.includes(book));
+  for (const book of ['all', ...regions]) {
+    const members = cards.filter((member) => book === 'all' || member.regions.includes(book));
     files.set(`contacts/${book}.vcf`, members.map((member) => member.card).join(''));
     books[book] = { ctag: hash(members.map(({ id, etag }) => `${id} ${etag}`).join('\n')), ids: members.map(({ id }) => id) };
   }

@@ -1,0 +1,32 @@
+{
+  "canalbox-bf": [
+    {
+      "number": "3306",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.canalbox.bf/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "moov-africa-bf": [
+    {
+      "number": "25334001",
+      "use": [
+        "support"
+      ],
+      "source": "https://moov-africa.bf/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telecel-bf": [
+    {
+      "number": "888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telecelfaso.bf/assistance/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

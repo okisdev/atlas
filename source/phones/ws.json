@@ -1,0 +1,32 @@
+{
+  "csl-ws": [
+    {
+      "number": "20926",
+      "use": [
+        "support"
+      ],
+      "source": "https://csl.ws/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "digicel-pacific": [
+    {
+      "number": "7720000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelpacific.com/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-ws": [
+    {
+      "number": "67788",
+      "use": [
+        "support"
+      ],
+      "source": "https://vodafone.com.ws/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

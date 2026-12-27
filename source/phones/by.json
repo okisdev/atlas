@@ -1,0 +1,58 @@
+{
+  "becloud": [
+    {
+      "number": "80172871111",
+      "use": [
+        "support"
+      ],
+      "source": "https://becloud.by/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "beltelecom": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.beltelecom.by/feedback/contacts",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cosmos-telecom": [
+    {
+      "number": "134",
+      "use": [
+        "support"
+      ],
+      "source": "https://cosmos-telecom.by/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "80172892929",
+      "use": [
+        "support"
+      ],
+      "source": "https://cosmos-telecom.by/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "life-by": [
+    {
+      "number": "909",
+      "use": [
+        "support"
+      ],
+      "source": "https://life.by/company/contacts",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "80259090909",
+      "use": [
+        "support"
+      ],
+      "source": "https://life.by/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

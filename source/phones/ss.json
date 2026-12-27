@@ -1,0 +1,98 @@
+{
+  "deltanet-fiber": [
+    {
+      "number": "0920990043",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.deltanetfiber.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "digitel-ss": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://digitelss.com/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0980000100",
+      "use": [
+        "support"
+      ],
+      "source": "https://digitelss.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "horizon-it-ss": [
+    {
+      "number": "0929730000",
+      "use": [
+        "support"
+      ],
+      "source": "https://horizon-itsolutions.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "iptec": [
+    {
+      "number": "0929007008",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.iptecltd.com/contactus",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtn-ss": [
+    {
+      "number": "0928565782",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.com.ss/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.com.ss/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "rcs-communication": [
+    {
+      "number": "0928940290",
+      "use": [
+        "support"
+      ],
+      "source": "https://rcs-southsudan.com/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "smart-network-ss": [
+    {
+      "number": "0911003003",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.smartnetworkss.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zain-ss": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://ss.zain.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

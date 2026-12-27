@@ -1,0 +1,32 @@
+{
+  "herkim": [
+    {
+      "number": "0511244645",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.herkim.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "masternet-py": [
+    {
+      "number": "0985792016",
+      "use": [
+        "support"
+      ],
+      "source": "https://masternet.com.py/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vox-py": [
+    {
+      "number": "0216199000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vox.com.py/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

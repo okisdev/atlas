@@ -1,0 +1,48 @@
+{
+  "noor-eg": [
+    {
+      "number": "16700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.noor.net/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0227702260",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.noor.net/about/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-eg": [
+    {
+      "number": "16110",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.eg/ar/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "we-eg": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://te.eg/en/about-te/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "01555000111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.te.eg/web/guest/about-te/contact-us",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "mtc-na": [
+    {
+      "number": "120",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtc.com.na/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "paratus": [
+    {
+      "number": "0833001000",
+      "use": [
+        "support"
+      ],
+      "source": "https://paratus.africa/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

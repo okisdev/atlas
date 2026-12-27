@@ -1,0 +1,12 @@
+{
+  "tuvalu-telecom": [
+    {
+      "number": "20005",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tuvalutelecom.tv/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

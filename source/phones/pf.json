@@ -1,0 +1,30 @@
+{
+  "vini": [
+    {
+      "number": "3950",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vini.pf/assistance/mobile/parametrage-mobile",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-pf": [
+    {
+      "number": "8989",
+      "use": [
+        "support"
+      ],
+      "source": "https://assistance.vodafone.pf/article/category/facturation",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "89898989",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.pf/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

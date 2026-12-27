@@ -1,0 +1,206 @@
+{
+  "4net-ve": [
+    {
+      "number": "04126661512",
+      "use": [
+        "support"
+      ],
+      "source": "https://4net.com.ve/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "airtek": [
+    {
+      "number": "04246706389",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.airtek.com.ve/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "boom-solutions": [
+    {
+      "number": "08002666123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.boomsolutionsve.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cantv": [
+    {
+      "number": "08002268800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cantv.com.ve/contactanos/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "08002268888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cantv.com.ve/contactanos/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "colnetwork": [
+    {
+      "number": "04227990811",
+      "use": [
+        "support"
+      ],
+      "source": "https://colnetwork.com.ve/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "datalink-ve": [
+    {
+      "number": "04248953471",
+      "use": [
+        "support"
+      ],
+      "source": "https://datalink.com.ve/contacto/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "digitel-ve": [
+    {
+      "number": "121",
+      "use": [
+        "support"
+      ],
+      "source": "https://digitel.com.ve/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "04129121121",
+      "use": [
+        "support"
+      ],
+      "source": "https://digitel.com.ve/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fibra360": [
+    {
+      "number": "02432168200",
+      "use": [
+        "support"
+      ],
+      "source": "https://fibra360.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "full-data-ve": [
+    {
+      "number": "02613124686",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fulldata.com.ve/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "g-network-ve": [
+    {
+      "number": "02127714341",
+      "use": [
+        "support"
+      ],
+      "source": "https://gnetwork.com.ve/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gala-telecom-ve": [
+    {
+      "number": "02127093834",
+      "use": [
+        "support"
+      ],
+      "source": "https://galatelecom.com.ve/home/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "power-link-ve": [
+    {
+      "number": "02127203500",
+      "use": [
+        "support"
+      ],
+      "source": "https://powerlink.com.ve/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "servitel-ve": [
+    {
+      "number": "04227378400",
+      "use": [
+        "support"
+      ],
+      "source": "https://servitel.app/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "techpre": [
+    {
+      "number": "02128710086",
+      "use": [
+        "support"
+      ],
+      "source": "https://techpre.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tecnoven": [
+    {
+      "number": "05008326683",
+      "use": [
+        "support"
+      ],
+      "source": "https://tecnoveninternet.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "thundernet": [
+    {
+      "number": "08008486337",
+      "use": [
+        "support"
+      ],
+      "source": "https://thundernet.com.ve/centro-de-ayuda/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "totalcom-ve": [
+    {
+      "number": "02129174596",
+      "use": [
+        "support"
+      ],
+      "source": "https://totalcom.tel/contactos/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "02618170360",
+      "use": [
+        "support"
+      ],
+      "source": "https://totalcom.tel/contactos/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vnet-ve": [
+    {
+      "number": "08008638000",
+      "use": [
+        "support"
+      ],
+      "source": "https://vnet.com.ve/servicio-al-cliente/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,18 +1,31 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { isSupportedCountry, parsePhoneNumberFromString } from 'libphonenumber-js/max';
 import { isDate, isOfficialSource } from '../validation.mjs';
 
-const plans = {
-  cn: { code: '86', number: /^(1\d{4}|9\d{4,7}|10\d{6}|[48]00\d{7}|0[1-9]\d{8,10})$/, dialledLocally: true },
-  hk: { code: '852', number: /^[2-9]\d{7}$/, dialledLocally: false },
-};
+/** Mainland service numbers are outside the public numbering plan and arrive with and without the country code. */
+const mainland = /^(1\d{4}|9\d{4,7}|10\d{6}|[48]00\d{7}|0[1-9]\d{8,10})$/;
+const shortCode = /^\d{3,6}$/;
 const uses = ['support', 'outbound', 'card-loss'];
 
-/** The spellings a phone may show for an incoming call. Mainland numbers arrive with and without the country code. */
+/** The international form of a national number, or undefined when it is not one as dialled inside the region. */
+function international(region, number) {
+  const parsed = parsePhoneNumberFromString(number, region.toUpperCase());
+  if (parsed?.isValid() && parsed.formatNational().replace(/\D/g, '') === number) return parsed.number;
+}
+
+function isDialled(region, number) {
+  if (typeof number !== 'string' || !/^\d+$/.test(number)) return false;
+  return region === 'cn' ? mainland.test(number) : shortCode.test(number) || international(region, number) !== undefined;
+}
+
+/** Outside mainland China each network answers its short codes itself, so several carriers use the same one. */
+const isNetworkCode = (region, number) => region !== 'cn' && shortCode.test(number);
+
+/** The spellings a phone may show for an incoming call. */
 export function callerNumbers({ region, number }) {
-  const { code, dialledLocally } = plans[region];
-  const international = `+${code}${number.replace(/^0/, '')}`;
-  return dialledLocally ? [number, international] : [international];
+  if (region === 'cn') return [number, `+86${number.replace(/^0/, '')}`];
+  return [international(region, number) ?? number];
 }
 
 export function loadPhones(directory, { fail, keys }) {
@@ -20,7 +33,7 @@ export function loadPhones(directory, { fail, keys }) {
   const claimed = new Map();
   for (const file of readdirSync(directory).sort()) {
     const region = file.slice(0, -'.json'.length);
-    if (!file.endsWith('.json') || !Object.hasOwn(plans, region)) {
+    if (!file.endsWith('.json') || region !== region.toLowerCase() || !isSupportedCountry(region.toUpperCase())) {
       fail(`source/phones/${file}: must be named after a region with a numbering plan`);
       continue;
     }
@@ -33,7 +46,7 @@ export function loadPhones(directory, { fail, keys }) {
       for (const entry of entries) {
         if (!keys(entry, ['number', 'use', 'source', 'checked'], where)) continue;
         const { number, use, source, checked } = entry;
-        if (typeof number !== 'string' || !plans[region].number.test(number)) {
+        if (!isDialled(region, number)) {
           fail(`${where}: ${number} is not a national number in ${region}`);
           continue;
         }
@@ -42,9 +55,11 @@ export function loadPhones(directory, { fail, keys }) {
         }
         if (!isOfficialSource(source)) fail(`${where}: ${number} needs an https source`);
         if (!isDate(checked)) fail(`${where}: ${number} needs the date it was checked`);
-        const key = `${region} ${number}`;
-        if (claimed.has(key)) fail(`${where}: ${number} already belongs to ${claimed.get(key)}`);
-        claimed.set(key, id);
+        if (!isNetworkCode(region, number)) {
+          const key = `${region} ${number}`;
+          if (claimed.has(key)) fail(`${where}: ${number} already belongs to ${claimed.get(key)}`);
+          claimed.set(key, id);
+        }
         if (!phones.has(id)) phones.set(id, []);
         phones.get(id).push({ region, number, use, source, checked });
       }

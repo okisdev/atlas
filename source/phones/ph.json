@@ -1,0 +1,70 @@
+{
+  "airfiber-ph": [
+    {
+      "number": "09270054888",
+      "use": [
+        "support"
+      ],
+      "source": "https://airfiber.com.ph/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "09608973814",
+      "use": [
+        "support"
+      ],
+      "source": "https://airfiber.com.ph/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cignal": [
+    {
+      "number": "0288888222",
+      "use": [
+        "support"
+      ],
+      "source": "https://cignal.tv/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "converge-ict": [
+    {
+      "number": "0286670850",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.convergeict.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dito-ph": [
+    {
+      "number": "186",
+      "use": [
+        "support"
+      ],
+      "source": "https://dito.ph/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ptt-ph": [
+    {
+      "number": "0287268888",
+      "use": [
+        "support"
+      ],
+      "source": "https://ptt.com.ph/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tnt-ph": [
+    {
+      "number": "0288881111",
+      "use": [
+        "support"
+      ],
+      "source": "https://tntph.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

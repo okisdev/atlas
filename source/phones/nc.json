@@ -1,0 +1,32 @@
+{
+  "canl": [
+    {
+      "number": "256161",
+      "use": [
+        "support"
+      ],
+      "source": "https://canl.nc/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lagoon-nc": [
+    {
+      "number": "288888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lagoon.nc/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mls-nc": [
+    {
+      "number": "366776",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mls.nc/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

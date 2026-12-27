@@ -1,0 +1,126 @@
+{
+  "broadlink-np": [
+    {
+      "number": "9801453020",
+      "use": [
+        "support"
+      ],
+      "source": "https://broadlink.com.np/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cg-net-np": [
+    {
+      "number": "015970113",
+      "use": [
+        "support"
+      ],
+      "source": "https://cgnet.com.np/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "16600110013",
+      "use": [
+        "support"
+      ],
+      "source": "https://cgnet.com.np/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "classic-tech": [
+    {
+      "number": "9801006633",
+      "use": [
+        "support"
+      ],
+      "source": "https://classic.com.np/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fiberworld-np": [
+    {
+      "number": "9801571250",
+      "use": [
+        "support"
+      ],
+      "source": "https://fiberworld.net.np/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sajilonet": [
+    {
+      "number": "015970466",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sajilonet.com.np/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "subisu": [
+    {
+      "number": "9801235888",
+      "use": [
+        "support"
+      ],
+      "source": "https://subisu.net.np/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "014217444",
+      "use": [
+        "support"
+      ],
+      "source": "https://subisu.net.np/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "techminds": [
+    {
+      "number": "056597002",
+      "use": [
+        "support"
+      ],
+      "source": "https://techminds.com.np/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vianet-np": [
+    {
+      "number": "015970444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vianet.com.np/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "16600188444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vianet.com.np/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "websurfer-np": [
+    {
+      "number": "015970222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.websurfer.com.np/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wifi-nepal": [
+    {
+      "number": "015970789",
+      "use": [
+        "support"
+      ],
+      "source": "https://wifinepal.com.np/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

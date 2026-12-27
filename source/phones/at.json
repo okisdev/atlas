@@ -1,0 +1,130 @@
+{
+  "cablelink": [
+    {
+      "number": "0800660660",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.salzburg-ag.at/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "energie-ag": [
+    {
+      "number": "0800818000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.energieag.at/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "magenta-at": [
+    {
+      "number": "06762007777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.magenta.at/hilfe-service/services/kontaktformular",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "06762030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.magenta.at/hilfe-service/services/kontaktformular",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mynet-at": [
+    {
+      "number": "0544265399",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mynet.at/company/wer-wir-sind",
+      "checked": "2026-12-27"
+    }
+  ],
+  "argonet-at": [
+    {
+      "number": "0761290034001",
+      "use": [
+        "support"
+      ],
+      "source": "https://argonet.at/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "educom": [
+    {
+      "number": "06787800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.educom.at/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hot-at": [
+    {
+      "number": "067760016770",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hot.at/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kabelplus": [
+    {
+      "number": "0800800514",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kabelplus.at/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lidl-connect-at": [
+    {
+      "number": "0690106910",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lidl-connect.at/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "liwest": [
+    {
+      "number": "0732942424",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.liwest.at/services/kontakt/hotlines",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtel-at": [
+    {
+      "number": "06677700667",
+      "use": [
+        "support"
+      ],
+      "source": "https://mtel.at/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yooopi": [
+    {
+      "number": "0681810850",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yooopi.at/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

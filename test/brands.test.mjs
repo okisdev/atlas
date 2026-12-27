@@ -133,6 +133,26 @@ test('mainland numbers are dialled both ways and Hong Kong numbers only in full'
   assert.deepEqual(callerNumbers({ region: 'hk', number: '22333000' }), ['+85222333000']);
 });
 
+test('other numbers lose their trunk prefix abroad and short codes stay as they are', () => {
+  assert.deepEqual(callerNumbers({ region: 'de', number: '08003301000' }), ['+498003301000']);
+  assert.deepEqual(callerNumbers({ region: 'us', number: '8009220204' }), ['+18009220204']);
+  assert.deepEqual(callerNumbers({ region: 'hk', number: '1033' }), ['1033']);
+});
+
+test('carriers of one region may share a short code', () => {
+  const { brands } = JSON.parse(files.get('catalog/brands.json'));
+  const answering = brands.filter(({ phones = [] }) => phones.some(({ region, number }) => region === 'us' && number === '611'));
+  assert.ok(answering.length > 1);
+});
+
+test('a brand with numbers only abroad has no contact card', () => {
+  const { brands } = JSON.parse(files.get('catalog/brands.json'));
+  const { cards } = JSON.parse(files.get('contacts/cards.json'));
+  for (const { id, phones = [] } of brands) {
+    assert.equal(Object.hasOwn(cards, id), phones.some(({ region }) => ['cn', 'hk'].includes(region)), id);
+  }
+});
+
 test('contact cards are folded, unique and the same in every book', () => {
   const { books, cards } = JSON.parse(files.get('contacts/cards.json'));
   assert.deepEqual(Object.keys(books), ['all', 'cn', 'hk']);
@@ -166,6 +186,7 @@ for (const [name, path, change, message] of [
   ['an unknown id', 'phones/cn.json', (value) => { value.nobody = [phone('95001')]; }, /no service is called nobody/],
   ['a number of two brands', 'phones/cn.json', (value) => { value.apple.push(phone('95588')); }, /95588 already belongs to/],
   ['a malformed number', 'phones/hk.json', (value) => { value['hsbc-hk'].push(phone('+85222333001')); }, /not a national number/],
+  ['a number written in the international form', 'phones/hk.json', (value) => { value['hsbc-hk'].push(phone('85222333001')); }, /not a national number/],
   ['a number without a source', 'phones/cn.json', (value) => { value.apple.push(phone('95001', { source: undefined })); }, /needs an https source/],
   ['an impossible date', 'phones/cn.json', (value) => { value.apple.push(phone('95001', { checked: '2026-02-30' })); }, /needs the date/],
   ['an unknown merchant type', 'merchants.json', (value) => { value.brands.ikea.type = 'castle'; }, /unknown type castle/],

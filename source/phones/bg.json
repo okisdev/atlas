@@ -1,0 +1,62 @@
+{
+  "bergon": [
+    {
+      "number": "058601214",
+      "use": [
+        "support"
+      ],
+      "source": "https://bergon.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dcc-bg": [
+    {
+      "number": "070019933",
+      "use": [
+        "support"
+      ],
+      "source": "https://dcc.bg/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "escom-bg": [
+    {
+      "number": "038536000",
+      "use": [
+        "support"
+      ],
+      "source": "https://escom.bg/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netsurf-bg": [
+    {
+      "number": "0885250000",
+      "use": [
+        "support"
+      ],
+      "source": "https://netsurf.bg/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sprintnet-bg": [
+    {
+      "number": "0879010242",
+      "use": [
+        "support"
+      ],
+      "source": "https://sprintnet.bg/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telekabel-bg": [
+    {
+      "number": "3434",
+      "use": [
+        "support"
+      ],
+      "source": "https://telekabel.bg/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "canalbox-ci": [
+    {
+      "number": "1341",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.canalbox.ci/contactez-nous/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "moov-africa-ci": [
+    {
+      "number": "2720250101",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.moov-africa.ci/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtn-ci": [
+    {
+      "number": "0546464646",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.ci/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

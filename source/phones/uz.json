@@ -1,0 +1,98 @@
+{
+  "beeline-uz": [
+    {
+      "number": "0611",
+      "use": [
+        "support"
+      ],
+      "source": "https://beeline.uz/en",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "901850055",
+      "use": [
+        "support"
+      ],
+      "source": "https://beeline.uz/en",
+      "checked": "2026-12-27"
+    }
+  ],
+  "comnet-uz": [
+    {
+      "number": "712058888",
+      "use": [
+        "support"
+      ],
+      "source": "https://comnet.uz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "istv-uz": [
+    {
+      "number": "781477677",
+      "use": [
+        "support"
+      ],
+      "source": "https://istv.uz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mobiuz": [
+    {
+      "number": "971300909",
+      "use": [
+        "support"
+      ],
+      "source": "https://mobi.uz/uz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "perfectum": [
+    {
+      "number": "981270077",
+      "use": [
+        "support"
+      ],
+      "source": "https://perfectum.uz/ru",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tps-uz": [
+    {
+      "number": "781500000",
+      "use": [
+        "support"
+      ],
+      "source": "https://tps.uz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "turon-telecom": [
+    {
+      "number": "555107477",
+      "use": [
+        "support"
+      ],
+      "source": "https://turontelecom.uz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "oq-mobile": [
+    {
+      "number": "2020",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.oq.uz/en",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "200022020",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.oq.uz/en",
+      "checked": "2026-12-27"
+    }
+  ]
+}

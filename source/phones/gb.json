@@ -1,0 +1,442 @@
+{
+  "aa-net": [
+    {
+      "number": "03333400999",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.aa.net.uk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "airband": [
+    {
+      "number": "01905676121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.airband.co.uk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "b4rn": [
+    {
+      "number": "01524555887",
+      "use": [
+        "support"
+      ],
+      "source": "https://b4rn.org.uk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cuckoo-gb": [
+    {
+      "number": "03309129955",
+      "use": [
+        "support"
+      ],
+      "source": "https://cuckoo.co/legal/vulnerable-customer-policy",
+      "checked": "2026-12-27"
+    }
+  ],
+  "earth-broadband": [
+    {
+      "number": "01403214069",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.earthbroadband.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "freedomsat": [
+    {
+      "number": "02392311118",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.freedomsat.com/contactus",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gigaclear": [
+    {
+      "number": "01865591131",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gigaclear.com/help-support/faqs-existing-customers",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gofibre": [
+    {
+      "number": "08000590980",
+      "use": [
+        "support"
+      ],
+      "source": "https://gofibre.co.uk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hey-broadband": [
+    {
+      "number": "03308222878",
+      "use": [
+        "support"
+      ],
+      "source": "https://heybroadband.co.uk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hyperoptic": [
+    {
+      "number": "03333321111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hyperoptic.com/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "idnet": [
+    {
+      "number": "08003317000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.idnet.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kcom": [
+    {
+      "number": "01482602555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kcom.com/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "national-broadband": [
+    {
+      "number": "03333447700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.national-broadband.co.uk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "o2": [
+    {
+      "number": "202",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.o2.co.uk/contactus",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "4445",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.o2.co.uk/contactus",
+      "checked": "2026-12-27"
+    }
+  ],
+  "plusnet": [
+    {
+      "number": "03301239123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.plus.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "squirrel-internet": [
+    {
+      "number": "03333408555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.squirrel.uk.net/contact-support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "three-gb": [
+    {
+      "number": "333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.three.co.uk/support/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "03333381001",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.three.co.uk/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "truespeed": [
+    {
+      "number": "01225300370",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.truespeed.com/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "virgin-media-gb": [
+    {
+      "number": "150",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.virginmedia.com/help/leaving/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "03454541111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.virginmedia.com/help/leaving/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone": [
+    {
+      "number": "191",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.co.uk/contact-us?icmp=CBU_Home_MakingLifeEasier_P4_OnlineAssistance_11/09/2025",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "03333040191",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.co.uk/contact-us?icmp=CBU_Home_MakingLifeEasier_P4_OnlineAssistance_11/09/2025",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wifinity": [
+    {
+      "number": "02038931124",
+      "use": [
+        "support"
+      ],
+      "source": "https://wifinity.co.uk/support/holiday-parks-and-resorts/contact-butlins-wi-fi-support-team/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wightfibre": [
+    {
+      "number": "01983242424",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wightfibre.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "youfibre": [
+    {
+      "number": "03308222222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.youfibre.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zen-internet": [
+    {
+      "number": "01706902000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zen.co.uk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zzoomm": [
+    {
+      "number": "03333119933",
+      "use": [
+        "support"
+      ],
+      "source": "https://zzoomm.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "1global": [
+    {
+      "number": "707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "02033180733",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "1p-mobile": [
+    {
+      "number": "03333442278",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1pmobile.com/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "01420554726",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1pmobile.com/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ecotalk": [
+    {
+      "number": "500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ecotalk.co.uk/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "03338005500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ecotalk.co.uk/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "now-mobile-gb": [
+    {
+      "number": "669",
+      "use": [
+        "support"
+      ],
+      "source": "https://nowmobile.co.uk/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "02078717669",
+      "use": [
+        "support"
+      ],
+      "source": "https://nowmobile.co.uk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ourcoop": [
+    {
+      "number": "01608434000",
+      "use": [
+        "support"
+      ],
+      "source": "https://broadband.yourcoop.coop/help-resources/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "popit-mobile": [
+    {
+      "number": "02034112747",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.popitmobile.com/help",
+      "checked": "2026-12-27"
+    }
+  ],
+  "spitfire-gb": [
+    {
+      "number": "02075013030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.spitfire.co.uk/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "talk-home-mobile": [
+    {
+      "number": "579",
+      "use": [
+        "support"
+      ],
+      "source": "https://mobile.talk-home.com/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "03309937339",
+      "use": [
+        "support"
+      ],
+      "source": "https://mobile.talk-home.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "talkmobile": [
+    {
+      "number": "03333048064",
+      "use": [
+        "support"
+      ],
+      "source": "https://talkmobile.co.uk/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "5888",
+      "use": [
+        "support"
+      ],
+      "source": "https://talkmobile.co.uk/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tesco-mobile-gb": [
+    {
+      "number": "03456012448",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tescomobile.com/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "rwg-mobile": [
+    {
+      "number": "669",
+      "use": [
+        "support"
+      ],
+      "source": "https://rwgmobile.wales/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

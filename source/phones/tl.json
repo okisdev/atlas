@@ -1,0 +1,30 @@
+{
+  "telemor": [
+    {
+      "number": "188",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telemor.tl/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "76188188",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telemor.tl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "timor-telecom": [
+    {
+      "number": "3303000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.timortelecom.tl/en/support/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "blc-fi": [
+    {
+      "number": "0290012000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.blc.fi/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dna-fi": [
+    {
+      "number": "044144044",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dna.fi/tuki/in-english/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "elisa-fi": [
+    {
+      "number": "010190240",
+      "use": [
+        "support"
+      ],
+      "source": "https://elisa.fi/asiakaspalvelu/yhteystiedot/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "jnt-fi": [
+    {
+      "number": "067868222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jnt.fi/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kuuskaista": [
+    {
+      "number": "0447732127",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kuuskaista.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lounea": [
+    {
+      "number": "080030300",
+      "use": [
+        "support"
+      ],
+      "source": "https://lounea.fi/fi/tuki-ja-ohjeet/asiakaspalvelu/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telia-fi": [
+    {
+      "number": "020690400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telia.fi/english/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "valokuitunen": [
+    {
+      "number": "020694750",
+      "use": [
+        "support"
+      ],
+      "source": "https://valokuitunen.fi/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "valoo": [
+    {
+      "number": "0931543060",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.valoo.fi/asiakaspalvelu/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "globetel-fi": [
+    {
+      "number": "092289100",
+      "use": [
+        "support"
+      ],
+      "source": "https://globetel.fi/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

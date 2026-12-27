@@ -1,0 +1,32 @@
+{
+  "gibfibre": [
+    {
+      "number": "22500000",
+      "use": [
+        "support"
+      ],
+      "source": "https://gibfibre.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gibtelecom": [
+    {
+      "number": "20052200",
+      "use": [
+        "support"
+      ],
+      "source": "https://gibtele.com/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "u-mee": [
+    {
+      "number": "22220000",
+      "use": [
+        "support"
+      ],
+      "source": "https://u-mee.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

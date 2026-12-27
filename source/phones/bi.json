@@ -1,0 +1,22 @@
+{
+  "burundi-backbone-system": [
+    {
+      "number": "71500002",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bbs.bi/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "econet-bi": [
+    {
+      "number": "76222506",
+      "use": [
+        "support"
+      ],
+      "source": "https://econet.bi/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

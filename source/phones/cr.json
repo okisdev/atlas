@@ -1,0 +1,72 @@
+{
+  "colosal-cr": [
+    {
+      "number": "27833800",
+      "use": [
+        "support"
+      ],
+      "source": "https://colosalcr.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "coopealfaroruiz": [
+    {
+      "number": "24639000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.coopealfaroruiz.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "coopelesca": [
+    {
+      "number": "24012880",
+      "use": [
+        "support"
+      ],
+      "source": "https://coopelesca.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "coopesantos": [
+    {
+      "number": "25462525",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.coopesantos.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kolbi": [
+    {
+      "number": "1193",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kolbi.cr/wps/portal/kolbi/personas/soporte-y-ayuda/contactanos/sala-conexion-kolbi",
+      "checked": "2026-12-27"
+    }
+  ],
+  "metrocom-cr": [
+    {
+      "number": "8000034272",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.metrocom.cr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "racsa": [
+    {
+      "number": "1311",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.racsa.go.cr/contactenos/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

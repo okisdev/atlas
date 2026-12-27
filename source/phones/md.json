@@ -1,0 +1,88 @@
+{
+  "arax-md": [
+    {
+      "number": "022838000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.arax.md/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "click-com-md": [
+    {
+      "number": "068046804",
+      "use": [
+        "support"
+      ],
+      "source": "https://clickcom.md/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "eurotelecom-md": [
+    {
+      "number": "022877877",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.eurotelecom.info/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "interdnestrcom": [
+    {
+      "number": "1198",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.idc.md/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "moldcell": [
+    {
+      "number": "444",
+      "use": [
+        "support"
+      ],
+      "source": "https://eshop.moldcell.md/ro/contacte",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "022444444",
+      "use": [
+        "support"
+      ],
+      "source": "https://eshop.moldcell.md/ro/contacte",
+      "checked": "2026-12-27"
+    }
+  ],
+  "moldtelecom": [
+    {
+      "number": "1181",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.moldtelecom.md/ro/contacts/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "022200200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.moldtelecom.md/ro/contacts/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-md": [
+    {
+      "number": "022025724",
+      "use": [
+        "outbound"
+      ],
+      "source": "https://www.orange.md/ro/contacte",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "aeronet-pr": [
+    {
+      "number": "7872734143",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.aeronetpr.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "critical-hub": [
+    {
+      "number": "7877231100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.criticalhub.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dm-wireless": [
+    {
+      "number": "7876210527",
+      "use": [
+        "support"
+      ],
+      "source": "https://dmwireless.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "neptuno-pr": [
+    {
+      "number": "7877676060",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.neptunopr.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "osnet-pr": [
+    {
+      "number": "7877197070",
+      "use": [
+        "support"
+      ],
+      "source": "https://osnetpr.net/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

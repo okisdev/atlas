@@ -1,0 +1,30 @@
+{
+  "orange-cf": [
+    {
+      "number": "800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orangerca.com/fr/orange-money-nous-contacter.html",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "72270800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orangerca.com/fr/service-client.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telecel-cf": [
+    {
+      "number": "75191919",
+      "use": [
+        "support"
+      ],
+      "source": "https://telecel-rca.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

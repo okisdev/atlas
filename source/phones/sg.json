@@ -1,0 +1,52 @@
+{
+  "geenet": [
+    {
+      "number": "89931647",
+      "use": [
+        "support"
+      ],
+      "source": "https://geenet.com.sg/contactus/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "grid-sg": [
+    {
+      "number": "64196099",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.grid.net.sg/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "singtel": [
+    {
+      "number": "1688",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.singtel.com/personal/support/broadband/check-internet-download-speed",
+      "checked": "2026-12-27"
+    }
+  ],
+  "whizcomms": [
+    {
+      "number": "67970778",
+      "use": [
+        "support"
+      ],
+      "source": "https://whizcomms.com.sg/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cuniq-sg": [
+    {
+      "number": "31290486",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cuniq.sg/en/home/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,464 @@
+{
+  "deutsche-glasfaser": [
+    {
+      "number": "02861890600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.deutsche-glasfaser.de/service/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dns-net": [
+    {
+      "number": "08001012858",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dns-net.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "eazy-de": [
+    {
+      "number": "082189984580",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.eazy.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "o2-de": [
+    {
+      "number": "089666630081",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.o2online.de/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pyur": [
+    {
+      "number": "03025777777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pyur.com/privat/service",
+      "checked": "2026-12-27"
+    }
+  ],
+  "thueringer-netkom": [
+    {
+      "number": "036160006033",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netkom.de/privatkunden",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-de": [
+    {
+      "number": "1212",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.de/hilfe/alles-zur-rufnummern-mitnahme.html",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "08001721212",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.de/hilfe/alles-zur-rufnummern-mitnahme.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "1global": [
+    {
+      "number": "707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "015290000707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "amiva": [
+    {
+      "number": "021140824083",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.amiva.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ay-yildiz": [
+    {
+      "number": "01771771135",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ayyildiz.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bildconnect": [
+    {
+      "number": "061817074096",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bildconnect.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "blacksim": [
+    {
+      "number": "061817074370",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.blacksim.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "blau-de": [
+    {
+      "number": "01771771160",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.blau.de/kontakt/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "01771771159",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.blau.de/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "congstar": [
+    {
+      "number": "022179700700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.congstar.de/hilfe-service/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cybersim": [
+    {
+      "number": "061817074330",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cybersim.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "edeka-smart": [
+    {
+      "number": "08002533352",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.edeka-smart.de/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "33352",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.edeka-smart.de/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ewe": [
+    {
+      "number": "044180005555",
+      "use": [
+        "support"
+      ],
+      "source": "https://service.ewe.de/kontakt-hilfe/schlichtungsstelle",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fonic": [
+    {
+      "number": "017688880000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fonic.de/service/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "freenet-funk": [
+    {
+      "number": "040555541044",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.freenet-funk.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "handyvertrag-de": [
+    {
+      "number": "061817074243",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.handyvertrag.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "high-mobile": [
+    {
+      "number": "022196070005",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.high-mobile.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "htp-de": [
+    {
+      "number": "08002229111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.htp.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ja-mobil": [
+    {
+      "number": "022179700333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jamobil.de/hilfe-und-service/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kaufland-mobil": [
+    {
+      "number": "08000022123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kaufland-mobil.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "maxxim": [
+    {
+      "number": "061817074020",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.maxxim.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "net-aachen": [
+    {
+      "number": "08002222333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netaachen.de/privatkunden/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netcologne": [
+    {
+      "number": "02212222800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netcologne.de/privatkunden/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "norma-connect": [
+    {
+      "number": "08000033233",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.norma-connect.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "osnatel": [
+    {
+      "number": "054160005566",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.osnatel.de/service/technischer-support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "otelo-de": [
+    {
+      "number": "01721243333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.otelo.de/service/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "penny-mobil": [
+    {
+      "number": "022179700330",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pennymobil.de/hilfe-und-service/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "premiumsim": [
+    {
+      "number": "061817074074",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.premiumsim.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sim-de": [
+    {
+      "number": "061817074033",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sim.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sim24-de": [
+    {
+      "number": "061817074424",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sim24.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "simon-mobile": [
+    {
+      "number": "08005035491",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simonmobile.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "simplytel": [
+    {
+      "number": "061817074010",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simplytel.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "simyo-de": [
+    {
+      "number": "02349571963997",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simyo.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sipgate": [
+    {
+      "number": "021163553355",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sipgate.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "smartmobil": [
+    {
+      "number": "061817074030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.smartmobil.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wetell": [
+    {
+      "number": "076176999848",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wetell.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wilhelm-tel": [
+    {
+      "number": "08004324324",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wilhelm-tel.de/privatkundinnen",
+      "checked": "2026-12-27"
+    }
+  ],
+  "willy-tel": [
+    {
+      "number": "08003334499",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.willytel.de/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "winsim": [
+    {
+      "number": "061817074094",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.winsim.de/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

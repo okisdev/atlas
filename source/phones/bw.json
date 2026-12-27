@@ -1,0 +1,70 @@
+{
+  "abaricom": [
+    {
+      "number": "72891084",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.abaricom.co.bw/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bofinet": [
+    {
+      "number": "3985537",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bofinet.co.bw/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "jenny-internet-bw": [
+    {
+      "number": "3972712",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jenny.co.bw/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nconnect-bw": [
+    {
+      "number": "3994085",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nashua.co.bw/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-bw": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.co.bw/en/listing-support.html?filter=systemFolder:Support&kw=",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "72000123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.co.bw/en/listing-support.html?filter=systemFolder:Support&kw=",
+      "checked": "2026-12-27"
+    }
+  ],
+  "paratus": [
+    {
+      "number": "3975030",
+      "use": [
+        "support"
+      ],
+      "source": "https://paratus.africa/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

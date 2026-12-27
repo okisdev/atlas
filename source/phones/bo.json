@@ -1,0 +1,42 @@
+{
+  "comteco": [
+    {
+      "number": "44200135",
+      "use": [
+        "support"
+      ],
+      "source": "https://comteco.com.bo/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cotel-bo": [
+    {
+      "number": "22372323",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cotel.bo/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "golochtel": [
+    {
+      "number": "34626774",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.golochtel.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vuela-bo": [
+    {
+      "number": "78561766",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vuela.bo/e-contacto/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

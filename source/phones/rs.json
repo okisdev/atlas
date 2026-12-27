@@ -1,0 +1,60 @@
+{
+  "cetin-rs": [
+    {
+      "number": "063444222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cetin.rs/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mts-rs": [
+    {
+      "number": "0800100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://mts.rs/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sbb-rs": [
+    {
+      "number": "19900",
+      "use": [
+        "support"
+      ],
+      "source": "https://sbb.rs/podrska/kontakt/kontaktirajte-nas/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yettel-rs": [
+    {
+      "number": "0800444997",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yettel.rs/sr/privatni/podrska/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "st-cable": [
+    {
+      "number": "18900",
+      "use": [
+        "support"
+      ],
+      "source": "https://stcable.tv/sr/kontakt",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0244155155",
+      "use": [
+        "support"
+      ],
+      "source": "https://stcable.tv/sr",
+      "checked": "2026-12-27"
+    }
+  ]
+}

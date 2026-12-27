@@ -1,0 +1,298 @@
+{
+  "cd-telematika": [
+    {
+      "number": "972111555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cdt.cz/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cetin-cz": [
+    {
+      "number": "800630630",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cetin.cz/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cra-cz": [
+    {
+      "number": "800988988",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cra.cz/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cznet": [
+    {
+      "number": "226517200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cznet.cz/kontakty",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dragon-internet": [
+    {
+      "number": "800801901",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dragon.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "edera": [
+    {
+      "number": "461002996",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.edera.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "isp-alliance": [
+    {
+      "number": "222261471",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ispalliance.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "m-soft": [
+    {
+      "number": "775742309",
+      "use": [
+        "support"
+      ],
+      "source": "https://m-soft.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nej-cz": [
+    {
+      "number": "488999488",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nej.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nordic-telecom": [
+    {
+      "number": "800807060",
+      "use": [
+        "support"
+      ],
+      "source": "https://nordictelecom.cz/kontakty/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "790909990",
+      "use": [
+        "outbound"
+      ],
+      "source": "https://nordictelecom.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "o2-cz": [
+    {
+      "number": "800020202",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.o2.cz/osobni/kontakty",
+      "checked": "2026-12-27"
+    }
+  ],
+  "poda": [
+    {
+      "number": "730430430",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.poda.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "quantcom": [
+    {
+      "number": "226204400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.quantcom.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "starnet-cz": [
+    {
+      "number": "380427437",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.starnet.cz/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "t-mobile-cz": [
+    {
+      "number": "800737373",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.t-mobile.cz/kontakty-t-mobile",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tlapnet": [
+    {
+      "number": "606606035",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tlapnet.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "united-networks-cz": [
+    {
+      "number": "373705705",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.unitednetworks.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-cz": [
+    {
+      "number": "800770077",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.cz/kontakty/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "avonet": [
+    {
+      "number": "575575777",
+      "use": [
+        "support"
+      ],
+      "source": "https://avonet.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bleskmobil": [
+    {
+      "number": "267267061",
+      "use": [
+        "support"
+      ],
+      "source": "https://bleskmobil.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "coop-mobil-cz": [
+    {
+      "number": "234499444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.coopmobil.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fayn": [
+    {
+      "number": "530335533",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fayn.cz/kontakty",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gomobil": [
+    {
+      "number": "799505505",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gomobil.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ha-loo": [
+    {
+      "number": "778800111",
+      "use": [
+        "support"
+      ],
+      "source": "https://ha-loo.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lama-mobile": [
+    {
+      "number": "277270180",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lamamobile.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mobil-cz": [
+    {
+      "number": "3333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mobil.cz/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "738333333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mobil.cz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "odorik": [
+    {
+      "number": "533533533",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.odorik.cz/kontakt.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tesco-mobile-cz": [
+    {
+      "number": "841112255",
+      "use": [
+        "support"
+      ],
+      "source": "https://tescomobile.cz/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

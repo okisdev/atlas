@@ -1,0 +1,288 @@
+{
+  "cai-harderwijk": [
+    {
+      "number": "0341410666",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.caiharderwijk.nl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fiber-nederland": [
+    {
+      "number": "0207605040",
+      "use": [
+        "support"
+      ],
+      "source": "https://fiber.nl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "freedom-internet": [
+    {
+      "number": "0880115666",
+      "use": [
+        "support"
+      ],
+      "source": "https://freedom.nl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "greenet": [
+    {
+      "number": "0850091990",
+      "use": [
+        "support"
+      ],
+      "source": "https://greenet.nl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "helden-van-nu": [
+    {
+      "number": "0884088400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.heldenvan.nu/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kliksafe": [
+    {
+      "number": "0341274999",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kliksafe.nl/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "odido": [
+    {
+      "number": "0624001200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.odido.nl/service-contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0614094113",
+      "use": [
+        "outbound"
+      ],
+      "source": "https://www.odido.nl/service",
+      "checked": "2026-12-27"
+    }
+  ],
+  "onvi": [
+    {
+      "number": "0850188990",
+      "use": [
+        "support"
+      ],
+      "source": "https://onvi.nl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "solcon": [
+    {
+      "number": "0880032222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.solcon.nl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stipte": [
+    {
+      "number": "0320294444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.stipte.nl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "trined": [
+    {
+      "number": "08008030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.trined.nl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-nl": [
+    {
+      "number": "08000094",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.nl/support/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0654500100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.nl/support/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ziggo": [
+    {
+      "number": "09001884",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ziggo.nl/klantenservice",
+      "checked": "2026-12-27"
+    }
+  ],
+  "1global": [
+    {
+      "number": "707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0629721200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "50plus-mobiel": [
+    {
+      "number": "0882282288",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.50plusmobiel.nl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ben-nl": [
+    {
+      "number": "1200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ben.nl/service/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "09000401405",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ben.nl/service/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cheapconnect": [
+    {
+      "number": "0172820050",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cheapconnect.nl/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "enreach-nl": [
+    {
+      "number": "0888890889",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.enreach.com/en-en",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hollandsnieuwe": [
+    {
+      "number": "09000324",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hollandsnieuwe.nl/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0268450915",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hollandsnieuwe.nl/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "simpel": [
+    {
+      "number": "0881005757",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simpel.nl/klantenservice/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "simyo-nl": [
+    {
+      "number": "08008007",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simyo.nl/klantenservice",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simyo.nl/klantenservice",
+      "checked": "2026-12-27"
+    }
+  ],
+  "speakup-nl": [
+    {
+      "number": "0887732580",
+      "use": [
+        "support"
+      ],
+      "source": "https://speakup.nl/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "youfone-nl": [
+    {
+      "number": "0882229222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.youfone.nl/contactpagina",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0612001200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.youfone.nl/contactpagina",
+      "checked": "2026-12-27"
+    }
+  ]
+}

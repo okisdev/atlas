@@ -1,0 +1,235 @@
+{
+  "bryte-nz": [
+    {
+      "number": "0800427983",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bryte.nz/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "devoli": [
+    {
+      "number": "0800338654",
+      "use": [
+        "support"
+      ],
+      "source": "https://devoli.com/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "092220000",
+      "use": [
+        "support"
+      ],
+      "source": "https://devoli.com/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "inspire-net": [
+    {
+      "number": "0800484363",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.inspire.net.nz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lightwire-nz": [
+    {
+      "number": "0800121314",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lightwire.co/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lrae-comms": [
+    {
+      "number": "0800802102",
+      "use": [
+        "support"
+      ],
+      "source": "https://getwireless.co.nz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netspeed-nz": [
+    {
+      "number": "0800638773",
+      "use": [
+        "support"
+      ],
+      "source": "https://netspeed.net.nz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "northpower-fibre": [
+    {
+      "number": "0800667847",
+      "use": [
+        "support"
+      ],
+      "source": "https://northpower.nz/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "one-nz": [
+    {
+      "number": "0800800021",
+      "use": [
+        "support",
+        "outbound"
+      ],
+      "source": "https://one.nz/contact/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0800438448",
+      "use": [
+        "support"
+      ],
+      "source": "https://one.nz/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pulse-energy-nz": [
+    {
+      "number": "0800785733",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pulseenergy.co.nz/contact-111-code/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "scorch-nz": [
+    {
+      "number": "0800726724",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.scorch.co.nz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "voyager-nz": [
+    {
+      "number": "0800477333",
+      "use": [
+        "support"
+      ],
+      "source": "https://voyager.nz/support/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "2talk-nz": [
+    {
+      "number": "092814357",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.2talk.co.nz/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "farmside": [
+    {
+      "number": "0800327674",
+      "use": [
+        "support"
+      ],
+      "source": "https://farmside.co.nz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fibercity-nz": [
+    {
+      "number": "0800828880",
+      "use": [
+        "support"
+      ],
+      "source": "https://fibercity.co.nz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mercury-nz": [
+    {
+      "number": "0800101810",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mercury.co.nz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nova-energy-nz": [
+    {
+      "number": "073062700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.novaenergy.co.nz/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "primo-nz": [
+    {
+      "number": "0800123774",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.primo.nz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "slingshot-nz": [
+    {
+      "number": "0800892000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.slingshot.co.nz/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0220464295",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.slingshot.co.nz/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "warehouse-mobile": [
+    {
+      "number": "0800284800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.warehousemobile.co.nz/contactus",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0284800800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.warehousemobile.co.nz/contactus",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wireless-nation": [
+    {
+      "number": "092803672",
+      "use": [
+        "support"
+      ],
+      "source": "https://wirelessnation.co.nz/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

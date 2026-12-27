@@ -1,0 +1,128 @@
+{
+  "d-smart": [
+    {
+      "number": "08502660000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dsmart.com.tr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gibirnet": [
+    {
+      "number": "08505500332",
+      "use": [
+        "support"
+      ],
+      "source": "https://gibir.net.tr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netspeed-tr": [
+    {
+      "number": "4440217",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netspeed.com.tr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "poyraz-wifi": [
+    {
+      "number": "08006061888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.poyrazwifi.com.tr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "turk-telekom": [
+    {
+      "number": "4441444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.turktelekom.com.tr/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "4440375",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.turktelekom.com.tr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "turkcell-superonline": [
+    {
+      "number": "05325320000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.superonline.net/hakkimizda/iletisim",
+      "checked": "2026-12-27"
+    }
+  ],
+  "turksat": [
+    {
+      "number": "08508044444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.turksatkablo.com.tr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bimcell": [
+    {
+      "number": "4444551",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bimcell.com.tr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fenercell": [
+    {
+      "number": "4440907",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fenercell.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netgsm": [
+    {
+      "number": "08503090000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netgsm.com.tr/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "08503090309",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netgsm.com.tr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pttcell": [
+    {
+      "number": "4446788",
+      "use": [
+        "support"
+      ],
+      "source": "https://pttcell.com.tr/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

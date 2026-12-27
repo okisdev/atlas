@@ -1,0 +1,122 @@
+{
+  "air-network-hn": [
+    {
+      "number": "31479507",
+      "use": [
+        "support"
+      ],
+      "source": "https://airnetworkhn.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "asi-network": [
+    {
+      "number": "25440601",
+      "use": [
+        "support"
+      ],
+      "source": "https://asi.hn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cable-satelite-hn": [
+    {
+      "number": "25123131",
+      "use": [
+        "support"
+      ],
+      "source": "https://cablesatelite.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cable-sistemas-hn": [
+    {
+      "number": "26692006",
+      "use": [
+        "support"
+      ],
+      "source": "https://cablesistema.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cable-yojoa": [
+    {
+      "number": "26344515",
+      "use": [
+        "support"
+      ],
+      "source": "https://cableyojoatv.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cablemar-hn": [
+    {
+      "number": "26344404",
+      "use": [
+        "support"
+      ],
+      "source": "https://cablemar.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cablenet-hn": [
+    {
+      "number": "26699300",
+      "use": [
+        "support"
+      ],
+      "source": "https://cablenethn.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "enred-hn": [
+    {
+      "number": "24051200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.enredhn.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mayavision-hn": [
+    {
+      "number": "22555544",
+      "use": [
+        "support"
+      ],
+      "source": "https://mayavision.hn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "metronet-hn": [
+    {
+      "number": "26269030",
+      "use": [
+        "support"
+      ],
+      "source": "https://metronethn.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "multicable-hn": [
+    {
+      "number": "22334455",
+      "use": [
+        "support"
+      ],
+      "source": "https://multicabledehonduras.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "newtek-hn": [
+    {
+      "number": "25709360",
+      "use": [
+        "support"
+      ],
+      "source": "https://newtek-hn.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

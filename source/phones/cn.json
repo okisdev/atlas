@@ -496,5 +496,35 @@
       "source": "https://www.topway.com.cn/",
       "checked": "2026-12-27"
     }
+  ],
+  "sinnet": [
+    {
+      "number": "4000988000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sinnet.com.cn/about.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dijia": [
+    {
+      "number": "4001610026",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.10026.cn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "jd-mobile": [
+    {
+      "number": "4006710023",
+      "use": [
+        "support"
+      ],
+      "source": "https://mobile.jd.com/",
+      "checked": "2026-12-27"
+    }
   ]
 }

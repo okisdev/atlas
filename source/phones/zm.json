@@ -1,0 +1,60 @@
+{
+  "jenny-internet-zm": [
+    {
+      "number": "0211431350",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jenny.co.zm/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtn-zm": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.zm/contact-about/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0966221950",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.zm/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "paratus": [
+    {
+      "number": "0211262698",
+      "use": [
+        "support"
+      ],
+      "source": "https://paratus.africa/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "simba-fiber-zm": [
+    {
+      "number": "0971263450",
+      "use": [
+        "support"
+      ],
+      "source": "https://simbafiber.co.zm/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zuku-zm": [
+    {
+      "number": "0960820876",
+      "use": [
+        "support"
+      ],
+      "source": "https://zuku.co.zm/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

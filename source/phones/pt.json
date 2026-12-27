@@ -1,0 +1,118 @@
+{
+  "digi-pt": [
+    {
+      "number": "923309030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digi.pt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "g9-telecom": [
+    {
+      "number": "211459459",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.g9.pt/contactos/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ip-telecom-pt": [
+    {
+      "number": "211026000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.iptelecom.pt/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "211024141",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.iptelecom.pt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lazer-telecom": [
+    {
+      "number": "289396055",
+      "use": [
+        "support"
+      ],
+      "source": "https://lazertelecom.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ligat": [
+    {
+      "number": "929510000",
+      "use": [
+        "support"
+      ],
+      "source": "https://ligat.pt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nos-pt": [
+    {
+      "number": "800100597",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nos.pt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "oni-pt": [
+    {
+      "number": "800500800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.oni.pt/en/contact/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "928519999",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.oni.pt/en/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-pt": [
+    {
+      "number": "911691200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.pt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "amigo-pt": [
+    {
+      "number": "800912030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.oteuamigo.pt/amigo.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wtf-pt": [
+    {
+      "number": "931699000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wtf.pt/contactos",
+      "checked": "2026-12-27"
+    }
+  ]
+}

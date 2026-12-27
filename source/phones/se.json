@@ -1,0 +1,82 @@
+{
+  "boxer-se": [
+    {
+      "number": "0771211000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.boxer.se/support/kontakta-oss",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gavlenet": [
+    {
+      "number": "026178575",
+      "use": [
+        "support"
+      ],
+      "source": "https://gavlenet.se/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "net4mobility": [
+    {
+      "number": "0868444040",
+      "use": [
+        "support"
+      ],
+      "source": "https://net4mobility.com/contact-n4m/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ownit": [
+    {
+      "number": "0852507300",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ownit.se/kundservice/privat",
+      "checked": "2026-12-27"
+    }
+  ],
+  "teleservice-se": [
+    {
+      "number": "0416585000",
+      "use": [
+        "support"
+      ],
+      "source": "https://teleservice.net/teleservice-bredband/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fibio": [
+    {
+      "number": "0105500200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fibio.se/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gotanet": [
+    {
+      "number": "0520500550",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gotanet.se/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tellus-mobil": [
+    {
+      "number": "0771201000",
+      "use": [
+        "support"
+      ],
+      "source": "https://tellusmobil.se/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "turkmen-hemrasy": [
+    {
+      "number": "812344548",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.turkmenhemrasy.gov.tm/en",
+      "checked": "2026-12-27"
+    }
+  ],
+  "turkmentelecom": [
+    {
+      "number": "812481504",
+      "use": [
+        "support"
+      ],
+      "source": "https://telecom.tm/en/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

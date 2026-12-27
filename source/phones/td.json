@@ -1,0 +1,22 @@
+{
+  "ilnet": [
+    {
+      "number": "60763572",
+      "use": [
+        "support"
+      ],
+      "source": "https://ilnet-telecoms.td/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "moov-africa-td": [
+    {
+      "number": "4040",
+      "use": [
+        "support"
+      ],
+      "source": "https://moov-africa.td/assistance/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

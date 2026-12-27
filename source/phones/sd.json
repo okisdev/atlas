@@ -1,0 +1,22 @@
+{
+  "mtn-sd": [
+    {
+      "number": "0921111111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.sd/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sudani": [
+    {
+      "number": "0120120120",
+      "use": [
+        "support"
+      ],
+      "source": "https://sudani.sd/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

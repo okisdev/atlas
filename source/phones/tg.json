@@ -1,0 +1,32 @@
+{
+  "canalbox-tg": [
+    {
+      "number": "8866",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.canalbox.tg/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "moov-africa-tg": [
+    {
+      "number": "99990000",
+      "use": [
+        "support"
+      ],
+      "source": "https://moov-africa.tg/contactez-nous/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yas-tg": [
+    {
+      "number": "90300888",
+      "use": [
+        "support"
+      ],
+      "source": "https://yas.tg/particulier/assistance/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

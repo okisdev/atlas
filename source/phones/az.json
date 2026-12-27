@@ -1,0 +1,100 @@
+{
+  "aile-tv": [
+    {
+      "number": "0124041099",
+      "use": [
+        "support"
+      ],
+      "source": "https://aile.tv/az",
+      "checked": "2026-12-27"
+    }
+  ],
+  "araznet": [
+    {
+      "number": "0602000707",
+      "use": [
+        "support"
+      ],
+      "source": "https://araz-net.az/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "azercell": [
+    {
+      "number": "0124904949",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.azercell.com/az/personal/support/call-center",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0124905252",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.azercell.com/az/personal/support/call-center",
+      "checked": "2026-12-27"
+    }
+  ],
+  "azeronline": [
+    {
+      "number": "0124502020",
+      "use": [
+        "support"
+      ],
+      "source": "https://azeronline.com/az/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "aztelekom": [
+    {
+      "number": "170",
+      "use": [
+        "support"
+      ],
+      "source": "https://aztelekom.az/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "beeonline": [
+    {
+      "number": "0124048037",
+      "use": [
+        "support"
+      ],
+      "source": "https://beeonline.az/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "delta-telecom-az": [
+    {
+      "number": "0124041212",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.delta-telecom.net/az",
+      "checked": "2026-12-27"
+    }
+  ],
+  "flexnet-az": [
+    {
+      "number": "0123104455",
+      "use": [
+        "support"
+      ],
+      "source": "https://flexnet.az/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "selnet-az": [
+    {
+      "number": "0124044444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.selnet.az/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

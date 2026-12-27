@@ -1,0 +1,116 @@
+{
+  "a-mobile-ge": [
+    {
+      "number": "7777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.a-mobile.biz/contacts",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cellfie": [
+    {
+      "number": "110101",
+      "use": [
+        "support"
+      ],
+      "source": "https://cellfie.ge/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0322200611",
+      "use": [
+        "support"
+      ],
+      "source": "https://cellfie.ge/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "georgian-airlink": [
+    {
+      "number": "0322420410",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.airlink.ge/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "magticom": [
+    {
+      "number": "110011",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.magticom.ge/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0322170000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.magticom.ge/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netcom-ge": [
+    {
+      "number": "0322044445",
+      "use": [
+        "support"
+      ],
+      "source": "https://netcom.ge/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "silknet": [
+    {
+      "number": "0322100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://silknet.com/ge/footer/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "skytel-ge": [
+    {
+      "number": "0322500300",
+      "use": [
+        "support"
+      ],
+      "source": "https://skytel.ge/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "system-net-ge": [
+    {
+      "number": "0322459709",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.systemnet.ge/contact.php",
+      "checked": "2026-12-27"
+    }
+  ],
+  "globalcell-ge": [
+    {
+      "number": "0322420200",
+      "use": [
+        "support"
+      ],
+      "source": "https://globalcell.ge/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "110007",
+      "use": [
+        "support"
+      ],
+      "source": "https://globalcell.ge/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "bitel": [
+    {
+      "number": "080079123",
+      "use": [
+        "support"
+      ],
+      "source": "https://bitel.com.pe/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fiberpro-pe": [
+    {
+      "number": "014187185",
+      "use": [
+        "support"
+      ],
+      "source": "https://fiberpro.com.pe/contacto/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "056480199",
+      "use": [
+        "support"
+      ],
+      "source": "https://fiberpro.com.pe/contacto/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fibramas-pe": [
+    {
+      "number": "016418000",
+      "use": [
+        "support"
+      ],
+      "source": "https://fibramas.com.pe/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gpon-pe": [
+    {
+      "number": "015101900",
+      "use": [
+        "support"
+      ],
+      "source": "https://gpon.pe/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gtd-pe": [
+    {
+      "number": "080070202",
+      "use": [
+        "support"
+      ],
+      "source": "https://gtdperu.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mifibra-pe": [
+    {
+      "number": "080074007",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mifibra.pe/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "movistar-pe": [
+    {
+      "number": "104",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.movistar.com.pe/atencion-al-cliente",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "080011800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.movistar.com.pe/atencion-al-cliente",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nextnet-pe": [
+    {
+      "number": "016449470",
+      "use": [
+        "support"
+      ],
+      "source": "https://nextnet.pe/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "win-pe": [
+    {
+      "number": "017073000",
+      "use": [
+        "support"
+      ],
+      "source": "https://win.pe/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wow-pe": [
+    {
+      "number": "016441969",
+      "use": [
+        "support"
+      ],
+      "source": "https://wowperu.pe/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

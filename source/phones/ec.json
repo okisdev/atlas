@@ -1,0 +1,72 @@
+{
+  "cablefuturo": [
+    {
+      "number": "044001098",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cablefuturooficial.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cbvision": [
+    {
+      "number": "0961003000",
+      "use": [
+        "support"
+      ],
+      "source": "https://cbvision.net.ec/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "celerity-ec": [
+    {
+      "number": "0963360070",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.celerity.ec/atencion-al-cliente/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gonet-ec": [
+    {
+      "number": "0962925555",
+      "use": [
+        "support"
+      ],
+      "source": "https://gonet.ec/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "one-telecom-ec": [
+    {
+      "number": "0988886820",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.one.com.ec/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tigo-ec": [
+    {
+      "number": "0999999123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tigo.com.ec/roaming?utm_source=web&utm_medium=web&origen=SitioPublico-SitioPublico-Home-Helper-Section-Modulo-E-Clientes&utm_campaign=SitioPublico-SitioPublico-Home-Helper-Section-Modulo-E-Clientes&utm_content=SitioPublico-SitioPublico-Home-Helper-Section-Modulo-E-Clientes",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yiga5": [
+    {
+      "number": "045010056",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yiga5.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

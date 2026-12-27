@@ -1,0 +1,22 @@
+{
+  "afrifiber": [
+    {
+      "number": "21341610",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.afrifiber.com/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "djibouti-telecom": [
+    {
+      "number": "21358585",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.djiboutitelecom.dj/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

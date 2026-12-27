@@ -1,0 +1,42 @@
+{
+  "econet-zw": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.econet.co.zw/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "liquid-home-zw": [
+    {
+      "number": "08677123123",
+      "use": [
+        "support"
+      ],
+      "source": "https://zw.myliquidhome.tech/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netone-zw": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netone.co.zw/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telone": [
+    {
+      "number": "0242700950",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telone.co.zw/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

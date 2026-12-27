@@ -1,0 +1,22 @@
+{
+  "our-telekom": [
+    {
+      "number": "21576",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ourtelekom.com.sb/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "satsol": [
+    {
+      "number": "22422",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.satsol.net/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "softnet-si": [
+    {
+      "number": "018100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.softnet.si/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "t-2-si": [
+    {
+      "number": "064064064",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.t-2.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telekom-slovenije": [
+    {
+      "number": "041700700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telekom.si/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telemach-si": [
+    {
+      "number": "070700700",
+      "use": [
+        "support"
+      ],
+      "source": "https://telemach.si/kontakt",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "070700710",
+      "use": [
+        "support"
+      ],
+      "source": "https://telemach.si/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "megatel-si": [
+    {
+      "number": "037770000",
+      "use": [
+        "support"
+      ],
+      "source": "https://megatel.si/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "novatel-si": [
+    {
+      "number": "082800800",
+      "use": [
+        "support"
+      ],
+      "source": "https://novatel.si/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

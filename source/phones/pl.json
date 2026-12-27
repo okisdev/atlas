@@ -1,0 +1,260 @@
+{
+  "airmax-pl": [
+    {
+      "number": "717170530",
+      "use": [
+        "support"
+      ],
+      "source": "https://airmax.pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "moico": [
+    {
+      "number": "600600101",
+      "use": [
+        "support"
+      ],
+      "source": "https://moico.pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-pl": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.pl/zobacz/kontakt/dla-ciebie",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "510100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.pl/zobacz/kontakt/dla-ciebie",
+      "checked": "2026-12-27"
+    }
+  ],
+  "plus-pl": [
+    {
+      "number": "601102601",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.plus.pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "t-mobile-pl": [
+    {
+      "number": "602900000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.t-mobile.pl/d/kontakt",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "602960200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.t-mobile.pl/d/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "1global": [
+    {
+      "number": "707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "732400707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "a2mobile": [
+    {
+      "number": "720203040",
+      "use": [
+        "support"
+      ],
+      "source": "https://a2mobile.pl/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "crossmobile": [
+    {
+      "number": "250",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.crossmobile.pl/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "780250250",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.crossmobile.pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fakt-mobile": [
+    {
+      "number": "799599999",
+      "use": [
+        "support"
+      ],
+      "source": "https://faktmobile.pl/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fm-mobile-pl": [
+    {
+      "number": "727900900",
+      "use": [
+        "support"
+      ],
+      "source": "https://fmmobile.pl/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fonia": [
+    {
+      "number": "459259259",
+      "use": [
+        "support"
+      ],
+      "source": "https://fonia.app/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "klucz-mobile": [
+    {
+      "number": "727899999",
+      "use": [
+        "support"
+      ],
+      "source": "https://klucz.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lajt-mobile": [
+    {
+      "number": "727700700",
+      "use": [
+        "support"
+      ],
+      "source": "https://lajtmobile.pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mobile-vikings-pl": [
+    {
+      "number": "732007007",
+      "use": [
+        "support"
+      ],
+      "source": "https://mobilevikings.pl/pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "multimedia-pl": [
+    {
+      "number": "244244244",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.multimedia.pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nju-mobile": [
+    {
+      "number": "690610610",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.njumobile.pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "otvarta": [
+    {
+      "number": "699711699",
+      "use": [
+        "support"
+      ],
+      "source": "https://otvarta.pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "polsat-box": [
+    {
+      "number": "801080808",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.polsatbox.pl/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "222127222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.polsatbox.pl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "premium-mobile-pl": [
+    {
+      "number": "2999",
+      "use": [
+        "support"
+      ],
+      "source": "https://premiummobile.pl/kontakt",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "222300999",
+      "use": [
+        "support"
+      ],
+      "source": "https://premiummobile.pl/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "toya-pl": [
+    {
+      "number": "426333888",
+      "use": [
+        "support"
+      ],
+      "source": "https://toya.net.pl/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "virgin-mobile-pl": [
+    {
+      "number": "799555222",
+      "use": [
+        "support"
+      ],
+      "source": "https://virginmobile.pl/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

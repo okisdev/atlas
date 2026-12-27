@@ -1,0 +1,106 @@
+{
+  "chunghwa-telecom": [
+    {
+      "number": "0800080123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cht.com.tw/home/consumer",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cht.com.tw/zh-tw/home/cht/service/call-line",
+      "checked": "2026-12-27"
+    }
+  ],
+  "far-eastone": [
+    {
+      "number": "888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fetnet.net/content/cbu/tw/index.html",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0800058885",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fetnet.net/content/cbu/tw/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kbro": [
+    {
+      "number": "0809006899",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kbro.com.tw/K01/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "peicity": [
+    {
+      "number": "0277340088",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.taipeinet.com.tw/tw/contact/index.aspx",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tinp-tw": [
+    {
+      "number": "0800011012",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wctv.com.tw/index.php/tw/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "twm-broadband": [
+    {
+      "number": "0809000258",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.twmbroadband.com/T01/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "twt-tw": [
+    {
+      "number": "0800213061",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.twt.com.tw/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ibon-mobile": [
+    {
+      "number": "733",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ibonmobile.com.tw/announcement/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "722",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ibonmobile.com.tw/announcement/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

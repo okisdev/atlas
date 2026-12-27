@@ -1,0 +1,32 @@
+{
+  "digicom-al": [
+    {
+      "number": "045600110",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicom.al/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mobitel-al": [
+    {
+      "number": "044200001",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mobitel.al/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "next-tv-al": [
+    {
+      "number": "0696033339",
+      "use": [
+        "support"
+      ],
+      "source": "https://next-tv.al/",
+      "checked": "2026-12-27"
+    }
+  ]
+}
