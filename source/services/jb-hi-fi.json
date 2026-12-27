@@ -11,20 +11,14 @@
       "name": "JB Hi-Fi Mobile",
       "zh": "JB Hi-Fi Mobile",
       "zhHant": "JB Hi-Fi Mobile",
-      "category": "lifestyle",
-      "names": [
-        "jbhifi.com.au"
-      ]
+      "category": "lifestyle"
     },
     {
       "id": "good-guys-mobile",
       "name": "The Good Guys Mobile",
       "zh": "The Good Guys Mobile",
       "zhHant": "The Good Guys Mobile",
-      "category": "lifestyle",
-      "names": [
-        "thegoodguys.com.au"
-      ]
+      "category": "lifestyle"
     }
   ]
 }

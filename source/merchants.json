@@ -24549,8 +24549,8 @@
       ]
     },
     "agl-au": {
-      "type": "telecom",
-      "about": "澳大利亚的虚拟运营商",
+      "type": "utility",
+      "about": "澳大利亚的能源公司，兼营手机和宽带",
       "aliases": [
         "AGL Mobile",
         "AGL Internet"
@@ -24694,8 +24694,8 @@
       ]
     },
     "mercury-nz": {
-      "type": "telecom",
-      "about": "新西兰的虚拟运营商",
+      "type": "utility",
+      "about": "新西兰的能源公司，兼营手机和宽带",
       "aliases": [
         "Mercury NZ",
         "Mercury Mobile",
@@ -24751,8 +24751,8 @@
       ]
     },
     "contact-energy": {
-      "type": "telecom",
-      "about": "新西兰的虚拟运营商",
+      "type": "utility",
+      "about": "新西兰的能源公司，兼营手机和宽带",
       "aliases": [
         "Contact Mobile"
       ]
@@ -24766,12 +24766,12 @@
       "about": "新西兰的虚拟运营商"
     },
     "electric-kiwi": {
-      "type": "telecom",
-      "about": "新西兰的宽带"
+      "type": "utility",
+      "about": "新西兰的能源公司，兼营宽带"
     },
     "nova-energy-nz": {
-      "type": "telecom",
-      "about": "新西兰的虚拟运营商",
+      "type": "utility",
+      "about": "新西兰的能源公司，兼营手机和宽带",
       "aliases": [
         "Nova Mobile",
         "Megatel"
@@ -24834,8 +24834,8 @@
       "about": "新西兰的宽带"
     },
     "pulse-energy-nz": {
-      "type": "telecom",
-      "about": "新西兰的宽带"
+      "type": "utility",
+      "about": "新西兰的能源公司，兼营宽带"
     },
     "360net": {
       "type": "telecom",
@@ -25395,8 +25395,8 @@
       ]
     },
     "energie-ag": {
-      "type": "telecom",
-      "about": "奥地利的宽带",
+      "type": "utility",
+      "about": "奥地利的能源公司，兼营宽带",
       "aliases": [
         "PowerSpeed"
       ]
@@ -25722,8 +25722,8 @@
       ]
     },
     "ewe": {
-      "type": "telecom",
-      "about": "德国的虚拟运营商",
+      "type": "utility",
+      "about": "德国的能源公司，兼营手机和宽带",
       "aliases": [
         "EWE TEL"
       ]
@@ -26653,8 +26653,8 @@
       "about": "英国的虚拟运营商"
     },
     "utility-warehouse": {
-      "type": "telecom",
-      "about": "英国的虚拟运营商",
+      "type": "utility",
+      "about": "英国的能源公司，兼营手机和宽带",
       "aliases": [
         "UW"
       ]

@@ -13,22 +13,26 @@ let files;
 before(() => { files = buildArtifacts(loadSource(source)); });
 
 const copy = mkdtempSync(join(tmpdir(), 'brands-'));
-before(() => cpSync(source, copy, { recursive: true }));
+// Comparing every pattern with every name takes most of a load, so only the statement cases keep the patterns.
+before(() => {
+  cpSync(source, copy, { recursive: true });
+  writeFileSync(join(copy, 'statements.json'), '{}');
+});
 after(() => rmSync(copy, { recursive: true, force: true }));
 
 function broken(path, change) {
   return () => {
     const file = join(copy, path);
-    const original = readFileSync(file);
+    const previous = readFileSync(file);
     if (path.endsWith('.json')) {
-      const value = JSON.parse(original);
+      const value = JSON.parse(readFileSync(join(source, path)));
       change(value);
       writeFileSync(file, JSON.stringify(value));
     } else writeFileSync(file, change);
     try {
       loadSource(copy);
     } finally {
-      writeFileSync(file, original);
+      writeFileSync(file, previous);
     }
   };
 }

@@ -23771,10 +23771,7 @@
       "name": "Mega Mobile Belgium",
       "zh": "Mega Mobile 比利时",
       "zhHant": "Mega Mobile 比利時",
-      "category": "lifestyle",
-      "names": [
-        "mega.be"
-      ]
+      "category": "lifestyle"
     },
     {
       "id": "edpnet",
@@ -26042,10 +26039,7 @@
       "name": "Fjordkraft Mobil",
       "zh": "Fjordkraft Mobil",
       "zhHant": "Fjordkraft Mobil",
-      "category": "lifestyle",
-      "names": [
-        "fjordkraft.no"
-      ]
+      "category": "lifestyle"
     },
     {
       "id": "happybytes",
@@ -26362,10 +26356,7 @@
       "name": "An Post Mobile",
       "zh": "An Post Mobile",
       "zhHant": "An Post Mobile",
-      "category": "lifestyle",
-      "names": [
-        "anpost.com"
-      ]
+      "category": "lifestyle"
     },
     {
       "id": "fibio",
@@ -26562,10 +26553,7 @@
       "name": "D3 Mobile",
       "zh": "D3 Mobile",
       "zhHant": "D3 Mobile",
-      "category": "lifestyle",
-      "names": [
-        "dukagjinigroup.com"
-      ]
+      "category": "lifestyle"
     },
     {
       "id": "telkos",
@@ -27263,10 +27251,7 @@
       "name": "Mobil od ČEZ",
       "zh": "Mobil od ČEZ",
       "zhHant": "Mobil od ČEZ",
-      "category": "lifestyle",
-      "names": [
-        "cez.cz"
-      ]
+      "category": "lifestyle"
     },
     {
       "id": "inter-telecom-gr",
@@ -28261,10 +28246,7 @@
       "name": "Alfa-Mobile Russia",
       "zh": "Alfa-Mobile 俄罗斯",
       "zhHant": "Alfa-Mobile 俄羅斯",
-      "category": "lifestyle",
-      "names": [
-        "alfabank.ru"
-      ]
+      "category": "lifestyle"
     },
     {
       "id": "vtb-mobile",
@@ -29204,20 +29186,14 @@
       "name": "Solidarnost Mobile",
       "zh": "Solidarnost Mobile",
       "zhHant": "Solidarnost Mobile",
-      "category": "lifestyle",
-      "names": [
-        "solidarnost.ru"
-      ]
+      "category": "lifestyle"
     },
     {
       "id": "pochta-mobile",
       "name": "Russian Post Mobile",
       "zh": "Russian Post Mobile",
       "zhHant": "Russian Post Mobile",
-      "category": "lifestyle",
-      "names": [
-        "pochta.ru"
-      ]
+      "category": "lifestyle"
     }
   ]
 }
