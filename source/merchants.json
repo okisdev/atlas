@@ -36667,6 +36667,754 @@
     "revolut-mobile": {
       "type": "telecom",
       "about": "欧洲的虚拟运营商"
+    },
+    "air-hong-kong": {
+      "type": "airline",
+      "about": "香港的货运航空公司"
+    },
+    "air-niugini": {
+      "type": "airline",
+      "about": "巴新的航空公司"
+    },
+    "asia-cargo-airlines": {
+      "type": "airline",
+      "about": "印度尼西亚的货运航空公司"
+    },
+    "airblue": {
+      "type": "airline",
+      "about": "巴基斯坦的航空公司"
+    },
+    "suparna-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "himalaya-airlines": {
+      "type": "airline",
+      "about": "尼泊尔的航空公司"
+    },
+    "azerbaijan-airlines": {
+      "type": "airline",
+      "about": "阿塞拜疆的航空公司"
+    },
+    "asian-express-airline": {
+      "type": "airline",
+      "about": "塔吉克斯坦的航空公司"
+    },
+    "nauru-airlines": {
+      "type": "airline",
+      "about": "瑙鲁的航空公司"
+    },
+    "air-china-cargo": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "alliance-airlines-au": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "vietjet-qazaqstan": {
+      "type": "airline",
+      "about": "哈萨克斯坦的航空公司"
+    },
+    "spring-japan": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "beijing-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "lanexang-airways-international": {
+      "type": "airline",
+      "about": "老挝的航空公司"
+    },
+    "transnusa-air-services": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "georgian-airways": {
+      "type": "airline",
+      "about": "格鲁吉亚的航空公司"
+    },
+    "dalian-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "yeti-airlines": {
+      "type": "airline",
+      "about": "尼泊尔的航空公司"
+    },
+    "silk-way-airlines": {
+      "type": "airline",
+      "about": "阿塞拜疆的货运航空公司"
+    },
+    "pelita-air-service": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "fiji-airways": {
+      "type": "airline",
+      "about": "斐济的航空公司"
+    },
+    "air-rarotonga": {
+      "type": "airline",
+      "about": "库克群岛的航空公司"
+    },
+    "air-vanuatu": {
+      "type": "airline",
+      "about": "瓦努阿图的航空公司"
+    },
+    "airfast-indonesia": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "png-air": {
+      "type": "airline",
+      "about": "巴新的航空公司"
+    },
+    "airnorth": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "amakusa-airlines": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "eastar-jet": {
+      "type": "airline",
+      "about": "韩国的航空公司"
+    },
+    "air-astana": {
+      "type": "airline",
+      "about": "哈萨克斯坦的航空公司"
+    },
+    "air-chathams": {
+      "type": "airline",
+      "about": "新西兰的航空公司"
+    },
+    "air-india-express": {
+      "type": "airline",
+      "about": "印度的航空公司"
+    },
+    "air-kiribati": {
+      "type": "airline",
+      "about": "基里巴斯的航空公司"
+    },
+    "ana-wings": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "air-cambodia": {
+      "type": "airline",
+      "about": "柬埔寨的航空公司"
+    },
+    "aero-mongolia": {
+      "type": "airline",
+      "about": "蒙古的航空公司"
+    },
+    "pakistan-international-airlines": {
+      "type": "airline",
+      "about": "巴基斯坦的航空公司"
+    },
+    "blue-dart-aviation": {
+      "type": "airline",
+      "about": "印度的货运航空公司"
+    },
+    "bhutan-airlines": {
+      "type": "airline",
+      "about": "不丹的航空公司"
+    },
+    "air-koryo": {
+      "type": "airline",
+      "about": "朝鲜的航空公司"
+    },
+    "tajik-air": {
+      "type": "airline",
+      "about": "塔吉克斯坦的航空公司"
+    },
+    "miat-mongolian-airlines": {
+      "type": "airline",
+      "about": "蒙古的航空公司"
+    },
+    "japan-transocean-air": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "nepal-airlines": {
+      "type": "airline",
+      "about": "尼泊尔的航空公司"
+    },
+    "kam-air": {
+      "type": "airline",
+      "about": "阿富汗的航空公司"
+    },
+    "uzbekistan-airways": {
+      "type": "airline",
+      "about": "乌兹别克斯坦的航空公司"
+    },
+    "sriwijaya-air": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "k-mile-air": {
+      "type": "airline",
+      "about": "泰国的货运航空公司"
+    },
+    "shree-airlines": {
+      "type": "airline",
+      "about": "尼泊尔的航空公司"
+    },
+    "skyjet": {
+      "type": "airline",
+      "about": "菲律宾的航空公司"
+    },
+    "sky-shuttle": {
+      "type": "airline",
+      "about": "香港的航空公司"
+    },
+    "scat-airlines": {
+      "type": "airline",
+      "about": "哈萨克斯坦的航空公司"
+    },
+    "ariana-afghan-airlines": {
+      "type": "airline",
+      "about": "阿富汗的航空公司"
+    },
+    "air-thanlwin": {
+      "type": "airline",
+      "about": "缅甸的航空公司"
+    },
+    "somon-air": {
+      "type": "airline",
+      "about": "塔吉克斯坦的航空公司"
+    },
+    "quikjet-airlines": {
+      "type": "airline",
+      "about": "印度的货运航空公司"
+    },
+    "cinnamon-air": {
+      "type": "airline",
+      "about": "斯里兰卡的航空公司"
+    },
+    "lao-skyway": {
+      "type": "airline",
+      "about": "老挝的航空公司"
+    },
+    "my-jet-xpress-airlines": {
+      "type": "airline",
+      "about": "马来西亚的货运航空公司"
+    },
+    "buddha-air": {
+      "type": "airline",
+      "about": "尼泊尔的航空公司"
+    },
+    "lao-airlines": {
+      "type": "airline",
+      "about": "老挝的航空公司"
+    },
+    "airborneo": {
+      "type": "airline",
+      "about": "马来西亚的航空公司"
+    },
+    "rex-airlines": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "turkmenistan-airlines": {
+      "type": "airline",
+      "about": "土库曼斯坦的航空公司"
+    },
+    "flyme": {
+      "type": "airline",
+      "about": "马尔代夫的航空公司"
+    },
+    "jiangsu-jd-cargo-airlines": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "sum-air": {
+      "type": "airline",
+      "about": "韩国的航空公司"
+    },
+    "tasman-cargo-airlines": {
+      "type": "airline",
+      "about": "澳大利亚的货运航空公司"
+    },
+    "airzeta": {
+      "type": "airline",
+      "about": "韩国的货运航空公司"
+    },
+    "new-japan-aviation": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "hinterland-aviation": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "thai-lion-air": {
+      "type": "airline",
+      "about": "泰国的航空公司"
+    },
+    "nam-air": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "fuzhou-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "mann-yatanarpon-airlines": {
+      "type": "airline",
+      "about": "缅甸的航空公司"
+    },
+    "us-bangla-airlines": {
+      "type": "airline",
+      "about": "孟加拉国的航空公司"
+    },
+    "berjaya-air": {
+      "type": "airline",
+      "about": "马来西亚的航空公司"
+    },
+    "biman-bangladesh-airlines": {
+      "type": "airline",
+      "about": "孟加拉国的航空公司"
+    },
+    "hunnu-air": {
+      "type": "airline",
+      "about": "蒙古的航空公司"
+    },
+    "drukair": {
+      "type": "airline",
+      "about": "不丹的航空公司"
+    },
+    "fitsair": {
+      "type": "airline",
+      "about": "斯里兰卡的航空公司"
+    },
+    "susi-air": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "indonesia-air-transport": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "travira-air": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "bismillah-airlines": {
+      "type": "airline",
+      "about": "孟加拉国的货运航空公司"
+    },
+    "urumqi-air": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "jiangxi-air": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "silk-way-west-airlines": {
+      "type": "airline",
+      "about": "阿塞拜疆的货运航空公司"
+    },
+    "avia-traffic-company": {
+      "type": "airline",
+      "about": "吉尔吉斯斯坦的航空公司"
+    },
+    "trans-maldivian-airways": {
+      "type": "airline",
+      "about": "马尔代夫的航空公司"
+    },
+    "spicejet": {
+      "type": "airline",
+      "about": "印度的航空公司"
+    },
+    "air-do": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "samoa-airways": {
+      "type": "airline",
+      "about": "萨摩亚的航空公司"
+    },
+    "royal-brunei-airlines": {
+      "type": "airline",
+      "about": "文莱的航空公司"
+    },
+    "sky-angkor-airlines": {
+      "type": "airline",
+      "about": "柬埔寨的航空公司"
+    },
+    "lion-air": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "gx-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "yto-cargo-airlines": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "colorful-guizhou-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "flypelican": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "air-travel": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "air-guilin": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "air-seoul": {
+      "type": "airline",
+      "about": "韩国的航空公司"
+    },
+    "my-indo-airlines": {
+      "type": "airline",
+      "about": "印度尼西亚的货运航空公司"
+    },
+    "sf-airlines": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "longjiang-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "airlines-of-tasmania": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "air-changan": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "china-cargo-airlines": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "china-express-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "china-postal-airlines": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "chongqing-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "citilink": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "air-safaris": {
+      "type": "airline",
+      "about": "新西兰的航空公司"
+    },
+    "airsial": {
+      "type": "airline",
+      "about": "巴基斯坦的航空公司"
+    },
+    "china-central-longhao-airlines": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "bamboo-airways": {
+      "type": "airline",
+      "about": "越南的航空公司"
+    },
+    "myway-airlines": {
+      "type": "airline",
+      "about": "格鲁吉亚的航空公司"
+    },
+    "cambodia-airways": {
+      "type": "airline",
+      "about": "柬埔寨的航空公司"
+    },
+    "genghis-khan-airlines": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "manta-air": {
+      "type": "airline",
+      "about": "马尔代夫的航空公司"
+    },
+    "armenia-airways": {
+      "type": "airline",
+      "about": "亚美尼亚的航空公司"
+    },
+    "mandarin-airlines": {
+      "type": "airline",
+      "about": "台湾的航空公司"
+    },
+    "oriental-air-bridge": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "pacific-airlines": {
+      "type": "airline",
+      "about": "越南的航空公司"
+    },
+    "hokkaido-air-system": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "wings-air": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "japan-air-commuter": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "fuji-dream-airlines": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "aero-k": {
+      "type": "airline",
+      "about": "韩国的航空公司"
+    },
+    "parata-air": {
+      "type": "airline",
+      "about": "韩国的航空公司"
+    },
+    "asl-airlines-australia": {
+      "type": "airline",
+      "about": "澳大利亚的货运航空公司"
+    },
+    "central-airlines": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "myanmar-national-airlines": {
+      "type": "airline",
+      "about": "缅甸的航空公司"
+    },
+    "aerostan": {
+      "type": "airline",
+      "about": "吉尔吉斯斯坦的货运航空公司"
+    },
+    "toki-air": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "ibex-airlines": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "starflyer": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "nippon-cargo-airlines": {
+      "type": "airline",
+      "about": "日本的货运航空公司"
+    },
+    "solaseed-air": {
+      "type": "airline",
+      "about": "日本的航空公司"
+    },
+    "raya-airways": {
+      "type": "airline",
+      "about": "马来西亚的货运航空公司"
+    },
+    "vasco": {
+      "type": "airline",
+      "about": "越南的航空公司"
+    },
+    "alliance-air-in": {
+      "type": "airline",
+      "about": "印度的航空公司"
+    },
+    "firefly": {
+      "type": "airline",
+      "about": "马来西亚的航空公司"
+    },
+    "akasa-air": {
+      "type": "airline",
+      "about": "印度的航空公司"
+    },
+    "flyone-armenia": {
+      "type": "airline",
+      "about": "亚美尼亚的航空公司"
+    },
+    "air-astra": {
+      "type": "airline",
+      "about": "孟加拉国的航空公司"
+    },
+    "pel-air": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "national-jet-express": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "grand-china-air": {
+      "type": "airline",
+      "about": "中国的航空公司"
+    },
+    "fly91": {
+      "type": "airline",
+      "about": "印度的航空公司"
+    },
+    "lulutai-airlines": {
+      "type": "airline",
+      "about": "汤加的航空公司"
+    },
+    "texel-air-australasia": {
+      "type": "airline",
+      "about": "新西兰的货运航空公司"
+    },
+    "silk-avia": {
+      "type": "airline",
+      "about": "乌兹别克斯坦的航空公司"
+    },
+    "centrum-air": {
+      "type": "airline",
+      "about": "乌兹别克斯坦的航空公司"
+    },
+    "air-samarkand": {
+      "type": "airline",
+      "about": "乌兹别克斯坦的航空公司"
+    },
+    "asman-airlines": {
+      "type": "airline",
+      "about": "吉尔吉斯斯坦的航空公司"
+    },
+    "north-western-cargo-international-airlines": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "sun-phuquoc-airways": {
+      "type": "airline",
+      "about": "越南的航空公司"
+    },
+    "maldivian": {
+      "type": "airline",
+      "about": "马尔代夫的航空公司"
+    },
+    "solomon-airlines": {
+      "type": "airline",
+      "about": "所罗门群岛的航空公司"
+    },
+    "myanmar-airways-international": {
+      "type": "airline",
+      "about": "缅甸的航空公司"
+    },
+    "qanot-sharq": {
+      "type": "airline",
+      "about": "乌兹别克斯坦的航空公司"
+    },
+    "trigana-air-service": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "mingalar-aviation-services": {
+      "type": "airline",
+      "about": "缅甸的航空公司"
+    },
+    "sharp-airlines": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "flyarystan": {
+      "type": "airline",
+      "about": "哈萨克斯坦的航空公司"
+    },
+    "skippers-aviation": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "link-airways": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "nexus-airlines": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "super-air-jet": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "hong-kong-air-cargo": {
+      "type": "airline",
+      "about": "香港的货运航空公司"
+    },
+    "star-air-in": {
+      "type": "airline",
+      "about": "印度的航空公司"
+    },
+    "fly-jinnah": {
+      "type": "airline",
+      "about": "巴基斯坦的航空公司"
+    },
+    "sunlight-air": {
+      "type": "airline",
+      "about": "菲律宾的航空公司"
+    },
+    "vietravel-airlines": {
+      "type": "airline",
+      "about": "越南的航空公司"
+    },
+    "bbn-airlines-indonesia": {
+      "type": "airline",
+      "about": "印度尼西亚的航空公司"
+    },
+    "shirak-avia": {
+      "type": "airline",
+      "about": "亚美尼亚的航空公司"
+    },
+    "pattaya-airways": {
+      "type": "airline",
+      "about": "泰国的货运航空公司"
+    },
+    "tianjin-air-cargo": {
+      "type": "airline",
+      "about": "中国的货运航空公司"
+    },
+    "beond": {
+      "type": "airline",
+      "about": "马尔代夫的航空公司"
+    },
+    "geo-sky": {
+      "type": "airline",
+      "about": "格鲁吉亚的货运航空公司"
+    },
+    "camex-airlines": {
+      "type": "airline",
+      "about": "格鲁吉亚的货运航空公司"
+    },
+    "humo-air": {
+      "type": "airline",
+      "about": "乌兹别克斯坦的航空公司"
+    },
+    "tezjet": {
+      "type": "airline",
+      "about": "吉尔吉斯斯坦的航空公司"
+    },
+    "skytrans": {
+      "type": "airline",
+      "about": "澳大利亚的航空公司"
+    },
+    "aero-nomad-airlines": {
+      "type": "airline",
+      "about": "吉尔吉斯斯坦的航空公司"
     }
   }
 }

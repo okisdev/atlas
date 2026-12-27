@@ -1,0 +1,41 @@
+{
+  "armenia-airways": {
+    "iata": [
+      "6A"
+    ],
+    "icao": [
+      "AMW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6A"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flyone-armenia": {
+    "iata": [
+      "3F"
+    ],
+    "icao": [
+      "FIE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3F"
+    ],
+    "checked": "2026-12-27"
+  },
+  "shirak-avia": {
+    "iata": [
+      "5G"
+    ],
+    "icao": [
+      "SHS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5G"
+    ],
+    "checked": "2026-12-27"
+  }
+}

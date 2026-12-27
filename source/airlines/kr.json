@@ -1,4 +1,17 @@
 {
+  "aero-k": {
+    "iata": [
+      "RF"
+    ],
+    "icao": [
+      "EOK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RF"
+    ],
+    "checked": "2026-12-27"
+  },
   "air-busan": {
     "iata": [
       "BX"
@@ -8,7 +21,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q406932"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BX"
     ],
     "checked": "2026-12-27"
   },
@@ -21,20 +34,47 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q106504531"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YP"
     ],
     "checked": "2026-12-27"
   },
-  "asiana": {
+  "air-seoul": {
     "iata": [
-      "OZ"
+      "RS"
     ],
     "icao": [
-      "AAR"
+      "ASV"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q211165"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RS"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airzeta": {
+    "cargo": true,
+    "iata": [
+      "KJ"
+    ],
+    "icao": [
+      "AIH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KJ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eastar-jet": {
+    "iata": [
+      "ZE"
+    ],
+    "icao": [
+      "ESR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZE"
     ],
     "checked": "2026-12-27"
   },
@@ -47,7 +87,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q482642"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7C"
     ],
     "checked": "2026-12-27"
   },
@@ -60,7 +100,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q484872"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LJ"
     ],
     "checked": "2026-12-27"
   },
@@ -73,7 +113,33 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q213147"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "parata-air": {
+    "iata": [
+      "WE"
+    ],
+    "icao": [
+      "PTA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WE"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sum-air": {
+    "iata": [
+      "XU"
+    ],
+    "icao": [
+      "XUM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XU"
     ],
     "checked": "2026-12-27"
   },
@@ -86,7 +152,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q494775"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TW"
     ],
     "checked": "2026-12-27"
   }

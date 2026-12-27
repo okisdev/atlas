@@ -1,4 +1,52 @@
 {
+  "bamboo-airways": {
+    "icao": [
+      "BAV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pacific-airlines": {
+    "iata": [
+      "BL"
+    ],
+    "icao": [
+      "PIC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BL"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sun-phuquoc-airways": {
+    "iata": [
+      "9G"
+    ],
+    "icao": [
+      "SPQ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9G"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vasco": {
+    "iata": [
+      "0V"
+    ],
+    "icao": [
+      "VFC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=0V"
+    ],
+    "checked": "2026-12-27"
+  },
   "vietjet": {
     "iata": [
       "VJ"
@@ -8,7 +56,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q853878"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VJ"
     ],
     "checked": "2026-12-27"
   },
@@ -21,7 +69,20 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q174386"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vietravel-airlines": {
+    "iata": [
+      "VU"
+    ],
+    "icao": [
+      "VAG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VU"
     ],
     "checked": "2026-12-27"
   }

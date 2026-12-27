@@ -8,7 +8,20 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q17498723"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-changan": {
+    "iata": [
+      "9H"
+    ],
+    "icao": [
+      "CGN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9H"
     ],
     "checked": "2026-12-27"
   },
@@ -21,7 +34,56 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q51747"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-china-cargo": {
+    "cargo": true,
+    "iata": [
+      "CA"
+    ],
+    "icao": [
+      "CAO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-guilin": {
+    "iata": [
+      "GT"
+    ],
+    "icao": [
+      "CGH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-travel": {
+    "iata": [
+      "A6"
+    ],
+    "icao": [
+      "OTC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "beijing-airlines": {
+    "icao": [
+      "BJN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   },
@@ -34,7 +96,21 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q302642"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JD"
+    ],
+    "checked": "2026-12-27"
+  },
+  "central-airlines": {
+    "cargo": true,
+    "iata": [
+      "I9"
+    ],
+    "icao": [
+      "HLF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=I9"
     ],
     "checked": "2026-12-27"
   },
@@ -47,7 +123,35 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1587837"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-cargo-airlines": {
+    "cargo": true,
+    "iata": [
+      "CK"
+    ],
+    "icao": [
+      "CKK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-central-longhao-airlines": {
+    "cargo": true,
+    "iata": [
+      "GI"
+    ],
+    "icao": [
+      "LHA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GI"
     ],
     "checked": "2026-12-27"
   },
@@ -60,7 +164,34 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q291796"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-express-airlines": {
+    "iata": [
+      "G5"
+    ],
+    "icao": [
+      "HXA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=G5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-postal-airlines": {
+    "cargo": true,
+    "iata": [
+      "CF"
+    ],
+    "icao": [
+      "CYZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CF"
     ],
     "checked": "2026-12-27"
   },
@@ -73,7 +204,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q291090"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CZ"
     ],
     "checked": "2026-12-27"
   },
@@ -86,7 +217,42 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1073550"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chongqing-airlines": {
+    "iata": [
+      "OQ"
+    ],
+    "icao": [
+      "CQN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "colorful-guizhou-airlines": {
+    "iata": [
+      "GY"
+    ],
+    "icao": [
+      "CGZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GY"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dalian-airlines": {
+    "icao": [
+      "CCD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   },
@@ -99,7 +265,59 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1137771"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fuzhou-airlines": {
+    "iata": [
+      "FU"
+    ],
+    "icao": [
+      "FZA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FU"
+    ],
+    "checked": "2026-12-27"
+  },
+  "genghis-khan-airlines": {
+    "iata": [
+      "9D"
+    ],
+    "icao": [
+      "NMG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9D"
+    ],
+    "checked": "2026-12-27"
+  },
+  "grand-china-air": {
+    "iata": [
+      "CN"
+    ],
+    "icao": [
+      "GDC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gx-airlines": {
+    "iata": [
+      "GX"
+    ],
+    "icao": [
+      "CBG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GX"
     ],
     "checked": "2026-12-27"
   },
@@ -112,7 +330,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q292428"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HU"
     ],
     "checked": "2026-12-27"
   },
@@ -125,7 +343,34 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1074422"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NS"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jiangsu-jd-cargo-airlines": {
+    "cargo": true,
+    "iata": [
+      "JG"
+    ],
+    "icao": [
+      "JDL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JG"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jiangxi-air": {
+    "iata": [
+      "RY"
+    ],
+    "icao": [
+      "CJX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RY"
     ],
     "checked": "2026-12-27"
   },
@@ -138,7 +383,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1713277"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HO"
     ],
     "checked": "2026-12-27"
   },
@@ -151,7 +396,20 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1388103"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KY"
+    ],
+    "checked": "2026-12-27"
+  },
+  "longjiang-airlines": {
+    "iata": [
+      "LT"
+    ],
+    "icao": [
+      "SNG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LT"
     ],
     "checked": "2026-12-27"
   },
@@ -164,7 +422,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q5009945"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GJ"
     ],
     "checked": "2026-12-27"
   },
@@ -177,7 +435,21 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1873733"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8L"
+    ],
+    "checked": "2026-12-27"
+  },
+  "north-western-cargo-international-airlines": {
+    "cargo": true,
+    "iata": [
+      "CO"
+    ],
+    "icao": [
+      "CNW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CO"
     ],
     "checked": "2026-12-27"
   },
@@ -190,7 +462,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q582279"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BK"
     ],
     "checked": "2026-12-27"
   },
@@ -203,7 +475,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q15942879"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QW"
     ],
     "checked": "2026-12-27"
   },
@@ -216,7 +488,21 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q15927588"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sf-airlines": {
+    "cargo": true,
+    "iata": [
+      "O3"
+    ],
+    "icao": [
+      "CSS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=O3"
     ],
     "checked": "2026-12-27"
   },
@@ -229,7 +515,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1153602"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SC"
     ],
     "checked": "2026-12-27"
   },
@@ -242,7 +528,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q721994"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FM"
     ],
     "checked": "2026-12-27"
   },
@@ -255,7 +541,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q974899"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZH"
     ],
     "checked": "2026-12-27"
   },
@@ -268,7 +554,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q291944"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3U"
     ],
     "checked": "2026-12-27"
   },
@@ -281,7 +567,34 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1340408"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9C"
+    ],
+    "checked": "2026-12-27"
+  },
+  "suparna-airlines": {
+    "iata": [
+      "Y8"
+    ],
+    "icao": [
+      "YZR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Y8"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tianjin-air-cargo": {
+    "cargo": true,
+    "iata": [
+      "HT"
+    ],
+    "icao": [
+      "CTJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HT"
     ],
     "checked": "2026-12-27"
   },
@@ -294,7 +607,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1436155"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GS"
     ],
     "checked": "2026-12-27"
   },
@@ -307,7 +620,20 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1090978"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TV"
+    ],
+    "checked": "2026-12-27"
+  },
+  "urumqi-air": {
+    "iata": [
+      "UQ"
+    ],
+    "icao": [
+      "CUH"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UQ"
     ],
     "checked": "2026-12-27"
   },
@@ -320,7 +646,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1073544"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PN"
     ],
     "checked": "2026-12-27"
   },
@@ -333,7 +659,21 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q147208"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MF"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yto-cargo-airlines": {
+    "cargo": true,
+    "iata": [
+      "YG"
+    ],
+    "icao": [
+      "HYT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YG"
     ],
     "checked": "2026-12-27"
   }

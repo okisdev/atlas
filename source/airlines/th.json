@@ -10,8 +10,8 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1148568",
-      "https://www.wikidata.org/wiki/Q16308074"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FD",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XJ"
     ],
     "checked": "2026-12-27"
   },
@@ -24,7 +24,21 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q806487"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PG"
+    ],
+    "checked": "2026-12-27"
+  },
+  "k-mile-air": {
+    "cargo": true,
+    "iata": [
+      "8K"
+    ],
+    "icao": [
+      "KMI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8K"
     ],
     "checked": "2026-12-27"
   },
@@ -37,7 +51,21 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1065088"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DD"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pattaya-airways": {
+    "cargo": true,
+    "iata": [
+      "VV"
+    ],
+    "icao": [
+      "PTW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VV"
     ],
     "checked": "2026-12-27"
   },
@@ -50,7 +78,20 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q188710"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TG"
+    ],
+    "checked": "2026-12-27"
+  },
+  "thai-lion-air": {
+    "iata": [
+      "SL"
+    ],
+    "icao": [
+      "TLM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SL"
     ],
     "checked": "2026-12-27"
   },
@@ -63,7 +104,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q23899316"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VZ"
     ],
     "checked": "2026-12-27"
   }

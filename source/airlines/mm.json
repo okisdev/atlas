@@ -1,0 +1,67 @@
+{
+  "air-thanlwin": {
+    "iata": [
+      "ST"
+    ],
+    "icao": [
+      "RTL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ST"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mann-yatanarpon-airlines": {
+    "iata": [
+      "7Y"
+    ],
+    "icao": [
+      "MYP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7Y"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mingalar-aviation-services": {
+    "iata": [
+      "K7"
+    ],
+    "icao": [
+      "KBZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=K7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "myanmar-airways-international": {
+    "iata": [
+      "8M"
+    ],
+    "icao": [
+      "MMA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8M"
+    ],
+    "checked": "2026-12-27"
+  },
+  "myanmar-national-airlines": {
+    "iata": [
+      "UB"
+    ],
+    "icao": [
+      "UBA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UB"
+    ],
+    "checked": "2026-12-27"
+  }
+}

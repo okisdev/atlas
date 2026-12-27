@@ -1,0 +1,51 @@
+{
+  "air-astra": {
+    "iata": [
+      "2A"
+    ],
+    "icao": [
+      "AWA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2A"
+    ],
+    "checked": "2026-12-27"
+  },
+  "biman-bangladesh-airlines": {
+    "iata": [
+      "BG"
+    ],
+    "icao": [
+      "BBC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BG"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bismillah-airlines": {
+    "cargo": true,
+    "icao": [
+      "BML"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "us-bangla-airlines": {
+    "iata": [
+      "BS"
+    ],
+    "icao": [
+      "UBG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BS"
+    ],
+    "checked": "2026-12-27"
+  }
+}

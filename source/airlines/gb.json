@@ -10,8 +10,8 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q8766",
-      "https://www.wikidata.org/wiki/Q8779"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BA",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CJ"
     ],
     "checked": "2026-12-27"
   },
@@ -24,7 +24,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q191551"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=U2"
     ],
     "checked": "2026-12-27"
   },
@@ -37,7 +37,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q60521096"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RK"
     ],
     "checked": "2026-12-27"
   },
@@ -50,7 +50,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q32277"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VS"
     ],
     "checked": "2026-12-27"
   },
@@ -63,7 +63,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q55525155"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=W9"
     ],
     "checked": "2026-12-27"
   }

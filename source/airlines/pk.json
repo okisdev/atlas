@@ -1,0 +1,54 @@
+{
+  "airblue": {
+    "iata": [
+      "PA"
+    ],
+    "icao": [
+      "ABQ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PA"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airsial": {
+    "iata": [
+      "PF"
+    ],
+    "icao": [
+      "SIF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PF"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fly-jinnah": {
+    "iata": [
+      "9P"
+    ],
+    "icao": [
+      "FJL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9P"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pakistan-international-airlines": {
+    "iata": [
+      "PK"
+    ],
+    "icao": [
+      "PIA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PK"
+    ],
+    "checked": "2026-12-27"
+  }
+}

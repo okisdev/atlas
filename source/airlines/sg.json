@@ -8,7 +8,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1319404"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TR"
     ],
     "checked": "2026-12-27"
   },
@@ -21,7 +21,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q32245"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SQ"
     ],
     "checked": "2026-12-27"
   }

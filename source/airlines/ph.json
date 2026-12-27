@@ -8,20 +8,26 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1319117"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Z2"
     ],
     "checked": "2026-12-27"
   },
   "cebu-pacific": {
     "iata": [
-      "5J"
+      "5J",
+      "DG",
+      "T6"
     ],
     "icao": [
-      "CEB"
+      "CEB",
+      "SRQ",
+      "ATX"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q995151"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5J",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DG",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=T6"
     ],
     "checked": "2026-12-27"
   },
@@ -36,8 +42,30 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q846910",
-      "https://www.wikidata.org/wiki/Q408955"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PR",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2P"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skyjet": {
+    "icao": [
+      "MSJ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sunlight-air": {
+    "iata": [
+      "2R"
+    ],
+    "icao": [
+      "RLB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2R"
     ],
     "checked": "2026-12-27"
   }

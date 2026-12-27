@@ -1,4 +1,17 @@
 {
+  "air-chathams": {
+    "iata": [
+      "3C"
+    ],
+    "icao": [
+      "CVA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3C"
+    ],
+    "checked": "2026-12-27"
+  },
   "air-new-zealand": {
     "iata": [
       "NZ"
@@ -8,7 +21,26 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q204296"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-safaris": {
+    "icao": [
+      "SRI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "texel-air-australasia": {
+    "cargo": true,
+    "icao": [
+      "TNZ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   }

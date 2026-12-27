@@ -1,4 +1,17 @@
 {
+  "air-cambodia": {
+    "iata": [
+      "K6"
+    ],
+    "icao": [
+      "KHV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=K6"
+    ],
+    "checked": "2026-12-27"
+  },
   "airasia": {
     "iata": [
       "KT"
@@ -8,7 +21,33 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q115882421"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KT"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cambodia-airways": {
+    "iata": [
+      "KR"
+    ],
+    "icao": [
+      "KME"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-angkor-airlines": {
+    "iata": [
+      "ZA"
+    ],
+    "icao": [
+      "SWM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZA"
     ],
     "checked": "2026-12-27"
   }

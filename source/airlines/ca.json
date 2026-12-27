@@ -10,8 +10,8 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q185339",
-      "https://www.wikidata.org/wiki/Q2828184"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AC",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RV"
     ],
     "checked": "2026-12-27"
   },
@@ -24,7 +24,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1811473"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PD"
     ],
     "checked": "2026-12-27"
   },
@@ -39,8 +39,8 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1059770",
-      "https://www.wikidata.org/wiki/Q12072764"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WS",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WR"
     ],
     "checked": "2026-12-27"
   }

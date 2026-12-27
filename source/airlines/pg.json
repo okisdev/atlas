@@ -1,0 +1,28 @@
+{
+  "air-niugini": {
+    "iata": [
+      "PX"
+    ],
+    "icao": [
+      "ANG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PX"
+    ],
+    "checked": "2026-12-27"
+  },
+  "png-air": {
+    "iata": [
+      "CG"
+    ],
+    "icao": [
+      "TOK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CG"
+    ],
+    "checked": "2026-12-27"
+  }
+}

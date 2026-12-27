@@ -1,4 +1,18 @@
 {
+  "air-hong-kong": {
+    "cargo": true,
+    "iata": [
+      "LD"
+    ],
+    "icao": [
+      "AHK"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LD"
+    ],
+    "checked": "2026-12-27"
+  },
   "cathay-pacific": {
     "iata": [
       "CX"
@@ -8,7 +22,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q32141"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CX"
     ],
     "checked": "2026-12-27"
   },
@@ -21,7 +35,8 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.hongkongairport.com/flightinfo-rest/rest/flights/past?date=2026-12-26&arrival=false&lang=en&cargo=false"
+      "https://www.hongkongairport.com/flightinfo-rest/rest/flights/past?date=2026-12-26&arrival=false&lang=en&cargo=false",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HB"
     ],
     "checked": "2026-12-27"
   },
@@ -34,7 +49,21 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1365358"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UO"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hong-kong-air-cargo": {
+    "cargo": true,
+    "iata": [
+      "RH"
+    ],
+    "icao": [
+      "HKC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RH"
     ],
     "checked": "2026-12-27"
   },
@@ -47,7 +76,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q1035195"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HX"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-shuttle": {
+    "icao": [
+      "EMU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   }

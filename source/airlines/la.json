@@ -1,0 +1,41 @@
+{
+  "lanexang-airways-international": {
+    "iata": [
+      "5A"
+    ],
+    "icao": [
+      "LXW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5A"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lao-airlines": {
+    "iata": [
+      "QV"
+    ],
+    "icao": [
+      "LAO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QV"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lao-skyway": {
+    "iata": [
+      "LK"
+    ],
+    "icao": [
+      "LLL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LK"
+    ],
+    "checked": "2026-12-27"
+  }
+}

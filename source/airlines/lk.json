@@ -1,4 +1,30 @@
 {
+  "cinnamon-air": {
+    "iata": [
+      "C7"
+    ],
+    "icao": [
+      "CIN"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=C7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fitsair": {
+    "iata": [
+      "8D"
+    ],
+    "icao": [
+      "EXV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8D"
+    ],
+    "checked": "2026-12-27"
+  },
   "srilankan": {
     "iata": [
       "UL"
@@ -8,7 +34,7 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.wikidata.org/wiki/Q853293"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UL"
     ],
     "checked": "2026-12-27"
   }
