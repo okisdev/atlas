@@ -42,7 +42,8 @@ function sourceLists() {
     }
   }
   for (const { path, blocks } of definitions) {
-    if (blocks) rules.get(path).push(...blocks.flatMap((block) => block.rules));
+    if (blocks) rules.get(path).push(...blocks.flatMap((block) => block.rules ?? readFileSync(join(source, 'networks', `${block.networks}.txt`), 'utf8')
+      .trimEnd().split('\n').map((network) => `${network.includes(':') ? 'IP-CIDR6' : 'IP-CIDR'},${network},no-resolve`)));
   }
   const order = new Map(json(join(dist, 'manifest.json')).lists.map(({ path }, index) => [path, index]));
   return [...rules].sort(([a], [b]) => order.get(a) - order.get(b)).map(([path, rules]) => ({ path, rules }));

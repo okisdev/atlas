@@ -24,6 +24,8 @@ Within an entry, if a rule matches a subset of what a rule in another list match
 
 Set the optional `legacy` field on a region entry to keep two paths available for older profiles. Give it both paths, for example `{"proxy": "Library/Bank/Proxy.list", "direct": "Library/Bank/Direct.list"}`. Entries can share a path for the same policy. The build collects their blocks in region list order. Services in `cn` and services with `exit: "direct"` contribute to the direct path. All other routed services contribute to the proxy path. Both clients publish these files outside the manifest so new profiles use the region lists.
 
+A block of a `policy` list can name a file of `networks/` instead of `rules`, such as `{"networks": "services/telegram"}`. The build writes one address rule for each of its networks.
+
 ## Services
 
 A service represents one product. It has an `id`, a `category`, and a name in each of three fields: English in `name`, Simplified Chinese in `zh` and Traditional Chinese in `zhHant`. Owners and merchant types need all three too. Never put two languages in one field. Use the official name in each script, such as 滙豐 rather than 匯豐, and repeat the name the brand uses when it has no Chinese one. It also accepts optional `lists` and `names`. Each key in `lists` names a list path and contains an array of rules or blocks. Use `names` for domains that identify the service independently of routing.
@@ -59,6 +61,12 @@ Each kind of brand data has its own path and refers to services by `id`. Names, 
 `unlisted.json` states why a network code in use or a large network is left out of `carriers/`, by code under `plmns` and by AS number under `asns`. Remove the entry when the code is published.
 
 Run `node scripts/carriers.mjs` to compare the carriers with their sources. It needs `pdftotext` from Poppler and prints JSON without changing files. `codes` lists what the ITU bulletins after the last one cited in `carriers/` add (`ADD`), withdraw (`SUP`) or rename (`LIR`), with the carrier that holds the code now. `networks` lists each AS number with at least one percent of a territory's users that is neither published nor in `unlisted.json`. Pass `--since` and a bulletin number to start elsewhere. Decide on each line, because a code can move to another company under the same name.
+
+## Networks
+
+`networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Never edit these files. Run `node scripts/networks.mjs` to read them again from the pages of the services, which `scripts/networks.mjs` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
+
+A source that fails or loses more than a fifth of its addresses leaves its file as it was and the command fails. Pass the service ID, such as `node scripts/networks.mjs aws`, once the smaller size has been confirmed.
 
 ## Protected hosts
 

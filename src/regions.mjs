@@ -1,4 +1,4 @@
-import { isIP } from 'node:net';
+import { parseNetwork } from './networks.mjs';
 
 const codes = new Set(`
 ad ae af ag ai al am ao aq ar as at au aw ax az
@@ -28,25 +28,10 @@ const ipWidths = new Map([['IP-CIDR', 32], ['IP-CIDR6', 128]]);
 
 function parseCidr(type, value = '') {
   const width = ipWidths.get(type);
-  const [address, length, ...extra] = value.split('/');
-  const prefix = Number(length);
-  if (extra.length || !/^(0|[1-9]\d*)$/.test(length) || prefix > width) return;
-  if (isIP(address) !== (width === 32 ? 4 : 6)) return;
-
-  let bits;
-  if (width === 32) {
-    bits = address.split('.').reduce((bits, octet) => (bits << 8n) | BigInt(octet), 0n);
-  } else {
-    if (URL.parse(`http://[${address}]`)?.hostname !== `[${address}]`) return;
-    const [head, tail] = address.split('::');
-    const leading = head ? head.split(':') : [];
-    const trailing = tail ? tail.split(':') : [];
-    const groups = [...leading, ...Array(8 - leading.length - trailing.length).fill('0'), ...trailing];
-    bits = BigInt(`0x${groups.map((group) => group.padStart(4, '0')).join('')}`);
-  }
-  const hostBits = BigInt(width - prefix);
-  const network = bits >> hostBits;
-  if ((network << hostBits) === bits) return { prefix, network };
+  const range = parseNetwork(value);
+  if (range?.family !== (width === 32 ? 4 : 6)) return;
+  const prefix = Number(value.split('/')[1]);
+  return { prefix, network: range.first >> BigInt(width - prefix) };
 }
 
 export function regionRuleError(rule) {
