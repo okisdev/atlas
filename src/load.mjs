@@ -5,7 +5,7 @@ import { loadCatalog, unclaimedNames } from './catalog.mjs';
 import { loadNetworks } from './facets/networks.mjs';
 import { createHostMatcher } from './matcher.mjs';
 import { networkRule } from './networks.mjs';
-import { orderRegionLists, regionName, regionRuleError } from './regions.mjs';
+import { isRegion, orderRegionLists, regionName, regionRuleError } from './regions.mjs';
 import { domain, validRule } from './rules.mjs';
 import { isId, isText, validation } from './validation.mjs';
 
@@ -192,7 +192,10 @@ export function loadSource(directory) {
   checkProtected(JSON.parse(protectedText), lists, checks);
   const brands = loadBrands(directory, catalog, checks);
   const serviceIds = new Set(catalog.services.map(({ id }) => id));
-  for (const path of networks.keys()) if (!serviceIds.has(path.slice('services/'.length))) fail(`networks: no service is called ${path.slice('services/'.length)}`);
+  for (const path of networks.keys()) {
+    const [kind, id] = path.split('/');
+    if (kind === 'services' ? !serviceIds.has(id) : !isRegion(id)) fail(`networks: ${path} names no ${kind === 'services' ? 'service' : 'territory'}`);
+  }
   const unclassified = unclaimedNames(lists, domainOwner);
   const serviceNames = new Map(catalog.services.map((service) => [service.id, service.name]));
   for (const list of lists) {

@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import { checkShrink, publishers, rangesOf } from '../scripts/networks.mjs';
+import { checkChange, checkCountries, countryRanges, publishers, rangesOf, readTable } from '../scripts/networks.mjs';
 import { countAddresses, formatAddress, mergeRanges, parseAddress, parseNetwork, subtractRanges, toNetworks } from '../src/networks.mjs';
 
 const networks = (...values) => rangesOf(values, 'test');
@@ -30,11 +30,12 @@ test('subtracting leaves exactly what is outside', () => {
   assert.deepEqual(mergeRanges(left), left);
 });
 
-test('a source that lost addresses in one family is refused', () => {
+test('a source that lost or gained too much in one family is refused', () => {
   const before = networks('10.0.0.0/24', '2001:db8::/32');
-  checkShrink(before, networks('10.0.0.0/24', '10.0.9.0/24', '2001:db8::/32'), 'example');
-  assert.throws(() => checkShrink(before, networks('10.0.0.0/24'), 'example'), /IPv6 fell/);
-  assert.throws(() => checkShrink(before, networks('10.0.0.0/25', '2001:db8::/32'), 'example'), /IPv4 fell/);
+  checkChange(before, networks('10.0.0.0/24', '10.0.9.0/27', '2001:db8::/32'), 'example');
+  assert.throws(() => checkChange(before, networks('10.0.0.0/8', '2001:db8::/32'), 'example'), /IPv4 went/);
+  assert.throws(() => checkChange(before, networks('10.0.0.0/24'), 'example'), /IPv6 went/);
+  assert.throws(() => checkChange(before, networks('10.0.0.0/25', '2001:db8::/32'), 'example'), /IPv4 went/);
   assert.equal(countAddresses(before, 4), 256n);
 });
 
@@ -42,4 +43,14 @@ test('the networks of GitHub leave out the machines of its users', () => {
   const part = (value) => [value];
   const meta = { hooks: part('10.0.0.0/24'), web: part('10.0.1.0/24'), shared_ingress: [], api: [], git: [], packages: [], pages: [], actions: part('10.9.0.0/16') };
   assert.deepEqual(publishers.github.read(JSON.stringify(meta)), ['10.0.0.0/24', '10.0.1.0/24']);
+});
+
+test('a table gives the ranges of one country', () => {
+  const rows = readTable('10.0.0.0,10.0.0.255,CN\n10.0.1.0,10.0.1.255,HK\n10.0.2.0,10.0.2.63,CN\n2001:db8::,2001:db8:ffff:ffff:ffff:ffff:ffff:ffff,CN\n');
+  assert.deepEqual(toNetworks(countryRanges(rows, 'CN')), ['10.0.0.0/24', '10.0.2.0/26', '2001:db8::/32']);
+  for (const text of ['<html>', '10.0.0.9,10.0.0.1,CN', '10.0.0.0,::1,CN', '10.0.0.0,10.0.0.1,']) assert.throws(() => readTable(text), /Not a range/, text);
+});
+
+test('a table that misplaces a known address is refused', () => {
+  assert.throws(() => checkCountries(readTable('0.0.0.0,255.255.255.255,CN')), /203\.198\.7\.66 should be in HK, not CN/);
 });

@@ -28,7 +28,7 @@ Files that expect DIRECT expect it literally: a bank or a pin on DIRECT must not
 7. **Social, media, gaming, developer, finance.** One file per service.
 8. **Banks and payments.** Use the `Bank/` and `Payment/` entries in manifest order. Each bank or payment service takes one path by name.
 9. **Company-wide sets** after the more specific files, `Platforms/China.list` last among them, then `DOMAIN-SUFFIX,cn`.
-10. **Addresses.** The HTTP DNS service addresses on the reject policy, the Telegram prefixes, Alibaba's anycast space, `LAN`, `GEOIP,CN`, then `FINAL`.
+10. **Addresses.** The HTTP DNS service addresses on the reject policy, the Telegram prefixes, Alibaba's anycast space, `LAN`, `Library/Geo/CN.list`, `GEOIP,CN`, then `FINAL`. The list gives both clients the same mainland ranges for connections that arrive as an address. Its rules never resolve a name, so `GEOIP,CN` still decides for names that no list carries.
 
 ## Apple
 

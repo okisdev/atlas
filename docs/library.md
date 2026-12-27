@@ -9,7 +9,7 @@ Read `manifest.json` at the published base URL. The `Library/` entries and the r
 1. Keep the overlay block first. Tailscale, the Apple pins, the owned AI sets, and the GitHub set all have to win.
 2. Reference the files in manifest order and bind each to a policy of the kind its header expects. Hang ads, HTTP DNS and telemetry on a reject policy that can be switched off, not a hard REJECT; bind the unresolvable names to REJECT itself, keep the reject block ahead of every service list, and reference `Reject/HttpDNSCIDR.list` in the address block.
 3. Apple is `Platforms/Apple.list` on DIRECT behind its four exceptions. Microsoft is `Platforms/MicrosoftCDN.list` DIRECT, `Gaming/Xbox.list`, then `Platforms/Microsoft.list` on DIRECT or a proxy policy. Official package registries are `Registries/Registries.list` in the overlay and precede `Developer/Npm.list`.
-4. Mainland companies have their own files; mainland addresses that no file names are handled by the `.cn` rule and `GEOIP,CN`. Everything else falls through to `FINAL` on a proxy policy.
+4. Mainland companies have their own files; what no file names is handled by the `.cn` rule, `Geo/CN.list` for bare addresses and `GEOIP,CN` for names. Everything else falls through to `FINAL` on a proxy policy.
 
 ## What earns a file
 
@@ -32,7 +32,7 @@ Banks are named whichever way they go. A bank ties a session to the address it s
 | `Bank/` (top level) | Banks by operating region, with BOCHK and ICBC Asia on DIRECT |
 | `Payment/` (top level) | UnionPay and its merchant services in China, AlipayHK in Hong Kong |
 | `Platforms/` | Company-wide sets. Place after the more specific files |
-| `Geo/` | LAN, Telegram DC prefixes and Alibaba's anycast space |
+| `Geo/` | LAN, Telegram DC prefixes, Alibaba's anycast space and the mainland ranges |
 | `Process/` | Download clients and proxy cores |
 
 AI is not in this directory. That category is owned by `AI/AI.list`, `AI/GoogleAI.list` and `AI/AIChina.list` in the overlay.
