@@ -1,0 +1,42 @@
+{
+  "boliviana-de-aviacion": {
+    "iata": [
+      "OB"
+    ],
+    "icao": [
+      "BOV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ecojet": {
+    "iata": [
+      "8J"
+    ],
+    "icao": [
+      "ECO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8J"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transportes-aereos-bolivianos": {
+    "cargo": true,
+    "iata": [
+      "2L"
+    ],
+    "icao": [
+      "BOL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2L"
+    ],
+    "checked": "2026-12-27"
+  }
+}

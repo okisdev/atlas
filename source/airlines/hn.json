@@ -1,0 +1,37 @@
+{
+  "aerolineas-sosa": {
+    "iata": [
+      "S0"
+    ],
+    "icao": [
+      "NSO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S0"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aviatsa": {
+    "icao": [
+      "LEM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cm-airlines": {
+    "iata": [
+      "H5"
+    ],
+    "icao": [
+      "OMT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=H5"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "aerolineas-argentinas": {
+    "iata": [
+      "AR"
+    ],
+    "icao": [
+      "ARG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AR"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jetsmart": {
+    "iata": [
+      "WJ"
+    ],
+    "icao": [
+      "JES"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WJ"
+    ],
+    "checked": "2026-12-27"
+  }
+}

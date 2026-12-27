@@ -2,16 +2,329 @@
   "air-canada": {
     "iata": [
       "AC",
-      "RV"
+      "RV",
+      "QK"
     ],
     "icao": [
       "ACA",
-      "ROU"
+      "ROU",
+      "JZA"
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=AC",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RV"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RV",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QK"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-creebec": {
+    "iata": [
+      "YN"
+    ],
+    "icao": [
+      "CRQ"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-inuit": {
+    "iata": [
+      "3H"
+    ],
+    "icao": [
+      "AIE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3H"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-liaison": {
+    "iata": [
+      "LI"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LI"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-north": {
+    "iata": [
+      "4N"
+    ],
+    "icao": [
+      "ANT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4N"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-nunavut": {
+    "icao": [
+      "BFF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-tindi": {
+    "iata": [
+      "8T"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8T"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-transat": {
+    "iata": [
+      "TS"
+    ],
+    "icao": [
+      "TSC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TS"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bearskin-airlines": {
+    "iata": [
+      "JV"
+    ],
+    "icao": [
+      "BLS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JV"
+    ],
+    "checked": "2026-12-27"
+  },
+  "buffalo-airways": {
+    "iata": [
+      "J0"
+    ],
+    "icao": [
+      "BFL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=J0"
+    ],
+    "checked": "2026-12-27"
+  },
+  "calm-air": {
+    "iata": [
+      "MO"
+    ],
+    "icao": [
+      "CAV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MO"
+    ],
+    "checked": "2026-12-27"
+  },
+  "canadian-north": {
+    "iata": [
+      "5T"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5T"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cargojet": {
+    "cargo": true,
+    "iata": [
+      "W8"
+    ],
+    "icao": [
+      "CJT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=W8"
+    ],
+    "checked": "2026-12-27"
+  },
+  "central-mountain-air": {
+    "iata": [
+      "9M"
+    ],
+    "icao": [
+      "GLR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9M"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chrono-aviation": {
+    "iata": [
+      "MB"
+    ],
+    "icao": [
+      "NDL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flair-airlines": {
+    "iata": [
+      "F8"
+    ],
+    "icao": [
+      "FLE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=F8"
+    ],
+    "checked": "2026-12-27"
+  },
+  "harbour-air": {
+    "iata": [
+      "YB"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "keewatin-air": {
+    "icao": [
+      "KEW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kenn-borek-air": {
+    "icao": [
+      "KBA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "morningstar-air-express": {
+    "cargo": true,
+    "icao": [
+      "MAL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nolinor-aviation": {
+    "iata": [
+      "N5"
+    ],
+    "icao": [
+      "NRL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=N5"
+    ],
+    "checked": "2026-12-27"
+  },
+  "north-cariboo-air": {
+    "icao": [
+      "NCB"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "north-wright-airways": {
+    "iata": [
+      "HW"
+    ],
+    "icao": [
+      "NWL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HW"
+    ],
+    "checked": "2026-12-27"
+  },
+  "northern-thunderbird-air": {
+    "icao": [
+      "NTA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pacific-coastal-airlines": {
+    "iata": [
+      "8P"
+    ],
+    "icao": [
+      "PCO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=8P"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pal-airlines": {
+    "iata": [
+      "PB"
+    ],
+    "icao": [
+      "PVL",
+      "LBR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pascan-aviation": {
+    "iata": [
+      "P6"
+    ],
+    "icao": [
+      "PSC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=P6"
+    ],
+    "checked": "2026-12-27"
+  },
+  "perimeter-aviation": {
+    "icao": [
+      "PAG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
     "checked": "2026-12-27"
   },
@@ -25,6 +338,59 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=PD"
+    ],
+    "checked": "2026-12-27"
+  },
+  "propair": {
+    "iata": [
+      "PP"
+    ],
+    "icao": [
+      "PRO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PP"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rise-air": {
+    "iata": [
+      "4T"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4T"
+    ],
+    "checked": "2026-12-27"
+  },
+  "thunder-airlines": {
+    "icao": [
+      "THU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "voyageur-airways": {
+    "icao": [
+      "VAL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wasaya-airways": {
+    "iata": [
+      "WP"
+    ],
+    "icao": [
+      "WSG"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WP"
     ],
     "checked": "2026-12-27"
   },

@@ -11,5 +11,40 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LR"
     ],
     "checked": "2026-12-27"
+  },
+  "costa-rica-green-airways": {
+    "iata": [
+      "GW"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GW"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sansa": {
+    "iata": [
+      "RZ"
+    ],
+    "icao": [
+      "LRS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RZ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "volaris": {
+    "iata": [
+      "Q6"
+    ],
+    "icao": [
+      "VOC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Q6"
+    ],
+    "checked": "2026-12-27"
   }
 }

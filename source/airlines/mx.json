@@ -1,4 +1,13 @@
 {
+  "aereo-servicio-guerrero": {
+    "icao": [
+      "GUE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
   "aeromexico": {
     "iata": [
       "AM",
@@ -12,6 +21,132 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=AM",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=5D"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aeronaves-tsm": {
+    "cargo": true,
+    "icao": [
+      "VTM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aerus": {
+    "iata": [
+      "ZV"
+    ],
+    "icao": [
+      "RFD"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZV"
+    ],
+    "checked": "2026-12-27"
+  },
+  "avianca-cargo": {
+    "cargo": true,
+    "iata": [
+      "6R"
+    ],
+    "icao": [
+      "TNO"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=6R"
+    ],
+    "checked": "2026-12-27"
+  },
+  "calafia-airlines": {
+    "iata": [
+      "A7"
+    ],
+    "icao": [
+      "CFV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "estafeta-carga-aerea": {
+    "cargo": true,
+    "iata": [
+      "E7"
+    ],
+    "icao": [
+      "ESF"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=E7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mas-air": {
+    "cargo": true,
+    "iata": [
+      "M7"
+    ],
+    "icao": [
+      "MAA"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=M7"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mayair": {
+    "icao": [
+      "MYI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tar-mx": {
+    "iata": [
+      "YQ"
+    ],
+    "icao": [
+      "LCT"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YQ"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viva-mx": {
+    "iata": [
+      "VB"
+    ],
+    "icao": [
+      "VIV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VB"
+    ],
+    "checked": "2026-12-27"
+  },
+  "volaris": {
+    "iata": [
+      "Y4"
+    ],
+    "icao": [
+      "VOI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Y4"
     ],
     "checked": "2026-12-27"
   }

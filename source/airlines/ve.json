@@ -1,0 +1,108 @@
+{
+  "albatros-airlines": {
+    "icao": [
+      "GAL"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "avior-airlines": {
+    "iata": [
+      "9V"
+    ],
+    "icao": [
+      "ROI"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=9V"
+    ],
+    "checked": "2026-12-27"
+  },
+  "conviasa": {
+    "iata": [
+      "V0"
+    ],
+    "icao": [
+      "VCV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=V0"
+    ],
+    "checked": "2026-12-27"
+  },
+  "estelar-ve": {
+    "iata": [
+      "ES"
+    ],
+    "icao": [
+      "ETR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ES"
+    ],
+    "checked": "2026-12-27"
+  },
+  "laser-airlines": {
+    "iata": [
+      "QL"
+    ],
+    "icao": [
+      "LER"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QL"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rutaca": {
+    "iata": [
+      "5R"
+    ],
+    "icao": [
+      "RUC"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5R"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transcarga": {
+    "cargo": true,
+    "icao": [
+      "TIW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
+  "turpial-airlines": {
+    "iata": [
+      "T9"
+    ],
+    "icao": [
+      "VTU"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=T9"
+    ],
+    "checked": "2026-12-27"
+  },
+  "venezolana": {
+    "icao": [
+      "VNE"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  }
+}

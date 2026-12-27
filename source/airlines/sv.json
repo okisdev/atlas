@@ -11,5 +11,18 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TA"
     ],
     "checked": "2026-12-27"
+  },
+  "volaris": {
+    "iata": [
+      "N3"
+    ],
+    "icao": [
+      "VOS"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=N3"
+    ],
+    "checked": "2026-12-27"
   }
 }

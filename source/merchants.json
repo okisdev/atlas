@@ -38243,6 +38243,718 @@
     "challenge-airlines": {
       "type": "airline",
       "about": "以色列的货运航空公司"
+    },
+    "air-transport-international": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "asia-pacific-airlines": {
+      "type": "airline",
+      "about": "关岛的货运航空公司"
+    },
+    "sky-lease-cargo": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "conviasa": {
+      "type": "airline",
+      "about": "委内瑞拉的航空公司"
+    },
+    "sun-country-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "bahamasair": {
+      "type": "airline",
+      "about": "巴哈马的航空公司"
+    },
+    "kenmore-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "tradewind-aviation": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "eastern-airlines-llc": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "air-flamenco": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "winair": {
+      "type": "airline",
+      "about": "荷属圣马丁的航空公司"
+    },
+    "avianca-cargo": {
+      "type": "airline",
+      "about": "哥伦比亚的货运航空公司"
+    },
+    "polar-air-cargo": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "horizon-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "la-costena": {
+      "type": "airline",
+      "about": "尼加拉瓜的航空公司"
+    },
+    "star-peru": {
+      "type": "airline",
+      "about": "秘鲁的航空公司"
+    },
+    "air-tindi": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "air-transat": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "air-wisconsin": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "volaris": {
+      "type": "airline",
+      "about": "墨西哥的航空公司"
+    },
+    "air-creebec": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "air-inuit": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "air-north": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "air-panama": {
+      "type": "airline",
+      "about": "巴拿马的航空公司"
+    },
+    "envoy-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "cargojet": {
+      "type": "airline",
+      "about": "加拿大的货运航空公司"
+    },
+    "aerogaviota": {
+      "type": "airline",
+      "about": "古巴的航空公司"
+    },
+    "aerolineas-sosa": {
+      "type": "airline",
+      "about": "洪都拉斯的航空公司"
+    },
+    "dap-airlines": {
+      "type": "airline",
+      "about": "智利的航空公司"
+    },
+    "aerolineas-argentinas": {
+      "type": "airline",
+      "about": "阿根廷的航空公司"
+    },
+    "mokulele-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "pascan-aviation": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "commuteair": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "laser-airlines": {
+      "type": "airline",
+      "about": "委内瑞拉的航空公司"
+    },
+    "omni-air-international": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "grant-aviation": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "estafeta-carga-aerea": {
+      "type": "airline",
+      "about": "墨西哥的货运航空公司"
+    },
+    "air-century": {
+      "type": "airline",
+      "about": "多米尼加共和国的航空公司"
+    },
+    "kalitta-charters": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "key-lime-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "roraima-airways": {
+      "type": "airline",
+      "about": "圭亚那的航空公司"
+    },
+    "ryan-air-services": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "sierra-pacific-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "buffalo-airways": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "gol-airlines": {
+      "type": "airline",
+      "about": "巴西的航空公司"
+    },
+    "new-england-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "northern-thunderbird-air": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "air-cargo-carriers": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "divi-divi-air": {
+      "type": "airline",
+      "about": "库拉索的航空公司"
+    },
+    "perimeter-aviation": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "sansa": {
+      "type": "airline",
+      "about": "哥斯达黎加的航空公司"
+    },
+    "cm-airlines": {
+      "type": "airline",
+      "about": "洪都拉斯的航空公司"
+    },
+    "csa-air": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "ifl-group": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "southern-air-charter": {
+      "type": "airline",
+      "about": "巴哈马的航空公司"
+    },
+    "sunrise-airways": {
+      "type": "airline",
+      "about": "海地的航空公司"
+    },
+    "trans-guyana-airways": {
+      "type": "airline",
+      "about": "圭亚那的航空公司"
+    },
+    "usa-jet-airlines": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "western-air-bs": {
+      "type": "airline",
+      "about": "巴哈马的航空公司"
+    },
+    "world-atlantic-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "martinaire": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "mountain-air-cargo": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "mustique-airways": {
+      "type": "airline",
+      "about": "圣文森特和格林纳丁斯的航空公司"
+    },
+    "atlas-air": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "skywest-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "avior-airlines": {
+      "type": "airline",
+      "about": "委内瑞拉的航空公司"
+    },
+    "azul-airlines": {
+      "type": "airline",
+      "about": "巴西的航空公司"
+    },
+    "viva-mx": {
+      "type": "airline",
+      "about": "墨西哥的航空公司"
+    },
+    "bearskin-airlines": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "empire-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "freight-runners-express": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "transcarga": {
+      "type": "airline",
+      "about": "委内瑞拉的货运航空公司"
+    },
+    "yute-commuter-service": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "rise-air": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "wasaya-airways": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "air-nunavut": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "grand-canyon-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "sideral-linhas-aereas": {
+      "type": "airline",
+      "about": "巴西的航空公司"
+    },
+    "lynden-air-cargo": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "mayair": {
+      "type": "airline",
+      "about": "墨西哥的航空公司"
+    },
+    "ibc-airways": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "aruba-airlines": {
+      "type": "airline",
+      "about": "阿鲁巴的航空公司"
+    },
+    "southern-airways-express": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "ecojet": {
+      "type": "airline",
+      "about": "玻利维亚的航空公司"
+    },
+    "tar-mx": {
+      "type": "airline",
+      "about": "墨西哥的航空公司"
+    },
+    "searca": {
+      "type": "airline",
+      "about": "哥伦比亚的航空公司"
+    },
+    "aeronaves-tsm": {
+      "type": "airline",
+      "about": "墨西哥的货运航空公司"
+    },
+    "surf-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "central-mountain-air": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "cubana": {
+      "type": "airline",
+      "about": "古巴的航空公司"
+    },
+    "blue-wing-airlines": {
+      "type": "airline",
+      "about": "苏里南的航空公司"
+    },
+    "boliviana-de-aviacion": {
+      "type": "airline",
+      "about": "玻利维亚的航空公司"
+    },
+    "national-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "northern-air-cargo": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "aloha-air-cargo": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "amerijet-international": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "airclass": {
+      "type": "airline",
+      "about": "乌拉圭的货运航空公司"
+    },
+    "tropic-air": {
+      "type": "airline",
+      "about": "伯利兹的航空公司"
+    },
+    "nolinor-aviation": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "pal-airlines": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "boutique-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "arajet": {
+      "type": "airline",
+      "about": "多米尼加共和国的航空公司"
+    },
+    "transportes-aereos-bolivianos": {
+      "type": "airline",
+      "about": "玻利维亚的货运航空公司"
+    },
+    "bering-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "tag-airlines": {
+      "type": "airline",
+      "about": "危地马拉的航空公司"
+    },
+    "calm-air": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "canadian-north": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "cape-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "caribbean-airlines": {
+      "type": "airline",
+      "about": "特立尼达和多巴哥的航空公司"
+    },
+    "albatros-airlines": {
+      "type": "airline",
+      "about": "委内瑞拉的航空公司"
+    },
+    "fly-all-ways": {
+      "type": "airline",
+      "about": "苏里南的航空公司"
+    },
+    "flair-airlines": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "keewatin-air": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "morningstar-air-express": {
+      "type": "airline",
+      "about": "加拿大的货运航空公司"
+    },
+    "north-cariboo-air": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "propair": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "taquan-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "thunder-airlines": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "voyageur-airways": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "warbelows-air-ventures": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "wiggins-airways": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "wright-air-service": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "wingo": {
+      "type": "airline",
+      "about": "哥伦比亚的航空公司"
+    },
+    "sky-high-do": {
+      "type": "airline",
+      "about": "多米尼加共和国的航空公司"
+    },
+    "turpial-airlines": {
+      "type": "airline",
+      "about": "委内瑞拉的航空公司"
+    },
+    "jetsmart": {
+      "type": "airline",
+      "about": "智利的航空公司"
+    },
+    "atsa-peru": {
+      "type": "airline",
+      "about": "秘鲁的航空公司"
+    },
+    "surinam-airways": {
+      "type": "airline",
+      "about": "苏里南的航空公司"
+    },
+    "intercaribbean-airways": {
+      "type": "airline",
+      "about": "特克斯和凯科斯群岛的航空公司"
+    },
+    "alaska-central-express": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "alpine-air-express": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "ameriflight": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "ameristar-jet-charter": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "calafia-airlines": {
+      "type": "airline",
+      "about": "墨西哥的航空公司"
+    },
+    "aereo-servicio-guerrero": {
+      "type": "airline",
+      "about": "墨西哥的航空公司"
+    },
+    "baron-aviation-services": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "bemidji-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "berry-aviation": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "modern-logistics": {
+      "type": "airline",
+      "about": "巴西的货运航空公司"
+    },
+    "contour-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "21-air": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "paranair": {
+      "type": "airline",
+      "about": "巴拉圭的航空公司"
+    },
+    "endeavor-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "mas-air": {
+      "type": "airline",
+      "about": "墨西哥的货运航空公司"
+    },
+    "clic-air": {
+      "type": "airline",
+      "about": "哥伦比亚的航空公司"
+    },
+    "chrono-aviation": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "aercaribe": {
+      "type": "airline",
+      "about": "哥伦比亚的航空公司"
+    },
+    "aviatsa": {
+      "type": "airline",
+      "about": "洪都拉斯的航空公司"
+    },
+    "latam-cargo": {
+      "type": "airline",
+      "about": "智利的货运航空公司"
+    },
+    "abx-air": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "kalitta-air": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "maya-island-air": {
+      "type": "airline",
+      "about": "伯利兹的航空公司"
+    },
+    "everts-air": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "rutaca": {
+      "type": "airline",
+      "about": "委内瑞拉的航空公司"
+    },
+    "aeroregional": {
+      "type": "airline",
+      "about": "厄瓜多尔的航空公司"
+    },
+    "globalx": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "red-air-do": {
+      "type": "airline",
+      "about": "多米尼加共和国的航空公司"
+    },
+    "aerus": {
+      "type": "airline",
+      "about": "墨西哥的航空公司"
+    },
+    "sky-airline": {
+      "type": "airline",
+      "about": "智利的航空公司"
+    },
+    "pacific-coastal-airlines": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "venezolana": {
+      "type": "airline",
+      "about": "委内瑞拉的航空公司"
+    },
+    "gojet-airlines-llc": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "psa-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "liat20": {
+      "type": "airline",
+      "about": "安提瓜和巴布达的航空公司"
+    },
+    "7air-cargo": {
+      "type": "airline",
+      "about": "美国的货运航空公司"
+    },
+    "republic-airways": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "kenn-borek-air": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "north-wright-airways": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "satena": {
+      "type": "airline",
+      "about": "哥伦比亚的航空公司"
+    },
+    "mesa-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "harbour-air": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "air-liaison": {
+      "type": "airline",
+      "about": "加拿大的航空公司"
+    },
+    "costa-rica-green-airways": {
+      "type": "airline",
+      "about": "哥斯达黎加的航空公司"
+    },
+    "piedmont-airlines": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "jsx": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "island-air-express": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "tropic-ocean-airways": {
+      "type": "airline",
+      "about": "美国的航空公司"
+    },
+    "estelar-ve": {
+      "type": "airline",
+      "about": "委内瑞拉的航空公司"
     }
   }
 }
