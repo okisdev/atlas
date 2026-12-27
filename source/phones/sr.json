@@ -1,0 +1,22 @@
+{
+  "parbonet": [
+    {
+      "number": "433932",
+      "use": [
+        "support"
+      ],
+      "source": "https://rpbg.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telesur": [
+    {
+      "number": "152",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telesur.sr/contact/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

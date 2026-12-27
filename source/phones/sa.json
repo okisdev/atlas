@@ -1,0 +1,50 @@
+{
+  "zain-sa": [
+    {
+      "number": "959",
+      "use": [
+        "support"
+      ],
+      "source": "https://sa.zain.com/ar/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0590000959",
+      "use": [
+        "support"
+      ],
+      "source": "https://sa.zain.com/ar/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "friendi-sa": [
+    {
+      "number": "0571166000",
+      "use": [
+        "support"
+      ],
+      "source": "https://friendi.sa/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "virgin-mobile-sa": [
+    {
+      "number": "1789",
+      "use": [
+        "support"
+      ],
+      "source": "https://virginmobile.sa/ar/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yaqoot": [
+    {
+      "number": "1711",
+      "use": [
+        "support"
+      ],
+      "source": "https://yaqoot.sa/ar",
+      "checked": "2026-12-27"
+    }
+  ]
+}

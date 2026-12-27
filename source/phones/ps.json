@@ -1,0 +1,40 @@
+{
+  "bnet-ps": [
+    {
+      "number": "1700222111",
+      "use": [
+        "support"
+      ],
+      "source": "https://bnet.ps/site/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ooredoo-ps": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ooredoo.ps/%D8%B9%D9%86-ooredoo/%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7.html",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0568003000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ooredoo.ps/%D8%B9%D9%86-ooredoo/%D8%A7%D8%AA%D8%B5%D9%84-%D8%A8%D9%86%D8%A7.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zaytona": [
+    {
+      "number": "022947400",
+      "use": [
+        "support"
+      ],
+      "source": "https://zaytona.ps/ar",
+      "checked": "2026-12-27"
+    }
+  ]
+}

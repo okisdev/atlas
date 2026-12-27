@@ -1,0 +1,22 @@
+{
+  "mercury-ao": [
+    {
+      "number": "226621000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mercury.ao/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tvcabo-ao": [
+    {
+      "number": "222680000",
+      "use": [
+        "support"
+      ],
+      "source": "https://tvcabo.ao/pt/contactos",
+      "checked": "2026-12-27"
+    }
+  ]
+}

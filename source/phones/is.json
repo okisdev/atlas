@@ -1,0 +1,52 @@
+{
+  "hringidan": [
+    {
+      "number": "5252400",
+      "use": [
+        "support"
+      ],
+      "source": "https://hringidan.is/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mila-is": [
+    {
+      "number": "5856400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mila.is/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "siminn": [
+    {
+      "number": "5506000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.siminn.is/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "syn-is": [
+    {
+      "number": "5999000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.syn.is/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "snerpa": [
+    {
+      "number": "5204000",
+      "use": [
+        "support"
+      ],
+      "source": "https://snerpa.is/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

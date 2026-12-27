@@ -1,0 +1,22 @@
+{
+  "conective-sv": [
+    {
+      "number": "26606733",
+      "use": [
+        "support"
+      ],
+      "source": "https://conective.sv/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "movistar-sv": [
+    {
+      "number": "22440144",
+      "use": [
+        "support"
+      ],
+      "source": "https://movistar.com.sv/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

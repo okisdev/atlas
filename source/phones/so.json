@@ -1,0 +1,42 @@
+{
+  "amtel-so": [
+    {
+      "number": "71000000",
+      "use": [
+        "support"
+      ],
+      "source": "https://amtelkom.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bluecom-so": [
+    {
+      "number": "624400021",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bluekom.so/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "golis": [
+    {
+      "number": "5822001",
+      "use": [
+        "support"
+      ],
+      "source": "https://golistelecom.com/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hormuud": [
+    {
+      "number": "141",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hormuud.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

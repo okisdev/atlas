@@ -622,5 +622,113 @@
       "source": "https://www.3jetso.com/hk/index.html",
       "checked": "2026-12-27"
     }
+  ],
+  "citic-telecom-cpc": [
+    {
+      "number": "23318930",
+      "use": [
+        "support"
+      ],
+      "source": "https://citictel-cpc.com/en-hk/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hgc": [
+    {
+      "number": "1223",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hgcbroadband.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hkt": [
+    {
+      "number": "1000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hkt.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "1global": [
+    {
+      "number": "707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "51491707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "chkt": [
+    {
+      "number": "31772898",
+      "use": [
+        "support"
+      ],
+      "source": "https://chkt.hk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "imc-networks-hk": [
+    {
+      "number": "28811986",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.imc-networks.com.hk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "info-rainbow": [
+    {
+      "number": "31882503",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.inforainbow.com.hk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "multibyte": [
+    {
+      "number": "21566888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.multibyte.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sct-hk": [
+    {
+      "number": "21397828",
+      "use": [
+        "support"
+      ],
+      "source": "https://south.com.hk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "valuegb": [
+    {
+      "number": "21553381",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.valuegb.com/service-site/ValueGB/tc/contact_us.jsp",
+      "checked": "2026-12-27"
+    }
   ]
 }

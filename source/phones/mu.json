@@ -1,0 +1,30 @@
+{
+  "chili-mu": [
+    {
+      "number": "52943333",
+      "use": [
+        "support"
+      ],
+      "source": "https://chili.mu/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "myt-mu": [
+    {
+      "number": "8900",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.myt.mu/support/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "8902",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.myt.mu/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ]
+}

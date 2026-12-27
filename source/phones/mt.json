@@ -1,0 +1,32 @@
+{
+  "epic-mt": [
+    {
+      "number": "99999955",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.epic.com.mt/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "go-mt": [
+    {
+      "number": "80072121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.go.com.mt/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "melita": [
+    {
+      "number": "27270270",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.melita.com/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

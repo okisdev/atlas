@@ -1,0 +1,22 @@
+{
+  "foroya-tele": [
+    {
+      "number": "808080",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ft.fo/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nema-fo": [
+    {
+      "number": "202020",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nema.fo/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

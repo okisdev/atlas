@@ -1,0 +1,268 @@
+{
+  "altibox-dk": [
+    {
+      "number": "70300600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.altibox.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "asom-net": [
+    {
+      "number": "44400970",
+      "use": [
+        "support"
+      ],
+      "source": "https://asom-net.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "aura-dk": [
+    {
+      "number": "87925577",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.aura.dk/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bolignet-aarhus": [
+    {
+      "number": "82505050",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bolignet-aarhus.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bornfiber": [
+    {
+      "number": "70890000",
+      "use": [
+        "support"
+      ],
+      "source": "https://bornfiber.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cibicom": [
+    {
+      "number": "70118011",
+      "use": [
+        "support"
+      ],
+      "source": "https://cibicom.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dktv": [
+    {
+      "number": "69121212",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dktv.dk/privat/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "43324700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dktv.dk/privat/kundeservice/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ewii": [
+    {
+      "number": "70555555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ewii.dk/privat/kundeservice/kontakt/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "70555556",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ewii.dk/privat/kundeservice/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fastspeed": [
+    {
+      "number": "89873700",
+      "use": [
+        "support"
+      ],
+      "source": "https://fastspeed.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fiberby": [
+    {
+      "number": "33230099",
+      "use": [
+        "support"
+      ],
+      "source": "https://fiberby.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "globalconnect-dk": [
+    {
+      "number": "77303000",
+      "use": [
+        "support"
+      ],
+      "source": "https://globalconnect.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hiper-dk": [
+    {
+      "number": "88772000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hiper.dk/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "parknet": [
+    {
+      "number": "36906000",
+      "use": [
+        "support"
+      ],
+      "source": "https://parknet.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "three-dk": [
+    {
+      "number": "70313313",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.3.dk/om3/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "waoo": [
+    {
+      "number": "70292444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.waoo.dk/privat/kundeservice/velkommen-til-kundeservice/driftsinfo/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "call-me-dk": [
+    {
+      "number": "43669090",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.callme.dk/kundeservice/kontakt-kundeservice/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cbb-mobil": [
+    {
+      "number": "50505050",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cbb.dk/info/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dukatale": [
+    {
+      "number": "77341818",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dukatale.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "greenspeak": [
+    {
+      "number": "71797179",
+      "use": [
+        "support"
+      ],
+      "source": "https://greenspeak.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "greentel": [
+    {
+      "number": "44101010",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.greentel.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hallo-dk": [
+    {
+      "number": "70301818",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hallo.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ipnordic": [
+    {
+      "number": "89101010",
+      "use": [
+        "support"
+      ],
+      "source": "https://ipnordic.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "oister": [
+    {
+      "number": "70313070",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.oister.dk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "relatel": [
+    {
+      "number": "71999925",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.relatel.dk/kontakt-os",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telmore": [
+    {
+      "number": "70218900",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telmore.dk/om-telmore/kontakt",
+      "checked": "2026-12-27"
+    }
+  ]
+}

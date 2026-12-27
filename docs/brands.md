@@ -16,7 +16,7 @@ An `icon` is a path relative to the base URL. A path ending in `.mono.svg` is a 
 
 `statements` holds regular expressions for how bank and card statements write the brand. Match each with the `i` and `u` flags against the merchant on the statement. When none matches, compare the merchant with the names and aliases.
 
-Each phone has a `region`, a national `number`, its `use`, the `source` that publishes it and the date it was `checked`.
+Each phone has a `region`, a national `number` as dialled inside it, its `use`, the `source` that publishes it and the date it was `checked`. Outside mainland China a number of three to six digits works only from the brand's own network and several brands may share it.
 
 Fetch the whole directory and match names locally. Requesting one brand at a time reveals which merchants a person uses.
 
@@ -36,7 +36,7 @@ The choice of networks draws on the per network user estimates of APNIC Labs.
 
 ## Contacts
 
-`contacts/all.vcf` holds one card per brand with a number. `contacts/cn.vcf` and `contacts/hk.vcf` hold the brands with a number in that region. A card is the same in every file and always carries all numbers of its brand. Import one file, because importing two repeats the brands they share.
+The cards cover mainland China and Hong Kong, so that an address book is not filled with numbers from the rest of the world. Those are in the brand directory only. `contacts/all.vcf` holds one card per brand with a number in either region. `contacts/cn.vcf` and `contacts/hk.vcf` hold the brands with a number in that region. A card is the same in every file and carries the numbers of its brand in both regions. Import one file, because importing two repeats the brands they share.
 
 A CardDAV account stays current and can be removed without touching other contacts. On an iPhone, add a CardDAV account with the server `ruleset.harisfox.com`. For one region, use `https://ruleset.harisfox.com/dav/cn/` or `https://ruleset.harisfox.com/dav/hk/` as the account URL. The server is read only and has no accounts, so any user name and password work.
 

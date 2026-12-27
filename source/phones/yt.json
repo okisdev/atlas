@@ -1,0 +1,22 @@
+{
+  "sfr-yt": [
+    {
+      "number": "0639692000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sfr.yt/nous-contacter/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stoi-internet": [
+    {
+      "number": "0639695148",
+      "use": [
+        "support"
+      ],
+      "source": "https://stoinet.com/support",
+      "checked": "2026-12-27"
+    }
+  ]
+}

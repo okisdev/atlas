@@ -1,0 +1,90 @@
+{
+  "habari-node": [
+    {
+      "number": "0659074444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.habari.co.tz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "halotel": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://halotel.co.tz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "liquid-home-tz": [
+    {
+      "number": "0683111222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.liquidhome.co.tz/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "savanna-fibre-tz": [
+    {
+      "number": "0750014333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.savannafibre.co.tz/contact.html",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0699999555",
+      "use": [
+        "support"
+      ],
+      "source": "https://savannafibre.co.tz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ttcl": [
+    {
+      "number": "0222100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ttcl.co.tz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wia-tz": [
+    {
+      "number": "0685530000",
+      "use": [
+        "support"
+      ],
+      "source": "https://wia.co.tz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zuku-tz": [
+    {
+      "number": "0699990300",
+      "use": [
+        "support"
+      ],
+      "source": "https://zuku.co.tz/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yas-tz": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://yas.co.tz/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

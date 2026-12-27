@@ -1,0 +1,20 @@
+{
+  "norfolk-telecom": [
+    {
+      "number": "0100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ni.net.nf/support/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "322244",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ni.net.nf/support/contact",
+      "checked": "2026-12-27"
+    }
+  ]
+}

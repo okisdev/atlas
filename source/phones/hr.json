@@ -1,0 +1,50 @@
+{
+  "pro-ping": [
+    {
+      "number": "033500100",
+      "use": [
+        "support"
+      ],
+      "source": "https://pro-ping.hr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "terrakom": [
+    {
+      "number": "08006677",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.terrakom.hr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "iskon": [
+    {
+      "number": "08006320",
+      "use": [
+        "support"
+      ],
+      "source": "https://iskon.hr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tomato-hr": [
+    {
+      "number": "0800092092",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tomato.com.hr/kontakti",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0929930092",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tomato.com.hr/kontakti",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "spm-telecom": [
+    {
+      "number": "0410015",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.spmtelecom.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

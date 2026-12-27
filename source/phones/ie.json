@@ -1,0 +1,114 @@
+{
+  "digiweb-ie": [
+    {
+      "number": "1902",
+      "use": [
+        "support"
+      ],
+      "source": "https://digiweb.ie/contact/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0429393300",
+      "use": [
+        "support"
+      ],
+      "source": "https://digiweb.ie/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "imagine-ie": [
+    {
+      "number": "1800938100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.imagine.ie/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "014375161",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.imagine.ie/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "magnet-plus": [
+    {
+      "number": "1800789789",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.magnetplus.ie/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pure-telecom": [
+    {
+      "number": "012469000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.puretelecom.ie/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "regional-broadband": [
+    {
+      "number": "015133042",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.regionalbroadband.ie/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "three-ie": [
+    {
+      "number": "0833333333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.three.ie/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-ie": [
+    {
+      "number": "1907",
+      "use": [
+        "support"
+      ],
+      "source": "https://n.vodafone.ie/support/bill-pay-hub.html",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1747",
+      "use": [
+        "support"
+      ],
+      "source": "https://n.vodafone.ie/support/pay-as-you-go-hub.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tesco-mobile-ie": [
+    {
+      "number": "1903",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tescomobile.ie/help-centre/contact-support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0894200000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tescomobile.ie/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

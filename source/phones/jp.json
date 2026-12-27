@@ -1,0 +1,212 @@
+{
+  "bbiq": [
+    {
+      "number": "0120863727",
+      "use": [
+        "support"
+      ],
+      "source": "https://support.bbiq.jp/inquiries/170000000005/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0120914177",
+      "use": [
+        "support"
+      ],
+      "source": "https://support.bbiq.jp/inquiries/170000000005/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cable-net-296": [
+    {
+      "number": "0120533296",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.catv296.co.jp/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "commufa": [
+    {
+      "number": "0120218919",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.commufa.jp/inquiry/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "janis-jp": [
+    {
+      "number": "0120204824",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.janis.jp/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "katch": [
+    {
+      "number": "0120239391",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.katch.co.jp/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mega-egg": [
+    {
+      "number": "0120505898",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.megaegg.jp/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ntt-docomo-business": [
+    {
+      "number": "0120003300",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ntt.com/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nttpc": [
+    {
+      "number": "05031466683",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nttpc.co.jp/support/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "aeon-mobile": [
+    {
+      "number": "0120025260",
+      "use": [
+        "support"
+      ],
+      "source": "https://aeonmobile.jp/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "b-mobile-jp": [
+    {
+      "number": "0366332063",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bmobile.ne.jp/support/shikinkessai.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bic-sim": [
+    {
+      "number": "0570094400",
+      "use": [
+        "support"
+      ],
+      "source": "https://bicsim.com/contact/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0352054400",
+      "use": [
+        "support"
+      ],
+      "source": "https://bicsim.com/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cable-media-waiwai": [
+    {
+      "number": "08001238181",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wainet.co.jp/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0982221500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wainet.co.jp/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "iij": [
+    {
+      "number": "0352054466",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.iij.ad.jp/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "jcom-jp": [
+    {
+      "number": "0120999000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jcom.co.jp/contactus/call_rgu.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kcn-jp": [
+    {
+      "number": "0120333990",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kcn.jp/contact/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0120333892",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kcn.jp/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "linksmate": [
+    {
+      "number": "0120404513",
+      "use": [
+        "support"
+      ],
+      "source": "https://linksmate.jp/support/contact/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "05037865404",
+      "use": [
+        "support"
+      ],
+      "source": "https://linksmate.jp/support/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "qtmobile": [
+    {
+      "number": "0120286080",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.qtmobile.jp/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

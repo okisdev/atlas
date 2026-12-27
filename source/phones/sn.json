@@ -1,0 +1,30 @@
+{
+  "hayo": [
+    {
+      "number": "721121212",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hayo.sn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yas-sn": [
+    {
+      "number": "1677",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yas.sn/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "766760101",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yas.sn/particulier/assistance/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "bhutan-telecom": [
+    {
+      "number": "1600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bt.bt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gelephu-digital-network": [
+    {
+      "number": "17798800",
+      "use": [
+        "support"
+      ],
+      "source": "https://gelephudigitalnetwork.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sigma-bt": [
+    {
+      "number": "77616332",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sigmabhutan.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tashicell": [
+    {
+      "number": "7700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tashicell.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

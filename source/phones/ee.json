@@ -1,0 +1,138 @@
+{
+  "elisa-ee": [
+    {
+      "number": "6600600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.elisa.ee/et/elisast/esindused-ja-kontaktid",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fill-networks": [
+    {
+      "number": "55501291",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fill.ee/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "55588874",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fill.ee/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "infonet-ee": [
+    {
+      "number": "6400000",
+      "use": [
+        "support"
+      ],
+      "source": "https://infonet.ee/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "stv-ee": [
+    {
+      "number": "6880000",
+      "use": [
+        "support"
+      ],
+      "source": "https://stv.ee/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tele2-ee": [
+    {
+      "number": "6866866",
+      "use": [
+        "support"
+      ],
+      "source": "https://tele2.ee/kontaktid",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telset": [
+    {
+      "number": "6356535",
+      "use": [
+        "support"
+      ],
+      "source": "https://telset.ee/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "apifonica": [
+    {
+      "number": "6346295",
+      "use": [
+        "support"
+      ],
+      "source": "https://apifonica.com/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "csc-telecom-ee": [
+    {
+      "number": "6109099",
+      "use": [
+        "support"
+      ],
+      "source": "https://csc.ee/et/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "diil": [
+    {
+      "number": "13445",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.diil.ee/kontakt",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "53303445",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.diil.ee/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dott-telecom": [
+    {
+      "number": "6550455",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dott.ee/contacts/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "signalmover": [
+    {
+      "number": "53686389",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.signalmover.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "super-ee": [
+    {
+      "number": "6397130",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.super.ee/kontaktid",
+      "checked": "2026-12-27"
+    }
+  ]
+}

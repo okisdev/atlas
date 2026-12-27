@@ -1,0 +1,42 @@
+{
+  "casavision-ni": [
+    {
+      "number": "78334500",
+      "use": [
+        "support"
+      ],
+      "source": "https://casavision.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ibw-ni": [
+    {
+      "number": "22649000",
+      "use": [
+        "support"
+      ],
+      "source": "https://ibw.com.ni/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "teko-ni": [
+    {
+      "number": "22981810",
+      "use": [
+        "support"
+      ],
+      "source": "https://teko.com.ni/preguntas-frecuentes/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yota-ni": [
+    {
+      "number": "22538225",
+      "use": [
+        "support"
+      ],
+      "source": "https://yota.com.ni/contacto.php",
+      "checked": "2026-12-27"
+    }
+  ]
+}

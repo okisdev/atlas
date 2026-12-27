@@ -1,0 +1,32 @@
+{
+  "one-communications-bm": [
+    {
+      "number": "4417007000",
+      "use": [
+        "support"
+      ],
+      "source": "https://onecomm.bm/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "paradise-mobile": [
+    {
+      "number": "4419009000",
+      "use": [
+        "support"
+      ],
+      "source": "https://paradisemobile.bm/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telebermuda": [
+    {
+      "number": "4416019000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telebermuda.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

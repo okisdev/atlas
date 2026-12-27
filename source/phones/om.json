@@ -1,0 +1,40 @@
+{
+  "ooredoo-om": [
+    {
+      "number": "1500",
+      "use": [
+        "support"
+      ],
+      "source": "https://ooredoo.om/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "95011500",
+      "use": [
+        "support"
+      ],
+      "source": "https://ooredoo.om/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-om": [
+    {
+      "number": "77101717",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.om/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "red-bull-mobile-om": [
+    {
+      "number": "1600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.redbullmobile.om/ar",
+      "checked": "2026-12-27"
+    }
+  ]
+}

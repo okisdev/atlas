@@ -1,0 +1,110 @@
+{
+  "fanap-telecom": [
+    {
+      "number": "02191031567",
+      "use": [
+        "support"
+      ],
+      "source": "https://fanaptelecom.ir/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hiweb-ir": [
+    {
+      "number": "1565",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hiweb.ir/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "irancell": [
+    {
+      "number": "700",
+      "use": [
+        "support"
+      ],
+      "source": "https://irancell.ir/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "09377000000",
+      "use": [
+        "support"
+      ],
+      "source": "https://irancell.ir/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pishgaman": [
+    {
+      "number": "1577",
+      "use": [
+        "support"
+      ],
+      "source": "https://pishgaman.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "respina": [
+    {
+      "number": "02192000000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.respina.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "taliya": [
+    {
+      "number": "09329990000",
+      "use": [
+        "support"
+      ],
+      "source": "https://taliya.ir/fa/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "aptel-ir": [
+    {
+      "number": "09991000000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.aptel.ir/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lotustel": [
+    {
+      "number": "02122015363",
+      "use": [
+        "support"
+      ],
+      "source": "https://lotustel.ir/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "samantel": [
+    {
+      "number": "02187640000",
+      "use": [
+        "support"
+      ],
+      "source": "https://samantel.ir/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "shatel-mobile": [
+    {
+      "number": "09981000000",
+      "use": [
+        "support"
+      ],
+      "source": "https://shatelmobile.ir/contact-us",
+      "checked": "2026-12-27"
+    }
+  ]
+}

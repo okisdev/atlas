@@ -1,0 +1,22 @@
+{
+  "fenix-gq": [
+    {
+      "number": "333090590",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fenixge.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "getesa": [
+    {
+      "number": "444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.getesa.gq/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

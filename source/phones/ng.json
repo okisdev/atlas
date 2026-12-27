@@ -1,0 +1,128 @@
+{
+  "broadbased": [
+    {
+      "number": "02012271000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.broadbased.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "coollink": [
+    {
+      "number": "08000026655",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.coollink.ng/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dotmac": [
+    {
+      "number": "08121179536",
+      "use": [
+        "support"
+      ],
+      "source": "https://dotmac.ng/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fiberone-ng": [
+    {
+      "number": "09087981900",
+      "use": [
+        "support"
+      ],
+      "source": "https://fob.ng/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "glo-ng": [
+    {
+      "number": "300",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gloworld.com/ng/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "08050020121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gloworld.com/ng/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtn-ng": [
+    {
+      "number": "08031021700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.ng/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ntel": [
+    {
+      "number": "08030619420",
+      "use": [
+        "support"
+      ],
+      "source": "https://ntel.com.ng/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "09037711806",
+      "use": [
+        "support"
+      ],
+      "source": "https://ntel.com.ng/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "smile-ng": [
+    {
+      "number": "07020444444",
+      "use": [
+        "support"
+      ],
+      "source": "https://smile.com.ng/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "spectranet-ng": [
+    {
+      "number": "08002345678",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.spectranet.com.ng/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "swift-networks": [
+    {
+      "number": "02017101010",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.swiftng.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tizeti": [
+    {
+      "number": "02012291000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tizeti.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

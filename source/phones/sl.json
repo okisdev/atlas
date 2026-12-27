@@ -1,0 +1,40 @@
+{
+  "orange-sl": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.sl/en/contact-us.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "qcell-sl": [
+    {
+      "number": "031663137",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.qcell.sl/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.qcell.sl/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ultra-one": [
+    {
+      "number": "074795567",
+      "use": [
+        "support"
+      ],
+      "source": "https://ultraone.io/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

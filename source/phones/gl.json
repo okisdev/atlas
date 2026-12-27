@@ -1,0 +1,22 @@
+{
+  "tusass": [
+    {
+      "number": "808080",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tusass.gl/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tuullik": [
+    {
+      "number": "539999",
+      "use": [
+        "support"
+      ],
+      "source": "https://tuullik.gl/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "globalnet-tn": [
+    {
+      "number": "70132131",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gnet.tn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ooredoo-tn": [
+    {
+      "number": "22111111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ooredoo.tn/Personal/fr/nous-contacter",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-tn": [
+    {
+      "number": "1150",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.tn/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "31111150",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.tn/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "topnet-tn": [
+    {
+      "number": "71111000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.topnet.tn/contacts/contactez-nous.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lycamobile-tn": [
+    {
+      "number": "1232",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lycamobile.tn/en/help/contact-us/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "43001232",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lycamobile.tn/en/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

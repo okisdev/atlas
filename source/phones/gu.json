@@ -1,0 +1,22 @@
+{
+  "docomo-pacific": [
+    {
+      "number": "6716882273",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.docomopacific.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gta-guam": [
+    {
+      "number": "6716444482",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gta.net/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

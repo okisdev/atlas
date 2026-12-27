@@ -1,0 +1,32 @@
+{
+  "canalbox-rw": [
+    {
+      "number": "8600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.canalbox.rw/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ktrn": [
+    {
+      "number": "0771000010",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ktrn.rw/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "liquid-home-rw": [
+    {
+      "number": "252100100",
+      "use": [
+        "support"
+      ],
+      "source": "https://rw.liquidhome.tech/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

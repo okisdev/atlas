@@ -1,0 +1,52 @@
+{
+  "g-mobile-mn": [
+    {
+      "number": "98103636",
+      "use": [
+        "support"
+      ],
+      "source": "https://gmobile.mn/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gemnet-mn": [
+    {
+      "number": "70160055",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gemnet.mn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mnbc-mn": [
+    {
+      "number": "77109944",
+      "use": [
+        "support"
+      ],
+      "source": "https://mnbctv.mn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mobinet-mn": [
+    {
+      "number": "75952288",
+      "use": [
+        "support"
+      ],
+      "source": "https://customer.mobinet.mn/order/choose-service?key=0.11320972828586329",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mongolia-telecom": [
+    {
+      "number": "70008000",
+      "use": [
+        "support"
+      ],
+      "source": "https://telecommongolia.mn/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "ctm": [
+    {
+      "number": "1000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ctm.net/en-US/person/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtel-mo": [
+    {
+      "number": "123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtel.mo/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "palau-telecoms": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://ptwaves.com/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "4887705",
+      "use": [
+        "support"
+      ],
+      "source": "https://ptwaves.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pmci-pw": [
+    {
+      "number": "4883278",
+      "use": [
+        "support"
+      ],
+      "source": "https://pmci.pw/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

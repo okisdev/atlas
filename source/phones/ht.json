@@ -1,0 +1,30 @@
+{
+  "hainet": [
+    {
+      "number": "29402222",
+      "use": [
+        "support"
+      ],
+      "source": "https://hainet.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "natcom-ht": [
+    {
+      "number": "22228888",
+      "use": [
+        "support"
+      ],
+      "source": "https://natcom.com.ht/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "22226666",
+      "use": [
+        "support"
+      ],
+      "source": "https://natcom.com.ht/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

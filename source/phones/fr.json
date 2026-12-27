@@ -1,0 +1,146 @@
+{
+  "free-fr": [
+    {
+      "number": "3244",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.free.fr/freebox/informations/nous-contacter/abonne-mobile-free",
+      "checked": "2026-12-27"
+    }
+  ],
+  "k-net-fr": [
+    {
+      "number": "0972350350",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.k-net.fr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kiwi-fibre": [
+    {
+      "number": "0980501212",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kiwi-fibre.fr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "skydsl": [
+    {
+      "number": "0322439613",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.skydsl.eu/en-NL/Personal/Internet-via-satellite",
+      "checked": "2026-12-27"
+    }
+  ],
+  "1global": [
+    {
+      "number": "707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0771950707",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1global.com/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bazile": [
+    {
+      "number": "0442126461",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bazile.fr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "keyyo": [
+    {
+      "number": "0805030030",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.keyyo.com/fr/assistance/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "la-poste-mobile": [
+    {
+      "number": "904",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lapostemobile.fr/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0970808660",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lapostemobile.fr/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "red-by-sfr": [
+    {
+      "number": "0805707077",
+      "use": [
+        "support"
+      ],
+      "source": "https://assistance.red-by-sfr.fr/diagnostiquer-mobile.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sierra-wireless": [
+    {
+      "number": "0805620032",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sierrawireless.com/support/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "source-mobile": [
+    {
+      "number": "0644637776",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sourcemobile.fr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "syma-mobile": [
+    {
+      "number": "0800730206",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.symamobile.com/contact?psav=true",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0172329930",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.symamobile.com/contact?psav=true",
+      "checked": "2026-12-27"
+    }
+  ]
+}

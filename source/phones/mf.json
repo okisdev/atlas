@@ -1,0 +1,12 @@
+{
+  "digicel-fr": [
+    {
+      "number": "555",
+      "use": [
+        "support"
+      ],
+      "source": "https://webstore.digicel.fr/fr/page/contactez-nous",
+      "checked": "2026-12-27"
+    }
+  ]
+}

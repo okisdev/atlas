@@ -1,0 +1,30 @@
+{
+  "ooredoo-qa": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ooredoo.qa/web/en/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "44200700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ooredoo.qa/web/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodafone-qa": [
+    {
+      "number": "77007111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vodafone.qa/en/help/service-center?",
+      "checked": "2026-12-27"
+    }
+  ]
+}

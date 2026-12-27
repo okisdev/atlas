@@ -1,0 +1,100 @@
+{
+  "canalbox-ug": [
+    {
+      "number": "0326106800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.canalbox.ug/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cheetahnet": [
+    {
+      "number": "0708972285",
+      "use": [
+        "support"
+      ],
+      "source": "https://cheetahnet.co.ug/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "liquid-home-ug": [
+    {
+      "number": "0800262800",
+      "use": [
+        "support"
+      ],
+      "source": "https://ug.liquidhome.tech/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtn-ug": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.co.ug/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0771001000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mtn.co.ug/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "roke-telkom": [
+    {
+      "number": "0205000123",
+      "use": [
+        "support"
+      ],
+      "source": "https://roketelkom.co.ug/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "savanna-fibre-ug": [
+    {
+      "number": "0200555500",
+      "use": [
+        "support"
+      ],
+      "source": "https://savannafibre.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "simba-fiber-ug": [
+    {
+      "number": "0200777220",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simbafiber.ug/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zuku-ug": [
+    {
+      "number": "0200724848",
+      "use": [
+        "support"
+      ],
+      "source": "https://zuku.co.ug/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "k2-telecom": [
+    {
+      "number": "0708730001",
+      "use": [
+        "support"
+      ],
+      "source": "https://k2telecom.ug/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

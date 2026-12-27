@@ -1,0 +1,42 @@
+{
+  "interlink-telecom": [
+    {
+      "number": "026662288",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.interlinktelecom.co.th/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "jastel": [
+    {
+      "number": "027826500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jastel.co.th/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nt-th": [
+    {
+      "number": "1888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ntmobile.in.th/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "penguin-sim": [
+    {
+      "number": "021147989",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.penguinsim.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

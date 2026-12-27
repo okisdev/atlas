@@ -1,0 +1,22 @@
+{
+  "mtn-gh": [
+    {
+      "number": "0244300000",
+      "use": [
+        "support"
+      ],
+      "source": "https://mtn.com.gh/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telesol-gh": [
+    {
+      "number": "0303975342",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telesol.com.gh/contact-us",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "4ka": [
+    {
+      "number": "0950950950",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.4ka.sk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "antik": [
+    {
+      "number": "0553012345",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.antik.sk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "cetin-sk": [
+    {
+      "number": "0222112213",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cetin.sk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dsi-data": [
+    {
+      "number": "0850888019",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.flexi.sk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "energotel": [
+    {
+      "number": "0250612200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.energotel.sk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gemernet": [
+    {
+      "number": "0472224444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gemernet.sk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-sk": [
+    {
+      "number": "0905905905",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.sk/orange-slovensko/kontakty",
+      "checked": "2026-12-27"
+    }
+  ],
+  "slovanet": [
+    {
+      "number": "0220828208",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.slovanet.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "swan-sk": [
+    {
+      "number": "0232800800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.swan.sk/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "funfon": [
+    {
+      "number": "0919919919",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.funfon.sk/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "juro-sk": [
+    {
+      "number": "0909909909",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.juro.sk/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "radost-sk": [
+    {
+      "number": "933",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.radost.sk/podpora/aktivacia",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0949949933",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.radost.sk/podpora/aktivacia",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tesco-mobile-sk": [
+    {
+      "number": "969",
+      "use": [
+        "support"
+      ],
+      "source": "https://tescomobile.sk/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0949949969",
+      "use": [
+        "support"
+      ],
+      "source": "https://tescomobile.sk/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

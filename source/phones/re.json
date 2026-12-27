@@ -1,0 +1,22 @@
+{
+  "free-re": [
+    {
+      "number": "3244",
+      "use": [
+        "support"
+      ],
+      "source": "https://mobile.free.re/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sfr-re": [
+    {
+      "number": "0262432000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sfr.re/nous-contacter/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

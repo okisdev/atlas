@@ -1,0 +1,108 @@
+{
+  "gtd-co": [
+    {
+      "number": "018000424141",
+      "use": [
+        "support"
+      ],
+      "source": "https://gtdcolombia.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hv-multiplay": [
+    {
+      "number": "6017799600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hvmultiplay.co/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "6042041670",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hvmultiplay.co/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ifx-networks": [
+    {
+      "number": "6013693024",
+      "use": [
+        "support"
+      ],
+      "source": "https://ifxnetworks.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "interconexion-co": [
+    {
+      "number": "3028454481",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.interconexion.com.co/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "internexa": [
+    {
+      "number": "018000914543",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.internexa.com/es-co/contacto",
+      "checked": "2026-12-27"
+    }
+  ],
+  "legon-telecomunicaciones": [
+    {
+      "number": "6063402119",
+      "use": [
+        "support"
+      ],
+      "source": "https://legontelecomunicaciones.com/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "018000180357",
+      "use": [
+        "support"
+      ],
+      "source": "https://legontelecomunicaciones.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tunorte": [
+    {
+      "number": "3330333696",
+      "use": [
+        "support"
+      ],
+      "source": "https://tunorte.co/canales/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lov-mobile": [
+    {
+      "number": "018000413788",
+      "use": [
+        "support"
+      ],
+      "source": "https://lov.com.co/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "movil-exito": [
+    {
+      "number": "018000517677",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.movilexito.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

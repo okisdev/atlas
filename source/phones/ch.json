@@ -1,0 +1,240 @@
+{
+  "green-ch": [
+    {
+      "number": "0564602323",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.green.ch/en/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "improware": [
+    {
+      "number": "0618269307",
+      "use": [
+        "support"
+      ],
+      "source": "https://imp.ch/unternehmen/kontakt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "salt-ch": [
+    {
+      "number": "0800700700",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.salt.ch/en/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0800700500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.salt.ch/en/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "solnet-ch": [
+    {
+      "number": "0325171717",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.solnet.ch/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "coop-mobile-ch": [
+    {
+      "number": "0800746746",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.coopmobile.ch/de",
+      "checked": "2026-12-27"
+    }
+  ],
+  "digital-republic": [
+    {
+      "number": "0445004955",
+      "use": [
+        "support"
+      ],
+      "source": "https://support.digitalrepublic.ch/en/support/home",
+      "checked": "2026-12-27"
+    }
+  ],
+  "gga-maur": [
+    {
+      "number": "0449821600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gga.ch/privatkunden/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lebara-ch": [
+    {
+      "number": "0900480000",
+      "use": [
+        "support"
+      ],
+      "source": "https://support.lebara.ch/de/Zx9fmREAACEAFiD1-kontakt-und-support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lidl-connect-ch": [
+    {
+      "number": "0800700123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lidl-connect.ch/help.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "m-budget-mobile": [
+    {
+      "number": "0800151728",
+      "use": [
+        "support"
+      ],
+      "source": "https://mobile.migros.ch/de",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtel-ch": [
+    {
+      "number": "0784747474",
+      "use": [
+        "support"
+      ],
+      "source": "https://mtel.ch/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mucho-mobile": [
+    {
+      "number": "0800077800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.muchomobile.ch/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netplus-ch": [
+    {
+      "number": "0848830840",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netplus.ch/fr",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netvoip": [
+    {
+      "number": "0445274444",
+      "use": [
+        "support"
+      ],
+      "source": "https://netvoip.ch/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nexphone": [
+    {
+      "number": "0445454000",
+      "use": [
+        "support"
+      ],
+      "source": "https://nexphone.ch/kontakt.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "post-mobile-ch": [
+    {
+      "number": "0800701801",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.post-mobile.ch/en",
+      "checked": "2026-12-27"
+    }
+  ],
+  "quickline-ch": [
+    {
+      "number": "0800841020",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.quickline.ch/hilfe",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sasag": [
+    {
+      "number": "0526330177",
+      "use": [
+        "support"
+      ],
+      "source": "https://sasag.ch/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "talktalk-ch": [
+    {
+      "number": "0800300250",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.talktalk.ch/de/support.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "teleboy": [
+    {
+      "number": "0848444888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.teleboy.ch/en/?ir=1",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wingo-ch": [
+    {
+      "number": "0900949392",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wingo.ch/de",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wwz": [
+    {
+      "number": "0417484646",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wwz.ch/de/kontakt",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yallo": [
+    {
+      "number": "0900004488",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yallo.ch/de/contact",
+      "checked": "2026-12-27"
+    }
+  ]
+}

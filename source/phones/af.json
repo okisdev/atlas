@@ -1,0 +1,120 @@
+{
+  "afghan-bawar": [
+    {
+      "number": "0796675454",
+      "use": [
+        "support"
+      ],
+      "source": "https://afghanbawar.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "afghan-telecom": [
+    {
+      "number": "0203330333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.afghantelecom.af/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "afghan-wireless": [
+    {
+      "number": "152",
+      "use": [
+        "support"
+      ],
+      "source": "https://afghan-wireless.com/about-us/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ankabut-af": [
+    {
+      "number": "0792000006",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ankabut.af/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "atoma": [
+    {
+      "number": "0771111779",
+      "use": [
+        "support"
+      ],
+      "source": "https://atoma.com.af/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0772222779",
+      "use": [
+        "support"
+      ],
+      "source": "https://atoma.com.af/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "easy-connect-af": [
+    {
+      "number": "0792990002",
+      "use": [
+        "support"
+      ],
+      "source": "https://easyconnect.af/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hindukush-bridge": [
+    {
+      "number": "0796002020",
+      "use": [
+        "support"
+      ],
+      "source": "https://hindukush-bridge.com/fa/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kabul-supply-chain": [
+    {
+      "number": "0771800545",
+      "use": [
+        "support"
+      ],
+      "source": "https://kabulsupplychain.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "rahanet": [
+    {
+      "number": "0797962962",
+      "use": [
+        "support"
+      ],
+      "source": "https://rahanet.af/en/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "roshan": [
+    {
+      "number": "0799971333",
+      "use": [
+        "support"
+      ],
+      "source": "https://roshan.af/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "salaam-af": [
+    {
+      "number": "0744444444",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.salaam.af/en/contact-us",
+      "checked": "2026-12-27"
+    }
+  ]
+}

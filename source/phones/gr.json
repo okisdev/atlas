@@ -1,0 +1,58 @@
+{
+  "hcn-gr": [
+    {
+      "number": "13868",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hcn.gr/el/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "2313250000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hcn.gr/el/ypostirixi/epikoinonia/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "inalan": [
+    {
+      "number": "13848",
+      "use": [
+        "support"
+      ],
+      "source": "https://inalan.gr/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "2152152255",
+      "use": [
+        "support"
+      ],
+      "source": "https://inalan.gr/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "free2go-gr": [
+    {
+      "number": "6935613800",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.f2g.gr/gr/f2g/support/rithmisis-asfalia-kinitou/prosvasimotita-free2go/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "inter-telecom-gr": [
+    {
+      "number": "2170007000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.intertelecom.gr/contact",
+      "checked": "2026-12-27"
+    }
+  ]
+}

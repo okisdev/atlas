@@ -1,0 +1,330 @@
+{
+  "aruba-fibra": [
+    {
+      "number": "800903633",
+      "use": [
+        "support"
+      ],
+      "source": "https://fibra.aruba.it/assistenza.aspx",
+      "checked": "2026-12-27"
+    }
+  ],
+  "broadsat": [
+    {
+      "number": "0503870888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.broadsat.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "convergenze": [
+    {
+      "number": "800987787",
+      "use": [
+        "support"
+      ],
+      "source": "https://convergenze.it/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "08281962102",
+      "use": [
+        "support"
+      ],
+      "source": "https://convergenze.it/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "dimensione": [
+    {
+      "number": "08741866834",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dimensione.com/portale/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "enel-fibra": [
+    {
+      "number": "140",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.enel.it/it-it",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0664511012",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.enel.it/it-it",
+      "checked": "2026-12-27"
+    }
+  ],
+  "eolo": [
+    {
+      "number": "023700851",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.eolo.it/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fastweb": [
+    {
+      "number": "192193",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fastweb.it/assistenza/?from=menu",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "3756004193",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fastweb.it/corporate/contatti/?footer-portale=link-contattaci",
+      "checked": "2026-12-27"
+    }
+  ],
+  "go-internet-it": [
+    {
+      "number": "0757829100",
+      "use": [
+        "support"
+      ],
+      "source": "https://gointernet.it/contattaci/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "iliad-it": [
+    {
+      "number": "177",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.iliad.it/contact.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pianetafibra": [
+    {
+      "number": "0247923469",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pianetafibra.it/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "planetel": [
+    {
+      "number": "800608308",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.planetel.it/contatti/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "spadhausen": [
+    {
+      "number": "05442330899",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.spadhausen.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "windtre": [
+    {
+      "number": "159",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.windtre.it/come-contattare-windtre",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "3205000200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.windtre.it/come-contattare-windtre",
+      "checked": "2026-12-27"
+    }
+  ],
+  "alpsim": [
+    {
+      "number": "0473270284",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.alpsim.it/it/contatti/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "daily-telecom": [
+    {
+      "number": "411488",
+      "use": [
+        "support"
+      ],
+      "source": "https://dailytelecom.it/supporto/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "3464445488",
+      "use": [
+        "support"
+      ],
+      "source": "https://dailytelecom.it/supporto/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "digi-it": [
+    {
+      "number": "4077",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digi.it/it/contattaci",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "3533004077",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digi.it/it/contattaci",
+      "checked": "2026-12-27"
+    }
+  ],
+  "feder-mobile": [
+    {
+      "number": "4112",
+      "use": [
+        "support"
+      ],
+      "source": "https://federmobile.it/pages/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0952291101",
+      "use": [
+        "support"
+      ],
+      "source": "https://federmobile.it/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ho-mobile": [
+    {
+      "number": "800688788",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ho-mobile.it/assistenza",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kena-mobile": [
+    {
+      "number": "181",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kenamobile.it/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "3505999181",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kenamobile.it/supporto/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "linkem": [
+    {
+      "number": "130",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.linkem.com/contatti/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0704608600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.linkem.com/contatti/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "postemobile": [
+    {
+      "number": "3711000160",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.poste.it/assistenza/chiamaci/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sky-it": [
+    {
+      "number": "170",
+      "use": [
+        "support"
+      ],
+      "source": "https://assistenza.sky.it/servizi/trasloca-sky/guida-trasloca-sky",
+      "checked": "2026-12-27"
+    }
+  ],
+  "very-mobile": [
+    {
+      "number": "1929",
+      "use": [
+        "support"
+      ],
+      "source": "https://verymobile.it/vantaggi/assistenza-very-dedicata",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "3285201929",
+      "use": [
+        "support"
+      ],
+      "source": "https://verymobile.it/contattaci",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vianova-it": [
+    {
+      "number": "145",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vianova.it/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "3783145145",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vianova.it/contattaci/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

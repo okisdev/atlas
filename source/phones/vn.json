@@ -1,0 +1,150 @@
+{
+  "cmc-telecom": [
+    {
+      "number": "19002020",
+      "use": [
+        "support"
+      ],
+      "source": "https://cmctelecom.vn/en/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fpt-telecom": [
+    {
+      "number": "19006600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fpt.vn/vi",
+      "checked": "2026-12-27"
+    }
+  ],
+  "hanoi-telecom": [
+    {
+      "number": "1900400088",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hanoitelecom.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "htvc": [
+    {
+      "number": "19001789",
+      "use": [
+        "support"
+      ],
+      "source": "https://htvc.vn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mobifone": [
+    {
+      "number": "0908144144",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mobifone.vn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mt-telecom-vn": [
+    {
+      "number": "02873097888",
+      "use": [
+        "support"
+      ],
+      "source": "https://mtt.vn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netnam": [
+    {
+      "number": "19001586",
+      "use": [
+        "support"
+      ],
+      "source": "https://netnam.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "saigon-postel": [
+    {
+      "number": "02854449999",
+      "use": [
+        "support"
+      ],
+      "source": "https://spt.vn/lien-he",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sctv-vn": [
+    {
+      "number": "19001878",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sctv.com.vn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vietnamobile": [
+    {
+      "number": "0922789789",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vietnamobile.com.vn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vnpt": [
+    {
+      "number": "18001091",
+      "use": [
+        "support"
+      ],
+      "source": "https://vnpt.vn/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "18001166",
+      "use": [
+        "support"
+      ],
+      "source": "https://vnpt.vn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vntt": [
+    {
+      "number": "18009400",
+      "use": [
+        "support"
+      ],
+      "source": "https://vntt.com.vn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vtvcab": [
+    {
+      "number": "19001515",
+      "use": [
+        "support"
+      ],
+      "source": "https://vtvcab.vn/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "itel-vn": [
+    {
+      "number": "0877087087",
+      "use": [
+        "support"
+      ],
+      "source": "https://itel.vn/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

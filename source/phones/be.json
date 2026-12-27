@@ -1,0 +1,78 @@
+{
+  "base-be": [
+    {
+      "number": "080066311",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.base.be/nl/support/?intcmp&",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fastfiber-be": [
+    {
+      "number": "022904500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fastfiber.be/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "neibo": [
+    {
+      "number": "1989",
+      "use": [
+        "support"
+      ],
+      "source": "https://neibo.be/fr/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0490461989",
+      "use": [
+        "support"
+      ],
+      "source": "https://neibo.be/fr/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "scarlet-be": [
+    {
+      "number": "022752727",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.scarlet.be/en/contact.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "undo-be": [
+    {
+      "number": "0490461999",
+      "use": [
+        "support"
+      ],
+      "source": "https://undo.be/nl/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yoin": [
+    {
+      "number": "1988",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yoin.be/nl/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "078486111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yoin.be/nl/contact",
+      "checked": "2026-12-27"
+    }
+  ]
+}

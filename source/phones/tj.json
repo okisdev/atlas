@@ -1,0 +1,58 @@
+{
+  "babilon-m": [
+    {
+      "number": "918616161",
+      "use": [
+        "support"
+      ],
+      "source": "https://babilon-m.tj/tj/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "megafon-tj": [
+    {
+      "number": "500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.megafon.tj/en",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "907700500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.megafon.tj/en",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tcell-tj": [
+    {
+      "number": "7070",
+      "use": [
+        "support"
+      ],
+      "source": "https://tcell.tj/ru",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "935050000",
+      "use": [
+        "support"
+      ],
+      "source": "https://tcell.tj/ru",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telecomm-technology-tj": [
+    {
+      "number": "4884",
+      "use": [
+        "support"
+      ],
+      "source": "https://ttl.tj/ru/contacts",
+      "checked": "2026-12-27"
+    }
+  ]
+}

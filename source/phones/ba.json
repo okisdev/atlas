@@ -1,0 +1,82 @@
+{
+  "bh-telecom": [
+    {
+      "number": "080027777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bhtelecom.ba/podrska-privatnim-korisnicima/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "missnet": [
+    {
+      "number": "080030813",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.missnet.ba/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtel-ba": [
+    {
+      "number": "080050000",
+      "use": [
+        "support"
+      ],
+      "source": "https://mtel.ba/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telemach-ba": [
+    {
+      "number": "080031111",
+      "use": [
+        "support"
+      ],
+      "source": "https://telemach.ba/podrska/kontakt/prodajna-mjesta/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "txtv": [
+    {
+      "number": "080022236",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.txtv.ba/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "logosoft": [
+    {
+      "number": "0671333333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.logosoft.ba/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "supernova-ba": [
+    {
+      "number": "080030630",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.supernovabih.ba/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zona-ba": [
+    {
+      "number": "080030930",
+      "use": [
+        "support"
+      ],
+      "source": "https://zona.ba/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

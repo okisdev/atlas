@@ -1,0 +1,58 @@
+{
+  "digi-ro": [
+    {
+      "number": "0314007777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digi.ro/asistenta/contact",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0314004414",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digi.ro/asistenta/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nextgen-ro": [
+    {
+      "number": "0215690010",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.next-gen.ro/personal.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-ro": [
+    {
+      "number": "300",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.ro/contact/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0374300300",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.ro/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yoxo-ro": [
+    {
+      "number": "300",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yoxo.ro/contact/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

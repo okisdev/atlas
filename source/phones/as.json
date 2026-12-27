@@ -1,0 +1,30 @@
+{
+  "astca": [
+    {
+      "number": "6846993000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.astca.as/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bluesky-as": [
+    {
+      "number": "6846992759",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bluesky.as/personal/help/contact-us/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "611",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bluesky.as/personal/help/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

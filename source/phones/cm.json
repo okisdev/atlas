@@ -1,0 +1,32 @@
+{
+  "camtel": [
+    {
+      "number": "828",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.camtel.cm/support",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mtn-cm": [
+    {
+      "number": "8787",
+      "use": [
+        "support"
+      ],
+      "source": "https://mtn.cm/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "orange-cm": [
+    {
+      "number": "8900",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.orange.cm/fr/assistance/nous-contacter.html",
+      "checked": "2026-12-27"
+    }
+  ]
+}

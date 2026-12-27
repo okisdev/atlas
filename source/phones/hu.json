@@ -1,0 +1,20 @@
+{
+  "2connect-hu": [
+    {
+      "number": "0680888200",
+      "use": [
+        "support"
+      ],
+      "source": "https://2connect.hu/kapcsolat",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0618736996",
+      "use": [
+        "support"
+      ],
+      "source": "https://2connect.hu/kapcsolat",
+      "checked": "2026-12-27"
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "biznet-id": [
+    {
+      "number": "1500933",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.biznetnetworks.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bnetfit": [
+    {
+      "number": "02150919981",
+      "use": [
+        "support"
+      ],
+      "source": "https://bnetfit.id/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fiberstar-id": [
+    {
+      "number": "1500879",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fiberstar.co.id/id",
+      "checked": "2026-12-27"
+    }
+  ],
+  "iforte": [
+    {
+      "number": "02130303955",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.iforte.id/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "indihome": [
+    {
+      "number": "188",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telkomsel.com/support/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "08110000333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telkomsel.com/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "indonet": [
+    {
+      "number": "02127555222",
+      "use": [
+        "support"
+      ],
+      "source": "https://indonet.id/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lintas-data-prima": [
+    {
+      "number": "0274415632",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ldp.net.id/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lintasarta": [
+    {
+      "number": "02180669499",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lintasarta.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "megadata-id": [
+    {
+      "number": "08570000049",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.megadata.net.id/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "myrepublic-id": [
+    {
+      "number": "1500818",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.myrepublic.co.id/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telkomsat": [
+    {
+      "number": "08111500830",
+      "use": [
+        "support"
+      ],
+      "source": "https://telkomsat.co.id/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ubiqu": [
+    {
+      "number": "02150938888",
+      "use": [
+        "support"
+      ],
+      "source": "https://ubiqu.id/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wireless-indonesia": [
+    {
+      "number": "02122715320",
+      "use": [
+        "support"
+      ],
+      "source": "https://transmedia.net.id/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "xl-home": [
+    {
+      "number": "08170123442",
+      "use": [
+        "support"
+      ],
+      "source": "https://home.xl.co.id/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telkomsel": [
+    {
+      "number": "188",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telkomsel.com/support/contact-us",
+      "checked": "2026-12-27"
+    }
+  ]
+}

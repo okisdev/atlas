@@ -1,0 +1,32 @@
+{
+  "air-link-tt": [
+    {
+      "number": "8686125465",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.airlinktt.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bmobile-tt": [
+    {
+      "number": "8688248788",
+      "use": [
+        "support"
+      ],
+      "source": "https://bmobile.co.tt/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "green-dot-tt": [
+    {
+      "number": "8682244368",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gd.tt/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

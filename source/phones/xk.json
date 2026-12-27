@@ -1,0 +1,102 @@
+{
+  "artmotion": [
+    {
+      "number": "080020600",
+      "use": [
+        "support"
+      ],
+      "source": "https://artmotion.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "elsa-tech": [
+    {
+      "number": "044553779",
+      "use": [
+        "support"
+      ],
+      "source": "https://elsatech.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "isp-broadcast": [
+    {
+      "number": "045888855",
+      "use": [
+        "support"
+      ],
+      "source": "https://isp-broadcast.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kujtesa": [
+    {
+      "number": "080040040",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kujtesa.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "maxtv-xk": [
+    {
+      "number": "044991992",
+      "use": [
+        "support"
+      ],
+      "source": "https://maxtv-ks.net/sq",
+      "checked": "2026-12-27"
+    }
+  ],
+  "skynet-xk": [
+    {
+      "number": "044362571",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.skynet-ks.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telcomm-xk": [
+    {
+      "number": "044217401",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telcommunications.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telkos": [
+    {
+      "number": "038600321",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.telkos.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vala-xk": [
+    {
+      "number": "080010000",
+      "use": [
+        "support"
+      ],
+      "source": "https://kosovotelecom.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vista-xk": [
+    {
+      "number": "049820121",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.vistaonline.net/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

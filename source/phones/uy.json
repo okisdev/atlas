@@ -1,0 +1,22 @@
+{
+  "antel-uy": [
+    {
+      "number": "08006611",
+      "use": [
+        "support"
+      ],
+      "source": "https://antel.com.uy/atencion-telefonica",
+      "checked": "2026-12-27"
+    }
+  ],
+  "tigo-uy": [
+    {
+      "number": "611",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tigo.com.uy/empresas/emprendedores/contacto",
+      "checked": "2026-12-27"
+    }
+  ]
+}

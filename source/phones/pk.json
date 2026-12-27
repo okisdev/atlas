@@ -1,0 +1,186 @@
+{
+  "connect-pk": [
+    {
+      "number": "021111000638",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.connect.net.pk/en",
+      "checked": "2026-12-27"
+    }
+  ],
+  "fiberish": [
+    {
+      "number": "03111333352",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fiberish.net.pk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "in-cable-pk": [
+    {
+      "number": "04235961009",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.incableinternet.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "kk-networks": [
+    {
+      "number": "042111556111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kknetworks.com.pk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "login-me-pk": [
+    {
+      "number": "03004646777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lmpl.net/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "mux-broadband": [
+    {
+      "number": "03008638727",
+      "use": [
+        "support"
+      ],
+      "source": "https://muxbroadband.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "nasstec-airnet": [
+    {
+      "number": "03338639094",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nasstecairnet.net.pk/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0526524431",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.nasstecairnet.net.pk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "optix-pk": [
+    {
+      "number": "021111167849",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.optix.pk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "pace-telecom-pk": [
+    {
+      "number": "0516045000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.pace-tel.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "paksat": [
+    {
+      "number": "04236026017",
+      "use": [
+        "support"
+      ],
+      "source": "https://paksat.com.pk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sb-link": [
+    {
+      "number": "051111000511",
+      "use": [
+        "support"
+      ],
+      "source": "https://sblinknetwork.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "skynet-multi-services": [
+    {
+      "number": "02135555555",
+      "use": [
+        "support"
+      ],
+      "source": "https://snms.net.pk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "transworld-home": [
+    {
+      "number": "1837",
+      "use": [
+        "support"
+      ],
+      "source": "https://transworld-home.com/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "051111837837",
+      "use": [
+        "support"
+      ],
+      "source": "https://transworld-home.com/customer-care/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "z-com-pk": [
+    {
+      "number": "04234511111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zcomnetworks.com.pk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "zong": [
+    {
+      "number": "310",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zong.com.pk/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "051111222111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.zong.com.pk/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "rox-pk": [
+    {
+      "number": "03008888870",
+      "use": [
+        "support"
+      ],
+      "source": "https://rox.com.pk/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

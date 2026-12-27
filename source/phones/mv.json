@@ -1,0 +1,12 @@
+{
+  "satlink-mv": [
+    {
+      "number": "9100048",
+      "use": [
+        "support"
+      ],
+      "source": "https://satlinkonline.com/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

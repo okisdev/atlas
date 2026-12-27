@@ -1,0 +1,52 @@
+{
+  "099-il": [
+    {
+      "number": "0722467000",
+      "use": [
+        "support"
+      ],
+      "source": "https://099.net.il/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "bezeq": [
+    {
+      "number": "1800885199",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bezeq.co.il/serviceandsupport/contactus/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "wecom-il": [
+    {
+      "number": "0515445595",
+      "use": [
+        "support"
+      ],
+      "source": "https://we-com.co.il/activity/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "019-mobile": [
+    {
+      "number": "1800019019",
+      "use": [
+        "support"
+      ],
+      "source": "https://019.co.il/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "free-telecom-il": [
+    {
+      "number": "0553335555",
+      "use": [
+        "support"
+      ],
+      "source": "https://freetelecom.co.il/",
+      "checked": "2026-12-27"
+    }
+  ]
+}
