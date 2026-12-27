@@ -1,0 +1,5 @@
+{
+  "BUT": {"icao":"VQBT","type":"small","name":"Bathpalathang Airport","zh":"Bathpalathang Airport","zhHant":"Bathpalathang Airport","city":{"name":"Jakar","zh":"贾卡尔","zhHant":"賈卡爾"},"position":[90.7471,27.5622]},
+  "PBH": {"icao":"VQPR","type":"large","name":"Paro International Airport","zh":"帕罗机场","zhHant":"帕羅機場","city":{"name":"Paro","zh":"帕罗","zhHant":"帕羅"},"position":[89.4246,27.4032]},
+  "YON": {"icao":"VQTY","type":"small","name":"Yongphulla Airport","zh":"塔希冈机场","zhHant":"塔希岡機場","city":{"name":"Trashigang","zh":"塔希冈","zhHant":"塔希岡"},"position":[91.5146,27.2563]}
+}

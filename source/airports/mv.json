@@ -1,0 +1,17 @@
+{
+  "DRV": {"icao":"VRMD","type":"small","name":"Dharavandhoo Airport","zh":"Dharavandhoo Airport","zhHant":"Dharavandhoo Airport","city":{"name":"Baa Atoll","zh":"巴环礁","zhHant":"巴環礁"},"position":[73.1302,5.1561]},
+  "FMT": {"icao":"VRQF","type":"small","name":"Faresmaathoda Airport","zh":"Faresmaathoda Airport","zhHant":"Faresmaathoda Airport","city":{"name":"Faresmathoda","zh":"Faresmathoda","zhHant":"Faresmathoda"},"position":[73.1968,0.1926]},
+  "FND": {"icao":"VRCF","type":"small","name":"Funadhoo Airport","zh":"富纳杜机场","zhHant":"富納杜機場","city":{"name":"Funadhoo","zh":"富纳杜","zhHant":"富納杜"},"position":[73.2875,6.1624]},
+  "GAN": {"icao":"VRMG","type":"large","name":"Gan International Airport","zh":"甘岛国际机场","zhHant":"甘島國際機場","city":{"name":"Gan Island","zh":"甘岛","zhHant":"甘島"},"position":[73.1526,-0.693]},
+  "GKK": {"icao":"VRMO","type":"small","name":"Kooddoo Airport","zh":"Kooddoo Airport","zhHant":"Kooddoo Airport","city":{"name":"Huvadhu Atoll","zh":"胡瓦杜环礁","zhHant":"胡瓦杜環礁"},"position":[73.4336,0.7324]},
+  "HAQ": {"icao":"VRMH","type":"large","name":"Hanimaadhoo International Airport","zh":"沿哈霓玛阿都机场","zhHant":"沿哈霓瑪阿都機場","city":{"name":"Hanimaadhoo Island","zh":"哈尼马杜","zhHant":"哈尼馬杜"},"position":[73.1671,6.7432]},
+  "HDK": {"icao":"VRBK","type":"small","name":"Kulhudhuffushi Airport","zh":"Kulhudhuffushi Airport","zhHant":"Kulhudhuffushi Airport","city":{"name":"Kulhudhuffushi","zh":"Kulhudhuffushi","zhHant":"Kulhudhuffushi"},"position":[73.0678,6.6308]},
+  "HRF": {"icao":"VRAH","type":"small","name":"Hoarafushi Airport","zh":"Hoarafushi Airport","zhHant":"Hoarafushi Airport","city":{"name":"Hoarafushi","zh":"Hoarafushi","zhHant":"Hoarafushi"},"position":[72.8963,6.9697]},
+  "KDM": {"icao":"VRMT","type":"medium","name":"Kaadedhdhoo Airport","zh":"Kaadedhdhoo Airport","zhHant":"Kaadedhdhoo Airport","city":{"name":"Huvadhu Atoll","zh":"胡瓦杜环礁","zhHant":"胡瓦杜環礁"},"position":[72.9969,0.4881]},
+  "KDO": {"icao":"VRMK","type":"medium","name":"Kadhdhoo Airport","zh":"Kadhdhoo Airport","zhHant":"Kadhdhoo Airport","city":{"name":"Kadhdhoo Island","zh":"Kadhdhoo Island","zhHant":"Kadhdhoo Island"},"position":[73.5219,1.8592]},
+  "MLE": {"icao":"VRMM","type":"large","name":"Velana International Airport","zh":"维拉纳国际机场","zhHant":"維拉納國際機場","city":{"name":"Male","zh":"马累","zhHant":"馬累"},"position":[73.5291,4.1918]},
+  "NMF": {"icao":"VRDA","type":"medium","name":"Maafaru International Airport","zh":"马法卢国际机场","zhHant":"馬法盧國際機場","city":{"name":"Maafaru","zh":"马法卢","zhHant":"馬法盧"},"position":[73.4684,5.8174]},
+  "RUL": {"icao":"VRQM","type":"small","name":"Maavaarulaa Airport","zh":"Maavaarulaa Airport","zhHant":"Maavaarulaa Airport","city":{"name":"Maavarulu","zh":"Maavarulu","zhHant":"Maavarulu"},"position":[73.5129,0.3381]},
+  "TMF": {"icao":"VRNT","type":"small","name":"Thimarafushi Airport","zh":"Thimarafushi Airport","zhHant":"Thimarafushi Airport","city":{"name":"Thimarafushi","zh":"Thimarafushi","zhHant":"Thimarafushi"},"position":[73.1533,2.211]},
+  "VAM": {"icao":"VRMV","type":"medium","name":"Villa International Airport","zh":"Villa International Airport","zhHant":"Villa International Airport","city":{"name":"Maamigili Island","zh":"Maamigili Island","zhHant":"Maamigili Island"},"position":[72.8326,3.4718]}
+}
