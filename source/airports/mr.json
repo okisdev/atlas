@@ -1,0 +1,5 @@
+{
+  "NDB": {"icao":"GQPP","type":"large","name":"Nouadhibou International Airport","zh":"努瓦迪布国际机场","zhHant":"努瓦迪布國際機場","city":{"name":"Nouadhibou","zh":"努瓦迪布","zhHant":"努瓦迪布"},"position":[-17.0302,20.9324]},
+  "NKC": {"icao":"GQNO","type":"large","name":"Nouakchott–Oumtounsy International Airport","zh":"努瓦克肖特国际机场","zhHant":"努瓦克肖特國際機場","city":{"name":"Nouakchott","zh":"努瓦克肖特","zhHant":"努瓦克肖特"},"position":[-15.9697,18.31]},
+  "OUZ": {"icao":"GQPZ","type":"medium","name":"Tazadit Airport","zh":"祖埃拉特机场","zhHant":"祖埃拉特","city":{"name":"Zouérate","zh":"祖埃拉特","zhHant":"祖埃拉特"},"position":[-12.4822,22.7573]}
+}

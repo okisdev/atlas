@@ -1,0 +1,4 @@
+{
+  "BLZ": {"icao":"FWCL","type":"large","name":"Chileka International Airport","zh":"奇莱卡国际机场","zhHant":"奇萊卡國際機場","city":{"name":"Blantyre","zh":"布兰太尔","zhHant":"布蘭太爾"},"position":[34.9723,-15.6772]},
+  "LLW": {"icao":"FWKI","type":"large","name":"Kamuzu International Airport","zh":"利隆圭国际机场","zhHant":"利隆圭國際機場","city":{"name":"Lilongwe","zh":"利隆圭","zhHant":"利隆圭"},"position":[33.781,-13.7894]}
+}

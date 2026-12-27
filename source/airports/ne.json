@@ -1,0 +1,4 @@
+{
+  "NIM": {"icao":"DRRN","type":"large","name":"Diori Hamani International Airport","zh":"迪奥里·哈马尼国际机场","zhHant":"迪奧里·哈馬尼國際機場","city":{"name":"Niamey","zh":"尼亚美","zhHant":"尼亞美"},"position":[2.1836,13.4815]},
+  "ZND": {"icao":"DRZR","type":"medium","name":"Zinder Airport","zh":"津德尔机场","zhHant":"津德爾機場","city":{"name":"Zinder","zh":"津德尔","zhHant":"津德爾"},"position":[8.9838,13.779]}
+}

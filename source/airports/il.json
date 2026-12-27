@@ -1,0 +1,5 @@
+{
+  "ETM": {"icao":"LLER","type":"large","name":"Ramon International Airport","zh":"拉蒙机场","zhHant":"拉蒙機場","city":{"name":"Eilat","zh":"埃拉特","zhHant":"埃拉特"},"position":[35.0141,29.727]},
+  "HFA": {"icao":"LLHA","type":"medium","name":"Uri Michaeli Haifa International Airport","zh":"海法机场","zhHant":"海法機場","city":{"name":"Haifa","zh":"海法","zhHant":"海法"},"position":[35.0437,32.8102]},
+  "TLV": {"icao":"LLBG","type":"large","name":"Ben Gurion International Airport","zh":"本-古里安国际机场","zhHant":"本-古里安國際機場","city":{"name":"Tel Aviv","zh":"特拉维夫","zhHant":"特拉維夫"},"position":[34.8867,32.0114]}
+}

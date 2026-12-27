@@ -1,0 +1,9 @@
+{
+  "AKF": {"icao":"HLKF","type":"medium","name":"Kufra Airport","zh":"库夫拉机场","zhHant":"庫夫拉機場","city":{"name":"Kufra","zh":"库夫拉","zhHant":"庫夫拉"},"position":[23.314,24.1787]},
+  "BEN": {"icao":"HLLB","type":"large","name":"Benina International Airport","zh":"贝尼纳国际机场","zhHant":"貝尼納國際機場","city":{"name":"Benghazi","zh":"班加西","zhHant":"班加西"},"position":[20.2695,32.0968]},
+  "LAQ": {"icao":"HLLQ","type":"large","name":"Al Abraq International Airport","zh":"贝达国际机场","zhHant":"貝達國際機場","city":{"name":"Beida","zh":"贝达","zhHant":"貝達"},"position":[21.9549,32.789]},
+  "LTD": {"icao":"HLTD","type":"medium","name":"Ghadames Airport","zh":"Ghadames Airport","zhHant":"Ghadames Airport","city":{"name":"Ghadames","zh":"Ghadames","zhHant":"Ghadames"},"position":[9.7021,30.1455]},
+  "MJI": {"icao":"HLLM","type":"large","name":"Mitiga International Airport","zh":"的黎波里-米提加机场","zhHant":"的黎波里-米提加機場","city":{"name":"Tripoli","zh":"的黎波里","zhHant":"的黎波里"},"position":[13.2879,32.8918]},
+  "MRA": {"icao":"HLMS","type":"small","name":"Misrata International Airport","zh":"米苏拉塔国际机场","zhHant":"米蘇拉塔國際機場","city":{"name":"Misrata","zh":"米苏拉塔","zhHant":"米蘇拉塔"},"position":[15.061,32.325]},
+  "SEB": {"icao":"HLLS","type":"medium","name":"Sabha Airport","zh":"塞卜哈机场","zhHant":"塞卜哈機場","city":{"name":"Sabha","zh":"塞卜哈","zhHant":"拾哈"},"position":[14.4662,26.9925]}
+}

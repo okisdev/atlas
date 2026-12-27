@@ -1,0 +1,6 @@
+{
+  "BUQ": {"icao":"FVJN","type":"large","name":"Joshua Mqabuko Nkomo International Airport","zh":"约书亚·恩科莫国际机场","zhHant":"約書亞·恩科莫國際機場","city":{"name":"Bulawayo","zh":"布拉瓦约","zhHant":"布拉瓦約"},"position":[28.6229,-20.0163]},
+  "HRE": {"icao":"FVRG","type":"large","name":"Robert Gabriel Mugabe International Airport","zh":"哈拉雷国际机场","zhHant":"哈拉雷國際機場","city":{"name":"Harare","zh":"哈拉雷","zhHant":"哈拉雷"},"position":[31.0928,-17.9318]},
+  "KAB": {"icao":"FVKB","type":"medium","name":"Kariba Airport","zh":"卡里巴机场","zhHant":"卡里巴機場","city":{"name":"Kariba","zh":"卡里巴","zhHant":"卡里巴"},"position":[28.885,-16.5198]},
+  "VFA": {"icao":"FVFA","type":"large","name":"Victoria Falls International Airport","zh":"维多利亚瀑布城机场","zhHant":"維多利亞瀑布城機場","city":{"name":"Victoria Falls","zh":"维多利亚瀑布城","zhHant":"維多利亞瀑布城"},"position":[25.8369,-18.0974]}
+}

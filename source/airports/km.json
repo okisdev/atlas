@@ -1,0 +1,4 @@
+{
+  "AJN": {"icao":"FMCV","type":"medium","name":"Ouani Airport","zh":"昂儒昂机场","zhHant":"昂儒昂機場","city":{"name":"Ouani","zh":"欧阿尼","zhHant":"歐阿尼"},"position":[44.43,-12.131]},
+  "HAH": {"icao":"FMCH","type":"medium","name":"Prince Said Ibrahim International Airport","zh":"赛义德·易卜拉欣王子国际机场","zhHant":"賽義德·易卜拉欣王子國際機場","city":{"name":"Moroni","zh":"莫洛尼","zhHant":"莫洛尼"},"position":[43.2719,-11.5337]}
+}

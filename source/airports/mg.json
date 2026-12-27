@@ -1,0 +1,18 @@
+{
+  "BPY": {"icao":"FMNQ","type":"medium","name":"Besalampy Airport","zh":"贝萨兰皮机场","zhHant":"貝薩蘭皮機場","city":{"name":"Besalampy","zh":"贝萨兰皮","zhHant":"貝薩蘭皮"},"position":[44.4825,-16.7445]},
+  "DIE": {"icao":"FMNA","type":"medium","name":"Arrachart Airport","zh":"安齐拉纳纳机场","zhHant":"安齊拉納納機場","city":{"name":"Antsiranana","zh":"安齐拉纳纳","zhHant":"安齊拉納納"},"position":[49.2917,-12.3494]},
+  "DWB": {"icao":"FMNO","type":"small","name":"Soalala Airport","zh":"苏阿拉拉机场","zhHant":"蘇阿拉拉機場","city":{"name":"Soalala","zh":"苏阿拉拉","zhHant":"蘇阿拉拉"},"position":[45.3588,-16.1017]},
+  "FTU": {"icao":"FMSD","type":"medium","name":"Tôlanaro Airport","zh":"陶拉纳鲁机场","zhHant":"陶拉納魯機場","city":{"name":"Tôlanaro","zh":"陶拉纳鲁","zhHant":"陶拉納魯"},"position":[46.9561,-25.0381]},
+  "MJN": {"icao":"FMNM","type":"large","name":"Amborovy Airport","zh":"安博洛弗机场","zhHant":"安博洛弗機場","city":{"name":"Mahajanga","zh":"马哈赞加","zhHant":"馬哈贊加"},"position":[46.3512,-15.6668]},
+  "MNJ": {"icao":"FMSM","type":"medium","name":"Mananjary Airport","zh":"马南扎里机场","zhHant":"馬南扎里機場","city":{"name":"Mananjary","zh":"马南扎里","zhHant":"馬南扎里"},"position":[48.3583,-21.2018]},
+  "MOQ": {"icao":"FMMV","type":"medium","name":"Morondava Airport","zh":"莫伦达瓦机场","zhHant":"莫倫達瓦機場","city":{"name":"Morondava","zh":"穆龙达瓦","zhHant":"穆龍達瓦"},"position":[44.3176,-20.2847]},
+  "NOS": {"icao":"FMNN","type":"large","name":"Nosy Be International Airport","zh":"贝岛机场","zhHant":"貝島機場","city":{"name":"Nosy-Be","zh":"贝岛","zhHant":"貝島"},"position":[48.3148,-13.3121]},
+  "SMS": {"icao":"FMMS","type":"medium","name":"Sainte Marie Airport","zh":"圣玛莉机场","zhHant":"聖瑪莉機場","city":{"name":"Sainte-Marie","zh":"圣玛莉","zhHant":"聖瑪莉"},"position":[49.8158,-17.0939]},
+  "SVB": {"icao":"FMNS","type":"medium","name":"Sambava Airport","zh":"桑巴瓦机场","zhHant":"桑巴瓦機場","city":{"name":"Sambava","zh":"桑巴瓦","zhHant":"桑巴瓦"},"position":[50.1747,-14.2786]},
+  "TLE": {"icao":"FMST","type":"medium","name":"Toliara Airport","zh":"图里阿拉机场","zhHant":"圖里阿拉機場","city":{"name":"Toliara","zh":"图里阿拉","zhHant":"圖里阿拉"},"position":[43.7285,-23.3834]},
+  "TMM": {"icao":"FMMT","type":"large","name":"Toamasina Ambalamanasy Airport","zh":"图阿马西纳机场","zhHant":"圖阿馬西納機場","city":{"name":"Toamasina","zh":"图阿马西纳","zhHant":"圖阿馬西納"},"position":[49.3923,-18.1135]},
+  "TNR": {"icao":"FMMI","type":"large","name":"Ivato International Airport","zh":"塔那那利佛/伊瓦图国际机场","zhHant":"塔那那利佛/伊瓦圖國際機場","city":{"name":"Antananarivo","zh":"塔那那利佛","zhHant":"安塔那那列佛"},"position":[47.4788,-18.7969]},
+  "TTS": {"icao":"FMNT","type":"small","name":"Tsaratanana Airport","zh":"察拉坦那那机场","zhHant":"察拉坦那那機場","city":{"name":"Tsaratanana","zh":"察拉塔纳纳","zhHant":"察拉塔納納"},"position":[47.619,-16.7511]},
+  "WMN": {"icao":"FMNR","type":"medium","name":"Maroantsetra Airport","zh":"马鲁安采特拉机场","zhHant":"馬魯安採特拉機場","city":{"name":"Maroantsetra","zh":"马鲁安采特拉","zhHant":"馬魯安採特拉"},"position":[49.6891,-15.4377]},
+  "WTA": {"icao":"FMMU","type":"small","name":"Tambohorano Airport","zh":"坦布胡拉努机场","zhHant":"坦布胡拉努機場","city":{"name":"Tambohorano","zh":"坦布胡拉努","zhHant":"坦布胡拉努"},"position":[43.9728,-17.4761]}
+}

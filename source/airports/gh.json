@@ -1,0 +1,7 @@
+{
+  "ACC": {"icao":"DGAA","type":"large","name":"Kotoka International Airport","zh":"科托卡国际机场","zhHant":"科托卡國際機場","city":{"name":"Accra","zh":"阿克拉","zhHant":"阿克拉"},"position":[-0.1668,5.6052]},
+  "KMS": {"icao":"DGSI","type":"large","name":"Prempeh I International Airport","zh":"库马西机场","zhHant":"庫馬西機場","city":{"name":"Kumasi","zh":"库马西","zhHant":"庫馬西"},"position":[-1.5908,6.7146]},
+  "NYI": {"icao":"DGSN","type":"medium","name":"Sunyani Airport","zh":"苏尼亚尼机场","zhHant":"蘇尼亞尼機場","city":{"name":"Sunyani","zh":"苏尼亚尼","zhHant":"蘇尼亞尼"},"position":[-2.3288,7.3618]},
+  "TKD": {"icao":"DGTK","type":"medium","name":"Takoradi Airport","zh":"塔科拉迪机场","zhHant":"塔科拉迪機場","city":{"name":"Sekondi-Takoradi","zh":"塞康第-塔科拉迪","zhHant":"塞康第-塔科拉迪"},"position":[-1.7748,4.8961]},
+  "TML": {"icao":"DGLE","type":"large","name":"Yakubu Tali International Airport","zh":"塔马利机场","zhHant":"塔馬利機場","city":{"name":"Tamale","zh":"塔马利","zhHant":"塔馬利"},"position":[-0.8661,9.5539]}
+}

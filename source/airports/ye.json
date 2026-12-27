@@ -1,0 +1,9 @@
+{
+  "AAY": {"icao":"OYGD","type":"medium","name":"Al Ghaydah International Airport","zh":"盖达机场","zhHant":"蓋達機場","city":{"name":"Al Ghaydah","zh":"盖达","zhHant":"蓋達"},"position":[52.1742,16.1933]},
+  "ADE": {"icao":"OYAA","type":"large","name":"Aden International Airport","zh":"亚丁国际机场","zhHant":"亞丁國際機場","city":{"name":"Aden","zh":"亚丁","zhHant":"亞丁"},"position":[45.03,12.8296]},
+  "GXF": {"icao":"OYSY","type":"large","name":"Seiyun Hadhramaut International Airport","zh":"赛文国际机场","zhHant":"賽文國際機場","city":{"name":"Seiyun","zh":"赛文","zhHant":"賽文"},"position":[48.7881,15.9659]},
+  "RIY": {"icao":"OYRN","type":"large","name":"Riyan International Airport","zh":"里扬机场","zhHant":"里揚機場","city":{"name":"Mukalla","zh":"穆卡拉","zhHant":"穆卡拉"},"position":[49.3753,14.6622]},
+  "SAH": {"icao":"OYSN","type":"large","name":"Sanaa International Airport","zh":"萨那国际机场","zhHant":"薩那國際機場","city":{"name":"Sana'a","zh":"萨那","zhHant":"薩那"},"position":[44.2197,15.4763]},
+  "SCT": {"icao":"OYSQ","type":"medium","name":"Socotra Airport","zh":"索科特拉机场","zhHant":"索科特拉機場","city":{"name":"Socotra","zh":"索科特拉岛","zhHant":"索科特拉島"},"position":[53.9062,12.6321]},
+  "TAI": {"icao":"OYTZ","type":"medium","name":"Taiz International Airport","zh":"塔伊兹国际机场","zhHant":"塔伊茲國際機場","city":{"name":"Taizz","zh":"塔伊兹","zhHant":"塔伊茲"},"position":[44.1391,13.686]}
+}
