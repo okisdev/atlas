@@ -1,0 +1,12 @@
+{
+  "CFN": {"icao":"EIDL","type":"medium","name":"Donegal Airport","zh":"多尼戈尔机场","zhHant":"多尼戈爾機場","city":{"name":"Donegal","zh":"多尼戈尔","zhHant":"多尼戈爾"},"position":[-8.341,55.0442]},
+  "DUB": {"icao":"EIDW","type":"large","name":"Dublin Airport","zh":"都柏林机场","zhHant":"都柏林機場","city":{"name":"Dublin","zh":"都柏林","zhHant":"都柏林"},"position":[-6.2621,53.4287]},
+  "IIA": {"icao":"EIMN","type":"small","name":"Inishmaan Aerodrome","zh":"Inishmaan Aerodrome","zhHant":"Inishmaan Aerodrome","city":{"name":"Inis Meáin","zh":"伊尼什马恩岛","zhHant":"伊尼什萌島"},"position":[-9.5681,53.093]},
+  "INQ": {"icao":"EIIR","type":"small","name":"Inisheer Aerodrome","zh":"Inisheer Aerodrome","zhHant":"Inisheer Aerodrome","city":{"name":"Inis Oírr","zh":"伊尼希尔岛","zhHant":"伊尼希爾島"},"position":[-9.5109,53.0647]},
+  "IOR": {"icao":"EIIM","type":"small","name":"Inishmore Aerodrome","zh":"Inishmore Aerodrome","zhHant":"Inishmore Aerodrome","city":{"name":"Inis Mór","zh":"伊尼什莫尔岛","zhHant":"伊尼什莫爾島"},"position":[-9.6536,53.1067]},
+  "KIR": {"icao":"EIKY","type":"medium","name":"Kerry Airport","zh":"凯里机场","zhHant":"凱里機場","city":{"name":"Kerry","zh":"凯里","zhHant":"凱里"},"position":[-9.5238,52.1809]},
+  "NNR": {"icao":"EICA","type":"small","name":"Connemara Regional Airport","zh":"Connemara Regional Airport","zhHant":"Connemara Regional Airport","city":{"name":"Connemara","zh":"康尼马拉","zhHant":"康尼馬拉"},"position":[-9.4678,53.2303]},
+  "NOC": {"icao":"EIKN","type":"large","name":"Ireland West Airport","zh":"西爱尔兰机场","zhHant":"西愛爾蘭機場","city":{"name":"Knock","zh":"诺克","zhHant":"諾克"},"position":[-8.817,53.9104]},
+  "ORK": {"icao":"EICK","type":"large","name":"Cork International Airport","zh":"科克国际机场","zhHant":"科克國際機場","city":{"name":"Cork","zh":"科克","zhHant":"科克"},"position":[-8.4911,51.8413]},
+  "SNN": {"icao":"EINN","type":"large","name":"Shannon Airport","zh":"香农机场","zhHant":"香農機場","city":{"name":"Shannon","zh":"香农","zhHant":"香農"},"position":[-8.9248,52.702]}
+}
