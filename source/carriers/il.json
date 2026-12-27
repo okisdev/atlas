@@ -1,0 +1,313 @@
+{
+  "016-il": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      60636
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "019-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "partner-il",
+      "pelephone"
+    ],
+    "plmns": [
+      "42519"
+    ],
+    "asns": [
+      51825
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "099-il": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://099.net.il/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "annatel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "42526"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bezeq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6810
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bezeq-international": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8551
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cellact": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "pelephone"
+    ],
+    "plmns": [
+      "42518"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cellcom-il": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42502",
+      "42508"
+    ],
+    "asns": [
+      1680
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1322-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "free-telecom-il": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "42512"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1329-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gilat-telecom": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      12491
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "golan-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cellcom-il"
+    ],
+    "sources": [
+      "https://golantelecom.co.il/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hot-il": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12849
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hot-mobile-il": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "42507"
+    ],
+    "asns": [
+      21450
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "internet-rimon": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42925
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "itc-ng-il": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      202940
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "merkaziya": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "42511"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "partner-il": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42501",
+      "42524"
+    ],
+    "asns": [
+      12400
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pelephone": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "42503"
+    ],
+    "asns": [
+      16116
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rami-levy": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "pelephone"
+    ],
+    "plmns": [
+      "42516"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "voye-global": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "42504"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1327-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wecom-il": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "42509"
+    ],
+    "asns": [
+      210625
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "xphone-il": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://xphone.co.il/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

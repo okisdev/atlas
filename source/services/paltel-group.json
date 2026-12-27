@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "paltel-group",
+    "name": "Paltel Group",
+    "zh": "Paltel Group",
+    "zhHant": "Paltel Group"
+  },
+  "services": [
+    {
+      "id": "jawwal",
+      "name": "Jawwal",
+      "zh": "Jawwal",
+      "zhHant": "Jawwal",
+      "category": "lifestyle",
+      "names": [
+        "jawwal.ps"
+      ]
+    },
+    {
+      "id": "paltel",
+      "name": "Paltel",
+      "zh": "Paltel",
+      "zhHant": "Paltel",
+      "category": "lifestyle",
+      "names": [
+        "paltel.ps"
+      ]
+    }
+  ]
+}

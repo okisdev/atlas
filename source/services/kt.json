@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "kt",
+    "name": "KT",
+    "zh": "KT",
+    "zhHant": "KT"
+  },
+  "services": [
+    {
+      "id": "kt-m-mobile",
+      "name": "KT M Mobile",
+      "zh": "KT M Mobile",
+      "zhHant": "KT M Mobile",
+      "category": "lifestyle",
+      "names": [
+        "ktmmobile.com"
+      ]
+    },
+    {
+      "id": "kt-skylife",
+      "name": "KT Skylife",
+      "zh": "KT Skylife",
+      "zhHant": "KT Skylife",
+      "category": "lifestyle",
+      "names": [
+        "skylife.co.kr"
+      ]
+    },
+    {
+      "id": "kt-sat",
+      "name": "KT SAT",
+      "zh": "KT SAT",
+      "zhHant": "KT SAT",
+      "category": "lifestyle",
+      "names": [
+        "ktsat.com"
+      ]
+    }
+  ]
+}

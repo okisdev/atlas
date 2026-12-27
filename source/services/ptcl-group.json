@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "ptcl-group",
+    "name": "PTCL Group",
+    "zh": "PTCL Group",
+    "zhHant": "PTCL Group"
+  },
+  "services": [
+    {
+      "id": "ptcl",
+      "name": "PTCL",
+      "zh": "巴基斯坦电信",
+      "zhHant": "巴基斯坦電信",
+      "category": "lifestyle",
+      "names": [
+        "ptcl.com.pk"
+      ]
+    },
+    {
+      "id": "ufone",
+      "name": "Ufone",
+      "zh": "Ufone",
+      "zhHant": "Ufone",
+      "category": "lifestyle",
+      "names": [
+        "ufone.com"
+      ]
+    },
+    {
+      "id": "onic-pk",
+      "name": "Onic Pakistan",
+      "zh": "Onic 巴基斯坦",
+      "zhHant": "Onic 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "onic.pk"
+      ]
+    },
+    {
+      "id": "telenor-pk",
+      "name": "Telenor Pakistan",
+      "zh": "Telenor 巴基斯坦",
+      "zhHant": "Telenor 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "telenor.com.pk"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "ddish": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://ddishtv.mn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "g-mobile-mn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42898"
+    ],
+    "asns": [
+      24559
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gemnet-mn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45204
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kewiko": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      56293
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mnbc-mn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      134356
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobicom-mn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42899"
+    ],
+    "asns": [
+      55805
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobinet-mn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9484
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mongolia-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9934
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mongolsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://mongolsat.mn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ondo-mn": {
+    "access": [
+      "mobile"
+    ],
+    "asns": [
+      141681
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skymedia-mn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      10219
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skytel-mn": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "42891"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unitel-mn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42888"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "univision-mn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      17882,
+      55408
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,56 @@
+{
+  "agts-tm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      51495,
+      205471
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tm-cell": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "43802"
+    ],
+    "asns": [
+      59974
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "turkmen-hemrasy": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      204579
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "turkmentelecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      20661
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "palau-telecoms": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "55202"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pmci-pw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "55299"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pncc-palau": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "55201"
+    ],
+    "asns": [
+      17893
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

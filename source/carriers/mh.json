@@ -1,0 +1,24 @@
+{
+  "mi-nta": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      24439
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "ais",
+    "name": "AIS",
+    "zh": "AIS",
+    "zhHant": "AIS"
+  },
+  "services": [
+    {
+      "id": "3bb",
+      "name": "3BB",
+      "zh": "3BB",
+      "zhHant": "3BB",
+      "category": "lifestyle",
+      "names": [
+        "3bb.co.th"
+      ]
+    },
+    {
+      "id": "gomo-th",
+      "name": "GOMO Thailand",
+      "zh": "GOMO 泰国",
+      "zhHant": "GOMO 泰國",
+      "category": "lifestyle",
+      "names": [
+        "gomo.th"
+      ]
+    }
+  ]
+}

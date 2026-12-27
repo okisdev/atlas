@@ -1,0 +1,71 @@
+{
+  "digicel-pacific": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "54105"
+    ],
+    "asns": [
+      132429
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kacific": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://kacific.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-vu": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "54101"
+    ],
+    "asns": [
+      9249
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wantok": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "54107"
+    ],
+    "asns": [
+      45935
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,299 @@
+{
+  "allo-my": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://allo.my/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "altel-my": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://altel.my/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "astro-my": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      56231
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "celcomdigi": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "50213",
+      "50216",
+      "50219"
+    ],
+    "asns": [
+      4818,
+      10030
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digital-nasional": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://digital-nasional.com.my/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hellosim-my": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "celcomdigi"
+    ],
+    "sources": [
+      "https://hellosim.com.my/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hotlink-my": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "maxis"
+    ],
+    "sources": [
+      "https://hotlink.com.my/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ix-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ixtelecom.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "maxis": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "50212",
+      "50217"
+    ],
+    "asns": [
+      9534
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mcalls": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "celcomdigi"
+    ],
+    "sources": [
+      "https://mcalls.asia/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "measat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://measat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "redone-my": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "celcomdigi"
+    ],
+    "sources": [
+      "https://redonemobile.com.my/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telekom-malaysia": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "plmns": [
+      "50211"
+    ],
+    "asns": [
+      4788
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telin-my": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "u-mobile"
+    ],
+    "sources": [
+      "https://telin.my/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "time-my": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9930,
+      24218
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tone-wow": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "celcomdigi"
+    ],
+    "sources": [
+      "https://tonewow.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tune-talk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "celcomdigi"
+    ],
+    "sources": [
+      "https://tunetalk.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "u-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "50218"
+    ],
+    "asns": [
+      38466
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unifi-my": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "502153"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viewqwest": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://viewqwest.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "xox-my": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "celcomdigi"
+    ],
+    "sources": [
+      "https://xox.com.my/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yes-my": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "502152"
+    ],
+    "asns": [
+      45960
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

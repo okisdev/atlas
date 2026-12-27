@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "telenor-group",
+    "name": "Telenor Group",
+    "zh": "挪威电信",
+    "zhHant": "挪威電信"
+  },
+  "services": [
+    {
+      "id": "grameenphone",
+      "name": "Grameenphone",
+      "zh": "Grameenphone",
+      "zhHant": "Grameenphone",
+      "category": "lifestyle",
+      "names": [
+        "grameenphone.com"
+      ]
+    },
+    {
+      "id": "skitto",
+      "name": "skitto",
+      "zh": "skitto",
+      "zhHant": "skitto",
+      "category": "lifestyle",
+      "names": [
+        "skitto.com"
+      ]
+    },
+    {
+      "id": "telenor-maritime",
+      "name": "Telenor Maritime",
+      "zh": "Telenor Maritime",
+      "zhHant": "Telenor Maritime",
+      "category": "lifestyle",
+      "names": [
+        "telenormaritime.com"
+      ]
+    },
+    {
+      "id": "telenor-iot",
+      "name": "Telenor IoT",
+      "zh": "Telenor IoT",
+      "zhHant": "Telenor IoT",
+      "category": "lifestyle",
+      "names": [
+        "iot.telenor.com"
+      ]
+    }
+  ]
+}

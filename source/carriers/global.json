@@ -1,0 +1,964 @@
+{
+  "1global": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://1global.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "1nce": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90140",
+      "90167"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aeromobile": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "90114"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-new-zealand-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://airnewzealandmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airalo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://airalo.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airhub-esim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://airhubapp.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airsim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://airsim.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "alosim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://alosim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "betterroaming": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://betterroaming.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bnesim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://bnesim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "breeze-esim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://breezesim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "byteesim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://bytesim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cubic3": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://cubic3.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "didww": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90189"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "drimsim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://drimsim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "echostar-mobile": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://echostarmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "emnify": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90143"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "epic-maritime": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "90119"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eseye": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://eseye.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "esim-net": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://esim.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "esim4travel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://esim4travel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "esimo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://esimo.io/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eskimo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://eskimo.travel/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "european-aviation-network": {
+    "access": [
+      "mobile",
+      "satellite"
+    ],
+    "plmns": [
+      "90153"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eutelsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://eutelsat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "firsty": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://firsty.app/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flexiroam": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://flexiroam.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flolive": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://flolive.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fonus": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://fonusmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "giesecke-devrient": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90175"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1321-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gigsky": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://gigsky.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "global-yo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://globalyo.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalgig": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://globalgig.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalstar": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://globalstar.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gomoworld": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://gomoworld.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "holafly": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://holafly.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inmarsat": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "90111"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "instabridge": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://instabridge.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iridium": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "90103"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jetpac": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://jetpacglobal.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "joytel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://joytel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kacific": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      135409
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "keepgo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://keepgo.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "knowroaming": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://knowroaming.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kolet": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://kolet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kore-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90162"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1314-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "limitless-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90166"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "manet-travel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://manetmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "maya-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://maya.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobilesim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://mobilesim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobimatter": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://mobimatter.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtx-connect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90139"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "myriota": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "90129"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1336-2026-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nomad": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://nomadesim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "one-network": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90141"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "90131"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pelion-iot": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://pelion.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "quibity": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://quibity.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "redtea": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://redteago.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "roamless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://roamless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "saily": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://saily.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sateliot": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://sateliot.space/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ses-satellites": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://ses.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sim-local": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://simlocal.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simcorner": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://simcorner.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simify": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://simify.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skylo": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "90198"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "soracom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://soracom.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "speedcast": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://speedcast.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "surfroam": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://surfroam.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tampnet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://tampnet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecom26": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90146"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telenor-iot": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://iot.telenor.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telenor-maritime": {
+    "access": [
+      "mobile",
+      "satellite"
+    ],
+    "plmns": [
+      "90112"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telna": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://telna.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "thuraya": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "90105",
+      "90106"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tim-at-sea": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "90126"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transatel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90137"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "travelsim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://travelsim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tunz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://tunz.io/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ubigi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://ubigi.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "velos-iot": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://velosiot.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viasat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://viasat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "90128"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "webbing": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
+    "sources": [
+      "https://webbingsolutions.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wireless-logic": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://wirelesslogic.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wireless-maritime-services": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "90118"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1312-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "worldsim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://worldsim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yesim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://yesim.app/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

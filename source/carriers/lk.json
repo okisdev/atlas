@@ -1,0 +1,79 @@
+{
+  "airtel-lk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "dialog-lk"
+    ],
+    "sources": [
+      "https://airtel.lk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dialog-lk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41302"
+    ],
+    "asns": [
+      18001
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hutch-lk": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "41308"
+    ],
+    "asns": [
+      17470,
+      132447
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "slt-mobitel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41301"
+    ],
+    "asns": [
+      9329,
+      45356
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

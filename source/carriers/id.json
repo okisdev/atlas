@@ -1,0 +1,509 @@
+{
+  "axis-id": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "xl-id"
+    ],
+    "sources": [
+      "https://axis.co.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "balifiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://balifiber.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "biznet-id": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      17451
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bnetfit": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bnetfit.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "byu-id": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telkomsel"
+    ],
+    "sources": [
+      "https://byu.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cbn-id": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135478
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "data-buana-nusantara": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      138886
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "faznet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136093
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fiberstar-id": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fiberstar.co.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gmdp": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      138089
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hspnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      58495
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iconnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9341
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iforte": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://iforte.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "im3": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "indosat"
+    ],
+    "sources": [
+      "https://im3.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "indihome": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://indihome.co.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "indonet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://indonet.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "indosat": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "51001",
+      "51021"
+    ],
+    "asns": [
+      4761
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "indosat-hifi": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://hifi.ioh.co.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "intelmedia-id": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      149360
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "link-net-id": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      23700
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lintas-data-prima": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45305
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lintas-jaringan-nusantara": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      58821
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lintasarta": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://lintasarta.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "megadata-id": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136873
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "moratelindo": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      131111
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "myrepublic-id": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      63859
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nap-info": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://napinfo.co.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oxygen-id": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://oxygen.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "psn-id": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "51000"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smartfren": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "51009"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starnet-id": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      55699
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tachyon-id": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      38511
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telin": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://telin.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telkom-indonesia": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7713
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telkomsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://telkomsat.co.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telkomsel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "51010"
+    ],
+    "asns": [
+      23693
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tri-id": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "51089"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ubiqu": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://ubiqu.id/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viberlink": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      142319
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "weave-id": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      149877
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wireless-indonesia": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      18004
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "xl-home": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      139994
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "xl-id": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "51011"
+    ],
+    "asns": [
+      17885,
+      24203
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

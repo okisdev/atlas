@@ -1,0 +1,216 @@
+{
+  "aile-tv": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      201167
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "araznet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      203680
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "azercell": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "40001"
+    ],
+    "asns": [
+      31721
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "azercosmos": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://azercosmos.az/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "azeronline": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      15723
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "azertelecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      196925
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aztelekom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8814,
+      28787
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bakcell": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "40002"
+    ],
+    "asns": [
+      197830
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "beeonline": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      49345
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "birlink": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      60258
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "citynet-az": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39232
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "delta-telecom-az": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      29049
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fibernet-az": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      213398
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flexnet-az": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      205547
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "katv1": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      57293
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nar-az": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "40004"
+    ],
+    "asns": [
+      42779
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "selnet-az": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      200446
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

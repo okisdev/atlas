@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "superloop",
+    "name": "Superloop",
+    "zh": "Superloop",
+    "zhHant": "Superloop"
+  },
+  "services": [
+    {
+      "id": "superloop",
+      "name": "Superloop",
+      "zh": "Superloop",
+      "zhHant": "Superloop",
+      "category": "lifestyle",
+      "names": [
+        "superloop.com"
+      ]
+    },
+    {
+      "id": "exetel",
+      "name": "Exetel",
+      "zh": "Exetel",
+      "zhHant": "Exetel",
+      "category": "lifestyle",
+      "names": [
+        "exetel.com.au"
+      ]
+    }
+  ]
+}

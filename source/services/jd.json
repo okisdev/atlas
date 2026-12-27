@@ -96,6 +96,16 @@
       "zh": "京喜",
       "zhHant": "京喜",
       "category": "shopping"
+    },
+    {
+      "id": "jd-mobile",
+      "name": "JD Mobile",
+      "zh": "京东通信",
+      "zhHant": "京東通信",
+      "category": "lifestyle",
+      "names": [
+        "mobile.jd.com"
+      ]
     }
   ]
 }

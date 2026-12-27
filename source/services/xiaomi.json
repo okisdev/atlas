@@ -88,6 +88,16 @@
           "DOMAIN-SUFFIX,xiaomimimo.com"
         ]
       }
+    },
+    {
+      "id": "mi-mobile",
+      "name": "Xiaomi Mobile",
+      "zh": "小米移动",
+      "zhHant": "小米移動",
+      "category": "lifestyle",
+      "names": [
+        "10046.mi.com"
+      ]
     }
   ]
 }

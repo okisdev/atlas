@@ -1,0 +1,94 @@
+{
+  "digicel-pacific": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "54202"
+    ],
+    "asns": [
+      45355
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fintel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fintel.com.fj/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inkk-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-fj"
+    ],
+    "sources": [
+      "https://inkk.com.fj/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "southern-cross-cables": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://southerncrosscables.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecom-fiji": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "54203"
+    ],
+    "asns": [
+      4638
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-fj": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "54201"
+    ],
+    "asns": [
+      38442
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

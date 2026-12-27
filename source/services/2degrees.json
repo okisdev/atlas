@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "2degrees",
+    "name": "2degrees",
+    "zh": "2degrees",
+    "zhHant": "2degrees"
+  },
+  "services": [
+    {
+      "id": "2degrees",
+      "name": "2degrees",
+      "zh": "2degrees",
+      "zhHant": "2degrees",
+      "category": "lifestyle",
+      "names": [
+        "2degrees.nz"
+      ]
+    },
+    {
+      "id": "slingshot-nz",
+      "name": "Slingshot",
+      "zh": "Slingshot",
+      "zhHant": "Slingshot",
+      "category": "lifestyle",
+      "names": [
+        "slingshot.co.nz"
+      ]
+    },
+    {
+      "id": "2talk-nz",
+      "name": "2talk New Zealand",
+      "zh": "2talk 新西兰",
+      "zhHant": "2talk 紐西蘭",
+      "category": "lifestyle",
+      "names": [
+        "2talk.co.nz"
+      ]
+    }
+  ]
+}

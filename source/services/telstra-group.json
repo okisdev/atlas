@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "telstra-group",
+    "name": "Telstra Group",
+    "zh": "澳洲电讯",
+    "zhHant": "澳洲電訊"
+  },
+  "services": [
+    {
+      "id": "digicel-pacific",
+      "name": "Digicel Pacific",
+      "zh": "Digicel Pacific",
+      "zhHant": "Digicel Pacific",
+      "category": "lifestyle",
+      "names": [
+        "digicelpacific.com"
+      ]
+    },
+    {
+      "id": "belong-au",
+      "name": "Belong",
+      "zh": "Belong",
+      "zhHant": "Belong",
+      "category": "lifestyle",
+      "names": [
+        "belong.com.au"
+      ]
+    },
+    {
+      "id": "boost-mobile-au",
+      "name": "Boost Mobile Australia",
+      "zh": "Boost Mobile 澳大利亚",
+      "zhHant": "Boost Mobile 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "boost.com.au"
+      ]
+    }
+  ]
+}

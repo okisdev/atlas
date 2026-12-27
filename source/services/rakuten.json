@@ -26,6 +26,16 @@
       "names": [
         "viki.com"
       ]
+    },
+    {
+      "id": "rakuten-mobile",
+      "name": "Rakuten Mobile",
+      "zh": "乐天移动",
+      "zhHant": "樂天行動",
+      "category": "lifestyle",
+      "names": [
+        "network.mobile.rakuten.co.jp"
+      ]
     }
   ]
 }

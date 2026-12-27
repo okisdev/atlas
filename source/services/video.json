@@ -134,7 +134,10 @@
         "Library/Media/China.list": [
           "DOMAIN-SUFFIX,wasu.tv"
         ]
-      }
+      },
+      "names": [
+        "wasu.com"
+      ]
     },
     {
       "id": "cibn",

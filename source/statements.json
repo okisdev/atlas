@@ -291,7 +291,7 @@
     "^澳门航空"
   ],
   "air-new-zealand": [
-    "^AIR ?NEW ?ZEALAND\\b",
+    "^AIR ?NEW ?ZEALAND\\b(?! MOBILE)",
     "^新西兰航空"
   ],
   "air-premia": [
@@ -339,7 +339,7 @@
     "^ALBERTSONS"
   ],
   "aldi": [
-    "^ALDI\\b",
+    "^ALDI\\b(?! (MOBILE|TALK))",
     "^奥乐齐"
   ],
   "alexander-mcqueen": [
@@ -1324,7 +1324,7 @@
     "^BOOKSHOP\\.ORG\\b"
   ],
   "boost-mobile": [
-    "^BOOST ?MOBILE\\b"
+    "^BOOST ?MOBILE\\b(?! (AUSTRALIA|澳大利亚|澳洲))"
   ],
   "boosteroid": [
     "^BOOSTEROID\\b"
@@ -2001,7 +2001,7 @@
     "^招商证券"
   ],
   "china-mobile": [
-    "^中国移动(?!香港)"
+    "^中国移动(?!香港|国际|巴基斯坦)"
   ],
   "china-mobile-hk": [
     "^CHINA MOBILE (HK|HONG KONG)",
@@ -2044,16 +2044,16 @@
     "^国家金库"
   ],
   "china-telecom": [
-    "^中国电信"
+    "^中国电信(?!香港|澳门|国际)"
   ],
   "china-tobacco": [
     "^CHINA ?TOBACCO\\b",
     "^中国烟草"
   ],
   "china-unicom": [
-    "^中国联通",
+    "^中国联通(?!香港|国际|新加坡|日本)",
     "^中国联合网络通信",
-    "^CHINA UNICOM"
+    "^CHINA UNICOM\\b(?! (HONG KONG|HK|GLOBAL|SINGAPORE|JAPAN))"
   ],
   "china-united-airlines": [
     "^CHINA ?UNITED ?AIRLINES\\b",
@@ -4114,7 +4114,7 @@
     "^GMARKET"
   ],
   "gnc": [
-    "^GNC\\b"
+    "^GNC\\b(?!-ALFA)"
   ],
   "go-city": [
     "^GO CITY"
@@ -5405,11 +5405,11 @@
     "京东自营",
     "京东旗舰店",
     "京东官方",
-    "^京东(?!健康|大药房|白条|云|养车|物流|快递|便利店|秒送)",
+    "^京东(?!健康|大药房|白条|云|养车|物流|快递|便利店|秒送|通信)",
     "京东商城",
     "^网银国际购",
     "JINGDONG",
-    "^JD\\b(?! (SPORTS|HEALTH|BAITIAO|JINGXI|CLOUD|AUTO|LOGISTICS))",
+    "^JD\\b(?! (SPORTS|HEALTH|BAITIAO|JINGXI|CLOUD|AUTO|LOGISTICS|MOBILE))",
     "^江苏京东"
   ],
   "jd-auto": [
@@ -5856,7 +5856,7 @@
     "^KINOKUNIYA"
   ],
   "kintetsu": [
-    "^KINTETSU"
+    "^KINTETSU\\b(?! CABLE)"
   ],
   "kirin": [
     "^麒麟啤酒"
@@ -7724,7 +7724,7 @@
     "^(NPS|NATIONAL PARK)"
   ],
   "ntt-docomo": [
-    "^(NTT )?DOCOMO"
+    "^(NTT )?DOCOMO\\b(?! (BUSINESS|PACIFIC))"
   ],
   "ntu-sg": [
     "^NANYANG ?TECHNOLOGICAL ?UNIVERSITY\\b",
@@ -8822,7 +8822,7 @@
     "^红盒迷你仓"
   ],
   "red-bull": [
-    "^RED ?BULL"
+    "^RED ?BULL(?! ?MOBILE)"
   ],
   "red-cross": [
     "^(AMERICAN )?RED ?CROSS(?! SOCIETY OF CHINA)"
@@ -10244,7 +10244,7 @@
     "^SUPERBUY\\b"
   ],
   "supercell": [
-    "^SUPERCELL"
+    "^SUPERCELL(?! NETWORK)"
   ],
   "supercuts": [
     "^SUPERCUTS\\b"
@@ -10412,7 +10412,7 @@
     "^TAITO"
   ],
   "taiwan-mobile": [
-    "^TAIWAN ?MOBILE\\b",
+    "^TAIWAN ?MOBILE\\b(?! BROADBAND)",
     "^台湾大哥大"
   ],
   "taiwan-railway": [
@@ -10664,7 +10664,7 @@
     "^3 ?COINS"
   ],
   "three-hk": [
-    "^HUTCHISON TEL"
+    "^HUTCHISON TEL(?!\\w* LANKA)"
   ],
   "three-squirrels": [
     "^三只松鼠"
@@ -11514,7 +11514,7 @@
     "^VMWARE"
   ],
   "vodafone": [
-    "^VODAFONE\\b",
+    "^VODAFONE\\b(?! (?!UK\\b|LTD\\b|LIMITED\\b)\\p{L})",
     "^沃达丰"
   ],
   "vogue": [
@@ -11885,7 +11885,7 @@
     "^WMF\\b"
   ],
   "woolworths": [
-    "^WOOLWORTHS\\b",
+    "^WOOLWORTHS\\b(?! MOBILE)",
     "^沃尔沃斯"
   ],
   "woori-bank": [

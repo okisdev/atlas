@@ -1,0 +1,276 @@
+{
+  "cmc-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      38732,
+      45903
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fpt-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mobifone"
+    ],
+    "sources": [
+      "https://fptshop.com.vn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fpt-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      18403
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gmobile-vn": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "45207"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hanoi-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24088
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "htvc": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://htvc.vn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "itel-vn": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vinaphone"
+    ],
+    "plmns": [
+      "45208"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "local-vn": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mobifone"
+    ],
+    "sources": [
+      "https://mylocal.vn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobifone": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45201"
+    ],
+    "asns": [
+      131429
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mt-telecom-vn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      55309
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netnam": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24173,
+      24176
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "saigon-postel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://spt.vn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sctv-vn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45543
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vietnamobile": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "45205"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viettel-vn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45204"
+    ],
+    "asns": [
+      7552,
+      24086
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vinaphone": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "45202"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vnpt": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      45899
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vnsky": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "mobifone"
+    ],
+    "sources": [
+      "https://vnsky.vn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vntt": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://vntt.com.vn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vtvcab": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://vtvcab.vn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wintel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vinaphone"
+    ],
+    "plmns": [
+      "45209"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  }
+}

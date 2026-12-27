@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "1global",
+    "name": "1GLOBAL",
+    "zh": "1GLOBAL",
+    "zhHant": "1GLOBAL"
+  },
+  "services": [
+    {
+      "id": "1global",
+      "name": "1GLOBAL",
+      "zh": "1GLOBAL",
+      "zhHant": "1GLOBAL",
+      "category": "lifestyle",
+      "names": [
+        "1global.com"
+      ]
+    },
+    {
+      "id": "betterroaming",
+      "name": "BetterRoaming",
+      "zh": "BetterRoaming",
+      "zhHant": "BetterRoaming",
+      "category": "lifestyle",
+      "names": [
+        "betterroaming.com"
+      ]
+    }
+  ]
+}

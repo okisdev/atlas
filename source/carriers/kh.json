@@ -1,0 +1,148 @@
+{
+  "cellcard": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45601",
+      "45618"
+    ],
+    "asns": [
+      17976
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cogetel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      23673
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ezecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      38901,
+      131178
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mekongnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      38235
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "metfone": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45608"
+    ],
+    "asns": [
+      38623
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ppctv": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ppctv.com.kh/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sinet-kh": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      131207
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smart-kh": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45602",
+      "45605",
+      "45606"
+    ],
+    "asns": [
+      38600,
+      45498
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecom-cambodia": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://tc.com.kh/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "today-internet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135375
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wicam": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24492
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

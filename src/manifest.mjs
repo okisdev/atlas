@@ -34,6 +34,7 @@ export function buildArtifacts(source) {
     services: services.filter(({ domains }) => domains.length).map(describe),
   }));
   files.set('catalog/brands.json', json(source.brands.directory));
+  files.set('catalog/carriers.json', json({ carriers: source.brands.carriers }));
   for (const { path, content } of source.brands.icons.values()) files.set(path, content);
   for (const [path, content] of renderContacts(source.brands)) files.set(path, content);
   files.set('protected.json', source.protectedText);

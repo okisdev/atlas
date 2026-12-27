@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "kazakhtelecom",
+    "name": "Kazakhtelecom",
+    "zh": "Kazakhtelecom",
+    "zhHant": "Kazakhtelecom"
+  },
+  "services": [
+    {
+      "id": "kcell",
+      "name": "Kcell",
+      "zh": "Kcell",
+      "zhHant": "Kcell",
+      "category": "lifestyle",
+      "names": [
+        "kcell.kz"
+      ]
+    },
+    {
+      "id": "activ-kz",
+      "name": "activ Kazakhstan",
+      "zh": "activ 哈萨克斯坦",
+      "zhHant": "activ 哈薩克",
+      "category": "lifestyle",
+      "names": [
+        "activ.kz"
+      ]
+    },
+    {
+      "id": "kazakhtelecom",
+      "name": "Kazakhtelecom",
+      "zh": "哈萨克电信",
+      "zhHant": "哈薩克電信",
+      "category": "lifestyle",
+      "names": [
+        "telecom.kz"
+      ]
+    }
+  ]
+}

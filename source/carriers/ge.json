@@ -1,0 +1,197 @@
+{
+  "a-mobile-ge": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://a-mobile.biz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aquafon": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://aquafon.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "caucasus-online": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      20771
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cellfie": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "28204"
+    ],
+    "asns": [
+      41738
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cgc-ge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      49129
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "georgian-airlink": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      209046
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalcell-ge": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "28207"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hallo-ge": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "silknet"
+    ],
+    "sources": [
+      "https://hallo.ge/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "magticom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28202",
+      "28203"
+    ],
+    "asns": [
+      16010
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netcom-ge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      199625
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "roamingo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "28282"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1354-2026-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "silknet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28201",
+      "28205",
+      "28208"
+    ],
+    "asns": [
+      35805,
+      42082
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skytel-ge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      49628
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "system-net-ge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      34797
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

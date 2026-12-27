@@ -1,0 +1,61 @@
+{
+  "owner": {
+    "id": "tpg-telecom",
+    "name": "TPG Telecom",
+    "zh": "TPG Telecom",
+    "zhHant": "TPG Telecom"
+  },
+  "services": [
+    {
+      "id": "vodafone-au",
+      "name": "Vodafone Australia",
+      "zh": "澳大利亚沃达丰",
+      "zhHant": "澳洲沃達豐",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.com.au"
+      ]
+    },
+    {
+      "id": "tpg-au",
+      "name": "TPG Australia",
+      "zh": "TPG 澳大利亚",
+      "zhHant": "TPG 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "tpg.com.au",
+        "tpgtelecom.com.au"
+      ]
+    },
+    {
+      "id": "iinet",
+      "name": "iiNet",
+      "zh": "iiNet",
+      "zhHant": "iiNet",
+      "category": "lifestyle",
+      "names": [
+        "iinet.net.au"
+      ]
+    },
+    {
+      "id": "felix-mobile",
+      "name": "felix mobile",
+      "zh": "felix mobile",
+      "zhHant": "felix mobile",
+      "category": "lifestyle",
+      "names": [
+        "felixmobile.com.au"
+      ]
+    },
+    {
+      "id": "lebara-au",
+      "name": "Lebara Australia",
+      "zh": "Lebara 澳大利亚",
+      "zhHant": "Lebara 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "lebara.com.au"
+      ]
+    }
+  ]
+}

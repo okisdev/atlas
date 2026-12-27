@@ -12,20 +12,25 @@ const source = fileURLToPath(new URL('../source', import.meta.url));
 let files;
 before(() => { files = buildArtifacts(loadSource(source)); });
 
-const copies = [];
-after(() => copies.forEach((directory) => rmSync(directory, { recursive: true, force: true })));
+const copy = mkdtempSync(join(tmpdir(), 'brands-'));
+before(() => cpSync(source, copy, { recursive: true }));
+after(() => rmSync(copy, { recursive: true, force: true }));
 
 function broken(path, change) {
-  const directory = mkdtempSync(join(tmpdir(), 'brands-'));
-  copies.push(directory);
-  cpSync(source, directory, { recursive: true });
-  const file = join(directory, path);
-  if (path.endsWith('.json')) {
-    const value = JSON.parse(readFileSync(file, 'utf8'));
-    change(value);
-    writeFileSync(file, JSON.stringify(value));
-  } else writeFileSync(file, change);
-  return () => loadSource(directory);
+  return () => {
+    const file = join(copy, path);
+    const original = readFileSync(file);
+    if (path.endsWith('.json')) {
+      const value = JSON.parse(original);
+      change(value);
+      writeFileSync(file, JSON.stringify(value));
+    } else writeFileSync(file, change);
+    try {
+      loadSource(copy);
+    } finally {
+      writeFileSync(file, original);
+    }
+  };
 }
 function pngOf(side) {
   const png = Buffer.alloc(24);
@@ -136,6 +141,23 @@ test('contact cards are folded, unique and the same in every book', () => {
   assert.ok(books.cn.ids.includes('cmb') && books.hk.ids.includes('cmb'));
 });
 
+test('a network code leads to one carrier and a virtual operator to its host', () => {
+  const { carriers } = JSON.parse(files.get('catalog/carriers.json'));
+  const { brands } = JSON.parse(files.get('catalog/brands.json'));
+  const operator = (plmn) => carriers.filter(({ plmns }) => plmns.includes(plmn)).map(({ id }) => id);
+  assert.deepEqual(operator('46000'), ['china-mobile']);
+  assert.deepEqual(operator('45406'), ['smartone']);
+  assert.deepEqual(carriers.filter(({ asns }) => asns.includes(9808)).map(({ id }) => id), ['china-mobile']);
+  const known = new Set(brands.map(({ id }) => id));
+  for (const { id, region, access, plmns, asns } of carriers) {
+    assert.ok(known.has(id), id);
+    assert.ok(region === null || /^[a-z]{2}$/.test(region), id);
+    assert.ok(access.length && Array.isArray(plmns) && Array.isArray(asns), id);
+  }
+});
+
+const carrier = (rest) => ({ access: ['mobile'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
+
 for (const [name, path, change, message] of [
   ['an unknown id', 'phones/cn.json', (value) => { value.nobody = [phone('95001')]; }, /no service is called nobody/],
   ['a number of two brands', 'phones/cn.json', (value) => { value.apple.push(phone('95588')); }, /95588 already belongs to/],
@@ -157,6 +179,16 @@ for (const [name, path, change, message] of [
   ['a broken pattern', 'statements.json', (value) => { value.ikea = ['^IKEA(']; }, /not a regular expression/],
   ['a pattern that matches anything', 'statements.json', (value) => { value.ikea = ['IKEA|']; }, /matches anything/],
   ['a pattern that takes the name of another brand', 'statements.json', (value) => { value.uber = ['^UBER']; }, /a name of uber-eats/],
+  ['a carrier of an unknown id', 'carriers/hk.json', (value) => { value.nobody = carrier(); }, /no service is called nobody/],
+  ['a carrier that is no telecom brand', 'carriers/hk.json', (value) => { value.ikea = carrier(); }, /ikea: needs a merchant entry of type telecom/],
+  ['a network code of two carriers', 'carriers/hk.json', (value) => { value.hkbn.plmns = ['45406']; }, /PLMN 45406 already belongs to/],
+  ['an AS number of two carriers', 'carriers/hk.json', (value) => { value.smartone.asns = [9808]; }, /AS9808 already belongs to/],
+  ['a network code that starts another', 'carriers/hk.json', (value) => { value.smartone.plmns.push('454060'); }, /45406 is the start of PLMN 454060/],
+  ['a network code written as a number', 'carriers/hk.json', (value) => { value.smartone.plmns = [45406]; }, /plmns must be distinct strings/],
+  ['a network code of another territory', 'carriers/hk.json', (value) => { value.smartone.plmns = ['46099']; }, /46099 has a country code of another territory/],
+  ['hosts of a network operator', 'carriers/hk.json', (value) => { value.smartone.hosts = ['csl']; }, /only a virtual operator has hosts/],
+  ['a host without a network', 'carriers/hk.json', (value) => { value.hkbn = carrier({ virtual: true, hosts: ['ikea'] }); }, /ikea runs no network there/],
+  ['a carrier without a source', 'carriers/hk.json', (value) => { delete value.smartone.sources; }, /needs https sources/],
   ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'nobody', name: 'Nobody', zh: 'Nobody', zhHant: 'Nobody', category: 'lifestyle' }); }, /nobody: needs a domain/],
 ]) {
   test(`rejects ${name}`, () => assert.throws(broken(path, change), message));

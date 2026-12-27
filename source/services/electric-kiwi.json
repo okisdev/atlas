@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "electric-kiwi",
+    "name": "Electric Kiwi",
+    "zh": "Electric Kiwi",
+    "zhHant": "Electric Kiwi"
+  },
+  "services": [
+    {
+      "id": "kiwi-mobile",
+      "name": "Kiwi Mobile",
+      "zh": "Kiwi Mobile",
+      "zhHant": "Kiwi Mobile",
+      "category": "lifestyle",
+      "names": [
+        "kiwimobile.co.nz"
+      ]
+    },
+    {
+      "id": "electric-kiwi",
+      "name": "Electric Kiwi",
+      "zh": "Electric Kiwi",
+      "zhHant": "Electric Kiwi",
+      "category": "lifestyle",
+      "names": [
+        "electrickiwi.co.nz"
+      ]
+    }
+  ]
+}

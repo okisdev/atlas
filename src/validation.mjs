@@ -32,3 +32,8 @@ export function validation() {
 export function isOfficialSource(value) {
   return typeof value === 'string' && URL.canParse(value) && new URL(value).protocol === 'https:';
 }
+
+export function isDate(value) {
+  return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
+    && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().startsWith(value);
+}

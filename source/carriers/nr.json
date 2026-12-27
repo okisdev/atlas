@@ -1,0 +1,36 @@
+{
+  "digicel-pacific": {
+    "access": [
+      "mobile"
+    ],
+    "asns": [
+      140504
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "neotel-nr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      152706
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

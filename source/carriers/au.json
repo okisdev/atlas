@@ -1,0 +1,971 @@
+{
+  "1global": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "50538"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1321-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "activ8me": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://activ8me.net.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "agl-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://agl.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aldi-mobile-au": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://aldimobile.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "amaysim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://amaysim.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aussie-broadband": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "asns": [
+      4764
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "belong-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "asns": [
+      135887
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bendigo-telco": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://bendigotelco.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "boost-mobile-au": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://boost.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bw-digital": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bw-digital.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cmobile-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra",
+      "vodafone-au"
+    ],
+    "sources": [
+      "https://cmobile.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coles-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://colesmobile.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "devoli": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://devoli.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dodo-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://dodo.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dreamtilt": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://dreamtilt.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "escapenet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7600
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "everyday-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://mobile.everyday.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "exetel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://exetel.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "felix-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-au"
+    ],
+    "sources": [
+      "https://felixmobile.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flip-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://flipconnect.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "future-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://futurebroadband.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gigacomm": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gigacomm.net.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gigafy": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gigafy.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "good-guys-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://thegoodguys.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "goodtel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://goodtel.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iinet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-au"
+    ],
+    "asns": [
+      4739
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "interphone-au": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://interphone.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iprimus": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://iprimus.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jb-hi-fi-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://jbhifi.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kogan-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://koganinternet.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kogan-mobile-au": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-au"
+    ],
+    "sources": [
+      "https://koganmobile.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konec-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://konec.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "launtel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      134697
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "leaptel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      134090
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lebara-au": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-au"
+    ],
+    "sources": [
+      "https://lebara.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-au": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-au"
+    ],
+    "plmns": [
+      "50519"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "m2m-one-au": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://m2mone.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mate-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://letsbemates.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "moose-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-au"
+    ],
+    "sources": [
+      "https://moosemobile.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "more-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://more.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nbn-au": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "50562",
+      "50568"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "occom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135126
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "onepass-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://onepassmobile.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "onthenet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://onthenet.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "opticomm": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://opticomm.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "optus": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "50502",
+      "50517"
+    ],
+    "asns": [
+      4804,
+      7474
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1299-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ozot": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      140910
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pennytel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://pennytel.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pivotel-au": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "50550",
+      "50588"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "redtrain": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://redtrain.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simcorner": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra",
+      "optus",
+      "vodafone-au"
+    ],
+    "plmns": [
+      "50554"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1335-2026-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skymesh": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      7477
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "southern-cross-cables": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://southerncrosscables.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "southern-phone": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://southernphone.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spacetalk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://spacetalk.co/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spintel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "asns": [
+      18390
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "mobile",
+      "satellite"
+    ],
+    "plmns": [
+      "50559",
+      "50560"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1288-2024-OAS-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1321-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "summit-internet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://summitinternet.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "superloop": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "asns": [
+      38195
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swoop-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-au"
+    ],
+    "asns": [
+      17551,
+      58511,
+      133556
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tangerine-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://tangerine.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tasmanet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45158,
+      56133,
+      63926,
+      133736,
+      135888
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telair": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135060
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telechoice-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://telechoice.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telsim-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "telstra"
+    ],
+    "sources": [
+      "https://telsim.com.au/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telstra": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "50501",
+      "50511",
+      "50571",
+      "50572"
+    ],
+    "asns": [
+      1221
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1321-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tpg-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "vodafone-au"
+    ],
+    "asns": [
+      7545
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uniti-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://unitiinternet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vocus-au": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "plmns": [
+      "50523"
+    ],
+    "asns": [
+      2764,
+      4826,
+      9443,
+      9822,
+      38809
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1324-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-au": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "50503"
+    ],
+    "asns": [
+      133612
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1324-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wi-sky": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "50558"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1282-2023-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yomojo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "optus"
+    ],
+    "sources": [
+      "https://yomojo.com.au/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

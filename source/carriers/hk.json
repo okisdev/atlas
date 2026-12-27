@@ -1,0 +1,501 @@
+{
+  "1010-hk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "csl"
+    ],
+    "sources": [
+      "https://1010.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "1global": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "csl"
+    ],
+    "plmns": [
+      "45408"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "billion-connect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://billionconnect.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "birdie-hk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "smartone"
+    ],
+    "sources": [
+      "https://birdie.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-mobile-hk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45412",
+      "45413"
+    ],
+    "asns": [
+      9231,
+      137872
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-mobile-international": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      58453
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-unicom-global": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      10099
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chkt": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "45411"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "citic-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "plmns": [
+      "45401"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "citic-telecom-cpc": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://citictel-cpc.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "club-sim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "csl"
+    ],
+    "sources": [
+      "https://clubsim.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cmlink": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "china-mobile-hk"
+    ],
+    "sources": [
+      "https://cmlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "csl": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "45400",
+      "45416",
+      "45419",
+      "45420"
+    ],
+    "asns": [
+      38819
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ctexcel-hk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "three-hk"
+    ],
+    "plmns": [
+      "45431"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cuniq-hk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "45407"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eaglesim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://eaglesim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "esender": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://esenderchina.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "happy-telecom-hk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://happytelecom.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hgc": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9304
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hkbn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "china-mobile-hk",
+      "smartone"
+    ],
+    "asns": [
+      9269,
+      10103
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hkt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      4515,
+      4760
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "i-cable": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9908
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "imc-networks-hk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://imc-networks.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "info-rainbow": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://inforainbow.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jetso-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://3jetso.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kartu-asik": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "csl"
+    ],
+    "sources": [
+      "https://kartuasik.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "luckysim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://luckysim.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "more-mobile-hk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://morebuddy.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "multibyte": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "45424"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netvigator": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://netvigator.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pccw-global": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://pccwglobal.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sct-hk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "454382"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1309-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "shinetown": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://shinetown.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smartone": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45406"
+    ],
+    "asns": [
+      17924
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sosim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "three-hk"
+    ],
+    "sources": [
+      "https://sosimhk.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sun-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "csl"
+    ],
+    "sources": [
+      "https://sunmobile.com.hk/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "three-hk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45403"
+    ],
+    "asns": [
+      10118
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "valuegb": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "smartone"
+    ],
+    "sources": [
+      "https://valuegb.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "webbing": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "csl",
+      "china-mobile-hk"
+    ],
+    "plmns": [
+      "45435"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  }
+}

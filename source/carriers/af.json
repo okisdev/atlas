@@ -1,0 +1,245 @@
+{
+  "afghan-bawar": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      149024
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "afghan-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      55330
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "afghan-wireless": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41201"
+    ],
+    "asns": [
+      38742,
+      138322
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ankabut-af": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135298
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "atoma": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "41240"
+    ],
+    "asns": [
+      132471
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cyber-net-af": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136986
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cyber-telecom-af": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136479
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "easy-connect-af": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      133894
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "etisalat-af": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "41250"
+    ],
+    "asns": [
+      131284
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fast-net-af": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      137895
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hindukush-bridge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      149173
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "insta-telecom": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      55424
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kabul-supply-chain": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      153975
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rahanet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135376
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "roshan": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41220"
+    ],
+    "asns": [
+      45178
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "salaam-af": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "41280",
+      "41288"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wasel-af": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://waseltelecom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "western-ict": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      134134
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

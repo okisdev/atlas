@@ -1,4 +1,5 @@
 import { join } from 'node:path';
+import { loadCarriers } from './facets/carriers.mjs';
 import { loadIcons } from './facets/icons.mjs';
 import { loadMerchants } from './facets/merchants.mjs';
 import { loadPhones } from './facets/phones.mjs';
@@ -9,6 +10,7 @@ export function loadBrands(directory, catalog, checks) {
   const phones = loadPhones(join(directory, 'phones'), checks);
   const { types, merchants } = loadMerchants(join(directory, 'merchants.json'), checks);
   const statements = loadStatements(join(directory, 'statements.json'), checks);
+  const carriers = loadCarriers(join(directory, 'carriers'), checks);
   const icons = loadIcons(join(directory, 'icons'), checks);
 
   const services = new Set(catalog.services.map(({ id }) => id));
@@ -17,12 +19,17 @@ export function loadBrands(directory, catalog, checks) {
     ['phones', phones, [services]],
     ['merchants', merchants, [services]],
     ['statements', statements, [services]],
+    ['carriers', carriers, [services]],
     ['icons', icons, [services, owners]],
   ]) {
     for (const id of entries.keys()) if (!known.some((ids) => ids.has(id))) fail(`${facet}: no service is called ${id}`);
   }
   for (const { id, domains } of catalog.services) {
     if (!domains.length && !phones.has(id) && !merchants.has(id)) fail(`service ${id}: needs a domain, a phone number or a merchant entry`);
+  }
+
+  for (const id of carriers.keys()) {
+    if (merchants.get(id)?.type !== 'telecom') fail(`carriers ${id}: needs a merchant entry of type telecom`);
   }
 
   for (const { id, name, zh, zhHant } of catalog.services) {
@@ -32,7 +39,7 @@ export function loadBrands(directory, catalog, checks) {
   }
 
   const written = catalog.services.flatMap(({ id, name, zh, zhHant }) =>
-    [name, zh, zhHant, ...(merchants.get(id)?.aliases ?? [])].map((value) => ({ id, value })));
+    [...new Set([name, zh, zhHant, ...(merchants.get(id)?.aliases ?? [])])].map((value) => ({ id, value })));
   for (const [id, patterns] of statements) {
     for (const pattern of patterns) {
       const expression = new RegExp(pattern, 'iu');
@@ -44,6 +51,7 @@ export function loadBrands(directory, catalog, checks) {
   const withIcon = (entity) => (icons.has(entity.id) ? { ...entity, icon: icons.get(entity.id).path } : entity);
   return {
     icons,
+    carriers: [...carriers].flatMap(([id, entries]) => entries.map(({ plmns = [], asns = [], ...entry }) => ({ id, ...entry, plmns, asns }))),
     directory: {
       types,
       owners: catalog.owners.map(withIcon),

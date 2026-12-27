@@ -1,0 +1,146 @@
+{
+  "bhutan-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "40211"
+    ],
+    "asns": [
+      17660,
+      18024
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "datanet-bt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      138529
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gelephu-digital-network": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      138558
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gkit-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      154825
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nano-bt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136039
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netvision-bt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      152480
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nilo-fibernet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      153779
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sigma-bt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      132894
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "supernet-bt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      141680
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tashicell": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "40277"
+    ],
+    "asns": [
+      23955,
+      137412
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "batelco": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42601",
+      "42605"
+    ],
+    "asns": [
+      5416
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kalaam-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39273
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "stc-bh": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42604"
+    ],
+    "asns": [
+      51375
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tata-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://tatacommunications.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zain-bh": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42602"
+    ],
+    "asns": [
+      31452
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

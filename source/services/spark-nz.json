@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "spark-nz",
+    "name": "Spark New Zealand",
+    "zh": "Spark New Zealand",
+    "zhHant": "Spark New Zealand"
+  },
+  "services": [
+    {
+      "id": "spark-nz",
+      "name": "Spark New Zealand",
+      "zh": "Spark 新西兰",
+      "zhHant": "Spark 紐西蘭",
+      "category": "lifestyle",
+      "names": [
+        "spark.co.nz"
+      ]
+    },
+    {
+      "id": "skinny-nz",
+      "name": "Skinny",
+      "zh": "Skinny",
+      "zhHant": "Skinny",
+      "category": "lifestyle",
+      "names": [
+        "skinny.co.nz"
+      ]
+    },
+    {
+      "id": "digital-island-nz",
+      "name": "Digital Island",
+      "zh": "Digital Island",
+      "zhHant": "Digital Island",
+      "category": "lifestyle",
+      "names": [
+        "digitalisland.co.nz"
+      ]
+    }
+  ]
+}

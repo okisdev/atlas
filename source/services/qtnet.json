@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "qtnet",
+    "name": "QTnet",
+    "zh": "QTnet",
+    "zhHant": "QTnet"
+  },
+  "services": [
+    {
+      "id": "bbiq",
+      "name": "BBIQ",
+      "zh": "BBIQ",
+      "zhHant": "BBIQ",
+      "category": "lifestyle",
+      "names": [
+        "bbiq.jp"
+      ]
+    },
+    {
+      "id": "qtmobile",
+      "name": "QTmobile",
+      "zh": "QTmobile",
+      "zhHant": "QTmobile",
+      "category": "lifestyle",
+      "names": [
+        "qtmobile.jp"
+      ]
+    }
+  ]
+}

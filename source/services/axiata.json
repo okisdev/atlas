@@ -1,0 +1,60 @@
+{
+  "owner": {
+    "id": "axiata",
+    "name": "Axiata",
+    "zh": "Axiata",
+    "zhHant": "Axiata"
+  },
+  "services": [
+    {
+      "id": "smart-kh",
+      "name": "Smart Cambodia",
+      "zh": "Smart 柬埔寨",
+      "zhHant": "Smart 柬埔寨",
+      "category": "lifestyle",
+      "names": [
+        "smart.com.kh"
+      ]
+    },
+    {
+      "id": "robi",
+      "name": "Robi",
+      "zh": "Robi",
+      "zhHant": "Robi",
+      "category": "lifestyle",
+      "names": [
+        "robi.com.bd"
+      ]
+    },
+    {
+      "id": "cirkle-bd",
+      "name": "Cirkle Bangladesh",
+      "zh": "Cirkle 孟加拉国",
+      "zhHant": "Cirkle 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "cirkle.digital"
+      ]
+    },
+    {
+      "id": "dialog-lk",
+      "name": "Dialog Sri Lanka",
+      "zh": "Dialog 斯里兰卡",
+      "zhHant": "Dialog 斯里蘭卡",
+      "category": "lifestyle",
+      "names": [
+        "dialog.lk"
+      ]
+    },
+    {
+      "id": "airtel-lk",
+      "name": "Airtel Sri Lanka",
+      "zh": "Airtel 斯里兰卡",
+      "zhHant": "Airtel 斯里蘭卡",
+      "category": "lifestyle",
+      "names": [
+        "airtel.lk"
+      ]
+    }
+  ]
+}

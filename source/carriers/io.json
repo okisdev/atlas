@@ -1,0 +1,12 @@
+{
+  "sure-io": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://sure.io/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

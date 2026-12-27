@@ -15,6 +15,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | mihomo provider | `mihomo/AI/AI.yaml` | Configure a YAML rule provider with `behavior: classical` |
 | Service catalog | `catalog/services.json` | Identify a service by its longest matching domain |
 | Brand directory | `catalog/brands.json` | Look up a brand's type, aliases, icon and phone numbers by ID |
+| Carriers | `catalog/carriers.json` | Find the operator behind a mobile network code or an AS number |
 | Contacts | `contacts/all.vcf` | Import brand numbers so a phone names the caller |
 | Protected hosts | `protected.json` | Identify hosts that must remain reachable and the reasons they are protected |
 
@@ -46,4 +47,4 @@ Edit the lists, services and protected hosts under `source/`. Run the build and 
 node scripts/build.mjs && node --test
 ```
 
-The build writes both client targets, the catalog, brand directory, icons, contacts, protected hosts and the manifest under `dist/`. The Worker bundles these files as static assets. Git ignores the generated files. Run `node scripts/build.mjs --check` to verify an existing output tree. [Source format](source/README.md)
+The build writes both client targets, the catalog, brand directory, carriers, icons, contacts, protected hosts and the manifest under `dist/`. The Worker bundles these files as static assets. Git ignores the generated files. Run `node scripts/build.mjs --check` to verify an existing output tree. [Source format](source/README.md)

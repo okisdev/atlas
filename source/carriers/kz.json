@@ -1,0 +1,184 @@
+{
+  "activ-kz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kcell"
+    ],
+    "sources": [
+      "https://activ.kz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "almaplus": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      39824
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "altel-kz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "40107"
+    ],
+    "asns": [
+      29555
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "beeline-kz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "40101"
+    ],
+    "asns": [
+      21299,
+      206026
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freedom-telecom-kz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      58172
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "izi-kz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "beeline-kz"
+    ],
+    "sources": [
+      "https://izi.me/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kazakhtelecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      9198
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kcell": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "40102"
+    ],
+    "asns": [
+      29355
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nls-kz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      200590
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qmobile-kz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35104
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tele2-kz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "40177"
+    ],
+    "asns": [
+      48503
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transtelecom-kz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      41798
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

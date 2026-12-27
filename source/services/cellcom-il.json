@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "cellcom-il",
+    "name": "Cellcom Israel",
+    "zh": "Cellcom Israel",
+    "zhHant": "Cellcom Israel"
+  },
+  "services": [
+    {
+      "id": "cellcom-il",
+      "name": "Cellcom Israel",
+      "zh": "Cellcom 以色列",
+      "zhHant": "Cellcom 以色列",
+      "category": "lifestyle",
+      "names": [
+        "cellcom.co.il"
+      ]
+    },
+    {
+      "id": "golan-telecom",
+      "name": "Golan Telecom",
+      "zh": "Golan Telecom",
+      "zhHant": "Golan Telecom",
+      "category": "lifestyle",
+      "names": [
+        "golantelecom.co.il"
+      ]
+    }
+  ]
+}

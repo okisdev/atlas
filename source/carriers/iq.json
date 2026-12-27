@@ -1,0 +1,319 @@
+{
+  "al-jazeera-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51020,
+      198589
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asiacell": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41805"
+    ],
+    "asns": [
+      51684,
+      215597
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bawabet-al-manama": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      197421
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "earthlink-iq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      199739
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fastlink-iq": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://fast-link.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fiberx-iq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      200200,
+      201089,
+      205800
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "giga-nineveh": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      205889
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "halasat": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      58322,
+      210402
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "horizon-scope": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      211908
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hulum": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      203214
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iq-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      44217
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iq-online": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      48492
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iraqcell": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      207598
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "korek": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "41840"
+    ],
+    "asns": [
+      59625
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kurdistan-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      206206
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "linkiway": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      57000
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nbtel-iq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      202651,
+      208324
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "newroz-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      21277
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nukhbat-al-iraq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      216461
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "soft-storm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      212280
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "supercell-iq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      201749,
+      209193
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tarik-al-thuraya": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      210016
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zain-iq": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41820",
+      "41830"
+    ],
+    "asns": [
+      59588
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

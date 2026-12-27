@@ -1,0 +1,97 @@
+{
+  "adennet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      204317
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sabafon": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "42101"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teleyemen": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://teleyemen.com.ye/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "y-telecom-ye": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "42104"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yemen-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "42103",
+      "42111"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yemennet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      30873
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "you-ye": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "42102"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  }
+}

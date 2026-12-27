@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "afghan-telecom",
+    "name": "Afghan Telecom",
+    "zh": "Afghan Telecom",
+    "zhHant": "Afghan Telecom"
+  },
+  "services": [
+    {
+      "id": "salaam-af",
+      "name": "Salaam",
+      "zh": "Salaam",
+      "zhHant": "Salaam",
+      "category": "lifestyle",
+      "names": [
+        "salaam.af"
+      ]
+    },
+    {
+      "id": "afghan-telecom",
+      "name": "Afghan Telecom",
+      "zh": "Afghan Telecom",
+      "zhHant": "Afghan Telecom",
+      "category": "lifestyle",
+      "names": [
+        "afghantelecom.af"
+      ]
+    }
+  ]
+}

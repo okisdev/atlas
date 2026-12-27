@@ -1,17 +1,12 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import { isOfficialSource } from '../validation.mjs';
+import { isDate, isOfficialSource } from '../validation.mjs';
 
 const plans = {
   cn: { code: '86', number: /^(1\d{4}|9\d{4,7}|10\d{6}|[48]00\d{7}|0[1-9]\d{8,10})$/, dialledLocally: true },
   hk: { code: '852', number: /^[2-9]\d{7}$/, dialledLocally: false },
 };
 const uses = ['support', 'outbound', 'card-loss'];
-
-function isDate(value) {
-  return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
-    && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().startsWith(value);
-}
 
 /** The spellings a phone may show for an incoming call. Mainland numbers arrive with and without the country code. */
 export function callerNumbers({ region, number }) {

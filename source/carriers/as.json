@@ -1,0 +1,45 @@
+{
+  "astca": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311780"
+    ],
+    "asns": [
+      9751
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bluesky-as": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "54411"
+    ],
+    "asns": [
+      23657
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bw-digital": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bw-digital.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

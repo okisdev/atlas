@@ -1,0 +1,211 @@
+{
+  "arpinet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      201986,
+      210315
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "delta-telecom-am": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      48675
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fnet-am": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      205368
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gsline": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      209262
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "housenet-am": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      212183
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "icn-am": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      208997
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inet-am": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      198265
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "isp-support-am": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      201884,
+      210147
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "likenet-am": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      215421
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ovio": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      49800
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skynet-am": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      50635
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "team-am": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28301"
+    ],
+    "asns": [
+      12297
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ucom-am": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28310"
+    ],
+    "asns": [
+      44395
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viva-am": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28305"
+    ],
+    "asns": [
+      43733
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vtelecom-am": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      207810
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

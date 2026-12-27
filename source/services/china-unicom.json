@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "china-unicom",
+    "name": "China Unicom",
+    "zh": "中国联通",
+    "zhHant": "中國聯通"
+  },
+  "services": [
+    {
+      "id": "cuniq-hk",
+      "name": "CUniq Hong Kong",
+      "zh": "中国联通香港",
+      "zhHant": "中國聯通香港",
+      "category": "lifestyle",
+      "names": [
+        "cuniq.com"
+      ]
+    },
+    {
+      "id": "china-unicom-global",
+      "name": "China Unicom Global",
+      "zh": "中国联通国际",
+      "zhHant": "中國聯通國際",
+      "category": "lifestyle",
+      "names": [
+        "cuguplus.com"
+      ]
+    },
+    {
+      "id": "cuniq-sg",
+      "name": "CUniq Singapore",
+      "zh": "中国联通新加坡",
+      "zhHant": "中國聯通新加坡",
+      "category": "lifestyle",
+      "names": [
+        "cuniq.sg"
+      ]
+    },
+    {
+      "id": "cuniq-jp",
+      "name": "CUniq Japan",
+      "zh": "中国联通日本",
+      "zhHant": "中國聯通日本",
+      "category": "lifestyle",
+      "names": [
+        "cuniq.jp"
+      ]
+    }
+  ]
+}
