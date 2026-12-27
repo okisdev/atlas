@@ -291,5 +291,31 @@
       "https://zym.sg/"
     ],
     "checked": "2026-12-27"
+  },
+  "maxx-sg": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "m1"
+    ],
+    "sources": [
+      "https://play.google.com/store/apps/details?id=com.m1.mobile"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swap-mobile-sg": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "starhub"
+    ],
+    "sources": [
+      "https://swap-mobile.com/"
+    ],
+    "checked": "2026-12-27"
   }
 }

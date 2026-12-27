@@ -4,11 +4,15 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
     "plmns": [
       "20812"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.arcep.fr/mes-demarches-et-services/acteurs-regules/operateurs-telecoms/liste-des-mvno.html"
     ],
     "checked": "2026-12-27"
   },
@@ -107,11 +111,15 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
     "plmns": [
       "20834"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.arcep.fr/mes-demarches-et-services/acteurs-regules/operateurs-telecoms/liste-des-mvno.html"
     ],
     "checked": "2026-12-27"
   },
@@ -137,11 +145,15 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
     "plmns": [
       "20829"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.arcep.fr/mes-demarches-et-services/acteurs-regules/operateurs-telecoms/liste-des-mvno.html"
     ],
     "checked": "2026-12-27"
   },
@@ -208,7 +220,8 @@
       "bouygues-telecom"
     ],
     "sources": [
-      "https://keyyo.com/"
+      "https://keyyo.com/",
+      "https://www.arcep.fr/mes-demarches-et-services/acteurs-regules/operateurs-telecoms/liste-des-mvno.html"
     ],
     "checked": "2026-12-27"
   },
@@ -320,7 +333,8 @@
       "20826"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.arcep.fr/mes-demarches-et-services/acteurs-regules/operateurs-telecoms/liste-des-mvno.html"
     ],
     "checked": "2026-12-27"
   },
@@ -489,7 +503,8 @@
       "20830"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.arcep.fr/mes-demarches-et-services/acteurs-regules/operateurs-telecoms/liste-des-mvno.html"
     ],
     "checked": "2026-12-27"
   },
@@ -498,11 +513,15 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "orange-telecom"
+    ],
     "plmns": [
       "20822"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.arcep.fr/mes-demarches-et-services/acteurs-regules/operateurs-telecoms/liste-des-mvno.html"
     ],
     "checked": "2026-12-27"
   },

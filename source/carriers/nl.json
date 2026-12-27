@@ -4,11 +4,15 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "kpn"
+    ],
     "plmns": [
       "20433"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.1global.com/blog/announcements/1global-partners-with-kpn-in-the-netherlands"
     ],
     "checked": "2026-12-27"
   },
@@ -67,8 +71,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "odido"
+    ],
     "sources": [
-      "https://cheapconnect.nl/"
+      "https://cheapconnect.nl/",
+      "https://www.cheapconnect.nl/mobiel/"
     ],
     "checked": "2026-12-27"
   },
@@ -355,12 +363,17 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "kpn",
+      "vodafone-nl"
+    ],
     "plmns": [
       "20426"
     ],
     "sources": [
       "https://speakup.nl/",
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://speakup.nl/mobiel-nummer"
     ],
     "checked": "2026-12-27"
   },
@@ -439,6 +452,16 @@
     ],
     "sources": [
       "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "revolut-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://assets.1global.com/f/279938/x/dc1f712e63/en_1global_service-description_revolut-nl.pdf"
     ],
     "checked": "2026-12-27"
   }

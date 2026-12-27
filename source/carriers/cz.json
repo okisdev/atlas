@@ -5,8 +5,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "t-mobile-cz"
+    ],
     "sources": [
-      "https://avonet.cz/"
+      "https://avonet.cz/",
+      "https://avonet.cz/mobilni-tarify"
     ],
     "checked": "2026-12-27"
   },
@@ -110,8 +114,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "vodafone-cz"
+    ],
     "sources": [
-      "https://fayn.cz/"
+      "https://fayn.cz/",
+      "https://apms.cz/wp-content/uploads/2026/10/261001-Seznam-poskytovatelu-mobilnich-sluzeb-APMS.pdf"
     ],
     "checked": "2026-12-27"
   },
@@ -145,8 +153,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "t-mobile-cz"
+    ],
     "sources": [
-      "https://ha-loo.cz/"
+      "https://ha-loo.cz/",
+      "https://apms.cz/wp-content/uploads/2026/10/261001-Seznam-poskytovatelu-mobilnich-sluzeb-APMS.pdf"
     ],
     "checked": "2026-12-27"
   },

@@ -93,5 +93,14 @@
       "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
     ],
     "checked": "2026-12-27"
+  },
+  "yemen-4g": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://yemen.net.ye/section/services/internet/yemen-4g"
+    ],
+    "checked": "2026-12-27"
   }
 }

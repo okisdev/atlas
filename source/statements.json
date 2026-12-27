@@ -8968,7 +8968,7 @@
     "^REVERB\\.?COM"
   ],
   "revolut": [
-    "^REVOLUT"
+    "^REVOLUT(?! MOBILE)"
   ],
   "revolve": [
     "^REVOLVE (CLOTH|COM)"

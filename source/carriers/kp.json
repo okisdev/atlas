@@ -10,5 +10,14 @@
       "https://ftp.ripe.net/ripe/asnames/asn.txt"
     ],
     "checked": "2026-12-27"
+  },
+  "koryolink": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://www.orascomih.com/en/telecom/"
+    ],
+    "checked": "2026-12-27"
   }
 }

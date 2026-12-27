@@ -364,8 +364,14 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "megafon",
+      "beeline-ru",
+      "t2-ru"
+    ],
     "sources": [
-      "https://matrixmobile.ru/"
+      "https://matrixmobile.ru/",
+      "https://matrixmobile.ru/about"
     ],
     "checked": "2026-12-27"
   },
@@ -378,7 +384,8 @@
       "t2-ru"
     ],
     "sources": [
-      "https://mcn.ru/"
+      "https://mcn.ru/",
+      "https://www.mcn.ru/mobilnaya-svyaz-dlya-biznesa/"
     ],
     "checked": "2026-12-27"
   },
@@ -518,6 +525,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "t2-ru",
+      "beeline-ru",
+      "mts-ru",
+      "megafon"
+    ],
     "sources": [
       "https://nextmobile.ru/"
     ],
@@ -637,14 +650,15 @@
     ],
     "virtual": true,
     "hosts": [
-      "t2-ru",
-      "megafon"
+      "megafon",
+      "t2-ru"
     ],
     "plmns": [
       "25050"
     ],
     "sources": [
-      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://sbermobile.ru/about/"
     ],
     "checked": "2026-12-27"
   },
@@ -890,7 +904,8 @@
       "25011"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.yota.ru/"
     ],
     "checked": "2026-12-27"
   },

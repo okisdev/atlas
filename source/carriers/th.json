@@ -38,8 +38,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "true-th"
+    ],
     "sources": [
-      "https://cmlink.com/"
+      "https://cmlink.com/",
+      "https://www.cmlink.com/th/en/faq/"
     ],
     "checked": "2026-12-27"
   },

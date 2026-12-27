@@ -1235,11 +1235,17 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "t-mobile",
+      "verizon",
+      "att"
+    ],
     "asns": [
       16504
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://granitenet.com/solutions/mobility/"
     ],
     "checked": "2026-12-27"
   },
@@ -2005,8 +2011,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
     "sources": [
-      "https://gophonebox.com/"
+      "https://gophonebox.com/",
+      "https://gophonebox.com/about-us"
     ],
     "checked": "2026-12-27"
   },
@@ -2086,6 +2096,9 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
     "sources": [
       "https://popcorn.space/"
     ],
@@ -2280,8 +2293,16 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "plmns": [
+      "314820"
+    ],
     "sources": [
-      "https://sequoiawireless.com/"
+      "https://sequoiawireless.com/",
+      "https://sequoiawireless.com/legal/lifeline-terms",
+      "https://imsiadmin.com/hni-codes/sequoia-wireless-llc-314-820/"
     ],
     "checked": "2026-12-27"
   },
@@ -2578,8 +2599,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "att"
+    ],
     "sources": [
-      "https://talkiecommunications.com/"
+      "https://talkiecommunications.com/",
+      "https://talkiecommunications.com/Wireless.aspx"
     ],
     "checked": "2026-12-27"
   },
@@ -2686,11 +2711,17 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile",
+      "verizon"
+    ],
     "plmns": [
       "311210"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://developers.telnyx.com/docs/iot-sim/voice-enabled-iot"
     ],
     "checked": "2026-12-27"
   },
@@ -3101,6 +3132,9 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
     "sources": [
       "https://webbingsolutions.com/"
     ],

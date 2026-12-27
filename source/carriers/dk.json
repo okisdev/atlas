@@ -198,8 +198,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "tdc"
+    ],
     "sources": [
-      "https://flexfone.dk/"
+      "https://flexfone.dk/",
+      "https://www.flexfone.dk/"
     ],
     "checked": "2026-12-27"
   },
@@ -285,8 +289,12 @@
       "broadband"
     ],
     "virtual": true,
+    "hosts": [
+      "tdc"
+    ],
     "sources": [
-      "https://ipnordic.dk/"
+      "https://ipnordic.dk/",
+      "https://ipnordic.dk/mobil/"
     ],
     "checked": "2026-12-27"
   },
@@ -356,11 +364,17 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "three-dk",
+      "tdc",
+      "telenor-dk"
+    ],
     "plmns": [
       "23873"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://onomondo.com/iot-sim/the-best-iot-sim-cards-for-denmark/"
     ],
     "checked": "2026-12-27"
   },

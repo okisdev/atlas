@@ -41,11 +41,13 @@
       "mobile"
     ],
     "plmns": [
+      "34004",
       "34009"
     ],
     "sources": [
       "https://caraibe.free.fr/",
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.arcep.fr/uploads/tx_gsavis/22-1152.pdf"
     ],
     "checked": "2026-12-27"
   },

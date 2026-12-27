@@ -144,8 +144,12 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "china-unicom"
+    ],
     "sources": [
-      "https://10028.cn/"
+      "https://10028.cn/",
+      "https://10028.cn/home/pages/dxtTransfer2"
     ],
     "checked": "2026-12-27"
   },

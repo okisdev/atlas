@@ -45,11 +45,17 @@
       "mobile"
     ],
     "virtual": true,
+    "hosts": [
+      "meo",
+      "nos-pt",
+      "vodafone-pt"
+    ],
     "plmns": [
       "26807"
     ],
     "sources": [
-      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1293-2024-OAS-PDF-E.pdf"
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1293-2024-OAS-PDF-E.pdf",
+      "https://esim.holafly.com/esim-portugal/"
     ],
     "checked": "2026-12-27"
   },

@@ -431,11 +431,15 @@
     "access": [
       "mobile"
     ],
+    "plmns": [
+      "47004"
+    ],
     "asns": [
       45925
     ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://ftp.ripe.net/ripe/asnames/asn.txt",
+      "https://objectstorage.ap-dcc-gazipur-1.oraclecloud15.com/n/axvjbnqprylg/b/V2Ministry/o/office-btrc/2026/1/6fd86fe2-3c37-4680-b866-fcce6bf95cc3.pdf"
     ],
     "checked": "2026-12-27"
   },

@@ -86,8 +86,12 @@
     "access": [
       "broadband"
     ],
+    "plmns": [
+      "62016"
+    ],
     "sources": [
-      "https://telesol.com.gh/"
+      "https://telesol.com.gh/",
+      "https://nca.org.gh/wp-content/uploads/2021/11/NUMBERING-PLAN-FOR-GHANA.pdf"
     ],
     "checked": "2026-12-27"
   },
