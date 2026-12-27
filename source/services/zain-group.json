@@ -65,6 +65,26 @@
       "names": [
         "yaqoot.sa"
       ]
+    },
+    {
+      "id": "zain-sd",
+      "name": "Zain Sudan",
+      "zh": "Zain 苏丹",
+      "zhHant": "Zain 蘇丹",
+      "category": "lifestyle",
+      "names": [
+        "sd.zain.com"
+      ]
+    },
+    {
+      "id": "zain-ss",
+      "name": "Zain South Sudan",
+      "zh": "Zain 南苏丹",
+      "zhHant": "Zain 南蘇丹",
+      "category": "lifestyle",
+      "names": [
+        "ss.zain.com"
+      ]
     }
   ]
 }

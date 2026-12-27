@@ -1,0 +1,225 @@
+{
+  "american-data-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      27876
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "claro-cr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "71203"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "colosal-cr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      270058
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coopealfaroruiz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      262241
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coopeguanacaste": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263762
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coopelesca": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      262145
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coopesantos": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      265636
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kolbi": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "71201",
+      "71202"
+    ],
+    "asns": [
+      11830
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liberty-cr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "71204"
+    ],
+    "asns": [
+      52228,
+      262202
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liberty-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://libertynetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "metrocom-cr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      266853
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "racsa": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://racsa.go.cr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teki-cr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      274032
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecable-cr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      52263
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tigo-cr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      262197
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transdatelecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263698
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ufinet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      52468
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

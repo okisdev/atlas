@@ -1,0 +1,212 @@
+{
+  "airtel-ng": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62120"
+    ],
+    "asns": [
+      36873
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bayobab": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bayobab.africa/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "broadbased": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://broadbased.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coollink": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://coollink.ng/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dotmac": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://dotmac.ng/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fiberone-ng": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fob.ng/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "glo-ng": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62150"
+    ],
+    "asns": [
+      37148,
+      328309
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ipnx": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ipnxnigeria.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-ng": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62130"
+    ],
+    "asns": [
+      29465
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ntel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62140"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smile-ng": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://smile.com.ng/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spectranet-ng": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://spectranet.com.ng/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swift-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://swiftng.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "t2mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62160"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tizeti": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://tizeti.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vitel-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://vitelwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "canar": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://canar.sd/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-sd": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63402"
+    ],
+    "asns": [
+      36972
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sudani": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63407"
+    ],
+    "asns": [
+      15706
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zain-sd": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63401"
+    ],
+    "asns": [
+      36998
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

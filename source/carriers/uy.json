@@ -1,0 +1,68 @@
+{
+  "antel-uy": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "74801"
+    ],
+    "asns": [
+      6057
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "claro-uy": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "74810"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "directv-latam": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://directvla.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tigo-uy": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "74807"
+    ],
+    "asns": [
+      19422
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

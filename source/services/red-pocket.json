@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "red-pocket",
+    "name": "Red Pocket Mobile",
+    "zh": "Red Pocket Mobile",
+    "zhHant": "Red Pocket Mobile"
+  },
+  "services": [
+    {
+      "id": "freedompop-us",
+      "name": "FreedomPop US",
+      "zh": "FreedomPop 美国",
+      "zhHant": "FreedomPop 美國",
+      "category": "lifestyle",
+      "names": [
+        "freedompop.com"
+      ]
+    },
+    {
+      "id": "unreal-mobile",
+      "name": "UNREAL Mobile",
+      "zh": "UNREAL Mobile",
+      "zhHant": "UNREAL Mobile",
+      "category": "lifestyle",
+      "names": [
+        "unrealmobile.com"
+      ]
+    }
+  ]
+}

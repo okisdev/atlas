@@ -1,0 +1,115 @@
+{
+  "canalbox-caraibes": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      21351
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dauphin-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "34008"
+    ],
+    "asns": [
+      33392
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digicel-fr": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "34020"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flow-caribbean": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "34003"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "free-caraibe": {
+    "access": [
+      "mobile"
+    ],
+    "sources": [
+      "https://caraibe.free.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-caraibe": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "34001"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sosh-caraibe": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-caraibe"
+    ],
+    "sources": [
+      "https://soshcaraibe.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wizzee": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "digicel-fr"
+    ],
+    "sources": [
+      "https://wizzee.fr/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

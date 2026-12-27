@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "afrihost",
+    "name": "Afrihost",
+    "zh": "Afrihost",
+    "zhHant": "Afrihost"
+  },
+  "services": [
+    {
+      "id": "afrihost",
+      "name": "Afrihost",
+      "zh": "Afrihost",
+      "zhHant": "Afrihost",
+      "category": "lifestyle",
+      "names": [
+        "afrihost.com"
+      ]
+    },
+    {
+      "id": "airmobile-za",
+      "name": "AirMobile",
+      "zh": "AirMobile",
+      "zhHant": "AirMobile",
+      "category": "lifestyle",
+      "names": [
+        "airmobile.co.za"
+      ]
+    },
+    {
+      "id": "cool-ideas",
+      "name": "Cool Ideas",
+      "zh": "Cool Ideas",
+      "zhHant": "Cool Ideas",
+      "category": "lifestyle",
+      "names": [
+        "coolideas.co.za"
+      ]
+    },
+    {
+      "id": "axxess-za",
+      "name": "Axxess South Africa",
+      "zh": "Axxess 南非",
+      "zhHant": "Axxess 南非",
+      "category": "lifestyle",
+      "names": [
+        "axxess.co.za"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "canalbox-re": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://canalplus-telecom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "free-re": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "64703"
+    ],
+    "asns": [
+      327697
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "idom-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://idom.fr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-re": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64700"
+    ],
+    "asns": [
+      199140
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "red-by-sfr-re": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sfr-re"
+    ],
+    "sources": [
+      "https://redbysfr.re/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sfr-re": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64710"
+    ],
+    "asns": [
+      49902
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zeop": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64704"
+    ],
+    "asns": [
+      37002
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

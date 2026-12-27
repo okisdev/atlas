@@ -1,0 +1,85 @@
+{
+  "connect-lr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329082
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "libtelco": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "61820"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lonestar-cell-mtn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "61801"
+    ],
+    "asns": [
+      37410
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-lr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "61807"
+    ],
+    "asns": [
+      37094
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecel-lr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328136
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

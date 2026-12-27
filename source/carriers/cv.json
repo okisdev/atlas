@@ -1,0 +1,48 @@
+{
+  "alou": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62501"
+    ],
+    "asns": [
+      37517
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unitel-tmais": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62502"
+    ],
+    "asns": [
+      37575
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

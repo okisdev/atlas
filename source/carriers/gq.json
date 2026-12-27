@@ -1,0 +1,108 @@
+{
+  "conexxia-gq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328311
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fenix-gq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329219
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "getesa": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62701"
+    ],
+    "asns": [
+      37173
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gitge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37529
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "guineanet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37487
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      29286
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "muni-gq": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62703"
+    ],
+    "asns": [
+      37337
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "office-point-gq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328207
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

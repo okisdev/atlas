@@ -1,0 +1,48 @@
+{
+  "airtel-sc": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63310"
+    ],
+    "asns": [
+      37343
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cable-wireless-sc": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63301"
+    ],
+    "asns": [
+      36958
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "intelvision": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      36902
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

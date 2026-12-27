@@ -1,0 +1,344 @@
+{
+  "azteca-comunicaciones": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      262186
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "celsia-internet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      270035
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cirion": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ciriontechnologies.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "claro-co": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "732101"
+    ],
+    "asns": [
+      10620,
+      14080,
+      26611
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1311-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "colombia-mas": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      269822
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "conexion-digital": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      266860
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "directv-latam": {
+    "access": [
+      "satellite",
+      "broadband"
+    ],
+    "sources": [
+      "https://directvla.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "emcali": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      10299
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "etb": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tigo-co"
+    ],
+    "plmns": [
+      "732187"
+    ],
+    "asns": [
+      19429
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1311-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gold-data": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://golddata.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gtd-co": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gtdcolombia.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hv-multiplay": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      263210
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ifx-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ifxnetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "interconexion-co": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://interconexion.com.co/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "internexa": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      18678
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "legon-telecomunicaciones": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      265855
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liberty-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      262191
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lov-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tigo-co"
+    ],
+    "sources": [
+      "https://lov.com.co/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "media-commerce": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      27951
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "movil-exito": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tigo-co"
+    ],
+    "sources": [
+      "https://movilexito.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "partners-telecom-co": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "732360"
+    ],
+    "asns": [
+      271773
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1311-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "somos-internet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      271957
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tigo-co": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "732001",
+      "732103",
+      "732111",
+      "732123"
+    ],
+    "asns": [
+      3816,
+      13489
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1311-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tunorte": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      272937
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ufinet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      52468
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-mobile-co": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "tigo-co"
+    ],
+    "plmns": [
+      "732154"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1311-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  }
+}

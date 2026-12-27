@@ -1,0 +1,137 @@
+{
+  "africell-cd": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63090"
+    ],
+    "asns": [
+      327738
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airtel-cd": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63002"
+    ],
+    "asns": [
+      37020
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "canalbox-cd": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://canalbox.cd/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-home-cd": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cd.liquidhome.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://liquid.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-cd": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63086",
+      "63089"
+    ],
+    "asns": [
+      37447
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paratus": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://paratus.africa/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodacom-cd": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63001"
+    ],
+    "asns": [
+      37453
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

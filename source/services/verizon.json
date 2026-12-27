@@ -36,6 +36,66 @@
       "names": [
         "straighttalk.com"
       ]
+    },
+    {
+      "id": "tracfone",
+      "name": "Tracfone",
+      "zh": "Tracfone",
+      "zhHant": "Tracfone",
+      "category": "lifestyle",
+      "names": [
+        "tracfone.com"
+      ]
+    },
+    {
+      "id": "total-wireless",
+      "name": "Total Wireless",
+      "zh": "Total Wireless",
+      "zhHant": "Total Wireless",
+      "category": "lifestyle",
+      "names": [
+        "totalwireless.com"
+      ]
+    },
+    {
+      "id": "simple-mobile",
+      "name": "Simple Mobile",
+      "zh": "Simple Mobile",
+      "zhHant": "Simple Mobile",
+      "category": "lifestyle",
+      "names": [
+        "simplemobile.com"
+      ]
+    },
+    {
+      "id": "walmart-family-mobile",
+      "name": "Walmart Family Mobile",
+      "zh": "Walmart Family Mobile",
+      "zhHant": "Walmart Family Mobile",
+      "category": "lifestyle",
+      "names": [
+        "myfamilymobile.com"
+      ]
+    },
+    {
+      "id": "safelink-wireless",
+      "name": "SafeLink Wireless",
+      "zh": "SafeLink Wireless",
+      "zhHant": "SafeLink Wireless",
+      "category": "lifestyle",
+      "names": [
+        "safelinkwireless.com"
+      ]
+    },
+    {
+      "id": "starry",
+      "name": "Starry Internet",
+      "zh": "Starry Internet",
+      "zhHant": "Starry Internet",
+      "category": "lifestyle",
+      "names": [
+        "starry.com"
+      ]
     }
   ]
 }

@@ -1,0 +1,125 @@
+{
+  "africell-ao": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63105"
+    ],
+    "asns": [
+      328943
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "angola-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      11259
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mercury-ao": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      17400
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "movicel": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "63104"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paratus-ao": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://paratus.ao/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tvcabo-ao": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      36907
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unitel-ao": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63102"
+    ],
+    "asns": [
+      37119
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zap-ao": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37645
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

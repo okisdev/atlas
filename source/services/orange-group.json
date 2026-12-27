@@ -326,6 +326,217 @@
       "names": [
         "flex.orange.pl"
       ]
+    },
+    {
+      "id": "orange-caraibe",
+      "name": "Orange Caraïbe",
+      "zh": "Orange Caraïbe",
+      "zhHant": "Orange Caraïbe",
+      "category": "lifestyle",
+      "names": [
+        "caraibe.orange.fr"
+      ]
+    },
+    {
+      "id": "sosh-caraibe",
+      "name": "Sosh Caraïbe",
+      "zh": "Sosh Caraïbe",
+      "zhHant": "Sosh Caraïbe",
+      "category": "lifestyle",
+      "names": [
+        "soshcaraibe.fr"
+      ]
+    },
+    {
+      "id": "orange-bf",
+      "name": "Orange Burkina Faso",
+      "zh": "Orange 布基纳法索",
+      "zhHant": "Orange 布基納法索",
+      "category": "lifestyle",
+      "names": [
+        "orange.bf"
+      ]
+    },
+    {
+      "id": "orange-bw",
+      "name": "Orange Botswana",
+      "zh": "Orange 博茨瓦纳",
+      "zhHant": "Orange 博茨瓦納",
+      "category": "lifestyle",
+      "names": [
+        "orange.co.bw"
+      ]
+    },
+    {
+      "id": "orange-cd",
+      "name": "Orange DR Congo",
+      "zh": "Orange 刚果（金）",
+      "zhHant": "Orange 剛果（金）",
+      "category": "lifestyle",
+      "names": [
+        "orange.cd"
+      ]
+    },
+    {
+      "id": "orange-cf",
+      "name": "Orange Central African Republic",
+      "zh": "Orange 中非共和国",
+      "zhHant": "Orange 中非共和國",
+      "category": "lifestyle",
+      "names": [
+        "orangerca.com"
+      ]
+    },
+    {
+      "id": "orange-ci",
+      "name": "Orange Côte d'Ivoire",
+      "zh": "Orange Côte d'Ivoire",
+      "zhHant": "Orange Côte d'Ivoire",
+      "category": "lifestyle",
+      "names": [
+        "orange.ci"
+      ]
+    },
+    {
+      "id": "orange-cm",
+      "name": "Orange Cameroon",
+      "zh": "Orange 喀麦隆",
+      "zhHant": "Orange 喀麥隆",
+      "category": "lifestyle",
+      "names": [
+        "orange.cm"
+      ]
+    },
+    {
+      "id": "orange-eg",
+      "name": "Orange Egypt",
+      "zh": "Orange 埃及",
+      "zhHant": "Orange 埃及",
+      "category": "lifestyle",
+      "names": [
+        "orange.eg"
+      ]
+    },
+    {
+      "id": "orange-gn",
+      "name": "Orange Guinea",
+      "zh": "Orange 几内亚",
+      "zhHant": "Orange 幾內亞",
+      "category": "lifestyle",
+      "names": [
+        "orange-guinee.com"
+      ]
+    },
+    {
+      "id": "orange-gw",
+      "name": "Orange Guinea-Bissau",
+      "zh": "Orange 几内亚比绍",
+      "zhHant": "Orange 幾內亞比紹",
+      "category": "lifestyle",
+      "names": [
+        "orange-bissau.com"
+      ]
+    },
+    {
+      "id": "orange-lr",
+      "name": "Orange Liberia",
+      "zh": "Orange 利比里亚",
+      "zhHant": "Orange 利比里亞",
+      "category": "lifestyle",
+      "names": [
+        "orange.com.lr"
+      ]
+    },
+    {
+      "id": "orange-ma",
+      "name": "Orange Morocco",
+      "zh": "Orange 摩洛哥",
+      "zhHant": "Orange 摩洛哥",
+      "category": "lifestyle",
+      "names": [
+        "orange.ma"
+      ]
+    },
+    {
+      "id": "yoxo-ma",
+      "name": "Yoxo Morocco",
+      "zh": "Yoxo 摩洛哥",
+      "zhHant": "Yoxo 摩洛哥",
+      "category": "lifestyle",
+      "names": [
+        "yoxo.ma"
+      ]
+    },
+    {
+      "id": "orange-mg",
+      "name": "Orange Madagascar",
+      "zh": "Orange 马达加斯加",
+      "zhHant": "Orange 馬達加斯加",
+      "category": "lifestyle",
+      "names": [
+        "orange.mg"
+      ]
+    },
+    {
+      "id": "orange-ml",
+      "name": "Orange Mali",
+      "zh": "Orange 马里",
+      "zhHant": "Orange 馬里",
+      "category": "lifestyle",
+      "names": [
+        "orangemali.com"
+      ]
+    },
+    {
+      "id": "orange-re",
+      "name": "Orange Réunion",
+      "zh": "Orange 留尼汪",
+      "zhHant": "Orange 留尼旺",
+      "category": "lifestyle",
+      "names": [
+        "reunion.orange.fr",
+        "orange.re"
+      ]
+    },
+    {
+      "id": "orange-sl",
+      "name": "Orange Sierra Leone",
+      "zh": "Orange 塞拉利昂",
+      "zhHant": "Orange 塞拉利昂",
+      "category": "lifestyle",
+      "names": [
+        "orange.sl"
+      ]
+    },
+    {
+      "id": "orange-sn",
+      "name": "Orange Senegal",
+      "zh": "Orange 塞内加尔",
+      "zhHant": "Orange 塞內加爾",
+      "category": "lifestyle",
+      "names": [
+        "orange.sn"
+      ]
+    },
+    {
+      "id": "orange-tn",
+      "name": "Orange Tunisia",
+      "zh": "Orange 突尼斯",
+      "zhHant": "Orange 突尼西亞",
+      "category": "lifestyle",
+      "names": [
+        "orange.tn"
+      ]
+    },
+    {
+      "id": "orange-yt",
+      "name": "Orange Mayotte",
+      "zh": "Orange 马约特",
+      "zhHant": "Orange 馬約特",
+      "category": "lifestyle",
+      "names": [
+        "mayotte.orange.fr"
+      ]
     }
   ]
 }

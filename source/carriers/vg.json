@@ -1,0 +1,53 @@
+{
+  "cct-vg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "348570"
+    ],
+    "asns": [
+      22069
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digicel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "348770"
+    ],
+    "asns": [
+      396357
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flow-caribbean": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "348170"
+    ],
+    "asns": [
+      11139
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

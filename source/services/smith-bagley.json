@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "smith-bagley",
+    "name": "Smith Bagley",
+    "zh": "Smith Bagley",
+    "zhHant": "Smith Bagley"
+  },
+  "services": [
+    {
+      "id": "cellular-one",
+      "name": "Cellular One",
+      "zh": "Cellular One",
+      "zhHant": "Cellular One",
+      "category": "lifestyle",
+      "names": [
+        "mycellularone.com"
+      ]
+    },
+    {
+      "id": "naked-mobile",
+      "name": "Naked Mobile",
+      "zh": "Naked Mobile",
+      "zhHant": "Naked Mobile",
+      "category": "lifestyle",
+      "names": [
+        "nakedmobile.com"
+      ]
+    }
+  ]
+}

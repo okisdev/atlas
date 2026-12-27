@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "telecom-argentina",
+    "name": "Telecom Argentina",
+    "zh": "Telecom Argentina",
+    "zhHant": "Telecom Argentina"
+  },
+  "services": [
+    {
+      "id": "personal-ar",
+      "name": "Personal Argentina",
+      "zh": "Personal 阿根廷",
+      "zhHant": "Personal 阿根廷",
+      "category": "lifestyle",
+      "names": [
+        "personal.com.ar"
+      ]
+    },
+    {
+      "id": "movistar-ar",
+      "name": "Movistar Argentina",
+      "zh": "Movistar 阿根廷",
+      "zhHant": "Movistar 阿根廷",
+      "category": "lifestyle",
+      "names": [
+        "movistar.com.ar"
+      ]
+    },
+    {
+      "id": "tuenti-ar",
+      "name": "Tuenti Argentina",
+      "zh": "Tuenti 阿根廷",
+      "zhHant": "Tuenti 阿根廷",
+      "category": "lifestyle",
+      "names": [
+        "tuenti.com.ar"
+      ]
+    },
+    {
+      "id": "personal-py",
+      "name": "Personal Paraguay",
+      "zh": "Personal 巴拉圭",
+      "zhHant": "Personal 巴拉圭",
+      "category": "lifestyle",
+      "names": [
+        "personal.com.py"
+      ]
+    }
+  ]
+}

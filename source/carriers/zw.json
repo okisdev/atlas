@@ -1,0 +1,130 @@
+{
+  "dandemutande": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "sources": [
+      "https://dandemutande.africa/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "econet-zw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64804"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-home-zw": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37332
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      30844,
+      56696
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netone-zw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64801"
+    ],
+    "asns": [
+      328088
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "powertel-zw": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://powertel.co.zw/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecel-zw": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "64803"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telone": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37204
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

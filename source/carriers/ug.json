@@ -1,0 +1,210 @@
+{
+  "airtel-ug": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64101",
+      "64122"
+    ],
+    "asns": [
+      37075
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bayobab": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bayobab.africa/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "canalbox-ug": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://canalbox.ug/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cheetahnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329253
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "k2-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "airtel-ug"
+    ],
+    "sources": [
+      "https://k2telecom.ug/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-home-ug": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ug.liquidhome.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://liquid.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-ug": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64104"
+    ],
+    "asns": [
+      37113
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-ug": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64110"
+    ],
+    "asns": [
+      20294
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "roke-telkom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://roketelkom.co.ug/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "savanna-fibre-ug": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329415
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simba-fiber-ug": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328727
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simbanet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://simbanet.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "talkio-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "64108"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "utel-ug": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "64111"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zuku-ug": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://zuku.co.ug/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

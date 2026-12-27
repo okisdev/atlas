@@ -45,6 +45,16 @@
       "names": [
         "ultramobile.com"
       ]
+    },
+    {
+      "id": "assurance-wireless",
+      "name": "Assurance Wireless",
+      "zh": "Assurance Wireless",
+      "zhHant": "Assurance Wireless",
+      "category": "lifestyle",
+      "names": [
+        "assurancewireless.com"
+      ]
     }
   ]
 }

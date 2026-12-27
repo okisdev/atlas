@@ -1,0 +1,77 @@
+{
+  "e-and-eg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60203"
+    ],
+    "asns": [
+      36992
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "noor-eg": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://noor.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-eg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60201"
+    ],
+    "asns": [
+      24863,
+      37069
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-eg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60202"
+    ],
+    "asns": [
+      24835,
+      36935
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "we-eg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      8452
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

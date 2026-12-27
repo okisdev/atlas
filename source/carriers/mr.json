@@ -1,0 +1,77 @@
+{
+  "chinguitel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60902"
+    ],
+    "asns": [
+      37541
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mattel-mr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60901"
+    ],
+    "asns": [
+      37508
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "moov-africa-mr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60910"
+    ],
+    "asns": [
+      29544
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netcom-mr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329048
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rimatel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328997
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

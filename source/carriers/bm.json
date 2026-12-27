@@ -1,0 +1,60 @@
+{
+  "digicel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "338050"
+    ],
+    "asns": [
+      32020
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "one-communications-bm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "350000"
+    ],
+    "asns": [
+      3855
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paradise-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "350007"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telebermuda": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      16413
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

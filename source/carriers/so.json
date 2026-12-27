@@ -1,0 +1,142 @@
+{
+  "amtel-so": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      328319
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bluecom-so": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328954
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "golis": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63730"
+    ],
+    "asns": [
+      328250
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hormuud": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63725"
+    ],
+    "asns": [
+      37371
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "so-gasho": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328959
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "somcable": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37425
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "somnet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://somnettelecom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "somtel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63771"
+    ],
+    "asns": [
+      37563,
+      328469
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telesom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "63701"
+    ],
+    "asns": [
+      37473
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

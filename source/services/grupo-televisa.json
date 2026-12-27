@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "grupo-televisa",
+    "name": "Grupo Televisa",
+    "zh": "Grupo Televisa",
+    "zhHant": "Grupo Televisa"
+  },
+  "services": [
+    {
+      "id": "izzi",
+      "name": "izzi",
+      "zh": "izzi",
+      "zhHant": "izzi",
+      "category": "lifestyle",
+      "names": [
+        "izzi.mx",
+        "izzimovil.mx"
+      ]
+    },
+    {
+      "id": "sky-mx",
+      "name": "Sky Mexico",
+      "zh": "Sky 墨西哥",
+      "zhHant": "Sky 墨西哥",
+      "category": "lifestyle",
+      "names": [
+        "sky.com.mx"
+      ]
+    },
+    {
+      "id": "blue-telecomm",
+      "name": "Blue Telecomm",
+      "zh": "Blue Telecomm",
+      "zhHant": "Blue Telecomm",
+      "category": "lifestyle",
+      "names": [
+        "bluetelecomm.mx"
+      ]
+    }
+  ]
+}

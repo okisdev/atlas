@@ -1,0 +1,154 @@
+{
+  "abaricom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37395,
+      329078
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bofinet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37678
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "btc-bw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65204"
+    ],
+    "asns": [
+      14988
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jenny-internet-bw": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://jenny.co.bw/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://liquid.tech/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mascom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65201"
+    ],
+    "asns": [
+      37014
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nconnect-bw": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      327776
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-bw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65202"
+    ],
+    "asns": [
+      36963
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paratus": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      37257
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zebranet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37604
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

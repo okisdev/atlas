@@ -25,6 +25,46 @@
       "names": [
         "cricketwireless.com"
       ]
+    },
+    {
+      "id": "firstnet",
+      "name": "FirstNet",
+      "zh": "FirstNet",
+      "zhHant": "FirstNet",
+      "category": "lifestyle",
+      "names": [
+        "firstnet.com"
+      ]
+    },
+    {
+      "id": "quantum-fiber",
+      "name": "Quantum Fiber",
+      "zh": "Quantum Fiber",
+      "zhHant": "Quantum Fiber",
+      "category": "lifestyle",
+      "names": [
+        "quantumfiber.com"
+      ]
+    },
+    {
+      "id": "att-mx",
+      "name": "AT&T Mexico",
+      "zh": "AT&T 墨西哥",
+      "zhHant": "AT&T 墨西哥",
+      "category": "lifestyle",
+      "names": [
+        "att.com.mx"
+      ]
+    },
+    {
+      "id": "unefon",
+      "name": "Unefon",
+      "zh": "Unefon",
+      "zhHant": "Unefon",
+      "category": "lifestyle",
+      "names": [
+        "unefon.com.mx"
+      ]
     }
   ]
 }

@@ -179,6 +179,16 @@
       "names": [
         "fi.google.com"
       ]
+    },
+    {
+      "id": "gfiber",
+      "name": "gFiber",
+      "zh": "gFiber",
+      "zhHant": "gFiber",
+      "category": "lifestyle",
+      "names": [
+        "gfiber.com"
+      ]
     }
   ]
 }

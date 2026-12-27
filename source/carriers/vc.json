@@ -1,0 +1,32 @@
+{
+  "digicel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "asns": [
+      33582
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flow-caribbean": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "360110"
+    ],
+    "asns": [
+      46408
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

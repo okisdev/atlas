@@ -165,6 +165,36 @@
       "names": [
         "lycamobile.ua"
       ]
+    },
+    {
+      "id": "lycamobile-us",
+      "name": "Lyca Mobile US",
+      "zh": "Lyca Mobile 美国",
+      "zhHant": "Lyca Mobile 美國",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.us"
+      ]
+    },
+    {
+      "id": "lycamobile-tn",
+      "name": "Lyca Mobile Tunisia",
+      "zh": "Lyca Mobile 突尼斯",
+      "zhHant": "Lyca Mobile 突尼西亞",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.tn"
+      ]
+    },
+    {
+      "id": "lycamobile-ug",
+      "name": "Lyca Mobile Uganda",
+      "zh": "Lyca Mobile 乌干达",
+      "zhHant": "Lyca Mobile 烏干達",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.ug"
+      ]
     }
   ]
 }

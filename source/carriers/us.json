@@ -1,0 +1,3088 @@
+{
+  "access-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://accesswireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aeris": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile"
+    ],
+    "plmns": [
+      "310850"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "affinity-cellular": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://affinitycellular.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "agile-networks": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "314530"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airlinq": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "312620"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airtalk-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://airtalkwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "airvoice-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://airvoicewireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "alaska-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://alaskacommunications.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "alaska-power-telephone": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://aptalaska.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "all-west-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://allwest.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "allo-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://allocommunications.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "allvoi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://allvoi.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "altafiber": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6181
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "americas-favorite-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://americasfavoritemobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "appalachian-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "312120",
+      "312130"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "armstrong-internet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      27364
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "arvig": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://arvig.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "assist-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://assistwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "assurance-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://assurancewireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "astac": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "310710"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "astound": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "asns": [
+      6079,
+      11404
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "att": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "310070",
+      "310080",
+      "310090",
+      "310150",
+      "310170",
+      "310410",
+      "310680",
+      "310950",
+      "311070",
+      "311090"
+    ],
+    "asns": [
+      6389,
+      7018,
+      20057
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bark-phone": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://bark.us/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "big-river": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "311970"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "black-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://blackwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "blue-ridge": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://brctv.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "blue-stream-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bluestreamfiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bluepeak": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://mybluepeak.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "boingo": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://boingo.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "boom-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://boommobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "boost-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://boostmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "breezeline": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "asns": [
+      11776
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "brightspeed": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      19901
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bristol-bay": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://bristolbay.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "buckeye-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://buckeyebroadband.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bug-tussel": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "311330"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "c-spire": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311230"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cablelynx": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cablelynx.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cape-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://cape.co/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cellcom-us": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311840",
+      "311850"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cellular-one": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "310320"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "centurylink": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      209
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "charity-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://charitymobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "choice-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "311040",
+      "311320",
+      "311550",
+      "312370"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cintex-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://cintexwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "clearnetworx": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://clearnetworx.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cogent": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      174
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "colorado-valley": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://cvctx.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "conexon-connect": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://conexonconnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "consumer-cellular": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://consumercellular.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "copper-valley": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "312380"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cordova-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311240"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "country-wireless": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "313060"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cox": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "asns": [
+      22773
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "credo-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://credomobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cricket": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://cricketwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cross-wireless": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311140",
+      "312030"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ctc-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "313020"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "custertel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "312040",
+      "312950"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dataxoom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://dataxoom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dtc-communications": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "310880"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "earthlink": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://earthlink.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eco-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://ecomobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "elektrafi": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "313870"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "elveo": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "314590"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "empire-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://empireaccess.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "enc-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://encmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "entouch-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile"
+    ],
+    "sources": [
+      "https://entouchwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "epb": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://epb.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "etheric-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ethericnetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "evolve-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "310990"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ezee-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ezeefiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fairlawngig": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fairlawngig.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "farmers-telephone": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "312390"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fastwyre": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fastwyre.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fatbeam": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fatbeamfiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fiberfirst": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fiberfirst.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fiberlight": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://fiberlight.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fidium": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      13977
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "firstlight-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://firstlight.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "firstnet": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "312670",
+      "313100"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fonus": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://fonusmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freedompop-us": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://freedompop.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "frontier-communications": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      5650,
+      46690
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gabb": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://gabb.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gateway-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gatewayfiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gci": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "310050",
+      "310190",
+      "310430",
+      "311370"
+    ],
+    "asns": [
+      8047
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gen-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile"
+    ],
+    "sources": [
+      "https://genmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gfiber": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      16591,
+      19165
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gigsky": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "311900",
+      "312870"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "glo-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://glofiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalstar": {
+    "access": [
+      "mobile",
+      "satellite"
+    ],
+    "plmns": [
+      "310970"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gonetspeed": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gonetspeed.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "good2go-mobile-us": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile"
+    ],
+    "sources": [
+      "https://good2gomobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "google-fi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://fi.google.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gotw3": {
+    "access": [
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://gotw3.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "granite-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "asns": [
+      16504
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "great-plains-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gpcom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "greenlight-networks": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://greenlightnetworks.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gtt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      3257
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "h2o-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://h2owireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hanacell": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://hanacell.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hawaiian-telcom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://hawaiiantel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hbc": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://hbci.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "helium-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://heliummobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hologram": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "313760"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "homefi": {
+    "access": [
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://homefi.info/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hotwire-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://hotwirecommunications.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "htc-sc": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://htcinc.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hughesnet-us": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      6621
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hunter-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://hunterfiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hurricane-electric": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6939
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iglou": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://iglou.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "infimobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon",
+      "t-mobile"
+    ],
+    "sources": [
+      "https://infimobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "infrastructure-networks": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "312020"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inland-cellular": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "313820"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inmarsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://inmarsat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iridium": {
+    "access": [
+      "mobile",
+      "satellite"
+    ],
+    "sources": [
+      "https://iridium.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jethro-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://jethromobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jolt-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://joltmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kajeet": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://kajeet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kinetic": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7029
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kore-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://korewireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kpu": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "312460"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kroger-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://krogerwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "life-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile"
+    ],
+    "sources": [
+      "https://lifewireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "limitless-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "310340",
+      "310690",
+      "311600",
+      "312180"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lively": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://lively.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lumen": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      3356,
+      3549,
+      4323
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lumos": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://lumosfiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lycamobile-us": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile"
+    ],
+    "sources": [
+      "https://lycamobile.us/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mediacom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "asns": [
+      30036
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "metro-by-t-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "plmns": [
+      "311660"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "metronet-us": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      30600
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mettel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "verizon"
+    ],
+    "sources": [
+      "https://mettel.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mid-rivers": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://midrivers.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "midco": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      11232
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mile-high-networks": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "313550"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mint-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://mintmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobilex": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://mymobilex.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "momentum-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25645
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mta-alaska": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://mtasolutions.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "naked-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "cellular-one",
+      "att",
+      "t-mobile"
+    ],
+    "sources": [
+      "https://nakedmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nemont": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311350",
+      "312330"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nep-telephone": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://nep.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nex-tech-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "311100",
+      "312420"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nextlink": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "313860"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nntc": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "313040"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "northern-valley": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "310920"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "northland-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://northland.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "optimum": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "asns": [
+      6128,
+      19108
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "otr-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://otrmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "otz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311560"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "oxio": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://oxio.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "patriot-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://patriotmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pavlov-media": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://pavlovmedia.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "penteledata": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      3737
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "phonebox": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://gophonebox.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pine-belt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311670"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pine-cellular": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311080"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pinwheel": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://pinwheel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "plateau": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://plateautel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "point-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://point-broadband.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pond-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://pondmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "popcorn": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://popcorn.space/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ptci": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311450"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "puretalk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://puretalk.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "quantum-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://quantumfiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "reach-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://reachmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "really": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "314550"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "redpocket": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://redpocket.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "redzone-wireless": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "312780"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rightfiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://rightfiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rise-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://risebroadband.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ritter-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://rittercommunications.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rock-island": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://rockisland.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rtc-communications": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "312320"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "safelink-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://safelinkwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "safetynet-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile"
+    ],
+    "sources": [
+      "https://safetynetwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sail-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://sailinternet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "selectel-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://selectelwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sequoia-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://sequoiawireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "shentel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      4922
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "silver-star": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "312430"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simple-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://simplemobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "socket-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://socket.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "softcom-internet": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "313850"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sonic-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7065,
+      46375
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "southern-linc": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "312720"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sparklight": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "verizon"
+    ],
+    "asns": [
+      11492
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spectrum": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "asns": [
+      10796,
+      11351,
+      11426,
+      11427,
+      12271,
+      20001,
+      20115,
+      22516,
+      33363,
+      33588
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "speedtalk-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://speedtalkmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spot-satellite": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://findmespot.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "standing-rock-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311640",
+      "313930"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "standup-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://standupwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starry": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://starry.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "startouch": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://startouch.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "straight-talk": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://straighttalk.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "strata-networks": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311860"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "surf-internet-us": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://surfinternet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "t-mobile": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "310260",
+      "310830",
+      "311580",
+      "311588",
+      "311589",
+      "311882",
+      "312190",
+      "312530"
+    ],
+    "asns": [
+      21928
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tag-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "sources": [
+      "https://tagmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "talkie": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://talkiecommunications.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tampnet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "310570",
+      "311170"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tango-extend": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "313770"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tds-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att"
+    ],
+    "asns": [
+      4181
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telalaska": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311740"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telesat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://telesat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tello": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://tello.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telna": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile",
+      "verizon"
+    ],
+    "plmns": [
+      "310840",
+      "312300"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telnyx": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "plmns": [
+      "311210"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "terracom-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://terracomwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "textnow": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "plmns": [
+      "314730"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "thumb-cellular": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "311050",
+      "311830"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ting-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ting.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ting-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://tingmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "total-wireless": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://totalwireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tracfone": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://tracfone.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "troomi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "verizon"
+    ],
+    "sources": [
+      "https://troomi.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "truconnect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://truconnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "trump-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://trumpmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "truvista": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://truvista.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "twigby": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://twigby.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ultra-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "t-mobile"
+    ],
+    "sources": [
+      "https://ultramobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "union-wireless": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "310020"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "united-wireless": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "311650"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unreal-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile"
+    ],
+    "sources": [
+      "https://unrealmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "us-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon",
+      "t-mobile",
+      "att"
+    ],
+    "sources": [
+      "https://usmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "usi-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      10242
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "verizon": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "310010",
+      "310012",
+      "311480",
+      "311800",
+      "311810"
+    ],
+    "asns": [
+      701,
+      6167,
+      22394
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vexus-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://vexusfiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viaero": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "310450",
+      "310740"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viasat": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      7155
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "visible": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://visible.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vtel-wireless": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "311990"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "walmart-family-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "sources": [
+      "https://myfamilymobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "watch-communications": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "313810"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "webbing": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://webbingsolutions.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wecom-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wecomfiber.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wing": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "att",
+      "t-mobile",
+      "verizon"
+    ],
+    "sources": [
+      "https://wingalpha.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wire-3": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wire3.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wisper": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wisperisp.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "world-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "310420"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wow-internet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12083
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wyyerd": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wyyerd.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "xfinity": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "verizon"
+    ],
+    "plmns": [
+      "314680"
+    ],
+    "asns": [
+      7015,
+      7922,
+      33651
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1316-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zayo": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      6461
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zentro": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://zentrointernet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ziply-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      20055
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

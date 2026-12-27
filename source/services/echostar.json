@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "echostar",
+    "name": "EchoStar",
+    "zh": "EchoStar",
+    "zhHant": "EchoStar"
+  },
+  "services": [
+    {
+      "id": "gen-mobile",
+      "name": "Gen Mobile",
+      "zh": "Gen Mobile",
+      "zhHant": "Gen Mobile",
+      "category": "lifestyle",
+      "names": [
+        "genmobile.com"
+      ]
+    },
+    {
+      "id": "hughesnet-us",
+      "name": "Hughesnet US",
+      "zh": "Hughesnet 美国",
+      "zhHant": "Hughesnet 美國",
+      "category": "lifestyle",
+      "names": [
+        "hughesnet.com"
+      ]
+    },
+    {
+      "id": "hughesnet-br",
+      "name": "Hughesnet Brazil",
+      "zh": "Hughesnet 巴西",
+      "zhHant": "Hughesnet 巴西",
+      "category": "lifestyle",
+      "names": [
+        "hughesnet.com.br"
+      ]
+    }
+  ]
+}

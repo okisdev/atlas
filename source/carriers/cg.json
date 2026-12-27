@@ -1,0 +1,66 @@
+{
+  "airtel-cg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62901"
+    ],
+    "asns": [
+      37550
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "canalbox-cg": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://canalbox.cg/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "congo-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      37451
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-cg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "62910"
+    ],
+    "asns": [
+      37463
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

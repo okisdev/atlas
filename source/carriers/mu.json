@@ -1,0 +1,65 @@
+{
+  "chili-mu": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "61703"
+    ],
+    "asns": [
+      37622
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "emtel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "61710"
+    ],
+    "asns": [
+      30999
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liquid-intelligent-technologies": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      30844
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "myt-mu": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "61701"
+    ],
+    "asns": [
+      23889
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

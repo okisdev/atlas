@@ -27,6 +27,16 @@
         "1888.com.mo",
         "chinatelecom.com.mo"
       ]
+    },
+    {
+      "id": "ctexcel-ca",
+      "name": "CTExcel Canada",
+      "zh": "中国电信加拿大",
+      "zhHant": "中國電信加拿大",
+      "category": "lifestyle",
+      "names": [
+        "ctexcel.ca"
+      ]
     }
   ]
 }

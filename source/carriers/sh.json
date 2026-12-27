@@ -1,0 +1,15 @@
+{
+  "sure-sh": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65801"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "owner": {
+    "id": "lptic",
+    "name": "Libyan Post Telecommunications and Information Technology Company",
+    "zh": "Libyan Post Telecommunications and Information Technology Company",
+    "zhHant": "Libyan Post Telecommunications and Information Technology Company"
+  },
+  "services": [
+    {
+      "id": "libyana",
+      "name": "Libyana",
+      "zh": "Libyana",
+      "zhHant": "Libyana",
+      "category": "lifestyle",
+      "names": [
+        "libyana.ly"
+      ]
+    },
+    {
+      "id": "almadar",
+      "name": "Almadar Aljadid",
+      "zh": "Almadar Aljadid",
+      "zhHant": "Almadar Aljadid",
+      "category": "lifestyle",
+      "names": [
+        "almadar.ly"
+      ]
+    },
+    {
+      "id": "aljeel",
+      "name": "Aljeel Aljadeed",
+      "zh": "Aljeel Aljadeed",
+      "zhHant": "Aljeel Aljadeed",
+      "category": "lifestyle",
+      "names": [
+        "aljeel.ly"
+      ]
+    },
+    {
+      "id": "ltt-ly",
+      "name": "Libya Telecom & Technology",
+      "zh": "Libya Telecom & Technology",
+      "zhHant": "Libya Telecom & Technology",
+      "category": "lifestyle",
+      "names": [
+        "ltt.ly"
+      ]
+    },
+    {
+      "id": "hatif-libya",
+      "name": "Hatif Libya",
+      "zh": "Hatif 利比亚",
+      "zhHant": "Hatif 利比亞",
+      "category": "lifestyle",
+      "names": [
+        "hlc.ly"
+      ]
+    }
+  ]
+}

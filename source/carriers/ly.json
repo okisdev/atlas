@@ -1,0 +1,189 @@
+{
+  "aljeel": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "60602"
+    ],
+    "asns": [
+      37284
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "aljuman-aljadeed": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329435
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "almadar": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60601"
+    ],
+    "asns": [
+      328200
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "giga-ly": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328539
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gtech-ly": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329130
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hatif-libya": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "60606"
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ion-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328073
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "libyan-elite": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      328611
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "libyana": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60600"
+    ],
+    "asns": [
+      328286
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lnet-ly": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329129
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ltt-ly": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60603"
+    ],
+    "asns": [
+      21003
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orannge-ly": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329798
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ozon-ly": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329027
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spark-net-ly": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      329472
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "ritter",
+    "name": "Ritter Communications",
+    "zh": "Ritter Communications",
+    "zhHant": "Ritter Communications"
+  },
+  "services": [
+    {
+      "id": "ritter-communications",
+      "name": "Ritter Communications",
+      "zh": "Ritter Communications",
+      "zhHant": "Ritter Communications",
+      "category": "lifestyle",
+      "names": [
+        "rittercommunications.com"
+      ]
+    },
+    {
+      "id": "rightfiber",
+      "name": "RightFiber",
+      "zh": "RightFiber",
+      "zhHant": "RightFiber",
+      "category": "lifestyle",
+      "names": [
+        "rightfiber.com"
+      ]
+    }
+  ]
+}

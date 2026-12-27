@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "savanna-fibre",
+    "name": "Savanna Fibre",
+    "zh": "Savanna Fibre",
+    "zhHant": "Savanna Fibre"
+  },
+  "services": [
+    {
+      "id": "savanna-fibre-tz",
+      "name": "Savanna Fibre Tanzania",
+      "zh": "Savanna Fibre 坦桑尼亚",
+      "zhHant": "Savanna Fibre 坦桑尼亞",
+      "category": "lifestyle",
+      "names": [
+        "savannafibre.co.tz"
+      ]
+    },
+    {
+      "id": "savanna-fibre-ug",
+      "name": "Savanna Fibre Uganda",
+      "zh": "Savanna Fibre 乌干达",
+      "zhHant": "Savanna Fibre 烏干達",
+      "category": "lifestyle",
+      "names": [
+        "savannafibre.com"
+      ]
+    }
+  ]
+}

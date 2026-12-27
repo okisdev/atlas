@@ -1,0 +1,69 @@
+{
+  "eptc": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      19711
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eswatini-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65302"
+    ],
+    "asns": [
+      328169
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jenny-internet-sz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://jenny.co.sz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mtn-sz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "65310"
+    ],
+    "asns": [
+      327765
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

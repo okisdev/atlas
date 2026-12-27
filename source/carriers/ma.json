@@ -1,0 +1,81 @@
+{
+  "inwi": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60402",
+      "60405"
+    ],
+    "asns": [
+      36884
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "maroc-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60401"
+    ],
+    "asns": [
+      6713,
+      36903
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-ma": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60400"
+    ],
+    "asns": [
+      36925
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "win-by-inwi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "inwi"
+    ],
+    "sources": [
+      "https://win.ma/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yoxo-ma": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-ma"
+    ],
+    "sources": [
+      "https://yoxo.ma/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

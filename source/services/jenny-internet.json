@@ -1,0 +1,70 @@
+{
+  "owner": {
+    "id": "jenny-internet",
+    "name": "Jenny Internet",
+    "zh": "Jenny Internet",
+    "zhHant": "Jenny Internet"
+  },
+  "services": [
+    {
+      "id": "jenny-internet-za",
+      "name": "Jenny Internet South Africa",
+      "zh": "Jenny Internet 南非",
+      "zhHant": "Jenny Internet 南非",
+      "category": "lifestyle",
+      "names": [
+        "jenny.co.za"
+      ]
+    },
+    {
+      "id": "jenny-internet-bw",
+      "name": "Jenny Internet Botswana",
+      "zh": "Jenny Internet 博茨瓦纳",
+      "zhHant": "Jenny Internet 博茨瓦納",
+      "category": "lifestyle",
+      "names": [
+        "jenny.co.bw"
+      ]
+    },
+    {
+      "id": "jenny-internet-ls",
+      "name": "Jenny Internet Lesotho",
+      "zh": "Jenny Internet 莱索托",
+      "zhHant": "Jenny Internet 萊索托",
+      "category": "lifestyle",
+      "names": [
+        "jenny.co.ls"
+      ]
+    },
+    {
+      "id": "jenny-internet-mz",
+      "name": "Jenny Internet Mozambique",
+      "zh": "Jenny Internet 莫桑比克",
+      "zhHant": "Jenny Internet 莫桑比克",
+      "category": "lifestyle",
+      "names": [
+        "jenny.co.mz"
+      ]
+    },
+    {
+      "id": "jenny-internet-sz",
+      "name": "Jenny Internet Eswatini",
+      "zh": "Jenny Internet 斯威士兰",
+      "zhHant": "Jenny Internet 斯威士蘭",
+      "category": "lifestyle",
+      "names": [
+        "jenny.co.sz"
+      ]
+    },
+    {
+      "id": "jenny-internet-zm",
+      "name": "Jenny Internet Zambia",
+      "zh": "Jenny Internet 赞比亚",
+      "zhHant": "Jenny Internet 贊比亞",
+      "category": "lifestyle",
+      "names": [
+        "jenny.co.zm"
+      ]
+    }
+  ]
+}

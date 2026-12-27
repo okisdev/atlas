@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "ssi-canada",
+    "name": "SSi Canada",
+    "zh": "SSi Canada",
+    "zhHant": "SSi Canada"
+  },
+  "services": [
+    {
+      "id": "qiniq",
+      "name": "Qiniq",
+      "zh": "Qiniq",
+      "zhHant": "Qiniq",
+      "category": "lifestyle",
+      "names": [
+        "qiniq.com"
+      ]
+    },
+    {
+      "id": "ssi-canada",
+      "name": "SSi Canada",
+      "zh": "SSi 加拿大",
+      "zhHant": "SSi 加拿大",
+      "category": "lifestyle",
+      "names": [
+        "ssicanada.com"
+      ]
+    }
+  ]
+}

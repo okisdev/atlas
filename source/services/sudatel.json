@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "sudatel",
+    "name": "Sudatel Telecom Group",
+    "zh": "Sudatel Telecom Group",
+    "zhHant": "Sudatel Telecom Group"
+  },
+  "services": [
+    {
+      "id": "chinguitel",
+      "name": "Chinguitel",
+      "zh": "Chinguitel",
+      "zhHant": "Chinguitel",
+      "category": "lifestyle",
+      "names": [
+        "chinguitel.mr"
+      ]
+    },
+    {
+      "id": "sudani",
+      "name": "Sudani",
+      "zh": "Sudani",
+      "zhHant": "Sudani",
+      "category": "lifestyle",
+      "names": [
+        "sudani.sd",
+        "sudatel.sd"
+      ]
+    },
+    {
+      "id": "expresso-sn",
+      "name": "Expresso Senegal",
+      "zh": "Expresso 塞内加尔",
+      "zhHant": "Expresso 塞內加爾",
+      "category": "lifestyle",
+      "names": [
+        "expressosenegal.com"
+      ]
+    }
+  ]
+}

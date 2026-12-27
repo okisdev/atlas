@@ -56,6 +56,56 @@
         "vietteltelecom.vn",
         "viettel.vn"
       ]
+    },
+    {
+      "id": "natcom-ht",
+      "name": "Natcom",
+      "zh": "Natcom",
+      "zhHant": "Natcom",
+      "category": "lifestyle",
+      "names": [
+        "natcom.com.ht"
+      ]
+    },
+    {
+      "id": "bitel",
+      "name": "Bitel",
+      "zh": "Bitel",
+      "zhHant": "Bitel",
+      "category": "lifestyle",
+      "names": [
+        "bitel.com.pe"
+      ]
+    },
+    {
+      "id": "lumitel",
+      "name": "Lumitel",
+      "zh": "Lumitel",
+      "zhHant": "Lumitel",
+      "category": "lifestyle",
+      "names": [
+        "lumitel.bi"
+      ]
+    },
+    {
+      "id": "movitel",
+      "name": "Movitel",
+      "zh": "Movitel",
+      "zhHant": "Movitel",
+      "category": "lifestyle",
+      "names": [
+        "movitel.co.mz"
+      ]
+    },
+    {
+      "id": "halotel",
+      "name": "Halotel",
+      "zh": "Halotel",
+      "zhHant": "Halotel",
+      "category": "lifestyle",
+      "names": [
+        "halotel.co.tz"
+      ]
     }
   ]
 }

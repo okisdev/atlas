@@ -65,6 +65,26 @@
       "names": [
         "o2online.es"
       ]
+    },
+    {
+      "id": "vivo-br",
+      "name": "Vivo Brazil",
+      "zh": "Vivo 巴西",
+      "zhHant": "Vivo 巴西",
+      "category": "lifestyle",
+      "names": [
+        "vivo.com.br"
+      ]
+    },
+    {
+      "id": "movistar-ve",
+      "name": "Movistar Venezuela",
+      "zh": "Movistar 委内瑞拉",
+      "zhHant": "Movistar 委內瑞拉",
+      "category": "lifestyle",
+      "names": [
+        "movistar.com.ve"
+      ]
     }
   ]
 }

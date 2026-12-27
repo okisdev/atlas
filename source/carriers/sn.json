@@ -1,0 +1,113 @@
+{
+  "expresso-sn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60803"
+    ],
+    "asns": [
+      37196
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hayo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60804"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kirene-avec-orange": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "orange-sn"
+    ],
+    "sources": [
+      "https://kireneavecorange.sn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "konnect-africa": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://africa.konnect.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-sn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60801"
+    ],
+    "asns": [
+      8346
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "promobile-sn": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "yas-sn"
+    ],
+    "sources": [
+      "https://promobile.sn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yas-sn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "60802"
+    ],
+    "asns": [
+      37649
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "algerie-telecom-group",
+    "name": "Groupe Télécom Algérie",
+    "zh": "Groupe Télécom Algérie",
+    "zhHant": "Groupe Télécom Algérie"
+  },
+  "services": [
+    {
+      "id": "mobilis-dz",
+      "name": "Mobilis",
+      "zh": "Mobilis",
+      "zhHant": "Mobilis",
+      "category": "lifestyle",
+      "names": [
+        "mobilis.dz"
+      ]
+    },
+    {
+      "id": "algerie-telecom",
+      "name": "Algérie Télécom",
+      "zh": "阿尔及利亚电信",
+      "zhHant": "阿爾及利亞電信",
+      "category": "lifestyle",
+      "names": [
+        "algerietelecom.dz"
+      ]
+    },
+    {
+      "id": "algerie-telecom-satellite",
+      "name": "Algérie Télécom Satellite",
+      "zh": "Algérie Télécom Satellite",
+      "zhHant": "Algérie Télécom Satellite",
+      "category": "lifestyle",
+      "names": [
+        "ats.dz"
+      ]
+    }
+  ]
+}

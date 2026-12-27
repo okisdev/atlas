@@ -85,6 +85,26 @@
       "names": [
         "ooredoo.qa"
       ]
+    },
+    {
+      "id": "ooredoo-dz",
+      "name": "Ooredoo Algeria",
+      "zh": "Ooredoo 阿尔及利亚",
+      "zhHant": "Ooredoo 阿爾及利亞",
+      "category": "lifestyle",
+      "names": [
+        "ooredoo.dz"
+      ]
+    },
+    {
+      "id": "ooredoo-tn",
+      "name": "Ooredoo Tunisia",
+      "zh": "Ooredoo 突尼斯",
+      "zhHant": "Ooredoo 突尼西亞",
+      "category": "lifestyle",
+      "names": [
+        "ooredoo.tn"
+      ]
     }
   ]
 }

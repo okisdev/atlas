@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "telecel-group",
+    "name": "Telecel Group",
+    "zh": "Telecel Group",
+    "zhHant": "Telecel Group"
+  },
+  "services": [
+    {
+      "id": "telecel-cf",
+      "name": "Telecel Central African Republic",
+      "zh": "Telecel 中非共和国",
+      "zhHant": "Telecel 中非共和國",
+      "category": "lifestyle",
+      "names": [
+        "telecel-rca.com"
+      ]
+    },
+    {
+      "id": "telecel-gh",
+      "name": "Telecel Ghana",
+      "zh": "Telecel 加纳",
+      "zhHant": "Telecel 加納",
+      "category": "lifestyle",
+      "names": [
+        "telecel.com.gh"
+      ]
+    },
+    {
+      "id": "telecel-gw",
+      "name": "Telecel Guinea-Bissau",
+      "zh": "Telecel 几内亚比绍",
+      "zhHant": "Telecel 幾內亞比紹",
+      "category": "lifestyle",
+      "names": [
+        "telecel.gw"
+      ]
+    }
+  ]
+}
