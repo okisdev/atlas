@@ -4,5 +4,5 @@
   "KLV": {"icao":"LKKV","type":"medium","name":"Karlovy Vary Airport","zh":"卡罗维发利机场","zhHant":"卡羅維發利機場","city":{"name":"Karlovy Vary","zh":"卡罗维发利","zhHant":"卡羅維瓦利"},"position":[12.915,50.203]},
   "OSR": {"icao":"LKMT","type":"large","name":"Leoš Janáček Airport","zh":"俄斯特拉发机场","zhHant":"俄斯特拉發機場","city":{"name":"Ostrava","zh":"俄斯特拉发","zhHant":"奧斯特拉華"},"position":[18.1111,49.6963]},
   "PED": {"icao":"LKPD","type":"large","name":"Pardubice Airport","zh":"帕尔杜比采机场","zhHant":"帕爾杜比採機場","city":{"name":"Pardubice","zh":"帕尔杜比采","zhHant":"帕爾杜比採"},"position":[15.7398,50.015]},
-  "PRG": {"icao":"LKPR","type":"large","name":"Václav Havel Airport","zh":"布拉格瓦茨拉夫·哈维尔国际机场","zhHant":"布拉格瓦茨拉夫·哈維爾國際機場","city":{"name":"Prague","zh":"布拉格","zhHant":"布拉格"},"position":[14.2599,50.1009]}
+  "PRG": {"icao":"LKPR","type":"hub","name":"Václav Havel Airport","zh":"布拉格瓦茨拉夫·哈维尔国际机场","zhHant":"布拉格瓦茨拉夫·哈維爾國際機場","city":{"name":"Prague","zh":"布拉格","zhHant":"布拉格"},"position":[14.2599,50.1009]}
 }

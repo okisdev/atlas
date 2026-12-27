@@ -1,6 +1,6 @@
 {
   "CFN": {"icao":"EIDL","type":"medium","name":"Donegal Airport","zh":"多尼戈尔机场","zhHant":"多尼戈爾機場","city":{"name":"Donegal","zh":"多尼戈尔","zhHant":"多尼戈爾"},"position":[-8.341,55.0442]},
-  "DUB": {"icao":"EIDW","type":"large","name":"Dublin Airport","zh":"都柏林机场","zhHant":"都柏林機場","city":{"name":"Dublin","zh":"都柏林","zhHant":"都柏林"},"position":[-6.2621,53.4287]},
+  "DUB": {"icao":"EIDW","type":"hub","name":"Dublin Airport","zh":"都柏林机场","zhHant":"都柏林機場","city":{"name":"Dublin","zh":"都柏林","zhHant":"都柏林"},"position":[-6.2621,53.4287]},
   "IIA": {"icao":"EIMN","type":"small","name":"Inishmaan Aerodrome","zh":"伊尼什马恩岛机场","zhHant":"伊尼什萌島機場","city":{"name":"Inis Meáin","zh":"伊尼什马恩岛","zhHant":"伊尼什萌島"},"position":[-9.5681,53.093]},
   "INQ": {"icao":"EIIR","type":"small","name":"Inisheer Aerodrome","zh":"伊尼希尔岛机场","zhHant":"伊尼希爾島機場","city":{"name":"Inis Oírr","zh":"伊尼希尔岛","zhHant":"伊尼希爾島"},"position":[-9.5109,53.0647]},
   "IOR": {"icao":"EIIM","type":"small","name":"Inishmore Aerodrome","zh":"伊尼什莫尔岛机场","zhHant":"伊尼什莫爾島機場","city":{"name":"Inis Mór","zh":"伊尼什莫尔岛","zhHant":"伊尼什莫爾島"},"position":[-9.6536,53.1067]},

@@ -18,7 +18,6 @@ const SOURCES = {
   lakes: '2d036f53dedec578001c5c30c2959ee7d4eebc1306900fa4367c49929ec8f2d9',
   populated_places: '9b8e3de09048ef00dfc70357dbb9fa324493f214b5e0ae4daf1aa79a8d10116b',
   railroads: 'a0962d7866060ae3e24df255f6d662389ac9ba7e0df40cf329c2281190b861e6',
-  airports: '28892a892f670f1cf654c62253c6169fdc2504b92c956addb4ac8224f50cebe0',
 };
 const DEEPEST = 5;
 const OUTPUT = fileURLToPath(new URL('./public/ground/', import.meta.url));
@@ -85,7 +84,7 @@ const thin = (features, properties, from) =>
     return kept ? [{ type: 'Feature', properties: { ...kept, from: from(feature.properties) }, geometry: feature.geometry }] : [];
   });
 
-const [units, borders, provinces, lakes, towns, rails, airports] = await Promise.all(Object.keys(SOURCES).map(read));
+const [units, borders, provinces, lakes, towns, rails] = await Promise.all(Object.keys(SOURCES).map(read));
 /** `from` is the first level of tiles that holds the feature. */
 const layers = {
   territory: thin(units, (unit) => (codeOf(unit) ? { code: codeOf(unit) } : {}), () => 0),
@@ -94,7 +93,6 @@ const layers = {
   province: thin(provinces, () => ({}), ({ MIN_ZOOM: zoom }) => Math.max(3, zoom - 2.5)),
   rail: thin(rails, ({ scalerank }) => (scalerank < 10 ? {} : undefined), ({ scalerank }) => Math.min(5, scalerank - 1)),
   town: thin(towns, ({ NAME: name, NAME_EN: english, NAME_ZH: zh, MIN_ZOOM: rank }) => ({ ...named(english || name, zh), rank }), ({ MIN_ZOOM: zoom }) => zoom - 1.7),
-  airport: thin(airports, ({ iata_code: code, name, name_en: english, name_zh: zh, scalerank: rank }) => (code ? { code, ...named(english || name, zh), rank } : undefined), ({ scalerank }) => Math.min(5, scalerank)),
 };
 
 rmSync(OUTPUT, { recursive: true, force: true });

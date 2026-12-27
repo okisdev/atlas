@@ -5,11 +5,11 @@ import * as Menu from '@mokiea/react/menu';
 import { lazy, Suspense, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { Address, addressIn } from './address.tsx';
 import { Contacts, Files } from './files.tsx';
-import { search, type Directory } from './directory.ts';
+import { operators, search, type Directory } from './directory.ts';
 import { Fold } from './fold.tsx';
-import { ALL_KINDS, kindOf } from './kinds.ts';
+import { AIRPORT, ALL_KINDS, kindOf, TRAVEL } from './kinds.ts';
 import { choose, LANGUAGES, useWords } from './language.ts';
-import { Kinds, Listing, Profile, Results, routeOf } from './panel.tsx';
+import { AirportCard, Kinds, Listing, Profile, Results, routeOf } from './panel.tsx';
 import { useRoute, type Route } from './route.ts';
 
 const WorldMap = lazy(() => import('./map.tsx'));
@@ -41,6 +41,7 @@ export function Page() {
   const ip = addressIn(settled);
   const matches = useMemo(() => (directory && !ip ? search(directory, settled) : []), [directory, ip, settled]);
   const brand = useMemo(() => (route.id ? directory?.brands.find(({ id }) => id === route.id) : undefined), [directory, route.id]);
+  const airport = useMemo(() => (route.airport ? directory?.airports.find(({ iata }) => iata === route.airport) : undefined), [directory, route.airport]);
   const kind = ALL_KINDS.find(({ id }) => id === route.kind);
 
   useEffect(() => {
@@ -52,10 +53,15 @@ export function Page() {
   });
   const totals = useMemo(() => {
     const counts = new Map<string, number>();
-    for (const member of directory?.brands ?? []) {
+    if (!directory) return counts;
+    const count = (code: string) => counts.set(code, (counts.get(code) ?? 0) + 1);
+    const runs = operators(directory);
+    for (const member of directory.brands) {
+      if (runs.has(member.id)) continue;
       if (kind && (kindOf(member) !== kind || (route.type && member.type !== route.type))) continue;
-      for (const code of member.regions) counts.set(code, (counts.get(code) ?? 0) + 1);
+      member.regions.forEach(count);
     }
+    if (kind === TRAVEL && (!route.type || route.type === AIRPORT)) for (const { region } of directory.airports) count(region);
     return counts;
   }, [directory, kind, route.type]);
   const visit = (next: Route) => {
@@ -72,19 +78,23 @@ export function Page() {
         ? ip ? <Address ip={ip} directory={directory} onPick={visit} /> : <Results directory={directory} matches={matches} onPick={visit} />
         : route.data
           ? route.data === 'contacts' ? <Contacts {...shared} /> : <Files {...shared} />
-          : brand
-            ? <Profile {...shared} brand={brand} />
-            : kind
-              ? <Listing {...shared} kind={kind} />
-              : (route.place || active) && <Kinds {...shared} />;
-  const steps = [route.place, route.kind, route.type, route.id, route.data, route.data === 'contacts' ? 'deeper' : undefined];
+          : airport
+            ? <AirportCard {...shared} airport={airport} />
+            : brand
+              ? <Profile {...shared} brand={brand} />
+              : kind
+                ? <Listing {...shared} kind={kind} />
+                : (route.place || active) && <Kinds {...shared} />;
+  const steps = [route.place, route.kind, route.type, route.id, route.airport, route.data, route.airport || route.data === 'contacts' ? 'deeper' : undefined];
   const view = !content ? undefined : settled.trim() ? 'search' : `at ${steps.join(' ')}`;
   return (
     <main>
       {directory && (
         <Suspense>
           <WorldMap
-            totals={totals} counted={Boolean(kind) && !brand && !route.place} chosen={route.place ? [route.place] : (brand?.regions ?? [])} layers={kind?.layers}
+            totals={totals} counted={Boolean(kind) && !brand && !route.place}
+            airports={directory.airports} airport={airport} onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })} 
+            chosen={route.place ? [route.place] : airport ? [airport.region] : (brand?.regions ?? [])} layers={kind?.layers}
             onPlace={(code) => visit(code || route.place ? { place: code, kind: route.kind, type: route.type } : {})}
           />
         </Suspense>

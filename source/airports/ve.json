@@ -3,7 +3,7 @@
   "BNS": {"icao":"SVBI","type":"medium","name":"Barinas Airport","zh":"巴里纳斯机场","zhHant":"巴里納斯機場","city":{"name":"Barinas","zh":"巴里纳斯","zhHant":"巴里納斯"},"position":[-70.2142,8.615]},
   "BRM": {"icao":"SVBM","type":"large","name":"Jacinto Lara International Airport","zh":"哈辛托·拉拉国际机场","zhHant":"哈辛托·拉拉國際機場","city":{"name":"Barquisimeto","zh":"巴基西梅托","zhHant":"巴圭斯美圖"},"position":[-69.3586,10.0427]},
   "CAJ": {"icao":"SVCN","type":"medium","name":"Canaima Airport","zh":"Canaima Airport","zhHant":"Canaima Airport","city":{"name":"Canaima","zh":"Canaima","zhHant":"Canaima"},"position":[-62.8548,6.232]},
-  "CCS": {"icao":"SVMI","type":"large","name":"Maiquetía Simón Bolívar International Airport","zh":"迈克蒂亚西蒙·玻利瓦尔国际机场","zhHant":"邁克蒂亞西蒙·玻利瓦爾國際機場","city":{"name":"Caracas","zh":"卡拉卡斯","zhHant":"卡拉卡斯"},"position":[-66.9912,10.6022]},
+  "CCS": {"icao":"SVMI","type":"hub","name":"Maiquetía Simón Bolívar International Airport","zh":"迈克蒂亚西蒙·玻利瓦尔国际机场","zhHant":"邁克蒂亞西蒙·玻利瓦爾國際機場","city":{"name":"Caracas","zh":"卡拉卡斯","zhHant":"卡拉卡斯"},"position":[-66.9912,10.6022]},
   "CUM": {"icao":"SVCU","type":"medium","name":"Antonio José de Sucre Airport","zh":"安东尼奥·何塞·苏克雷机场","zhHant":"安東尼奧·何塞·蘇克雷機場","city":{"name":"Cumaná","zh":"库马纳","zhHant":"庫馬納"},"position":[-64.1305,10.4503]},
   "CUP": {"icao":"SVCP","type":"medium","name":"General Francisco Bermúdez Airport","zh":"卡鲁帕诺机场","zhHant":"卡魯帕諾機場","city":{"name":"Carúpano","zh":"卡鲁帕诺","zhHant":"卡魯帕諾"},"position":[-63.2617,10.66]},
   "CZE": {"icao":"SVCR","type":"medium","name":"José Leonardo Chirinos Airport","zh":"圣安娜德科罗机场","zhHant":"聖安娜德科羅機場","city":{"name":"Coro","zh":"圣安娜德科罗","zhHant":"聖安娜德科羅"},"position":[-69.6809,11.4149]},

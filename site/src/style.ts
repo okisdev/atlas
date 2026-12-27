@@ -25,17 +25,19 @@ export function labelsOf({ field, stack }: Words): [layer: string, property: 'te
   return [
     ['town', 'text-field', name],
     ['airport', 'text-field', ['step', ['zoom'], ['get', 'code'], 6, ['format', ['get', 'code'], {}, '\n', {}, name, { 'font-scale': 0.85 }]]],
+    ['airport-open', 'text-field', name],
     ['town', 'text-font', stack],
     ['airport', 'text-font', stack],
+    ['airport-open', 'text-font', stack],
     ['place-name', 'text-font', stack],
   ];
 }
 
 /**
- * The base map comes from `ground.mjs`: land, lakes and borders, then provinces, towns, railways and airports as they fit.
+ * The base map comes from `ground.mjs`: land, lakes and borders, then provinces, towns and railways as they fit. The airports are those of the directory.
  * Railways and airports stay hidden until a kind asks for them.
  */
-export function styleOf(palette: Palette, places: GeoJSON.GeoJSON, words: Words): StyleSpecification {
+export function styleOf(palette: Palette, places: GeoJSON.GeoJSON, airports: GeoJSON.GeoJSON, words: Words): StyleSpecification {
   const label = (layer: string) => Object.fromEntries(labelsOf(words).filter(([id]) => id === layer).map(([, property, value]) => [property, value]));
   const halo = { 'text-halo-color': palette.land, 'text-halo-width': 1.5 };
   const counted: ExpressionSpecification = ['>', ['get', 'count'], 0];
@@ -59,7 +61,7 @@ export function styleOf(palette: Palette, places: GeoJSON.GeoJSON, words: Words)
       paint: { 'text-color': palette.quiet, ...halo },
     },
     {
-      ...ground, id: 'airport', type: 'symbol', 'source-layer': 'airport', minzoom: 4,
+      id: 'airport', type: 'symbol', source: 'airports', minzoom: 3, filter: ['step', ['zoom'], ['==', ['get', 'rank'], 0], 4.5, ['<=', ['get', 'rank'], 1], 5.5, ['<=', ['get', 'rank'], 2], 7, true],
       layout: { visibility: 'none', ...label('airport'), 'text-size': 12, 'symbol-sort-key': ['get', 'rank'] },
       paint: { 'text-color': palette.accent, ...halo },
     },
@@ -73,12 +75,20 @@ export function styleOf(palette: Palette, places: GeoJSON.GeoJSON, words: Words)
       },
       paint: { 'text-color': palette.ink, ...halo },
     },
+    { id: 'airport-dot', type: 'circle', source: 'open', paint: { 'circle-color': palette.accent, 'circle-radius': 5, 'circle-stroke-color': palette.land, 'circle-stroke-width': 2 } },
+    {
+      id: 'airport-open', type: 'symbol', source: 'open',
+      layout: { ...label('airport-open'), 'text-size': 13, 'text-anchor': 'top', 'text-offset': [0, 0.8], 'text-allow-overlap': true },
+      paint: { 'text-color': palette.ink, ...halo },
+    },
   ];
   return {
     version: 8,
     sources: {
       ground: { type: 'vector', tiles: [`${location.origin}/ground/{z}/{x}/{y}.pbf`], maxzoom: 5, promoteId: { territory: 'code' } },
       places: { type: 'geojson', data: places, promoteId: 'code' },
+      airports: { type: 'geojson', data: airports },
+      open: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
     },
     layers,
   };

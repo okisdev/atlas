@@ -1,5 +1,5 @@
 {
-  "AEP": {"icao":"SABE","type":"large","name":"Aeroparque Jorge Newbery","zh":"豪尔赫·纽贝里机场","zhHant":"豪爾赫·紐貝里機場","city":{"name":"Buenos Aires","zh":"布宜诺斯艾利斯","zhHant":"布宜諾斯艾利斯"},"position":[-58.4155,-34.5594]},
+  "AEP": {"icao":"SABE","type":"hub","name":"Aeroparque Jorge Newbery","zh":"豪尔赫·纽贝里机场","zhHant":"豪爾赫·紐貝里機場","city":{"name":"Buenos Aires","zh":"布宜诺斯艾利斯","zhHant":"布宜諾斯艾利斯"},"position":[-58.4155,-34.5594]},
   "AFA": {"icao":"SAMR","type":"medium","name":"Suboficial Ay Santiago Germano Airport","zh":"圣拉斐尔机场","zhHant":"聖拉斐爾機場","city":{"name":"San Rafael","zh":"圣拉斐尔","zhHant":"聖拉斐爾"},"position":[-68.4039,-34.5883]},
   "BHI": {"icao":"SAZB","type":"medium","name":"Comandante Espora Airport","zh":"布兰卡港机场","zhHant":"布蘭卡港機場","city":{"name":"Bahía Blanca","zh":"布兰卡港","zhHant":"布蘭卡港"},"position":[-62.1693,-38.725]},
   "BRC": {"icao":"SAZS","type":"large","name":"Teniente Luis Candelaria International Airport","zh":"圣卡洛斯-德巴里洛切机场","zhHant":"聖卡洛斯-德巴里洛切機場","city":{"name":"San Carlos Bariloche","zh":"圣卡洛斯-德巴里洛切","zhHant":"聖卡洛斯-德巴里洛切"},"position":[-71.1575,-41.1512]},
@@ -9,7 +9,7 @@
   "CRD": {"icao":"SAVC","type":"large","name":"General Enrique Mosconi International Airport","zh":"里瓦达维亚海军准将城机场","zhHant":"里瓦達維亞海軍准將城機場","city":{"name":"Comodoro Rivadavia","zh":"里瓦达维亚海军准将城","zhHant":"里瓦達維亞海軍准將城"},"position":[-67.4634,-45.7869]},
   "CTC": {"icao":"SANC","type":"medium","name":"Coronel Felipe Varela International Airport","zh":"费利佩·巴雷拉上校国际机场","zhHant":"費利佩·巴雷拉上校國際機場","city":{"name":"Catamarca","zh":"卡塔马卡","zhHant":"卡塔馬卡"},"position":[-65.7512,-28.5931]},
   "EQS": {"icao":"SAVE","type":"medium","name":"Esquel Brigadier Antonio Parodi International Airport","zh":"埃斯克尔机场","zhHant":"埃斯克爾機場","city":{"name":"Esquel","zh":"埃斯克尔","zhHant":"埃斯克爾"},"position":[-71.1395,-42.908]},
-  "EZE": {"icao":"SAEZ","type":"large","name":"Ezeiza International Airport - Ministro Pistarini","zh":"埃塞萨国际机场","zhHant":"埃塞薩國際機場","city":{"name":"Buenos Aires","zh":"布宜诺斯艾利斯","zhHant":"布宜諾斯艾利斯"},"position":[-58.5358,-34.8222]},
+  "EZE": {"icao":"SAEZ","type":"hub","name":"Ezeiza International Airport - Ministro Pistarini","zh":"埃塞萨国际机场","zhHant":"埃塞薩國際機場","city":{"name":"Buenos Aires","zh":"布宜诺斯艾利斯","zhHant":"布宜諾斯艾利斯"},"position":[-58.5358,-34.8222]},
   "FMA": {"icao":"SARF","type":"medium","name":"Formosa National Airport","zh":"福莫萨国际机场","zhHant":"福莫薩國際機場","city":{"name":"Formosa","zh":"福莫萨","zhHant":"福莫薩"},"position":[-58.2281,-26.2127]},
   "FTE": {"icao":"SAWC","type":"medium","name":"El Calafate - Commander Armando Tola International Airport","zh":"埃尔卡拉法特机场","zhHant":"埃爾卡拉法特機場","city":{"name":"El Calafate","zh":"埃尔卡拉法特","zhHant":"埃爾卡拉法特"},"position":[-72.0534,-50.2803]},
   "GGS": {"icao":"SAWR","type":"small","name":"Gobernador Gregores Airport","zh":"格雷戈雷斯省长镇机场","zhHant":"格雷戈雷斯省長鎮機場","city":{"name":"Gobernador Gregores","zh":"格雷戈雷斯省长镇","zhHant":"格雷戈雷斯省長鎮"},"position":[-70.15,-48.7831]},

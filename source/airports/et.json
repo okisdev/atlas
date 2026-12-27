@@ -1,6 +1,6 @@
 {
   "ABK": {"icao":"HAKD","type":"medium","name":"Kebri Dahar Airport","zh":"卡卜里德尔机场","zhHant":"卡卜里德爾機場","city":{"name":"Kebri Dahar","zh":"克卜里德哈尔","zhHant":"克卜里德哈爾"},"position":[44.2413,6.7326]},
-  "ADD": {"icao":"HAAB","type":"large","name":"Addis Ababa Bole International Airport","zh":"博莱国际机场","zhHant":"博萊國際機場","city":{"name":"Addis Ababa","zh":"亚的斯亚贝巴","zhHant":"亞的斯亞貝巴"},"position":[38.7993,8.9779]},
+  "ADD": {"icao":"HAAB","type":"hub","name":"Addis Ababa Bole International Airport","zh":"博莱国际机场","zhHant":"博萊國際機場","city":{"name":"Addis Ababa","zh":"亚的斯亚贝巴","zhHant":"亞的斯亞貝巴"},"position":[38.7993,8.9779]},
   "AMH": {"icao":"HAAM","type":"medium","name":"Arba Minch Airport","zh":"阿尔巴门奇机场","zhHant":"阿爾巴門奇機場","city":{"name":"Arba Minch","zh":"阿尔巴门奇","zhHant":"阿爾巴門奇"},"position":[37.5905,6.0394]},
   "ASO": {"icao":"HASO","type":"medium","name":"Asosa Airport","zh":"阿索萨机场","zhHant":"阿索薩機場","city":{"name":"Asosa","zh":"阿索萨","zhHant":"阿索薩"},"position":[34.5863,10.0185]},
   "AWA": {"icao":"HALA","type":"large","name":"Hawassa International Airport","zh":"阿瓦萨机场","zhHant":"阿瓦薩機場","city":{"name":"Hawassa","zh":"阿瓦萨","zhHant":"阿瓦薩"},"position":[38.3965,7.1006]},

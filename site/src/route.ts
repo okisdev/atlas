@@ -6,10 +6,12 @@ export interface Route {
   kind?: string;
   type?: string;
   id?: string;
+  /** The IATA code of an airport. */
+  airport?: string;
   /** The files of the directory, or the contact cards among them. It stands alone. */
   data?: string;
 }
-const PARTS = ['place', 'kind', 'type', 'id', 'data'] as const;
+const PARTS = ['place', 'kind', 'type', 'id', 'airport', 'data'] as const;
 
 const listeners = new Set<() => void>();
 const notify = () => listeners.forEach((listener) => listener());

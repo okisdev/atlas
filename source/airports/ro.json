@@ -9,7 +9,7 @@
   "GHV": {"icao":"LRBV","type":"large","name":"Brașov-Ghimbav International Airport","zh":"布拉索夫-金巴夫国际机场","zhHant":"布拉索夫-金巴夫國際機場","city":{"name":"Brașov","zh":"布拉索夫","zhHant":"布拉索夫"},"position":[25.5229,45.7056]},
   "IAS": {"icao":"LRIA","type":"large","name":"Iaşi International Airport","zh":"雅西机场","zhHant":"雅西機場","city":{"name":"Iaşi","zh":"雅西","zhHant":"雅西"},"position":[27.6214,47.1796]},
   "OMR": {"icao":"LROD","type":"large","name":"Oradea International Airport","zh":"奥拉迪亚国际机场","zhHant":"奧拉迪亞國際機場","city":{"name":"Oradea","zh":"奥拉迪亚","zhHant":"奧拉迪亞"},"position":[21.9025,47.0253]},
-  "OTP": {"icao":"LROP","type":"large","name":"Bucharest Henri Coandă International Airport","zh":"布加勒斯特奥托佩尼-亨利·科安德国际机场","zhHant":"布加勒斯特奧托佩尼-亨利·科安德國際機場","city":{"name":"Bucharest","zh":"布加勒斯特","zhHant":"布加勒斯特"},"position":[26.1033,44.5718]},
+  "OTP": {"icao":"LROP","type":"hub","name":"Bucharest Henri Coandă International Airport","zh":"布加勒斯特奥托佩尼-亨利·科安德国际机场","zhHant":"布加勒斯特奧托佩尼-亨利·科安德國際機場","city":{"name":"Bucharest","zh":"布加勒斯特","zhHant":"布加勒斯特"},"position":[26.1033,44.5718]},
   "SBZ": {"icao":"LRSB","type":"large","name":"Sibiu International Airport","zh":"锡比乌机场","zhHant":"錫比烏機場","city":{"name":"Sibiu","zh":"锡比乌","zhHant":"錫比烏"},"position":[24.0867,45.7858]},
   "SCV": {"icao":"LRSV","type":"large","name":"Suceava Ștefan cel Mare International Airport","zh":"苏恰瓦机场","zhHant":"蘇恰瓦機場","city":{"name":"Suceava","zh":"苏恰瓦","zhHant":"蘇齊化"},"position":[26.3541,47.6875]},
   "SUJ": {"icao":"LRSM","type":"medium","name":"Satu Mare International Airport","zh":"萨图马雷机场","zhHant":"薩圖馬雷機場","city":{"name":"Satu Mare","zh":"萨图马雷","zhHant":"薩圖馬雷"},"position":[22.8857,47.7033]},

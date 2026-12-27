@@ -5,7 +5,7 @@ import { isCarrierRegion } from './carriers.mjs';
 
 const iataCode = /^[A-Z]{3}$/;
 const icaoCode = /^[A-Z][A-Z0-9]{3}$/;
-const types = ['large', 'medium', 'small', 'heliport', 'seaplane'];
+const types = ['hub', 'large', 'medium', 'small', 'heliport', 'seaplane'];
 
 const isDegree = (value, most) => typeof value === 'number' && Math.abs(value) <= most && Math.round(value * 1e4) / 1e4 === value;
 

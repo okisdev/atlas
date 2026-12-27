@@ -2,8 +2,8 @@ import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import { ChevronLeftIcon, ChevronRightIcon, XIcon } from '@mokiea/react/icon';
 import { useMemo, type CSSProperties, type ReactNode } from 'react';
-import { aboutOf, BASE, callingCode, isAt, NOWHERE, placeName, typeName, type Brand, type Directory, type Match } from './directory.ts';
-import { ALL_KINDS, kindOf, type Kind } from './kinds.ts';
+import { aboutOf, airportsAt, BASE, callingCode, isAt, NOWHERE, operators, placeName, sizeOf, typeName, type Airport, type Brand, type Directory, type Match } from './directory.ts';
+import { AIRPORT, ALL_KINDS, kindOf, TRAVEL, type Kind } from './kinds.ts';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
 import { hrefOf, type Route } from './route.ts';
@@ -54,7 +54,10 @@ export function Kinds({ directory, route, go }: Shared) {
   const calling = directory.callingCodes.find(({ region }) => region === place);
   const counts = useMemo(() => {
     const totals = new Map<Kind, number>();
-    for (const brand of directory.brands) if (isAt(brand, place)) totals.set(kindOf(brand), (totals.get(kindOf(brand)) ?? 0) + 1);
+    const count = (kind: Kind, more: number) => more && totals.set(kind, (totals.get(kind) ?? 0) + more);
+    const runs = operators(directory);
+    for (const brand of directory.brands) if (isAt(brand, place) && !runs.has(brand.id)) count(kindOf(brand), 1);
+    count(TRAVEL, airportsAt(directory, place).length);
     return totals;
   }, [directory, place]);
   return (
@@ -68,23 +71,36 @@ export function Kinds({ directory, route, go }: Shared) {
   );
 }
 
+const airportRoute = ({ region, iata }: Airport): Route => ({ place: region, kind: TRAVEL.id, airport: iata });
+function AirportRow({ airport, go }: { airport: Airport; go: Shared['go'] }) {
+  const words = useWords();
+  return <li><Go to={airportRoute(airport)} go={go}><b>{airport[words.field]}</b><small>{airport.iata}</small></Go></li>;
+}
+/** How many airports a card with other things on it lists. */
+const FEW = 8;
+
 /** One kind. The map shows where it is, and the card who it is once a place is open. */
 export function Listing({ directory, route, go, kind }: Shared & { kind: Kind }) {
   const { place, type } = route;
   const words = useWords();
-  const members = useMemo(() => directory.brands.filter((brand) => kindOf(brand) === kind && isAt(brand, place)), [directory, kind, place]);
+  const members = useMemo(() => {
+    const runs = operators(directory);
+    return directory.brands.filter((brand) => kindOf(brand) === kind && isAt(brand, place) && !runs.has(brand.id));
+  }, [directory, kind, place]);
+  const airports = useMemo(() => (kind === TRAVEL && (!type || type === AIRPORT) ? airportsAt(directory, place).toSorted((a, b) => sizeOf(a) - sizeOf(b) || a[words.field].localeCompare(b[words.field], words.tag)) : []), [directory, kind, place, type, words]);
   const groups = useMemo(() => {
     const byType = new Map<string, Brand[]>();
+    if (airports.length) byType.set(AIRPORT, []);
     for (const brand of members) byType.set(brand.type ?? '', [...(byType.get(brand.type ?? '') ?? []), brand]);
     const rank = (type: string) => (kind.types.includes(type) ? kind.types.indexOf(type) : 99);
     return [...byType].sort(([a], [b]) => rank(a) - rank(b));
-  }, [members, kind]);
+  }, [members, kind, airports]);
   if (!place) {
     const shown = type ? members.filter((brand) => brand.type === type) : members;
     const loose = shown.filter(({ regions }) => !regions.length).length;
     return (
       <>
-        <Head title={type ? typeName(type, directory, words) : words.kind[kind.id]} note={words.brands(shown.length)} back={type ? { kind: kind.id } : undefined} go={go} />
+        <Head title={type ? typeName(type, directory, words) : words.kind[kind.id]} note={[shown.length > 0 && words.brands(shown.length), airports.length > 0 && words.airports(airports.length)].filter(Boolean).join(' · ')} back={type ? { kind: kind.id } : undefined} go={go} />
         <nav className="chips" aria-label={words.types}>
           {!type && groups.length > 1 && groups.map(([id], index) => <Go key={id} style={turn(index)} to={{ kind: kind.id, type: id }} go={go}>{typeName(id, directory, words)}</Go>)}
           {loose > 0 && <Go style={turn(type ? 0 : groups.length)} to={{ ...route, place: NOWHERE }} go={go}>{placeName(NOWHERE, words)}<span>{loose}</span></Go>}
@@ -100,7 +116,11 @@ export function Listing({ directory, route, go, kind }: Shared & { kind: Kind })
       {shown.map(([id, brands]) => (
         <section key={id}>
           {shown.length > 1 && <h2>{typeName(id, directory, words)}</h2>}
-          <ul className="rows">{brands.map((brand) => <li key={brand.id}><Go to={{ ...route, id: brand.id }} go={go}><Mark brand={brand} size={24} /><b>{brand[words.field]}</b><small>{brand.domains[0]}</small></Go></li>)}</ul>
+          <ul className="rows">
+            {id === AIRPORT && airports.slice(0, type || airports.length <= FEW + 1 ? undefined : FEW).map((airport) => <AirportRow key={airport.iata} airport={airport} go={go} />)}
+            {id === AIRPORT && !type && airports.length > FEW + 1 && <li><Go to={{ place, kind: kind.id, type: AIRPORT }} go={go}><b>{words.airports(airports.length)}</b><ChevronRightIcon /></Go></li>}
+            {brands.map((brand) => <li key={brand.id}><Go to={{ ...route, id: brand.id }} go={go}><Mark brand={brand} size={24} /><b>{brand[words.field]}</b><small>{brand.domains[0]}</small></Go></li>)}
+          </ul>
         </section>
       ))}
     </>
@@ -130,6 +150,7 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
   /** Numbers mean nothing without their country, so a brand in many places lists them by place. */
   const spread = !place && brand.regions.length > 1;
   const sample = (code: string) => (brand.phones ?? []).find(({ region }) => region === code)?.shown ?? runs.find(({ region }) => region === code)?.plmns[0] ?? flies.find(({ region }) => region === code)?.iata[0];
+  const airports = directory.airports.filter((airport) => airport.brand === brand.id);
   const back = kind ? { place, kind, type } : place && brand.regions.length > 1 ? { id: brand.id } : undefined;
   return (
     <>
@@ -144,6 +165,7 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
         </>}
         <Fact label={words.addresses} values={(brand.networks ?? []).map(({ file }) => `${BASE}${file}`)} href={(address) => address.replace(BASE, '/latest/')} show={(address) => words.ranges(brand.networks!.find(({ file }) => address.endsWith(file))!.total)} />
       </dl>
+      {airports.length > 0 && <ul className="rows">{airports.map((airport) => <AirportRow key={airport.iata} airport={airport} go={go} />)}</ul>}
       {spread && (
         <section>
           <h2>{words.regions(brand.regions.length)}</h2>
@@ -154,7 +176,25 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
   );
 }
 
-export const routeOf = ({ brand, place }: Match): Route => (brand ? { place: place ?? (brand.regions.length === 1 ? brand.regions[0] : undefined), id: brand.id } : { place });
+export function AirportCard({ directory, go, airport }: Pick<Shared, 'directory' | 'go'> & { airport: Airport }) {
+  const words = useWords();
+  const { region, iata, icao, city, position } = airport;
+  const brand = directory.brands.find(({ id }) => id === airport.brand);
+  const title = airport[words.field];
+  const place = placeName(region, words);
+  return (
+    <>
+      <Head title={title} mark={brand && <Mark brand={brand} size={36} />} note={[airport.name !== title && airport.name, city[words.field], place].filter((part, index, all) => part && all.indexOf(part) === index).join(' · ')} back={{ place: region, kind: TRAVEL.id, type: AIRPORT }} go={go} />
+      <dl className="facts">
+        <Fact label={words.airportCode} values={[iata, ...(icao ? [icao] : [])]} />
+        <Fact label={words.website} values={brand?.domains ?? []} href={(domain) => `https://${domain}`} />
+        <Fact label={words.position} values={[position.toReversed().join(', ')]} />
+      </dl>
+    </>
+  );
+}
+
+export const routeOf = ({ airport, brand, place }: Match): Route => (airport ? airportRoute(airport) : brand ? { place: place ?? (brand.regions.length === 1 ? brand.regions[0] : undefined), id: brand.id } : { place });
 
 export function Results({ directory, matches, onPick }: { directory: Directory; matches: Match[]; onPick: (route: Route) => void }) {
   const words = useWords();
@@ -162,11 +202,13 @@ export function Results({ directory, matches, onPick }: { directory: Directory; 
   return (
     <ul className="rows">
       {matches.map((match) => (
-        <li key={`${match.brand?.id} ${match.place} ${match.note}`}>
+        <li key={`${match.brand?.id} ${match.airport?.iata} ${match.place} ${match.note}`}>
           <Go to={routeOf(match)} go={onPick}>
             {match.brand
               ? <><Mark brand={match.brand} size={24} /><b>{match.brand[words.field]}</b><small>{match.place ? placeName(match.place, words) : aboutOf(match.brand, directory, words)}</small></>
-              : <><b>{placeName(match.place!, words)}</b><small>{match.note ?? words.region}</small></>}
+              : match.airport
+                ? <><b>{match.airport[words.field]}</b><small>{match.airport.iata} · {match.airport.city[words.field]}</small></>
+                : <><b>{placeName(match.place!, words)}</b><small>{match.note ?? words.region}</small></>}
           </Go>
         </li>
       ))}

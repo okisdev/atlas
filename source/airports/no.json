@@ -27,7 +27,7 @@
   "MOL": {"icao":"ENML","type":"medium","name":"Molde Airport","zh":"莫尔德机场","zhHant":"莫爾德機場","city":{"name":"Molde","zh":"莫尔德","zhHant":"莫爾德"},"position":[7.2625,62.7447]},
   "MQN": {"icao":"ENRA","type":"medium","name":"Mo i Rana Airport","zh":"摩城机场","zhHant":"摩城機場","city":{"name":"Mo i Rana","zh":"摩城","zhHant":"摩城"},"position":[14.3014,66.3639]},
   "OLA": {"icao":"ENOL","type":"medium","name":"Ørland Airport","zh":"奥兰机场","zhHant":"奧蘭機場","city":{"name":"Ørland","zh":"厄兰","zhHant":"厄蘭"},"position":[9.604,63.6989]},
-  "OSL": {"icao":"ENGM","type":"large","name":"Oslo Airport","zh":"奥斯陆加勒穆恩机场","zhHant":"奧斯陸加勒穆恩機場","city":{"name":"Oslo","zh":"奥斯陆","zhHant":"奧斯陸"},"position":[11.1004,60.1939]},
+  "OSL": {"icao":"ENGM","type":"hub","name":"Oslo Airport","zh":"奥斯陆加勒穆恩机场","zhHant":"奧斯陸加勒穆恩機場","city":{"name":"Oslo","zh":"奥斯陆","zhHant":"奧斯陸"},"position":[11.1004,60.1939]},
   "OSY": {"icao":"ENNM","type":"small","name":"Namsos Airport","zh":"纳姆索斯机场","zhHant":"納姆索斯機場","city":{"name":"Namsos","zh":"纳姆索斯","zhHant":"納姆索斯"},"position":[11.5786,64.4722]},
   "RET": {"icao":"ENRS","type":"small","name":"Røst Airport","zh":"勒斯特机场","zhHant":"勒斯特機場","city":{"name":"Røst","zh":"勒斯特","zhHant":"勒斯特"},"position":[12.1016,67.5265]},
   "RRS": {"icao":"ENRO","type":"medium","name":"Røros Airport","zh":"勒罗斯机场","zhHant":"勒羅斯機場","city":{"name":"Røros","zh":"勒罗斯","zhHant":"勒羅斯"},"position":[11.3423,62.5784]},

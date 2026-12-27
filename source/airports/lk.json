@@ -1,7 +1,7 @@
 {
   "BJT": {"type":"seaplane","name":"Bentota River Waterdrome","zh":"本托特河机场","zhHant":"本托特河機場","city":{"name":"Bentota","zh":"本托特","zhHant":"本托特"},"position":[79.996,6.431]},
   "BTC": {"icao":"VCCB","type":"medium","name":"Batticaloa International Airport","zh":"巴提卡洛阿机场","zhHant":"巴提卡洛阿機場","city":{"name":"Batticaloa","zh":"巴提卡洛阿","zhHant":"巴提卡洛阿"},"position":[81.6772,7.7051]},
-  "CMB": {"icao":"VCBI","type":"large","name":"Bandaranaike International Colombo Airport","zh":"班达拉奈克国际机场","zhHant":"班達拉奈克國際機場","city":{"name":"Colombo","zh":"科伦坡","zhHant":"哥林堡"},"position":[79.8841,7.1808]},
+  "CMB": {"icao":"VCBI","type":"hub","name":"Bandaranaike International Colombo Airport","zh":"班达拉奈克国际机场","zhHant":"班達拉奈克國際機場","city":{"name":"Colombo","zh":"科伦坡","zhHant":"哥林堡"},"position":[79.8841,7.1808]},
   "DWO": {"type":"seaplane","name":"Diyawanna Oya Seaplane Base","zh":"Diyawanna Oya Seaplane Base","zhHant":"Diyawanna Oya Seaplane Base","city":{"name":"Kotte","zh":"Kotte","zhHant":"Kotte"},"position":[79.909,6.9066]},
   "HBT": {"type":"seaplane","name":"Hambantota Seaplane Base","zh":"Hambantota Seaplane Base","zhHant":"Hambantota Seaplane Base","city":{"name":"Hambantota","zh":"汉班托塔","zhHant":"漢班托塔"},"position":[81.103,6.124]},
   "HRI": {"icao":"VCRI","type":"medium","name":"Mattala Rajapaksa International Airport","zh":"汉班托塔国际机场","zhHant":"漢班托塔國際機場","city":{"name":"Hambantota","zh":"汉班托塔","zhHant":"漢班托塔"},"position":[81.1242,6.2839]},

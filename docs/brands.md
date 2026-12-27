@@ -62,7 +62,7 @@ An ICAO code leads to one `id`. IATA lets two airlines share a code when their r
 - `iata` is the code of three letters on a ticket, `HKG`. It is unique in the file.
 - `icao` is the code of four characters that pilots and flight trackers use, `VHHH`. It is absent when the airport has none.
 - `region` is the lowercase code of the territory it stands in.
-- `type` is `large`, `medium`, `small`, `heliport` or `seaplane`.
+- `type` is `hub`, `large`, `medium`, `small`, `heliport` or `seaplane`. A hub has had more than ten million passengers in a year.
 - `name`, `zh` and `zhHant` name the airport. `city` holds the same three names for the city it serves, which can lie in another municipality or a neighboring country. A Chinese name that is not known repeats the English one.
 - `position` is a longitude and a latitude.
 - `brand` is the `id` of the operator in the brand directory, when it has an entry there.
