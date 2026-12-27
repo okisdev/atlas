@@ -1,6 +1,6 @@
 # Ruleset
 
-This repository publishes routing rules for Surge and mihomo, along with a service catalog that identifies domain owners and a brand directory with icons, merchant types and phone numbers. Both clients use the same source rules and profile order.
+This repository publishes routing rules for Surge and mihomo, along with a service catalog that identifies domain owners and a brand directory with icons, merchant types and phone numbers. Both clients use the same source rules and profile order. The brand directory can be explored on a map at [ruleset.harisfox.com](https://ruleset.harisfox.com/).
 
 ## Published rulesets
 
@@ -47,4 +47,17 @@ Edit the lists, services and protected hosts under `source/`. Run the build and 
 node scripts/build.mjs && node --test
 ```
 
-The build writes both client targets, the catalog, brand directory, carriers, icons, contacts, protected hosts and the manifest under `dist/`. The Worker bundles these files as static assets. Git ignores the generated files. Run `node scripts/build.mjs --check` to verify an existing output tree. [Source format](source/README.md)
+The build writes both client targets, the catalog, brand directory, carriers, icons, contacts, protected hosts and the manifest under `dist/`. The site build copies them next to the page under `out/`, which the Worker serves as static assets. Git ignores the generated files. Run `node scripts/build.mjs --check` to verify an existing output tree. [Source format](source/README.md)
+
+## Site
+
+`site/` holds the map. It reads `dist/`, so build that first.
+
+```sh
+node scripts/build.mjs && pnpm --filter ruleset-site dev
+```
+
+- A new subject is one more entry in `src/kinds.ts`, with map layers of its own when it has lines or points.
+- A new language is one more file in `src/words/` and one more entry in `src/language.ts`.
+- `trades.json` holds the English of every brand description. A test fails when one is missing.
+- `ground.mjs` cuts the base map in `public/ground/` from Natural Earth, which is in the public domain. Run it by hand after changing a layer.
