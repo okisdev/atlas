@@ -1,0 +1,5 @@
+{
+  "KUN": {"icao":"EYKA","type":"large","name":"Kaunas International Airport","zh":"考纳斯机场","zhHant":"考納斯機場","city":{"name":"Kaunas","zh":"考纳斯","zhHant":"考納斯"},"position":[24.0858,54.964]},
+  "PLQ": {"icao":"EYPA","type":"large","name":"Palanga International Airport","zh":"帕兰加国际机场","zhHant":"帕蘭加國際機場","city":{"name":"Palanga","zh":"帕兰加","zhHant":"帕蘭加"},"position":[21.0939,55.9732]},
+  "VNO": {"icao":"EYVI","type":"large","name":"Vilnius International Airport","zh":"维尔纽斯国际机场","zhHant":"維爾紐斯國際機場","city":{"name":"Vilnius","zh":"维尔纽斯","zhHant":"維爾紐斯"},"position":[25.2858,54.6341]}
+}

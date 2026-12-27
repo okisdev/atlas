@@ -1,0 +1,4 @@
+{
+  "TGD": {"icao":"LYPG","type":"large","name":"Podgorica Airport","zh":"波德戈里察国际机场","zhHant":"波德戈里察國際機場","city":{"name":"Podgorica","zh":"波德戈里察","zhHant":"波德戈里察"},"position":[19.2519,42.3594]},
+  "TIV": {"icao":"LYTV","type":"medium","name":"Tivat Airport","zh":"蒂瓦特机场","zhHant":"蒂瓦特機場","city":{"name":"Tivat","zh":"蒂瓦特","zhHant":"蒂瓦特"},"position":[18.7233,42.4047]}
+}

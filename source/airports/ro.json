@@ -1,0 +1,18 @@
+{
+  "ARW": {"icao":"LRAR","type":"medium","name":"Arad International Airport","zh":"阿拉德国际机场","zhHant":"阿拉德國際機場","city":{"name":"Arad","zh":"阿拉德","zhHant":"阿拉德"},"position":[21.2643,46.1761]},
+  "BAY": {"icao":"LRBM","type":"medium","name":"Maramureș International Airport","zh":"马拉穆列什国际机场","zhHant":"馬拉穆列什國際機場","city":{"name":"Baia Mare","zh":"巴亚马雷","zhHant":"巴亞馬雷"},"position":[23.4644,47.6584]},
+  "BBU": {"icao":"LRBS","type":"large","name":"Bucharest Băneasa Aurel Vlaicu International Airport","zh":"布加勒斯特伯尼亚萨-奥雷尔·弗拉伊库国际机场","zhHant":"布加勒斯特伯尼亞薩-奧雷爾·弗拉伊庫國際機場","city":{"name":"Bucharest","zh":"布加勒斯特","zhHant":"布加勒斯特"},"position":[26.1029,44.5031]},
+  "BCM": {"icao":"LRBC","type":"large","name":"Bacău George Enescu International Airport","zh":"巴克乌国际机场","zhHant":"巴克烏國際機場","city":{"name":"Bacău","zh":"巴克乌","zhHant":"巴克烏"},"position":[26.9103,46.5219]},
+  "CLJ": {"icao":"LRCL","type":"large","name":"Avram Iancu Cluj International Airport","zh":"克卢日国际机场","zhHant":"克盧日國際機場","city":{"name":"Cluj-Napoca","zh":"克卢日-纳波卡","zhHant":"克盧日-納波卡"},"position":[23.6857,46.786]},
+  "CND": {"icao":"LRCK","type":"large","name":"Mihail Kogălniceanu International Airport","zh":"米哈伊尔科格尔尼恰努国际机场","zhHant":"米哈伊爾-科格爾尼恰努國際機場","city":{"name":"Constanța","zh":"康斯坦察","zhHant":"康斯坦察"},"position":[28.4883,44.3622]},
+  "CRA": {"icao":"LRCV","type":"large","name":"Craiova International Airport","zh":"克拉约瓦机场","zhHant":"克拉約瓦機場","city":{"name":"Craiova","zh":"克拉约瓦","zhHant":"克拉約瓦"},"position":[23.8886,44.3181]},
+  "GHV": {"icao":"LRBV","type":"large","name":"Brașov-Ghimbav International Airport","zh":"布拉索夫-金巴夫国际机场","zhHant":"布拉索夫-金巴夫國際機場","city":{"name":"Brașov","zh":"布拉索夫","zhHant":"布拉索夫"},"position":[25.5229,45.7056]},
+  "IAS": {"icao":"LRIA","type":"large","name":"Iaşi International Airport","zh":"雅西机场","zhHant":"雅西機場","city":{"name":"Iaşi","zh":"雅西","zhHant":"雅西"},"position":[27.6214,47.1796]},
+  "OMR": {"icao":"LROD","type":"large","name":"Oradea International Airport","zh":"奥拉迪亚国际机场","zhHant":"奧拉迪亞國際機場","city":{"name":"Oradea","zh":"奥拉迪亚","zhHant":"奧拉迪亞"},"position":[21.9025,47.0253]},
+  "OTP": {"icao":"LROP","type":"large","name":"Bucharest Henri Coandă International Airport","zh":"布加勒斯特奥托佩尼-亨利·科安德国际机场","zhHant":"布加勒斯特奧托佩尼-亨利·科安德國際機場","city":{"name":"Bucharest","zh":"布加勒斯特","zhHant":"布加勒斯特"},"position":[26.1033,44.5718]},
+  "SBZ": {"icao":"LRSB","type":"large","name":"Sibiu International Airport","zh":"锡比乌机场","zhHant":"錫比烏機場","city":{"name":"Sibiu","zh":"锡比乌","zhHant":"錫比烏"},"position":[24.0867,45.7858]},
+  "SCV": {"icao":"LRSV","type":"large","name":"Suceava Ștefan cel Mare International Airport","zh":"苏恰瓦机场","zhHant":"蘇恰瓦機場","city":{"name":"Suceava","zh":"苏恰瓦","zhHant":"蘇齊化"},"position":[26.3541,47.6875]},
+  "SUJ": {"icao":"LRSM","type":"medium","name":"Satu Mare International Airport","zh":"萨图马雷机场","zhHant":"薩圖馬雷機場","city":{"name":"Satu Mare","zh":"萨图马雷","zhHant":"薩圖馬雷"},"position":[22.8857,47.7033]},
+  "TGM": {"icao":"LRTM","type":"medium","name":"Târgu Mureş Transilvania International Airport","zh":"特尔古穆列什国际机场","zhHant":"特爾古穆列什國際機場","city":{"name":"Targu-Mures","zh":"特尔古穆列什","zhHant":"特爾古穆列什"},"position":[24.4125,46.4677]},
+  "TSR": {"icao":"LRTR","type":"large","name":"Timișoara Traian Vuia International Airport","zh":"蒂米什瓦拉特拉伊安·维亚国际机场","zhHant":"蒂米什瓦拉特拉伊安·維亞國際機場","city":{"name":"Timişoara","zh":"蒂米什瓦拉","zhHant":"蒂米什瓦拉"},"position":[21.3379,45.8099]}
+}
