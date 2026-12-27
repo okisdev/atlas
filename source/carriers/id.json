@@ -344,11 +344,8 @@
     "access": [
       "satellite"
     ],
-    "asns": [
-      45700
-    ],
     "sources": [
-      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+      "https://starlink.com/"
     ],
     "checked": "2026-12-27"
   },
