@@ -64,6 +64,10 @@ Each kind of brand data has its own path and refers to services by `id`. Names, 
 
 Run `node scripts/carriers.mjs` to compare the carriers with their sources. It needs `pdftotext` from Poppler and prints JSON without changing files. `codes` lists what the ITU bulletins after the last one cited in `carriers/` add (`ADD`), withdraw (`SUP`) or rename (`LIR`), with the carrier that holds the code now. `networks` lists each AS number with at least one percent of a territory's users that is neither published nor in `unlisted.json`. Pass `--since` and a bulletin number to start elsewhere. Decide on each line, because a code can move to another company under the same name.
 
+## Airline review
+
+Run `node scripts/airlines.mjs` to read who holds each code in `airlines/` now. It prints JSON without changing files and accepts regions, such as `node scripts/airlines.mjs hk jp`, to read only those. `lost` lists the airlines with a code that nobody holds any more, which often means that they stopped flying or merged. `entries` gives the holder of every code. Compare each with the airline, because a code can pass to another company.
+
 ## Networks
 
 `networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Never edit these files. Run `node scripts/networks.mjs` to read them again from the pages of the services, which `scripts/networks.mjs` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
