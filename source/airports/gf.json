@@ -1,0 +1,5 @@
+{
+  "CAY": {"icao":"SOCA","type":"large","name":"Cayenne – Félix Eboué Airport","zh":"开云-罗尚博国际机场","zhHant":"開雲-羅尚博國際機場","city":{"name":"Cayenne","zh":"卡宴","zhHant":"皆因"},"position":[-52.3613,4.82]},
+  "LDX": {"icao":"SOOM","type":"medium","name":"Saint-Laurent-du-Maroni Airport","zh":"马罗尼河畔圣洛朗机场","zhHant":"馬羅尼河畔聖洛朗機場","city":{"name":"Saint-Laurent-du-Maroni","zh":"马罗尼河畔圣洛朗","zhHant":"馬羅尼河畔聖洛朗"},"position":[-54.035,5.4819]},
+  "MPY": {"icao":"SOOA","type":"medium","name":"Maripasoula Airport","zh":"马里帕苏拉机场","zhHant":"馬里帕蘇拉機場","city":{"name":"Maripasoula","zh":"马里帕苏拉","zhHant":"馬里帕蘇拉"},"position":[-54.0394,3.6559]}
+}

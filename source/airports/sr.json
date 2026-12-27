@@ -1,0 +1,8 @@
+{
+  "AGI": {"icao":"SMWA","type":"small","name":"Wageningen Airstrip","zh":"瓦赫宁恩机场","zhHant":"瓦赫寧恩機場","city":{"name":"Wageningen","zh":"瓦赫宁恩","zhHant":"瓦赫寧恩"},"position":[-56.6732,5.8413]},
+  "DRJ": {"icao":"SMDA","type":"small","name":"Drietabbetje Airport","zh":"德里塔贝切机场","zhHant":"德里塔貝切機場","city":{"name":"Drietabbetje","zh":"德里塔贝切","zhHant":"德里塔貝切"},"position":[-54.6728,4.1114]},
+  "EAX": {"icao":"SMEG","type":"medium","name":"Eduard Alexander Gummels Airport","zh":"Eduard Alexander Gummels Airport","zhHant":"Eduard Alexander Gummels Airport","city":{"name":"Paramaribo","zh":"帕拉马里博","zhHant":"巴拉馬利波"},"position":[-55.1895,5.8638]},
+  "MOJ": {"icao":"SMMO","type":"small","name":"Moengo Airstrip","zh":"Moengo Airstrip","zhHant":"Moengo Airstrip","city":{"name":"Moengo","zh":"Moengo","zhHant":"Moengo"},"position":[-54.4003,5.6076]},
+  "ORG": {"icao":"SMZO","type":"small","name":"Zorg en Hoop Airport","zh":"佐格恩胡普机场","zhHant":"關懷與希望機場","city":{"name":"Paramaribo","zh":"帕拉马里博","zhHant":"巴拉馬利波"},"position":[-55.1923,5.8112]},
+  "PBM": {"icao":"SMJP","type":"large","name":"Johan Adolf Pengel International Airport","zh":"约翰·阿道夫·彭格尔国际机场","zhHant":"約翰·阿道夫·彭格爾國際機場","city":{"name":"Paramaribo","zh":"帕拉马里博","zhHant":"巴拉馬利波"},"position":[-55.1878,5.4528]}
+}

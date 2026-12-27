@@ -1,0 +1,4 @@
+{
+  "SLU": {"icao":"TLPC","type":"medium","name":"George F. L. Charles Airport","zh":"乔治·查尔斯机场","zhHant":"喬治·查爾斯機場","city":{"name":"Castries","zh":"卡斯特里","zhHant":"卡斯特里"},"position":[-60.9929,14.0202]},
+  "UVF": {"icao":"TLPL","type":"large","name":"Hewanorra International Airport","zh":"圣卢西亚机场","zhHant":"聖露西亞機場","city":{"name":"Vieux Fort","zh":"伯堡","zhHant":"伯堡"},"position":[-60.9526,13.7332]}
+}
