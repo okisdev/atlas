@@ -1,0 +1,11 @@
+{
+  "star-marianas-air": {
+    "iata": [
+      "S2"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S2"
+    ],
+    "checked": "2026-12-27"
+  }
+}

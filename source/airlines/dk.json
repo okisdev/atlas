@@ -38,6 +38,16 @@
     ],
     "checked": "2026-12-27"
   },
+  "maersk-air-cargo": {
+    "cargo": true,
+    "iata": [
+      "DJ"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DJ"
+    ],
+    "checked": "2026-12-27"
+  },
   "sun-air": {
     "iata": [
       "EZ"

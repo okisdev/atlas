@@ -61,6 +61,16 @@
     ],
     "checked": "2026-12-27"
   },
+  "black-stone-airlines": {
+    "cargo": true,
+    "iata": [
+      "MI"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MI"
+    ],
+    "checked": "2026-12-27"
+  },
   "citilink": {
     "iata": [
       "QG"
@@ -71,6 +81,15 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QG"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flyjaya": {
+    "iata": [
+      "KS"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KS"
     ],
     "checked": "2026-12-27"
   },

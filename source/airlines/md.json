@@ -13,6 +13,19 @@
     ],
     "checked": "2026-12-27"
   },
+  "fly-pro": {
+    "iata": [
+      "FP"
+    ],
+    "icao": [
+      "PVV"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FP"
+    ],
+    "checked": "2026-12-27"
+  },
   "flyone": {
     "iata": [
       "5F"

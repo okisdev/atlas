@@ -38,6 +38,15 @@
     ],
     "checked": "2026-12-27"
   },
+  "fly-ghadames": {
+    "iata": [
+      "NJ"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NJ"
+    ],
+    "checked": "2026-12-27"
+  },
   "fly-oya": {
     "iata": [
       "YI"
@@ -75,6 +84,15 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LN"
+    ],
+    "checked": "2026-12-27"
+  },
+  "libyan-express": {
+    "iata": [
+      "LB"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LB"
     ],
     "checked": "2026-12-27"
   },

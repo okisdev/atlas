@@ -25,5 +25,19 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GF"
     ],
     "checked": "2026-12-27"
+  },
+  "texel-air-australasia": {
+    "cargo": true,
+    "iata": [
+      "XL"
+    ],
+    "icao": [
+      "XLR"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=XL"
+    ],
+    "checked": "2026-12-27"
   }
 }

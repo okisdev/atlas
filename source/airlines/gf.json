@@ -1,0 +1,11 @@
+{
+  "guyane-fly": {
+    "iata": [
+      "G8"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=G8"
+    ],
+    "checked": "2026-12-27"
+  }
+}

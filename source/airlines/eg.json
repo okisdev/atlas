@@ -25,6 +25,16 @@
     ],
     "checked": "2026-12-27"
   },
+  "air-master": {
+    "cargo": true,
+    "iata": [
+      "MR"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MR"
+    ],
+    "checked": "2026-12-27"
+  },
   "almasria-universal-airlines": {
     "iata": [
       "UJ"
@@ -101,6 +111,28 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=UF"
+    ],
+    "checked": "2026-12-27"
+  },
+  "red-sea-airlines": {
+    "iata": [
+      "4S"
+    ],
+    "icao": [
+      "RSX"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4S"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-vision-airlines": {
+    "iata": [
+      "0S"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=0S"
     ],
     "checked": "2026-12-27"
   },

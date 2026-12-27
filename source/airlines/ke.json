@@ -1,10 +1,14 @@
 {
   "748-air-services": {
+    "iata": [
+      "HJ"
+    ],
     "icao": [
       "IHO"
     ],
     "sources": [
-      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HJ"
     ],
     "checked": "2026-12-27"
   },
@@ -80,6 +84,15 @@
     ],
     "checked": "2026-12-27"
   },
+  "jubba-airways": {
+    "icao": [
+      "JBW"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
+    ],
+    "checked": "2026-12-27"
+  },
   "kenya-airways": {
     "iata": [
       "KQ"
@@ -148,6 +161,16 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=OW"
+    ],
+    "checked": "2026-12-27"
+  },
+  "transafrican-air": {
+    "cargo": true,
+    "iata": [
+      "TA"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TA"
     ],
     "checked": "2026-12-27"
   }

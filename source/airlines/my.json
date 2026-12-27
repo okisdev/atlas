@@ -28,6 +28,15 @@
     ],
     "checked": "2026-12-27"
   },
+  "ascend-airways": {
+    "iata": [
+      "AU"
+    ],
+    "sources": [
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AU"
+    ],
+    "checked": "2026-12-27"
+  },
   "batik-air": {
     "iata": [
       "OD"
@@ -80,6 +89,20 @@
     ],
     "checked": "2026-12-27"
   },
+  "mjets-air": {
+    "cargo": true,
+    "iata": [
+      "WW"
+    ],
+    "icao": [
+      "KXP"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WW"
+    ],
+    "checked": "2026-12-27"
+  },
   "my-jet-xpress-airlines": {
     "cargo": true,
     "icao": [
@@ -101,6 +124,20 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TH"
+    ],
+    "checked": "2026-12-27"
+  },
+  "world-cargo-airlines": {
+    "cargo": true,
+    "iata": [
+      "3G"
+    ],
+    "icao": [
+      "WCM"
+    ],
+    "sources": [
+      "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3G"
     ],
     "checked": "2026-12-27"
   }
