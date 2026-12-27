@@ -246,5 +246,15 @@
       "source": "https://www.mhnet.com.br/contatos",
       "checked": "2026-12-27"
     }
+  ],
+  "sercomtel": [
+    {
+      "number": "1051",
+      "use": [
+        "support"
+      ],
+      "source": "https://aplweb.sercomtel.com.br/areaCliente/home.do",
+      "checked": "2026-12-27"
+    }
   ]
 }

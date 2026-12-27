@@ -88,5 +88,33 @@
       "source": "https://zuku.co.ke/contact",
       "checked": "2026-12-27"
     }
+  ],
+  "faiba": [
+    {
+      "number": "0747585100",
+      "use": [
+        "support"
+      ],
+      "source": "https://jtl.co.ke/contact",
+      "checked": "2026-12-27"
+    }
+  ],
+  "telkom-ke": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://telkom.co.ke/help-center/contact-us/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0202221000",
+      "use": [
+        "support"
+      ],
+      "source": "https://telkom.co.ke/help-center/contact-us/",
+      "checked": "2026-12-27"
+    }
   ]
 }

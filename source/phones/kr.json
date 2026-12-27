@@ -92,5 +92,51 @@
       "source": "https://woorimobile.kr/",
       "checked": "2026-12-27"
     }
+  ],
+  "kt": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kt.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "lg-uplus": [
+    {
+      "number": "15440010",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.lguplus.mobile.cs&hl=en&gl=kr",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "114",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.lguplus.mobile.cs&hl=en&gl=kr",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sk-telecom": [
+    {
+      "number": "114",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tworld.co.kr/poc/html/center/CS3.1.6.1T.html",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0800116000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tworld.co.kr/poc/html/center/CS3.1.6.1T.html",
+      "checked": "2026-12-27"
+    }
   ]
 }

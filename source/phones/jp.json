@@ -258,5 +258,79 @@
       "source": "https://www.sakuramobile.jp/contact/",
       "checked": "2026-12-27"
     }
+  ],
+  "au-kddi": [
+    {
+      "number": "157",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.au.com/english/support/faq/customer-center/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "00777111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.au.com/english/support/faq/customer-center/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ntt-docomo": [
+    {
+      "number": "151",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.docomo.ne.jp/support/inquiry/call_reservation/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0120800000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.docomo.ne.jp/support/inquiry/call_reservation/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "rakuten-mobile": [
+    {
+      "number": "05054344653",
+      "use": [
+        "support"
+      ],
+      "source": "https://network.mobile.rakuten.co.jp/support/inquiry/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "softbank": [
+    {
+      "number": "157",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.softbank.jp/en/mobile/support/contact/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "08009190157",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.softbank.jp/en/mobile/support/contact/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "uq-wimax": [
+    {
+      "number": "0120929777",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.uqwimax.jp/wimax/support/contact/",
+      "checked": "2026-12-27"
+    }
   ]
 }

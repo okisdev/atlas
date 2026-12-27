@@ -793,6 +793,14 @@
   ],
   "sun-mobile": [
     {
+      "number": "1728989",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sunmobile.com.hk/customerservice/174.jhtml",
+      "checked": "2026-12-27"
+    },
+    {
       "number": "1728942",
       "use": [
         "support"
@@ -868,6 +876,16 @@
         "support"
       ],
       "source": "https://www.ofca.gov.hk/en/consumer_focus/guide/hot_topics/sim_registration/reference_guide/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "netvigator": [
+    {
+      "number": "1000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.netvigator.com/eng/aboutus/contact-us.html",
       "checked": "2026-12-27"
     }
   ]

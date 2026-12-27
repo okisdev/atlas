@@ -48,5 +48,15 @@
       "source": "https://telecommongolia.mn/",
       "checked": "2026-12-27"
     }
+  ],
+  "mobicom-mn": [
+    {
+      "number": "2222",
+      "use": [
+        "support"
+      ],
+      "source": "https://support.mobicom.mn/",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -38,5 +38,59 @@
       "source": "https://wicam.com.kh/",
       "checked": "2026-12-27"
     }
+  ],
+  "cellcard": [
+    {
+      "number": "012812812",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cellcard.com.kh/en/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1204",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cellcard.com.kh/en/contact-us",
+      "checked": "2026-12-27"
+    }
+  ],
+  "metfone": [
+    {
+      "number": "1204",
+      "use": [
+        "support"
+      ],
+      "source": "https://metfone.com.kh/kh",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0979097097",
+      "use": [
+        "support"
+      ],
+      "source": "https://metfone.com.kh/kh",
+      "checked": "2026-12-27"
+    }
+  ],
+  "smart-kh": [
+    {
+      "number": "010200888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.smart.com.kh/contact-us",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "1204",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.smart.com.kh/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

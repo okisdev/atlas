@@ -26,5 +26,15 @@
       "source": "https://webstore.digicel.fr/fr/page/contactez-nous",
       "checked": "2026-12-27"
     }
+  ],
+  "free-caraibe": [
+    {
+      "number": "3244",
+      "use": [
+        "support"
+      ],
+      "source": "https://caraibe.free.fr/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }

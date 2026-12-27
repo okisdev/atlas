@@ -38,5 +38,25 @@
       "source": "https://www.mixvoip.com/contact/support/",
       "checked": "2026-12-27"
     }
+  ],
+  "orange-lu": [
+    {
+      "number": "80061606",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.orange.myorange.lu&hl=en&gl=lu",
+      "checked": "2026-12-27"
+    }
+  ],
+  "post-lu": [
+    {
+      "number": "80028004",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.post.lu/fr/particuliers/infos-aide/contactez-nous",
+      "checked": "2026-12-27"
+    }
   ]
 }

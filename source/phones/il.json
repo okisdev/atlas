@@ -48,5 +48,15 @@
       "source": "https://freetelecom.co.il/",
       "checked": "2026-12-27"
     }
+  ],
+  "hot-mobile-il": [
+    {
+      "number": "0535003000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hotmobile.co.il/ServiceSupport/Pages/Contact-Us.aspx",
+      "checked": "2026-12-27"
+    }
   ]
 }

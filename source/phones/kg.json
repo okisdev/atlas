@@ -76,5 +76,23 @@
       "source": "https://skynet.kg/about#contacts",
       "checked": "2026-12-27"
     }
+  ],
+  "o-kg": [
+    {
+      "number": "9999",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=kg.o.nurtelecom&hl=en&gl=kg",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "0700000999",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=kg.o.nurtelecom&hl=en&gl=kg",
+      "checked": "2026-12-27"
+    }
   ]
 }

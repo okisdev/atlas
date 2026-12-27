@@ -136,5 +136,33 @@
       "source": "https://wavenet-lb.net/",
       "checked": "2026-12-27"
     }
+  ],
+  "alfa-lb": [
+    {
+      "number": "111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.alfa.com.lb/",
+      "checked": "2026-12-27"
+    },
+    {
+      "number": "03391111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.alfa.com.lb/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "touch-lb": [
+    {
+      "number": "03800111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.touch.com.lb/en/contact-us",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -18,5 +18,25 @@
       "source": "https://www.jenny.co.ls/",
       "checked": "2026-12-27"
     }
+  ],
+  "econet-ls": [
+    {
+      "number": "100",
+      "use": [
+        "support"
+      ],
+      "source": "https://etl.co.ls/contact-us/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "vodacom-ls": [
+    {
+      "number": "114",
+      "use": [
+        "support"
+      ],
+      "source": "https://play.google.com/store/apps/details?id=com.vodafone.mpesa.ls&hl=en&gl=ls",
+      "checked": "2026-12-27"
+    }
   ]
 }

@@ -18,5 +18,15 @@
       "source": "https://www.simbanet.net/contact-simbanet",
       "checked": "2026-12-27"
     }
+  ],
+  "zero2-mw": [
+    {
+      "number": "222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.access.mw/",
+      "checked": "2026-12-27"
+    }
   ]
 }

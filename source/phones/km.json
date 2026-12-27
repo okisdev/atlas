@@ -1,0 +1,22 @@
+{
+  "comores-telecom": [
+    {
+      "number": "312",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.comorestelecom.km/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "yas-km": [
+    {
+      "number": "400",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yas.km/",
+      "checked": "2026-12-27"
+    }
+  ]
+}

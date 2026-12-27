@@ -8,5 +8,15 @@
       "source": "https://www.thecable.net/",
       "checked": "2026-12-27"
     }
+  ],
+  "digicel": [
+    {
+      "number": "8697628500",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.digicelgroup.com/kn/en/contact",
+      "checked": "2026-12-27"
+    }
   ]
 }
