@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "agl-energy",
+    "name": "AGL Energy",
+    "zh": "AGL Energy",
+    "zhHant": "AGL Energy"
+  },
+  "services": [
+    {
+      "id": "agl-au",
+      "name": "AGL",
+      "zh": "AGL",
+      "zhHant": "AGL",
+      "category": "lifestyle",
+      "names": [
+        "agl.com.au"
+      ]
+    },
+    {
+      "id": "southern-phone",
+      "name": "Southern Phone",
+      "zh": "Southern Phone",
+      "zhHant": "Southern Phone",
+      "category": "lifestyle",
+      "names": [
+        "southernphone.com.au"
+      ]
+    }
+  ]
+}

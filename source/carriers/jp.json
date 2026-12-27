@@ -1,0 +1,892 @@
+{
+  "aeon-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi"
+    ],
+    "sources": [
+      "https://aeonmobile.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ahamo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "sources": [
+      "https://ahamo.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "arteria-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      2519,
+      17506
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "asahi-net": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "asns": [
+      4685
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "at-t-com": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://t-com.ne.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "au-kddi": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "44050",
+      "44051",
+      "44052",
+      "44053",
+      "44054",
+      "44055"
+    ],
+    "asns": [
+      2516
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1320-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "b-mobile-jp": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "softbank"
+    ],
+    "sources": [
+      "https://bmobile.ne.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bbiq": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7679
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bic-sim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi"
+    ],
+    "sources": [
+      "https://bicsim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "biglobe": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "au-kddi",
+      "ntt-docomo"
+    ],
+    "asns": [
+      2518
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cable-media-waiwai": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://wainet.co.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cable-net-296": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://catv296.co.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cmlink": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "sources": [
+      "https://cmlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cnci": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9354
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "commufa": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      18126
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cuniq-jp": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://cuniq.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dti-jp": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "sources": [
+      "https://dti.co.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eo-hikari": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      17511
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "flets": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://flets.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gmo-tokutoku-bb": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gmobb.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gtn-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://gtn-mobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hi-ho": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://hi-ho.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "his-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "softbank"
+    ],
+    "sources": [
+      "https://his-mobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iij": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi"
+    ],
+    "asns": [
+      2497
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "iijmio": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi"
+    ],
+    "plmns": [
+      "44003"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "itec-hankyu-hanshin": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7524
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "itscom": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "asns": [
+      9365
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "janis-jp": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://janis.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "japan-wireless": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://japan-wireless.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jcom-jp": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "au-kddi"
+    ],
+    "asns": [
+      4721,
+      9617,
+      9824
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "katch": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "441205"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kcn-jp": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "asns": [
+      18081
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "libmo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "sources": [
+      "https://libmo.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "linemo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "softbank"
+    ],
+    "sources": [
+      "https://linemo.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "linksmate": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "sources": [
+      "https://linksmate.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mega-egg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7670,
+      18144
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mineo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi",
+      "softbank"
+    ],
+    "sources": [
+      "https://mineo.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "misora-connect": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "plmns": [
+      "44009"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1326-2025-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobal": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "softbank"
+    ],
+    "sources": [
+      "https://mobal.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nifmo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "sources": [
+      "https://nifmo.nifty.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nifty-jp": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://nifty.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nihon-tsushin": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "plmns": [
+      "44024"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1304-2024-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nippon-sim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://nipponsim.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ntt-docomo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "44010"
+    ],
+    "asns": [
+      9605
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ntt-docomo-business": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ntt.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nttpc": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      2514
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nuro": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi",
+      "softbank"
+    ],
+    "sources": [
+      "https://nuro.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ocn-jp": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      4713
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pikara": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "au-kddi",
+      "ntt-docomo",
+      "softbank"
+    ],
+    "asns": [
+      7522
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "povo": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "au-kddi"
+    ],
+    "sources": [
+      "https://povo.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "qtmobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "au-kddi",
+      "ntt-docomo",
+      "softbank"
+    ],
+    "sources": [
+      "https://qtmobile.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rakuten-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "44011"
+    ],
+    "asns": [
+      138384
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rocket-mobile-jp": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi",
+      "softbank"
+    ],
+    "sources": [
+      "https://rokemoba.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sakura-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "sources": [
+      "https://sakuramobile.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-perfect-jsat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://skyperfectjsat.space/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "so-net-jp": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      2527
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "softbank": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "44020",
+      "44021"
+    ],
+    "asns": [
+      17676
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "soracom": {
+    "access": [
+      "mobile",
+      "satellite"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo",
+      "au-kddi"
+    ],
+    "plmns": [
+      "441200"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tokai-communications": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      10010
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tone-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "sources": [
+      "https://tone.ne.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uq-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "au-kddi"
+    ],
+    "sources": [
+      "https://uqmobile.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uq-wimax": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "plmns": [
+      "44001"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wi2": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wi2.co.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wireless-city-planning": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "44005"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ymobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "softbank"
+    ],
+    "sources": [
+      "https://ymobile.jp/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yu-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ntt-docomo"
+    ],
+    "sources": [
+      "https://yumobile.jp/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "3bb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45758,
+      138524
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ais": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "52001",
+      "52003"
+    ],
+    "asns": [
+      45458,
+      131445,
+      133481
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cmlink": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://cmlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dtac": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "52005",
+      "52018"
+    ],
+    "asns": [
+      24378
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "finn-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "dtac"
+    ],
+    "sources": [
+      "https://finnmobile.io/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gomo-th": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ais"
+    ],
+    "sources": [
+      "https://gomo.th/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gulf-space-technology": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://gulfspacetech.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "interlink-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://interlinktelecom.co.th/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jastel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://jastel.co.th/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "my-by-nt": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "52002"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nt-th": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      4651,
+      23969,
+      131090
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pacific-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://pacificinternet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "penguin-sim": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://penguinsim.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "symphony-th": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://symphony.net.th/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "true-th": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "52004",
+      "52099"
+    ],
+    "asns": [
+      17552,
+      132618
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "uih-th": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://uih.co.th/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

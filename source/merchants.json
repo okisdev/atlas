@@ -19443,6 +19443,5845 @@
     "zynga": {
       "type": "gaming",
       "about": "手机游戏"
+    },
+    "progresif": {
+      "type": "telecom",
+      "about": "文莱的虚拟运营商",
+      "aliases": [
+        "Progresif Cellular",
+        "PCSB"
+      ]
+    },
+    "unn-bn": {
+      "type": "telecom",
+      "about": "文莱的运营商",
+      "aliases": [
+        "UNN"
+      ]
+    },
+    "dst-bn": {
+      "type": "telecom",
+      "about": "文莱的虚拟运营商",
+      "aliases": [
+        "Datastream Digital",
+        "Data Stream Technology"
+      ]
+    },
+    "imagine-bn": {
+      "type": "telecom",
+      "about": "文莱的虚拟运营商",
+      "aliases": [
+        "TelBru",
+        "Telekom Brunei"
+      ]
+    },
+    "jd-mobile": {
+      "type": "telecom",
+      "about": "内地的虚拟运营商"
+    },
+    "mi-mobile": {
+      "type": "telecom",
+      "about": "内地的虚拟运营商",
+      "aliases": [
+        "Mi Mobile"
+      ]
+    },
+    "share-communication": {
+      "type": "telecom",
+      "about": "内地的虚拟运营商"
+    },
+    "dijia": {
+      "type": "telecom",
+      "about": "内地的虚拟运营商",
+      "aliases": [
+        "D.Phone",
+        "Dixintong",
+        "迪信通"
+      ]
+    },
+    "nihao-mobile": {
+      "type": "telecom",
+      "about": "内地的虚拟运营商"
+    },
+    "sinnet": {
+      "type": "telecom",
+      "about": "内地的宽带",
+      "aliases": [
+        "Beijing Sinnet Technology"
+      ]
+    },
+    "hna-telecom": {
+      "type": "telecom",
+      "about": "内地的虚拟运营商"
+    },
+    "topway-cn": {
+      "type": "telecom",
+      "about": "内地的宽带"
+    },
+    "gehua-cable": {
+      "type": "telecom",
+      "about": "内地的宽带"
+    },
+    "jiangsu-cable": {
+      "type": "telecom",
+      "about": "内地的宽带"
+    },
+    "wasu": {
+      "type": "telecom",
+      "about": "内地的宽带"
+    },
+    "great-wall-broadband": {
+      "type": "telecom",
+      "about": "内地的宽带",
+      "aliases": [
+        "GWBN"
+      ]
+    },
+    "china-satcom": {
+      "type": "telecom",
+      "about": "内地的卫星通信"
+    },
+    "snail-mobile": {
+      "type": "telecom",
+      "about": "内地的虚拟运营商"
+    },
+    "funtalk": {
+      "type": "telecom",
+      "about": "内地的虚拟运营商"
+    },
+    "netvigator": {
+      "type": "telecom",
+      "about": "香港的宽带"
+    },
+    "pccw-global": {
+      "type": "telecom",
+      "about": "香港的宽带"
+    },
+    "1010-hk": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "1010 Hong Kong"
+      ]
+    },
+    "sun-mobile": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "New World Mobility",
+        "Flex Mobile"
+      ]
+    },
+    "citic-telecom": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "CITIC Telecom 1616"
+      ]
+    },
+    "citic-telecom-cpc": {
+      "type": "telecom",
+      "about": "香港的宽带"
+    },
+    "sosim": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商"
+    },
+    "birdie-hk": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商"
+    },
+    "valuegb": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商"
+    },
+    "cuniq-hk": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "China Unicom Hong Kong"
+      ]
+    },
+    "china-unicom-global": {
+      "type": "telecom",
+      "about": "香港的宽带"
+    },
+    "1global": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "Truphone"
+      ]
+    },
+    "chkt": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "CHKT"
+      ]
+    },
+    "china-mobile-international": {
+      "type": "telecom",
+      "about": "香港的宽带",
+      "aliases": [
+        "CMI"
+      ]
+    },
+    "multibyte": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "Multibyte Info Technology"
+      ]
+    },
+    "esender": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商"
+    },
+    "ctexcel-hk": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "CTExcel Hong Kong",
+        "China Telecom Global"
+      ]
+    },
+    "webbing": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "imc-networks-hk": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商"
+    },
+    "info-rainbow": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "GTI (HK)"
+      ]
+    },
+    "kartu-asik": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "Kartu As 2in1",
+        "Telin Hong Kong"
+      ]
+    },
+    "happy-telecom-hk": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "Future Power International"
+      ]
+    },
+    "luckysim": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "Amoeba",
+        "Lucky2",
+        "Call2Love"
+      ]
+    },
+    "more-mobile-hk": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "More Telecom",
+        "Mass Telecom"
+      ]
+    },
+    "shinetown": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商"
+    },
+    "jetso-mobile": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商"
+    },
+    "sct-hk": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "SCT"
+      ]
+    },
+    "billion-connect": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商",
+      "aliases": [
+        "BC SIM"
+      ]
+    },
+    "eaglesim": {
+      "type": "telecom",
+      "about": "香港的虚拟运营商"
+    },
+    "psn-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的卫星通信",
+      "aliases": [
+        "PSN"
+      ]
+    },
+    "ubiqu": {
+      "type": "telecom",
+      "about": "印度尼西亚的卫星通信"
+    },
+    "indosat": {
+      "type": "telecom",
+      "about": "印度尼西亚的运营商",
+      "aliases": [
+        "Indosat",
+        "IOH",
+        "Indosat Ooredoo"
+      ]
+    },
+    "im3": {
+      "type": "telecom",
+      "about": "印度尼西亚的虚拟运营商",
+      "aliases": [
+        "Indosat IM3",
+        "IM3 Ooredoo"
+      ]
+    },
+    "tri-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的运营商",
+      "aliases": [
+        "3 Indonesia",
+        "Hutchison 3 Indonesia"
+      ]
+    },
+    "indosat-hifi": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "MNC Play"
+      ]
+    },
+    "smartfren": {
+      "type": "telecom",
+      "about": "印度尼西亚的运营商",
+      "aliases": [
+        "Mobile-8",
+        "Fren",
+        "Hepi"
+      ]
+    },
+    "telkomsel": {
+      "type": "telecom",
+      "about": "印度尼西亚的运营商",
+      "aliases": [
+        "Telekomunikasi Selular",
+        "simPATI",
+        "Telkomsel Halo"
+      ]
+    },
+    "byu-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的虚拟运营商"
+    },
+    "telkom-indonesia": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Telekomunikasi Indonesia",
+        "Telkomnet"
+      ]
+    },
+    "indihome": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带"
+    },
+    "telkomsat": {
+      "type": "telecom",
+      "about": "印度尼西亚的卫星通信"
+    },
+    "telin": {
+      "type": "telecom",
+      "about": "印度尼西亚、新加坡的宽带",
+      "aliases": [
+        "Telekomunikasi Indonesia International"
+      ]
+    },
+    "telin-my": {
+      "type": "telecom",
+      "about": "马来西亚的虚拟运营商",
+      "aliases": [
+        "Kartu As Malaysia"
+      ]
+    },
+    "xl-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的运营商",
+      "aliases": [
+        "XL Axiata",
+        "XL Prioritas"
+      ]
+    },
+    "weave-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Integrasi Jaringan Ekosistem"
+      ]
+    },
+    "xl-home": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "XL SATU",
+        "First Media",
+        "FastNet"
+      ]
+    },
+    "axis-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的虚拟运营商"
+    },
+    "myrepublic-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Eka Mas Republik"
+      ]
+    },
+    "wireless-indonesia": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "WIN"
+      ]
+    },
+    "biznet-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Biznet Home",
+        "Biznet Networks"
+      ]
+    },
+    "iconnet": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "PLN Icon Plus",
+        "Indonesia Comnets Plus"
+      ]
+    },
+    "nap-info": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "NAP Info Lintas Nusa",
+        "Matrix NAP Info"
+      ]
+    },
+    "moratelindo": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Mora Telematika Indonesia",
+        "CepatNet"
+      ]
+    },
+    "oxygen-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带"
+    },
+    "cbn-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Cyberindo Aditama",
+        "CBN Fiber"
+      ]
+    },
+    "gmdp": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "GMDP"
+      ]
+    },
+    "lintas-data-prima": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "LDP"
+      ]
+    },
+    "data-buana-nusantara": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "DBN"
+      ]
+    },
+    "link-net-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带"
+    },
+    "viberlink": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Telemedia Komunikasi Pratama"
+      ]
+    },
+    "starnet-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Cemerlang Multimedia"
+      ]
+    },
+    "lintas-jaringan-nusantara": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "LJN"
+      ]
+    },
+    "hspnet": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Parsaoran Global Datatrans"
+      ]
+    },
+    "faznet": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Mitra Lintas Multimedia"
+      ]
+    },
+    "tachyon-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Remala Abadi"
+      ]
+    },
+    "intelmedia-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Indo Telemedia Solusi"
+      ]
+    },
+    "megadata-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带",
+      "aliases": [
+        "Mega Artha Lintas Data"
+      ]
+    },
+    "balifiber": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带"
+    },
+    "fiberstar-id": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带"
+    },
+    "bnetfit": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带"
+    },
+    "iforte": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带"
+    },
+    "indonet": {
+      "type": "telecom",
+      "about": "印度尼西亚的宽带"
+    },
+    "iij": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "IIJ"
+      ]
+    },
+    "wireless-city-planning": {
+      "type": "telecom",
+      "about": "日本的运营商",
+      "aliases": [
+        "WCP"
+      ]
+    },
+    "misora-connect": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "Marubeni Network Solutions"
+      ]
+    },
+    "ahamo": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "rakuten-mobile": {
+      "type": "telecom",
+      "about": "日本的运营商"
+    },
+    "linemo": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "ymobile": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "Ymobile",
+        "EMOBILE",
+        "Willcom"
+      ]
+    },
+    "nihon-tsushin": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "Japan Communications",
+        "JCI"
+      ]
+    },
+    "b-mobile-jp": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "soracom": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "katch": {
+      "type": "telecom",
+      "about": "日本的运营商"
+    },
+    "povo": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "uq-mobile": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "uq-wimax": {
+      "type": "telecom",
+      "about": "日本的运营商",
+      "aliases": [
+        "UQ Communications"
+      ]
+    },
+    "jcom-jp": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "JCOM",
+        "J:COM MOBILE",
+        "ZAQ",
+        "JCN"
+      ]
+    },
+    "biglobe": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "BIGLOBE Mobile"
+      ]
+    },
+    "ocn-jp": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "Open Computer Network"
+      ]
+    },
+    "ntt-docomo-business": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "NTT Communications"
+      ]
+    },
+    "flets": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "NTT East",
+        "NTT West"
+      ]
+    },
+    "eo-hikari": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "OPTAGE",
+        "K-Opticom"
+      ]
+    },
+    "mineo": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "so-net-jp": {
+      "type": "telecom",
+      "about": "日本的宽带"
+    },
+    "nuro": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "NURO Hikari",
+        "NURO Mobile"
+      ]
+    },
+    "commufa": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "Chubu Telecommunications",
+        "CTC"
+      ]
+    },
+    "arteria-networks": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "VECTANT",
+        "UCOM",
+        "UCOM Hikari"
+      ]
+    },
+    "tokai-communications": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "TOKAI Network Club",
+        "TNC"
+      ]
+    },
+    "at-t-com": {
+      "type": "telecom",
+      "about": "日本的宽带"
+    },
+    "libmo": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "bbiq": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "QTnet"
+      ]
+    },
+    "qtmobile": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "asahi-net": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "ASAHI Net LTE"
+      ]
+    },
+    "pikara": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "STNet",
+        "Pikara Mobile"
+      ]
+    },
+    "kcn-jp": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "KCN"
+      ]
+    },
+    "cnci": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "CNCI"
+      ]
+    },
+    "mega-egg": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "Enecom"
+      ]
+    },
+    "itec-hankyu-hanshin": {
+      "type": "telecom",
+      "about": "日本的宽带"
+    },
+    "itscom": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "its communications"
+      ]
+    },
+    "nttpc": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "InfoSphere"
+      ]
+    },
+    "aeon-mobile": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "linksmate": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "yu-mobile": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "tone-mobile": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "his-mobile": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "bic-sim": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "nifty-jp": {
+      "type": "telecom",
+      "about": "日本的宽带"
+    },
+    "nifmo": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "rocket-mobile-jp": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "sakura-mobile": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "mobal": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "japan-wireless": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "gmo-tokutoku-bb": {
+      "type": "telecom",
+      "about": "日本的宽带"
+    },
+    "hi-ho": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "dti-jp": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "Dream Train Internet"
+      ]
+    },
+    "sky-perfect-jsat": {
+      "type": "telecom",
+      "about": "日本的卫星通信"
+    },
+    "cable-media-waiwai": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "cable-net-296": {
+      "type": "telecom",
+      "about": "日本的宽带"
+    },
+    "janis-jp": {
+      "type": "telecom",
+      "about": "日本的宽带"
+    },
+    "cellcard": {
+      "type": "telecom",
+      "about": "柬埔寨的运营商",
+      "aliases": [
+        "CamGSM",
+        "Mobitel Cambodia"
+      ]
+    },
+    "smart-kh": {
+      "type": "telecom",
+      "about": "柬埔寨的运营商",
+      "aliases": [
+        "Smart Axiata",
+        "Hello Axiata"
+      ]
+    },
+    "metfone": {
+      "type": "telecom",
+      "about": "柬埔寨的运营商",
+      "aliases": [
+        "Viettel Cambodia"
+      ]
+    },
+    "mekongnet": {
+      "type": "telecom",
+      "about": "柬埔寨的宽带",
+      "aliases": [
+        "Angkor Data Communication"
+      ]
+    },
+    "ezecom": {
+      "type": "telecom",
+      "about": "柬埔寨的宽带"
+    },
+    "cogetel": {
+      "type": "telecom",
+      "about": "柬埔寨的宽带",
+      "aliases": [
+        "Online Cambodia"
+      ]
+    },
+    "sinet-kh": {
+      "type": "telecom",
+      "about": "柬埔寨的宽带"
+    },
+    "today-internet": {
+      "type": "telecom",
+      "about": "柬埔寨的宽带",
+      "aliases": [
+        "Today Communication"
+      ]
+    },
+    "wicam": {
+      "type": "telecom",
+      "about": "柬埔寨的宽带"
+    },
+    "telecom-cambodia": {
+      "type": "telecom",
+      "about": "柬埔寨的宽带"
+    },
+    "ppctv": {
+      "type": "telecom",
+      "about": "柬埔寨的宽带",
+      "aliases": [
+        "Phnom Penh Cable TV"
+      ]
+    },
+    "star-jv-kp": {
+      "type": "telecom",
+      "about": "朝鲜的宽带",
+      "aliases": [
+        "Star JV"
+      ]
+    },
+    "globalstar": {
+      "type": "telecom",
+      "about": "全球的卫星通信"
+    },
+    "tplus-kr": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商",
+      "aliases": [
+        "Korea Cable Telecom",
+        "KCT"
+      ]
+    },
+    "sk-broadband": {
+      "type": "telecom",
+      "about": "韩国的宽带",
+      "aliases": [
+        "SKB",
+        "B tv",
+        "T-broad"
+      ]
+    },
+    "dlive-kr": {
+      "type": "telecom",
+      "about": "韩国的宽带",
+      "aliases": [
+        "C&M"
+      ]
+    },
+    "kt-m-mobile": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商"
+    },
+    "sk-7mobile": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商",
+      "aliases": [
+        "SK Telink"
+      ]
+    },
+    "kt-skylife": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商"
+    },
+    "lg-hellovision": {
+      "type": "telecom",
+      "about": "韩国的宽带",
+      "aliases": [
+        "CJ HelloVision"
+      ]
+    },
+    "hello-mobile-kr": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商"
+    },
+    "liiv-m": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商",
+      "aliases": [
+        "Liiv M"
+      ]
+    },
+    "mobing": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商",
+      "aliases": [
+        "Unicomz"
+      ]
+    },
+    "a-mobile-kr": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商",
+      "aliases": [
+        "Annex Telecom"
+      ]
+    },
+    "snowman-kr": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商",
+      "aliases": [
+        "Sejong Telecom"
+      ]
+    },
+    "eyagi": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商"
+    },
+    "woori-mobile": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商"
+    },
+    "kctv-jeju": {
+      "type": "telecom",
+      "about": "韩国的宽带"
+    },
+    "lao-telecom": {
+      "type": "telecom",
+      "about": "老挝的运营商",
+      "aliases": [
+        "LaoTel",
+        "LTC"
+      ]
+    },
+    "etl-la": {
+      "type": "telecom",
+      "about": "老挝的运营商",
+      "aliases": [
+        "Enterprise of Telecommunications Lao"
+      ]
+    },
+    "unitel-la": {
+      "type": "telecom",
+      "about": "老挝的运营商",
+      "aliases": [
+        "Star Telecom"
+      ]
+    },
+    "best-telecom-la": {
+      "type": "telecom",
+      "about": "老挝的运营商",
+      "aliases": [
+        "Sky Telecom"
+      ]
+    },
+    "tplus-la": {
+      "type": "telecom",
+      "about": "老挝的运营商",
+      "aliases": [
+        "Beeline Laos",
+        "TPLUS Digital"
+      ]
+    },
+    "planet-online-la": {
+      "type": "telecom",
+      "about": "老挝的宽带"
+    },
+    "laosat": {
+      "type": "telecom",
+      "about": "老挝的卫星通信",
+      "aliases": [
+        "Lao Asia Pacific Satellite"
+      ]
+    },
+    "kt-sat": {
+      "type": "telecom",
+      "about": "韩国的卫星通信"
+    },
+    "chingu-mobile": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商"
+    },
+    "freet-kr": {
+      "type": "telecom",
+      "about": "韩国的虚拟运营商"
+    },
+    "mpt-mm": {
+      "type": "telecom",
+      "about": "缅甸的运营商",
+      "aliases": [
+        "Myanma Posts and Telecommunications",
+        "Myanmar Posts and Telecommunications"
+      ]
+    },
+    "mectel": {
+      "type": "telecom",
+      "about": "缅甸的运营商",
+      "aliases": [
+        "Myanmar Economic Corporation Telecom"
+      ]
+    },
+    "u9-mm": {
+      "type": "telecom",
+      "about": "缅甸的运营商",
+      "aliases": [
+        "Ooredoo Myanmar",
+        "Nine Communications"
+      ]
+    },
+    "atom-mm": {
+      "type": "telecom",
+      "about": "缅甸的运营商",
+      "aliases": [
+        "Telenor Myanmar"
+      ]
+    },
+    "mytel": {
+      "type": "telecom",
+      "about": "缅甸的运营商",
+      "aliases": [
+        "Telecom International Myanmar",
+        "Myanmar National Tele & Communication"
+      ]
+    },
+    "ananda-mm": {
+      "type": "telecom",
+      "about": "缅甸的运营商",
+      "aliases": [
+        "Amara Communications",
+        "ACS"
+      ]
+    },
+    "myanmar-country": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "MCCL"
+      ]
+    },
+    "welink-mm": {
+      "type": "telecom",
+      "about": "缅甸的宽带"
+    },
+    "mbt-mm": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "MBT"
+      ]
+    },
+    "myanmar-net": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "Frontiir"
+      ]
+    },
+    "it-spectrum-mm": {
+      "type": "telecom",
+      "about": "缅甸的宽带"
+    },
+    "globalnet-mm": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "Global Technology"
+      ]
+    },
+    "5bb": {
+      "type": "telecom",
+      "about": "缅甸的宽带"
+    },
+    "ocean-wave-mm": {
+      "type": "telecom",
+      "about": "缅甸的宽带"
+    },
+    "internet-maekhong": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "Internet Maekhong Network"
+      ]
+    },
+    "unilink-mm": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "Myanmar Unilink Communication"
+      ]
+    },
+    "agb-communication": {
+      "type": "telecom",
+      "about": "缅甸的宽带"
+    },
+    "hi-internet": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "Horizon Telecom International"
+      ]
+    },
+    "fortune-broadband": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "Fortune International"
+      ]
+    },
+    "ultra-net-mm": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "VDCNET"
+      ]
+    },
+    "mojoenet": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "MOC Company"
+      ]
+    },
+    "maxxb": {
+      "type": "telecom",
+      "about": "缅甸的宽带"
+    },
+    "ggh-net": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "Great Golden Horse"
+      ]
+    },
+    "campana": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "Campana MYTHIC"
+      ]
+    },
+    "yatanarpon-teleport": {
+      "type": "telecom",
+      "about": "缅甸的宽带",
+      "aliases": [
+        "YTP"
+      ]
+    },
+    "ondo-mn": {
+      "type": "telecom",
+      "about": "蒙古的运营商",
+      "aliases": [
+        "IN Mobile Network"
+      ]
+    },
+    "unitel-mn": {
+      "type": "telecom",
+      "about": "蒙古的运营商"
+    },
+    "univision-mn": {
+      "type": "telecom",
+      "about": "蒙古的宽带"
+    },
+    "skytel-mn": {
+      "type": "telecom",
+      "about": "蒙古的运营商"
+    },
+    "skymedia-mn": {
+      "type": "telecom",
+      "about": "蒙古的宽带"
+    },
+    "g-mobile-mn": {
+      "type": "telecom",
+      "about": "蒙古的运营商"
+    },
+    "mobicom-mn": {
+      "type": "telecom",
+      "about": "蒙古的运营商"
+    },
+    "mobinet-mn": {
+      "type": "telecom",
+      "about": "蒙古的宽带"
+    },
+    "mongolia-telecom": {
+      "type": "telecom",
+      "about": "蒙古的宽带",
+      "aliases": [
+        "MICOM",
+        "MTC"
+      ]
+    },
+    "kewiko": {
+      "type": "telecom",
+      "about": "蒙古的宽带"
+    },
+    "mnbc-mn": {
+      "type": "telecom",
+      "about": "蒙古的宽带",
+      "aliases": [
+        "NBC",
+        "Mongolian Digital Broadcasting"
+      ]
+    },
+    "ddish": {
+      "type": "telecom",
+      "about": "蒙古的卫星通信",
+      "aliases": [
+        "DDishTV"
+      ]
+    },
+    "mongolsat": {
+      "type": "telecom",
+      "about": "蒙古的卫星通信"
+    },
+    "china-telecom-mo": {
+      "type": "telecom",
+      "about": "澳门的运营商"
+    },
+    "mtel-mo": {
+      "type": "telecom",
+      "about": "澳门的宽带"
+    },
+    "celcomdigi": {
+      "type": "telecom",
+      "about": "马来西亚的运营商",
+      "aliases": [
+        "Celcom",
+        "Digi",
+        "DiGi Telecommunications",
+        "Celcom Axiata",
+        "Xpax"
+      ]
+    },
+    "digital-nasional": {
+      "type": "telecom",
+      "about": "马来西亚的运营商",
+      "aliases": [
+        "DNB"
+      ]
+    },
+    "telekom-malaysia": {
+      "type": "telecom",
+      "about": "马来西亚的运营商",
+      "aliases": [
+        "TM",
+        "TM Homeline",
+        "Streamyx"
+      ]
+    },
+    "unifi-my": {
+      "type": "telecom",
+      "about": "马来西亚的运营商",
+      "aliases": [
+        "Unifi Mobile",
+        "Webe",
+        "P1"
+      ]
+    },
+    "maxis": {
+      "type": "telecom",
+      "about": "马来西亚的运营商",
+      "aliases": [
+        "Maxis Communications"
+      ]
+    },
+    "hotlink-my": {
+      "type": "telecom",
+      "about": "马来西亚的虚拟运营商"
+    },
+    "tune-talk": {
+      "type": "telecom",
+      "about": "马来西亚的虚拟运营商"
+    },
+    "yes-my": {
+      "type": "telecom",
+      "about": "马来西亚的运营商",
+      "aliases": [
+        "Yes 5G",
+        "YTL Communications"
+      ]
+    },
+    "altel-my": {
+      "type": "telecom",
+      "about": "马来西亚的运营商",
+      "aliases": [
+        "Altel Communications"
+      ]
+    },
+    "u-mobile": {
+      "type": "telecom",
+      "about": "马来西亚的运营商"
+    },
+    "xox-my": {
+      "type": "telecom",
+      "about": "马来西亚的虚拟运营商",
+      "aliases": [
+        "ONEXOX",
+        "XOX Mobile"
+      ]
+    },
+    "redone-my": {
+      "type": "telecom",
+      "about": "马来西亚的虚拟运营商"
+    },
+    "mcalls": {
+      "type": "telecom",
+      "about": "马来西亚的虚拟运营商",
+      "aliases": [
+        "Pavo Communications"
+      ]
+    },
+    "hellosim-my": {
+      "type": "telecom",
+      "about": "马来西亚的虚拟运营商",
+      "aliases": [
+        "Merchantrade Asia"
+      ]
+    },
+    "tone-wow": {
+      "type": "telecom",
+      "about": "马来西亚的虚拟运营商"
+    },
+    "time-my": {
+      "type": "telecom",
+      "about": "马来西亚的宽带",
+      "aliases": [
+        "TIME dotCom",
+        "TIME Fibre"
+      ]
+    },
+    "astro-my": {
+      "type": "telecom",
+      "about": "马来西亚的卫星宽带",
+      "aliases": [
+        "Astro Fibre",
+        "MEASAT Broadcast Network Systems"
+      ]
+    },
+    "measat": {
+      "type": "telecom",
+      "about": "马来西亚的卫星通信",
+      "aliases": [
+        "CONNECTme",
+        "CONNECTme NOW"
+      ]
+    },
+    "allo-my": {
+      "type": "telecom",
+      "about": "马来西亚的宽带",
+      "aliases": [
+        "Allo Technology",
+        "City Broadband"
+      ]
+    },
+    "viewqwest": {
+      "type": "telecom",
+      "about": "新加坡、马来西亚的宽带"
+    },
+    "globe-ph": {
+      "type": "telecom",
+      "about": "菲律宾的运营商",
+      "aliases": [
+        "Globe",
+        "Globe At Home",
+        "GFiber",
+        "Innove Communications",
+        "G Starlink"
+      ]
+    },
+    "tm-ph": {
+      "type": "telecom",
+      "about": "菲律宾的虚拟运营商",
+      "aliases": [
+        "Touch Mobile",
+        "TM Tambayan"
+      ]
+    },
+    "gomo-ph": {
+      "type": "telecom",
+      "about": "菲律宾的虚拟运营商"
+    },
+    "smart-ph": {
+      "type": "telecom",
+      "about": "菲律宾的运营商",
+      "aliases": [
+        "Smart Communications",
+        "Smart Bro",
+        "Sun Cellular"
+      ]
+    },
+    "tnt-ph": {
+      "type": "telecom",
+      "about": "菲律宾的虚拟运营商",
+      "aliases": [
+        "Talk 'N Text",
+        "Talk N Text"
+      ]
+    },
+    "dito-ph": {
+      "type": "telecom",
+      "about": "菲律宾的运营商",
+      "aliases": [
+        "DITO",
+        "Mislatel"
+      ]
+    },
+    "pldt": {
+      "type": "telecom",
+      "about": "菲律宾的宽带",
+      "aliases": [
+        "PLDT Home",
+        "Philippine Long Distance Telephone Company"
+      ]
+    },
+    "converge-ict": {
+      "type": "telecom",
+      "about": "菲律宾的宽带",
+      "aliases": [
+        "Converge FiberX",
+        "Converge ICT Solutions"
+      ]
+    },
+    "bida-fiber": {
+      "type": "telecom",
+      "about": "菲律宾的宽带"
+    },
+    "infinivan": {
+      "type": "telecom",
+      "about": "菲律宾的宽带"
+    },
+    "comclark": {
+      "type": "telecom",
+      "about": "菲律宾的卫星宽带",
+      "aliases": [
+        "ComClark Network and Technology"
+      ]
+    },
+    "royal-cable-ph": {
+      "type": "telecom",
+      "about": "菲律宾的宽带",
+      "aliases": [
+        "Royal Cable Flash"
+      ]
+    },
+    "clearpath-ph": {
+      "type": "telecom",
+      "about": "菲律宾的宽带"
+    },
+    "sky-ph": {
+      "type": "telecom",
+      "about": "菲律宾的宽带",
+      "aliases": [
+        "SKY Cable",
+        "SKY Fiber",
+        "SKY Broadband"
+      ]
+    },
+    "rise-ph": {
+      "type": "telecom",
+      "about": "菲律宾的宽带"
+    },
+    "eastern-communications": {
+      "type": "telecom",
+      "about": "菲律宾的宽带"
+    },
+    "streamtech-ph": {
+      "type": "telecom",
+      "about": "菲律宾的宽带"
+    },
+    "ptt-ph": {
+      "type": "telecom",
+      "about": "菲律宾的宽带",
+      "aliases": [
+        "Philippine Telegraph and Telephone"
+      ]
+    },
+    "airfiber-ph": {
+      "type": "telecom",
+      "about": "菲律宾的宽带"
+    },
+    "cignal": {
+      "type": "telecom",
+      "about": "菲律宾的卫星通信",
+      "aliases": [
+        "Cignal TV"
+      ]
+    },
+    "surf2sawa": {
+      "type": "telecom",
+      "about": "菲律宾的宽带"
+    },
+    "woofy-ph": {
+      "type": "telecom",
+      "about": "菲律宾的宽带"
+    },
+    "grid-sg": {
+      "type": "telecom",
+      "about": "新加坡的运营商"
+    },
+    "circles-life": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商",
+      "aliases": [
+        "Liberty Wireless"
+      ]
+    },
+    "simba-sg": {
+      "type": "telecom",
+      "about": "新加坡的运营商",
+      "aliases": [
+        "TPG Singapore",
+        "SIMBA Telecom"
+      ]
+    },
+    "giga-sg": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商"
+    },
+    "gomo-sg": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商"
+    },
+    "eight-sg": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商"
+    },
+    "myrepublic-sg": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商"
+    },
+    "vivifi": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商",
+      "aliases": [
+        "ICYMI"
+      ]
+    },
+    "zero1-sg": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商"
+    },
+    "zym-mobile": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商"
+    },
+    "cuniq-sg": {
+      "type": "telecom",
+      "about": "新加坡的虚拟运营商",
+      "aliases": [
+        "China Unicom Singapore"
+      ]
+    },
+    "whizcomms": {
+      "type": "telecom",
+      "about": "新加坡的宽带",
+      "aliases": [
+        "Whiz Communications"
+      ]
+    },
+    "geenet": {
+      "type": "telecom",
+      "about": "新加坡的宽带"
+    },
+    "netlink-trust": {
+      "type": "telecom",
+      "about": "新加坡的宽带"
+    },
+    "pacific-internet": {
+      "type": "telecom",
+      "about": "新加坡、泰国的宽带"
+    },
+    "3bb": {
+      "type": "telecom",
+      "about": "泰国的宽带",
+      "aliases": [
+        "Triple T Broadband",
+        "3BB Fibre3",
+        "AIS 3BB Fibre3"
+      ]
+    },
+    "gomo-th": {
+      "type": "telecom",
+      "about": "泰国的虚拟运营商",
+      "aliases": [
+        "GOMO by AIS"
+      ]
+    },
+    "nt-th": {
+      "type": "telecom",
+      "about": "泰国的运营商",
+      "aliases": [
+        "NT",
+        "CAT Telecom",
+        "TOT",
+        "NT Mobile",
+        "NT Broadband"
+      ]
+    },
+    "my-by-nt": {
+      "type": "telecom",
+      "about": "泰国的运营商",
+      "aliases": [
+        "my by CAT"
+      ]
+    },
+    "true-th": {
+      "type": "telecom",
+      "about": "泰国的运营商",
+      "aliases": [
+        "True Corporation",
+        "TrueMove H",
+        "TrueMove",
+        "TrueOnline",
+        "Real Future"
+      ]
+    },
+    "dtac": {
+      "type": "telecom",
+      "about": "泰国的运营商",
+      "aliases": [
+        "Total Access Communication",
+        "dtac TriNet"
+      ]
+    },
+    "finn-mobile": {
+      "type": "telecom",
+      "about": "泰国的虚拟运营商",
+      "aliases": [
+        "LINE Mobile Thailand"
+      ]
+    },
+    "penguin-sim": {
+      "type": "telecom",
+      "about": "泰国的虚拟运营商",
+      "aliases": [
+        "Penguin SIM",
+        "The WhiteSpace"
+      ]
+    },
+    "gulf-space-technology": {
+      "type": "telecom",
+      "about": "泰国的卫星通信",
+      "aliases": [
+        "Thaicom",
+        "IPSTAR"
+      ]
+    },
+    "symphony-th": {
+      "type": "telecom",
+      "about": "泰国的宽带"
+    },
+    "interlink-telecom": {
+      "type": "telecom",
+      "about": "泰国的宽带"
+    },
+    "uih-th": {
+      "type": "telecom",
+      "about": "泰国的宽带",
+      "aliases": [
+        "UIH"
+      ]
+    },
+    "jastel": {
+      "type": "telecom",
+      "about": "泰国的宽带"
+    },
+    "telkomcel": {
+      "type": "telecom",
+      "about": "东帝汶的运营商",
+      "aliases": [
+        "Telin Timor-Leste"
+      ]
+    },
+    "timor-telecom": {
+      "type": "telecom",
+      "about": "东帝汶的运营商",
+      "aliases": [
+        "TT"
+      ]
+    },
+    "telemor": {
+      "type": "telecom",
+      "about": "东帝汶的运营商",
+      "aliases": [
+        "Viettel Timor-Leste"
+      ]
+    },
+    "gardamor": {
+      "type": "telecom",
+      "about": "东帝汶的宽带"
+    },
+    "sacomtel": {
+      "type": "telecom",
+      "about": "东帝汶的宽带"
+    },
+    "cabos-de-timor-leste": {
+      "type": "telecom",
+      "about": "东帝汶的宽带",
+      "aliases": [
+        "CTL"
+      ]
+    },
+    "ibon-mobile": {
+      "type": "telecom",
+      "about": "台湾的虚拟运营商"
+    },
+    "kbro": {
+      "type": "telecom",
+      "about": "台湾的宽带"
+    },
+    "homeplus-tw": {
+      "type": "telecom",
+      "about": "台湾的宽带",
+      "aliases": [
+        "China Network Systems",
+        "Koos Broadband Telecom",
+        "KBT",
+        "Hoshin Multimedia Center"
+      ]
+    },
+    "tbc-tw": {
+      "type": "telecom",
+      "about": "台湾的宽带",
+      "aliases": [
+        "TBC"
+      ]
+    },
+    "twm-broadband": {
+      "type": "telecom",
+      "about": "台湾的宽带",
+      "aliases": [
+        "TWM Broadband",
+        "Union Broadband Network"
+      ]
+    },
+    "tinp-tw": {
+      "type": "telecom",
+      "about": "台湾的宽带",
+      "aliases": [
+        "TINP"
+      ]
+    },
+    "dada-broadband": {
+      "type": "telecom",
+      "about": "台湾的宽带"
+    },
+    "peicity": {
+      "type": "telecom",
+      "about": "台湾的宽带"
+    },
+    "so-net-tw": {
+      "type": "telecom",
+      "about": "台湾的宽带"
+    },
+    "mobifone": {
+      "type": "telecom",
+      "about": "越南的运营商",
+      "aliases": [
+        "Vietnam Mobile Telecom Services"
+      ]
+    },
+    "vinaphone": {
+      "type": "telecom",
+      "about": "越南的运营商",
+      "aliases": [
+        "VNPT VinaPhone",
+        "Vietnam Telecom Services"
+      ]
+    },
+    "vnpt": {
+      "type": "telecom",
+      "about": "越南的卫星宽带",
+      "aliases": [
+        "Vietnam Posts and Telecommunications Group",
+        "FiberVNN",
+        "VINASAT"
+      ]
+    },
+    "viettel-vn": {
+      "type": "telecom",
+      "about": "越南的运营商",
+      "aliases": [
+        "Viettel Mobile",
+        "Viettel"
+      ]
+    },
+    "vietnamobile": {
+      "type": "telecom",
+      "about": "越南的运营商",
+      "aliases": [
+        "HT Mobile"
+      ]
+    },
+    "gmobile-vn": {
+      "type": "telecom",
+      "about": "越南的运营商",
+      "aliases": [
+        "GTEL Mobile",
+        "Beeline Vietnam"
+      ]
+    },
+    "itel-vn": {
+      "type": "telecom",
+      "about": "越南的虚拟运营商",
+      "aliases": [
+        "I-Telecom",
+        "Indochina Telecom"
+      ]
+    },
+    "wintel": {
+      "type": "telecom",
+      "about": "越南的虚拟运营商",
+      "aliases": [
+        "Mobicast",
+        "Reddi"
+      ]
+    },
+    "local-vn": {
+      "type": "telecom",
+      "about": "越南的虚拟运营商",
+      "aliases": [
+        "ASIM Telecom",
+        "Local SIM"
+      ]
+    },
+    "vnsky": {
+      "type": "telecom",
+      "about": "越南的虚拟运营商"
+    },
+    "fpt-telecom": {
+      "type": "telecom",
+      "about": "越南的宽带",
+      "aliases": [
+        "FPT Internet"
+      ]
+    },
+    "sctv-vn": {
+      "type": "telecom",
+      "about": "越南的宽带",
+      "aliases": [
+        "Saigontourist Cable Television"
+      ]
+    },
+    "vtvcab": {
+      "type": "telecom",
+      "about": "越南的宽带",
+      "aliases": [
+        "Vietnam Cable Television"
+      ]
+    },
+    "htvc": {
+      "type": "telecom",
+      "about": "越南的宽带"
+    },
+    "hanoi-telecom": {
+      "type": "telecom",
+      "about": "越南的宽带",
+      "aliases": [
+        "HTC International Telecommunication"
+      ]
+    },
+    "cmc-telecom": {
+      "type": "telecom",
+      "about": "越南的宽带"
+    },
+    "saigon-postel": {
+      "type": "telecom",
+      "about": "越南的宽带",
+      "aliases": [
+        "SPT"
+      ]
+    },
+    "vntt": {
+      "type": "telecom",
+      "about": "越南的宽带",
+      "aliases": [
+        "Vietnam Technology and Telecommunication"
+      ]
+    },
+    "gtn-mobile": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "Global Trust Networks"
+      ]
+    },
+    "nippon-sim": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商"
+    },
+    "cuniq-jp": {
+      "type": "telecom",
+      "about": "日本的虚拟运营商",
+      "aliases": [
+        "China Unicom Japan"
+      ]
+    },
+    "wi2": {
+      "type": "telecom",
+      "about": "日本的宽带",
+      "aliases": [
+        "Wire and Wireless"
+      ]
+    },
+    "twt-tw": {
+      "type": "telecom",
+      "about": "台湾的宽带",
+      "aliases": [
+        "TWT"
+      ]
+    },
+    "netnam": {
+      "type": "telecom",
+      "about": "越南的宽带"
+    },
+    "fpt-mobile": {
+      "type": "telecom",
+      "about": "越南的虚拟运营商",
+      "aliases": [
+        "SIM FPT",
+        "FPT Retail"
+      ]
+    },
+    "gemnet-mn": {
+      "type": "telecom",
+      "about": "蒙古的宽带"
+    },
+    "mt-telecom-vn": {
+      "type": "telecom",
+      "about": "越南的宽带",
+      "aliases": [
+        "Minh Tu Telecom"
+      ]
+    },
+    "ix-telecom": {
+      "type": "telecom",
+      "about": "马来西亚的宽带"
+    },
+    "lintasarta": {
+      "type": "telecom",
+      "about": "印度尼西亚的卫星宽带",
+      "aliases": [
+        "Aplikanusa Lintasarta"
+      ]
+    },
+    "e-and-ae": {
+      "type": "telecom",
+      "about": "阿联酋的运营商",
+      "aliases": [
+        "Etisalat UAE",
+        "Etisalat by e&",
+        "Emirates Telecommunications Corporation"
+      ]
+    },
+    "du-ae": {
+      "type": "telecom",
+      "about": "阿联酋的运营商",
+      "aliases": [
+        "EITC"
+      ]
+    },
+    "virgin-mobile-ae": {
+      "type": "telecom",
+      "about": "阿联酋的虚拟运营商"
+    },
+    "swyp-ae": {
+      "type": "telecom",
+      "about": "阿联酋的虚拟运营商"
+    },
+    "thuraya": {
+      "type": "telecom",
+      "about": "全球的卫星通信",
+      "aliases": [
+        "Thuraya Satellite Telecommunications"
+      ]
+    },
+    "yahclick": {
+      "type": "telecom",
+      "about": "多国的卫星通信"
+    },
+    "afghan-wireless": {
+      "type": "telecom",
+      "about": "阿富汗的运营商",
+      "aliases": [
+        "AWCC",
+        "Afghan Wireless Communication Company"
+      ]
+    },
+    "roshan": {
+      "type": "telecom",
+      "about": "阿富汗的运营商",
+      "aliases": [
+        "Telecom Development Company Afghanistan"
+      ]
+    },
+    "atoma": {
+      "type": "telecom",
+      "about": "阿富汗的运营商",
+      "aliases": [
+        "MTN Afghanistan",
+        "Areeba Afghanistan"
+      ]
+    },
+    "etisalat-af": {
+      "type": "telecom",
+      "about": "阿富汗的运营商"
+    },
+    "wasel-af": {
+      "type": "telecom",
+      "about": "阿富汗的运营商",
+      "aliases": [
+        "Wasel Afghanistan"
+      ]
+    },
+    "salaam-af": {
+      "type": "telecom",
+      "about": "阿富汗的运营商"
+    },
+    "afghan-telecom": {
+      "type": "telecom",
+      "about": "阿富汗的宽带",
+      "aliases": [
+        "AFTEL"
+      ]
+    },
+    "rahanet": {
+      "type": "telecom",
+      "about": "阿富汗的宽带"
+    },
+    "hindukush-bridge": {
+      "type": "telecom",
+      "about": "阿富汗的宽带",
+      "aliases": [
+        "HBISC"
+      ]
+    },
+    "western-ict": {
+      "type": "telecom",
+      "about": "阿富汗的宽带"
+    },
+    "kabul-supply-chain": {
+      "type": "telecom",
+      "about": "阿富汗的宽带"
+    },
+    "ankabut-af": {
+      "type": "telecom",
+      "about": "阿富汗的宽带"
+    },
+    "cyber-telecom-af": {
+      "type": "telecom",
+      "about": "阿富汗的宽带",
+      "aliases": [
+        "Cyber Telecom ISP"
+      ]
+    },
+    "insta-telecom": {
+      "type": "telecom",
+      "about": "阿富汗的卫星宽带"
+    },
+    "easy-connect-af": {
+      "type": "telecom",
+      "about": "阿富汗的宽带"
+    },
+    "fast-net-af": {
+      "type": "telecom",
+      "about": "阿富汗的宽带"
+    },
+    "afghan-bawar": {
+      "type": "telecom",
+      "about": "阿富汗的宽带"
+    },
+    "cyber-net-af": {
+      "type": "telecom",
+      "about": "阿富汗的宽带"
+    },
+    "team-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的运营商",
+      "aliases": [
+        "Beeline Armenia",
+        "ArmenTel"
+      ]
+    },
+    "viva-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的运营商",
+      "aliases": [
+        "Viva-MTS",
+        "VivaCell-MTS",
+        "K-Telecom"
+      ]
+    },
+    "ucom-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的运营商",
+      "aliases": [
+        "Orange Armenia"
+      ]
+    },
+    "ovio": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带",
+      "aliases": [
+        "Rostelecom Armenia",
+        "GNC-Alfa"
+      ]
+    },
+    "arpinet": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带"
+    },
+    "fnet-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带"
+    },
+    "vtelecom-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带",
+      "aliases": [
+        "Virus Net"
+      ]
+    },
+    "delta-telecom-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带",
+      "aliases": [
+        "Diananet"
+      ]
+    },
+    "isp-support-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带"
+    },
+    "likenet-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带"
+    },
+    "skynet-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带"
+    },
+    "inet-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带",
+      "aliases": [
+        "I-NET"
+      ]
+    },
+    "gsline": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带"
+    },
+    "icn-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带"
+    },
+    "housenet-am": {
+      "type": "telecom",
+      "about": "亚美尼亚的宽带"
+    },
+    "azercell": {
+      "type": "telecom",
+      "about": "阿塞拜疆的运营商"
+    },
+    "bakcell": {
+      "type": "telecom",
+      "about": "阿塞拜疆的运营商"
+    },
+    "nar-az": {
+      "type": "telecom",
+      "about": "阿塞拜疆的运营商",
+      "aliases": [
+        "Nar Mobile",
+        "Azerfon"
+      ]
+    },
+    "aztelekom": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带",
+      "aliases": [
+        "Baktelecom",
+        "Baku Telephone Communications"
+      ]
+    },
+    "citynet-az": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带",
+      "aliases": [
+        "Uninet"
+      ]
+    },
+    "azeronline": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带"
+    },
+    "katv1": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带",
+      "aliases": [
+        "AG Telekom"
+      ]
+    },
+    "selnet-az": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带"
+    },
+    "birlink": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带",
+      "aliases": [
+        "Enginet"
+      ]
+    },
+    "aile-tv": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带",
+      "aliases": [
+        "Caspian Telecom",
+        "Aile NET"
+      ]
+    },
+    "araznet": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带",
+      "aliases": [
+        "Araz Tech"
+      ]
+    },
+    "fibernet-az": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带"
+    },
+    "beeonline": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带",
+      "aliases": [
+        "AzLink"
+      ]
+    },
+    "flexnet-az": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带"
+    },
+    "grameenphone": {
+      "type": "telecom",
+      "about": "孟加拉国的运营商",
+      "aliases": [
+        "GP"
+      ]
+    },
+    "robi": {
+      "type": "telecom",
+      "about": "孟加拉国的运营商",
+      "aliases": [
+        "Robi Axiata",
+        "Aktel"
+      ]
+    },
+    "cirkle-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的虚拟运营商",
+      "aliases": [
+        "Airtel Bangladesh",
+        "Warid Bangladesh"
+      ]
+    },
+    "banglalink": {
+      "type": "telecom",
+      "about": "孟加拉国的运营商",
+      "aliases": [
+        "Sheba Telecom"
+      ]
+    },
+    "teletalk": {
+      "type": "telecom",
+      "about": "孟加拉国的运营商"
+    },
+    "race-online": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "digicon-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "hellotech-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "link3": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带",
+      "aliases": [
+        "Link3 Technologies"
+      ]
+    },
+    "antaranga": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "amber-it": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "icc-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "windstream-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "orange-communication-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "delta-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "plusnet-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "skyview-online": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "business-network-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "btcl-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带",
+      "aliases": [
+        "Bangladesh Telecommunications Company Limited"
+      ]
+    },
+    "dot-internet": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "ssd-tech": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "summit-communications": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "skynet-chowmuhani": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "level3-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "bijoy-online": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "discovery-internet-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "business-zone-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "triangle-services": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "ip-communications-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "vision-technologies-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "agni-systems": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "bracnet": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "carnival-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "sam-online": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "aamra-networks": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带"
+    },
+    "skitto": {
+      "type": "telecom",
+      "about": "孟加拉国的虚拟运营商"
+    },
+    "batelco": {
+      "type": "telecom",
+      "about": "巴林的运营商",
+      "aliases": [
+        "Bahrain Telecommunications Company"
+      ]
+    },
+    "zain-bh": {
+      "type": "telecom",
+      "about": "巴林的运营商",
+      "aliases": [
+        "MTC-Vodafone Bahrain"
+      ]
+    },
+    "stc-bh": {
+      "type": "telecom",
+      "about": "巴林的运营商",
+      "aliases": [
+        "VIVA Bahrain"
+      ]
+    },
+    "kalaam-telecom": {
+      "type": "telecom",
+      "about": "巴林、科威特、沙特阿拉伯的宽带"
+    },
+    "tata-communications": {
+      "type": "telecom",
+      "about": "印度、巴林的宽带",
+      "aliases": [
+        "VSNL"
+      ]
+    },
+    "bhutan-telecom": {
+      "type": "telecom",
+      "about": "不丹的运营商",
+      "aliases": [
+        "B-Mobile",
+        "DrukNet"
+      ]
+    },
+    "tashicell": {
+      "type": "telecom",
+      "about": "不丹的运营商",
+      "aliases": [
+        "Tashi InfoComm"
+      ]
+    },
+    "sigma-bt": {
+      "type": "telecom",
+      "about": "不丹的宽带"
+    },
+    "gelephu-digital-network": {
+      "type": "telecom",
+      "about": "不丹的宽带"
+    },
+    "nano-bt": {
+      "type": "telecom",
+      "about": "不丹的宽带"
+    },
+    "supernet-bt": {
+      "type": "telecom",
+      "about": "不丹的宽带"
+    },
+    "nilo-fibernet": {
+      "type": "telecom",
+      "about": "不丹的宽带"
+    },
+    "datanet-bt": {
+      "type": "telecom",
+      "about": "不丹的宽带"
+    },
+    "netvision-bt": {
+      "type": "telecom",
+      "about": "不丹的宽带"
+    },
+    "gkit-broadband": {
+      "type": "telecom",
+      "about": "不丹的宽带"
+    },
+    "aquafon": {
+      "type": "telecom",
+      "about": "格鲁吉亚的运营商"
+    },
+    "a-mobile-ge": {
+      "type": "telecom",
+      "about": "格鲁吉亚的运营商"
+    },
+    "silknet": {
+      "type": "telecom",
+      "about": "格鲁吉亚的运营商",
+      "aliases": [
+        "Geocell",
+        "S1",
+        "Silk LTE"
+      ]
+    },
+    "magticom": {
+      "type": "telecom",
+      "about": "格鲁吉亚的运营商",
+      "aliases": [
+        "Magti",
+        "MagtiFix",
+        "Bali",
+        "Bani"
+      ]
+    },
+    "cellfie": {
+      "type": "telecom",
+      "about": "格鲁吉亚的运营商",
+      "aliases": [
+        "Beeline Georgia",
+        "Mobitel Georgia"
+      ]
+    },
+    "globalcell-ge": {
+      "type": "telecom",
+      "about": "格鲁吉亚的虚拟运营商"
+    },
+    "roamingo": {
+      "type": "telecom",
+      "about": "格鲁吉亚的虚拟运营商"
+    },
+    "hallo-ge": {
+      "type": "telecom",
+      "about": "格鲁吉亚的虚拟运营商"
+    },
+    "system-net-ge": {
+      "type": "telecom",
+      "about": "格鲁吉亚的宽带"
+    },
+    "skytel-ge": {
+      "type": "telecom",
+      "about": "格鲁吉亚的宽带"
+    },
+    "caucasus-online": {
+      "type": "telecom",
+      "about": "格鲁吉亚的宽带"
+    },
+    "cgc-ge": {
+      "type": "telecom",
+      "about": "格鲁吉亚的宽带"
+    },
+    "netcom-ge": {
+      "type": "telecom",
+      "about": "格鲁吉亚的宽带"
+    },
+    "georgian-airlink": {
+      "type": "telecom",
+      "about": "格鲁吉亚的宽带"
+    },
+    "partner-il": {
+      "type": "telecom",
+      "about": "以色列的运营商",
+      "aliases": [
+        "Partner Communications",
+        "Orange Israel",
+        "012 Mobile",
+        "012 Smile"
+      ]
+    },
+    "cellcom-il": {
+      "type": "telecom",
+      "about": "以色列的运营商",
+      "aliases": [
+        "Netvision",
+        "013 Netvision"
+      ]
+    },
+    "golan-telecom": {
+      "type": "telecom",
+      "about": "以色列的虚拟运营商"
+    },
+    "pelephone": {
+      "type": "telecom",
+      "about": "以色列的运营商"
+    },
+    "voye-global": {
+      "type": "telecom",
+      "about": "以色列的虚拟运营商"
+    },
+    "hot-mobile-il": {
+      "type": "telecom",
+      "about": "以色列的运营商",
+      "aliases": [
+        "Mirs"
+      ]
+    },
+    "wecom-il": {
+      "type": "telecom",
+      "about": "以色列的运营商",
+      "aliases": [
+        "We4G",
+        "Wecom Mobile"
+      ]
+    },
+    "merkaziya": {
+      "type": "telecom",
+      "about": "以色列的虚拟运营商",
+      "aliases": [
+        "Merkazia"
+      ]
+    },
+    "free-telecom-il": {
+      "type": "telecom",
+      "about": "以色列的虚拟运营商"
+    },
+    "rami-levy": {
+      "type": "telecom",
+      "about": "以色列的虚拟运营商"
+    },
+    "cellact": {
+      "type": "telecom",
+      "about": "以色列的虚拟运营商",
+      "aliases": [
+        "Cellact Communications"
+      ]
+    },
+    "019-mobile": {
+      "type": "telecom",
+      "about": "以色列的虚拟运营商",
+      "aliases": [
+        "Telzar 019"
+      ]
+    },
+    "annatel": {
+      "type": "telecom",
+      "about": "以色列的虚拟运营商"
+    },
+    "bezeq": {
+      "type": "telecom",
+      "about": "以色列的宽带"
+    },
+    "bezeq-international": {
+      "type": "telecom",
+      "about": "以色列的宽带",
+      "aliases": [
+        "014"
+      ]
+    },
+    "hot-il": {
+      "type": "telecom",
+      "about": "以色列的宽带",
+      "aliases": [
+        "HOTnet"
+      ]
+    },
+    "gilat-telecom": {
+      "type": "telecom",
+      "about": "以色列的卫星宽带"
+    },
+    "internet-rimon": {
+      "type": "telecom",
+      "about": "以色列的宽带"
+    },
+    "vi-in": {
+      "type": "telecom",
+      "about": "印度的运营商",
+      "aliases": [
+        "Vodafone Idea",
+        "Vodafone India",
+        "Idea Cellular",
+        "Hutch India"
+      ]
+    },
+    "airtel-in": {
+      "type": "telecom",
+      "about": "印度的运营商",
+      "aliases": [
+        "Bharti Airtel",
+        "Airtel Xstream Fiber",
+        "Airtel Business"
+      ]
+    },
+    "bsnl": {
+      "type": "telecom",
+      "about": "印度的运营商",
+      "aliases": [
+        "Bharat Sanchar Nigam Limited",
+        "BSNL Mobile",
+        "CellOne",
+        "Bharat Fiber"
+      ]
+    },
+    "mtnl": {
+      "type": "telecom",
+      "about": "印度的运营商",
+      "aliases": [
+        "Mahanagar Telephone Nigam Limited",
+        "Dolphin",
+        "Trump"
+      ]
+    },
+    "jio": {
+      "type": "telecom",
+      "about": "印度的运营商",
+      "aliases": [
+        "Reliance Jio",
+        "Reliance Jio Infocomm",
+        "JioFiber",
+        "JioAirFiber"
+      ]
+    },
+    "act-fibernet": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Atria Convergence Technologies",
+        "Beam Fiber"
+      ]
+    },
+    "kerala-vision": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "KVBPL"
+      ]
+    },
+    "excitel": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "netplus-in": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "gtpl": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "GTPL Hathway",
+        "Gujarat Telelink"
+      ]
+    },
+    "hathway": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "alliance-broadband": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "one-broadband-in": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "ONEOTT iNTERTAINMENT"
+      ]
+    },
+    "tata-play-fiber": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Tata Sky Broadband",
+        "Tata Play Broadband"
+      ]
+    },
+    "railwire": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "RailTel"
+      ]
+    },
+    "microscan": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "FiveNet",
+        "Five Network"
+      ]
+    },
+    "asianet-broadband": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "anonet-in": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Anonet Network",
+        "Anonet Communications"
+      ]
+    },
+    "connect-broadband-in": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Quadrant Televentures",
+        "HFCL Infotel"
+      ]
+    },
+    "pioneer-in": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Pioneer Elabs"
+      ]
+    },
+    "gtpl-kcbpl": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "i-on-in": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "D-Vois Broadband"
+      ]
+    },
+    "satellite-netcom": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "vortex-netsol": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "ap-fibernet": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Andhra Pradesh State FiberNet",
+        "APSFL"
+      ]
+    },
+    "excell-media": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "fusionnet-in": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "intech-online": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "wish-net": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "indinet": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "meghbela": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "jpr-digital": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "ishan-in": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Ishan's Network"
+      ]
+    },
+    "gazon": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "kfon": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Kerala Fibre Optic Network"
+      ]
+    },
+    "ticfiber": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Thamizhaga Internet Communications"
+      ]
+    },
+    "adn-broadband": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "triple-play-in": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "sify": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Sify Broadband"
+      ]
+    },
+    "tata-tele-business-services": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Tata Teleservices",
+        "TTBS"
+      ]
+    },
+    "spectra-in": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Spectranet India"
+      ]
+    },
+    "you-broadband": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "den-networks": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "DEN Broadband"
+      ]
+    },
+    "siti-networks": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "SITI Cable"
+      ]
+    },
+    "hughes-in": {
+      "type": "telecom",
+      "about": "印度的卫星通信",
+      "aliases": [
+        "Hughes Communications India"
+      ]
+    },
+    "asiacell": {
+      "type": "telecom",
+      "about": "伊拉克的运营商",
+      "aliases": [
+        "Asia Cell"
+      ]
+    },
+    "zain-iq": {
+      "type": "telecom",
+      "about": "伊拉克的运营商",
+      "aliases": [
+        "Iraqna",
+        "Atheer",
+        "Al Atheer"
+      ]
+    },
+    "korek": {
+      "type": "telecom",
+      "about": "伊拉克的运营商"
+    },
+    "fastlink-iq": {
+      "type": "telecom",
+      "about": "伊拉克的运营商",
+      "aliases": [
+        "Regional Telecom"
+      ]
+    },
+    "earthlink-iq": {
+      "type": "telecom",
+      "about": "伊拉克的宽带",
+      "aliases": [
+        "Earthlink Telecommunications"
+      ]
+    },
+    "hulum": {
+      "type": "telecom",
+      "about": "伊拉克的宽带",
+      "aliases": [
+        "Hulum Almustakbal"
+      ]
+    },
+    "kurdistan-net": {
+      "type": "telecom",
+      "about": "伊拉克的宽带",
+      "aliases": [
+        "KNET"
+      ]
+    },
+    "newroz-telecom": {
+      "type": "telecom",
+      "about": "伊拉克的宽带",
+      "aliases": [
+        "Allay Nawroz Telecom"
+      ]
+    },
+    "nbtel-iq": {
+      "type": "telecom",
+      "about": "伊拉克的宽带",
+      "aliases": [
+        "NBTEL",
+        "Al-Tair Al-Watani"
+      ]
+    },
+    "horizon-scope": {
+      "type": "telecom",
+      "about": "伊拉克的宽带",
+      "aliases": [
+        "Z5"
+      ]
+    },
+    "supercell-iq": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "fiberx-iq": {
+      "type": "telecom",
+      "about": "伊拉克的宽带",
+      "aliases": [
+        "Steps Telecom",
+        "Iraq Al-Wataniyah",
+        "Experience Infinity"
+      ]
+    },
+    "al-jazeera-telecom": {
+      "type": "telecom",
+      "about": "伊拉克的宽带",
+      "aliases": [
+        "Al-Jazeera Al-Arabiya"
+      ]
+    },
+    "halasat": {
+      "type": "telecom",
+      "about": "伊拉克的宽带",
+      "aliases": [
+        "Hala Al Rafidain"
+      ]
+    },
+    "iq-online": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "bawabet-al-manama": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "iq-networks": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "soft-storm": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "linkiway": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "iraqcell": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "tarik-al-thuraya": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "nukhbat-al-iraq": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "giga-nineveh": {
+      "type": "telecom",
+      "about": "伊拉克的宽带"
+    },
+    "aptel-ir": {
+      "type": "telecom",
+      "about": "伊朗的虚拟运营商",
+      "aliases": [
+        "Negin Ertebatat Ava",
+        "AzarTel"
+      ]
+    },
+    "lotustel": {
+      "type": "telecom",
+      "about": "伊朗的虚拟运营商",
+      "aliases": [
+        "Parsian Hamrah Lotus"
+      ]
+    },
+    "ariantel": {
+      "type": "telecom",
+      "about": "伊朗的虚拟运营商",
+      "aliases": [
+        "Ertebatat Aryantel"
+      ]
+    },
+    "hooshmand-amin-mobile": {
+      "type": "telecom",
+      "about": "伊朗的虚拟运营商"
+    },
+    "shatel-mobile": {
+      "type": "telecom",
+      "about": "伊朗的虚拟运营商"
+    },
+    "samantel": {
+      "type": "telecom",
+      "about": "伊朗的虚拟运营商",
+      "aliases": [
+        "Kish Cell Pars"
+      ]
+    },
+    "mci-ir": {
+      "type": "telecom",
+      "about": "伊朗的运营商",
+      "aliases": [
+        "MCI",
+        "Mobile Communication Company of Iran",
+        "IR-TCI",
+        "Hamrahe Aval"
+      ]
+    },
+    "hiweb-ir": {
+      "type": "telecom",
+      "about": "伊朗的运营商",
+      "aliases": [
+        "Avacell",
+        "Dadeh Gostar Asr Novin"
+      ]
+    },
+    "tkc-ir": {
+      "type": "telecom",
+      "about": "伊朗的运营商",
+      "aliases": [
+        "TKC",
+        "Kish Free Zone Organization"
+      ]
+    },
+    "rightel": {
+      "type": "telecom",
+      "about": "伊朗的运营商",
+      "aliases": [
+        "Tamin Telecom"
+      ]
+    },
+    "taliya": {
+      "type": "telecom",
+      "about": "伊朗的运营商"
+    },
+    "irancell": {
+      "type": "telecom",
+      "about": "伊朗的运营商",
+      "aliases": [
+        "MTN Irancell"
+      ]
+    },
+    "mobinnet": {
+      "type": "telecom",
+      "about": "伊朗的宽带",
+      "aliases": [
+        "Ertebatat Mobin Net"
+      ]
+    },
+    "zitel-ir": {
+      "type": "telecom",
+      "about": "伊朗的宽带",
+      "aliases": [
+        "Farabord Dadeh Haye Iranian"
+      ]
+    },
+    "farzanegan-pars": {
+      "type": "telecom",
+      "about": "伊朗的运营商",
+      "aliases": [
+        "Ertebatat Farzanegan Pars"
+      ]
+    },
+    "tci-ir": {
+      "type": "telecom",
+      "about": "伊朗的宽带",
+      "aliases": [
+        "TCI",
+        "Iran Telecommunication Company"
+      ]
+    },
+    "shatel": {
+      "type": "telecom",
+      "about": "伊朗的宽带",
+      "aliases": [
+        "Aria Shatel"
+      ]
+    },
+    "respina": {
+      "type": "telecom",
+      "about": "伊朗的宽带"
+    },
+    "fanap-telecom": {
+      "type": "telecom",
+      "about": "伊朗的宽带"
+    },
+    "asiatech-ir": {
+      "type": "telecom",
+      "about": "伊朗的宽带"
+    },
+    "pars-online": {
+      "type": "telecom",
+      "about": "伊朗的宽带"
+    },
+    "pishgaman": {
+      "type": "telecom",
+      "about": "伊朗的宽带"
+    },
+    "zain-jo": {
+      "type": "telecom",
+      "about": "约旦的运营商",
+      "aliases": [
+        "Fastlink Jordan",
+        "Jordan Mobile Telephone Services",
+        "XOL"
+      ]
+    },
+    "umniah": {
+      "type": "telecom",
+      "about": "约旦的运营商",
+      "aliases": [
+        "Batelco Jordan"
+      ]
+    },
+    "orange-jo": {
+      "type": "telecom",
+      "about": "约旦的运营商",
+      "aliases": [
+        "Jordan Telecom",
+        "MobileCom",
+        "Wanadoo Jordan"
+      ]
+    },
+    "damamax": {
+      "type": "telecom",
+      "about": "约旦的宽带"
+    },
+    "vtel-jo": {
+      "type": "telecom",
+      "about": "约旦的宽带"
+    },
+    "beeline-kg": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的运营商",
+      "aliases": [
+        "Sky Mobile",
+        "BiTel"
+      ]
+    },
+    "mega-kg": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的运营商",
+      "aliases": [
+        "MegaCom",
+        "Alfa Telecom"
+      ]
+    },
+    "o-kg": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的运营商",
+      "aliases": [
+        "Nur Telecom"
+      ]
+    },
+    "saima-telecom": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的宽带",
+      "aliases": [
+        "SaimaNet"
+      ]
+    },
+    "aknet-kg": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的宽带"
+    },
+    "mega-line-kg": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的宽带"
+    },
+    "kyrgyztelecom": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的宽带"
+    },
+    "skynet-kg": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的宽带"
+    },
+    "homeline-kg": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的宽带",
+      "aliases": [
+        "Extra Line"
+      ]
+    },
+    "neotelecom-kg": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的宽带",
+      "aliases": [
+        "Inform Communications"
+      ]
+    },
+    "elcat": {
+      "type": "telecom",
+      "about": "吉尔吉斯斯坦的宽带"
+    },
+    "zain-kw": {
+      "type": "telecom",
+      "about": "科威特的运营商",
+      "aliases": [
+        "Mobile Telecommunications Company",
+        "MTC Kuwait"
+      ]
+    },
+    "ooredoo-kw": {
+      "type": "telecom",
+      "about": "科威特的运营商",
+      "aliases": [
+        "Wataniya Telecom",
+        "National Mobile Telecommunications Company"
+      ]
+    },
+    "stc-kw": {
+      "type": "telecom",
+      "about": "科威特的运营商",
+      "aliases": [
+        "VIVA Kuwait",
+        "Kuwait Telecommunications Company",
+        "Qualitynet",
+        "solutions by stc Kuwait"
+      ]
+    },
+    "virgin-mobile-kw": {
+      "type": "telecom",
+      "about": "科威特的虚拟运营商"
+    },
+    "fasttelco": {
+      "type": "telecom",
+      "about": "科威特的宽带",
+      "aliases": [
+        "Fast Communication Company"
+      ]
+    },
+    "bonline-kw": {
+      "type": "telecom",
+      "about": "科威特的宽带",
+      "aliases": [
+        "Gulfnet"
+      ]
+    },
+    "beeline-kz": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的运营商",
+      "aliases": [
+        "KaR-Tel",
+        "K-Mobile"
+      ]
+    },
+    "izi-kz": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的虚拟运营商"
+    },
+    "kcell": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的运营商"
+    },
+    "activ-kz": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的虚拟运营商"
+    },
+    "altel-kz": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的运营商"
+    },
+    "tele2-kz": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的运营商",
+      "aliases": [
+        "Mobile Telecom-Service",
+        "Neo Kazakhstan"
+      ]
+    },
+    "kazakhtelecom": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的运营商",
+      "aliases": [
+        "Megaline",
+        "iD Net"
+      ]
+    },
+    "transtelecom-kz": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的宽带",
+      "aliases": [
+        "TTC Kazakhstan"
+      ]
+    },
+    "almaplus": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的虚拟运营商",
+      "aliases": [
+        "Alma TV",
+        "Alma Telecommunications"
+      ]
+    },
+    "nls-kz": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的宽带"
+    },
+    "freedom-telecom-kz": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的宽带"
+    },
+    "qmobile-kz": {
+      "type": "telecom",
+      "about": "哈萨克斯坦的宽带",
+      "aliases": [
+        "Jusan Mobile",
+        "KazTransCom"
+      ]
+    },
+    "alfa-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的运营商",
+      "aliases": [
+        "MIC 1",
+        "Cellis"
+      ]
+    },
+    "touch-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的运营商",
+      "aliases": [
+        "MTC Touch",
+        "MIC 2",
+        "LibanCell"
+      ]
+    },
+    "ogero": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带",
+      "aliases": [
+        "Ogero Telecom",
+        "OgeroNet"
+      ]
+    },
+    "idm-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带",
+      "aliases": [
+        "IncoNet Data Management"
+      ]
+    },
+    "terranet-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "dataprolinks": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带",
+      "aliases": [
+        "Masco Group"
+      ]
+    },
+    "th-global-vision": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带",
+      "aliases": [
+        "THGV"
+      ]
+    },
+    "energy-bridge": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "net-pro-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "farah-net": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "smart-networks-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "wavenet-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "ferrari-networks": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "sodetel": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "visp-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带",
+      "aliases": [
+        "Virtual ISP"
+      ]
+    },
+    "broadband-plus-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带",
+      "aliases": [
+        "BBP"
+      ]
+    },
+    "connect-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带",
+      "aliases": [
+        "Waves"
+      ]
+    },
+    "earthlinks-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "net360-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "mnets-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "bsmart-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "eaglenet-lb": {
+      "type": "telecom",
+      "about": "黎巴嫩的宽带"
+    },
+    "slt-mobitel": {
+      "type": "telecom",
+      "about": "斯里兰卡的运营商",
+      "aliases": [
+        "Sri Lanka Telecom",
+        "Mobitel Sri Lanka"
+      ]
+    },
+    "dialog-lk": {
+      "type": "telecom",
+      "about": "斯里兰卡的运营商",
+      "aliases": [
+        "Dialog Axiata",
+        "Dialog Telekom"
+      ]
+    },
+    "hutch-lk": {
+      "type": "telecom",
+      "about": "斯里兰卡的运营商",
+      "aliases": [
+        "Hutchison Telecommunications Lanka",
+        "Etisalat Sri Lanka"
+      ]
+    },
+    "dhiraagu": {
+      "type": "telecom",
+      "about": "马尔代夫的运营商",
+      "aliases": [
+        "Dhivehi Raajjeyge Gulhun"
+      ]
+    },
+    "ooredoo-mv": {
+      "type": "telecom",
+      "about": "马尔代夫的运营商",
+      "aliases": [
+        "Wataniya Maldives"
+      ]
+    },
+    "satlink-mv": {
+      "type": "telecom",
+      "about": "马尔代夫的宽带"
+    },
+    "raajje-online": {
+      "type": "telecom",
+      "about": "马尔代夫的宽带",
+      "aliases": [
+        "ROL",
+        "Focus Infocom"
+      ]
+    },
+    "nepal-telecom": {
+      "type": "telecom",
+      "about": "尼泊尔的运营商",
+      "aliases": [
+        "NTC",
+        "NDCL",
+        "Namaste",
+        "Sky Phone"
+      ]
+    },
+    "ncell": {
+      "type": "telecom",
+      "about": "尼泊尔的运营商",
+      "aliases": [
+        "Mero Mobile"
+      ]
+    },
+    "worldlink-np": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带",
+      "aliases": [
+        "WorldLink Communications"
+      ]
+    },
+    "dishhome": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带",
+      "aliases": [
+        "DishHome Fibernet",
+        "Dish Media Network"
+      ]
+    },
+    "vianet-np": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带",
+      "aliases": [
+        "Via Net Communication"
+      ]
+    },
+    "subisu": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带",
+      "aliases": [
+        "Subisu Cablenet"
+      ]
+    },
+    "websurfer-np": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "techminds": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "cg-net-np": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带",
+      "aliases": [
+        "CG Communications"
+      ]
+    },
+    "wifi-nepal": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "sajilonet": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "classic-tech": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "fiberworld-np": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "broadlink-np": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "limpid-ict": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "web-networks-np": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "firstlink-np": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "aone-network-np": {
+      "type": "telecom",
+      "about": "尼泊尔的宽带"
+    },
+    "airtel-lk": {
+      "type": "telecom",
+      "about": "斯里兰卡的虚拟运营商",
+      "aliases": [
+        "Airtel Lanka"
+      ]
+    },
+    "omantel": {
+      "type": "telecom",
+      "about": "阿曼的运营商",
+      "aliases": [
+        "Oman Telecommunications Company",
+        "Oman Mobile"
+      ]
+    },
+    "ooredoo-om": {
+      "type": "telecom",
+      "about": "阿曼的运营商",
+      "aliases": [
+        "Nawras",
+        "Omani Qatari Telecommunications Company"
+      ]
+    },
+    "vodafone-om": {
+      "type": "telecom",
+      "about": "阿曼的运营商",
+      "aliases": [
+        "Oman Future Telecommunications Company"
+      ]
+    },
+    "awasr": {
+      "type": "telecom",
+      "about": "阿曼的宽带",
+      "aliases": [
+        "Awaser Oman"
+      ]
+    },
+    "friendi-om": {
+      "type": "telecom",
+      "about": "阿曼的虚拟运营商"
+    },
+    "renna-mobile": {
+      "type": "telecom",
+      "about": "阿曼的虚拟运营商"
+    },
+    "red-bull-mobile-om": {
+      "type": "telecom",
+      "about": "阿曼的虚拟运营商"
+    },
+    "jazz-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的运营商",
+      "aliases": [
+        "Mobilink",
+        "Warid Pakistan",
+        "Pakistan Mobile Communications Limited",
+        "PMCL"
+      ]
+    },
+    "rox-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的虚拟运营商"
+    },
+    "ptcl": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带",
+      "aliases": [
+        "Pakistan Telecommunication Company Limited",
+        "Flash Fiber",
+        "CharJi",
+        "EVO"
+      ]
+    },
+    "ufone": {
+      "type": "telecom",
+      "about": "巴基斯坦的运营商",
+      "aliases": [
+        "PTML",
+        "Pakistan Telecommunication Mobile Limited"
+      ]
+    },
+    "onic-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的虚拟运营商"
+    },
+    "zong": {
+      "type": "telecom",
+      "about": "巴基斯坦的运营商",
+      "aliases": [
+        "CMPak",
+        "China Mobile Pakistan",
+        "Paktel"
+      ]
+    },
+    "sco-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的运营商",
+      "aliases": [
+        "SCO Mobile",
+        "SCOM",
+        "SNET",
+        "Special Communications Organization"
+      ]
+    },
+    "telenor-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的运营商"
+    },
+    "cybernet-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带",
+      "aliases": [
+        "Cyber Internet Services"
+      ]
+    },
+    "stormfiber": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "nayatel": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "connect-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "in-cable-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "z-com-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "wancom-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "transworld-home": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带",
+      "aliases": [
+        "Trans World Enterprise Services"
+      ]
+    },
+    "fiberish": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "fasttel-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "wateen": {
+      "type": "telecom",
+      "about": "巴基斯坦的卫星宽带"
+    },
+    "pace-telecom-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "telecom-masters-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "login-me-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "galaxy-broadband-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "ebone-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "play-broadband-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "prime-networks-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "nasstec-airnet": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "optix-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "skynet-multi-services": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "falcon-broadband-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "kk-networks": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带",
+      "aliases": [
+        "KKN"
+      ]
+    },
+    "hg-telecommunication": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "sb-link": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "getlinks-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "logon-broadband": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "mux-broadband": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带"
+    },
+    "jawwal": {
+      "type": "telecom",
+      "about": "巴勒斯坦的运营商",
+      "aliases": [
+        "Palestine Cellular Communications"
+      ]
+    },
+    "ooredoo-ps": {
+      "type": "telecom",
+      "about": "巴勒斯坦的运营商",
+      "aliases": [
+        "Wataniya Mobile Palestine",
+        "Wataniya Palestine"
+      ]
+    },
+    "paltel": {
+      "type": "telecom",
+      "about": "巴勒斯坦的宽带",
+      "aliases": [
+        "Palestine Telecommunications Company",
+        "Hadara"
+      ]
+    },
+    "mada-ps": {
+      "type": "telecom",
+      "about": "巴勒斯坦的宽带",
+      "aliases": [
+        "Mada Al-Arab"
+      ]
+    },
+    "bnet-ps": {
+      "type": "telecom",
+      "about": "巴勒斯坦的宽带",
+      "aliases": [
+        "BCI Telecommunication"
+      ]
+    },
+    "zaytona": {
+      "type": "telecom",
+      "about": "巴勒斯坦的宽带"
+    },
+    "coolnet-ps": {
+      "type": "telecom",
+      "about": "巴勒斯坦的宽带"
+    },
+    "astra-ps": {
+      "type": "telecom",
+      "about": "巴勒斯坦的宽带"
+    },
+    "gemzo": {
+      "type": "telecom",
+      "about": "巴勒斯坦的宽带"
+    },
+    "together-ps": {
+      "type": "telecom",
+      "about": "巴勒斯坦的宽带"
+    },
+    "ooredoo-qa": {
+      "type": "telecom",
+      "about": "卡塔尔的运营商",
+      "aliases": [
+        "Qtel",
+        "Qatar Telecom"
+      ]
+    },
+    "vodafone-qa": {
+      "type": "telecom",
+      "about": "卡塔尔的运营商"
+    },
+    "stc-sa": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的运营商",
+      "aliases": [
+        "Saudi Telecom Company",
+        "Al Jawal",
+        "SaudiNet"
+      ]
+    },
+    "mobily": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的运营商",
+      "aliases": [
+        "Etihad Etisalat"
+      ]
+    },
+    "zain-sa": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的运营商",
+      "aliases": [
+        "Zain KSA",
+        "Mobile Telecommunication Company Saudi Arabia"
+      ]
+    },
+    "virgin-mobile-sa": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的虚拟运营商"
+    },
+    "friendi-sa": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的虚拟运营商"
+    },
+    "lebara-sa": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的虚拟运营商",
+      "aliases": [
+        "Lebara Mobile KSA"
+      ]
+    },
+    "salam-sa": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的虚拟运营商",
+      "aliases": [
+        "Salam Mobile",
+        "Integrated Telecom Company",
+        "Etihad Salam Telecom",
+        "ITC"
+      ]
+    },
+    "red-bull-mobile-sa": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的虚拟运营商",
+      "aliases": [
+        "Future Networks Communications"
+      ]
+    },
+    "jawwy": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的虚拟运营商",
+      "aliases": [
+        "Jawwy from stc"
+      ]
+    },
+    "yaqoot": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的虚拟运营商"
+    },
+    "go-sa": {
+      "type": "telecom",
+      "about": "沙特阿拉伯的宽带",
+      "aliases": [
+        "Etihad Atheeb Telecom",
+        "Etihad GO"
+      ]
+    },
+    "syriatel": {
+      "type": "telecom",
+      "about": "叙利亚的运营商",
+      "aliases": [
+        "Syriatel Mobile Telecom"
+      ]
+    },
+    "mtn-sy": {
+      "type": "telecom",
+      "about": "叙利亚的运营商",
+      "aliases": [
+        "Areeba Syria",
+        "Spacetel Syria"
+      ]
+    },
+    "rcell-sy": {
+      "type": "telecom",
+      "about": "叙利亚的运营商"
+    },
+    "syrian-telecom": {
+      "type": "telecom",
+      "about": "叙利亚的宽带",
+      "aliases": [
+        "Syrian Telecommunications Establishment",
+        "STE",
+        "Tarassul"
+      ]
+    },
+    "high-speed-sy": {
+      "type": "telecom",
+      "about": "叙利亚的宽带",
+      "aliases": [
+        "High Speed for Internet Services"
+      ]
+    },
+    "fiberspeed-sy": {
+      "type": "telecom",
+      "about": "叙利亚的宽带"
+    },
+    "tcell-tj": {
+      "type": "telecom",
+      "about": "塔吉克斯坦的运营商",
+      "aliases": [
+        "Indigo Tajikistan",
+        "Somoncom"
+      ]
+    },
+    "megafon-tj": {
+      "type": "telecom",
+      "about": "塔吉克斯坦的运营商",
+      "aliases": [
+        "TT Mobile"
+      ]
+    },
+    "babilon-m": {
+      "type": "telecom",
+      "about": "塔吉克斯坦的运营商",
+      "aliases": [
+        "Babilon-M"
+      ]
+    },
+    "babilon-t": {
+      "type": "telecom",
+      "about": "塔吉克斯坦的宽带"
+    },
+    "zet-mobile": {
+      "type": "telecom",
+      "about": "塔吉克斯坦的运营商",
+      "aliases": [
+        "Tacom",
+        "Beeline Tajikistan"
+      ]
+    },
+    "tojiktelecom": {
+      "type": "telecom",
+      "about": "塔吉克斯坦的宽带",
+      "aliases": [
+        "Tajiktelecom"
+      ]
+    },
+    "telecomm-technology-tj": {
+      "type": "telecom",
+      "about": "塔吉克斯坦的宽带",
+      "aliases": [
+        "TTL"
+      ]
+    },
+    "sa-net-tj": {
+      "type": "telecom",
+      "about": "塔吉克斯坦的宽带",
+      "aliases": [
+        "Spitamen Alexander Internet"
+      ]
+    },
+    "tm-cell": {
+      "type": "telecom",
+      "about": "土库曼斯坦的运营商",
+      "aliases": [
+        "Altyn Asyr"
+      ]
+    },
+    "agts-tm": {
+      "type": "telecom",
+      "about": "土库曼斯坦的运营商",
+      "aliases": [
+        "AGTS",
+        "AŞTU",
+        "AGTS CDMA"
+      ]
+    },
+    "turkmentelecom": {
+      "type": "telecom",
+      "about": "土库曼斯坦的宽带",
+      "aliases": [
+        "Türkmentelekom"
+      ]
+    },
+    "turkmen-hemrasy": {
+      "type": "telecom",
+      "about": "土库曼斯坦的卫星通信",
+      "aliases": [
+        "Türkmen Hemrasy"
+      ]
+    },
+    "turkcell": {
+      "type": "telecom",
+      "about": "土耳其的运营商"
+    },
+    "turkcell-superonline": {
+      "type": "telecom",
+      "about": "土耳其的宽带",
+      "aliases": [
+        "Superonline",
+        "Tellcom"
+      ]
+    },
+    "vodafone-tr": {
+      "type": "telecom",
+      "about": "土耳其的运营商",
+      "aliases": [
+        "Vodafone Türkiye",
+        "Telsim",
+        "Vodafone Net",
+        "Koç.net",
+        "Borusan Telekom"
+      ]
+    },
+    "turk-telekom": {
+      "type": "telecom",
+      "about": "土耳其的运营商",
+      "aliases": [
+        "Turk Telekom",
+        "TTNET",
+        "TT Mobil",
+        "Avea",
+        "Aria",
+        "Aycell"
+      ]
+    },
+    "bimcell": {
+      "type": "telecom",
+      "about": "土耳其的虚拟运营商"
+    },
+    "pttcell": {
+      "type": "telecom",
+      "about": "土耳其的虚拟运营商"
+    },
+    "teknosacell": {
+      "type": "telecom",
+      "about": "土耳其的虚拟运营商"
+    },
+    "fenercell": {
+      "type": "telecom",
+      "about": "土耳其的虚拟运营商"
+    },
+    "netgsm": {
+      "type": "telecom",
+      "about": "土耳其的虚拟运营商"
+    },
+    "turknet": {
+      "type": "telecom",
+      "about": "土耳其的宽带"
+    },
+    "turksat": {
+      "type": "telecom",
+      "about": "土耳其的卫星宽带",
+      "aliases": [
+        "Türksat Kablo",
+        "Kablonet",
+        "Uydunet"
+      ]
+    },
+    "millenicom-tr": {
+      "type": "telecom",
+      "about": "土耳其的宽带"
+    },
+    "d-smart": {
+      "type": "telecom",
+      "about": "土耳其的宽带",
+      "aliases": [
+        "D-Smart Net",
+        "Andromeda TV"
+      ]
+    },
+    "gibirnet": {
+      "type": "telecom",
+      "about": "土耳其的宽带"
+    },
+    "netspeed-tr": {
+      "type": "telecom",
+      "about": "土耳其的宽带"
+    },
+    "poyraz-wifi": {
+      "type": "telecom",
+      "about": "土耳其的宽带"
+    },
+    "teknotel": {
+      "type": "telecom",
+      "about": "土耳其的宽带"
+    },
+    "uztelecom": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的运营商",
+      "aliases": [
+        "UzMobile",
+        "Uzbektelekom",
+        "Uzonline"
+      ]
+    },
+    "beeline-uz": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的运营商",
+      "aliases": [
+        "Unitel"
+      ]
+    },
+    "oq-mobile": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的虚拟运营商"
+    },
+    "ucell": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的运营商",
+      "aliases": [
+        "Coscom"
+      ]
+    },
+    "perfectum": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的运营商",
+      "aliases": [
+        "Perfectum Mobile",
+        "Rubicon Wireless Communication"
+      ]
+    },
+    "mobiuz": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的运营商",
+      "aliases": [
+        "Universal Mobile Systems",
+        "UMS"
+      ]
+    },
+    "humans-uz": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的虚拟运营商"
+    },
+    "tps-uz": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的宽带",
+      "aliases": [
+        "Super iMAX",
+        "TPS"
+      ]
+    },
+    "turon-telecom": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的宽带",
+      "aliases": [
+        "Turon Media"
+      ]
+    },
+    "comnet-uz": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的宽带",
+      "aliases": [
+        "IPLUS"
+      ]
+    },
+    "sarkor-telecom": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的宽带"
+    },
+    "istv-uz": {
+      "type": "telecom",
+      "about": "乌兹别克斯坦的宽带",
+      "aliases": [
+        "Inform-Service TV"
+      ]
+    },
+    "paksat": {
+      "type": "telecom",
+      "about": "巴基斯坦的卫星通信"
+    },
+    "sabafon": {
+      "type": "telecom",
+      "about": "也门的运营商",
+      "aliases": [
+        "Yemen Company for Mobile Telephony"
+      ]
+    },
+    "you-ye": {
+      "type": "telecom",
+      "about": "也门的运营商",
+      "aliases": [
+        "Yemen Oman United",
+        "MTN Yemen",
+        "Spacetel Yemen"
+      ]
+    },
+    "yemen-mobile": {
+      "type": "telecom",
+      "about": "也门的运营商"
+    },
+    "y-telecom-ye": {
+      "type": "telecom",
+      "about": "也门的运营商",
+      "aliases": [
+        "HiTS-UNITEL",
+        "Y-Telecom"
+      ]
+    },
+    "yemennet": {
+      "type": "telecom",
+      "about": "也门的宽带",
+      "aliases": [
+        "Yemen Telecom"
+      ]
+    },
+    "adennet": {
+      "type": "telecom",
+      "about": "也门的宽带"
+    },
+    "azertelecom": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带"
+    },
+    "delta-telecom-az": {
+      "type": "telecom",
+      "about": "阿塞拜疆的宽带"
+    },
+    "azercosmos": {
+      "type": "telecom",
+      "about": "阿塞拜疆的卫星通信"
+    },
+    "stargate-bd": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带",
+      "aliases": [
+        "SGCL"
+      ]
+    },
+    "jadoo-broadband": {
+      "type": "telecom",
+      "about": "孟加拉国的宽带",
+      "aliases": [
+        "Digi Jadoo Broadband"
+      ]
+    },
+    "xphone-il": {
+      "type": "telecom",
+      "about": "以色列的虚拟运营商",
+      "aliases": [
+        "018 Xfone",
+        "Xfone"
+      ]
+    },
+    "099-il": {
+      "type": "telecom",
+      "about": "以色列的宽带"
+    },
+    "itc-ng-il": {
+      "type": "telecom",
+      "about": "以色列的宽带"
+    },
+    "016-il": {
+      "type": "telecom",
+      "about": "以色列的宽带",
+      "aliases": [
+        "Zero One Six Communications",
+        "Coolnet 016"
+      ]
+    },
+    "zeonet-in": {
+      "type": "telecom",
+      "about": "印度的宽带",
+      "aliases": [
+        "Anjani Broadband Solutions"
+      ]
+    },
+    "comway-in": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "seven-star-digital": {
+      "type": "telecom",
+      "about": "印度的宽带"
+    },
+    "orbit-isp-pk": {
+      "type": "telecom",
+      "about": "巴基斯坦的宽带",
+      "aliases": [
+        "Orbit Internet Service Provider"
+      ]
+    },
+    "teleyemen": {
+      "type": "telecom",
+      "about": "也门的卫星宽带",
+      "aliases": [
+        "Yemen International Telecommunications Company"
+      ]
+    },
+    "astca": {
+      "type": "telecom",
+      "about": "美属萨摩亚的运营商",
+      "aliases": [
+        "American Samoa Telecommunications Authority"
+      ]
+    },
+    "bluesky-as": {
+      "type": "telecom",
+      "about": "美属萨摩亚的运营商",
+      "aliases": [
+        "Blue Sky Communications",
+        "AST Telecom"
+      ]
+    },
+    "vodafone-ck": {
+      "type": "telecom",
+      "about": "库克群岛的运营商",
+      "aliases": [
+        "Telecom Cook Islands",
+        "Bluesky Cook Islands"
+      ]
+    },
+    "vodafone-fj": {
+      "type": "telecom",
+      "about": "斐济的运营商"
+    },
+    "telecom-fiji": {
+      "type": "telecom",
+      "about": "斐济的运营商",
+      "aliases": [
+        "Connect Fiji"
+      ]
+    },
+    "fintel": {
+      "type": "telecom",
+      "about": "斐济的宽带",
+      "aliases": [
+        "Fiji International Telecommunications"
+      ]
+    },
+    "digicel-pacific": {
+      "type": "telecom",
+      "about": "多国的运营商",
+      "aliases": [
+        "Digicel Fiji",
+        "Digicel Nauru",
+        "Digicel PNG",
+        "Digicel Samoa",
+        "Digicel Tonga",
+        "Digicel Vanuatu"
+      ]
+    },
+    "fsm-telecom": {
+      "type": "telecom",
+      "about": "密克罗尼西亚的运营商",
+      "aliases": [
+        "FSMTC",
+        "FSM Telecommunications Corporation"
+      ]
+    },
+    "ite-pacific": {
+      "type": "telecom",
+      "about": "关岛、北马里亚纳群岛的运营商",
+      "aliases": [
+        "IT&E Wireless",
+        "IT&E Overseas",
+        "PTI Pacifica"
+      ]
+    },
+    "gta-guam": {
+      "type": "telecom",
+      "about": "关岛的运营商",
+      "aliases": [
+        "GTA Wireless",
+        "Teleguam Holdings"
+      ]
+    },
+    "docomo-pacific": {
+      "type": "telecom",
+      "about": "关岛、北马里亚纳群岛的运营商",
+      "aliases": [
+        "Guamcell",
+        "MCV Broadband",
+        "Guam Cablevision"
+      ]
+    },
+    "sure-io": {
+      "type": "telecom",
+      "about": "英属印度洋领地的运营商",
+      "aliases": [
+        "FonePlus",
+        "Sure4G"
+      ]
+    },
+    "vodafone-ki": {
+      "type": "telecom",
+      "about": "基里巴斯的运营商",
+      "aliases": [
+        "ATHKL",
+        "Amalgamated Telecom Holdings Kiribati",
+        "Frigate Net"
+      ]
+    },
+    "oceanlink-ki": {
+      "type": "telecom",
+      "about": "基里巴斯的运营商",
+      "aliases": [
+        "OceanCell",
+        "OceanNet"
+      ]
+    },
+    "mi-nta": {
+      "type": "telecom",
+      "about": "马绍尔群岛的运营商",
+      "aliases": [
+        "Marshall Islands National Telecommunications Authority",
+        "MINTA"
+      ]
+    },
+    "helia-nc": {
+      "type": "telecom",
+      "about": "新喀里多尼亚的运营商",
+      "aliases": [
+        "OPT-NC",
+        "Mobilis",
+        "Office des Postes et Télécommunications de Nouvelle-Calédonie"
+      ]
+    },
+    "lagoon-nc": {
+      "type": "telecom",
+      "about": "新喀里多尼亚的宽带",
+      "aliases": [
+        "Offratel"
+      ]
+    },
+    "canl": {
+      "type": "telecom",
+      "about": "新喀里多尼亚的宽带"
+    },
+    "mls-nc": {
+      "type": "telecom",
+      "about": "新喀里多尼亚的宽带",
+      "aliases": [
+        "Micro Logic Systems"
+      ]
+    },
+    "nautile": {
+      "type": "telecom",
+      "about": "新喀里多尼亚的宽带"
+    },
+    "telenet-nc": {
+      "type": "telecom",
+      "about": "新喀里多尼亚的宽带"
+    },
+    "norfolk-telecom": {
+      "type": "telecom",
+      "about": "诺福克岛的运营商"
+    },
+    "neotel-nr": {
+      "type": "telecom",
+      "about": "瑙鲁的运营商"
+    },
+    "telecom-niue": {
+      "type": "telecom",
+      "about": "纽埃的运营商"
+    },
+    "ora-pf": {
+      "type": "telecom",
+      "about": "法属波利尼西亚的运营商",
+      "aliases": [
+        "Viti"
+      ]
+    },
+    "vodafone-pf": {
+      "type": "telecom",
+      "about": "法属波利尼西亚的运营商",
+      "aliases": [
+        "Pacific Mobile Telecom",
+        "Vodafone Polynésie"
+      ]
+    },
+    "vini": {
+      "type": "telecom",
+      "about": "法属波利尼西亚的运营商",
+      "aliases": [
+        "Onati",
+        "Mana"
+      ]
+    },
+    "telikom-png": {
+      "type": "telecom",
+      "about": "巴布亚新几内亚的运营商",
+      "aliases": [
+        "bmobile PNG",
+        "Bemobile",
+        "Citifon"
+      ]
+    },
+    "vodafone-pg": {
+      "type": "telecom",
+      "about": "巴布亚新几内亚的运营商",
+      "aliases": [
+        "Vodafone PNG",
+        "Digitec Communications"
+      ]
+    },
+    "png-dataco": {
+      "type": "telecom",
+      "about": "巴布亚新几内亚的宽带"
+    },
+    "datec-pg": {
+      "type": "telecom",
+      "about": "巴布亚新几内亚的宽带"
+    },
+    "pncc-palau": {
+      "type": "telecom",
+      "about": "帕劳的运营商",
+      "aliases": [
+        "Palau National Communications Corporation",
+        "PalauCel"
+      ]
+    },
+    "palau-telecoms": {
+      "type": "telecom",
+      "about": "帕劳的运营商",
+      "aliases": [
+        "PT Waves",
+        "Palau Equipment Company"
+      ]
+    },
+    "our-telekom": {
+      "type": "telecom",
+      "about": "所罗门群岛的运营商",
+      "aliases": [
+        "Solomon Telekom",
+        "Breeze"
+      ]
+    },
+    "satsol": {
+      "type": "telecom",
+      "about": "所罗门群岛的卫星宽带"
+    },
+    "teletok": {
+      "type": "telecom",
+      "about": "托克劳的运营商",
+      "aliases": [
+        "Telecommunications Tokelau Corporation"
+      ]
+    },
+    "tcc-to": {
+      "type": "telecom",
+      "about": "汤加的运营商",
+      "aliases": [
+        "TCC",
+        "U-Call",
+        "Kalianet"
+      ]
+    },
+    "tuvalu-telecom": {
+      "type": "telecom",
+      "about": "图瓦卢的运营商",
+      "aliases": [
+        "Tuvalu Telecommunications Corporation",
+        "TTC"
+      ]
+    },
+    "vodafone-vu": {
+      "type": "telecom",
+      "about": "瓦努阿图的运营商",
+      "aliases": [
+        "Telecom Vanuatu",
+        "TVL",
+        "Smile"
+      ]
+    },
+    "wantok": {
+      "type": "telecom",
+      "about": "瓦努阿图的运营商",
+      "aliases": [
+        "WanTok Network"
+      ]
+    },
+    "spt-wf": {
+      "type": "telecom",
+      "about": "瓦利斯和富图纳的运营商",
+      "aliases": [
+        "Manuia",
+        "Service des Postes et des Télécommunications de Wallis et Futuna"
+      ]
+    },
+    "vodafone-ws": {
+      "type": "telecom",
+      "about": "萨摩亚的运营商",
+      "aliases": [
+        "Bluesky Samoa"
+      ]
+    },
+    "csl-ws": {
+      "type": "telecom",
+      "about": "萨摩亚的宽带",
+      "aliases": [
+        "CSL Samoa"
+      ]
+    },
+    "inkk-mobile": {
+      "type": "telecom",
+      "about": "斐济的虚拟运营商"
+    },
+    "pmci-pw": {
+      "type": "telecom",
+      "about": "帕劳的运营商",
+      "aliases": [
+        "PMCI"
+      ]
+    },
+    "bmobile-sb": {
+      "type": "telecom",
+      "about": "所罗门群岛的运营商",
+      "aliases": [
+        "bmobile Vodafone",
+        "BMobile SI"
+      ]
+    },
+    "vodafone-au": {
+      "type": "telecom",
+      "about": "澳大利亚的运营商",
+      "aliases": [
+        "Vodafone Hutchison Australia",
+        "VHA"
+      ]
+    },
+    "tpg-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "TPG Internet",
+        "TPG Mobile"
+      ]
+    },
+    "iinet": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "felix-mobile": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "lebara-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "lycamobile-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "Lycamobile Australia"
+      ]
+    },
+    "kogan-mobile-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "kogan-internet": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "moose-mobile": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "swoop-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "Swoop Broadband"
+      ]
+    },
+    "belong-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "boost-mobile-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "aldi-mobile-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "ALDImobile"
+      ]
+    },
+    "everyday-mobile": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "Woolworths Mobile",
+        "Everyday Mobile from Woolworths"
+      ]
+    },
+    "jb-hi-fi-mobile": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "tangerine-telecom": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "Tangerine",
+        "numobile"
+      ]
+    },
+    "more-telecom": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "More"
+      ]
+    },
+    "mate-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "MATE Communicate",
+        "Barefoot Telecom"
+      ]
+    },
+    "telechoice-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "konec-mobile": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "pennytel": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "telsim-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "goodtel": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "cmobile-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "CMobile Blue",
+        "CMobile Red"
+      ]
+    },
+    "superloop": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "exetel": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "amaysim": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "Vaya",
+        "Circles.Life Australia"
+      ]
+    },
+    "coles-mobile": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "onepass-mobile": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "Catch Connect"
+      ]
+    },
+    "yomojo": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "spintel": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "aussie-broadband": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "bendigo-telco": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "flip-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "Flip Connect"
+      ]
+    },
+    "agl-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "AGL Mobile",
+        "AGL Internet"
+      ]
+    },
+    "southern-phone": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "vocus-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商",
+      "aliases": [
+        "Vocus Communications",
+        "AAPT"
+      ]
+    },
+    "dodo-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "iprimus": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "pivotel-au": {
+      "type": "telecom",
+      "about": "澳大利亚的运营商"
+    },
+    "wi-sky": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "nbn-au": {
+      "type": "telecom",
+      "about": "澳大利亚的卫星宽带",
+      "aliases": [
+        "NBN Co",
+        "National Broadband Network",
+        "Sky Muster"
+      ]
+    },
+    "skymesh": {
+      "type": "telecom",
+      "about": "澳大利亚的卫星宽带"
+    },
+    "activ8me": {
+      "type": "telecom",
+      "about": "澳大利亚的卫星宽带",
+      "aliases": [
+        "Australian Private Networks"
+      ]
+    },
+    "leaptel": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "launtel": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "occom": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "future-broadband": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "uniti-internet": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带",
+      "aliases": [
+        "Uniti Wireless",
+        "Fuzenet"
+      ]
+    },
+    "opticomm": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "ozot": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "escapenet": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "onthenet": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "tasmanet": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "telair": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "good-guys-mobile": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "one-nz": {
+      "type": "telecom",
+      "about": "新西兰的运营商",
+      "aliases": [
+        "One New Zealand",
+        "Vodafone New Zealand",
+        "TelstraClear"
+      ]
+    },
+    "spark-nz": {
+      "type": "telecom",
+      "about": "新西兰的运营商",
+      "aliases": [
+        "Spark NZ",
+        "Telecom New Zealand"
+      ]
+    },
+    "2degrees": {
+      "type": "telecom",
+      "about": "新西兰的运营商",
+      "aliases": [
+        "Two Degrees",
+        "Orcon",
+        "Vocus New Zealand"
+      ]
+    },
+    "tu-atea": {
+      "type": "telecom",
+      "about": "新西兰的运营商"
+    },
+    "skinny-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "Skinny Mobile"
+      ]
+    },
+    "mercury-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "Mercury NZ",
+        "Mercury Mobile",
+        "Trustpower"
+      ]
+    },
+    "wireless-nation": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商"
+    },
+    "digital-island-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商"
+    },
+    "farmside": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "BayCity Communications"
+      ]
+    },
+    "kogan-mobile-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商"
+    },
+    "mighty-mobile": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "Mighty Ape Mobile"
+      ]
+    },
+    "rocket-mobile-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "MyRepublic New Zealand"
+      ]
+    },
+    "air-new-zealand-mobile": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "Air NZ Mobile"
+      ]
+    },
+    "primo-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "Primo Wireless",
+        "Primo Mobile"
+      ]
+    },
+    "contact-energy": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "Contact Mobile"
+      ]
+    },
+    "warehouse-mobile": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商"
+    },
+    "kiwi-mobile": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商"
+    },
+    "electric-kiwi": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "nova-energy-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "Nova Mobile",
+        "Megatel"
+      ]
+    },
+    "slingshot-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "Stuff Fibre"
+      ]
+    },
+    "2talk-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商"
+    },
+    "zeronet-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "Compass Communications"
+      ]
+    },
+    "fibercity-nz": {
+      "type": "telecom",
+      "about": "新西兰的虚拟运营商",
+      "aliases": [
+        "Cellwatch Telecommunications"
+      ]
+    },
+    "devoli": {
+      "type": "telecom",
+      "about": "新西兰、澳大利亚的宽带"
+    },
+    "sky-broadband-nz": {
+      "type": "telecom",
+      "about": "新西兰的宽带",
+      "aliases": [
+        "Sky Network Television"
+      ]
+    },
+    "lightwire-nz": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "voyager-nz": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "inspire-net": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "pivotel-nz": {
+      "type": "telecom",
+      "about": "新西兰的卫星通信"
+    },
+    "simply-broadband": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "pulse-energy-nz": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "360net": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "bryte-nz": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "quic-nz": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "netspeed-nz": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "scorch-nz": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "lrae-comms": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "chorus-nz": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "tuatahi-first-fibre": {
+      "type": "telecom",
+      "about": "新西兰的宽带",
+      "aliases": [
+        "Ultrafast Fibre"
+      ]
+    },
+    "enable-fibre": {
+      "type": "telecom",
+      "about": "新西兰的宽带",
+      "aliases": [
+        "Enable Networks"
+      ]
+    },
+    "northpower-fibre": {
+      "type": "telecom",
+      "about": "新西兰的宽带"
+    },
+    "kacific": {
+      "type": "telecom",
+      "about": "全球的卫星通信",
+      "aliases": [
+        "Kacific Broadband Satellites"
+      ]
+    },
+    "iridium": {
+      "type": "telecom",
+      "about": "全球的卫星通信",
+      "aliases": [
+        "Iridium Communications"
+      ]
+    },
+    "inmarsat": {
+      "type": "telecom",
+      "about": "全球的卫星通信",
+      "aliases": [
+        "Inmarsat Maritime"
+      ]
+    },
+    "european-aviation-network": {
+      "type": "telecom",
+      "about": "全球的运营商",
+      "aliases": [
+        "EAN"
+      ]
+    },
+    "eutelsat": {
+      "type": "telecom",
+      "about": "全球的卫星通信",
+      "aliases": [
+        "Eutelsat OneWeb",
+        "OneWeb"
+      ]
+    },
+    "echostar-mobile": {
+      "type": "telecom",
+      "about": "全球的卫星通信"
+    },
+    "sateliot": {
+      "type": "telecom",
+      "about": "全球的卫星通信"
+    },
+    "skylo": {
+      "type": "telecom",
+      "about": "全球的卫星通信",
+      "aliases": [
+        "Skylo Technologies"
+      ]
+    },
+    "myriota": {
+      "type": "telecom",
+      "about": "全球的卫星通信"
+    },
+    "telenor-maritime": {
+      "type": "telecom",
+      "about": "全球的运营商",
+      "aliases": [
+        "Maritime Communications Partner"
+      ]
+    },
+    "aeromobile": {
+      "type": "telecom",
+      "about": "全球的运营商"
+    },
+    "wireless-maritime-services": {
+      "type": "telecom",
+      "about": "全球的运营商",
+      "aliases": [
+        "WMS",
+        "Cellular at Sea"
+      ]
+    },
+    "epic-maritime": {
+      "type": "telecom",
+      "about": "全球的运营商"
+    },
+    "tim-at-sea": {
+      "type": "telecom",
+      "about": "全球的运营商",
+      "aliases": [
+        "TIM at Sea"
+      ]
+    },
+    "transatel": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "mtx-connect": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "1nce": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "one-network": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "BodyTrace Netherlands"
+      ]
+    },
+    "emnify": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "telecom26": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "kore-wireless": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "KORE Connectivity"
+      ]
+    },
+    "limitless-mobile": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "giesecke-devrient": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "G+D",
+        "Pod Group"
+      ]
+    },
+    "didww": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "simcorner": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "m2m-one-au": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "telenor-iot": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "Telenor Connexion"
+      ]
+    },
+    "tampnet": {
+      "type": "telecom",
+      "about": "全球的运营商"
+    },
+    "cubic3": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "Cubic Telecom"
+      ]
+    },
+    "flolive": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "eseye": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "pelion-iot": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "wireless-logic": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "velos-iot": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "JT IoT"
+      ]
+    },
+    "telna": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "globalgig": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "betterroaming": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "gigsky": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "flexiroam": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "jetpac": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "roamless": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "gomoworld": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "yesim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "alosim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "kolet": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "maya-mobile": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "Maya eSIM"
+      ]
+    },
+    "bnesim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "keepgo": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "knowroaming": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "travelsim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "worldsim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "surfroam": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "global-yo": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "sim-local": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "breeze-esim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "quibity": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "eSIM.sm"
+      ]
+    },
+    "esim-net": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "airhub-esim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "mobilesim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "tunz": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商",
+      "aliases": [
+        "DENT Wireless"
+      ]
+    },
+    "fonus": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "airsim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "spacetalk": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "summit-internet": {
+      "type": "telecom",
+      "about": "澳大利亚的虚拟运营商"
+    },
+    "gigacomm": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "gigafy": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "redtrain": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "interphone-au": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "dreamtilt": {
+      "type": "telecom",
+      "about": "澳大利亚的宽带"
+    },
+    "southern-cross-cables": {
+      "type": "telecom",
+      "about": "澳大利亚、新西兰、斐济的宽带",
+      "aliases": [
+        "Southern Cross Cables"
+      ]
+    },
+    "bw-digital": {
+      "type": "telecom",
+      "about": "澳大利亚、新西兰、美属萨摩亚的宽带",
+      "aliases": [
+        "Hawaiki Cable"
+      ]
+    },
+    "ses-satellites": {
+      "type": "telecom",
+      "about": "全球的卫星通信",
+      "aliases": [
+        "SES Satellites",
+        "O3b Networks",
+        "Intelsat"
+      ]
+    },
+    "speedcast": {
+      "type": "telecom",
+      "about": "全球的卫星通信"
+    },
+    "mobimatter": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "instabridge": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "eskimo": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "simify": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "esim4travel": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "drimsim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "byteesim": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "manet-travel": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "esimo": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
+    },
+    "firsty": {
+      "type": "telecom",
+      "about": "全球的虚拟运营商"
     }
   }
 }

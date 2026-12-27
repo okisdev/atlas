@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "sk-telecom",
+    "name": "SK Telecom",
+    "zh": "SK 电讯",
+    "zhHant": "SK 電訊"
+  },
+  "services": [
+    {
+      "id": "sk-broadband",
+      "name": "SK Broadband",
+      "zh": "SK Broadband",
+      "zhHant": "SK Broadband",
+      "category": "lifestyle",
+      "names": [
+        "skbroadband.com"
+      ]
+    },
+    {
+      "id": "sk-7mobile",
+      "name": "SK 7mobile",
+      "zh": "SK 7mobile",
+      "zhHant": "SK 7mobile",
+      "category": "lifestyle",
+      "names": [
+        "sk7mobile.com"
+      ]
+    }
+  ]
+}

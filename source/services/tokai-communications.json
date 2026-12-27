@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "tokai-communications",
+    "name": "TOKAI Communications",
+    "zh": "TOKAI Communications",
+    "zhHant": "TOKAI Communications"
+  },
+  "services": [
+    {
+      "id": "at-t-com",
+      "name": "@T COM",
+      "zh": "@T COM",
+      "zhHant": "@T COM",
+      "category": "lifestyle",
+      "names": [
+        "t-com.ne.jp"
+      ]
+    },
+    {
+      "id": "libmo",
+      "name": "LIBMO",
+      "zh": "LIBMO",
+      "zhHant": "LIBMO",
+      "category": "lifestyle",
+      "names": [
+        "libmo.jp"
+      ]
+    }
+  ]
+}

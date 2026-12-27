@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "ntt-docomo",
+    "name": "NTT Docomo",
+    "zh": "NTT Docomo",
+    "zhHant": "NTT Docomo"
+  },
+  "services": [
+    {
+      "id": "ahamo",
+      "name": "ahamo",
+      "zh": "ahamo",
+      "zhHant": "ahamo",
+      "category": "lifestyle",
+      "names": [
+        "ahamo.com"
+      ]
+    },
+    {
+      "id": "ocn-jp",
+      "name": "OCN",
+      "zh": "OCN",
+      "zhHant": "OCN",
+      "category": "lifestyle",
+      "names": [
+        "ocn.ne.jp"
+      ]
+    },
+    {
+      "id": "ntt-docomo-business",
+      "name": "NTT DOCOMO BUSINESS",
+      "zh": "NTT DOCOMO BUSINESS",
+      "zhHant": "NTT DOCOMO BUSINESS",
+      "category": "lifestyle",
+      "names": [
+        "ntt.com"
+      ]
+    }
+  ]
+}

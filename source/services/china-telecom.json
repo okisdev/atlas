@@ -1,0 +1,32 @@
+{
+  "owner": {
+    "id": "china-telecom",
+    "name": "China Telecom",
+    "zh": "中国电信",
+    "zhHant": "中國電信"
+  },
+  "services": [
+    {
+      "id": "ctexcel-hk",
+      "name": "China Telecom Hong Kong",
+      "zh": "中国电信香港",
+      "zhHant": "中國電信香港",
+      "category": "lifestyle",
+      "names": [
+        "ctexcel.com.hk",
+        "chinatelecomhk.com"
+      ]
+    },
+    {
+      "id": "china-telecom-mo",
+      "name": "China Telecom Macau",
+      "zh": "中国电信澳门",
+      "zhHant": "中國電信澳門",
+      "category": "lifestyle",
+      "names": [
+        "1888.com.mo",
+        "chinatelecom.com.mo"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "best-telecom-la": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45707"
+    ],
+    "asns": [
+      24337
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "etl-la": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45702"
+    ],
+    "asns": [
+      10226
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lao-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45701"
+    ],
+    "asns": [
+      9873
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "laosat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://laosat.la/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "planet-online-la": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      23900
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tplus-la": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "45708"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unitel-la": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45703"
+    ],
+    "asns": [
+      131267
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

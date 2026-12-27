@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "e-and",
+    "name": "e&",
+    "zh": "e&",
+    "zhHant": "e&"
+  },
+  "services": [
+    {
+      "id": "e-and-ae",
+      "name": "e& UAE",
+      "zh": "e& 阿联酋",
+      "zhHant": "e& 阿聯酋",
+      "category": "lifestyle",
+      "names": [
+        "eand.ae",
+        "etisalat.ae"
+      ]
+    },
+    {
+      "id": "swyp-ae",
+      "name": "swyp",
+      "zh": "swyp",
+      "zhHant": "swyp",
+      "category": "lifestyle",
+      "names": [
+        "swyp.ae"
+      ]
+    },
+    {
+      "id": "etisalat-af",
+      "name": "Etisalat Afghanistan",
+      "zh": "Etisalat 阿富汗",
+      "zhHant": "Etisalat 阿富汗",
+      "category": "lifestyle",
+      "names": [
+        "etisalat.af"
+      ]
+    }
+  ]
+}

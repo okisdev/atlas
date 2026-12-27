@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "vocus",
+    "name": "Vocus Group",
+    "zh": "Vocus Group",
+    "zhHant": "Vocus Group"
+  },
+  "services": [
+    {
+      "id": "vocus-au",
+      "name": "Vocus Australia",
+      "zh": "Vocus 澳大利亚",
+      "zhHant": "Vocus 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "vocus.com.au"
+      ]
+    },
+    {
+      "id": "dodo-au",
+      "name": "Dodo",
+      "zh": "Dodo",
+      "zhHant": "Dodo",
+      "category": "lifestyle",
+      "names": [
+        "dodo.com"
+      ]
+    },
+    {
+      "id": "iprimus",
+      "name": "iPrimus",
+      "zh": "iPrimus",
+      "zhHant": "iPrimus",
+      "category": "lifestyle",
+      "names": [
+        "iprimus.com.au"
+      ]
+    },
+    {
+      "id": "onthenet",
+      "name": "OnTheNet",
+      "zh": "OnTheNet",
+      "zhHant": "OnTheNet",
+      "category": "lifestyle",
+      "names": [
+        "onthenet.com.au"
+      ]
+    }
+  ]
+}

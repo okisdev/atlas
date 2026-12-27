@@ -1,0 +1,80 @@
+{
+  "owner": {
+    "id": "veon",
+    "name": "VEON",
+    "zh": "VEON",
+    "zhHant": "VEON"
+  },
+  "services": [
+    {
+      "id": "banglalink",
+      "name": "Banglalink",
+      "zh": "Banglalink",
+      "zhHant": "Banglalink",
+      "category": "lifestyle",
+      "names": [
+        "banglalink.net"
+      ]
+    },
+    {
+      "id": "beeline-kz",
+      "name": "Beeline Kazakhstan",
+      "zh": "Beeline 哈萨克斯坦",
+      "zhHant": "Beeline 哈薩克",
+      "category": "lifestyle",
+      "names": [
+        "beeline.kz"
+      ]
+    },
+    {
+      "id": "izi-kz",
+      "name": "IZI Kazakhstan",
+      "zh": "IZI 哈萨克斯坦",
+      "zhHant": "IZI 哈薩克",
+      "category": "lifestyle",
+      "names": [
+        "izi.me"
+      ]
+    },
+    {
+      "id": "jazz-pk",
+      "name": "Jazz Pakistan",
+      "zh": "Jazz 巴基斯坦",
+      "zhHant": "Jazz 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "jazz.com.pk"
+      ]
+    },
+    {
+      "id": "rox-pk",
+      "name": "ROX Pakistan",
+      "zh": "ROX 巴基斯坦",
+      "zhHant": "ROX 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "rox.com.pk"
+      ]
+    },
+    {
+      "id": "beeline-uz",
+      "name": "Beeline Uzbekistan",
+      "zh": "Beeline 乌兹别克斯坦",
+      "zhHant": "Beeline 烏茲別克",
+      "category": "lifestyle",
+      "names": [
+        "beeline.uz"
+      ]
+    },
+    {
+      "id": "oq-mobile",
+      "name": "OQ Mobile",
+      "zh": "OQ Mobile",
+      "zhHant": "OQ Mobile",
+      "category": "lifestyle",
+      "names": [
+        "oq.uz"
+      ]
+    }
+  ]
+}

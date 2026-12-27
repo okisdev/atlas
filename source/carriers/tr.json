@@ -1,0 +1,222 @@
+{
+  "bimcell": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "turk-telekom"
+    ],
+    "sources": [
+      "https://bimcell.com.tr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "d-smart": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12978
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fenercell": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "turk-telekom"
+    ],
+    "sources": [
+      "https://fenercell.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gibirnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      208972
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "millenicom-tr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      34296
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netgsm": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "turkcell"
+    ],
+    "sources": [
+      "https://netgsm.com.tr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netspeed-tr": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://netspeed.com.tr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "poyraz-wifi": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://poyrazwifi.com.tr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pttcell": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "turk-telekom"
+    ],
+    "sources": [
+      "https://pttcell.com.tr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teknosacell": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "turk-telekom"
+    ],
+    "sources": [
+      "https://teknosacell.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "teknotel": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://teknotel.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "turk-telekom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28603"
+    ],
+    "asns": [
+      9121,
+      20978,
+      47331
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "turkcell": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28601"
+    ],
+    "asns": [
+      16135
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "turkcell-superonline": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      34984
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "turknet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12735
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "turksat": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      47524
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-tr": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "28602"
+    ],
+    "asns": [
+      8386,
+      15897,
+      15924
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

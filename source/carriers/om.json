@@ -1,0 +1,104 @@
+{
+  "awasr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      204170
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "friendi-om": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "ooredoo-om"
+    ],
+    "sources": [
+      "https://friendi.om/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "omantel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42202"
+    ],
+    "asns": [
+      28885
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ooredoo-om": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42203"
+    ],
+    "asns": [
+      50010
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "red-bull-mobile-om": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "omantel"
+    ],
+    "sources": [
+      "https://redbullmobile.om/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "renna-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "omantel"
+    ],
+    "sources": [
+      "https://rennamobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vodafone-om": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42206"
+    ],
+    "asns": [
+      212661
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

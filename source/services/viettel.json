@@ -1,0 +1,61 @@
+{
+  "owner": {
+    "id": "viettel",
+    "name": "Viettel",
+    "zh": "越南军用电子电信",
+    "zhHant": "越南軍用電子電信"
+  },
+  "services": [
+    {
+      "id": "metfone",
+      "name": "Metfone",
+      "zh": "Metfone",
+      "zhHant": "Metfone",
+      "category": "lifestyle",
+      "names": [
+        "metfone.com.kh"
+      ]
+    },
+    {
+      "id": "unitel-la",
+      "name": "Unitel Laos",
+      "zh": "Unitel 老挝",
+      "zhHant": "Unitel 老撾",
+      "category": "lifestyle",
+      "names": [
+        "unitel.com.la"
+      ]
+    },
+    {
+      "id": "mytel",
+      "name": "Mytel",
+      "zh": "Mytel",
+      "zhHant": "Mytel",
+      "category": "lifestyle",
+      "names": [
+        "mytel.com.mm"
+      ]
+    },
+    {
+      "id": "telemor",
+      "name": "Telemor",
+      "zh": "Telemor",
+      "zhHant": "Telemor",
+      "category": "lifestyle",
+      "names": [
+        "telemor.tl"
+      ]
+    },
+    {
+      "id": "viettel-vn",
+      "name": "Viettel Telecom",
+      "zh": "越南军队电信",
+      "zhHant": "越南軍隊電信",
+      "category": "lifestyle",
+      "names": [
+        "vietteltelecom.vn",
+        "viettel.vn"
+      ]
+    }
+  ]
+}

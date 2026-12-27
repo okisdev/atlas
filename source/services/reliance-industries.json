@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "reliance-industries",
+    "name": "Reliance Industries",
+    "zh": "信实工业",
+    "zhHant": "信實工業"
+  },
+  "services": [
+    {
+      "id": "jio",
+      "name": "Jio",
+      "zh": "Jio",
+      "zhHant": "Jio",
+      "category": "lifestyle",
+      "names": [
+        "jio.com"
+      ]
+    },
+    {
+      "id": "hathway",
+      "name": "Hathway",
+      "zh": "Hathway",
+      "zhHant": "Hathway",
+      "category": "lifestyle",
+      "names": [
+        "hathway.com"
+      ]
+    },
+    {
+      "id": "den-networks",
+      "name": "DEN Networks",
+      "zh": "DEN Networks",
+      "zhHant": "DEN Networks",
+      "category": "lifestyle",
+      "names": [
+        "dennetworks.com",
+        "denbroadband.com"
+      ]
+    }
+  ]
+}

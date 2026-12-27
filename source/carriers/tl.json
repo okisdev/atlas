@@ -1,0 +1,101 @@
+{
+  "cabos-de-timor-leste": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      7699
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gardamor": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136920
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sacomtel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      151605
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telemor": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "51403"
+    ],
+    "asns": [
+      133606
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telkomcel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "51401"
+    ],
+    "asns": [
+      58731
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "timor-telecom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "51402"
+    ],
+    "asns": [
+      38077
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

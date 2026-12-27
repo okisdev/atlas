@@ -1,0 +1,276 @@
+{
+  "alfa-lb": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41501"
+    ],
+    "asns": [
+      57513
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "broadband-plus-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42334
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bsmart-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      25471
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "connect-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      48847
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dataprolinks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43824
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eaglenet-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      60372
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "earthlinks-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35732
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "energy-bridge": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      56902
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "farah-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      43019
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ferrari-networks": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39402
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "idm-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9051
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mnets-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      41956
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "net-pro-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      48206
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "net360-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42183
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ogero": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42003
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smart-networks-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      34458
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sodetel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      31126
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "terranet-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      39010
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "th-global-vision": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      59989
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "touch-lb": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41503"
+    ],
+    "asns": [
+      38999
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "visp-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      35197
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wavenet-lb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      31037
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

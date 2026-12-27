@@ -437,7 +437,8 @@
       "zhHant": "中國電信",
       "category": "lifestyle",
       "names": [
-        "189.cn"
+        "189.cn",
+        "chinatelecom.com.cn"
       ]
     },
     {
@@ -447,7 +448,8 @@
       "zhHant": "中國聯通",
       "category": "lifestyle",
       "names": [
-        "10010.com"
+        "10010.com",
+        "chinaunicom.com.cn"
       ]
     },
     {
@@ -7568,7 +7570,8 @@
       "zhHant": "新加坡電信",
       "category": "lifestyle",
       "names": [
-        "singtel.com"
+        "singtel.com",
+        "singnet.com.sg"
       ]
     },
     {
@@ -7670,7 +7673,9 @@
       "zhHant": "中華電信",
       "category": "lifestyle",
       "names": [
-        "cht.com.tw"
+        "cht.com.tw",
+        "hinet.net",
+        "emome.net"
       ]
     },
     {
@@ -7690,7 +7695,8 @@
       "zhHant": "遠傳電信",
       "category": "lifestyle",
       "names": [
-        "fetnet.net"
+        "fetnet.net",
+        "seed.net.tw"
       ]
     },
     {
@@ -7721,7 +7727,8 @@
       "zhHant": "環球全域電訊",
       "category": "lifestyle",
       "names": [
-        "hgc.com.hk"
+        "hgc.com.hk",
+        "hgcbroadband.com"
       ]
     },
     {
@@ -7833,7 +7840,8 @@
       "zhHant": "Nomad",
       "category": "lifestyle",
       "names": [
-        "getnomad.app"
+        "getnomad.app",
+        "nomadesim.com"
       ]
     },
     {
@@ -15985,6 +15993,7670 @@
       "category": "lifestyle",
       "names": [
         "helperchoice.com"
+      ]
+    },
+    {
+      "id": "progresif",
+      "name": "Progresif",
+      "zh": "Progresif",
+      "zhHant": "Progresif",
+      "category": "lifestyle",
+      "names": [
+        "progresif.com"
+      ]
+    },
+    {
+      "id": "unn-bn",
+      "name": "Unified National Networks",
+      "zh": "Unified National Networks",
+      "zhHant": "Unified National Networks",
+      "category": "lifestyle",
+      "names": [
+        "unn.com.bn"
+      ]
+    },
+    {
+      "id": "dst-bn",
+      "name": "DST Brunei",
+      "zh": "DST 文莱",
+      "zhHant": "DST 汶萊",
+      "category": "lifestyle",
+      "names": [
+        "dst.com.bn"
+      ]
+    },
+    {
+      "id": "imagine-bn",
+      "name": "imagine Brunei",
+      "zh": "imagine 文莱",
+      "zhHant": "imagine 汶萊",
+      "category": "lifestyle",
+      "names": [
+        "imagine.com.bn"
+      ]
+    },
+    {
+      "id": "share-communication",
+      "name": "Share Communication",
+      "zh": "分享通信",
+      "zhHant": "分享通信",
+      "category": "lifestyle",
+      "names": [
+        "10039.cc"
+      ]
+    },
+    {
+      "id": "dijia",
+      "name": "Dijia",
+      "zh": "迪加",
+      "zhHant": "迪加",
+      "category": "lifestyle",
+      "names": [
+        "10026.cn"
+      ]
+    },
+    {
+      "id": "nihao-mobile",
+      "name": "Nihao Mobile",
+      "zh": "Nihao Mobile",
+      "zhHant": "Nihao Mobile",
+      "category": "lifestyle",
+      "names": [
+        "nihaomobile.cn"
+      ]
+    },
+    {
+      "id": "sinnet",
+      "name": "Sinnet",
+      "zh": "光环新网",
+      "zhHant": "光環新網",
+      "category": "lifestyle",
+      "names": [
+        "sinnet.com.cn"
+      ]
+    },
+    {
+      "id": "hna-telecom",
+      "name": "HNA Telecom",
+      "zh": "海航通信",
+      "zhHant": "海航通信",
+      "category": "lifestyle",
+      "names": [
+        "10044.cn"
+      ]
+    },
+    {
+      "id": "topway-cn",
+      "name": "Shenzhen Topway",
+      "zh": "天威视讯",
+      "zhHant": "天威視訊",
+      "category": "lifestyle",
+      "names": [
+        "topway.com.cn"
+      ]
+    },
+    {
+      "id": "gehua-cable",
+      "name": "Gehua Cable",
+      "zh": "歌华有线",
+      "zhHant": "歌華有線",
+      "category": "lifestyle",
+      "names": [
+        "bgctv.com.cn"
+      ]
+    },
+    {
+      "id": "jiangsu-cable",
+      "name": "Jiangsu Cable",
+      "zh": "江苏有线",
+      "zhHant": "江蘇有線",
+      "category": "lifestyle",
+      "names": [
+        "jscnnet.com"
+      ]
+    },
+    {
+      "id": "great-wall-broadband",
+      "name": "Great Wall Broadband",
+      "zh": "长城宽带",
+      "zhHant": "長城寬帶",
+      "category": "lifestyle",
+      "names": [
+        "gwbn.net.cn"
+      ]
+    },
+    {
+      "id": "china-satcom",
+      "name": "China Satcom",
+      "zh": "中国卫通",
+      "zhHant": "中國衛通",
+      "category": "lifestyle",
+      "names": [
+        "chinasatcom.com"
+      ]
+    },
+    {
+      "id": "snail-mobile",
+      "name": "Snail Mobile",
+      "zh": "蜗牛移动",
+      "zhHant": "蝸牛移動",
+      "category": "lifestyle",
+      "names": [
+        "snailmobile.com"
+      ]
+    },
+    {
+      "id": "funtalk",
+      "name": "FunTalk",
+      "zh": "乐语通信",
+      "zhHant": "樂語通信",
+      "category": "lifestyle",
+      "names": [
+        "10028.cn"
+      ]
+    },
+    {
+      "id": "sun-mobile",
+      "name": "SUN Mobile",
+      "zh": "SUN Mobile",
+      "zhHant": "SUN Mobile",
+      "category": "lifestyle",
+      "names": [
+        "sunmobile.com.hk"
+      ]
+    },
+    {
+      "id": "citic-telecom",
+      "name": "CITIC Telecom International",
+      "zh": "中信国际电讯",
+      "zhHant": "中信國際電訊",
+      "category": "lifestyle",
+      "names": [
+        "citictel.com"
+      ]
+    },
+    {
+      "id": "citic-telecom-cpc",
+      "name": "CITIC Telecom CPC",
+      "zh": "中信国际电讯集团信息科技",
+      "zhHant": "中信國際電訊集團信息科技",
+      "category": "lifestyle",
+      "names": [
+        "citictel-cpc.com"
+      ]
+    },
+    {
+      "id": "birdie-hk",
+      "name": "Birdie",
+      "zh": "自由鸟",
+      "zhHant": "自由鳥",
+      "category": "lifestyle",
+      "names": [
+        "birdie.com.hk"
+      ]
+    },
+    {
+      "id": "valuegb",
+      "name": "ValueGB",
+      "zh": "ValueGB",
+      "zhHant": "ValueGB",
+      "category": "lifestyle",
+      "names": [
+        "valuegb.com"
+      ]
+    },
+    {
+      "id": "chkt",
+      "name": "China-Hong Kong Telecom",
+      "zh": "中港通电讯",
+      "zhHant": "中港通電訊",
+      "category": "lifestyle",
+      "names": [
+        "chkt.hk"
+      ]
+    },
+    {
+      "id": "multibyte",
+      "name": "Multibyte",
+      "zh": "博元讯息",
+      "zhHant": "博元訊息",
+      "category": "lifestyle",
+      "names": [
+        "multibyte.com"
+      ]
+    },
+    {
+      "id": "esender",
+      "name": "eSender",
+      "zh": "易博通",
+      "zhHant": "易博通",
+      "category": "lifestyle",
+      "names": [
+        "esenderchina.com"
+      ]
+    },
+    {
+      "id": "webbing",
+      "name": "Webbing",
+      "zh": "Webbing",
+      "zhHant": "Webbing",
+      "category": "lifestyle",
+      "names": [
+        "webbingsolutions.com"
+      ]
+    },
+    {
+      "id": "imc-networks-hk",
+      "name": "IMC Networks",
+      "zh": "IMC Networks",
+      "zhHant": "IMC Networks",
+      "category": "lifestyle",
+      "names": [
+        "imc-networks.com.hk"
+      ]
+    },
+    {
+      "id": "info-rainbow",
+      "name": "Info Rainbow",
+      "zh": "Info Rainbow",
+      "zhHant": "Info Rainbow",
+      "category": "lifestyle",
+      "names": [
+        "inforainbow.com.hk"
+      ]
+    },
+    {
+      "id": "happy-telecom-hk",
+      "name": "Happy Telecom",
+      "zh": "开心电讯",
+      "zhHant": "開心電訊",
+      "category": "lifestyle",
+      "names": [
+        "happytelecom.com.hk"
+      ]
+    },
+    {
+      "id": "luckysim",
+      "name": "LuckySIM",
+      "zh": "LuckySIM",
+      "zhHant": "LuckySIM",
+      "category": "lifestyle",
+      "names": [
+        "luckysim.com.hk"
+      ]
+    },
+    {
+      "id": "more-mobile-hk",
+      "name": "More Mobile",
+      "zh": "现代移动",
+      "zhHant": "現代移動",
+      "category": "lifestyle",
+      "names": [
+        "morebuddy.com"
+      ]
+    },
+    {
+      "id": "shinetown",
+      "name": "Shinetown",
+      "zh": "信京电讯",
+      "zhHant": "信京電訊",
+      "category": "lifestyle",
+      "names": [
+        "shinetown.com.hk"
+      ]
+    },
+    {
+      "id": "jetso-mobile",
+      "name": "Jetso Mobile",
+      "zh": "着数电讯",
+      "zhHant": "著數電訊",
+      "category": "lifestyle",
+      "names": [
+        "3jetso.com"
+      ]
+    },
+    {
+      "id": "sct-hk",
+      "name": "South China Telecommunications",
+      "zh": "中国南方电信（香港）",
+      "zhHant": "中國南方電信（香港）",
+      "category": "lifestyle",
+      "names": [
+        "south.com.hk"
+      ]
+    },
+    {
+      "id": "billion-connect",
+      "name": "Billion Connect",
+      "zh": "Billion Connect",
+      "zhHant": "Billion Connect",
+      "category": "lifestyle",
+      "names": [
+        "billionconnect.net"
+      ]
+    },
+    {
+      "id": "eaglesim",
+      "name": "EagleSIM",
+      "zh": "EagleSIM",
+      "zhHant": "EagleSIM",
+      "category": "lifestyle",
+      "names": [
+        "eaglesim.com"
+      ]
+    },
+    {
+      "id": "psn-id",
+      "name": "Pasifik Satelit Nusantara",
+      "zh": "Pasifik Satelit Nusantara",
+      "zhHant": "Pasifik Satelit Nusantara",
+      "category": "lifestyle",
+      "names": [
+        "psn.co.id"
+      ]
+    },
+    {
+      "id": "ubiqu",
+      "name": "UBIQU",
+      "zh": "UBIQU",
+      "zhHant": "UBIQU",
+      "category": "lifestyle",
+      "names": [
+        "ubiqu.id"
+      ]
+    },
+    {
+      "id": "telkom-indonesia",
+      "name": "Telkom Indonesia",
+      "zh": "Telkom 印度尼西亚",
+      "zhHant": "Telkom 印尼",
+      "category": "lifestyle",
+      "names": [
+        "telkom.co.id"
+      ]
+    },
+    {
+      "id": "weave-id",
+      "name": "Weave Indonesia",
+      "zh": "Weave 印度尼西亚",
+      "zhHant": "Weave 印尼",
+      "category": "lifestyle",
+      "names": [
+        "weave.co.id"
+      ]
+    },
+    {
+      "id": "myrepublic-id",
+      "name": "MyRepublic Indonesia",
+      "zh": "MyRepublic 印度尼西亚",
+      "zhHant": "MyRepublic 印尼",
+      "category": "lifestyle",
+      "names": [
+        "myrepublic.co.id"
+      ]
+    },
+    {
+      "id": "wireless-indonesia",
+      "name": "Wireless Indonesia",
+      "zh": "Wireless 印度尼西亚",
+      "zhHant": "Wireless 印尼",
+      "category": "lifestyle",
+      "names": [
+        "wirelessnet.id"
+      ]
+    },
+    {
+      "id": "biznet-id",
+      "name": "Biznet",
+      "zh": "Biznet",
+      "zhHant": "Biznet",
+      "category": "lifestyle",
+      "names": [
+        "biznethome.net",
+        "biznetnetworks.com"
+      ]
+    },
+    {
+      "id": "iconnet",
+      "name": "ICONNET",
+      "zh": "ICONNET",
+      "zhHant": "ICONNET",
+      "category": "lifestyle",
+      "names": [
+        "iconnet.id",
+        "plniconplus.co.id"
+      ]
+    },
+    {
+      "id": "nap-info",
+      "name": "NAP Info",
+      "zh": "NAP Info",
+      "zhHant": "NAP Info",
+      "category": "lifestyle",
+      "names": [
+        "napinfo.co.id"
+      ]
+    },
+    {
+      "id": "moratelindo",
+      "name": "Moratelindo",
+      "zh": "Moratelindo",
+      "zhHant": "Moratelindo",
+      "category": "lifestyle",
+      "names": [
+        "moratelindo.co.id"
+      ]
+    },
+    {
+      "id": "oxygen-id",
+      "name": "Oxygen.id",
+      "zh": "Oxygen.id",
+      "zhHant": "Oxygen.id",
+      "category": "lifestyle",
+      "names": [
+        "oxygen.id"
+      ]
+    },
+    {
+      "id": "cbn-id",
+      "name": "CBN",
+      "zh": "CBN",
+      "zhHant": "CBN",
+      "category": "lifestyle",
+      "names": [
+        "cbn.id"
+      ]
+    },
+    {
+      "id": "gmdp",
+      "name": "Global Media Data Prima",
+      "zh": "Global Media Data Prima",
+      "zhHant": "Global Media Data Prima",
+      "category": "lifestyle",
+      "names": [
+        "gmdp.net.id"
+      ]
+    },
+    {
+      "id": "lintas-data-prima",
+      "name": "Lintas Data Prima",
+      "zh": "Lintas Data Prima",
+      "zhHant": "Lintas Data Prima",
+      "category": "lifestyle",
+      "names": [
+        "ldp.net.id"
+      ]
+    },
+    {
+      "id": "data-buana-nusantara",
+      "name": "Data Buana Nusantara",
+      "zh": "Data Buana Nusantara",
+      "zhHant": "Data Buana Nusantara",
+      "category": "lifestyle",
+      "names": [
+        "ptdbn.com"
+      ]
+    },
+    {
+      "id": "link-net-id",
+      "name": "Link Net",
+      "zh": "Link Net",
+      "zhHant": "Link Net",
+      "category": "lifestyle",
+      "names": [
+        "linknet.co.id"
+      ]
+    },
+    {
+      "id": "viberlink",
+      "name": "Viberlink",
+      "zh": "Viberlink",
+      "zhHant": "Viberlink",
+      "category": "lifestyle",
+      "names": [
+        "viberlink.net.id"
+      ]
+    },
+    {
+      "id": "starnet-id",
+      "name": "StarNet Indonesia",
+      "zh": "StarNet 印度尼西亚",
+      "zhHant": "StarNet 印尼",
+      "category": "lifestyle",
+      "names": [
+        "starnet.net.id"
+      ]
+    },
+    {
+      "id": "lintas-jaringan-nusantara",
+      "name": "Lintas Jaringan Nusantara",
+      "zh": "Lintas Jaringan Nusantara",
+      "zhHant": "Lintas Jaringan Nusantara",
+      "category": "lifestyle"
+    },
+    {
+      "id": "hspnet",
+      "name": "HSPnet",
+      "zh": "HSPnet",
+      "zhHant": "HSPnet",
+      "category": "lifestyle",
+      "names": [
+        "hspnet.net"
+      ]
+    },
+    {
+      "id": "faznet",
+      "name": "Faznet",
+      "zh": "Faznet",
+      "zhHant": "Faznet",
+      "category": "lifestyle",
+      "names": [
+        "faznet.co.id"
+      ]
+    },
+    {
+      "id": "tachyon-id",
+      "name": "Tachyon",
+      "zh": "Tachyon",
+      "zhHant": "Tachyon",
+      "category": "lifestyle",
+      "names": [
+        "tachyon.net.id"
+      ]
+    },
+    {
+      "id": "intelmedia-id",
+      "name": "Intelmedia",
+      "zh": "Intelmedia",
+      "zhHant": "Intelmedia",
+      "category": "lifestyle",
+      "names": [
+        "intelmedia.id"
+      ]
+    },
+    {
+      "id": "megadata-id",
+      "name": "Megadata",
+      "zh": "Megadata",
+      "zhHant": "Megadata",
+      "category": "lifestyle",
+      "names": [
+        "megadata.net.id"
+      ]
+    },
+    {
+      "id": "balifiber",
+      "name": "BaliFiber",
+      "zh": "BaliFiber",
+      "zhHant": "BaliFiber",
+      "category": "lifestyle",
+      "names": [
+        "balifiber.id"
+      ]
+    },
+    {
+      "id": "fiberstar-id",
+      "name": "FiberStar",
+      "zh": "FiberStar",
+      "zhHant": "FiberStar",
+      "category": "lifestyle",
+      "names": [
+        "fiberstar.co.id"
+      ]
+    },
+    {
+      "id": "bnetfit",
+      "name": "Bnetfit",
+      "zh": "Bnetfit",
+      "zhHant": "Bnetfit",
+      "category": "lifestyle",
+      "names": [
+        "bnetfit.id"
+      ]
+    },
+    {
+      "id": "iforte",
+      "name": "iForte",
+      "zh": "iForte",
+      "zhHant": "iForte",
+      "category": "lifestyle",
+      "names": [
+        "iforte.id"
+      ]
+    },
+    {
+      "id": "indonet",
+      "name": "Indonet",
+      "zh": "Indonet",
+      "zhHant": "Indonet",
+      "category": "lifestyle",
+      "names": [
+        "indonet.id"
+      ]
+    },
+    {
+      "id": "iij",
+      "name": "Internet Initiative Japan",
+      "zh": "Internet Initiative 日本",
+      "zhHant": "Internet Initiative 日本",
+      "category": "lifestyle",
+      "names": [
+        "iij.ad.jp"
+      ]
+    },
+    {
+      "id": "misora-connect",
+      "name": "Misora Connect",
+      "zh": "Misora Connect",
+      "zhHant": "Misora Connect",
+      "category": "lifestyle",
+      "names": [
+        "misora-connect.com"
+      ]
+    },
+    {
+      "id": "nihon-tsushin",
+      "name": "Nihon Tsushin SIM",
+      "zh": "Nihon Tsushin SIM",
+      "zhHant": "Nihon Tsushin SIM",
+      "category": "lifestyle",
+      "names": [
+        "nihontsushin.com"
+      ]
+    },
+    {
+      "id": "b-mobile-jp",
+      "name": "b-mobile Japan",
+      "zh": "b-mobile 日本",
+      "zhHant": "b-mobile 日本",
+      "category": "lifestyle",
+      "names": [
+        "bmobile.ne.jp"
+      ]
+    },
+    {
+      "id": "katch",
+      "name": "KATCH Network",
+      "zh": "KATCH Network",
+      "zhHant": "KATCH Network",
+      "category": "lifestyle",
+      "names": [
+        "katch.co.jp"
+      ]
+    },
+    {
+      "id": "jcom-jp",
+      "name": "J:COM",
+      "zh": "J:COM",
+      "zhHant": "J:COM",
+      "category": "lifestyle",
+      "names": [
+        "jcom.co.jp"
+      ]
+    },
+    {
+      "id": "arteria-networks",
+      "name": "ARTERIA Networks",
+      "zh": "ARTERIA Networks",
+      "zhHant": "ARTERIA Networks",
+      "category": "lifestyle",
+      "names": [
+        "arteria-net.com"
+      ]
+    },
+    {
+      "id": "tokai-communications",
+      "name": "TOKAI Communications",
+      "zh": "TOKAI Communications",
+      "zhHant": "TOKAI Communications",
+      "category": "lifestyle",
+      "names": [
+        "tokai-com.co.jp",
+        "tnc.ne.jp"
+      ]
+    },
+    {
+      "id": "asahi-net",
+      "name": "Asahi Net",
+      "zh": "Asahi Net",
+      "zhHant": "Asahi Net",
+      "category": "lifestyle",
+      "names": [
+        "asahi-net.jp"
+      ]
+    },
+    {
+      "id": "pikara",
+      "name": "Pikara",
+      "zh": "Pikara",
+      "zhHant": "Pikara",
+      "category": "lifestyle",
+      "names": [
+        "pikara.jp"
+      ]
+    },
+    {
+      "id": "kcn-jp",
+      "name": "Kintetsu Cable Network",
+      "zh": "Kintetsu Cable Network",
+      "zhHant": "Kintetsu Cable Network",
+      "category": "lifestyle",
+      "names": [
+        "kcn.jp"
+      ]
+    },
+    {
+      "id": "cnci",
+      "name": "Community Network Center",
+      "zh": "Community Network Center",
+      "zhHant": "Community Network Center",
+      "category": "lifestyle",
+      "names": [
+        "cnci.co.jp"
+      ]
+    },
+    {
+      "id": "mega-egg",
+      "name": "MEGA EGG",
+      "zh": "MEGA EGG",
+      "zhHant": "MEGA EGG",
+      "category": "lifestyle",
+      "names": [
+        "megaegg.jp"
+      ]
+    },
+    {
+      "id": "itec-hankyu-hanshin",
+      "name": "ITEC Hankyu Hanshin",
+      "zh": "ITEC Hankyu Hanshin",
+      "zhHant": "ITEC Hankyu Hanshin",
+      "category": "lifestyle",
+      "names": [
+        "itec.hankyu-hanshin.co.jp"
+      ]
+    },
+    {
+      "id": "itscom",
+      "name": "iTSCOM",
+      "zh": "iTSCOM",
+      "zhHant": "iTSCOM",
+      "category": "lifestyle",
+      "names": [
+        "itscom.co.jp"
+      ]
+    },
+    {
+      "id": "aeon-mobile",
+      "name": "AEON Mobile",
+      "zh": "AEON Mobile",
+      "zhHant": "AEON Mobile",
+      "category": "lifestyle",
+      "names": [
+        "aeonmobile.jp"
+      ]
+    },
+    {
+      "id": "linksmate",
+      "name": "LinksMate",
+      "zh": "LinksMate",
+      "zhHant": "LinksMate",
+      "category": "lifestyle",
+      "names": [
+        "linksmate.jp"
+      ]
+    },
+    {
+      "id": "yu-mobile",
+      "name": "y.u mobile",
+      "zh": "y.u mobile",
+      "zhHant": "y.u mobile",
+      "category": "lifestyle",
+      "names": [
+        "yumobile.jp"
+      ]
+    },
+    {
+      "id": "tone-mobile",
+      "name": "TONE Mobile",
+      "zh": "TONE Mobile",
+      "zhHant": "TONE Mobile",
+      "category": "lifestyle",
+      "names": [
+        "tone.ne.jp"
+      ]
+    },
+    {
+      "id": "his-mobile",
+      "name": "HIS Mobile",
+      "zh": "HIS Mobile",
+      "zhHant": "HIS Mobile",
+      "category": "lifestyle",
+      "names": [
+        "his-mobile.com"
+      ]
+    },
+    {
+      "id": "bic-sim",
+      "name": "BIC SIM",
+      "zh": "BIC SIM",
+      "zhHant": "BIC SIM",
+      "category": "lifestyle",
+      "names": [
+        "bicsim.com"
+      ]
+    },
+    {
+      "id": "nifty-jp",
+      "name": "@nifty",
+      "zh": "@nifty",
+      "zhHant": "@nifty",
+      "category": "lifestyle",
+      "names": [
+        "nifty.com"
+      ]
+    },
+    {
+      "id": "nifmo",
+      "name": "NifMo",
+      "zh": "NifMo",
+      "zhHant": "NifMo",
+      "category": "lifestyle",
+      "names": [
+        "nifmo.nifty.com"
+      ]
+    },
+    {
+      "id": "rocket-mobile-jp",
+      "name": "Rocket Mobile Japan",
+      "zh": "Rocket Mobile 日本",
+      "zhHant": "Rocket Mobile 日本",
+      "category": "lifestyle",
+      "names": [
+        "rokemoba.com"
+      ]
+    },
+    {
+      "id": "sakura-mobile",
+      "name": "Sakura Mobile",
+      "zh": "Sakura Mobile",
+      "zhHant": "Sakura Mobile",
+      "category": "lifestyle",
+      "names": [
+        "sakuramobile.jp"
+      ]
+    },
+    {
+      "id": "mobal",
+      "name": "Mobal",
+      "zh": "Mobal",
+      "zhHant": "Mobal",
+      "category": "lifestyle",
+      "names": [
+        "mobal.com"
+      ]
+    },
+    {
+      "id": "japan-wireless",
+      "name": "Japan Wireless",
+      "zh": "Japan Wireless",
+      "zhHant": "Japan Wireless",
+      "category": "lifestyle",
+      "names": [
+        "japan-wireless.com"
+      ]
+    },
+    {
+      "id": "gmo-tokutoku-bb",
+      "name": "GMO Tokutoku BB",
+      "zh": "GMO Tokutoku BB",
+      "zhHant": "GMO Tokutoku BB",
+      "category": "lifestyle",
+      "names": [
+        "gmobb.jp"
+      ]
+    },
+    {
+      "id": "hi-ho",
+      "name": "hi-ho",
+      "zh": "hi-ho",
+      "zhHant": "hi-ho",
+      "category": "lifestyle",
+      "names": [
+        "hi-ho.jp"
+      ]
+    },
+    {
+      "id": "dti-jp",
+      "name": "DTI Japan",
+      "zh": "DTI 日本",
+      "zhHant": "DTI 日本",
+      "category": "lifestyle",
+      "names": [
+        "dti.co.jp"
+      ]
+    },
+    {
+      "id": "sky-perfect-jsat",
+      "name": "SKY Perfect JSAT",
+      "zh": "SKY Perfect JSAT",
+      "zhHant": "SKY Perfect JSAT",
+      "category": "lifestyle",
+      "names": [
+        "skyperfectjsat.space"
+      ]
+    },
+    {
+      "id": "cable-media-waiwai",
+      "name": "Cable Media Waiwai",
+      "zh": "Cable Media Waiwai",
+      "zhHant": "Cable Media Waiwai",
+      "category": "lifestyle",
+      "names": [
+        "wainet.co.jp"
+      ]
+    },
+    {
+      "id": "cable-net-296",
+      "name": "Cable Net 296",
+      "zh": "Cable Net 296",
+      "zhHant": "Cable Net 296",
+      "category": "lifestyle",
+      "names": [
+        "catv296.co.jp"
+      ]
+    },
+    {
+      "id": "janis-jp",
+      "name": "JANIS",
+      "zh": "JANIS",
+      "zhHant": "JANIS",
+      "category": "lifestyle",
+      "names": [
+        "janis.jp"
+      ]
+    },
+    {
+      "id": "mekongnet",
+      "name": "MekongNet",
+      "zh": "MekongNet",
+      "zhHant": "MekongNet",
+      "category": "lifestyle",
+      "names": [
+        "mekongnet.com.kh"
+      ]
+    },
+    {
+      "id": "cogetel",
+      "name": "Cogetel",
+      "zh": "Cogetel",
+      "zhHant": "Cogetel",
+      "category": "lifestyle",
+      "names": [
+        "online.com.kh"
+      ]
+    },
+    {
+      "id": "sinet-kh",
+      "name": "SINET Cambodia",
+      "zh": "SINET 柬埔寨",
+      "zhHant": "SINET 柬埔寨",
+      "category": "lifestyle",
+      "names": [
+        "sinet.com.kh"
+      ]
+    },
+    {
+      "id": "today-internet",
+      "name": "Today Internet",
+      "zh": "Today Internet",
+      "zhHant": "Today Internet",
+      "category": "lifestyle",
+      "names": [
+        "today.com.kh"
+      ]
+    },
+    {
+      "id": "wicam",
+      "name": "WiCAM",
+      "zh": "WiCAM",
+      "zhHant": "WiCAM",
+      "category": "lifestyle",
+      "names": [
+        "wicam.com.kh"
+      ]
+    },
+    {
+      "id": "telecom-cambodia",
+      "name": "Telecom Cambodia",
+      "zh": "Telecom 柬埔寨",
+      "zhHant": "Telecom 柬埔寨",
+      "category": "lifestyle",
+      "names": [
+        "tc.com.kh"
+      ]
+    },
+    {
+      "id": "ppctv",
+      "name": "PPCTV",
+      "zh": "PPCTV",
+      "zhHant": "PPCTV",
+      "category": "lifestyle",
+      "names": [
+        "ppctv.com.kh"
+      ]
+    },
+    {
+      "id": "star-jv-kp",
+      "name": "Star Joint Venture",
+      "zh": "Star Joint Venture",
+      "zhHant": "Star Joint Venture",
+      "category": "lifestyle"
+    },
+    {
+      "id": "globalstar",
+      "name": "Globalstar",
+      "zh": "全球星",
+      "zhHant": "全球星",
+      "category": "lifestyle",
+      "names": [
+        "globalstar.com"
+      ]
+    },
+    {
+      "id": "tplus-kr",
+      "name": "tplus Korea",
+      "zh": "tplus Korea",
+      "zhHant": "tplus Korea",
+      "category": "lifestyle",
+      "names": [
+        "tplusmobile.com"
+      ]
+    },
+    {
+      "id": "dlive-kr",
+      "name": "D'LIVE",
+      "zh": "D'LIVE",
+      "zhHant": "D'LIVE",
+      "category": "lifestyle",
+      "names": [
+        "dlive.kr"
+      ]
+    },
+    {
+      "id": "liiv-m",
+      "name": "KB Liiv Mobile",
+      "zh": "KB Liiv Mobile",
+      "zhHant": "KB Liiv Mobile",
+      "category": "lifestyle",
+      "names": [
+        "liivm.com"
+      ]
+    },
+    {
+      "id": "mobing",
+      "name": "Mobing",
+      "zh": "Mobing",
+      "zhHant": "Mobing",
+      "category": "lifestyle",
+      "names": [
+        "mobing.co.kr"
+      ]
+    },
+    {
+      "id": "a-mobile-kr",
+      "name": "A Mobile Korea",
+      "zh": "A Mobile Korea",
+      "zhHant": "A Mobile Korea",
+      "category": "lifestyle",
+      "names": [
+        "amobile.co.kr"
+      ]
+    },
+    {
+      "id": "snowman-kr",
+      "name": "Snowman",
+      "zh": "Snowman",
+      "zhHant": "Snowman",
+      "category": "lifestyle",
+      "names": [
+        "snowman.co.kr"
+      ]
+    },
+    {
+      "id": "eyagi",
+      "name": "Eyagi Mobile",
+      "zh": "Eyagi Mobile",
+      "zhHant": "Eyagi Mobile",
+      "category": "lifestyle",
+      "names": [
+        "eyagi.co.kr"
+      ]
+    },
+    {
+      "id": "woori-mobile",
+      "name": "Woori Mobile",
+      "zh": "Woori Mobile",
+      "zhHant": "Woori Mobile",
+      "category": "lifestyle",
+      "names": [
+        "woorimobile.kr"
+      ]
+    },
+    {
+      "id": "kctv-jeju",
+      "name": "KCTV Jeju",
+      "zh": "KCTV Jeju",
+      "zhHant": "KCTV Jeju",
+      "category": "lifestyle",
+      "names": [
+        "kctvjeju.com"
+      ]
+    },
+    {
+      "id": "lao-telecom",
+      "name": "Lao Telecom",
+      "zh": "Lao Telecom",
+      "zhHant": "Lao Telecom",
+      "category": "lifestyle",
+      "names": [
+        "laotel.com"
+      ]
+    },
+    {
+      "id": "etl-la",
+      "name": "ETL Laos",
+      "zh": "ETL 老挝",
+      "zhHant": "ETL 老撾",
+      "category": "lifestyle",
+      "names": [
+        "etllao.com"
+      ]
+    },
+    {
+      "id": "best-telecom-la",
+      "name": "Best Telecom Laos",
+      "zh": "Best Telecom 老挝",
+      "zhHant": "Best Telecom 老撾",
+      "category": "lifestyle",
+      "names": [
+        "besttelecom.la"
+      ]
+    },
+    {
+      "id": "tplus-la",
+      "name": "TPLUS Laos",
+      "zh": "TPLUS 老挝",
+      "zhHant": "TPLUS 老撾",
+      "category": "lifestyle",
+      "names": [
+        "tplus.la"
+      ]
+    },
+    {
+      "id": "planet-online-la",
+      "name": "Planet Online Laos",
+      "zh": "Planet Online 老挝",
+      "zhHant": "Planet Online 老撾",
+      "category": "lifestyle",
+      "names": [
+        "planet.com.la"
+      ]
+    },
+    {
+      "id": "laosat",
+      "name": "LAOSAT",
+      "zh": "LAOSAT",
+      "zhHant": "LAOSAT",
+      "category": "lifestyle",
+      "names": [
+        "laosat.la"
+      ]
+    },
+    {
+      "id": "chingu-mobile",
+      "name": "Chingu Mobile",
+      "zh": "Chingu Mobile",
+      "zhHant": "Chingu Mobile",
+      "category": "lifestyle",
+      "names": [
+        "chingumobile.com"
+      ]
+    },
+    {
+      "id": "freet-kr",
+      "name": "FreeT",
+      "zh": "FreeT",
+      "zhHant": "FreeT",
+      "category": "lifestyle",
+      "names": [
+        "freet.co.kr"
+      ]
+    },
+    {
+      "id": "mpt-mm",
+      "name": "MPT",
+      "zh": "MPT",
+      "zhHant": "MPT",
+      "category": "lifestyle",
+      "names": [
+        "mpt.com.mm"
+      ]
+    },
+    {
+      "id": "mectel",
+      "name": "MECtel",
+      "zh": "MECtel",
+      "zhHant": "MECtel",
+      "category": "lifestyle"
+    },
+    {
+      "id": "u9-mm",
+      "name": "U9",
+      "zh": "U9",
+      "zhHant": "U9",
+      "category": "lifestyle",
+      "names": [
+        "u9.com.mm"
+      ]
+    },
+    {
+      "id": "atom-mm",
+      "name": "ATOM Myanmar",
+      "zh": "ATOM 缅甸",
+      "zhHant": "ATOM 緬甸",
+      "category": "lifestyle",
+      "names": [
+        "atom.com.mm"
+      ]
+    },
+    {
+      "id": "ananda-mm",
+      "name": "Ananda",
+      "zh": "Ananda",
+      "zhHant": "Ananda",
+      "category": "lifestyle",
+      "names": [
+        "ananda.com.mm"
+      ]
+    },
+    {
+      "id": "myanmar-country",
+      "name": "Myanmar Country",
+      "zh": "Myanmar Country",
+      "zhHant": "Myanmar Country",
+      "category": "lifestyle",
+      "names": [
+        "myanmarcountry.net"
+      ]
+    },
+    {
+      "id": "welink-mm",
+      "name": "WeLink Myanmar",
+      "zh": "WeLink 缅甸",
+      "zhHant": "WeLink 緬甸",
+      "category": "lifestyle"
+    },
+    {
+      "id": "mbt-mm",
+      "name": "Myanmar Broadband Telecom",
+      "zh": "Myanmar Broadband Telecom",
+      "zhHant": "Myanmar Broadband Telecom",
+      "category": "lifestyle",
+      "names": [
+        "mbt.com.mm"
+      ]
+    },
+    {
+      "id": "myanmar-net",
+      "name": "Myanmar Net",
+      "zh": "Myanmar Net",
+      "zhHant": "Myanmar Net",
+      "category": "lifestyle",
+      "names": [
+        "myanmarnet.com"
+      ]
+    },
+    {
+      "id": "it-spectrum-mm",
+      "name": "IT Spectrum",
+      "zh": "IT Spectrum",
+      "zhHant": "IT Spectrum",
+      "category": "lifestyle",
+      "names": [
+        "itspectrum.com.mm"
+      ]
+    },
+    {
+      "id": "globalnet-mm",
+      "name": "GlobalNet Myanmar",
+      "zh": "GlobalNet 缅甸",
+      "zhHant": "GlobalNet 緬甸",
+      "category": "lifestyle",
+      "names": [
+        "globalnet.com.mm"
+      ]
+    },
+    {
+      "id": "5bb",
+      "name": "5BB Broadband",
+      "zh": "5BB Broadband",
+      "zhHant": "5BB Broadband",
+      "category": "lifestyle",
+      "names": [
+        "5bb.com.mm"
+      ]
+    },
+    {
+      "id": "ocean-wave-mm",
+      "name": "Ocean Wave Communication",
+      "zh": "Ocean Wave Communication",
+      "zhHant": "Ocean Wave Communication",
+      "category": "lifestyle",
+      "names": [
+        "mowcn.com"
+      ]
+    },
+    {
+      "id": "internet-maekhong",
+      "name": "Internet Mae Khoung",
+      "zh": "Internet Mae Khoung",
+      "zhHant": "Internet Mae Khoung",
+      "category": "lifestyle",
+      "names": [
+        "internetmaekhong.com"
+      ]
+    },
+    {
+      "id": "unilink-mm",
+      "name": "Myanmar Unilink",
+      "zh": "Myanmar Unilink",
+      "zhHant": "Myanmar Unilink",
+      "category": "lifestyle",
+      "names": [
+        "unilink.com.mm"
+      ]
+    },
+    {
+      "id": "agb-communication",
+      "name": "AGB Communication",
+      "zh": "AGB Communication",
+      "zhHant": "AGB Communication",
+      "category": "lifestyle",
+      "names": [
+        "agbcommunication.com"
+      ]
+    },
+    {
+      "id": "hi-internet",
+      "name": "Hi Internet",
+      "zh": "Hi Internet",
+      "zhHant": "Hi Internet",
+      "category": "lifestyle",
+      "names": [
+        "hti.com.mm"
+      ]
+    },
+    {
+      "id": "fortune-broadband",
+      "name": "Fortune Broadband",
+      "zh": "Fortune Broadband",
+      "zhHant": "Fortune Broadband",
+      "category": "lifestyle",
+      "names": [
+        "fortunemm.com"
+      ]
+    },
+    {
+      "id": "ultra-net-mm",
+      "name": "Ultra Net Myanmar",
+      "zh": "Ultra Net 缅甸",
+      "zhHant": "Ultra Net 緬甸",
+      "category": "lifestyle"
+    },
+    {
+      "id": "mojoenet",
+      "name": "Mojoenet",
+      "zh": "Mojoenet",
+      "zhHant": "Mojoenet",
+      "category": "lifestyle",
+      "names": [
+        "mojoenet.com"
+      ]
+    },
+    {
+      "id": "maxxb",
+      "name": "MaxxB Fiber Internet",
+      "zh": "MaxxB Fiber Internet",
+      "zhHant": "MaxxB Fiber Internet",
+      "category": "lifestyle",
+      "names": [
+        "maxxb.com.mm"
+      ]
+    },
+    {
+      "id": "ggh-net",
+      "name": "GGH Net",
+      "zh": "GGH Net",
+      "zhHant": "GGH Net",
+      "category": "lifestyle",
+      "names": [
+        "gghnet.com"
+      ]
+    },
+    {
+      "id": "campana",
+      "name": "Campana",
+      "zh": "Campana",
+      "zhHant": "Campana",
+      "category": "lifestyle",
+      "names": [
+        "campanaworks.com"
+      ]
+    },
+    {
+      "id": "yatanarpon-teleport",
+      "name": "Yatanarpon Teleport",
+      "zh": "Yatanarpon Teleport",
+      "zhHant": "Yatanarpon Teleport",
+      "category": "lifestyle",
+      "names": [
+        "teleport.net.mm"
+      ]
+    },
+    {
+      "id": "ondo-mn",
+      "name": "ONDO",
+      "zh": "ONDO",
+      "zhHant": "ONDO",
+      "category": "lifestyle",
+      "names": [
+        "ondo.mn"
+      ]
+    },
+    {
+      "id": "skytel-mn",
+      "name": "Skytel Mongolia",
+      "zh": "Skytel 蒙古",
+      "zhHant": "Skytel 蒙古",
+      "category": "lifestyle",
+      "names": [
+        "skytel.mn"
+      ]
+    },
+    {
+      "id": "skymedia-mn",
+      "name": "Skymedia Mongolia",
+      "zh": "Skymedia 蒙古",
+      "zhHant": "Skymedia 蒙古",
+      "category": "lifestyle",
+      "names": [
+        "skymedia.mn"
+      ]
+    },
+    {
+      "id": "g-mobile-mn",
+      "name": "G-Mobile Mongolia",
+      "zh": "G-Mobile 蒙古",
+      "zhHant": "G-Mobile 蒙古",
+      "category": "lifestyle",
+      "names": [
+        "gmobile.mn"
+      ]
+    },
+    {
+      "id": "mongolia-telecom",
+      "name": "Mongolia Telecom",
+      "zh": "Mongolia Telecom",
+      "zhHant": "Mongolia Telecom",
+      "category": "lifestyle",
+      "names": [
+        "telecommongolia.mn"
+      ]
+    },
+    {
+      "id": "kewiko",
+      "name": "Kewiko",
+      "zh": "Kewiko",
+      "zhHant": "Kewiko",
+      "category": "lifestyle",
+      "names": [
+        "kewiko.mn"
+      ]
+    },
+    {
+      "id": "mnbc-mn",
+      "name": "MNBC",
+      "zh": "MNBC",
+      "zhHant": "MNBC",
+      "category": "lifestyle",
+      "names": [
+        "mnbctv.mn"
+      ]
+    },
+    {
+      "id": "ddish",
+      "name": "DDish",
+      "zh": "DDish",
+      "zhHant": "DDish",
+      "category": "lifestyle",
+      "names": [
+        "ddishtv.mn"
+      ]
+    },
+    {
+      "id": "mongolsat",
+      "name": "Mongolsat",
+      "zh": "Mongolsat",
+      "zhHant": "Mongolsat",
+      "category": "lifestyle",
+      "names": [
+        "mongolsat.mn"
+      ]
+    },
+    {
+      "id": "mtel-mo",
+      "name": "MTel Macau",
+      "zh": "MTel电信",
+      "zhHant": "MTel電信",
+      "category": "lifestyle",
+      "names": [
+        "mtel.mo"
+      ]
+    },
+    {
+      "id": "celcomdigi",
+      "name": "CelcomDigi",
+      "zh": "CelcomDigi",
+      "zhHant": "CelcomDigi",
+      "category": "lifestyle",
+      "names": [
+        "celcomdigi.com"
+      ]
+    },
+    {
+      "id": "digital-nasional",
+      "name": "Digital Nasional Berhad",
+      "zh": "Digital Nasional Berhad",
+      "zhHant": "Digital Nasional Berhad",
+      "category": "lifestyle",
+      "names": [
+        "digital-nasional.com.my"
+      ]
+    },
+    {
+      "id": "telekom-malaysia",
+      "name": "Telekom Malaysia",
+      "zh": "马来西亚电讯",
+      "zhHant": "馬來西亞電訊",
+      "category": "lifestyle",
+      "names": [
+        "tm.com.my"
+      ]
+    },
+    {
+      "id": "unifi-my",
+      "name": "Unifi Malaysia",
+      "zh": "Unifi 马来西亚",
+      "zhHant": "Unifi 馬來西亞",
+      "category": "lifestyle",
+      "names": [
+        "unifi.com.my"
+      ]
+    },
+    {
+      "id": "maxis",
+      "name": "Maxis",
+      "zh": "明讯",
+      "zhHant": "明訊",
+      "category": "lifestyle",
+      "names": [
+        "maxis.com.my"
+      ]
+    },
+    {
+      "id": "hotlink-my",
+      "name": "Hotlink",
+      "zh": "Hotlink",
+      "zhHant": "Hotlink",
+      "category": "lifestyle",
+      "names": [
+        "hotlink.com.my"
+      ]
+    },
+    {
+      "id": "tune-talk",
+      "name": "Tune Talk",
+      "zh": "Tune Talk",
+      "zhHant": "Tune Talk",
+      "category": "lifestyle",
+      "names": [
+        "tunetalk.com"
+      ]
+    },
+    {
+      "id": "yes-my",
+      "name": "Yes Malaysia",
+      "zh": "Yes 马来西亚",
+      "zhHant": "Yes 馬來西亞",
+      "category": "lifestyle",
+      "names": [
+        "yes.my"
+      ]
+    },
+    {
+      "id": "altel-my",
+      "name": "Altel Malaysia",
+      "zh": "Altel 马来西亚",
+      "zhHant": "Altel 馬來西亞",
+      "category": "lifestyle",
+      "names": [
+        "altel.my"
+      ]
+    },
+    {
+      "id": "u-mobile",
+      "name": "U Mobile",
+      "zh": "U Mobile",
+      "zhHant": "U Mobile",
+      "category": "lifestyle",
+      "names": [
+        "u.com.my"
+      ]
+    },
+    {
+      "id": "xox-my",
+      "name": "XOX",
+      "zh": "XOX",
+      "zhHant": "XOX",
+      "category": "lifestyle",
+      "names": [
+        "xox.com.my",
+        "onexox.my"
+      ]
+    },
+    {
+      "id": "redone-my",
+      "name": "redONE Malaysia",
+      "zh": "redONE 马来西亚",
+      "zhHant": "redONE 馬來西亞",
+      "category": "lifestyle",
+      "names": [
+        "redonemobile.com.my",
+        "redone.com.my"
+      ]
+    },
+    {
+      "id": "mcalls",
+      "name": "Mcalls",
+      "zh": "Mcalls",
+      "zhHant": "Mcalls",
+      "category": "lifestyle",
+      "names": [
+        "mcalls.asia"
+      ]
+    },
+    {
+      "id": "hellosim-my",
+      "name": "HelloSIM Malaysia",
+      "zh": "HelloSIM 马来西亚",
+      "zhHant": "HelloSIM 馬來西亞",
+      "category": "lifestyle",
+      "names": [
+        "hellosim.com.my"
+      ]
+    },
+    {
+      "id": "tone-wow",
+      "name": "Tone Wow",
+      "zh": "Tone Wow",
+      "zhHant": "Tone Wow",
+      "category": "lifestyle",
+      "names": [
+        "tonewow.com"
+      ]
+    },
+    {
+      "id": "time-my",
+      "name": "TIME Internet",
+      "zh": "TIME Internet",
+      "zhHant": "TIME Internet",
+      "category": "lifestyle",
+      "names": [
+        "time.com.my"
+      ]
+    },
+    {
+      "id": "astro-my",
+      "name": "Astro Malaysia",
+      "zh": "Astro 马来西亚",
+      "zhHant": "Astro 馬來西亞",
+      "category": "lifestyle",
+      "names": [
+        "astro.com.my"
+      ]
+    },
+    {
+      "id": "measat",
+      "name": "MEASAT",
+      "zh": "MEASAT",
+      "zhHant": "MEASAT",
+      "category": "lifestyle",
+      "names": [
+        "measat.com"
+      ]
+    },
+    {
+      "id": "allo-my",
+      "name": "Allo Fibre",
+      "zh": "Allo Fibre",
+      "zhHant": "Allo Fibre",
+      "category": "lifestyle",
+      "names": [
+        "allo.my"
+      ]
+    },
+    {
+      "id": "viewqwest",
+      "name": "ViewQwest",
+      "zh": "ViewQwest",
+      "zhHant": "ViewQwest",
+      "category": "lifestyle",
+      "names": [
+        "viewqwest.com"
+      ]
+    },
+    {
+      "id": "globe-ph",
+      "name": "Globe Telecom",
+      "zh": "Globe Telecom",
+      "zhHant": "Globe Telecom",
+      "category": "lifestyle",
+      "names": [
+        "globe.com.ph"
+      ]
+    },
+    {
+      "id": "dito-ph",
+      "name": "DITO Telecommunity",
+      "zh": "DITO Telecommunity",
+      "zhHant": "DITO Telecommunity",
+      "category": "lifestyle",
+      "names": [
+        "dito.ph"
+      ]
+    },
+    {
+      "id": "pldt",
+      "name": "PLDT",
+      "zh": "PLDT",
+      "zhHant": "PLDT",
+      "category": "lifestyle",
+      "names": [
+        "pldthome.com",
+        "pldt.com"
+      ]
+    },
+    {
+      "id": "converge-ict",
+      "name": "Converge ICT",
+      "zh": "Converge ICT",
+      "zhHant": "Converge ICT",
+      "category": "lifestyle",
+      "names": [
+        "convergeict.com"
+      ]
+    },
+    {
+      "id": "infinivan",
+      "name": "InfiniVAN",
+      "zh": "InfiniVAN",
+      "zhHant": "InfiniVAN",
+      "category": "lifestyle",
+      "names": [
+        "infinivan.com"
+      ]
+    },
+    {
+      "id": "comclark",
+      "name": "ComClark",
+      "zh": "ComClark",
+      "zhHant": "ComClark",
+      "category": "lifestyle",
+      "names": [
+        "comclark.com"
+      ]
+    },
+    {
+      "id": "royal-cable-ph",
+      "name": "Royal Cable",
+      "zh": "Royal Cable",
+      "zhHant": "Royal Cable",
+      "category": "lifestyle",
+      "names": [
+        "royalcable.com.ph"
+      ]
+    },
+    {
+      "id": "clearpath-ph",
+      "name": "ClearPath Networks",
+      "zh": "ClearPath Networks",
+      "zhHant": "ClearPath Networks",
+      "category": "lifestyle",
+      "names": [
+        "clearpath.net.ph"
+      ]
+    },
+    {
+      "id": "sky-ph",
+      "name": "SKY Philippines",
+      "zh": "SKY 菲律宾",
+      "zhHant": "SKY 菲律賓",
+      "category": "lifestyle",
+      "names": [
+        "mysky.com.ph"
+      ]
+    },
+    {
+      "id": "rise-ph",
+      "name": "RISE Philippines",
+      "zh": "RISE 菲律宾",
+      "zhHant": "RISE 菲律賓",
+      "category": "lifestyle",
+      "names": [
+        "rise.ph"
+      ]
+    },
+    {
+      "id": "eastern-communications",
+      "name": "Eastern Communications",
+      "zh": "Eastern Communications",
+      "zhHant": "Eastern Communications",
+      "category": "lifestyle",
+      "names": [
+        "eastern.com.ph"
+      ]
+    },
+    {
+      "id": "streamtech-ph",
+      "name": "Streamtech",
+      "zh": "Streamtech",
+      "zhHant": "Streamtech",
+      "category": "lifestyle",
+      "names": [
+        "streamtech.com.ph"
+      ]
+    },
+    {
+      "id": "ptt-ph",
+      "name": "PT&T",
+      "zh": "PT&T",
+      "zhHant": "PT&T",
+      "category": "lifestyle",
+      "names": [
+        "ptt.com.ph"
+      ]
+    },
+    {
+      "id": "airfiber-ph",
+      "name": "AirFiber Philippines",
+      "zh": "AirFiber 菲律宾",
+      "zhHant": "AirFiber 菲律賓",
+      "category": "lifestyle",
+      "names": [
+        "airfiber.com.ph"
+      ]
+    },
+    {
+      "id": "cignal",
+      "name": "Cignal",
+      "zh": "Cignal",
+      "zhHant": "Cignal",
+      "category": "lifestyle",
+      "names": [
+        "cignal.tv"
+      ]
+    },
+    {
+      "id": "woofy-ph",
+      "name": "Woofy",
+      "zh": "Woofy",
+      "zhHant": "Woofy",
+      "category": "lifestyle",
+      "names": [
+        "woofy.ph"
+      ]
+    },
+    {
+      "id": "grid-sg",
+      "name": "GRID Communications",
+      "zh": "GRID Communications",
+      "zhHant": "GRID Communications",
+      "category": "lifestyle",
+      "names": [
+        "grid.net.sg"
+      ]
+    },
+    {
+      "id": "circles-life",
+      "name": "Circles.Life",
+      "zh": "Circles.Life",
+      "zhHant": "Circles.Life",
+      "category": "lifestyle",
+      "names": [
+        "circles.life"
+      ]
+    },
+    {
+      "id": "simba-sg",
+      "name": "SIMBA Singapore",
+      "zh": "SIMBA 新加坡",
+      "zhHant": "SIMBA 新加坡",
+      "category": "lifestyle",
+      "names": [
+        "simba.sg"
+      ]
+    },
+    {
+      "id": "vivifi",
+      "name": "VIVIFI",
+      "zh": "VIVIFI",
+      "zhHant": "VIVIFI",
+      "category": "lifestyle",
+      "names": [
+        "vivifi.me"
+      ]
+    },
+    {
+      "id": "zero1-sg",
+      "name": "Zero1",
+      "zh": "Zero1",
+      "zhHant": "Zero1",
+      "category": "lifestyle",
+      "names": [
+        "zero1.sg"
+      ]
+    },
+    {
+      "id": "zym-mobile",
+      "name": "ZYM Mobile",
+      "zh": "ZYM Mobile",
+      "zhHant": "ZYM Mobile",
+      "category": "lifestyle",
+      "names": [
+        "zym.sg"
+      ]
+    },
+    {
+      "id": "whizcomms",
+      "name": "WhizComms",
+      "zh": "WhizComms",
+      "zhHant": "WhizComms",
+      "category": "lifestyle",
+      "names": [
+        "whizcomms.com.sg"
+      ]
+    },
+    {
+      "id": "geenet",
+      "name": "GEENET",
+      "zh": "GEENET",
+      "zhHant": "GEENET",
+      "category": "lifestyle",
+      "names": [
+        "geenet.com.sg"
+      ]
+    },
+    {
+      "id": "netlink-trust",
+      "name": "NetLink Trust",
+      "zh": "NetLink Trust",
+      "zhHant": "NetLink Trust",
+      "category": "lifestyle",
+      "names": [
+        "netlinktrust.com"
+      ]
+    },
+    {
+      "id": "pacific-internet",
+      "name": "Pacific Internet",
+      "zh": "Pacific Internet",
+      "zhHant": "Pacific Internet",
+      "category": "lifestyle",
+      "names": [
+        "pacificinternet.com"
+      ]
+    },
+    {
+      "id": "nt-th",
+      "name": "National Telecom Thailand",
+      "zh": "National Telecom 泰国",
+      "zhHant": "National Telecom 泰國",
+      "category": "lifestyle",
+      "names": [
+        "ntplc.co.th",
+        "ntmobile.in.th"
+      ]
+    },
+    {
+      "id": "my-by-nt",
+      "name": "my by NT",
+      "zh": "my by NT",
+      "zhHant": "my by NT",
+      "category": "lifestyle",
+      "names": [
+        "mybynt.com"
+      ]
+    },
+    {
+      "id": "true-th",
+      "name": "True Thailand",
+      "zh": "True 泰国",
+      "zhHant": "True 泰國",
+      "category": "lifestyle",
+      "names": [
+        "true.th",
+        "truecorp.co.th"
+      ]
+    },
+    {
+      "id": "penguin-sim",
+      "name": "Penguin+",
+      "zh": "Penguin+",
+      "zhHant": "Penguin+",
+      "category": "lifestyle",
+      "names": [
+        "penguinsim.com"
+      ]
+    },
+    {
+      "id": "gulf-space-technology",
+      "name": "Gulf Space Technology",
+      "zh": "Gulf Space Technology",
+      "zhHant": "Gulf Space Technology",
+      "category": "lifestyle",
+      "names": [
+        "gulfspacetech.com"
+      ]
+    },
+    {
+      "id": "symphony-th",
+      "name": "Symphony Communication",
+      "zh": "Symphony Communication",
+      "zhHant": "Symphony Communication",
+      "category": "lifestyle",
+      "names": [
+        "symphony.net.th"
+      ]
+    },
+    {
+      "id": "interlink-telecom",
+      "name": "Interlink Telecom",
+      "zh": "Interlink Telecom",
+      "zhHant": "Interlink Telecom",
+      "category": "lifestyle",
+      "names": [
+        "interlinktelecom.co.th"
+      ]
+    },
+    {
+      "id": "uih-th",
+      "name": "United Information Highway",
+      "zh": "United Information Highway",
+      "zhHant": "United Information Highway",
+      "category": "lifestyle",
+      "names": [
+        "uih.co.th"
+      ]
+    },
+    {
+      "id": "jastel",
+      "name": "JasTel",
+      "zh": "JasTel",
+      "zhHant": "JasTel",
+      "category": "lifestyle",
+      "names": [
+        "jastel.co.th"
+      ]
+    },
+    {
+      "id": "timor-telecom",
+      "name": "Timor Telecom",
+      "zh": "Timor Telecom",
+      "zhHant": "Timor Telecom",
+      "category": "lifestyle",
+      "names": [
+        "timortelecom.tl"
+      ]
+    },
+    {
+      "id": "gardamor",
+      "name": "Gardamor",
+      "zh": "Gardamor",
+      "zhHant": "Gardamor",
+      "category": "lifestyle",
+      "names": [
+        "gardamor.net"
+      ]
+    },
+    {
+      "id": "sacomtel",
+      "name": "Sacomtel",
+      "zh": "Sacomtel",
+      "zhHant": "Sacomtel",
+      "category": "lifestyle",
+      "names": [
+        "sacomtel.com"
+      ]
+    },
+    {
+      "id": "cabos-de-timor-leste",
+      "name": "Cabos de Timor-Leste",
+      "zh": "Cabos de 东帝汶",
+      "zhHant": "Cabos de 東帝汶",
+      "category": "lifestyle",
+      "names": [
+        "ctl.biz.tl"
+      ]
+    },
+    {
+      "id": "ibon-mobile",
+      "name": "ibon mobile",
+      "zh": "统一超商电信",
+      "zhHant": "統一超商電信",
+      "category": "lifestyle",
+      "names": [
+        "ibonmobile.com.tw"
+      ]
+    },
+    {
+      "id": "kbro",
+      "name": "Kbro",
+      "zh": "凯擘大宽频",
+      "zhHant": "凱擘大寬頻",
+      "category": "lifestyle",
+      "names": [
+        "kbro.com.tw"
+      ]
+    },
+    {
+      "id": "homeplus-tw",
+      "name": "Home+ Broadband",
+      "zh": "中嘉宽频",
+      "zhHant": "中嘉寬頻",
+      "category": "lifestyle",
+      "names": [
+        "homeplus.net.tw"
+      ]
+    },
+    {
+      "id": "tbc-tw",
+      "name": "Taiwan Broadband Communications",
+      "zh": "台湾宽频通讯",
+      "zhHant": "台灣寬頻通訊",
+      "category": "lifestyle",
+      "names": [
+        "tbc.net.tw"
+      ]
+    },
+    {
+      "id": "twm-broadband",
+      "name": "Taiwan Mobile Broadband",
+      "zh": "台湾大宽频",
+      "zhHant": "台灣大寬頻",
+      "category": "lifestyle",
+      "names": [
+        "twmbroadband.com"
+      ]
+    },
+    {
+      "id": "tinp-tw",
+      "name": "Taiwan Infrastructure Network Technologies",
+      "zh": "台湾数位光讯科技",
+      "zhHant": "台灣數位光訊科技",
+      "category": "lifestyle",
+      "names": [
+        "topmso.com.tw"
+      ]
+    },
+    {
+      "id": "dada-broadband",
+      "name": "DaDa Broadband",
+      "zh": "大大宽频",
+      "zhHant": "大大寬頻",
+      "category": "lifestyle",
+      "names": [
+        "dmg.tv"
+      ]
+    },
+    {
+      "id": "peicity",
+      "name": "Peicity Digital Cable Television",
+      "zh": "北都数位有线电视",
+      "zhHant": "北都數位有線電視",
+      "category": "lifestyle",
+      "names": [
+        "taipeinet.com.tw"
+      ]
+    },
+    {
+      "id": "mobifone",
+      "name": "MobiFone",
+      "zh": "MobiFone",
+      "zhHant": "MobiFone",
+      "category": "lifestyle",
+      "names": [
+        "mobifone.vn"
+      ]
+    },
+    {
+      "id": "vinaphone",
+      "name": "VinaPhone",
+      "zh": "VinaPhone",
+      "zhHant": "VinaPhone",
+      "category": "lifestyle",
+      "names": [
+        "vinaphone.com.vn"
+      ]
+    },
+    {
+      "id": "vnpt",
+      "name": "VNPT",
+      "zh": "VNPT",
+      "zhHant": "VNPT",
+      "category": "lifestyle",
+      "names": [
+        "vnpt.vn",
+        "vnpt.com.vn"
+      ]
+    },
+    {
+      "id": "vietnamobile",
+      "name": "Vietnamobile",
+      "zh": "Vietnamobile",
+      "zhHant": "Vietnamobile",
+      "category": "lifestyle",
+      "names": [
+        "vietnamobile.com.vn"
+      ]
+    },
+    {
+      "id": "gmobile-vn",
+      "name": "Gmobile Vietnam",
+      "zh": "Gmobile 越南",
+      "zhHant": "Gmobile 越南",
+      "category": "lifestyle",
+      "names": [
+        "gmobile.vn"
+      ]
+    },
+    {
+      "id": "itel-vn",
+      "name": "iTel Vietnam",
+      "zh": "iTel 越南",
+      "zhHant": "iTel 越南",
+      "category": "lifestyle",
+      "names": [
+        "itel.vn"
+      ]
+    },
+    {
+      "id": "wintel",
+      "name": "Wintel",
+      "zh": "Wintel",
+      "zhHant": "Wintel",
+      "category": "lifestyle",
+      "names": [
+        "wintel.vn"
+      ]
+    },
+    {
+      "id": "local-vn",
+      "name": "Local Vietnam",
+      "zh": "Local 越南",
+      "zhHant": "Local 越南",
+      "category": "lifestyle",
+      "names": [
+        "mylocal.vn"
+      ]
+    },
+    {
+      "id": "vnsky",
+      "name": "VNSKY",
+      "zh": "VNSKY",
+      "zhHant": "VNSKY",
+      "category": "lifestyle",
+      "names": [
+        "vnsky.vn"
+      ]
+    },
+    {
+      "id": "sctv-vn",
+      "name": "SCTV Vietnam",
+      "zh": "SCTV 越南",
+      "zhHant": "SCTV 越南",
+      "category": "lifestyle",
+      "names": [
+        "sctv.com.vn"
+      ]
+    },
+    {
+      "id": "vtvcab",
+      "name": "VTVcab",
+      "zh": "VTVcab",
+      "zhHant": "VTVcab",
+      "category": "lifestyle",
+      "names": [
+        "vtvcab.vn"
+      ]
+    },
+    {
+      "id": "htvc",
+      "name": "HTVC",
+      "zh": "HTVC",
+      "zhHant": "HTVC",
+      "category": "lifestyle",
+      "names": [
+        "htvc.vn"
+      ]
+    },
+    {
+      "id": "hanoi-telecom",
+      "name": "Hanoi Telecom",
+      "zh": "Hanoi Telecom",
+      "zhHant": "Hanoi Telecom",
+      "category": "lifestyle",
+      "names": [
+        "hanoitelecom.com",
+        "htc-itc.com.vn"
+      ]
+    },
+    {
+      "id": "cmc-telecom",
+      "name": "CMC Telecom",
+      "zh": "CMC Telecom",
+      "zhHant": "CMC Telecom",
+      "category": "lifestyle",
+      "names": [
+        "cmctelecom.vn"
+      ]
+    },
+    {
+      "id": "saigon-postel",
+      "name": "Saigon Postel",
+      "zh": "Saigon Postel",
+      "zhHant": "Saigon Postel",
+      "category": "lifestyle",
+      "names": [
+        "spt.vn"
+      ]
+    },
+    {
+      "id": "vntt",
+      "name": "VNTT",
+      "zh": "VNTT",
+      "zhHant": "VNTT",
+      "category": "lifestyle",
+      "names": [
+        "vntt.com.vn"
+      ]
+    },
+    {
+      "id": "gtn-mobile",
+      "name": "GTN Mobile",
+      "zh": "GTN Mobile",
+      "zhHant": "GTN Mobile",
+      "category": "lifestyle",
+      "names": [
+        "gtn-mobile.com"
+      ]
+    },
+    {
+      "id": "nippon-sim",
+      "name": "Nippon SIM",
+      "zh": "Nippon SIM",
+      "zhHant": "Nippon SIM",
+      "category": "lifestyle",
+      "names": [
+        "nipponsim.jp"
+      ]
+    },
+    {
+      "id": "twt-tw",
+      "name": "Tian Wai Tian Digital Cable TV",
+      "zh": "天外天数位有线电视",
+      "zhHant": "天外天數位有線電視",
+      "category": "lifestyle",
+      "names": [
+        "twt.com.tw"
+      ]
+    },
+    {
+      "id": "netnam",
+      "name": "NetNam",
+      "zh": "NetNam",
+      "zhHant": "NetNam",
+      "category": "lifestyle",
+      "names": [
+        "netnam.com",
+        "netnam.vn"
+      ]
+    },
+    {
+      "id": "gemnet-mn",
+      "name": "Gemnet Mongolia",
+      "zh": "Gemnet 蒙古",
+      "zhHant": "Gemnet 蒙古",
+      "category": "lifestyle",
+      "names": [
+        "gemnet.mn"
+      ]
+    },
+    {
+      "id": "mt-telecom-vn",
+      "name": "MT Telecom Vietnam",
+      "zh": "MT Telecom 越南",
+      "zhHant": "MT Telecom 越南",
+      "category": "lifestyle",
+      "names": [
+        "mtt.vn"
+      ]
+    },
+    {
+      "id": "ix-telecom",
+      "name": "IX Telecom",
+      "zh": "IX Telecom",
+      "zhHant": "IX Telecom",
+      "category": "lifestyle",
+      "names": [
+        "ixtelecom.net"
+      ]
+    },
+    {
+      "id": "afghan-wireless",
+      "name": "Afghan Wireless",
+      "zh": "Afghan Wireless",
+      "zhHant": "Afghan Wireless",
+      "category": "lifestyle",
+      "names": [
+        "afghan-wireless.com"
+      ]
+    },
+    {
+      "id": "roshan",
+      "name": "Roshan",
+      "zh": "Roshan",
+      "zhHant": "Roshan",
+      "category": "lifestyle",
+      "names": [
+        "roshan.af"
+      ]
+    },
+    {
+      "id": "atoma",
+      "name": "ATOMA",
+      "zh": "ATOMA",
+      "zhHant": "ATOMA",
+      "category": "lifestyle",
+      "names": [
+        "atoma.com.af"
+      ]
+    },
+    {
+      "id": "wasel-af",
+      "name": "Wasel Telecom",
+      "zh": "Wasel Telecom",
+      "zhHant": "Wasel Telecom",
+      "category": "lifestyle",
+      "names": [
+        "waseltelecom.com"
+      ]
+    },
+    {
+      "id": "rahanet",
+      "name": "Rahanet",
+      "zh": "Rahanet",
+      "zhHant": "Rahanet",
+      "category": "lifestyle",
+      "names": [
+        "rahanet.af"
+      ]
+    },
+    {
+      "id": "hindukush-bridge",
+      "name": "Hindukush Bridge",
+      "zh": "Hindukush Bridge",
+      "zhHant": "Hindukush Bridge",
+      "category": "lifestyle",
+      "names": [
+        "hindukush-bridge.com"
+      ]
+    },
+    {
+      "id": "western-ict",
+      "name": "Western ICT Solutions",
+      "zh": "Western ICT Solutions",
+      "zhHant": "Western ICT Solutions",
+      "category": "lifestyle",
+      "names": [
+        "western.af"
+      ]
+    },
+    {
+      "id": "kabul-supply-chain",
+      "name": "Kabul Supply Chain",
+      "zh": "Kabul Supply Chain",
+      "zhHant": "Kabul Supply Chain",
+      "category": "lifestyle",
+      "names": [
+        "kabulsupplychain.com"
+      ]
+    },
+    {
+      "id": "ankabut-af",
+      "name": "Ankabut",
+      "zh": "Ankabut",
+      "zhHant": "Ankabut",
+      "category": "lifestyle",
+      "names": [
+        "ankabut.af"
+      ]
+    },
+    {
+      "id": "cyber-telecom-af",
+      "name": "Cyber Telecom",
+      "zh": "Cyber Telecom",
+      "zhHant": "Cyber Telecom",
+      "category": "lifestyle"
+    },
+    {
+      "id": "insta-telecom",
+      "name": "Insta Telecom",
+      "zh": "Insta Telecom",
+      "zhHant": "Insta Telecom",
+      "category": "lifestyle",
+      "names": [
+        "instatelecom.com"
+      ]
+    },
+    {
+      "id": "easy-connect-af",
+      "name": "Easy Connect Afghanistan",
+      "zh": "Easy Connect 阿富汗",
+      "zhHant": "Easy Connect 阿富汗",
+      "category": "lifestyle",
+      "names": [
+        "easyconnect.af"
+      ]
+    },
+    {
+      "id": "fast-net-af",
+      "name": "Fast Net Telecom",
+      "zh": "Fast Net Telecom",
+      "zhHant": "Fast Net Telecom",
+      "category": "lifestyle",
+      "names": [
+        "fastnetisp.com"
+      ]
+    },
+    {
+      "id": "afghan-bawar",
+      "name": "Afghan Bawar",
+      "zh": "Afghan Bawar",
+      "zhHant": "Afghan Bawar",
+      "category": "lifestyle",
+      "names": [
+        "afghanbawar.com"
+      ]
+    },
+    {
+      "id": "cyber-net-af",
+      "name": "Cyber Net Afghanistan",
+      "zh": "Cyber Net 阿富汗",
+      "zhHant": "Cyber Net 阿富汗",
+      "category": "lifestyle"
+    },
+    {
+      "id": "team-am",
+      "name": "Team Telecom Armenia",
+      "zh": "Team Telecom 亚美尼亚",
+      "zhHant": "Team Telecom 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "telecomarmenia.am"
+      ]
+    },
+    {
+      "id": "viva-am",
+      "name": "Viva Armenia",
+      "zh": "Viva 亚美尼亚",
+      "zhHant": "Viva 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "viva.am"
+      ]
+    },
+    {
+      "id": "ucom-am",
+      "name": "Ucom Armenia",
+      "zh": "Ucom 亚美尼亚",
+      "zhHant": "Ucom 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "ucom.am"
+      ]
+    },
+    {
+      "id": "ovio",
+      "name": "OVIO",
+      "zh": "OVIO",
+      "zhHant": "OVIO",
+      "category": "lifestyle",
+      "names": [
+        "ovio.am"
+      ]
+    },
+    {
+      "id": "arpinet",
+      "name": "Arpinet",
+      "zh": "Arpinet",
+      "zhHant": "Arpinet",
+      "category": "lifestyle",
+      "names": [
+        "arpinet.am"
+      ]
+    },
+    {
+      "id": "fnet-am",
+      "name": "F Net Armenia",
+      "zh": "F Net 亚美尼亚",
+      "zhHant": "F Net 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "fnet.am"
+      ]
+    },
+    {
+      "id": "vtelecom-am",
+      "name": "VTelecom",
+      "zh": "VTelecom",
+      "zhHant": "VTelecom",
+      "category": "lifestyle",
+      "names": [
+        "vtelecom.am"
+      ]
+    },
+    {
+      "id": "delta-telecom-am",
+      "name": "Delta Telecom Armenia",
+      "zh": "Delta Telecom 亚美尼亚",
+      "zhHant": "Delta Telecom 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "deltatelecom.am"
+      ]
+    },
+    {
+      "id": "isp-support-am",
+      "name": "ISP Support",
+      "zh": "ISP Support",
+      "zhHant": "ISP Support",
+      "category": "lifestyle",
+      "names": [
+        "ispsupport.am"
+      ]
+    },
+    {
+      "id": "likenet-am",
+      "name": "LikeNet Armenia",
+      "zh": "LikeNet 亚美尼亚",
+      "zhHant": "LikeNet 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "likenet.am"
+      ]
+    },
+    {
+      "id": "skynet-am",
+      "name": "SkyNet Armenia",
+      "zh": "SkyNet 亚美尼亚",
+      "zhHant": "SkyNet 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "skynet.am"
+      ]
+    },
+    {
+      "id": "inet-am",
+      "name": "iNet Armenia",
+      "zh": "iNet 亚美尼亚",
+      "zhHant": "iNet 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "inetinternet.am"
+      ]
+    },
+    {
+      "id": "gsline",
+      "name": "GSLine",
+      "zh": "GSLine",
+      "zhHant": "GSLine",
+      "category": "lifestyle",
+      "names": [
+        "gsline.am"
+      ]
+    },
+    {
+      "id": "icn-am",
+      "name": "ICN Armenia",
+      "zh": "ICN 亚美尼亚",
+      "zhHant": "ICN 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "icn.am"
+      ]
+    },
+    {
+      "id": "housenet-am",
+      "name": "HouseNet Armenia",
+      "zh": "HouseNet 亚美尼亚",
+      "zhHant": "HouseNet 亞美尼亞",
+      "category": "lifestyle",
+      "names": [
+        "housenet.am"
+      ]
+    },
+    {
+      "id": "azercell",
+      "name": "Azercell",
+      "zh": "Azercell",
+      "zhHant": "Azercell",
+      "category": "lifestyle",
+      "names": [
+        "azercell.com"
+      ]
+    },
+    {
+      "id": "aztelekom",
+      "name": "Aztelekom",
+      "zh": "Aztelekom",
+      "zhHant": "Aztelekom",
+      "category": "lifestyle",
+      "names": [
+        "aztelekom.az"
+      ]
+    },
+    {
+      "id": "citynet-az",
+      "name": "CityNet Azerbaijan",
+      "zh": "CityNet 阿塞拜疆",
+      "zhHant": "CityNet 亞塞拜疆",
+      "category": "lifestyle",
+      "names": [
+        "citynet.az"
+      ]
+    },
+    {
+      "id": "azeronline",
+      "name": "Azeronline",
+      "zh": "Azeronline",
+      "zhHant": "Azeronline",
+      "category": "lifestyle",
+      "names": [
+        "azeronline.com"
+      ]
+    },
+    {
+      "id": "katv1",
+      "name": "KATV1",
+      "zh": "KATV1",
+      "zhHant": "KATV1",
+      "category": "lifestyle",
+      "names": [
+        "katv1.az"
+      ]
+    },
+    {
+      "id": "selnet-az",
+      "name": "Selnet Azerbaijan",
+      "zh": "Selnet 阿塞拜疆",
+      "zhHant": "Selnet 亞塞拜疆",
+      "category": "lifestyle",
+      "names": [
+        "selnet.az"
+      ]
+    },
+    {
+      "id": "birlink",
+      "name": "Birlink",
+      "zh": "Birlink",
+      "zhHant": "Birlink",
+      "category": "lifestyle",
+      "names": [
+        "birlink.az"
+      ]
+    },
+    {
+      "id": "aile-tv",
+      "name": "Aile TV",
+      "zh": "Aile TV",
+      "zhHant": "Aile TV",
+      "category": "lifestyle",
+      "names": [
+        "aile.tv"
+      ]
+    },
+    {
+      "id": "araznet",
+      "name": "ArazNET",
+      "zh": "ArazNET",
+      "zhHant": "ArazNET",
+      "category": "lifestyle",
+      "names": [
+        "araz-net.az"
+      ]
+    },
+    {
+      "id": "fibernet-az",
+      "name": "Fibernet Azerbaijan",
+      "zh": "Fibernet 阿塞拜疆",
+      "zhHant": "Fibernet 亞塞拜疆",
+      "category": "lifestyle",
+      "names": [
+        "fiber.net.az"
+      ]
+    },
+    {
+      "id": "beeonline",
+      "name": "BeeOnline",
+      "zh": "BeeOnline",
+      "zhHant": "BeeOnline",
+      "category": "lifestyle",
+      "names": [
+        "beeonline.az"
+      ]
+    },
+    {
+      "id": "flexnet-az",
+      "name": "FlexNET Azerbaijan",
+      "zh": "FlexNET 阿塞拜疆",
+      "zhHant": "FlexNET 亞塞拜疆",
+      "category": "lifestyle",
+      "names": [
+        "flexnet.az"
+      ]
+    },
+    {
+      "id": "teletalk",
+      "name": "Teletalk",
+      "zh": "Teletalk",
+      "zhHant": "Teletalk",
+      "category": "lifestyle",
+      "names": [
+        "teletalk.com.bd"
+      ]
+    },
+    {
+      "id": "race-online",
+      "name": "Race Online",
+      "zh": "Race Online",
+      "zhHant": "Race Online",
+      "category": "lifestyle",
+      "names": [
+        "race.net.bd"
+      ]
+    },
+    {
+      "id": "digicon-bd",
+      "name": "Digicon Telecommunication",
+      "zh": "Digicon Telecommunication",
+      "zhHant": "Digicon Telecommunication",
+      "category": "lifestyle"
+    },
+    {
+      "id": "hellotech-bd",
+      "name": "HelloTech Bangladesh",
+      "zh": "HelloTech 孟加拉国",
+      "zhHant": "HelloTech 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "hellotechbd.net"
+      ]
+    },
+    {
+      "id": "link3",
+      "name": "Link3",
+      "zh": "Link3",
+      "zhHant": "Link3",
+      "category": "lifestyle",
+      "names": [
+        "link3.net"
+      ]
+    },
+    {
+      "id": "antaranga",
+      "name": "Antaranga Dot Com",
+      "zh": "Antaranga Dot Com",
+      "zhHant": "Antaranga Dot Com",
+      "category": "lifestyle",
+      "names": [
+        "antbd.com"
+      ]
+    },
+    {
+      "id": "amber-it",
+      "name": "Amber IT",
+      "zh": "Amber IT",
+      "zhHant": "Amber IT",
+      "category": "lifestyle",
+      "names": [
+        "amberit.com.bd"
+      ]
+    },
+    {
+      "id": "icc-bd",
+      "name": "ICC Communication",
+      "zh": "ICC Communication",
+      "zhHant": "ICC Communication",
+      "category": "lifestyle",
+      "names": [
+        "icc.com.bd"
+      ]
+    },
+    {
+      "id": "windstream-bd",
+      "name": "Windstream Communication Bangladesh",
+      "zh": "Windstream Communication 孟加拉国",
+      "zhHant": "Windstream Communication 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "windstreamcommunication.net"
+      ]
+    },
+    {
+      "id": "orange-communication-bd",
+      "name": "Orange Communication Bangladesh",
+      "zh": "Orange Communication 孟加拉国",
+      "zhHant": "Orange Communication 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "orangebd.online"
+      ]
+    },
+    {
+      "id": "delta-bd",
+      "name": "Delta Software and Communication",
+      "zh": "Delta Software and Communication",
+      "zhHant": "Delta Software and Communication",
+      "category": "lifestyle",
+      "names": [
+        "deltasoftwareandcommunication.com"
+      ]
+    },
+    {
+      "id": "plusnet-bd",
+      "name": "Plusnet Bangladesh",
+      "zh": "Plusnet 孟加拉国",
+      "zhHant": "Plusnet 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "plus.net.bd"
+      ]
+    },
+    {
+      "id": "skyview-online",
+      "name": "Skyview Online",
+      "zh": "Skyview Online",
+      "zhHant": "Skyview Online",
+      "category": "lifestyle",
+      "names": [
+        "skyviewonline.com"
+      ]
+    },
+    {
+      "id": "business-network-bd",
+      "name": "Business Network Bangladesh",
+      "zh": "Business Network 孟加拉国",
+      "zhHant": "Business Network 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "bnet-bd.com"
+      ]
+    },
+    {
+      "id": "btcl-bd",
+      "name": "BTCL",
+      "zh": "BTCL",
+      "zhHant": "BTCL",
+      "category": "lifestyle",
+      "names": [
+        "btcl.gov.bd"
+      ]
+    },
+    {
+      "id": "dot-internet",
+      "name": "Dot Internet",
+      "zh": "Dot Internet",
+      "zhHant": "Dot Internet",
+      "category": "lifestyle",
+      "names": [
+        "dotinternetbd.com"
+      ]
+    },
+    {
+      "id": "ssd-tech",
+      "name": "SSD-Tech",
+      "zh": "SSD-Tech",
+      "zhHant": "SSD-Tech",
+      "category": "lifestyle",
+      "names": [
+        "ssd-tech.com"
+      ]
+    },
+    {
+      "id": "summit-communications",
+      "name": "Summit Communications",
+      "zh": "Summit Communications",
+      "zhHant": "Summit Communications",
+      "category": "lifestyle",
+      "names": [
+        "summitcommunications.net"
+      ]
+    },
+    {
+      "id": "skynet-chowmuhani",
+      "name": "Skynet Chowmuhani",
+      "zh": "Skynet Chowmuhani",
+      "zhHant": "Skynet Chowmuhani",
+      "category": "lifestyle",
+      "names": [
+        "skynetchowmuhani.com"
+      ]
+    },
+    {
+      "id": "level3-bd",
+      "name": "Level3 Carrier Bangladesh",
+      "zh": "Level3 Carrier 孟加拉国",
+      "zhHant": "Level3 Carrier 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "level3carrier.com"
+      ]
+    },
+    {
+      "id": "bijoy-online",
+      "name": "Bijoy Online",
+      "zh": "Bijoy Online",
+      "zhHant": "Bijoy Online",
+      "category": "lifestyle",
+      "names": [
+        "bijoy.net"
+      ]
+    },
+    {
+      "id": "discovery-internet-bd",
+      "name": "Discovery Internet",
+      "zh": "Discovery Internet",
+      "zhHant": "Discovery Internet",
+      "category": "lifestyle",
+      "names": [
+        "discoverynetbd.com"
+      ]
+    },
+    {
+      "id": "business-zone-bd",
+      "name": "Business Zone Bangladesh",
+      "zh": "Business Zone 孟加拉国",
+      "zhHant": "Business Zone 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "businesszoneltd.com"
+      ]
+    },
+    {
+      "id": "triangle-services",
+      "name": "Triangle Services",
+      "zh": "Triangle Services",
+      "zhHant": "Triangle Services",
+      "category": "lifestyle",
+      "names": [
+        "triangle.com.bd"
+      ]
+    },
+    {
+      "id": "ip-communications-bd",
+      "name": "IP Communications Bangladesh",
+      "zh": "IP Communications 孟加拉国",
+      "zhHant": "IP Communications 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "ipcommunicationsbd.com"
+      ]
+    },
+    {
+      "id": "vision-technologies-bd",
+      "name": "Vision Technologies Bangladesh",
+      "zh": "Vision Technologies 孟加拉国",
+      "zhHant": "Vision Technologies 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "visiontech.com.bd"
+      ]
+    },
+    {
+      "id": "agni-systems",
+      "name": "Agni Systems",
+      "zh": "Agni Systems",
+      "zhHant": "Agni Systems",
+      "category": "lifestyle",
+      "names": [
+        "agni.com"
+      ]
+    },
+    {
+      "id": "bracnet",
+      "name": "BRACNet",
+      "zh": "BRACNet",
+      "zhHant": "BRACNet",
+      "category": "lifestyle",
+      "names": [
+        "bracnet.net"
+      ]
+    },
+    {
+      "id": "carnival-bd",
+      "name": "Carnival Internet",
+      "zh": "Carnival Internet",
+      "zhHant": "Carnival Internet",
+      "category": "lifestyle",
+      "names": [
+        "carnival.com.bd"
+      ]
+    },
+    {
+      "id": "sam-online",
+      "name": "SAM Online",
+      "zh": "SAM Online",
+      "zhHant": "SAM Online",
+      "category": "lifestyle",
+      "names": [
+        "samonline.com.bd"
+      ]
+    },
+    {
+      "id": "aamra-networks",
+      "name": "aamra networks",
+      "zh": "aamra networks",
+      "zhHant": "aamra networks",
+      "category": "lifestyle",
+      "names": [
+        "aamranetworks.com"
+      ]
+    },
+    {
+      "id": "kalaam-telecom",
+      "name": "Kalaam Telecom",
+      "zh": "Kalaam Telecom",
+      "zhHant": "Kalaam Telecom",
+      "category": "lifestyle",
+      "names": [
+        "kalaam-telecom.com"
+      ]
+    },
+    {
+      "id": "bhutan-telecom",
+      "name": "Bhutan Telecom",
+      "zh": "不丹电信",
+      "zhHant": "不丹電信",
+      "category": "lifestyle",
+      "names": [
+        "bt.bt"
+      ]
+    },
+    {
+      "id": "tashicell",
+      "name": "TashiCell",
+      "zh": "TashiCell",
+      "zhHant": "TashiCell",
+      "category": "lifestyle",
+      "names": [
+        "tashicell.com"
+      ]
+    },
+    {
+      "id": "sigma-bt",
+      "name": "Sigma Internet Service",
+      "zh": "Sigma Internet Service",
+      "zhHant": "Sigma Internet Service",
+      "category": "lifestyle",
+      "names": [
+        "sigmabhutan.com"
+      ]
+    },
+    {
+      "id": "gelephu-digital-network",
+      "name": "Gelephu Digital Network",
+      "zh": "Gelephu Digital Network",
+      "zhHant": "Gelephu Digital Network",
+      "category": "lifestyle",
+      "names": [
+        "gelephudigitalnetwork.com"
+      ]
+    },
+    {
+      "id": "nano-bt",
+      "name": "NANO Bhutan",
+      "zh": "NANO 不丹",
+      "zhHant": "NANO 不丹",
+      "category": "lifestyle"
+    },
+    {
+      "id": "supernet-bt",
+      "name": "SuperNet Infocomm",
+      "zh": "SuperNet Infocomm",
+      "zhHant": "SuperNet Infocomm",
+      "category": "lifestyle"
+    },
+    {
+      "id": "nilo-fibernet",
+      "name": "Nilo FiberNet",
+      "zh": "Nilo FiberNet",
+      "zhHant": "Nilo FiberNet",
+      "category": "lifestyle"
+    },
+    {
+      "id": "datanet-bt",
+      "name": "DataNet WiFi",
+      "zh": "DataNet WiFi",
+      "zhHant": "DataNet WiFi",
+      "category": "lifestyle"
+    },
+    {
+      "id": "netvision-bt",
+      "name": "Netvision Infocomm",
+      "zh": "Netvision Infocomm",
+      "zhHant": "Netvision Infocomm",
+      "category": "lifestyle"
+    },
+    {
+      "id": "gkit-broadband",
+      "name": "GKIT Broadband",
+      "zh": "GKIT Broadband",
+      "zhHant": "GKIT Broadband",
+      "category": "lifestyle"
+    },
+    {
+      "id": "aquafon",
+      "name": "Aquafon",
+      "zh": "Aquafon",
+      "zhHant": "Aquafon",
+      "category": "lifestyle",
+      "names": [
+        "aquafon.com"
+      ]
+    },
+    {
+      "id": "a-mobile-ge",
+      "name": "A-Mobile",
+      "zh": "A-Mobile",
+      "zhHant": "A-Mobile",
+      "category": "lifestyle",
+      "names": [
+        "a-mobile.biz"
+      ]
+    },
+    {
+      "id": "silknet",
+      "name": "Silknet",
+      "zh": "Silknet",
+      "zhHant": "Silknet",
+      "category": "lifestyle",
+      "names": [
+        "silknet.com"
+      ]
+    },
+    {
+      "id": "magticom",
+      "name": "MagtiCom",
+      "zh": "MagtiCom",
+      "zhHant": "MagtiCom",
+      "category": "lifestyle",
+      "names": [
+        "magticom.ge"
+      ]
+    },
+    {
+      "id": "cellfie",
+      "name": "Cellfie Mobile",
+      "zh": "Cellfie Mobile",
+      "zhHant": "Cellfie Mobile",
+      "category": "lifestyle",
+      "names": [
+        "cellfie.ge"
+      ]
+    },
+    {
+      "id": "globalcell-ge",
+      "name": "GlobalCell Georgia",
+      "zh": "GlobalCell 格鲁吉亚",
+      "zhHant": "GlobalCell 格魯吉亞",
+      "category": "lifestyle",
+      "names": [
+        "globalcell.ge"
+      ]
+    },
+    {
+      "id": "roamingo",
+      "name": "Roamingo",
+      "zh": "Roamingo",
+      "zhHant": "Roamingo",
+      "category": "lifestyle",
+      "names": [
+        "roamingo.com"
+      ]
+    },
+    {
+      "id": "hallo-ge",
+      "name": "Hallo Georgia",
+      "zh": "Hallo 格鲁吉亚",
+      "zhHant": "Hallo 格魯吉亞",
+      "category": "lifestyle",
+      "names": [
+        "hallo.ge"
+      ]
+    },
+    {
+      "id": "system-net-ge",
+      "name": "System Net Georgia",
+      "zh": "System Net 格鲁吉亚",
+      "zhHant": "System Net 格魯吉亞",
+      "category": "lifestyle",
+      "names": [
+        "systemnet.ge"
+      ]
+    },
+    {
+      "id": "skytel-ge",
+      "name": "SkyTel Georgia",
+      "zh": "SkyTel 格鲁吉亚",
+      "zhHant": "SkyTel 格魯吉亞",
+      "category": "lifestyle",
+      "names": [
+        "skytel.ge"
+      ]
+    },
+    {
+      "id": "cgc-ge",
+      "name": "CGC Georgia",
+      "zh": "CGC 格鲁吉亚",
+      "zhHant": "CGC 格魯吉亞",
+      "category": "lifestyle",
+      "names": [
+        "cgc.ge"
+      ]
+    },
+    {
+      "id": "netcom-ge",
+      "name": "Netcom Georgia",
+      "zh": "Netcom 格鲁吉亚",
+      "zhHant": "Netcom 格魯吉亞",
+      "category": "lifestyle",
+      "names": [
+        "netcom.ge"
+      ]
+    },
+    {
+      "id": "georgian-airlink",
+      "name": "Georgian Airlink",
+      "zh": "Georgian Airlink",
+      "zhHant": "Georgian Airlink",
+      "category": "lifestyle",
+      "names": [
+        "airlink.ge"
+      ]
+    },
+    {
+      "id": "partner-il",
+      "name": "Partner Israel",
+      "zh": "Partner 以色列",
+      "zhHant": "Partner 以色列",
+      "category": "lifestyle",
+      "names": [
+        "partner.co.il"
+      ]
+    },
+    {
+      "id": "voye-global",
+      "name": "Voye Global",
+      "zh": "Voye Global",
+      "zhHant": "Voye Global",
+      "category": "lifestyle",
+      "names": [
+        "voyeglobal.com"
+      ]
+    },
+    {
+      "id": "wecom-il",
+      "name": "wecom",
+      "zh": "wecom",
+      "zhHant": "wecom",
+      "category": "lifestyle",
+      "names": [
+        "we-com.co.il"
+      ]
+    },
+    {
+      "id": "merkaziya",
+      "name": "Merkaziya",
+      "zh": "Merkaziya",
+      "zhHant": "Merkaziya",
+      "category": "lifestyle",
+      "names": [
+        "merkazia.com"
+      ]
+    },
+    {
+      "id": "free-telecom-il",
+      "name": "Free Telecom Israel",
+      "zh": "Free Telecom 以色列",
+      "zhHant": "Free Telecom 以色列",
+      "category": "lifestyle",
+      "names": [
+        "freetelecom.co.il"
+      ]
+    },
+    {
+      "id": "rami-levy",
+      "name": "Rami Levy Communications",
+      "zh": "Rami Levy Communications",
+      "zhHant": "Rami Levy Communications",
+      "category": "lifestyle",
+      "names": [
+        "mobile.rami-levy.co.il"
+      ]
+    },
+    {
+      "id": "cellact",
+      "name": "Cellact",
+      "zh": "Cellact",
+      "zhHant": "Cellact",
+      "category": "lifestyle",
+      "names": [
+        "cellact.co.il"
+      ]
+    },
+    {
+      "id": "019-mobile",
+      "name": "019 Mobile",
+      "zh": "019 Mobile",
+      "zhHant": "019 Mobile",
+      "category": "lifestyle",
+      "names": [
+        "019.co.il",
+        "019mobile.co.il"
+      ]
+    },
+    {
+      "id": "annatel",
+      "name": "Annatel",
+      "zh": "Annatel",
+      "zhHant": "Annatel",
+      "category": "lifestyle",
+      "names": [
+        "annatel.co.il"
+      ]
+    },
+    {
+      "id": "gilat-telecom",
+      "name": "Gilat Telecom",
+      "zh": "Gilat Telecom",
+      "zhHant": "Gilat Telecom",
+      "category": "lifestyle",
+      "names": [
+        "gilat.net"
+      ]
+    },
+    {
+      "id": "internet-rimon",
+      "name": "Internet Rimon",
+      "zh": "Internet Rimon",
+      "zhHant": "Internet Rimon",
+      "category": "lifestyle",
+      "names": [
+        "rimon.net.il"
+      ]
+    },
+    {
+      "id": "vi-in",
+      "name": "Vi India",
+      "zh": "Vi 印度",
+      "zhHant": "Vi 印度",
+      "category": "lifestyle",
+      "names": [
+        "myvi.in"
+      ]
+    },
+    {
+      "id": "airtel-in",
+      "name": "Airtel India",
+      "zh": "巴蒂电信",
+      "zhHant": "巴蒂電信",
+      "category": "lifestyle",
+      "names": [
+        "airtel.in"
+      ]
+    },
+    {
+      "id": "bsnl",
+      "name": "BSNL",
+      "zh": "BSNL",
+      "zhHant": "BSNL",
+      "category": "lifestyle",
+      "names": [
+        "bsnl.co.in"
+      ]
+    },
+    {
+      "id": "mtnl",
+      "name": "MTNL",
+      "zh": "MTNL",
+      "zhHant": "MTNL",
+      "category": "lifestyle",
+      "names": [
+        "mtnl.in",
+        "mtnldelhi.in",
+        "mtnlmumbai.in"
+      ]
+    },
+    {
+      "id": "act-fibernet",
+      "name": "ACT Fibernet",
+      "zh": "ACT Fibernet",
+      "zhHant": "ACT Fibernet",
+      "category": "lifestyle",
+      "names": [
+        "actcorp.in"
+      ]
+    },
+    {
+      "id": "kerala-vision",
+      "name": "Kerala Vision Broadband",
+      "zh": "Kerala Vision Broadband",
+      "zhHant": "Kerala Vision Broadband",
+      "category": "lifestyle",
+      "names": [
+        "keralavisionisp.com"
+      ]
+    },
+    {
+      "id": "excitel",
+      "name": "Excitel",
+      "zh": "Excitel",
+      "zhHant": "Excitel",
+      "category": "lifestyle",
+      "names": [
+        "excitel.com"
+      ]
+    },
+    {
+      "id": "netplus-in",
+      "name": "Netplus Broadband",
+      "zh": "Netplus Broadband",
+      "zhHant": "Netplus Broadband",
+      "category": "lifestyle",
+      "names": [
+        "netplus.co.in"
+      ]
+    },
+    {
+      "id": "gtpl",
+      "name": "GTPL",
+      "zh": "GTPL",
+      "zhHant": "GTPL",
+      "category": "lifestyle",
+      "names": [
+        "gtpl.net"
+      ]
+    },
+    {
+      "id": "alliance-broadband",
+      "name": "Alliance Broadband",
+      "zh": "Alliance Broadband",
+      "zhHant": "Alliance Broadband",
+      "category": "lifestyle",
+      "names": [
+        "alliancebroadband.co.in"
+      ]
+    },
+    {
+      "id": "one-broadband-in",
+      "name": "One Broadband India",
+      "zh": "One Broadband 印度",
+      "zhHant": "One Broadband 印度",
+      "category": "lifestyle",
+      "names": [
+        "onebroadband.in"
+      ]
+    },
+    {
+      "id": "railwire",
+      "name": "RailWire",
+      "zh": "RailWire",
+      "zhHant": "RailWire",
+      "category": "lifestyle",
+      "names": [
+        "railwire.co.in",
+        "railtelindia.com"
+      ]
+    },
+    {
+      "id": "microscan",
+      "name": "Microscan",
+      "zh": "Microscan",
+      "zhHant": "Microscan",
+      "category": "lifestyle",
+      "names": [
+        "microscan.co.in"
+      ]
+    },
+    {
+      "id": "asianet-broadband",
+      "name": "Asianet Broadband",
+      "zh": "Asianet Broadband",
+      "zhHant": "Asianet Broadband",
+      "category": "lifestyle",
+      "names": [
+        "asianetbroadband.in"
+      ]
+    },
+    {
+      "id": "anonet-in",
+      "name": "Anonet",
+      "zh": "Anonet",
+      "zhHant": "Anonet",
+      "category": "lifestyle",
+      "names": [
+        "anonet.in"
+      ]
+    },
+    {
+      "id": "connect-broadband-in",
+      "name": "Connect Broadband India",
+      "zh": "Connect Broadband 印度",
+      "zhHant": "Connect Broadband 印度",
+      "category": "lifestyle",
+      "names": [
+        "connectzone.in"
+      ]
+    },
+    {
+      "id": "pioneer-in",
+      "name": "Pioneer Online",
+      "zh": "Pioneer Online",
+      "zhHant": "Pioneer Online",
+      "category": "lifestyle",
+      "names": [
+        "pioneerelabs.com"
+      ]
+    },
+    {
+      "id": "gtpl-kcbpl",
+      "name": "GTPL KCBPL",
+      "zh": "GTPL KCBPL",
+      "zhHant": "GTPL KCBPL",
+      "category": "lifestyle",
+      "names": [
+        "gtplkcbpl.com"
+      ]
+    },
+    {
+      "id": "i-on-in",
+      "name": "I-ON India",
+      "zh": "I-ON 印度",
+      "zhHant": "I-ON 印度",
+      "category": "lifestyle",
+      "names": [
+        "i-on.in"
+      ]
+    },
+    {
+      "id": "satellite-netcom",
+      "name": "Satellite Net Com",
+      "zh": "Satellite Net Com",
+      "zhHant": "Satellite Net Com",
+      "category": "lifestyle",
+      "names": [
+        "satellitenetcom.in"
+      ]
+    },
+    {
+      "id": "vortex-netsol",
+      "name": "Vortex Netsol",
+      "zh": "Vortex Netsol",
+      "zhHant": "Vortex Netsol",
+      "category": "lifestyle",
+      "names": [
+        "vortexnetsol.com"
+      ]
+    },
+    {
+      "id": "ap-fibernet",
+      "name": "AP FiberNet",
+      "zh": "AP FiberNet",
+      "zhHant": "AP FiberNet",
+      "category": "lifestyle",
+      "names": [
+        "apsfl.in"
+      ]
+    },
+    {
+      "id": "excell-media",
+      "name": "Excell Media",
+      "zh": "Excell Media",
+      "zhHant": "Excell Media",
+      "category": "lifestyle",
+      "names": [
+        "excellmedia.net"
+      ]
+    },
+    {
+      "id": "fusionnet-in",
+      "name": "Fusionnet",
+      "zh": "Fusionnet",
+      "zhHant": "Fusionnet",
+      "category": "lifestyle",
+      "names": [
+        "fusionnet.in"
+      ]
+    },
+    {
+      "id": "intech-online",
+      "name": "Intech Online",
+      "zh": "Intech Online",
+      "zhHant": "Intech Online",
+      "category": "lifestyle",
+      "names": [
+        "intechonline.com"
+      ]
+    },
+    {
+      "id": "wish-net",
+      "name": "Wish Net",
+      "zh": "Wish Net",
+      "zhHant": "Wish Net",
+      "category": "lifestyle",
+      "names": [
+        "wishnet.in"
+      ]
+    },
+    {
+      "id": "indinet",
+      "name": "Indinet",
+      "zh": "Indinet",
+      "zhHant": "Indinet",
+      "category": "lifestyle",
+      "names": [
+        "indinet.co.in"
+      ]
+    },
+    {
+      "id": "meghbela",
+      "name": "Meghbela Broadband",
+      "zh": "Meghbela Broadband",
+      "zhHant": "Meghbela Broadband",
+      "category": "lifestyle",
+      "names": [
+        "meghbelabroadband.com"
+      ]
+    },
+    {
+      "id": "jpr-digital",
+      "name": "JPR Digital",
+      "zh": "JPR Digital",
+      "zhHant": "JPR Digital",
+      "category": "lifestyle",
+      "names": [
+        "jprdigital.in"
+      ]
+    },
+    {
+      "id": "ishan-in",
+      "name": "Ishan",
+      "zh": "Ishan",
+      "zhHant": "Ishan",
+      "category": "lifestyle",
+      "names": [
+        "ishanitech.biz"
+      ]
+    },
+    {
+      "id": "gazon",
+      "name": "Gazon Broadband",
+      "zh": "Gazon Broadband",
+      "zhHant": "Gazon Broadband",
+      "category": "lifestyle",
+      "names": [
+        "gazonindia.com"
+      ]
+    },
+    {
+      "id": "kfon",
+      "name": "KFON",
+      "zh": "KFON",
+      "zhHant": "KFON",
+      "category": "lifestyle",
+      "names": [
+        "kfon.kerala.gov.in"
+      ]
+    },
+    {
+      "id": "ticfiber",
+      "name": "TIC Fiber",
+      "zh": "TIC Fiber",
+      "zhHant": "TIC Fiber",
+      "category": "lifestyle",
+      "names": [
+        "ticfiber.in"
+      ]
+    },
+    {
+      "id": "adn-broadband",
+      "name": "ADN Broadband",
+      "zh": "ADN Broadband",
+      "zhHant": "ADN Broadband",
+      "category": "lifestyle",
+      "names": [
+        "adnbroadband.com"
+      ]
+    },
+    {
+      "id": "triple-play-in",
+      "name": "Triple Play Broadband",
+      "zh": "Triple Play Broadband",
+      "zhHant": "Triple Play Broadband",
+      "category": "lifestyle",
+      "names": [
+        "tripleplay.in"
+      ]
+    },
+    {
+      "id": "sify",
+      "name": "Sify Technologies",
+      "zh": "Sify Technologies",
+      "zhHant": "Sify Technologies",
+      "category": "lifestyle",
+      "names": [
+        "sifytechnologies.com"
+      ]
+    },
+    {
+      "id": "spectra-in",
+      "name": "Spectra India",
+      "zh": "Spectra 印度",
+      "zhHant": "Spectra 印度",
+      "category": "lifestyle",
+      "names": [
+        "spectra.co"
+      ]
+    },
+    {
+      "id": "you-broadband",
+      "name": "YOU Broadband",
+      "zh": "YOU Broadband",
+      "zhHant": "YOU Broadband",
+      "category": "lifestyle",
+      "names": [
+        "youbroadband.in"
+      ]
+    },
+    {
+      "id": "siti-networks",
+      "name": "SITI Networks",
+      "zh": "SITI Networks",
+      "zhHant": "SITI Networks",
+      "category": "lifestyle",
+      "names": [
+        "sitinetworks.com"
+      ]
+    },
+    {
+      "id": "hughes-in",
+      "name": "Hughes India",
+      "zh": "Hughes 印度",
+      "zhHant": "Hughes 印度",
+      "category": "lifestyle",
+      "names": [
+        "hughes.in"
+      ]
+    },
+    {
+      "id": "korek",
+      "name": "Korek Telecom",
+      "zh": "Korek Telecom",
+      "zhHant": "Korek Telecom",
+      "category": "lifestyle",
+      "names": [
+        "korektel.com"
+      ]
+    },
+    {
+      "id": "fastlink-iq",
+      "name": "Fastlink Iraq",
+      "zh": "Fastlink 伊拉克",
+      "zhHant": "Fastlink 伊拉克",
+      "category": "lifestyle",
+      "names": [
+        "fast-link.com"
+      ]
+    },
+    {
+      "id": "earthlink-iq",
+      "name": "Earthlink Iraq",
+      "zh": "Earthlink 伊拉克",
+      "zhHant": "Earthlink 伊拉克",
+      "category": "lifestyle",
+      "names": [
+        "earthlink.iq"
+      ]
+    },
+    {
+      "id": "hulum",
+      "name": "Hulum",
+      "zh": "Hulum",
+      "zhHant": "Hulum",
+      "category": "lifestyle",
+      "names": [
+        "hulum.iq"
+      ]
+    },
+    {
+      "id": "kurdistan-net",
+      "name": "Kurdistan Net",
+      "zh": "Kurdistan Net",
+      "zhHant": "Kurdistan Net",
+      "category": "lifestyle",
+      "names": [
+        "knet-telecom.com"
+      ]
+    },
+    {
+      "id": "newroz-telecom",
+      "name": "Newroz Telecom",
+      "zh": "Newroz Telecom",
+      "zhHant": "Newroz Telecom",
+      "category": "lifestyle",
+      "names": [
+        "newroztelecom.com"
+      ]
+    },
+    {
+      "id": "nbtel-iq",
+      "name": "National Bird Telecom",
+      "zh": "National Bird Telecom",
+      "zhHant": "National Bird Telecom",
+      "category": "lifestyle",
+      "names": [
+        "nbtel.iq"
+      ]
+    },
+    {
+      "id": "horizon-scope",
+      "name": "Horizon Scope Mobile Telecom",
+      "zh": "Horizon Scope Mobile Telecom",
+      "zhHant": "Horizon Scope Mobile Telecom",
+      "category": "lifestyle"
+    },
+    {
+      "id": "supercell-iq",
+      "name": "Supercell Network",
+      "zh": "Supercell Network",
+      "zhHant": "Supercell Network",
+      "category": "lifestyle",
+      "names": [
+        "supercell.iq"
+      ]
+    },
+    {
+      "id": "fiberx-iq",
+      "name": "FiberX Iraq",
+      "zh": "FiberX 伊拉克",
+      "zhHant": "FiberX 伊拉克",
+      "category": "lifestyle",
+      "names": [
+        "fiberx.iq"
+      ]
+    },
+    {
+      "id": "al-jazeera-telecom",
+      "name": "Al Jazeera Telecom",
+      "zh": "Al Jazeera Telecom",
+      "zhHant": "Al Jazeera Telecom",
+      "category": "lifestyle",
+      "names": [
+        "jt.iq"
+      ]
+    },
+    {
+      "id": "halasat",
+      "name": "Halasat",
+      "zh": "Halasat",
+      "zhHant": "Halasat",
+      "category": "lifestyle",
+      "names": [
+        "halasat.net"
+      ]
+    },
+    {
+      "id": "bawabet-al-manama",
+      "name": "Bawabet Al Manama",
+      "zh": "Bawabet Al Manama",
+      "zhHant": "Bawabet Al Manama",
+      "category": "lifestyle",
+      "names": [
+        "almanamatele.com"
+      ]
+    },
+    {
+      "id": "soft-storm",
+      "name": "Soft Storm Technology",
+      "zh": "Soft Storm Technology",
+      "zhHant": "Soft Storm Technology",
+      "category": "lifestyle",
+      "names": [
+        "stormnetwork.net"
+      ]
+    },
+    {
+      "id": "linkiway",
+      "name": "LinkiWay",
+      "zh": "LinkiWay",
+      "zhHant": "LinkiWay",
+      "category": "lifestyle",
+      "names": [
+        "linkiway.net"
+      ]
+    },
+    {
+      "id": "iraqcell",
+      "name": "Iraqcell",
+      "zh": "Iraqcell",
+      "zhHant": "Iraqcell",
+      "category": "lifestyle",
+      "names": [
+        "iraqcell.iq"
+      ]
+    },
+    {
+      "id": "tarik-al-thuraya",
+      "name": "Tarik Al-Thuraya",
+      "zh": "Tarik Al-Thuraya",
+      "zhHant": "Tarik Al-Thuraya",
+      "category": "lifestyle",
+      "names": [
+        "tarik-althuraya.net"
+      ]
+    },
+    {
+      "id": "nukhbat-al-iraq",
+      "name": "Nukhbat Al-Iraq",
+      "zh": "Nukhbat Al-Iraq",
+      "zhHant": "Nukhbat Al-Iraq",
+      "category": "lifestyle",
+      "names": [
+        "nukhbaftth.iq"
+      ]
+    },
+    {
+      "id": "giga-nineveh",
+      "name": "Giga Nineveh",
+      "zh": "Giga Nineveh",
+      "zhHant": "Giga Nineveh",
+      "category": "lifestyle"
+    },
+    {
+      "id": "aptel-ir",
+      "name": "ApTel",
+      "zh": "ApTel",
+      "zhHant": "ApTel",
+      "category": "lifestyle",
+      "names": [
+        "aptel.ir"
+      ]
+    },
+    {
+      "id": "lotustel",
+      "name": "LotusTel",
+      "zh": "LotusTel",
+      "zhHant": "LotusTel",
+      "category": "lifestyle",
+      "names": [
+        "lotustel.ir"
+      ]
+    },
+    {
+      "id": "ariantel",
+      "name": "ArianTel",
+      "zh": "ArianTel",
+      "zhHant": "ArianTel",
+      "category": "lifestyle"
+    },
+    {
+      "id": "hooshmand-amin-mobile",
+      "name": "Hooshmand Amin Mobile",
+      "zh": "Hooshmand Amin Mobile",
+      "zhHant": "Hooshmand Amin Mobile",
+      "category": "lifestyle"
+    },
+    {
+      "id": "samantel",
+      "name": "Samantel",
+      "zh": "Samantel",
+      "zhHant": "Samantel",
+      "category": "lifestyle",
+      "names": [
+        "samantel.ir"
+      ]
+    },
+    {
+      "id": "hiweb-ir",
+      "name": "HiWEB",
+      "zh": "HiWEB",
+      "zhHant": "HiWEB",
+      "category": "lifestyle",
+      "names": [
+        "hiweb.ir"
+      ]
+    },
+    {
+      "id": "tkc-ir",
+      "name": "Telecommunication Kish Company",
+      "zh": "Telecommunication Kish Company",
+      "zhHant": "Telecommunication Kish Company",
+      "category": "lifestyle"
+    },
+    {
+      "id": "rightel",
+      "name": "RighTel",
+      "zh": "RighTel",
+      "zhHant": "RighTel",
+      "category": "lifestyle",
+      "names": [
+        "rightel.ir"
+      ]
+    },
+    {
+      "id": "irancell",
+      "name": "Irancell",
+      "zh": "Irancell",
+      "zhHant": "Irancell",
+      "category": "lifestyle",
+      "names": [
+        "irancell.ir"
+      ]
+    },
+    {
+      "id": "mobinnet",
+      "name": "MobinNet",
+      "zh": "MobinNet",
+      "zhHant": "MobinNet",
+      "category": "lifestyle",
+      "names": [
+        "mobinnet.ir"
+      ]
+    },
+    {
+      "id": "zitel-ir",
+      "name": "Zi-Tel Iran",
+      "zh": "Zi-Tel 伊朗",
+      "zhHant": "Zi-Tel 伊朗",
+      "category": "lifestyle",
+      "names": [
+        "zitel.ir"
+      ]
+    },
+    {
+      "id": "farzanegan-pars",
+      "name": "Farzanegan Pars",
+      "zh": "Farzanegan Pars",
+      "zhHant": "Farzanegan Pars",
+      "category": "lifestyle"
+    },
+    {
+      "id": "respina",
+      "name": "Respina",
+      "zh": "Respina",
+      "zhHant": "Respina",
+      "category": "lifestyle",
+      "names": [
+        "respina.net"
+      ]
+    },
+    {
+      "id": "fanap-telecom",
+      "name": "Fanap Telecom",
+      "zh": "Fanap Telecom",
+      "zhHant": "Fanap Telecom",
+      "category": "lifestyle",
+      "names": [
+        "fanaptelecom.ir"
+      ]
+    },
+    {
+      "id": "asiatech-ir",
+      "name": "Asiatech Iran",
+      "zh": "Asiatech 伊朗",
+      "zhHant": "Asiatech 伊朗",
+      "category": "lifestyle",
+      "names": [
+        "asiatech.ir"
+      ]
+    },
+    {
+      "id": "pars-online",
+      "name": "Pars Online",
+      "zh": "Pars Online",
+      "zhHant": "Pars Online",
+      "category": "lifestyle",
+      "names": [
+        "parsonline.com"
+      ]
+    },
+    {
+      "id": "pishgaman",
+      "name": "Pishgaman",
+      "zh": "Pishgaman",
+      "zhHant": "Pishgaman",
+      "category": "lifestyle",
+      "names": [
+        "pishgaman.net"
+      ]
+    },
+    {
+      "id": "orange-jo",
+      "name": "Orange Jordan",
+      "zh": "Orange 约旦",
+      "zhHant": "Orange 約旦",
+      "category": "lifestyle",
+      "names": [
+        "orange.jo"
+      ]
+    },
+    {
+      "id": "damamax",
+      "name": "DAMAMAX",
+      "zh": "DAMAMAX",
+      "zhHant": "DAMAMAX",
+      "category": "lifestyle",
+      "names": [
+        "damamax.jo"
+      ]
+    },
+    {
+      "id": "vtel-jo",
+      "name": "VTEL Jordan",
+      "zh": "VTEL 约旦",
+      "zhHant": "VTEL 約旦",
+      "category": "lifestyle",
+      "names": [
+        "vtel.jo"
+      ]
+    },
+    {
+      "id": "beeline-kg",
+      "name": "Beeline Kyrgyzstan",
+      "zh": "Beeline 吉尔吉斯斯坦",
+      "zhHant": "Beeline 吉爾吉斯",
+      "category": "lifestyle",
+      "names": [
+        "beeline.kg"
+      ]
+    },
+    {
+      "id": "mega-kg",
+      "name": "MEGA Kyrgyzstan",
+      "zh": "MEGA 吉尔吉斯斯坦",
+      "zhHant": "MEGA 吉爾吉斯",
+      "category": "lifestyle",
+      "names": [
+        "megacom.kg"
+      ]
+    },
+    {
+      "id": "o-kg",
+      "name": "O! Kyrgyzstan",
+      "zh": "O! 吉尔吉斯斯坦",
+      "zhHant": "O! 吉爾吉斯",
+      "category": "lifestyle",
+      "names": [
+        "o.kg"
+      ]
+    },
+    {
+      "id": "saima-telecom",
+      "name": "Saima Telecom",
+      "zh": "Saima Telecom",
+      "zhHant": "Saima Telecom",
+      "category": "lifestyle",
+      "names": [
+        "saimanet.kg"
+      ]
+    },
+    {
+      "id": "aknet-kg",
+      "name": "AKNET Kyrgyzstan",
+      "zh": "AKNET 吉尔吉斯斯坦",
+      "zhHant": "AKNET 吉爾吉斯",
+      "category": "lifestyle",
+      "names": [
+        "aknet.kg"
+      ]
+    },
+    {
+      "id": "mega-line-kg",
+      "name": "Mega-Line Kyrgyzstan",
+      "zh": "Mega-Line 吉尔吉斯斯坦",
+      "zhHant": "Mega-Line 吉爾吉斯",
+      "category": "lifestyle",
+      "names": [
+        "megaline.kg"
+      ]
+    },
+    {
+      "id": "kyrgyztelecom",
+      "name": "Kyrgyztelecom",
+      "zh": "Kyrgyztelecom",
+      "zhHant": "Kyrgyztelecom",
+      "category": "lifestyle",
+      "names": [
+        "kt.kg"
+      ]
+    },
+    {
+      "id": "skynet-kg",
+      "name": "Skynet Telecom Kyrgyzstan",
+      "zh": "Skynet Telecom 吉尔吉斯斯坦",
+      "zhHant": "Skynet Telecom 吉爾吉斯",
+      "category": "lifestyle",
+      "names": [
+        "skynet.kg"
+      ]
+    },
+    {
+      "id": "homeline-kg",
+      "name": "Homeline Kyrgyzstan",
+      "zh": "Homeline 吉尔吉斯斯坦",
+      "zhHant": "Homeline 吉爾吉斯",
+      "category": "lifestyle",
+      "names": [
+        "homeline.kg"
+      ]
+    },
+    {
+      "id": "neotelecom-kg",
+      "name": "NeoTelecom Kyrgyzstan",
+      "zh": "NeoTelecom 吉尔吉斯斯坦",
+      "zhHant": "NeoTelecom 吉爾吉斯",
+      "category": "lifestyle",
+      "names": [
+        "neotelecom.kg"
+      ]
+    },
+    {
+      "id": "elcat",
+      "name": "ElCat",
+      "zh": "ElCat",
+      "zhHant": "ElCat",
+      "category": "lifestyle",
+      "names": [
+        "elcat.kg"
+      ]
+    },
+    {
+      "id": "bonline-kw",
+      "name": "B.Online Kuwait",
+      "zh": "B.Online 科威特",
+      "zhHant": "B.Online 科威特",
+      "category": "lifestyle",
+      "names": [
+        "bonline.com.kw"
+      ]
+    },
+    {
+      "id": "transtelecom-kz",
+      "name": "Transtelecom Kazakhstan",
+      "zh": "Transtelecom 哈萨克斯坦",
+      "zhHant": "Transtelecom 哈薩克",
+      "category": "lifestyle",
+      "names": [
+        "ttc.kz"
+      ]
+    },
+    {
+      "id": "almaplus",
+      "name": "almaPLUS",
+      "zh": "almaPLUS",
+      "zhHant": "almaPLUS",
+      "category": "lifestyle",
+      "names": [
+        "alma.plus"
+      ]
+    },
+    {
+      "id": "nls-kz",
+      "name": "NLS Kazakhstan",
+      "zh": "NLS 哈萨克斯坦",
+      "zhHant": "NLS 哈薩克",
+      "category": "lifestyle",
+      "names": [
+        "nls.kz"
+      ]
+    },
+    {
+      "id": "freedom-telecom-kz",
+      "name": "Freedom Telecom Kazakhstan",
+      "zh": "Freedom Telecom 哈萨克斯坦",
+      "zhHant": "Freedom Telecom 哈薩克",
+      "category": "lifestyle",
+      "names": [
+        "freedomtelecom.kz"
+      ]
+    },
+    {
+      "id": "qmobile-kz",
+      "name": "QMobile Kazakhstan",
+      "zh": "QMobile 哈萨克斯坦",
+      "zhHant": "QMobile 哈薩克",
+      "category": "lifestyle",
+      "names": [
+        "qmobile.kz"
+      ]
+    },
+    {
+      "id": "alfa-lb",
+      "name": "Alfa Lebanon",
+      "zh": "Alfa 黎巴嫩",
+      "zhHant": "Alfa 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "alfa.com.lb"
+      ]
+    },
+    {
+      "id": "touch-lb",
+      "name": "touch Lebanon",
+      "zh": "touch 黎巴嫩",
+      "zhHant": "touch 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "touch.com.lb"
+      ]
+    },
+    {
+      "id": "ogero",
+      "name": "Ogero",
+      "zh": "Ogero",
+      "zhHant": "Ogero",
+      "category": "lifestyle",
+      "names": [
+        "ogero.gov.lb"
+      ]
+    },
+    {
+      "id": "idm-lb",
+      "name": "IDM Lebanon",
+      "zh": "IDM 黎巴嫩",
+      "zhHant": "IDM 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "idm.net.lb"
+      ]
+    },
+    {
+      "id": "terranet-lb",
+      "name": "TerraNet Lebanon",
+      "zh": "TerraNet 黎巴嫩",
+      "zhHant": "TerraNet 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "terra.net.lb"
+      ]
+    },
+    {
+      "id": "dataprolinks",
+      "name": "DataProLinks",
+      "zh": "DataProLinks",
+      "zhHant": "DataProLinks",
+      "category": "lifestyle",
+      "names": [
+        "dataprolinks.net"
+      ]
+    },
+    {
+      "id": "th-global-vision",
+      "name": "TH Global Vision",
+      "zh": "TH Global Vision",
+      "zhHant": "TH Global Vision",
+      "category": "lifestyle",
+      "names": [
+        "thgv.net.lb"
+      ]
+    },
+    {
+      "id": "energy-bridge",
+      "name": "Energy Bridge",
+      "zh": "Energy Bridge",
+      "zhHant": "Energy Bridge",
+      "category": "lifestyle",
+      "names": [
+        "energybridge.net"
+      ]
+    },
+    {
+      "id": "net-pro-lb",
+      "name": "Net Pro Lebanon",
+      "zh": "Net Pro 黎巴嫩",
+      "zhHant": "Net Pro 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "netprolb.com"
+      ]
+    },
+    {
+      "id": "farah-net",
+      "name": "Farah Net",
+      "zh": "Farah Net",
+      "zhHant": "Farah Net",
+      "category": "lifestyle",
+      "names": [
+        "farahnet.net.lb"
+      ]
+    },
+    {
+      "id": "smart-networks-lb",
+      "name": "Smart Networks Lebanon",
+      "zh": "Smart Networks 黎巴嫩",
+      "zhHant": "Smart Networks 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "smartnetworkslb.net"
+      ]
+    },
+    {
+      "id": "wavenet-lb",
+      "name": "WaveNet Lebanon",
+      "zh": "WaveNet 黎巴嫩",
+      "zhHant": "WaveNet 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "wavenet-lb.net"
+      ]
+    },
+    {
+      "id": "ferrari-networks",
+      "name": "Ferrari Networks",
+      "zh": "Ferrari Networks",
+      "zhHant": "Ferrari Networks",
+      "category": "lifestyle"
+    },
+    {
+      "id": "sodetel",
+      "name": "Sodetel",
+      "zh": "Sodetel",
+      "zhHant": "Sodetel",
+      "category": "lifestyle",
+      "names": [
+        "sodetel.net.lb"
+      ]
+    },
+    {
+      "id": "visp-lb",
+      "name": "VISP Lebanon",
+      "zh": "VISP 黎巴嫩",
+      "zhHant": "VISP 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "visp.net.lb"
+      ]
+    },
+    {
+      "id": "broadband-plus-lb",
+      "name": "Broadband Plus Lebanon",
+      "zh": "Broadband Plus 黎巴嫩",
+      "zhHant": "Broadband Plus 黎巴嫩",
+      "category": "lifestyle"
+    },
+    {
+      "id": "connect-lb",
+      "name": "Connect Lebanon",
+      "zh": "Connect 黎巴嫩",
+      "zhHant": "Connect 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "connect.net.lb"
+      ]
+    },
+    {
+      "id": "earthlinks-lb",
+      "name": "EarthLinks Lebanon",
+      "zh": "EarthLinks 黎巴嫩",
+      "zhHant": "EarthLinks 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "earthlinks-lb.com"
+      ]
+    },
+    {
+      "id": "net360-lb",
+      "name": "Net 360 Lebanon",
+      "zh": "Net 360 黎巴嫩",
+      "zhHant": "Net 360 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "net360.net.lb"
+      ]
+    },
+    {
+      "id": "mnets-lb",
+      "name": "M Nets",
+      "zh": "M Nets",
+      "zhHant": "M Nets",
+      "category": "lifestyle",
+      "names": [
+        "mnets.net"
+      ]
+    },
+    {
+      "id": "bsmart-lb",
+      "name": "B Smart Net",
+      "zh": "B Smart Net",
+      "zhHant": "B Smart Net",
+      "category": "lifestyle",
+      "names": [
+        "bsmart-isp.net"
+      ]
+    },
+    {
+      "id": "eaglenet-lb",
+      "name": "EagleNet Lebanon",
+      "zh": "EagleNet 黎巴嫩",
+      "zhHant": "EagleNet 黎巴嫩",
+      "category": "lifestyle",
+      "names": [
+        "eaglenet.net.lb"
+      ]
+    },
+    {
+      "id": "slt-mobitel",
+      "name": "SLT-Mobitel",
+      "zh": "SLT-Mobitel",
+      "zhHant": "SLT-Mobitel",
+      "category": "lifestyle",
+      "names": [
+        "slt.lk",
+        "sltmobitel.lk"
+      ]
+    },
+    {
+      "id": "satlink-mv",
+      "name": "SatLink Maldives",
+      "zh": "SatLink 马尔代夫",
+      "zhHant": "SatLink 馬爾代夫",
+      "category": "lifestyle",
+      "names": [
+        "satlinkonline.com"
+      ]
+    },
+    {
+      "id": "raajje-online",
+      "name": "Raajje Online",
+      "zh": "Raajje Online",
+      "zhHant": "Raajje Online",
+      "category": "lifestyle",
+      "names": [
+        "rol.net.mv"
+      ]
+    },
+    {
+      "id": "nepal-telecom",
+      "name": "Nepal Telecom",
+      "zh": "尼泊尔电信",
+      "zhHant": "尼泊爾電信",
+      "category": "lifestyle",
+      "names": [
+        "ntc.net.np"
+      ]
+    },
+    {
+      "id": "ncell",
+      "name": "Ncell",
+      "zh": "Ncell",
+      "zhHant": "Ncell",
+      "category": "lifestyle",
+      "names": [
+        "ncell.com.np"
+      ]
+    },
+    {
+      "id": "worldlink-np",
+      "name": "WorldLink Nepal",
+      "zh": "WorldLink 尼泊尔",
+      "zhHant": "WorldLink 尼泊爾",
+      "category": "lifestyle",
+      "names": [
+        "worldlink.com.np"
+      ]
+    },
+    {
+      "id": "dishhome",
+      "name": "DishHome",
+      "zh": "DishHome",
+      "zhHant": "DishHome",
+      "category": "lifestyle",
+      "names": [
+        "dishhome.com.np"
+      ]
+    },
+    {
+      "id": "vianet-np",
+      "name": "Vianet Nepal",
+      "zh": "Vianet 尼泊尔",
+      "zhHant": "Vianet 尼泊爾",
+      "category": "lifestyle",
+      "names": [
+        "vianet.com.np"
+      ]
+    },
+    {
+      "id": "subisu",
+      "name": "Subisu",
+      "zh": "Subisu",
+      "zhHant": "Subisu",
+      "category": "lifestyle",
+      "names": [
+        "subisu.net.np"
+      ]
+    },
+    {
+      "id": "websurfer-np",
+      "name": "Websurfer Nepal",
+      "zh": "Websurfer 尼泊尔",
+      "zhHant": "Websurfer 尼泊爾",
+      "category": "lifestyle",
+      "names": [
+        "websurfer.com.np"
+      ]
+    },
+    {
+      "id": "techminds",
+      "name": "TechMinds",
+      "zh": "TechMinds",
+      "zhHant": "TechMinds",
+      "category": "lifestyle",
+      "names": [
+        "techminds.com.np"
+      ]
+    },
+    {
+      "id": "cg-net-np",
+      "name": "CG NET",
+      "zh": "CG NET",
+      "zhHant": "CG NET",
+      "category": "lifestyle",
+      "names": [
+        "cgnet.com.np"
+      ]
+    },
+    {
+      "id": "wifi-nepal",
+      "name": "WiFi Nepal",
+      "zh": "WiFi 尼泊尔",
+      "zhHant": "WiFi 尼泊爾",
+      "category": "lifestyle",
+      "names": [
+        "wifinepal.com.np"
+      ]
+    },
+    {
+      "id": "sajilonet",
+      "name": "SajiloNet",
+      "zh": "SajiloNet",
+      "zhHant": "SajiloNet",
+      "category": "lifestyle",
+      "names": [
+        "sajilonet.com.np"
+      ]
+    },
+    {
+      "id": "classic-tech",
+      "name": "Classic Tech",
+      "zh": "Classic Tech",
+      "zhHant": "Classic Tech",
+      "category": "lifestyle",
+      "names": [
+        "classic.com.np"
+      ]
+    },
+    {
+      "id": "fiberworld-np",
+      "name": "FiberWorld Nepal",
+      "zh": "FiberWorld 尼泊尔",
+      "zhHant": "FiberWorld 尼泊爾",
+      "category": "lifestyle",
+      "names": [
+        "fiberworld.net.np"
+      ]
+    },
+    {
+      "id": "broadlink-np",
+      "name": "Broadlink Nepal",
+      "zh": "Broadlink 尼泊尔",
+      "zhHant": "Broadlink 尼泊爾",
+      "category": "lifestyle",
+      "names": [
+        "broadlink.com.np"
+      ]
+    },
+    {
+      "id": "limpid-ict",
+      "name": "Limpid ICT Solution",
+      "zh": "Limpid ICT Solution",
+      "zhHant": "Limpid ICT Solution",
+      "category": "lifestyle",
+      "names": [
+        "limpid.net.np"
+      ]
+    },
+    {
+      "id": "web-networks-np",
+      "name": "Web Networks Nepal",
+      "zh": "Web Networks 尼泊尔",
+      "zhHant": "Web Networks 尼泊爾",
+      "category": "lifestyle",
+      "names": [
+        "webnet.com.np"
+      ]
+    },
+    {
+      "id": "firstlink-np",
+      "name": "Firstlink Communications",
+      "zh": "Firstlink Communications",
+      "zhHant": "Firstlink Communications",
+      "category": "lifestyle",
+      "names": [
+        "firstlink.net.np"
+      ]
+    },
+    {
+      "id": "aone-network-np",
+      "name": "Aone Network Nepal",
+      "zh": "Aone Network 尼泊尔",
+      "zhHant": "Aone Network 尼泊爾",
+      "category": "lifestyle",
+      "names": [
+        "aonenetwork.com.np"
+      ]
+    },
+    {
+      "id": "omantel",
+      "name": "Omantel",
+      "zh": "阿曼电信",
+      "zhHant": "阿曼電信",
+      "category": "lifestyle",
+      "names": [
+        "omantel.om"
+      ]
+    },
+    {
+      "id": "vodafone-om",
+      "name": "Vodafone Oman",
+      "zh": "Vodafone 阿曼",
+      "zhHant": "Vodafone 阿曼",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.om"
+      ]
+    },
+    {
+      "id": "awasr",
+      "name": "Awasr",
+      "zh": "Awasr",
+      "zhHant": "Awasr",
+      "category": "lifestyle",
+      "names": [
+        "awasr.om"
+      ]
+    },
+    {
+      "id": "sco-pk",
+      "name": "SCO Pakistan",
+      "zh": "SCO 巴基斯坦",
+      "zhHant": "SCO 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "sco.gov.pk"
+      ]
+    },
+    {
+      "id": "nayatel",
+      "name": "Nayatel",
+      "zh": "Nayatel",
+      "zhHant": "Nayatel",
+      "category": "lifestyle",
+      "names": [
+        "nayatel.com"
+      ]
+    },
+    {
+      "id": "connect-pk",
+      "name": "Connect Communications Pakistan",
+      "zh": "Connect Communications 巴基斯坦",
+      "zhHant": "Connect Communications 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "connect.net.pk"
+      ]
+    },
+    {
+      "id": "in-cable-pk",
+      "name": "IN Cable Internet",
+      "zh": "IN Cable Internet",
+      "zhHant": "IN Cable Internet",
+      "category": "lifestyle",
+      "names": [
+        "incableinternet.com"
+      ]
+    },
+    {
+      "id": "z-com-pk",
+      "name": "Z COM Networks",
+      "zh": "Z COM Networks",
+      "zhHant": "Z COM Networks",
+      "category": "lifestyle",
+      "names": [
+        "zcomnetworks.com.pk"
+      ]
+    },
+    {
+      "id": "wancom-pk",
+      "name": "Wancom Pakistan",
+      "zh": "Wancom 巴基斯坦",
+      "zhHant": "Wancom 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "wancom.net.pk"
+      ]
+    },
+    {
+      "id": "transworld-home",
+      "name": "Transworld Home",
+      "zh": "Transworld Home",
+      "zhHant": "Transworld Home",
+      "category": "lifestyle",
+      "names": [
+        "transworld-home.com"
+      ]
+    },
+    {
+      "id": "fiberish",
+      "name": "Fiberish",
+      "zh": "Fiberish",
+      "zhHant": "Fiberish",
+      "category": "lifestyle",
+      "names": [
+        "fiberish.net.pk"
+      ]
+    },
+    {
+      "id": "fasttel-pk",
+      "name": "Fasttel Broadband",
+      "zh": "Fasttel Broadband",
+      "zhHant": "Fasttel Broadband",
+      "category": "lifestyle",
+      "names": [
+        "fasttel.com.pk"
+      ]
+    },
+    {
+      "id": "wateen",
+      "name": "Wateen Telecom",
+      "zh": "Wateen Telecom",
+      "zhHant": "Wateen Telecom",
+      "category": "lifestyle",
+      "names": [
+        "wateen.com"
+      ]
+    },
+    {
+      "id": "pace-telecom-pk",
+      "name": "Pace Telecom and Broadcasting",
+      "zh": "Pace Telecom and Broadcasting",
+      "zhHant": "Pace Telecom and Broadcasting",
+      "category": "lifestyle",
+      "names": [
+        "pace-tel.com"
+      ]
+    },
+    {
+      "id": "telecom-masters-pk",
+      "name": "Telecommunication and Technology Masters",
+      "zh": "Telecommunication and Technology Masters",
+      "zhHant": "Telecommunication and Technology Masters",
+      "category": "lifestyle",
+      "names": [
+        "telcomaster.com"
+      ]
+    },
+    {
+      "id": "login-me-pk",
+      "name": "Login.Me",
+      "zh": "Login.Me",
+      "zhHant": "Login.Me",
+      "category": "lifestyle",
+      "names": [
+        "lmpl.net"
+      ]
+    },
+    {
+      "id": "galaxy-broadband-pk",
+      "name": "Galaxy Broadband Pakistan",
+      "zh": "Galaxy Broadband 巴基斯坦",
+      "zhHant": "Galaxy Broadband 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "galaxy.net.pk"
+      ]
+    },
+    {
+      "id": "ebone-pk",
+      "name": "Ebone Network",
+      "zh": "Ebone Network",
+      "zhHant": "Ebone Network",
+      "category": "lifestyle",
+      "names": [
+        "ebonenet.com"
+      ]
+    },
+    {
+      "id": "play-broadband-pk",
+      "name": "Play Broadband Pakistan",
+      "zh": "Play Broadband 巴基斯坦",
+      "zhHant": "Play Broadband 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "pbb.net.pk"
+      ]
+    },
+    {
+      "id": "prime-networks-pk",
+      "name": "Prime Networks Pakistan",
+      "zh": "Prime Networks 巴基斯坦",
+      "zhHant": "Prime Networks 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "prime.net.pk"
+      ]
+    },
+    {
+      "id": "nasstec-airnet",
+      "name": "Nasstec Airnet",
+      "zh": "Nasstec Airnet",
+      "zhHant": "Nasstec Airnet",
+      "category": "lifestyle",
+      "names": [
+        "nasstecairnet.net.pk"
+      ]
+    },
+    {
+      "id": "optix-pk",
+      "name": "Optix Pakistan",
+      "zh": "Optix 巴基斯坦",
+      "zhHant": "Optix 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "optix.pk"
+      ]
+    },
+    {
+      "id": "skynet-multi-services",
+      "name": "SkyNet Multi Services",
+      "zh": "SkyNet Multi Services",
+      "zhHant": "SkyNet Multi Services",
+      "category": "lifestyle",
+      "names": [
+        "snms.net.pk"
+      ]
+    },
+    {
+      "id": "falcon-broadband-pk",
+      "name": "Falcon Broadband Pakistan",
+      "zh": "Falcon Broadband 巴基斯坦",
+      "zhHant": "Falcon Broadband 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "falconbroadband.net.pk"
+      ]
+    },
+    {
+      "id": "kk-networks",
+      "name": "KK Networks",
+      "zh": "KK Networks",
+      "zhHant": "KK Networks",
+      "category": "lifestyle",
+      "names": [
+        "kknetworks.com.pk"
+      ]
+    },
+    {
+      "id": "hg-telecommunication",
+      "name": "HG Telecommunication",
+      "zh": "HG Telecommunication",
+      "zhHant": "HG Telecommunication",
+      "category": "lifestyle",
+      "names": [
+        "hg.com.pk"
+      ]
+    },
+    {
+      "id": "sb-link",
+      "name": "SB Link Network",
+      "zh": "SB Link Network",
+      "zhHant": "SB Link Network",
+      "category": "lifestyle",
+      "names": [
+        "sblinknetwork.com"
+      ]
+    },
+    {
+      "id": "getlinks-pk",
+      "name": "Getlinks Pakistan",
+      "zh": "Getlinks 巴基斯坦",
+      "zhHant": "Getlinks 巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "getlinks.net.pk"
+      ]
+    },
+    {
+      "id": "logon-broadband",
+      "name": "Logon Broadband",
+      "zh": "Logon Broadband",
+      "zhHant": "Logon Broadband",
+      "category": "lifestyle",
+      "names": [
+        "logon.com.pk"
+      ]
+    },
+    {
+      "id": "mux-broadband",
+      "name": "MUX Broadband",
+      "zh": "MUX Broadband",
+      "zhHant": "MUX Broadband",
+      "category": "lifestyle",
+      "names": [
+        "muxbroadband.com"
+      ]
+    },
+    {
+      "id": "mada-ps",
+      "name": "Mada Palestine",
+      "zh": "Mada 巴勒斯坦",
+      "zhHant": "Mada 巴勒斯坦",
+      "category": "lifestyle",
+      "names": [
+        "mada.ps"
+      ]
+    },
+    {
+      "id": "bnet-ps",
+      "name": "Bnet Palestine",
+      "zh": "Bnet 巴勒斯坦",
+      "zhHant": "Bnet 巴勒斯坦",
+      "category": "lifestyle",
+      "names": [
+        "bnet.ps"
+      ]
+    },
+    {
+      "id": "zaytona",
+      "name": "Zaytona",
+      "zh": "Zaytona",
+      "zhHant": "Zaytona",
+      "category": "lifestyle",
+      "names": [
+        "zaytona.ps"
+      ]
+    },
+    {
+      "id": "coolnet-ps",
+      "name": "Coolnet Palestine",
+      "zh": "Coolnet 巴勒斯坦",
+      "zhHant": "Coolnet 巴勒斯坦",
+      "category": "lifestyle",
+      "names": [
+        "coolnet.ps"
+      ]
+    },
+    {
+      "id": "astra-ps",
+      "name": "Astra Palestine",
+      "zh": "Astra 巴勒斯坦",
+      "zhHant": "Astra 巴勒斯坦",
+      "category": "lifestyle",
+      "names": [
+        "astra.ps"
+      ]
+    },
+    {
+      "id": "gemzo",
+      "name": "Gemzo",
+      "zh": "Gemzo",
+      "zhHant": "Gemzo",
+      "category": "lifestyle",
+      "names": [
+        "gemzo.net"
+      ]
+    },
+    {
+      "id": "together-ps",
+      "name": "Together Communication",
+      "zh": "Together Communication",
+      "zhHant": "Together Communication",
+      "category": "lifestyle",
+      "names": [
+        "together-pal.com"
+      ]
+    },
+    {
+      "id": "vodafone-qa",
+      "name": "Vodafone Qatar",
+      "zh": "Vodafone 卡塔尔",
+      "zhHant": "Vodafone 卡塔爾",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.qa"
+      ]
+    },
+    {
+      "id": "mobily",
+      "name": "Mobily",
+      "zh": "Mobily",
+      "zhHant": "Mobily",
+      "category": "lifestyle",
+      "names": [
+        "mobily.com.sa"
+      ]
+    },
+    {
+      "id": "lebara-sa",
+      "name": "Lebara Saudi Arabia",
+      "zh": "Lebara 沙特阿拉伯",
+      "zhHant": "Lebara 沙地阿拉伯",
+      "category": "lifestyle",
+      "names": [
+        "lebara.sa"
+      ]
+    },
+    {
+      "id": "salam-sa",
+      "name": "Salam Saudi Arabia",
+      "zh": "Salam 沙特阿拉伯",
+      "zhHant": "Salam 沙地阿拉伯",
+      "category": "lifestyle",
+      "names": [
+        "salam.sa"
+      ]
+    },
+    {
+      "id": "red-bull-mobile-sa",
+      "name": "Red Bull MOBILE Saudi Arabia",
+      "zh": "Red Bull MOBILE 沙特阿拉伯",
+      "zhHant": "Red Bull MOBILE 沙地阿拉伯",
+      "category": "lifestyle",
+      "names": [
+        "redbullmobile.sa"
+      ]
+    },
+    {
+      "id": "go-sa",
+      "name": "GO Telecom Saudi Arabia",
+      "zh": "GO Telecom 沙特阿拉伯",
+      "zhHant": "GO Telecom 沙地阿拉伯",
+      "category": "lifestyle",
+      "names": [
+        "go.com.sa"
+      ]
+    },
+    {
+      "id": "syriatel",
+      "name": "Syriatel",
+      "zh": "Syriatel",
+      "zhHant": "Syriatel",
+      "category": "lifestyle",
+      "names": [
+        "syriatel.sy"
+      ]
+    },
+    {
+      "id": "mtn-sy",
+      "name": "MTN Syria",
+      "zh": "MTN 叙利亚",
+      "zhHant": "MTN 敘利亞",
+      "category": "lifestyle",
+      "names": [
+        "mtn.com.sy"
+      ]
+    },
+    {
+      "id": "rcell-sy",
+      "name": "Rcell Syria",
+      "zh": "Rcell 叙利亚",
+      "zhHant": "Rcell 敘利亞",
+      "category": "lifestyle",
+      "names": [
+        "rcell.me"
+      ]
+    },
+    {
+      "id": "syrian-telecom",
+      "name": "Syrian Telecom",
+      "zh": "Syrian Telecom",
+      "zhHant": "Syrian Telecom",
+      "category": "lifestyle",
+      "names": [
+        "syriantelecom.com.sy"
+      ]
+    },
+    {
+      "id": "high-speed-sy",
+      "name": "High Speed Syria",
+      "zh": "High Speed 叙利亚",
+      "zhHant": "High Speed 敘利亞",
+      "category": "lifestyle",
+      "names": [
+        "highspeed-sy.com"
+      ]
+    },
+    {
+      "id": "fiberspeed-sy",
+      "name": "FiberSpeed Syria",
+      "zh": "FiberSpeed 叙利亚",
+      "zhHant": "FiberSpeed 敘利亞",
+      "category": "lifestyle",
+      "names": [
+        "fiberspeed.online"
+      ]
+    },
+    {
+      "id": "tcell-tj",
+      "name": "Tcell Tajikistan",
+      "zh": "Tcell 塔吉克斯坦",
+      "zhHant": "Tcell 塔吉克",
+      "category": "lifestyle",
+      "names": [
+        "tcell.tj"
+      ]
+    },
+    {
+      "id": "megafon-tj",
+      "name": "MegaFon Tajikistan",
+      "zh": "MegaFon 塔吉克斯坦",
+      "zhHant": "MegaFon 塔吉克",
+      "category": "lifestyle",
+      "names": [
+        "megafon.tj"
+      ]
+    },
+    {
+      "id": "zet-mobile",
+      "name": "ZET-Mobile",
+      "zh": "ZET-Mobile",
+      "zhHant": "ZET-Mobile",
+      "category": "lifestyle",
+      "names": [
+        "zet-mobile.com"
+      ]
+    },
+    {
+      "id": "tojiktelecom",
+      "name": "Tojiktelecom",
+      "zh": "Tojiktelecom",
+      "zhHant": "Tojiktelecom",
+      "category": "lifestyle",
+      "names": [
+        "tojnet.tj"
+      ]
+    },
+    {
+      "id": "telecomm-technology-tj",
+      "name": "Telecomm Technology",
+      "zh": "Telecomm Technology",
+      "zhHant": "Telecomm Technology",
+      "category": "lifestyle",
+      "names": [
+        "ttl.tj"
+      ]
+    },
+    {
+      "id": "sa-net-tj",
+      "name": "SA Net Tajikistan",
+      "zh": "SA Net 塔吉克斯坦",
+      "zhHant": "SA Net 塔吉克",
+      "category": "lifestyle",
+      "names": [
+        "sa-net.tj"
+      ]
+    },
+    {
+      "id": "tm-cell",
+      "name": "TM CELL",
+      "zh": "TM CELL",
+      "zhHant": "TM CELL",
+      "category": "lifestyle",
+      "names": [
+        "tmcell.tm"
+      ]
+    },
+    {
+      "id": "agts-tm",
+      "name": "Ashgabat City Telephone Network",
+      "zh": "Ashgabat City Telephone Network",
+      "zhHant": "Ashgabat City Telephone Network",
+      "category": "lifestyle"
+    },
+    {
+      "id": "turkmentelecom",
+      "name": "Turkmentelecom",
+      "zh": "Turkmentelecom",
+      "zhHant": "Turkmentelecom",
+      "category": "lifestyle",
+      "names": [
+        "telecom.tm"
+      ]
+    },
+    {
+      "id": "turkmen-hemrasy",
+      "name": "Turkmen Hemrasy",
+      "zh": "Turkmen Hemrasy",
+      "zhHant": "Turkmen Hemrasy",
+      "category": "lifestyle",
+      "names": [
+        "turkmenhemrasy.gov.tm"
+      ]
+    },
+    {
+      "id": "vodafone-tr",
+      "name": "Vodafone Turkey",
+      "zh": "Vodafone 土耳其",
+      "zhHant": "Vodafone 土耳其",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.com.tr"
+      ]
+    },
+    {
+      "id": "turk-telekom",
+      "name": "Türk Telekom",
+      "zh": "土耳其电信",
+      "zhHant": "土耳其電信",
+      "category": "lifestyle",
+      "names": [
+        "turktelekom.com.tr"
+      ]
+    },
+    {
+      "id": "bimcell",
+      "name": "BİMcell",
+      "zh": "BİMcell",
+      "zhHant": "BİMcell",
+      "category": "lifestyle",
+      "names": [
+        "bimcell.com.tr"
+      ]
+    },
+    {
+      "id": "pttcell",
+      "name": "Pttcell",
+      "zh": "Pttcell",
+      "zhHant": "Pttcell",
+      "category": "lifestyle",
+      "names": [
+        "pttcell.com.tr"
+      ]
+    },
+    {
+      "id": "teknosacell",
+      "name": "Teknosacell",
+      "zh": "Teknosacell",
+      "zhHant": "Teknosacell",
+      "category": "lifestyle",
+      "names": [
+        "teknosacell.com"
+      ]
+    },
+    {
+      "id": "fenercell",
+      "name": "Fenercell",
+      "zh": "Fenercell",
+      "zhHant": "Fenercell",
+      "category": "lifestyle",
+      "names": [
+        "fenercell.com"
+      ]
+    },
+    {
+      "id": "netgsm",
+      "name": "Netgsm",
+      "zh": "Netgsm",
+      "zhHant": "Netgsm",
+      "category": "lifestyle",
+      "names": [
+        "netgsm.com.tr"
+      ]
+    },
+    {
+      "id": "turknet",
+      "name": "TurkNet",
+      "zh": "TurkNet",
+      "zhHant": "TurkNet",
+      "category": "lifestyle",
+      "names": [
+        "turk.net"
+      ]
+    },
+    {
+      "id": "turksat",
+      "name": "Türksat",
+      "zh": "Türksat",
+      "zhHant": "Türksat",
+      "category": "lifestyle",
+      "names": [
+        "turksat.com.tr",
+        "turksatkablo.com.tr"
+      ]
+    },
+    {
+      "id": "millenicom-tr",
+      "name": "Millenicom Turkey",
+      "zh": "Millenicom 土耳其",
+      "zhHant": "Millenicom 土耳其",
+      "category": "lifestyle",
+      "names": [
+        "milleni.com.tr"
+      ]
+    },
+    {
+      "id": "d-smart",
+      "name": "D-Smart",
+      "zh": "D-Smart",
+      "zhHant": "D-Smart",
+      "category": "lifestyle",
+      "names": [
+        "dsmart.com.tr"
+      ]
+    },
+    {
+      "id": "gibirnet",
+      "name": "GIBIRNet",
+      "zh": "GIBIRNet",
+      "zhHant": "GIBIRNet",
+      "category": "lifestyle",
+      "names": [
+        "gibir.net.tr"
+      ]
+    },
+    {
+      "id": "netspeed-tr",
+      "name": "Netspeed Turkey",
+      "zh": "Netspeed 土耳其",
+      "zhHant": "Netspeed 土耳其",
+      "category": "lifestyle",
+      "names": [
+        "netspeed.com.tr"
+      ]
+    },
+    {
+      "id": "poyraz-wifi",
+      "name": "Poyraz WiFi",
+      "zh": "Poyraz WiFi",
+      "zhHant": "Poyraz WiFi",
+      "category": "lifestyle",
+      "names": [
+        "poyrazwifi.com.tr"
+      ]
+    },
+    {
+      "id": "teknotel",
+      "name": "Teknotel",
+      "zh": "Teknotel",
+      "zhHant": "Teknotel",
+      "category": "lifestyle",
+      "names": [
+        "teknotel.com"
+      ]
+    },
+    {
+      "id": "uztelecom",
+      "name": "Uztelecom",
+      "zh": "Uztelecom",
+      "zhHant": "Uztelecom",
+      "category": "lifestyle",
+      "names": [
+        "uztelecom.uz"
+      ]
+    },
+    {
+      "id": "ucell",
+      "name": "Ucell",
+      "zh": "Ucell",
+      "zhHant": "Ucell",
+      "category": "lifestyle",
+      "names": [
+        "ucell.uz"
+      ]
+    },
+    {
+      "id": "perfectum",
+      "name": "Perfectum",
+      "zh": "Perfectum",
+      "zhHant": "Perfectum",
+      "category": "lifestyle",
+      "names": [
+        "perfectum.uz"
+      ]
+    },
+    {
+      "id": "mobiuz",
+      "name": "Mobiuz",
+      "zh": "Mobiuz",
+      "zhHant": "Mobiuz",
+      "category": "lifestyle",
+      "names": [
+        "mobi.uz"
+      ]
+    },
+    {
+      "id": "humans-uz",
+      "name": "Humans Uzbekistan",
+      "zh": "Humans 乌兹别克斯坦",
+      "zhHant": "Humans 烏茲別克",
+      "category": "lifestyle",
+      "names": [
+        "humans.uz"
+      ]
+    },
+    {
+      "id": "tps-uz",
+      "name": "TPS Uzbekistan",
+      "zh": "TPS 乌兹别克斯坦",
+      "zhHant": "TPS 烏茲別克",
+      "category": "lifestyle",
+      "names": [
+        "tps.uz"
+      ]
+    },
+    {
+      "id": "turon-telecom",
+      "name": "Turon Telecom",
+      "zh": "Turon Telecom",
+      "zhHant": "Turon Telecom",
+      "category": "lifestyle",
+      "names": [
+        "turontelecom.uz"
+      ]
+    },
+    {
+      "id": "comnet-uz",
+      "name": "Comnet Uzbekistan",
+      "zh": "Comnet 乌兹别克斯坦",
+      "zhHant": "Comnet 烏茲別克",
+      "category": "lifestyle",
+      "names": [
+        "comnet.uz"
+      ]
+    },
+    {
+      "id": "sarkor-telecom",
+      "name": "Sarkor Telecom",
+      "zh": "Sarkor Telecom",
+      "zhHant": "Sarkor Telecom",
+      "category": "lifestyle",
+      "names": [
+        "sarkor.uz"
+      ]
+    },
+    {
+      "id": "istv-uz",
+      "name": "ISTV Uzbekistan",
+      "zh": "ISTV 乌兹别克斯坦",
+      "zhHant": "ISTV 烏茲別克",
+      "category": "lifestyle",
+      "names": [
+        "istv.uz"
+      ]
+    },
+    {
+      "id": "paksat",
+      "name": "PAKSAT International",
+      "zh": "PAKSAT International",
+      "zhHant": "PAKSAT International",
+      "category": "lifestyle",
+      "names": [
+        "paksat.com.pk"
+      ]
+    },
+    {
+      "id": "sabafon",
+      "name": "SabaFon",
+      "zh": "SabaFon",
+      "zhHant": "SabaFon",
+      "category": "lifestyle",
+      "names": [
+        "sabafon.com"
+      ]
+    },
+    {
+      "id": "you-ye",
+      "name": "YOU Yemen",
+      "zh": "YOU 也门",
+      "zhHant": "YOU 也門",
+      "category": "lifestyle",
+      "names": [
+        "you.com.ye"
+      ]
+    },
+    {
+      "id": "yemen-mobile",
+      "name": "Yemen Mobile",
+      "zh": "Yemen Mobile",
+      "zhHant": "Yemen Mobile",
+      "category": "lifestyle",
+      "names": [
+        "yemenmobile.com.ye"
+      ]
+    },
+    {
+      "id": "y-telecom-ye",
+      "name": "Y Telecom Yemen",
+      "zh": "Y Telecom 也门",
+      "zhHant": "Y Telecom 也門",
+      "category": "lifestyle"
+    },
+    {
+      "id": "yemennet",
+      "name": "YemenNet",
+      "zh": "YemenNet",
+      "zhHant": "YemenNet",
+      "category": "lifestyle",
+      "names": [
+        "yemen.net.ye"
+      ]
+    },
+    {
+      "id": "adennet",
+      "name": "AdenNet",
+      "zh": "AdenNet",
+      "zhHant": "AdenNet",
+      "category": "lifestyle",
+      "names": [
+        "adennet4g.net"
+      ]
+    },
+    {
+      "id": "delta-telecom-az",
+      "name": "Delta Telecom Azerbaijan",
+      "zh": "Delta Telecom 阿塞拜疆",
+      "zhHant": "Delta Telecom 亞塞拜疆",
+      "category": "lifestyle",
+      "names": [
+        "delta-telecom.net"
+      ]
+    },
+    {
+      "id": "azercosmos",
+      "name": "Azercosmos",
+      "zh": "Azercosmos",
+      "zhHant": "Azercosmos",
+      "category": "lifestyle",
+      "names": [
+        "azercosmos.az"
+      ]
+    },
+    {
+      "id": "stargate-bd",
+      "name": "Stargate Communications Bangladesh",
+      "zh": "Stargate Communications 孟加拉国",
+      "zhHant": "Stargate Communications 孟加拉",
+      "category": "lifestyle",
+      "names": [
+        "stargatebd.com"
+      ]
+    },
+    {
+      "id": "jadoo-broadband",
+      "name": "Jadoo Broadband",
+      "zh": "Jadoo Broadband",
+      "zhHant": "Jadoo Broadband",
+      "category": "lifestyle",
+      "names": [
+        "jadoobroadband.com"
+      ]
+    },
+    {
+      "id": "xphone-il",
+      "name": "Xphone Israel",
+      "zh": "Xphone 以色列",
+      "zhHant": "Xphone 以色列",
+      "category": "lifestyle",
+      "names": [
+        "xphone.co.il"
+      ]
+    },
+    {
+      "id": "099-il",
+      "name": "099 Israel",
+      "zh": "099 以色列",
+      "zhHant": "099 以色列",
+      "category": "lifestyle",
+      "names": [
+        "099.net.il"
+      ]
+    },
+    {
+      "id": "itc-ng-il",
+      "name": "ITC NG Israel",
+      "zh": "ITC NG 以色列",
+      "zhHant": "ITC NG 以色列",
+      "category": "lifestyle",
+      "names": [
+        "it-c.co.il"
+      ]
+    },
+    {
+      "id": "016-il",
+      "name": "016 Israel",
+      "zh": "016 以色列",
+      "zhHant": "016 以色列",
+      "category": "lifestyle"
+    },
+    {
+      "id": "zeonet-in",
+      "name": "Zeonet India",
+      "zh": "Zeonet 印度",
+      "zhHant": "Zeonet 印度",
+      "category": "lifestyle",
+      "names": [
+        "zeonet.co.in"
+      ]
+    },
+    {
+      "id": "comway-in",
+      "name": "Comway Broadband",
+      "zh": "Comway Broadband",
+      "zhHant": "Comway Broadband",
+      "category": "lifestyle",
+      "names": [
+        "comway.in"
+      ]
+    },
+    {
+      "id": "seven-star-digital",
+      "name": "Seven Star Digital Network",
+      "zh": "Seven Star Digital Network",
+      "zhHant": "Seven Star Digital Network",
+      "category": "lifestyle",
+      "names": [
+        "7stardigitalnetwork.com"
+      ]
+    },
+    {
+      "id": "orbit-isp-pk",
+      "name": "Orbit Internet Pakistan",
+      "zh": "Orbit Internet 巴基斯坦",
+      "zhHant": "Orbit Internet 巴基斯坦",
+      "category": "lifestyle"
+    },
+    {
+      "id": "teleyemen",
+      "name": "TeleYemen",
+      "zh": "TeleYemen",
+      "zhHant": "TeleYemen",
+      "category": "lifestyle",
+      "names": [
+        "teleyemen.com.ye"
+      ]
+    },
+    {
+      "id": "astca",
+      "name": "ASTCA",
+      "zh": "ASTCA",
+      "zhHant": "ASTCA",
+      "category": "lifestyle",
+      "names": [
+        "astca.as"
+      ]
+    },
+    {
+      "id": "fsm-telecom",
+      "name": "FSM Telecom",
+      "zh": "FSM Telecom",
+      "zhHant": "FSM Telecom",
+      "category": "lifestyle",
+      "names": [
+        "fsmtc.fm"
+      ]
+    },
+    {
+      "id": "ite-pacific",
+      "name": "IT&E",
+      "zh": "IT&E",
+      "zhHant": "IT&E",
+      "category": "lifestyle",
+      "names": [
+        "ite.net"
+      ]
+    },
+    {
+      "id": "gta-guam",
+      "name": "GTA",
+      "zh": "GTA",
+      "zhHant": "GTA",
+      "category": "lifestyle",
+      "names": [
+        "gta.net"
+      ]
+    },
+    {
+      "id": "oceanlink-ki",
+      "name": "OceanLink",
+      "zh": "OceanLink",
+      "zhHant": "OceanLink",
+      "category": "lifestyle",
+      "names": [
+        "oceanlink.ki"
+      ]
+    },
+    {
+      "id": "mi-nta",
+      "name": "MI NTA",
+      "zh": "MI NTA",
+      "zhHant": "MI NTA",
+      "category": "lifestyle",
+      "names": [
+        "nta.mh"
+      ]
+    },
+    {
+      "id": "helia-nc",
+      "name": "Helia",
+      "zh": "Helia",
+      "zhHant": "Helia",
+      "category": "lifestyle",
+      "names": [
+        "helia.nc",
+        "opt.nc"
+      ]
+    },
+    {
+      "id": "lagoon-nc",
+      "name": "Lagoon",
+      "zh": "Lagoon",
+      "zhHant": "Lagoon",
+      "category": "lifestyle",
+      "names": [
+        "lagoon.nc"
+      ]
+    },
+    {
+      "id": "canl",
+      "name": "Can'L",
+      "zh": "Can'L",
+      "zhHant": "Can'L",
+      "category": "lifestyle",
+      "names": [
+        "canl.nc"
+      ]
+    },
+    {
+      "id": "mls-nc",
+      "name": "MLS",
+      "zh": "MLS",
+      "zhHant": "MLS",
+      "category": "lifestyle",
+      "names": [
+        "mls.nc"
+      ]
+    },
+    {
+      "id": "nautile",
+      "name": "Nautile",
+      "zh": "Nautile",
+      "zhHant": "Nautile",
+      "category": "lifestyle",
+      "names": [
+        "nautile.nc"
+      ]
+    },
+    {
+      "id": "telenet-nc",
+      "name": "Telenet New Caledonia",
+      "zh": "Telenet 新喀里多尼亚",
+      "zhHant": "Telenet 新喀里多尼亞",
+      "category": "lifestyle",
+      "names": [
+        "telenet.nc"
+      ]
+    },
+    {
+      "id": "norfolk-telecom",
+      "name": "Norfolk Telecom",
+      "zh": "Norfolk Telecom",
+      "zhHant": "Norfolk Telecom",
+      "category": "lifestyle",
+      "names": [
+        "ni.net.nf"
+      ]
+    },
+    {
+      "id": "neotel-nr",
+      "name": "Neotel Nauru",
+      "zh": "Neotel 瑙鲁",
+      "zhHant": "Neotel 瑙魯",
+      "category": "lifestyle",
+      "names": [
+        "neotel.nr"
+      ]
+    },
+    {
+      "id": "telecom-niue",
+      "name": "Telecom Niue",
+      "zh": "Telecom 纽埃",
+      "zhHant": "Telecom 紐埃島",
+      "category": "lifestyle",
+      "names": [
+        "telecomniue.com"
+      ]
+    },
+    {
+      "id": "ora-pf",
+      "name": "Ora",
+      "zh": "Ora",
+      "zhHant": "Ora",
+      "category": "lifestyle",
+      "names": [
+        "ora.pf"
+      ]
+    },
+    {
+      "id": "vodafone-pf",
+      "name": "Vodafone French Polynesia",
+      "zh": "Vodafone 法属波利尼西亚",
+      "zhHant": "Vodafone 法屬波利尼西亞",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.pf"
+      ]
+    },
+    {
+      "id": "vini",
+      "name": "Vini",
+      "zh": "Vini",
+      "zhHant": "Vini",
+      "category": "lifestyle",
+      "names": [
+        "vini.pf"
+      ]
+    },
+    {
+      "id": "telikom-png",
+      "name": "Telikom PNG",
+      "zh": "Telikom PNG",
+      "zhHant": "Telikom PNG",
+      "category": "lifestyle",
+      "names": [
+        "telikom.com.pg",
+        "telikompng.com.pg"
+      ]
+    },
+    {
+      "id": "png-dataco",
+      "name": "PNG DataCo",
+      "zh": "PNG DataCo",
+      "zhHant": "PNG DataCo",
+      "category": "lifestyle",
+      "names": [
+        "pngdataco.com"
+      ]
+    },
+    {
+      "id": "datec-pg",
+      "name": "Datec PNG",
+      "zh": "Datec PNG",
+      "zhHant": "Datec PNG",
+      "category": "lifestyle",
+      "names": [
+        "datec.com.pg"
+      ]
+    },
+    {
+      "id": "pncc-palau",
+      "name": "PNCC",
+      "zh": "PNCC",
+      "zhHant": "PNCC",
+      "category": "lifestyle",
+      "names": [
+        "pnccpalau.com"
+      ]
+    },
+    {
+      "id": "palau-telecoms",
+      "name": "Palau Telecoms",
+      "zh": "Palau Telecoms",
+      "zhHant": "Palau Telecoms",
+      "category": "lifestyle",
+      "names": [
+        "palautelecoms.com",
+        "ptwaves.com"
+      ]
+    },
+    {
+      "id": "our-telekom",
+      "name": "Our Telekom",
+      "zh": "Our Telekom",
+      "zhHant": "Our Telekom",
+      "category": "lifestyle",
+      "names": [
+        "ourtelekom.com.sb"
+      ]
+    },
+    {
+      "id": "satsol",
+      "name": "SATSOL",
+      "zh": "SATSOL",
+      "zhHant": "SATSOL",
+      "category": "lifestyle",
+      "names": [
+        "satsol.net"
+      ]
+    },
+    {
+      "id": "teletok",
+      "name": "Teletok",
+      "zh": "Teletok",
+      "zhHant": "Teletok",
+      "category": "lifestyle",
+      "names": [
+        "selfcare.teletok.net"
+      ]
+    },
+    {
+      "id": "tcc-to",
+      "name": "Tonga Communications Corporation",
+      "zh": "Tonga Communications Corporation",
+      "zhHant": "Tonga Communications Corporation",
+      "category": "lifestyle",
+      "names": [
+        "tcc.to"
+      ]
+    },
+    {
+      "id": "tuvalu-telecom",
+      "name": "Tuvalu Telecom",
+      "zh": "Tuvalu Telecom",
+      "zhHant": "Tuvalu Telecom",
+      "category": "lifestyle",
+      "names": [
+        "tuvalutelecom.tv"
+      ]
+    },
+    {
+      "id": "wantok",
+      "name": "WanTok",
+      "zh": "WanTok",
+      "zhHant": "WanTok",
+      "category": "lifestyle",
+      "names": [
+        "wantok.vu"
+      ]
+    },
+    {
+      "id": "spt-wf",
+      "name": "SPT Wallis and Futuna",
+      "zh": "SPT Wallis and Futuna",
+      "zhHant": "SPT Wallis and Futuna",
+      "category": "lifestyle",
+      "names": [
+        "spt.wf"
+      ]
+    },
+    {
+      "id": "csl-ws",
+      "name": "Computer Services Limited",
+      "zh": "Computer Services Limited",
+      "zhHant": "Computer Services Limited",
+      "category": "lifestyle",
+      "names": [
+        "csl.ws"
+      ]
+    },
+    {
+      "id": "inkk-mobile",
+      "name": "Inkk Mobile",
+      "zh": "Inkk Mobile",
+      "zhHant": "Inkk Mobile",
+      "category": "lifestyle",
+      "names": [
+        "inkk.com.fj"
+      ]
+    },
+    {
+      "id": "pmci-pw",
+      "name": "Palau Mobile Communications",
+      "zh": "Palau Mobile Communications",
+      "zhHant": "Palau Mobile Communications",
+      "category": "lifestyle",
+      "names": [
+        "pmci.pw"
+      ]
+    },
+    {
+      "id": "bmobile-sb",
+      "name": "bmobile Solomon Islands",
+      "zh": "bmobile 所罗门群岛",
+      "zhHant": "bmobile 所羅門群島",
+      "category": "lifestyle"
+    },
+    {
+      "id": "lycamobile-au",
+      "name": "Lyca Mobile Australia",
+      "zh": "Lyca Mobile 澳大利亚",
+      "zhHant": "Lyca Mobile 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "lycamobile.com.au"
+      ]
+    },
+    {
+      "id": "moose-mobile",
+      "name": "Moose Mobile",
+      "zh": "Moose Mobile",
+      "zhHant": "Moose Mobile",
+      "category": "lifestyle",
+      "names": [
+        "moosemobile.com.au"
+      ]
+    },
+    {
+      "id": "swoop-au",
+      "name": "Swoop",
+      "zh": "Swoop",
+      "zhHant": "Swoop",
+      "category": "lifestyle",
+      "names": [
+        "swoop.com.au"
+      ]
+    },
+    {
+      "id": "aldi-mobile-au",
+      "name": "ALDI Mobile Australia",
+      "zh": "ALDI Mobile 澳大利亚",
+      "zhHant": "ALDI Mobile 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "aldimobile.com.au"
+      ]
+    },
+    {
+      "id": "everyday-mobile",
+      "name": "Everyday Mobile",
+      "zh": "Everyday Mobile",
+      "zhHant": "Everyday Mobile",
+      "category": "lifestyle",
+      "names": [
+        "mobile.everyday.com.au"
+      ]
+    },
+    {
+      "id": "tangerine-telecom",
+      "name": "Tangerine Telecom",
+      "zh": "Tangerine Telecom",
+      "zhHant": "Tangerine Telecom",
+      "category": "lifestyle",
+      "names": [
+        "tangerine.com.au"
+      ]
+    },
+    {
+      "id": "more-telecom",
+      "name": "More Telecom",
+      "zh": "More Telecom",
+      "zhHant": "More Telecom",
+      "category": "lifestyle",
+      "names": [
+        "more.com.au"
+      ]
+    },
+    {
+      "id": "mate-au",
+      "name": "MATE",
+      "zh": "MATE",
+      "zhHant": "MATE",
+      "category": "lifestyle",
+      "names": [
+        "letsbemates.com.au"
+      ]
+    },
+    {
+      "id": "telechoice-au",
+      "name": "TeleChoice",
+      "zh": "TeleChoice",
+      "zhHant": "TeleChoice",
+      "category": "lifestyle",
+      "names": [
+        "telechoice.com.au"
+      ]
+    },
+    {
+      "id": "konec-mobile",
+      "name": "Konec Mobile",
+      "zh": "Konec Mobile",
+      "zhHant": "Konec Mobile",
+      "category": "lifestyle",
+      "names": [
+        "konec.com.au"
+      ]
+    },
+    {
+      "id": "pennytel",
+      "name": "Pennytel",
+      "zh": "Pennytel",
+      "zhHant": "Pennytel",
+      "category": "lifestyle",
+      "names": [
+        "pennytel.com.au"
+      ]
+    },
+    {
+      "id": "telsim-au",
+      "name": "Telsim Australia",
+      "zh": "Telsim 澳大利亚",
+      "zhHant": "Telsim 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "telsim.com.au"
+      ]
+    },
+    {
+      "id": "goodtel",
+      "name": "Goodtel",
+      "zh": "Goodtel",
+      "zhHant": "Goodtel",
+      "category": "lifestyle",
+      "names": [
+        "goodtel.com.au"
+      ]
+    },
+    {
+      "id": "cmobile-au",
+      "name": "CMobile",
+      "zh": "CMobile",
+      "zhHant": "CMobile",
+      "category": "lifestyle",
+      "names": [
+        "cmobile.com.au"
+      ]
+    },
+    {
+      "id": "coles-mobile",
+      "name": "Coles Mobile",
+      "zh": "Coles Mobile",
+      "zhHant": "Coles Mobile",
+      "category": "lifestyle",
+      "names": [
+        "colesmobile.com.au"
+      ]
+    },
+    {
+      "id": "onepass-mobile",
+      "name": "OnePass Mobile",
+      "zh": "OnePass Mobile",
+      "zhHant": "OnePass Mobile",
+      "category": "lifestyle",
+      "names": [
+        "onepassmobile.com.au"
+      ]
+    },
+    {
+      "id": "yomojo",
+      "name": "Yomojo",
+      "zh": "Yomojo",
+      "zhHant": "Yomojo",
+      "category": "lifestyle",
+      "names": [
+        "yomojo.com.au"
+      ]
+    },
+    {
+      "id": "spintel",
+      "name": "SpinTel",
+      "zh": "SpinTel",
+      "zhHant": "SpinTel",
+      "category": "lifestyle",
+      "names": [
+        "spintel.net.au"
+      ]
+    },
+    {
+      "id": "aussie-broadband",
+      "name": "Aussie Broadband",
+      "zh": "Aussie Broadband",
+      "zhHant": "Aussie Broadband",
+      "category": "lifestyle",
+      "names": [
+        "aussiebroadband.com.au"
+      ]
+    },
+    {
+      "id": "bendigo-telco",
+      "name": "Bendigo Telco",
+      "zh": "Bendigo Telco",
+      "zhHant": "Bendigo Telco",
+      "category": "lifestyle",
+      "names": [
+        "bendigotelco.com.au"
+      ]
+    },
+    {
+      "id": "flip-au",
+      "name": "Flip Australia",
+      "zh": "Flip 澳大利亚",
+      "zhHant": "Flip 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "flipconnect.com.au"
+      ]
+    },
+    {
+      "id": "wi-sky",
+      "name": "Wi-Sky",
+      "zh": "Wi-Sky",
+      "zhHant": "Wi-Sky",
+      "category": "lifestyle",
+      "names": [
+        "wi-sky.com.au"
+      ]
+    },
+    {
+      "id": "nbn-au",
+      "name": "NBN",
+      "zh": "NBN",
+      "zhHant": "NBN",
+      "category": "lifestyle",
+      "names": [
+        "nbnco.com.au"
+      ]
+    },
+    {
+      "id": "skymesh",
+      "name": "SkyMesh",
+      "zh": "SkyMesh",
+      "zhHant": "SkyMesh",
+      "category": "lifestyle",
+      "names": [
+        "skymesh.net.au"
+      ]
+    },
+    {
+      "id": "activ8me",
+      "name": "Activ8me",
+      "zh": "Activ8me",
+      "zhHant": "Activ8me",
+      "category": "lifestyle",
+      "names": [
+        "activ8me.net.au"
+      ]
+    },
+    {
+      "id": "leaptel",
+      "name": "Leaptel",
+      "zh": "Leaptel",
+      "zhHant": "Leaptel",
+      "category": "lifestyle",
+      "names": [
+        "leaptel.com.au"
+      ]
+    },
+    {
+      "id": "launtel",
+      "name": "Launtel",
+      "zh": "Launtel",
+      "zhHant": "Launtel",
+      "category": "lifestyle",
+      "names": [
+        "launtel.net.au"
+      ]
+    },
+    {
+      "id": "occom",
+      "name": "Occom",
+      "zh": "Occom",
+      "zhHant": "Occom",
+      "category": "lifestyle",
+      "names": [
+        "occom.com.au"
+      ]
+    },
+    {
+      "id": "future-broadband",
+      "name": "Future Broadband",
+      "zh": "Future Broadband",
+      "zhHant": "Future Broadband",
+      "category": "lifestyle",
+      "names": [
+        "futurebroadband.com.au"
+      ]
+    },
+    {
+      "id": "ozot",
+      "name": "OZOT",
+      "zh": "OZOT",
+      "zhHant": "OZOT",
+      "category": "lifestyle",
+      "names": [
+        "ozot.com.au"
+      ]
+    },
+    {
+      "id": "escapenet",
+      "name": "EscapeNet",
+      "zh": "EscapeNet",
+      "zhHant": "EscapeNet",
+      "category": "lifestyle",
+      "names": [
+        "esc.net.au"
+      ]
+    },
+    {
+      "id": "tasmanet",
+      "name": "TasmaNet",
+      "zh": "TasmaNet",
+      "zhHant": "TasmaNet",
+      "category": "lifestyle",
+      "names": [
+        "tasmanet.com.au"
+      ]
+    },
+    {
+      "id": "telair",
+      "name": "Telair",
+      "zh": "Telair",
+      "zhHant": "Telair",
+      "category": "lifestyle",
+      "names": [
+        "telair.com.au"
+      ]
+    },
+    {
+      "id": "tu-atea",
+      "name": "Tū Ātea",
+      "zh": "Tū Ātea",
+      "zhHant": "Tū Ātea",
+      "category": "lifestyle",
+      "names": [
+        "tuatea.nz"
+      ]
+    },
+    {
+      "id": "mercury-nz",
+      "name": "Mercury New Zealand",
+      "zh": "Mercury 新西兰",
+      "zhHant": "Mercury 紐西蘭",
+      "category": "lifestyle",
+      "names": [
+        "mercury.co.nz"
+      ]
+    },
+    {
+      "id": "wireless-nation",
+      "name": "Wireless Nation",
+      "zh": "Wireless Nation",
+      "zhHant": "Wireless Nation",
+      "category": "lifestyle",
+      "names": [
+        "wirelessnation.co.nz"
+      ]
+    },
+    {
+      "id": "rocket-mobile-nz",
+      "name": "Rocket Mobile",
+      "zh": "Rocket Mobile",
+      "zhHant": "Rocket Mobile",
+      "category": "lifestyle",
+      "names": [
+        "rocketmobile.co.nz"
+      ]
+    },
+    {
+      "id": "air-new-zealand-mobile",
+      "name": "Air New Zealand Mobile",
+      "zh": "Air New Zealand Mobile",
+      "zhHant": "Air New Zealand Mobile",
+      "category": "lifestyle",
+      "names": [
+        "airnewzealandmobile.com"
+      ]
+    },
+    {
+      "id": "primo-nz",
+      "name": "Primo",
+      "zh": "Primo",
+      "zhHant": "Primo",
+      "category": "lifestyle",
+      "names": [
+        "primo.nz"
+      ]
+    },
+    {
+      "id": "contact-energy",
+      "name": "Contact Energy",
+      "zh": "Contact Energy",
+      "zhHant": "Contact Energy",
+      "category": "lifestyle",
+      "names": [
+        "contact.co.nz"
+      ]
+    },
+    {
+      "id": "warehouse-mobile",
+      "name": "Warehouse Mobile",
+      "zh": "Warehouse Mobile",
+      "zhHant": "Warehouse Mobile",
+      "category": "lifestyle",
+      "names": [
+        "warehousemobile.co.nz"
+      ]
+    },
+    {
+      "id": "nova-energy-nz",
+      "name": "Nova Energy",
+      "zh": "Nova Energy",
+      "zhHant": "Nova Energy",
+      "category": "lifestyle",
+      "names": [
+        "novaenergy.co.nz"
+      ]
+    },
+    {
+      "id": "zeronet-nz",
+      "name": "Zeronet",
+      "zh": "Zeronet",
+      "zhHant": "Zeronet",
+      "category": "lifestyle",
+      "names": [
+        "zeronet.co.nz"
+      ]
+    },
+    {
+      "id": "fibercity-nz",
+      "name": "FiberCity",
+      "zh": "FiberCity",
+      "zhHant": "FiberCity",
+      "category": "lifestyle",
+      "names": [
+        "fibercity.co.nz"
+      ]
+    },
+    {
+      "id": "devoli",
+      "name": "Devoli",
+      "zh": "Devoli",
+      "zhHant": "Devoli",
+      "category": "lifestyle",
+      "names": [
+        "devoli.com"
+      ]
+    },
+    {
+      "id": "sky-broadband-nz",
+      "name": "Sky Broadband New Zealand",
+      "zh": "Sky Broadband 新西兰",
+      "zhHant": "Sky Broadband 紐西蘭",
+      "category": "lifestyle",
+      "names": [
+        "sky.co.nz"
+      ]
+    },
+    {
+      "id": "lightwire-nz",
+      "name": "Lightwire",
+      "zh": "Lightwire",
+      "zhHant": "Lightwire",
+      "category": "lifestyle",
+      "names": [
+        "lightwire.co"
+      ]
+    },
+    {
+      "id": "voyager-nz",
+      "name": "Voyager Internet",
+      "zh": "Voyager Internet",
+      "zhHant": "Voyager Internet",
+      "category": "lifestyle",
+      "names": [
+        "voyager.nz"
+      ]
+    },
+    {
+      "id": "inspire-net",
+      "name": "Inspire Net",
+      "zh": "Inspire Net",
+      "zhHant": "Inspire Net",
+      "category": "lifestyle",
+      "names": [
+        "inspire.net.nz"
+      ]
+    },
+    {
+      "id": "simply-broadband",
+      "name": "Simply Broadband",
+      "zh": "Simply Broadband",
+      "zhHant": "Simply Broadband",
+      "category": "lifestyle",
+      "names": [
+        "simplybroadband.co.nz"
+      ]
+    },
+    {
+      "id": "pulse-energy-nz",
+      "name": "Pulse Energy",
+      "zh": "Pulse Energy",
+      "zhHant": "Pulse Energy",
+      "category": "lifestyle",
+      "names": [
+        "pulseenergy.co.nz"
+      ]
+    },
+    {
+      "id": "360net",
+      "name": "360Net",
+      "zh": "360Net",
+      "zhHant": "360Net",
+      "category": "lifestyle",
+      "names": [
+        "360net.co.nz"
+      ]
+    },
+    {
+      "id": "bryte-nz",
+      "name": "Bryte",
+      "zh": "Bryte",
+      "zhHant": "Bryte",
+      "category": "lifestyle",
+      "names": [
+        "bryte.nz"
+      ]
+    },
+    {
+      "id": "quic-nz",
+      "name": "Quic",
+      "zh": "Quic",
+      "zhHant": "Quic",
+      "category": "lifestyle",
+      "names": [
+        "quic.nz"
+      ]
+    },
+    {
+      "id": "netspeed-nz",
+      "name": "NetSpeed",
+      "zh": "NetSpeed",
+      "zhHant": "NetSpeed",
+      "category": "lifestyle",
+      "names": [
+        "netspeed.net.nz"
+      ]
+    },
+    {
+      "id": "scorch-nz",
+      "name": "Scorch",
+      "zh": "Scorch",
+      "zhHant": "Scorch",
+      "category": "lifestyle",
+      "names": [
+        "scorch.co.nz"
+      ]
+    },
+    {
+      "id": "lrae-comms",
+      "name": "LRAE Comms Group",
+      "zh": "LRAE Comms Group",
+      "zhHant": "LRAE Comms Group",
+      "category": "lifestyle",
+      "names": [
+        "getwireless.co.nz"
+      ]
+    },
+    {
+      "id": "chorus-nz",
+      "name": "Chorus",
+      "zh": "Chorus",
+      "zhHant": "Chorus",
+      "category": "lifestyle",
+      "names": [
+        "chorus.co.nz"
+      ]
+    },
+    {
+      "id": "tuatahi-first-fibre",
+      "name": "Tuatahi First Fibre",
+      "zh": "Tuatahi First Fibre",
+      "zhHant": "Tuatahi First Fibre",
+      "category": "lifestyle",
+      "names": [
+        "tuatahifibre.co.nz"
+      ]
+    },
+    {
+      "id": "enable-fibre",
+      "name": "Enable Fibre",
+      "zh": "Enable Fibre",
+      "zhHant": "Enable Fibre",
+      "category": "lifestyle",
+      "names": [
+        "enable.net.nz"
+      ]
+    },
+    {
+      "id": "northpower-fibre",
+      "name": "Northpower Fibre",
+      "zh": "Northpower Fibre",
+      "zhHant": "Northpower Fibre",
+      "category": "lifestyle",
+      "names": [
+        "northpower.nz"
+      ]
+    },
+    {
+      "id": "kacific",
+      "name": "Kacific",
+      "zh": "Kacific",
+      "zhHant": "Kacific",
+      "category": "lifestyle",
+      "names": [
+        "kacific.com"
+      ]
+    },
+    {
+      "id": "iridium",
+      "name": "Iridium",
+      "zh": "铱星",
+      "zhHant": "銥星",
+      "category": "lifestyle",
+      "names": [
+        "iridium.com"
+      ]
+    },
+    {
+      "id": "inmarsat",
+      "name": "Inmarsat",
+      "zh": "国际海事卫星公司",
+      "zhHant": "國際海事衛星公司",
+      "category": "lifestyle",
+      "names": [
+        "inmarsat.com"
+      ]
+    },
+    {
+      "id": "european-aviation-network",
+      "name": "European Aviation Network",
+      "zh": "European Aviation Network",
+      "zhHant": "European Aviation Network",
+      "category": "lifestyle",
+      "names": [
+        "europeanaviationnetwork.com"
+      ]
+    },
+    {
+      "id": "eutelsat",
+      "name": "Eutelsat",
+      "zh": "欧洲通信卫星公司",
+      "zhHant": "歐洲通信衛星公司",
+      "category": "lifestyle",
+      "names": [
+        "eutelsat.com"
+      ]
+    },
+    {
+      "id": "echostar-mobile",
+      "name": "EchoStar Mobile",
+      "zh": "EchoStar Mobile",
+      "zhHant": "EchoStar Mobile",
+      "category": "lifestyle",
+      "names": [
+        "echostarmobile.com"
+      ]
+    },
+    {
+      "id": "sateliot",
+      "name": "Sateliot",
+      "zh": "Sateliot",
+      "zhHant": "Sateliot",
+      "category": "lifestyle",
+      "names": [
+        "sateliot.space"
+      ]
+    },
+    {
+      "id": "skylo",
+      "name": "Skylo",
+      "zh": "Skylo",
+      "zhHant": "Skylo",
+      "category": "lifestyle",
+      "names": [
+        "skylo.tech"
+      ]
+    },
+    {
+      "id": "myriota",
+      "name": "Myriota",
+      "zh": "Myriota",
+      "zhHant": "Myriota",
+      "category": "lifestyle",
+      "names": [
+        "myriota.com"
+      ]
+    },
+    {
+      "id": "aeromobile",
+      "name": "AeroMobile",
+      "zh": "AeroMobile",
+      "zhHant": "AeroMobile",
+      "category": "lifestyle",
+      "names": [
+        "aeromobile.net"
+      ]
+    },
+    {
+      "id": "wireless-maritime-services",
+      "name": "Wireless Maritime Services",
+      "zh": "Wireless Maritime Services",
+      "zhHant": "Wireless Maritime Services",
+      "category": "lifestyle",
+      "names": [
+        "wmsatsea.com",
+        "cellularatsea.com"
+      ]
+    },
+    {
+      "id": "epic-maritime",
+      "name": "Epic Maritime",
+      "zh": "Epic Maritime",
+      "zhHant": "Epic Maritime",
+      "category": "lifestyle"
+    },
+    {
+      "id": "tim-at-sea",
+      "name": "TIM@sea",
+      "zh": "TIM@sea",
+      "zhHant": "TIM@sea",
+      "category": "lifestyle"
+    },
+    {
+      "id": "mtx-connect",
+      "name": "MTX Connect",
+      "zh": "MTX Connect",
+      "zhHant": "MTX Connect",
+      "category": "lifestyle",
+      "names": [
+        "mtxc.eu"
+      ]
+    },
+    {
+      "id": "1nce",
+      "name": "1NCE",
+      "zh": "1NCE",
+      "zhHant": "1NCE",
+      "category": "lifestyle",
+      "names": [
+        "1nce.com"
+      ]
+    },
+    {
+      "id": "one-network",
+      "name": "One Network",
+      "zh": "One Network",
+      "zhHant": "One Network",
+      "category": "lifestyle",
+      "names": [
+        "onenetwork.io"
+      ]
+    },
+    {
+      "id": "emnify",
+      "name": "emnify",
+      "zh": "emnify",
+      "zhHant": "emnify",
+      "category": "lifestyle",
+      "names": [
+        "emnify.com"
+      ]
+    },
+    {
+      "id": "telecom26",
+      "name": "Telecom26",
+      "zh": "Telecom26",
+      "zhHant": "Telecom26",
+      "category": "lifestyle",
+      "names": [
+        "telecom26.ch"
+      ]
+    },
+    {
+      "id": "kore-wireless",
+      "name": "KORE Wireless",
+      "zh": "KORE Wireless",
+      "zhHant": "KORE Wireless",
+      "category": "lifestyle",
+      "names": [
+        "korewireless.com"
+      ]
+    },
+    {
+      "id": "limitless-mobile",
+      "name": "Limitless Mobile",
+      "zh": "Limitless Mobile",
+      "zhHant": "Limitless Mobile",
+      "category": "lifestyle",
+      "names": [
+        "limitlessmobile.com"
+      ]
+    },
+    {
+      "id": "giesecke-devrient",
+      "name": "Giesecke+Devrient",
+      "zh": "捷德",
+      "zhHant": "捷德",
+      "category": "lifestyle",
+      "names": [
+        "gi-de.com"
+      ]
+    },
+    {
+      "id": "didww",
+      "name": "DIDWW",
+      "zh": "DIDWW",
+      "zhHant": "DIDWW",
+      "category": "lifestyle",
+      "names": [
+        "didww.com"
+      ]
+    },
+    {
+      "id": "simcorner",
+      "name": "SimCorner",
+      "zh": "SimCorner",
+      "zhHant": "SimCorner",
+      "category": "lifestyle",
+      "names": [
+        "simcorner.com"
+      ]
+    },
+    {
+      "id": "m2m-one-au",
+      "name": "M2M One Australia",
+      "zh": "M2M One 澳大利亚",
+      "zhHant": "M2M One 澳洲",
+      "category": "lifestyle",
+      "names": [
+        "m2mone.com.au"
+      ]
+    },
+    {
+      "id": "tampnet",
+      "name": "Tampnet",
+      "zh": "Tampnet",
+      "zhHant": "Tampnet",
+      "category": "lifestyle",
+      "names": [
+        "tampnet.com"
+      ]
+    },
+    {
+      "id": "cubic3",
+      "name": "Cubic³",
+      "zh": "Cubic³",
+      "zhHant": "Cubic³",
+      "category": "lifestyle",
+      "names": [
+        "cubic3.com"
+      ]
+    },
+    {
+      "id": "flolive",
+      "name": "floLIVE",
+      "zh": "floLIVE",
+      "zhHant": "floLIVE",
+      "category": "lifestyle",
+      "names": [
+        "flolive.net"
+      ]
+    },
+    {
+      "id": "eseye",
+      "name": "Eseye",
+      "zh": "Eseye",
+      "zhHant": "Eseye",
+      "category": "lifestyle",
+      "names": [
+        "eseye.com"
+      ]
+    },
+    {
+      "id": "pelion-iot",
+      "name": "Pelion",
+      "zh": "Pelion",
+      "zhHant": "Pelion",
+      "category": "lifestyle",
+      "names": [
+        "pelion.com"
+      ]
+    },
+    {
+      "id": "wireless-logic",
+      "name": "Wireless Logic",
+      "zh": "Wireless Logic",
+      "zhHant": "Wireless Logic",
+      "category": "lifestyle",
+      "names": [
+        "wirelesslogic.com"
+      ]
+    },
+    {
+      "id": "velos-iot",
+      "name": "Velos IoT",
+      "zh": "Velos IoT",
+      "zhHant": "Velos IoT",
+      "category": "lifestyle",
+      "names": [
+        "velosiot.com"
+      ]
+    },
+    {
+      "id": "telna",
+      "name": "Telna",
+      "zh": "Telna",
+      "zhHant": "Telna",
+      "category": "lifestyle",
+      "names": [
+        "telna.com"
+      ]
+    },
+    {
+      "id": "globalgig",
+      "name": "Globalgig",
+      "zh": "Globalgig",
+      "zhHant": "Globalgig",
+      "category": "lifestyle",
+      "names": [
+        "globalgig.com"
+      ]
+    },
+    {
+      "id": "gigsky",
+      "name": "GigSky",
+      "zh": "GigSky",
+      "zhHant": "GigSky",
+      "category": "lifestyle",
+      "names": [
+        "gigsky.com"
+      ]
+    },
+    {
+      "id": "flexiroam",
+      "name": "FlexiRoam",
+      "zh": "FlexiRoam",
+      "zhHant": "FlexiRoam",
+      "category": "lifestyle",
+      "names": [
+        "flexiroam.com"
+      ]
+    },
+    {
+      "id": "jetpac",
+      "name": "Jetpac",
+      "zh": "Jetpac",
+      "zhHant": "Jetpac",
+      "category": "lifestyle",
+      "names": [
+        "jetpacglobal.com"
+      ]
+    },
+    {
+      "id": "roamless",
+      "name": "Roamless",
+      "zh": "Roamless",
+      "zhHant": "Roamless",
+      "category": "lifestyle",
+      "names": [
+        "roamless.com"
+      ]
+    },
+    {
+      "id": "gomoworld",
+      "name": "GoMoWorld",
+      "zh": "GoMoWorld",
+      "zhHant": "GoMoWorld",
+      "category": "lifestyle",
+      "names": [
+        "gomoworld.com"
+      ]
+    },
+    {
+      "id": "yesim",
+      "name": "Yesim",
+      "zh": "Yesim",
+      "zhHant": "Yesim",
+      "category": "lifestyle",
+      "names": [
+        "yesim.app"
+      ]
+    },
+    {
+      "id": "alosim",
+      "name": "aloSIM",
+      "zh": "aloSIM",
+      "zhHant": "aloSIM",
+      "category": "lifestyle",
+      "names": [
+        "alosim.com"
+      ]
+    },
+    {
+      "id": "kolet",
+      "name": "Kolet",
+      "zh": "Kolet",
+      "zhHant": "Kolet",
+      "category": "lifestyle",
+      "names": [
+        "kolet.com"
+      ]
+    },
+    {
+      "id": "maya-mobile",
+      "name": "Maya Mobile",
+      "zh": "Maya Mobile",
+      "zhHant": "Maya Mobile",
+      "category": "lifestyle",
+      "names": [
+        "maya.net"
+      ]
+    },
+    {
+      "id": "bnesim",
+      "name": "BNESIM",
+      "zh": "BNESIM",
+      "zhHant": "BNESIM",
+      "category": "lifestyle",
+      "names": [
+        "bnesim.com"
+      ]
+    },
+    {
+      "id": "keepgo",
+      "name": "Keepgo",
+      "zh": "Keepgo",
+      "zhHant": "Keepgo",
+      "category": "lifestyle",
+      "names": [
+        "keepgo.com"
+      ]
+    },
+    {
+      "id": "knowroaming",
+      "name": "KnowRoaming",
+      "zh": "KnowRoaming",
+      "zhHant": "KnowRoaming",
+      "category": "lifestyle",
+      "names": [
+        "knowroaming.com"
+      ]
+    },
+    {
+      "id": "travelsim",
+      "name": "TravelSim",
+      "zh": "TravelSim",
+      "zhHant": "TravelSim",
+      "category": "lifestyle",
+      "names": [
+        "travelsim.com"
+      ]
+    },
+    {
+      "id": "worldsim",
+      "name": "WorldSIM",
+      "zh": "WorldSIM",
+      "zhHant": "WorldSIM",
+      "category": "lifestyle",
+      "names": [
+        "worldsim.com"
+      ]
+    },
+    {
+      "id": "surfroam",
+      "name": "Surfroam",
+      "zh": "Surfroam",
+      "zhHant": "Surfroam",
+      "category": "lifestyle",
+      "names": [
+        "surfroam.com"
+      ]
+    },
+    {
+      "id": "global-yo",
+      "name": "Global YO",
+      "zh": "Global YO",
+      "zhHant": "Global YO",
+      "category": "lifestyle",
+      "names": [
+        "globalyo.com"
+      ]
+    },
+    {
+      "id": "sim-local",
+      "name": "Sim Local",
+      "zh": "Sim Local",
+      "zhHant": "Sim Local",
+      "category": "lifestyle",
+      "names": [
+        "simlocal.com"
+      ]
+    },
+    {
+      "id": "breeze-esim",
+      "name": "Breeze eSIM",
+      "zh": "Breeze eSIM",
+      "zhHant": "Breeze eSIM",
+      "category": "lifestyle",
+      "names": [
+        "breezesim.com"
+      ]
+    },
+    {
+      "id": "quibity",
+      "name": "Quibity",
+      "zh": "Quibity",
+      "zhHant": "Quibity",
+      "category": "lifestyle",
+      "names": [
+        "quibity.com"
+      ]
+    },
+    {
+      "id": "esim-net",
+      "name": "eSIM.net",
+      "zh": "eSIM.net",
+      "zhHant": "eSIM.net",
+      "category": "lifestyle",
+      "names": [
+        "esim.net"
+      ]
+    },
+    {
+      "id": "airhub-esim",
+      "name": "Airhub",
+      "zh": "Airhub",
+      "zhHant": "Airhub",
+      "category": "lifestyle",
+      "names": [
+        "airhubapp.com"
+      ]
+    },
+    {
+      "id": "mobilesim",
+      "name": "MobileSIM",
+      "zh": "MobileSIM",
+      "zhHant": "MobileSIM",
+      "category": "lifestyle",
+      "names": [
+        "mobilesim.com"
+      ]
+    },
+    {
+      "id": "tunz",
+      "name": "Tunz",
+      "zh": "Tunz",
+      "zhHant": "Tunz",
+      "category": "lifestyle",
+      "names": [
+        "tunz.io"
+      ]
+    },
+    {
+      "id": "fonus",
+      "name": "Fonus",
+      "zh": "Fonus",
+      "zhHant": "Fonus",
+      "category": "lifestyle",
+      "names": [
+        "fonusmobile.com"
+      ]
+    },
+    {
+      "id": "airsim",
+      "name": "AIRSIM",
+      "zh": "无国界上网卡",
+      "zhHant": "無國界上網卡",
+      "category": "lifestyle",
+      "names": [
+        "airsim.com.hk"
+      ]
+    },
+    {
+      "id": "spacetalk",
+      "name": "Spacetalk Mobile",
+      "zh": "Spacetalk Mobile",
+      "zhHant": "Spacetalk Mobile",
+      "category": "lifestyle",
+      "names": [
+        "spacetalk.co"
+      ]
+    },
+    {
+      "id": "summit-internet",
+      "name": "Summit Internet",
+      "zh": "Summit Internet",
+      "zhHant": "Summit Internet",
+      "category": "lifestyle",
+      "names": [
+        "summitinternet.com.au"
+      ]
+    },
+    {
+      "id": "gigacomm",
+      "name": "GigaComm",
+      "zh": "GigaComm",
+      "zhHant": "GigaComm",
+      "category": "lifestyle",
+      "names": [
+        "gigacomm.net.au"
+      ]
+    },
+    {
+      "id": "gigafy",
+      "name": "Gigafy",
+      "zh": "Gigafy",
+      "zhHant": "Gigafy",
+      "category": "lifestyle",
+      "names": [
+        "gigafy.com.au"
+      ]
+    },
+    {
+      "id": "redtrain",
+      "name": "Redtrain",
+      "zh": "Redtrain",
+      "zhHant": "Redtrain",
+      "category": "lifestyle",
+      "names": [
+        "redtrain.com.au"
+      ]
+    },
+    {
+      "id": "interphone-au",
+      "name": "Interphone",
+      "zh": "Interphone",
+      "zhHant": "Interphone",
+      "category": "lifestyle",
+      "names": [
+        "interphone.com.au"
+      ]
+    },
+    {
+      "id": "dreamtilt",
+      "name": "Dreamtilt",
+      "zh": "Dreamtilt",
+      "zhHant": "Dreamtilt",
+      "category": "lifestyle",
+      "names": [
+        "dreamtilt.com.au"
+      ]
+    },
+    {
+      "id": "southern-cross-cables",
+      "name": "Southern Cross Cable Network",
+      "zh": "Southern Cross Cable Network",
+      "zhHant": "Southern Cross Cable Network",
+      "category": "lifestyle",
+      "names": [
+        "southerncrosscables.com"
+      ]
+    },
+    {
+      "id": "bw-digital",
+      "name": "BW Digital",
+      "zh": "BW Digital",
+      "zhHant": "BW Digital",
+      "category": "lifestyle",
+      "names": [
+        "bw-digital.com"
+      ]
+    },
+    {
+      "id": "ses-satellites",
+      "name": "SES",
+      "zh": "SES",
+      "zhHant": "SES",
+      "category": "lifestyle",
+      "names": [
+        "ses.com"
+      ]
+    },
+    {
+      "id": "speedcast",
+      "name": "Speedcast",
+      "zh": "Speedcast",
+      "zhHant": "Speedcast",
+      "category": "lifestyle",
+      "names": [
+        "speedcast.com"
+      ]
+    },
+    {
+      "id": "mobimatter",
+      "name": "MobiMatter",
+      "zh": "MobiMatter",
+      "zhHant": "MobiMatter",
+      "category": "lifestyle",
+      "names": [
+        "mobimatter.com"
+      ]
+    },
+    {
+      "id": "instabridge",
+      "name": "Instabridge",
+      "zh": "Instabridge",
+      "zhHant": "Instabridge",
+      "category": "lifestyle",
+      "names": [
+        "instabridge.com"
+      ]
+    },
+    {
+      "id": "eskimo",
+      "name": "Eskimo",
+      "zh": "Eskimo",
+      "zhHant": "Eskimo",
+      "category": "lifestyle",
+      "names": [
+        "eskimo.travel"
+      ]
+    },
+    {
+      "id": "simify",
+      "name": "Simify",
+      "zh": "Simify",
+      "zhHant": "Simify",
+      "category": "lifestyle",
+      "names": [
+        "simify.com"
+      ]
+    },
+    {
+      "id": "esim4travel",
+      "name": "eSIM4Travel",
+      "zh": "eSIM4Travel",
+      "zhHant": "eSIM4Travel",
+      "category": "lifestyle",
+      "names": [
+        "esim4travel.com"
+      ]
+    },
+    {
+      "id": "drimsim",
+      "name": "Drimsim",
+      "zh": "Drimsim",
+      "zhHant": "Drimsim",
+      "category": "lifestyle",
+      "names": [
+        "drimsim.com"
+      ]
+    },
+    {
+      "id": "byteesim",
+      "name": "ByteSIM",
+      "zh": "ByteSIM",
+      "zhHant": "ByteSIM",
+      "category": "lifestyle",
+      "names": [
+        "bytesim.com"
+      ]
+    },
+    {
+      "id": "manet-travel",
+      "name": "Manet",
+      "zh": "Manet",
+      "zhHant": "Manet",
+      "category": "lifestyle",
+      "names": [
+        "manetmobile.com"
+      ]
+    },
+    {
+      "id": "esimo",
+      "name": "eSIMo",
+      "zh": "eSIMo",
+      "zhHant": "eSIMo",
+      "category": "lifestyle",
+      "names": [
+        "esimo.io"
+      ]
+    },
+    {
+      "id": "firsty",
+      "name": "Firsty",
+      "zh": "Firsty",
+      "zhHant": "Firsty",
+      "category": "lifestyle",
+      "names": [
+        "firsty.app"
       ]
     }
   ]

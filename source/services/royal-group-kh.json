@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "royal-group-kh",
+    "name": "Royal Group",
+    "zh": "Royal Group",
+    "zhHant": "Royal Group"
+  },
+  "services": [
+    {
+      "id": "cellcard",
+      "name": "Cellcard",
+      "zh": "Cellcard",
+      "zhHant": "Cellcard",
+      "category": "lifestyle",
+      "names": [
+        "cellcard.com.kh"
+      ]
+    },
+    {
+      "id": "ezecom",
+      "name": "Ezecom",
+      "zh": "Ezecom",
+      "zhHant": "Ezecom",
+      "category": "lifestyle",
+      "names": [
+        "ezecom.com.kh"
+      ]
+    }
+  ]
+}

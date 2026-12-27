@@ -1,0 +1,91 @@
+{
+  "damamax": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      47887
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "orange-jo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41677"
+    ],
+    "asns": [
+      8376,
+      8697
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "umniah": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41603"
+    ],
+    "asns": [
+      9038
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vtel-jo": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      50670
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zain-jo": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41601"
+    ],
+    "asns": [
+      42912,
+      48832
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

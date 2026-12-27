@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "neqsol",
+    "name": "NEQSOL Holding",
+    "zh": "NEQSOL Holding",
+    "zhHant": "NEQSOL Holding"
+  },
+  "services": [
+    {
+      "id": "bakcell",
+      "name": "Bakcell",
+      "zh": "Bakcell",
+      "zhHant": "Bakcell",
+      "category": "lifestyle",
+      "names": [
+        "bakcell.com"
+      ]
+    },
+    {
+      "id": "nar-az",
+      "name": "Nar",
+      "zh": "Nar",
+      "zhHant": "Nar",
+      "category": "lifestyle",
+      "names": [
+        "nar.az"
+      ]
+    },
+    {
+      "id": "caucasus-online",
+      "name": "Caucasus Online",
+      "zh": "Caucasus Online",
+      "zhHant": "Caucasus Online",
+      "category": "lifestyle",
+      "names": [
+        "co.ge"
+      ]
+    },
+    {
+      "id": "azertelecom",
+      "name": "AzerTelecom",
+      "zh": "AzerTelecom",
+      "zhHant": "AzerTelecom",
+      "category": "lifestyle",
+      "names": [
+        "azertelecom.az"
+      ]
+    }
+  ]
+}

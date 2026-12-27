@@ -1,0 +1,81 @@
+{
+  "du-ae": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42403"
+    ],
+    "asns": [
+      15802
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "e-and-ae": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "42402"
+    ],
+    "asns": [
+      5384
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "swyp-ae": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "e-and-ae"
+    ],
+    "sources": [
+      "https://swyp.ae/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "thuraya": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://thuraya.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-mobile-ae": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "du-ae"
+    ],
+    "sources": [
+      "https://virginmobile.ae/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yahclick": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://yahclick.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "bonline-kw": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bonline.com.kw/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fasttelco": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      21050
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kalaam-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://kalaam-telecom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ooredoo-kw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41903"
+    ],
+    "asns": [
+      29357
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "stc-kw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41904"
+    ],
+    "asns": [
+      9155,
+      47589
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "virgin-mobile-kw": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "stc-kw"
+    ],
+    "sources": [
+      "https://virginmobile.com.kw/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zain-kw": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41902"
+    ],
+    "asns": [
+      42961
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "dst-bn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "unn-bn"
+    ],
+    "plmns": [
+      "52811"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "imagine-bn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "unn-bn"
+    ],
+    "sources": [
+      "https://imagine.com.bn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "progresif": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "unn-bn"
+    ],
+    "plmns": [
+      "52802"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unn-bn": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "52803"
+    ],
+    "asns": [
+      10094,
+      10101
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

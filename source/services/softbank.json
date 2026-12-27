@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "softbank",
+    "name": "SoftBank",
+    "zh": "软银",
+    "zhHant": "軟銀"
+  },
+  "services": [
+    {
+      "id": "wireless-city-planning",
+      "name": "Wireless City Planning",
+      "zh": "Wireless City Planning",
+      "zhHant": "Wireless City Planning",
+      "category": "lifestyle",
+      "names": [
+        "wirelesscity.jp"
+      ]
+    },
+    {
+      "id": "linemo",
+      "name": "LINEMO",
+      "zh": "LINEMO",
+      "zhHant": "LINEMO",
+      "category": "lifestyle",
+      "names": [
+        "linemo.jp"
+      ]
+    },
+    {
+      "id": "ymobile",
+      "name": "Y!mobile",
+      "zh": "Y!mobile",
+      "zhHant": "Y!mobile",
+      "category": "lifestyle",
+      "names": [
+        "ymobile.jp"
+      ]
+    }
+  ]
+}

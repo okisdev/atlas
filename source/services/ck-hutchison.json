@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "ck-hutchison",
+    "name": "CK Hutchison",
+    "zh": "长江和记",
+    "zhHant": "長江和記"
+  },
+  "services": [
+    {
+      "id": "sosim",
+      "name": "SoSIM",
+      "zh": "SoSIM",
+      "zhHant": "SoSIM",
+      "category": "lifestyle",
+      "names": [
+        "sosimhk.com"
+      ]
+    },
+    {
+      "id": "hutch-lk",
+      "name": "Hutch Sri Lanka",
+      "zh": "Hutch 斯里兰卡",
+      "zhHant": "Hutch 斯里蘭卡",
+      "category": "lifestyle",
+      "names": [
+        "hutch.lk"
+      ]
+    }
+  ]
+}

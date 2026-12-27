@@ -1,0 +1,100 @@
+{
+  "owner": {
+    "id": "ath",
+    "name": "Amalgamated Telecom Holdings",
+    "zh": "Amalgamated Telecom Holdings",
+    "zhHant": "Amalgamated Telecom Holdings"
+  },
+  "services": [
+    {
+      "id": "bluesky-as",
+      "name": "Bluesky American Samoa",
+      "zh": "Bluesky 美属萨摩亚",
+      "zhHant": "Bluesky 美屬薩摩亞",
+      "category": "lifestyle",
+      "names": [
+        "bluesky.as"
+      ]
+    },
+    {
+      "id": "vodafone-ck",
+      "name": "Vodafone Cook Islands",
+      "zh": "Vodafone 库克群岛",
+      "zhHant": "Vodafone 庫克群島",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.co.ck"
+      ]
+    },
+    {
+      "id": "vodafone-fj",
+      "name": "Vodafone Fiji",
+      "zh": "Vodafone 斐济",
+      "zhHant": "Vodafone 斐濟",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.com.fj"
+      ]
+    },
+    {
+      "id": "telecom-fiji",
+      "name": "Telecom Fiji",
+      "zh": "Telecom 斐济",
+      "zhHant": "Telecom 斐濟",
+      "category": "lifestyle",
+      "names": [
+        "telecom.com.fj"
+      ]
+    },
+    {
+      "id": "fintel",
+      "name": "FINTEL",
+      "zh": "FINTEL",
+      "zhHant": "FINTEL",
+      "category": "lifestyle",
+      "names": [
+        "fintel.com.fj"
+      ]
+    },
+    {
+      "id": "vodafone-ki",
+      "name": "Vodafone Kiribati",
+      "zh": "Vodafone 基里巴斯",
+      "zhHant": "Vodafone 吉里巴斯",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.com.ki"
+      ]
+    },
+    {
+      "id": "vodafone-pg",
+      "name": "Vodafone Papua New Guinea",
+      "zh": "Vodafone 巴布亚新几内亚",
+      "zhHant": "Vodafone 巴布亞新畿內亞",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.com.pg"
+      ]
+    },
+    {
+      "id": "vodafone-vu",
+      "name": "Vodafone Vanuatu",
+      "zh": "Vodafone 瓦努阿图",
+      "zhHant": "Vodafone 瓦努阿圖",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.com.vu"
+      ]
+    },
+    {
+      "id": "vodafone-ws",
+      "name": "Vodafone Samoa",
+      "zh": "Vodafone 萨摩亚",
+      "zhHant": "Vodafone 薩摩亞",
+      "category": "lifestyle",
+      "names": [
+        "vodafone.com.ws"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+{
+  "babilon-m": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "43604"
+    ],
+    "asns": [
+      204106
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "babilon-t": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24722
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "megafon-tj": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "43603"
+    ],
+    "asns": [
+      43197
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sa-net-tj": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      44027
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tcell-tj": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "43601",
+      "43602"
+    ],
+    "asns": [
+      47139,
+      48887
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telecomm-technology-tj": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8847
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tojiktelecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51346
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zet-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "43605"
+    ],
+    "asns": [
+      34557
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

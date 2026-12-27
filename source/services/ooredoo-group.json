@@ -1,0 +1,90 @@
+{
+  "owner": {
+    "id": "ooredoo-group",
+    "name": "Ooredoo Group",
+    "zh": "Ooredoo Group",
+    "zhHant": "Ooredoo Group"
+  },
+  "services": [
+    {
+      "id": "indosat",
+      "name": "Indosat Ooredoo Hutchison",
+      "zh": "Indosat Ooredoo Hutchison",
+      "zhHant": "Indosat Ooredoo Hutchison",
+      "category": "lifestyle",
+      "names": [
+        "ioh.co.id"
+      ]
+    },
+    {
+      "id": "asiacell",
+      "name": "Asiacell",
+      "zh": "Asiacell",
+      "zhHant": "Asiacell",
+      "category": "lifestyle",
+      "names": [
+        "asiacell.com"
+      ]
+    },
+    {
+      "id": "ooredoo-kw",
+      "name": "Ooredoo Kuwait",
+      "zh": "Ooredoo 科威特",
+      "zhHant": "Ooredoo 科威特",
+      "category": "lifestyle",
+      "names": [
+        "ooredoo.com.kw"
+      ]
+    },
+    {
+      "id": "fasttelco",
+      "name": "FASTtelco",
+      "zh": "FASTtelco",
+      "zhHant": "FASTtelco",
+      "category": "lifestyle",
+      "names": [
+        "fasttelco.net"
+      ]
+    },
+    {
+      "id": "ooredoo-mv",
+      "name": "Ooredoo Maldives",
+      "zh": "Ooredoo 马尔代夫",
+      "zhHant": "Ooredoo 馬爾代夫",
+      "category": "lifestyle",
+      "names": [
+        "ooredoo.mv"
+      ]
+    },
+    {
+      "id": "ooredoo-om",
+      "name": "Ooredoo Oman",
+      "zh": "Ooredoo 阿曼",
+      "zhHant": "Ooredoo 阿曼",
+      "category": "lifestyle",
+      "names": [
+        "ooredoo.om"
+      ]
+    },
+    {
+      "id": "ooredoo-ps",
+      "name": "Ooredoo Palestine",
+      "zh": "Ooredoo 巴勒斯坦",
+      "zhHant": "Ooredoo 巴勒斯坦",
+      "category": "lifestyle",
+      "names": [
+        "ooredoo.ps"
+      ]
+    },
+    {
+      "id": "ooredoo-qa",
+      "name": "Ooredoo Qatar",
+      "zh": "Ooredoo 卡塔尔",
+      "zhHant": "Ooredoo 卡塔爾",
+      "category": "lifestyle",
+      "names": [
+        "ooredoo.qa"
+      ]
+    }
+  ]
+}

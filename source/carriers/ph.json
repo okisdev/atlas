@@ -1,0 +1,274 @@
+{
+  "airfiber-ph": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://airfiber.com.ph/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bida-fiber": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bidafiber.ph/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cignal": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://cignal.tv/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "clearpath-ph": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45754
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "comclark": {
+    "access": [
+      "broadband",
+      "satellite"
+    ],
+    "asns": [
+      56207
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "converge-ict": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      17639
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dito-ph": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "51566"
+    ],
+    "asns": [
+      139831
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eastern-communications": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://eastern.com.ph/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globe-ph": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "51501",
+      "51502"
+    ],
+    "asns": [
+      4775,
+      132199
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gomo-ph": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "globe-ph"
+    ],
+    "sources": [
+      "https://gomo.ph/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "infinivan": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135607
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pldt": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9299
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ptt-ph": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://ptt.com.ph/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rise-ph": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://rise.ph/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "royal-cable-ph": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      134707
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-ph": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      23944
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "smart-ph": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "51503"
+    ],
+    "asns": [
+      10139
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "streamtech-ph": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://streamtech.com.ph/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "surf2sawa": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://surf2sawa.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tm-ph": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "globe-ph"
+    ],
+    "sources": [
+      "https://tmtambayan.ph/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tnt-ph": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "smart-ph"
+    ],
+    "sources": [
+      "https://tntph.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "woofy-ph": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://woofy.ph/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

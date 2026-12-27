@@ -1,0 +1,41 @@
+{
+  "owner": {
+    "id": "starhub",
+    "name": "StarHub",
+    "zh": "星和",
+    "zhHant": "星和"
+  },
+  "services": [
+    {
+      "id": "giga-sg",
+      "name": "giga!",
+      "zh": "giga!",
+      "zhHant": "giga!",
+      "category": "lifestyle",
+      "names": [
+        "giga.com.sg"
+      ]
+    },
+    {
+      "id": "eight-sg",
+      "name": "eight Telecom",
+      "zh": "eight Telecom",
+      "zhHant": "eight Telecom",
+      "category": "lifestyle",
+      "names": [
+        "eight.com.sg"
+      ]
+    },
+    {
+      "id": "myrepublic-sg",
+      "name": "MyRepublic Singapore",
+      "zh": "MyRepublic 新加坡",
+      "zhHant": "MyRepublic 新加坡",
+      "category": "lifestyle",
+      "names": [
+        "myrepublic.net",
+        "myrepublic.com.sg"
+      ]
+    }
+  ]
+}

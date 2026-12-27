@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "xlsmart",
+    "name": "XLSMART",
+    "zh": "XLSMART",
+    "zhHant": "XLSMART"
+  },
+  "services": [
+    {
+      "id": "smartfren",
+      "name": "Smartfren",
+      "zh": "Smartfren",
+      "zhHant": "Smartfren",
+      "category": "lifestyle",
+      "names": [
+        "smartfren.com"
+      ]
+    },
+    {
+      "id": "xl-id",
+      "name": "XL",
+      "zh": "XL",
+      "zhHant": "XL",
+      "category": "lifestyle",
+      "names": [
+        "xl.co.id"
+      ]
+    },
+    {
+      "id": "xl-home",
+      "name": "XL HOME",
+      "zh": "XL HOME",
+      "zhHant": "XL HOME",
+      "category": "lifestyle",
+      "names": [
+        "home.xl.co.id"
+      ]
+    },
+    {
+      "id": "axis-id",
+      "name": "AXIS Indonesia",
+      "zh": "AXIS 印度尼西亚",
+      "zhHant": "AXIS 印尼",
+      "category": "lifestyle",
+      "names": [
+        "axis.co.id"
+      ]
+    }
+  ]
+}

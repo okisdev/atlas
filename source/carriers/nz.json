@@ -1,0 +1,544 @@
+{
+  "2degrees": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "53024"
+    ],
+    "asns": [
+      9790,
+      23655
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "2talk-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "2degrees"
+    ],
+    "asns": [
+      55561
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "360net": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://360net.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "air-new-zealand-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "one-nz"
+    ],
+    "sources": [
+      "https://airnewzealandmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bryte-nz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bryte.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bw-digital": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bw-digital.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chorus-nz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://chorus.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "contact-energy": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "one-nz"
+    ],
+    "sources": [
+      "https://contact.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "devoli": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45177
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "digital-island-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "spark-nz"
+    ],
+    "asns": [
+      56186
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "electric-kiwi": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://electrickiwi.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "enable-fibre": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://enable.net.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "farmside": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "one-nz"
+    ],
+    "asns": [
+      55872
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fibercity-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://fibercity.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "inspire-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      17705
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kiwi-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "2degrees"
+    ],
+    "sources": [
+      "https://kiwimobile.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kogan-mobile-nz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "one-nz"
+    ],
+    "sources": [
+      "https://koganmobile.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lightwire-nz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45267
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lrae-comms": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://getwireless.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mercury-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "spark-nz"
+    ],
+    "asns": [
+      55850
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mighty-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "one-nz"
+    ],
+    "sources": [
+      "https://mightymobile.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netspeed-nz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://netspeed.net.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "northpower-fibre": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://northpower.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nova-energy-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "2degrees"
+    ],
+    "sources": [
+      "https://novaenergy.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "one-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "53001",
+      "53013"
+    ],
+    "asns": [
+      9500
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1287-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pivotel-nz": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://pivotel.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "primo-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "one-nz"
+    ],
+    "asns": [
+      132255
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pulse-energy-nz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://pulseenergy.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "quic-nz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://quic.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "rocket-mobile-nz": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "one-nz"
+    ],
+    "sources": [
+      "https://rocketmobile.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "scorch-nz": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://scorch.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simply-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://simplybroadband.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skinny-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "spark-nz"
+    ],
+    "sources": [
+      "https://skinny.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sky-broadband-nz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      140220
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "slingshot-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "2degrees"
+    ],
+    "sources": [
+      "https://slingshot.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "southern-cross-cables": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://southerncrosscables.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spark-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "53002",
+      "53005"
+    ],
+    "asns": [
+      4771
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1318-2025-OAS-PDF-E.pdf",
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tu-atea": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "53011"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tuatahi-first-fibre": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://tuatahifibre.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "voyager-nz": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      56030
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "warehouse-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "2degrees"
+    ],
+    "sources": [
+      "https://warehousemobile.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wireless-nation": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "spark-nz"
+    ],
+    "asns": [
+      132449
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zeronet-nz": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "2degrees"
+    ],
+    "sources": [
+      "https://zeronet.co.nz/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

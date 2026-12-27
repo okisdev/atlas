@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "turkcell",
+    "name": "Turkcell Group",
+    "zh": "Turkcell Group",
+    "zhHant": "Turkcell Group"
+  },
+  "services": [
+    {
+      "id": "turkcell",
+      "name": "Turkcell",
+      "zh": "Turkcell",
+      "zhHant": "Turkcell",
+      "category": "lifestyle",
+      "names": [
+        "turkcell.com.tr"
+      ]
+    },
+    {
+      "id": "turkcell-superonline",
+      "name": "Turkcell Superonline",
+      "zh": "Turkcell Superonline",
+      "zhHant": "Turkcell Superonline",
+      "category": "lifestyle",
+      "names": [
+        "superonline.net"
+      ]
+    }
+  ]
+}

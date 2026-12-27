@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "altice",
+    "name": "Altice",
+    "zh": "Altice",
+    "zhHant": "Altice"
+  },
+  "services": [
+    {
+      "id": "hot-mobile-il",
+      "name": "HOT Mobile",
+      "zh": "HOT Mobile",
+      "zhHant": "HOT Mobile",
+      "category": "lifestyle",
+      "names": [
+        "hotmobile.co.il"
+      ]
+    },
+    {
+      "id": "hot-il",
+      "name": "HOT Israel",
+      "zh": "HOT 以色列",
+      "zhHant": "HOT 以色列",
+      "category": "lifestyle",
+      "names": [
+        "hot.net.il"
+      ]
+    }
+  ]
+}

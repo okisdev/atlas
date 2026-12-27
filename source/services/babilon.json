@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "babilon",
+    "name": "Babilon",
+    "zh": "Babilon",
+    "zhHant": "Babilon"
+  },
+  "services": [
+    {
+      "id": "babilon-m",
+      "name": "Babilon-Mobile",
+      "zh": "Babilon-Mobile",
+      "zhHant": "Babilon-Mobile",
+      "category": "lifestyle",
+      "names": [
+        "babilon-m.tj"
+      ]
+    },
+    {
+      "id": "babilon-t",
+      "name": "Babilon-T",
+      "zh": "Babilon-T",
+      "zhHant": "Babilon-T",
+      "category": "lifestyle",
+      "names": [
+        "babilon-t.tj"
+      ]
+    }
+  ]
+}

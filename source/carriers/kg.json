@@ -1,0 +1,154 @@
+{
+  "aknet-kg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12764
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "beeline-kg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "43701"
+    ],
+    "asns": [
+      41329
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1315-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "elcat": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      8449
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "homeline-kg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42837
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kyrgyztelecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12997
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mega-kg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "43705"
+    ],
+    "asns": [
+      50223
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1315-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mega-line-kg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      41750
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "neotelecom-kg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42581
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "o-kg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "43709"
+    ],
+    "asns": [
+      47237,
+      50251
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1315-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "saima-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "plmns": [
+      "43710"
+    ],
+    "asns": [
+      29061
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1315-2025-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "skynet-kg": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      207369
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

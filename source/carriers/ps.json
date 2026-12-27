@@ -1,0 +1,126 @@
+{
+  "astra-ps": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      211057
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "bnet-ps": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      47253
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "coolnet-ps": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12754
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gemzo": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51336
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jawwal": {
+    "access": [
+      "mobile"
+    ],
+    "asns": [
+      29310
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mada-ps": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      51407
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ooredoo-ps": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "42506"
+    ],
+    "asns": [
+      48966
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "paltel": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      12975
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "together-ps": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      42013
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zaytona": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      197350
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "chunghwa-telecom": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "46692"
+    ],
+    "asns": [
+      3462,
+      17421
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dada-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      18419
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "far-eastone": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "46601",
+      "46605"
+    ],
+    "asns": [
+      4780,
+      7482,
+      9674,
+      9919,
+      18412
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "homeplus-tw": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9416,
+      18042
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ibon-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "far-eastone"
+    ],
+    "sources": [
+      "https://ibonmobile.com.tw/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kbro": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      38841
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "peicity": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      131627
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "so-net-tw": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      18182
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "taiwan-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "46697"
+    ],
+    "asns": [
+      4747,
+      24158
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tbc-tw": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      131596
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tinp-tw": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      18049
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "twm-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      24164,
+      24165
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "twt-tw": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://twt.com.tw/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "star-jv-kp": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      131279
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

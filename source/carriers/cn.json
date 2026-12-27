@@ -1,0 +1,290 @@
+{
+  "china-broadnet": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "sources": [
+      "https://10099.com.cn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-mobile": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "46000"
+    ],
+    "asns": [
+      9808,
+      24400,
+      24444,
+      24445,
+      24547,
+      38019,
+      56040,
+      56041,
+      56042,
+      56044,
+      56045,
+      56046,
+      56047,
+      56048,
+      132525,
+      134810
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-satcom": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://chinasatcom.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-telecom": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "46011"
+    ],
+    "asns": [
+      4134,
+      4809,
+      4811,
+      4812,
+      17638,
+      23724,
+      58461,
+      58563,
+      131285,
+      133774,
+      134762,
+      134774,
+      135089,
+      136199,
+      137266,
+      137688,
+      140061,
+      140292,
+      140293,
+      140308,
+      140309,
+      140318,
+      140320,
+      140345,
+      140485,
+      140486,
+      140553,
+      141739,
+      141998,
+      142608
+    ],
+    "sources": [
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "china-unicom": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "46001",
+      "46009"
+    ],
+    "asns": [
+      4808,
+      4837,
+      17621,
+      17622,
+      17623,
+      17816,
+      134543,
+      136958,
+      140726
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://android.googlesource.com/platform/packages/providers/TelephonyProvider/+/refs/heads/main/assets/latest_carrier_id/carrier_list.textpb",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dijia": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "china-mobile",
+      "china-unicom",
+      "china-telecom"
+    ],
+    "sources": [
+      "https://10026.cn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "funtalk": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://10028.cn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gehua-cable": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://bgctv.com.cn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "great-wall-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://gwbn.net.cn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hna-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://10044.cn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jd-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "china-mobile",
+      "china-unicom",
+      "china-telecom"
+    ],
+    "sources": [
+      "https://mobile.jd.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "jiangsu-cable": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://jscnnet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mi-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "china-unicom",
+      "china-telecom"
+    ],
+    "sources": [
+      "https://10046.mi.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "nihao-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://nihaomobile.cn/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "share-communication": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "china-unicom",
+      "china-telecom",
+      "china-mobile"
+    ],
+    "sources": [
+      "https://10039.cc/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sinnet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      55960
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "snail-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "china-unicom",
+      "china-telecom"
+    ],
+    "sources": [
+      "https://snailmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "topway-cn": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      17962
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "wasu": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://wasu.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

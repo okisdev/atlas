@@ -1,0 +1,288 @@
+{
+  "circles-life": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "m1"
+    ],
+    "plmns": [
+      "52509"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cmlink": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "singtel"
+    ],
+    "sources": [
+      "https://cmlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "cuniq-sg": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "starhub"
+    ],
+    "sources": [
+      "https://cuniq.sg/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eight-sg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "starhub"
+    ],
+    "sources": [
+      "https://eight.com.sg/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "geenet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://geenet.com.sg/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "giga-sg": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "starhub"
+    ],
+    "sources": [
+      "https://giga.com.sg/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "gomo-sg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "virtual": true,
+    "hosts": [
+      "singtel"
+    ],
+    "sources": [
+      "https://gomo.sg/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "grid-sg": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "52504",
+      "52512"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1295-2024-OAS-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "m1": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "52503"
+    ],
+    "asns": [
+      4773
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "myrepublic-sg": {
+    "access": [
+      "broadband",
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "starhub",
+      "m1"
+    ],
+    "asns": [
+      56300
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "netlink-trust": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://netlinktrust.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "pacific-internet": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://pacificinternet.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "simba-sg": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "52510"
+    ],
+    "asns": [
+      4817
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.1295-2024-OAS-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "singtel": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "plmns": [
+      "52501"
+    ],
+    "asns": [
+      3758,
+      9506,
+      45143
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starhub": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "52505"
+    ],
+    "asns": [
+      4657,
+      10091,
+      55430
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "telin": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://telin.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "viewqwest": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      18106
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "vivifi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "singtel"
+    ],
+    "sources": [
+      "https://vivifi.me/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "whizcomms": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135600
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zero1-sg": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "singtel"
+    ],
+    "sources": [
+      "https://zero1.sg/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "zym-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "singtel"
+    ],
+    "sources": [
+      "https://zym.sg/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

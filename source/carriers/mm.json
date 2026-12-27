@@ -1,0 +1,335 @@
+{
+  "5bb": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://5bb.com.mm/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "agb-communication": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      134739
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ananda-mm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41420",
+      "41421"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "atom-mm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41406"
+    ],
+    "asns": [
+      133385
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "campana": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136168
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "fortune-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135371
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ggh-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      141216
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalnet-mm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      133384,
+      133524
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hi-internet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      132148
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "internet-maekhong": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135589
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "it-spectrum-mm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136210
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "maxxb": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      138166
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mbt-mm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135300
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mectel": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "41403"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mojoenet": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      149487
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mpt-mm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41401"
+    ],
+    "asns": [
+      9988,
+      45558
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "myanmar-country": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      134840
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "myanmar-net": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      58952
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mytel": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41409"
+    ],
+    "asns": [
+      136255
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ocean-wave-mm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136442
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "asns": [
+      14593
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "u9-mm": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "41405"
+    ],
+    "asns": [
+      132167
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "ultra-net-mm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      134484
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "unilink-mm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      136480
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "welink-mm": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      135405
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "yatanarpon-teleport": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      131322
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "true-th",
+    "name": "True Corporation",
+    "zh": "True Corporation",
+    "zhHant": "True Corporation"
+  },
+  "services": [
+    {
+      "id": "dtac",
+      "name": "dtac",
+      "zh": "dtac",
+      "zhHant": "dtac",
+      "category": "lifestyle",
+      "names": [
+        "dtac.co.th"
+      ]
+    },
+    {
+      "id": "finn-mobile",
+      "name": "FINN Mobile",
+      "zh": "FINN Mobile",
+      "zhHant": "FINN Mobile",
+      "category": "lifestyle",
+      "names": [
+        "finnmobile.io"
+      ]
+    }
+  ]
+}

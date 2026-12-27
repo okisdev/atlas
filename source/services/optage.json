@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "optage",
+    "name": "OPTAGE",
+    "zh": "OPTAGE",
+    "zhHant": "OPTAGE"
+  },
+  "services": [
+    {
+      "id": "eo-hikari",
+      "name": "eo Hikari",
+      "zh": "eo Hikari",
+      "zhHant": "eo Hikari",
+      "category": "lifestyle",
+      "names": [
+        "eonet.jp"
+      ]
+    },
+    {
+      "id": "mineo",
+      "name": "mineo",
+      "zh": "mineo",
+      "zhHant": "mineo",
+      "category": "lifestyle",
+      "names": [
+        "mineo.jp"
+      ]
+    }
+  ]
+}

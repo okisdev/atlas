@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "space42",
+    "name": "Space42",
+    "zh": "Space42",
+    "zhHant": "Space42"
+  },
+  "services": [
+    {
+      "id": "thuraya",
+      "name": "Thuraya",
+      "zh": "舒拉亚",
+      "zhHant": "舒拉亞",
+      "category": "lifestyle",
+      "names": [
+        "thuraya.com"
+      ]
+    },
+    {
+      "id": "yahclick",
+      "name": "YahClick",
+      "zh": "YahClick",
+      "zhHant": "YahClick",
+      "category": "lifestyle",
+      "names": [
+        "yahclick.com"
+      ]
+    }
+  ]
+}

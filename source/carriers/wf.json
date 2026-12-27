@@ -1,0 +1,36 @@
+{
+  "orange-telecom": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      45879
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "spt-wf": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "54301"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

@@ -20,6 +20,20 @@ Each phone has a `region`, a national `number`, its `use`, the `source` that pub
 
 Fetch the whole directory and match names locally. Requesting one brand at a time reveals which merchants a person uses.
 
+## Carriers
+
+`catalog/carriers.json` lists telecom operators under `carriers`, with one entry per operator and territory. Its `id` is the brand's, so names, domains and icons come from the brand directory or the service catalog.
+
+- `region` is a lowercase territory code. It is `null` for a network without a territory, such as a satellite one. Kosovo uses `xk`.
+- `access` lists `mobile`, `broadband` and `satellite`.
+- `virtual` is `true` for an operator that runs on the radio network of another. `hosts` names those carriers when they are known.
+- `plmns` holds the mobile country and network codes and `asns` the AS numbers. Both may be empty.
+- `sources` and `checked` state where the codes were read and when.
+
+A modem or a SIM reports a PLMN and an IP lookup gives an AS number. Each leads to one `id`. A virtual operator without a code of its own appears as its host, so the code names the network and not always the brand on the bill. A code that is absent is unknown, not invalid.
+
+The choice of networks draws on the per network user estimates of APNIC Labs.
+
 ## Contacts
 
 `contacts/all.vcf` holds one card per brand with a number. `contacts/cn.vcf` and `contacts/hk.vcf` hold the brands with a number in that region. A card is the same in every file and always carries all numbers of its brand. Import one file, because importing two repeats the brands they share.

@@ -1,0 +1,313 @@
+{
+  "a-mobile-kr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kt",
+      "lg-uplus"
+    ],
+    "sources": [
+      "https://amobile.co.kr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "chingu-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://chingumobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "dlive-kr": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      10036
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "eyagi": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sk-telecom",
+      "kt",
+      "lg-uplus"
+    ],
+    "sources": [
+      "https://eyagi.co.kr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "freet-kr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kt",
+      "sk-telecom",
+      "lg-uplus"
+    ],
+    "sources": [
+      "https://freet.co.kr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "globalstar": {
+    "access": [
+      "satellite"
+    ],
+    "plmns": [
+      "45001"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "hello-mobile-kr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "lg-uplus",
+      "kt",
+      "sk-telecom"
+    ],
+    "sources": [
+      "https://mobile.lghellovision.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kctv-jeju": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://kctvjeju.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kt": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45002",
+      "45004",
+      "45008"
+    ],
+    "asns": [
+      4766
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kt-m-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kt"
+    ],
+    "sources": [
+      "https://ktmmobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kt-sat": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://ktsat.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "kt-skylife": {
+    "access": [
+      "mobile",
+      "broadband",
+      "satellite"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kt"
+    ],
+    "sources": [
+      "https://skylife.co.kr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lg-hellovision": {
+    "access": [
+      "broadband"
+    ],
+    "sources": [
+      "https://lghellovision.net/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "lg-uplus": {
+    "access": [
+      "mobile",
+      "broadband"
+    ],
+    "plmns": [
+      "45006"
+    ],
+    "asns": [
+      3786,
+      9316,
+      17853,
+      17858
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "liiv-m": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "lg-uplus",
+      "kt",
+      "sk-telecom"
+    ],
+    "sources": [
+      "https://liivm.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "mobing": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sk-telecom",
+      "kt",
+      "lg-uplus"
+    ],
+    "sources": [
+      "https://mobing.co.kr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sk-7mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sk-telecom"
+    ],
+    "sources": [
+      "https://sk7mobile.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sk-broadband": {
+    "access": [
+      "broadband"
+    ],
+    "asns": [
+      9318,
+      17849
+    ],
+    "sources": [
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "sk-telecom": {
+    "access": [
+      "mobile"
+    ],
+    "plmns": [
+      "45005",
+      "45012"
+    ],
+    "asns": [
+      9644
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf",
+      "https://ftp.ripe.net/ripe/asnames/asn.txt"
+    ],
+    "checked": "2026-12-27"
+  },
+  "snowman-kr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "kt",
+      "lg-uplus"
+    ],
+    "sources": [
+      "https://snowman.co.kr/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "starlink": {
+    "access": [
+      "satellite"
+    ],
+    "sources": [
+      "https://starlink.com/"
+    ],
+    "checked": "2026-12-27"
+  },
+  "tplus-kr": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "hosts": [
+      "sk-telecom",
+      "kt",
+      "lg-uplus"
+    ],
+    "plmns": [
+      "45011"
+    ],
+    "sources": [
+      "https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-E.212B-2023-PDF-E.pdf"
+    ],
+    "checked": "2026-12-27"
+  },
+  "woori-mobile": {
+    "access": [
+      "mobile"
+    ],
+    "virtual": true,
+    "sources": [
+      "https://woorimobile.kr/"
+    ],
+    "checked": "2026-12-27"
+  }
+}

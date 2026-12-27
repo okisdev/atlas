@@ -1,0 +1,50 @@
+{
+  "owner": {
+    "id": "beyon",
+    "name": "Beyon",
+    "zh": "Beyon",
+    "zhHant": "Beyon"
+  },
+  "services": [
+    {
+      "id": "batelco",
+      "name": "Batelco",
+      "zh": "Batelco",
+      "zhHant": "Batelco",
+      "category": "lifestyle",
+      "names": [
+        "batelco.com"
+      ]
+    },
+    {
+      "id": "umniah",
+      "name": "Umniah",
+      "zh": "Umniah",
+      "zhHant": "Umniah",
+      "category": "lifestyle",
+      "names": [
+        "umniah.com"
+      ]
+    },
+    {
+      "id": "dhiraagu",
+      "name": "Dhiraagu",
+      "zh": "Dhiraagu",
+      "zhHant": "Dhiraagu",
+      "category": "lifestyle",
+      "names": [
+        "dhiraagu.com.mv"
+      ]
+    },
+    {
+      "id": "sure-io",
+      "name": "Sure Diego Garcia",
+      "zh": "Sure Diego Garcia",
+      "zhHant": "Sure Diego Garcia",
+      "category": "lifestyle",
+      "names": [
+        "sure.io"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "china-mobile",
+    "name": "China Mobile",
+    "zh": "中国移动",
+    "zhHant": "中國移動"
+  },
+  "services": [
+    {
+      "id": "china-mobile-international",
+      "name": "China Mobile International",
+      "zh": "中国移动国际",
+      "zhHant": "中國移動國際",
+      "category": "lifestyle",
+      "names": [
+        "cmi.chinamobile.com"
+      ]
+    },
+    {
+      "id": "zong",
+      "name": "Zong",
+      "zh": "中国移动巴基斯坦",
+      "zhHant": "中國移動巴基斯坦",
+      "category": "lifestyle",
+      "names": [
+        "zong.com.pk"
+      ]
+    }
+  ]
+}

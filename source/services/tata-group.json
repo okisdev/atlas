@@ -1,0 +1,40 @@
+{
+  "owner": {
+    "id": "tata-group",
+    "name": "Tata Group",
+    "zh": "塔塔集团",
+    "zhHant": "塔塔集團"
+  },
+  "services": [
+    {
+      "id": "tata-communications",
+      "name": "Tata Communications",
+      "zh": "塔塔通信",
+      "zhHant": "塔塔通信",
+      "category": "lifestyle",
+      "names": [
+        "tatacommunications.com"
+      ]
+    },
+    {
+      "id": "tata-play-fiber",
+      "name": "Tata Play Fiber",
+      "zh": "Tata Play Fiber",
+      "zhHant": "Tata Play Fiber",
+      "category": "lifestyle",
+      "names": [
+        "tataplayfiber.com"
+      ]
+    },
+    {
+      "id": "tata-tele-business-services",
+      "name": "Tata Tele Business Services",
+      "zh": "Tata Tele Business Services",
+      "zhHant": "Tata Tele Business Services",
+      "category": "lifestyle",
+      "names": [
+        "tatatelebusiness.com"
+      ]
+    }
+  ]
+}

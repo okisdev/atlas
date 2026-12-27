@@ -1,0 +1,30 @@
+{
+  "owner": {
+    "id": "majan-telecommunications",
+    "name": "Majan Telecommunications",
+    "zh": "Majan Telecommunications",
+    "zhHant": "Majan Telecommunications"
+  },
+  "services": [
+    {
+      "id": "renna-mobile",
+      "name": "Renna Mobile",
+      "zh": "Renna Mobile",
+      "zhHant": "Renna Mobile",
+      "category": "lifestyle",
+      "names": [
+        "rennamobile.com"
+      ]
+    },
+    {
+      "id": "red-bull-mobile-om",
+      "name": "Red Bull MOBILE Oman",
+      "zh": "Red Bull MOBILE 阿曼",
+      "zhHant": "Red Bull MOBILE 阿曼",
+      "category": "lifestyle",
+      "names": [
+        "redbullmobile.om"
+      ]
+    }
+  ]
+}

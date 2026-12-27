@@ -277,7 +277,7 @@ test('an unsupported rule type or target has no silent fallback', () => {
 
 function regionFixture() {
   const directory = mkdtempSync(join(fixture, 'region-'));
-  for (const name of ['services', 'phones', 'icons']) mkdirSync(join(directory, name));
+  for (const name of ['services', 'phones', 'carriers', 'icons']) mkdirSync(join(directory, name));
   const lists = [
     { path: 'Shared.list', title: 'Shared', kind: 'service', policy: 'direct', header: [] },
     { path: 'Bank.list', title: 'Banks', kind: 'region', subcategory: 'bank', zh: '银行', header: ['Bank routing.'] },
