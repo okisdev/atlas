@@ -1996,5 +1996,20 @@
         ]
       }
     ]
+  },
+  {
+    "path": "Library/Geo/CN.list",
+    "title": "Mainland China addresses",
+    "kind": "policy",
+    "policy": "mainland",
+    "header": [
+      "The address ranges in use in mainland China, for connections that arrive as an address. Both clients read the same ranges, whichever GEOIP database they ship with.",
+      "Place it last, after every name rule and every other address list. Keep GEOIP,CN behind it for names that no list carries, because these rules never resolve a name."
+    ],
+    "blocks": [
+      {
+        "networks": "countries/cn"
+      }
+    ]
   }
 ]

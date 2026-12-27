@@ -66,7 +66,16 @@ Run `node scripts/carriers.mjs` to compare the carriers with their sources. It n
 
 `networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Never edit these files. Run `node scripts/networks.mjs` to read them again from the pages of the services, which `scripts/networks.mjs` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
 
-A source that fails or loses more than a fifth of its addresses leaves its file as it was and the command fails. Pass the service ID, such as `node scripts/networks.mjs aws`, once the smaller size has been confirmed.
+The same command takes a snapshot of two public domain tables, which state the country that uses each address and the AS that announces it. `snapshot.json` names the release of this repository that holds them and their digests. `networks/countries/cn.txt` is cut from the first one for `Library/Geo/CN.list`.
+
+A source that fails, misplaces a known address or changes by more than a fifth leaves its files as they were and the command fails. Pass the name, such as `node scripts/networks.mjs aws cn`, once the new size has been confirmed.
+
+Publish the snapshot before the commit that names it, because the deployment reads it. Never replace the files of an existing release.
+
+```sh
+tag=$(node -p 'require("./source/networks/snapshot.json").release')
+gh release create "$tag" .networks/country.csv.gz .networks/network.csv.gz --latest=false --title "$tag" --notes "Address tables that source/networks/snapshot.json names."
+```
 
 ## Protected hosts
 
