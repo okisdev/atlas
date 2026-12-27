@@ -1,6 +1,6 @@
 {
   "BCD": {"icao":"RPVB","type":"large","name":"Bacolod-Silay International Airport","zh":"描戈律锡莱国际机场","zhHant":"描戈律錫萊國際機場","city":{"name":"Bacolod","zh":"巴科洛德","zhHant":"巴科洛德"},"position":[123.0189,10.7762]},
-  "BSI": {"icao":"RPLE","type":"small","name":"Balesin Island Airport","zh":"Balesin Island Airport","zhHant":"Balesin Island Airport","city":{"name":"Balesin","zh":"巴莱辛岛","zhHant":"巴萊辛島"},"position":[122.0392,14.4186]},
+  "BSI": {"icao":"RPLE","type":"small","name":"Balesin Island Airport","zh":"巴莱辛岛机场","zhHant":"巴萊辛島機場","city":{"name":"Balesin","zh":"巴莱辛岛","zhHant":"巴萊辛島"},"position":[122.0392,14.4186]},
   "BSO": {"icao":"RPUO","type":"medium","name":"Basco Airport","zh":"巴士古机场","zhHant":"巴士古機場","city":{"name":"Basco","zh":"巴士古","zhHant":"巴士古"},"position":[121.98,20.4513]},
   "BXU": {"icao":"RPME","type":"medium","name":"Bancasi Airport","zh":"武端机场","zhHant":"武端機場","city":{"name":"Butuan","zh":"武端","zhHant":"武端"},"position":[125.4788,8.9515]},
   "CBO": {"icao":"RPMC","type":"medium","name":"Cotabato Airport","zh":"哥打巴托机场","zhHant":"哥打巴托機場","city":{"name":"Cotabato","zh":"哥打巴托","zhHant":"哥打巴托"},"position":[124.2099,7.1648]},

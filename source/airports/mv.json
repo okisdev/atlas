@@ -1,5 +1,5 @@
 {
-  "DRV": {"icao":"VRMD","type":"small","name":"Dharavandhoo Airport","zh":"Dharavandhoo Airport","zhHant":"Dharavandhoo Airport","city":{"name":"Baa Atoll","zh":"巴环礁","zhHant":"巴環礁"},"position":[73.1302,5.1561]},
+  "DRV": {"icao":"VRMD","type":"small","name":"Dharavandhoo Airport","zh":"巴环礁机场","zhHant":"巴環礁機場","city":{"name":"Baa Atoll","zh":"巴环礁","zhHant":"巴環礁"},"position":[73.1302,5.1561]},
   "FMT": {"icao":"VRQF","type":"small","name":"Faresmaathoda Airport","zh":"Faresmaathoda Airport","zhHant":"Faresmaathoda Airport","city":{"name":"Faresmathoda","zh":"Faresmathoda","zhHant":"Faresmathoda"},"position":[73.1968,0.1926]},
   "FND": {"icao":"VRCF","type":"small","name":"Funadhoo Airport","zh":"富纳杜机场","zhHant":"富納杜機場","city":{"name":"Funadhoo","zh":"富纳杜","zhHant":"富納杜"},"position":[73.2875,6.1624]},
   "GAN": {"icao":"VRMG","type":"large","name":"Gan International Airport","zh":"甘岛国际机场","zhHant":"甘島國際機場","city":{"name":"Gan Island","zh":"甘岛","zhHant":"甘島"},"position":[73.1526,-0.693]},

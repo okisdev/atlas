@@ -1,6 +1,6 @@
 {
   "BSZ": {"icao":"UCFM","type":"large","name":"Manas International Airport","zh":"玛纳斯国际机场","zhHant":"瑪納斯國際機場","city":{"name":"Bishkek","zh":"比什凯克","zhHant":"比什凱克"},"position":[74.4776,43.0613]},
-  "IKG": {"icao":"UCFK","type":"medium","name":"Karakol International Airport","zh":"Karakol International Airport","zhHant":"Karakol International Airport","city":{"name":"Karakol","zh":"卡拉科尔","zhHant":"卡拉科爾"},"position":[78.4078,42.5081]},
+  "IKG": {"icao":"UCFK","type":"medium","name":"Karakol International Airport","zh":"卡拉科尔机场","zhHant":"卡拉科爾機場","city":{"name":"Karakol","zh":"卡拉科尔","zhHant":"卡拉科爾"},"position":[78.4078,42.5081]},
   "IKU": {"icao":"UCFL","type":"large","name":"Issyk-Kul International Airport","zh":"伊塞克湖国际机场","zhHant":"伊塞克湖國際機場","city":{"name":"Tamchy","zh":"塔姆齐","zhHant":"塔姆齊"},"position":[76.7012,42.5856]},
   "OSS": {"icao":"UCFO","type":"large","name":"Osh International Airport","zh":"奥什机场","zhHant":"奧什機場","city":{"name":"Osh","zh":"奥什","zhHant":"奧什"},"position":[72.7933,40.609]}
 }

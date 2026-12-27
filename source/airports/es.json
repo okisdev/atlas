@@ -16,7 +16,7 @@
   "LCG": {"icao":"LECO","type":"medium","name":"A Coruña Airport","zh":"拉科鲁尼亚机场","zhHant":"拉科魯尼亞機場","city":{"name":"A Coruna","zh":"拉科鲁尼亚","zhHant":"拉科魯尼亞"},"position":[-8.3773,43.3021]},
   "LEI": {"icao":"LEAM","type":"medium","name":"Almería Airport","zh":"阿尔梅里亚机场","zhHant":"阿爾梅里亞機場","city":{"name":"Almería","zh":"阿尔梅里亚","zhHant":"阿爾梅里亞"},"position":[-2.3701,36.8439]},
   "LEN": {"icao":"LELN","type":"medium","name":"León Airport","zh":"莱昂机场","zhHant":"萊昂機場","city":{"name":"Leon","zh":"莱昂","zhHant":"雷昂"},"position":[-5.6534,42.5907]},
-  "LEU": {"icao":"LESU","type":"medium","name":"Pirineus - la Seu d'Urgel Airport","zh":"Pirineus - la Seu d'Urgel Airport","zhHant":"Pirineus - la Seu d'Urgel Airport","city":{"name":"La Seu d'Urgell","zh":"拉塞乌杜尔赫利","zhHant":"拉塞烏杜爾赫利"},"position":[1.4092,42.3386]},
+  "LEU": {"icao":"LESU","type":"medium","name":"Pirineus - la Seu d'Urgel Airport","zh":"拉塞乌杜尔赫利机场","zhHant":"拉塞烏杜爾赫利機場","city":{"name":"La Seu d'Urgell","zh":"拉塞乌杜尔赫利","zhHant":"拉塞烏杜爾赫利"},"position":[1.4092,42.3386]},
   "LPA": {"icao":"GCLP","type":"large","name":"Gran Canaria Airport","zh":"大加那利机场","zhHant":"大加那利機場","city":{"name":"Gran Canaria","zh":"大加那利岛","zhHant":"大加那利島"},"position":[-15.3866,27.9319]},
   "MAD": {"icao":"LEMD","type":"large","name":"Adolfo Suárez Madrid–Barajas Airport","zh":"马德里-巴拉哈斯机场","zhHant":"馬德里-巴拉哈斯機場","city":{"name":"Madrid","zh":"马德里","zhHant":"馬德里"},"position":[-3.5722,40.4934]},
   "MAH": {"icao":"LEMH","type":"large","name":"Menorca Airport","zh":"梅诺卡机场","zhHant":"馬翁","city":{"name":"Menorca","zh":"梅诺卡岛","zhHant":"梅諾卡島"},"position":[4.2187,39.8626]},

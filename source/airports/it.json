@@ -12,7 +12,7 @@
   "CRV": {"icao":"LIBC","type":"medium","name":"Crotone Sant'Anna Pythagoras Airport","zh":"克罗托内机场","zhHant":"克羅托內機場","city":{"name":"Crotone","zh":"克罗托内","zhHant":"克羅頓"},"position":[17.0802,38.9972]},
   "CTA": {"icao":"LICC","type":"large","name":"Catania-Fontanarossa Airport","zh":"卡塔尼亚机场","zhHant":"卡塔尼亞機場","city":{"name":"Catania","zh":"卡塔尼亚","zhHant":"卡塔尼亞"},"position":[15.0664,37.4668]},
   "CUF": {"icao":"LIMZ","type":"medium","name":"Cuneo International Airport","zh":"库内奥国际机场","zhHant":"庫內奧國際機場","city":{"name":"Cuneo","zh":"库内奥","zhHant":"科奈爾"},"position":[7.623,44.5475]},
-  "EBA": {"icao":"LIRJ","type":"medium","name":"Marina di Campo Airport","zh":"Marina di Campo Airport","zhHant":"Marina di Campo Airport","city":{"name":"Elba","zh":"厄尔巴岛","zhHant":"厄爾巴島"},"position":[10.2398,42.7609]},
+  "EBA": {"icao":"LIRJ","type":"medium","name":"Marina di Campo Airport","zh":"厄尔巴岛机场","zhHant":"厄爾巴島機場","city":{"name":"Elba","zh":"厄尔巴岛","zhHant":"厄爾巴島"},"position":[10.2398,42.7609]},
   "FCO": {"icao":"LIRF","type":"large","name":"Rome–Fiumicino Leonardo da Vinci International Airport","zh":"罗马-菲乌米奇诺机场","zhHant":"羅馬-菲烏米奇諾機場","city":{"name":"Rome","zh":"罗马","zhHant":"羅馬"},"position":[12.252,41.8045]},
   "FLR": {"icao":"LIRQ","type":"large","name":"Florence Airport","zh":"佛罗伦萨-佩雷托拉机场","zhHant":"佛羅倫斯-佩雷托拉機場","city":{"name":"Florence","zh":"佛罗伦萨","zhHant":"佛羅倫斯"},"position":[11.2028,43.8086]},
   "FOG": {"icao":"LIBF","type":"medium","name":"Foggia Gino Lisa Airport","zh":"福贾机场","zhHant":"福賈機場","city":{"name":"Foggia","zh":"福贾","zhHant":"福賈"},"position":[15.5346,41.4336]},

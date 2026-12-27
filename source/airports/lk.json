@@ -9,6 +9,6 @@
   "KCT": {"icao":"VCCK","type":"medium","name":"Koggala Airport","zh":"Koggala Airport","zhHant":"Koggala Airport","city":{"name":"Koggala","zh":"Koggala","zhHant":"Koggala"},"position":[80.3203,5.9937]},
   "KDZ": {"type":"seaplane","name":"Polgolla Reservoir Seaplane Base","zh":"Polgolla Reservoir Seaplane Base","zhHant":"Polgolla Reservoir Seaplane Base","city":{"name":"Kandy","zh":"康提","zhHant":"康提"},"position":[80.6422,7.3251]},
   "RML": {"icao":"VCCC","type":"large","name":"Colombo Ratmalana International Airport","zh":"拉特马拉纳机场","zhHant":"拉特馬拉納機場","city":{"name":"Colombo","zh":"科伦坡","zhHant":"哥林堡"},"position":[79.8859,6.8216]},
-  "TRR": {"icao":"VCCT","type":"medium","name":"China Bay Airport","zh":"China Bay Airport","zhHant":"China Bay Airport","city":{"name":"Trincomalee","zh":"亭可马里","zhHant":"亭可馬里"},"position":[81.1813,8.5392]},
+  "TRR": {"icao":"VCCT","type":"medium","name":"China Bay Airport","zh":"亭可马里机场","zhHant":"亭可馬里機場","city":{"name":"Trincomalee","zh":"亭可马里","zhHant":"亭可馬里"},"position":[81.1813,8.5392]},
   "TTW": {"type":"seaplane","name":"Tissa Tank Waterdrome","zh":"Tissa Tank Waterdrome","zhHant":"Tissa Tank Waterdrome","city":{"name":"Tissamaharama","zh":"Tissamaharama","zhHant":"Tissamaharama"},"position":[81.2906,6.2876]}
 }
