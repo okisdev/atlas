@@ -14,8 +14,8 @@
   "PRM": {"icao":"LPPM","type":"medium","name":"Portimão Airport","zh":"波尔蒂芒机场","zhHant":"波爾蒂芒機場","city":{"name":"Portimão","zh":"波尔蒂芒","zhHant":"波爾蒂芒"},"position":[-8.584,37.1493]},
   "PXO": {"icao":"LPPS","type":"medium","name":"Porto Santo Airport","zh":"圣港机场","zhHant":"聖港機場","city":{"name":"Porto Santo","zh":"圣港","zhHant":"聖港"},"position":[-16.35,33.0734]},
   "SJZ": {"icao":"LPSJ","type":"medium","name":"São Jorge Airport","zh":"圣若热机场","zhHant":"聖若熱機場","city":{"name":"São Jorge","zh":"圣若热岛","zhHant":"聖若熱島"},"position":[-28.1758,38.6655]},
-  "SMA": {"icao":"LPAZ","type":"medium","name":"Santa Maria Airport","zh":"Santa Maria Airport","zhHant":"Santa Maria Airport","city":{"name":"Santa Maria","zh":"圣玛丽亚岛","zhHant":"聖瑪麗亞島"},"position":[-25.1706,36.9714]},
+  "SMA": {"icao":"LPAZ","type":"medium","name":"Santa Maria Airport","zh":"圣玛丽亚岛机场","zhHant":"聖瑪麗亞島機場","city":{"name":"Santa Maria","zh":"圣玛丽亚岛","zhHant":"聖瑪麗亞島"},"position":[-25.1706,36.9714]},
   "TER": {"icao":"LPLA","type":"medium","name":"Lajes Airport","zh":"拉日什空军基地","zhHant":"拉日什空軍基地","city":{"name":"Terceira","zh":"特塞拉岛","zhHant":"特塞拉島"},"position":[-27.0908,38.7618]},
-  "VRL": {"icao":"LPVR","type":"medium","name":"Vila Real Airport","zh":"Vila Real Airport","zhHant":"Vila Real Airport","city":{"name":"Vila Real","zh":"雷阿尔城","zhHant":"雷阿爾城"},"position":[-7.7205,41.2743]},
+  "VRL": {"icao":"LPVR","type":"medium","name":"Vila Real Airport","zh":"雷阿尔城机场","zhHant":"雷阿爾城機場","city":{"name":"Vila Real","zh":"雷阿尔城","zhHant":"雷阿爾城"},"position":[-7.7205,41.2743]},
   "VSE": {"icao":"LPVZ","type":"medium","name":"Viseu Airport","zh":"维塞乌机场","zhHant":"維塞烏機場","city":{"name":"Viseu","zh":"维塞乌","zhHant":"維塞烏"},"position":[-7.889,40.7255]}
 }

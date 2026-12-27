@@ -1,6 +1,6 @@
 {
   "ASB": {"icao":"UTAA","type":"large","name":"Ashgabat International Airport","zh":"阿什哈巴德国际机场","zhHant":"阿什哈巴德國際機場","city":{"name":"Ashgabat","zh":"阿什哈巴德","zhHant":"阿什哈巴德"},"position":[58.361,37.9868]},
-  "BKN": {"icao":"UTAN","type":"medium","name":"Balkanabat International Airport","zh":"Balkanabat International Airport","zhHant":"Balkanabat International Airport","city":{"name":"Balkanabat","zh":"巴尔坎纳巴德","zhHant":"巴爾坎納巴德"},"position":[54.206,39.6811]},
+  "BKN": {"icao":"UTAN","type":"medium","name":"Balkanabat International Airport","zh":"巴尔坎纳巴德机场","zhHant":"巴爾坎納巴德機場","city":{"name":"Balkanabat","zh":"巴尔坎纳巴德","zhHant":"巴爾坎納巴德"},"position":[54.206,39.6811]},
   "CRZ": {"icao":"UTAV","type":"large","name":"Türkmenabat International Airport","zh":"土库曼纳巴德机场","zhHant":"土庫曼納巴德機場","city":{"name":"Türkmenabat","zh":"土库曼纳巴德","zhHant":"土庫曼納巴德"},"position":[63.564,38.9307]},
   "KRW": {"icao":"UTAK","type":"medium","name":"Turkmenbaşy International Airport","zh":"土库曼巴希机场","zhHant":"土庫曼巴希機場","city":{"name":"Turkmenbaşy","zh":"土库曼巴希","zhHant":"土庫曼巴希"},"position":[53.0051,40.0628]},
   "MYP": {"icao":"UTAM","type":"medium","name":"Mary International Airport","zh":"马雷国际机场","zhHant":"馬雷國際機場","city":{"name":"Mary","zh":"马雷","zhHant":"馬利"},"position":[61.8957,37.6235]},

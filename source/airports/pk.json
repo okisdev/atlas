@@ -12,7 +12,7 @@
   "KHI": {"icao":"OPKC","type":"large","name":"Jinnah International Airport","zh":"真纳国际机场","zhHant":"真納國際機場","city":{"name":"Karachi","zh":"卡拉奇","zhHant":"卡拉奇"},"position":[67.1608,24.9065]},
   "LHE": {"icao":"OPLA","type":"large","name":"Allama Iqbal International Airport","zh":"拉合尔阿拉马·伊克巴勒国际机场","zhHant":"拉合爾阿拉馬·伊克巴勒國際機場","city":{"name":"Lahore","zh":"拉合尔","zhHant":"拉合爾"},"position":[74.4036,31.5216]},
   "LYP": {"icao":"OPFA","type":"large","name":"Faisalabad International Airport","zh":"费萨拉巴德国际机场","zhHant":"費薩拉巴德","city":{"name":"Faisalabad","zh":"费萨拉巴德","zhHant":"費薩拉巴德"},"position":[72.9953,31.3649]},
-  "MFG": {"icao":"OPMF","type":"small","name":"Muzaffarabad Airport","zh":"Muzaffarabad Airport","zhHant":"Muzaffarabad Airport","city":{"name":"Muzaffarabad","zh":"穆扎法拉巴德","zhHant":"穆扎法拉巴德"},"position":[73.5089,34.3388]},
+  "MFG": {"icao":"OPMF","type":"small","name":"Muzaffarabad Airport","zh":"穆扎法拉巴德机场","zhHant":"穆扎法拉巴德機場","city":{"name":"Muzaffarabad","zh":"穆扎法拉巴德","zhHant":"穆扎法拉巴德"},"position":[73.5089,34.3388]},
   "MUX": {"icao":"OPMT","type":"large","name":"Multan International Airport","zh":"木尔坦国际机场","zhHant":"木爾坦國際機場","city":{"name":"Multan","zh":"木尔坦","zhHant":"木爾坦"},"position":[71.4191,30.2032]},
   "PEW": {"icao":"OPPS","type":"large","name":"Bacha Khan International Airport","zh":"白沙瓦国际机场","zhHant":"白沙瓦國際機場","city":{"name":"Peshawar","zh":"白沙瓦","zhHant":"白沙瓦"},"position":[71.5146,33.9939]},
   "PZH": {"icao":"OPZB","type":"medium","name":"Zhob Airport","zh":"佐布机场","zhHant":"佐布機場","city":{"name":"Zhob","zh":"佐布","zhHant":"佐布"},"position":[69.4636,31.3584]},

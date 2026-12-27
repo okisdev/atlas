@@ -1,0 +1,16 @@
+{
+  "CNP": {"icao":"BGCO","type":"medium","name":"Neerlerit Inaat Airport","zh":"Neerlerit Inaat Airport","zhHant":"Neerlerit Inaat Airport","city":{"name":"Neerlerit Inaat","zh":"Neerlerit Inaat","zhHant":"Neerlerit Inaat"},"position":[-22.6505,70.7431]},
+  "GOH": {"icao":"BGGH","type":"large","name":"Nuuk International Airport","zh":"努克机场","zhHant":"努克機場","city":{"name":"Nuuk","zh":"努克","zhHant":"努克"},"position":[-51.6791,64.1911]},
+  "JAV": {"icao":"BGJN","type":"large","name":"Ilulissat Airport","zh":"伊卢利萨特机场","zhHant":"伊盧利薩特機場","city":{"name":"Ilulissat","zh":"伊卢利萨特","zhHant":"伊盧利薩特"},"position":[-51.0522,69.2456]},
+  "JEG": {"icao":"BGAA","type":"medium","name":"Aasiaat Airport","zh":"亚西亚特机场","zhHant":"亞西亞特機場","city":{"name":"Aasiaat","zh":"阿西亚特","zhHant":"阿西亞特"},"position":[-52.7847,68.7218]},
+  "JFR": {"icao":"BGPT","type":"small","name":"Paamiut Airport","zh":"帕米尤特机场","zhHant":"帕米尤特機場","city":{"name":"Paamiut","zh":"帕米尤特","zhHant":"帕米尤特"},"position":[-49.6709,62.0147]},
+  "JHS": {"icao":"BGSS","type":"medium","name":"Sisimiut Airport","zh":"锡西米尤特机场","zhHant":"錫西米尤特機場","city":{"name":"Sisimiut","zh":"锡西米尤特","zhHant":"錫西米尤特"},"position":[-53.7293,66.9513]},
+  "JJU": {"icao":"BGQO","type":"medium","name":"Qaqortoq Airport","zh":"Qaqortoq Airport","zhHant":"Qaqortoq Airport","city":{"name":"Qaqortoq","zh":"Qaqortoq","zhHant":"Qaqortoq"},"position":[-46.065,60.7638]},
+  "JQA": {"icao":"BGUQ","type":"small","name":"Qaarsut Airport","zh":"卡修特机场","zhHant":"卡修特機場","city":{"name":"Qaarsut","zh":"卡修特","zhHant":"卡修特"},"position":[-52.6962,70.7342]},
+  "JSU": {"icao":"BGMQ","type":"small","name":"Maniitsoq Airport","zh":"玛尼特索克机场","zhHant":"瑪尼特索克機場","city":{"name":"Maniitsoq","zh":"马尼特索克","zhHant":"馬尼特索克"},"position":[-52.9394,65.4125]},
+  "JUV": {"icao":"BGUK","type":"small","name":"Upernavik Airport","zh":"乌培尔纳维克机场","zhHant":"烏培爾納維克機場","city":{"name":"Upernavik","zh":"乌佩纳维克","zhHant":"烏佩納維克"},"position":[-56.1306,72.7902]},
+  "KUS": {"icao":"BGKK","type":"medium","name":"Kulusuk Airport","zh":"库鲁苏克角机场","zhHant":"庫魯蘇克角機場","city":{"name":"Kulusuk","zh":"库卢苏克","zhHant":"庫盧蘇克"},"position":[-37.1236,65.5736]},
+  "NAQ": {"icao":"BGQQ","type":"medium","name":"Qaanaaq Airport","zh":"卡纳克机场","zhHant":"卡納克機場","city":{"name":"Qaanaaq","zh":"卡纳克","zhHant":"卡納克"},"position":[-69.3887,77.4886]},
+  "SFJ": {"icao":"BGSF","type":"medium","name":"Kangerlussuaq International Airport","zh":"坎克尔路斯斯雅克机场","zhHant":"坎克爾路斯斯雅克機場","city":{"name":"Kangerlussuaq","zh":"康埃卢苏阿克","zhHant":"康埃盧蘇阿克"},"position":[-50.7153,67.0104]},
+  "UAK": {"icao":"BGBW","type":"heliport","name":"Narsarsuaq Airport","zh":"纳沙斯瓦哥机场","zhHant":"納沙斯瓦哥機場","city":{"name":"Narsarsuaq","zh":"纳萨尔苏瓦克","zhHant":"納薩爾蘇瓦克"},"position":[-45.4247,61.1596]}
+}
