@@ -552,5 +552,75 @@
       "source": "https://www.aeon.com.hk/en/customer-service/contact-us.html",
       "checked": "2026-12-22"
     }
+  ],
+  "csl": [
+    {
+      "number": "25123123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hkcsl.com/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "1010-hk": [
+    {
+      "number": "28881010",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1010.com.hk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "ctexcel-hk": [
+    {
+      "number": "57499868",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ctexcel.com.hk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "luckysim": [
+    {
+      "number": "31882226",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.luckysim.com.hk/",
+      "checked": "2026-12-27"
+    }
+  ],
+  "more-mobile-hk": [
+    {
+      "number": "21501512",
+      "use": [
+        "support"
+      ],
+      "source": "https://morebuddy.com/blogs/%E8%81%AF%E7%B5%A1%E6%88%91%E5%80%91",
+      "checked": "2026-12-27"
+    }
+  ],
+  "sosim": [
+    {
+      "number": "31668866",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sosimhk.com/tc/index.html",
+      "checked": "2026-12-27"
+    }
+  ],
+  "jetso-mobile": [
+    {
+      "number": "34231313",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.3jetso.com/hk/index.html",
+      "checked": "2026-12-27"
+    }
   ]
 }
