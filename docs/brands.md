@@ -97,7 +97,7 @@ The positions and codes start from OurAirports and the Chinese names from Wikida
 
 An emergency number is listed only when two sources agree that it is one and the numbers of the territory reach every service, so many territories have none here. That says nothing about whether they have a service. Check a number with an authority before relying on it.
 
-The currencies come from the CLDR of Unicode, the numbers from Wikidata, checked with the short numbers of libphonenumber, and the rest from Wikidata.
+The currencies come from the CLDR of Unicode, the numbers from Wikidata and the travel advice of the governments of the United Kingdom and Canada, checked with each other and the short numbers of libphonenumber, and the rest mostly from Wikidata. The voltage is absent where it differs from town to town, as in Brazil.
 
 ## Stations
 

@@ -121,6 +121,27 @@
     "reads": ["https://api.github.com/repos/ror-community/ror-data/", "https://raw.githubusercontent.com/ror-community/ror-data/"]
   },
   {
+    "name": "Foreign travel advice of the United Kingdom",
+    "url": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/",
+    "license": "Open Government Licence v3.0",
+    "use": "Some emergency numbers in catalog/territories.json. Contains public sector information licensed under the Open Government Licence v3.0.",
+    "reads": []
+  },
+  {
+    "name": "Travel advice and advisories of Canada",
+    "url": "https://open.canada.ca/en/open-government-licence-canada",
+    "license": "Open Government Licence Canada 2.0",
+    "use": "Some emergency numbers in catalog/territories.json. Contains information licensed under the Open Government Licence Canada.",
+    "reads": []
+  },
+  {
+    "name": "Mains electricity by country, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Mains_electricity_by_country",
+    "license": "CC BY-SA 4.0, single facts only",
+    "use": "Some sockets and voltages in catalog/territories.json were checked against it and the IEC values it cites. No part of the list is copied.",
+    "reads": []
+  },
+  {
     "name": "CLDR of Unicode",
     "url": "https://www.unicode.org/license.txt",
     "license": "Unicode License v3",
