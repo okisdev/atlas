@@ -1,0 +1,20 @@
+{
+  "burgas": {"name":"Burgas","zh":"布尔加斯","zhHant":"布爾加斯","subdivision":"02","position":[27.4746,42.5146],"wikidata":"Q6509"},
+  "dobrich": {"name":"Dobrich","zh":"多布里奇","zhHant":"多布里奇","subdivision":"08","position":[27.84,43.5851],"wikidata":"Q168668"},
+  "khaskovo": {"name":"Khaskovo","zh":"哈斯科沃","zhHant":"哈斯科沃","subdivision":"26","position":[25.5633,41.9438],"wikidata":"Q186254"},
+  "kyustendil": {"name":"Kyustendil","zh":"丘斯滕迪尔","zhHant":"丘斯滕迪爾","subdivision":"10","position":[22.6911,42.2843],"wikidata":"Q189305"},
+  "lovec": {"name":"Lovec","zh":"洛维奇","zhHant":"洛維奇","subdivision":"11","position":[24.719,43.138],"wikidata":"Q189328"},
+  "montana": {"name":"Montana","zh":"蒙塔纳","zhHant":"蒙塔納","subdivision":"12","position":[23.237,43.414],"wikidata":"Q220121"},
+  "pernik": {"name":"Pernik","zh":"佩尔尼克","zhHant":"佩爾尼克","subdivision":"14","position":[23.0227,42.61],"wikidata":"Q185289"},
+  "pleven": {"name":"Pleven","zh":"普列文","zhHant":"普列文","subdivision":"15","position":[24.6134,43.4238],"wikidata":"Q165420"},
+  "plovdiv": {"name":"Plovdiv","zh":"普罗夫迪夫","zhHant":"普羅夫迪夫","subdivision":"16","position":[24.754,42.154],"wikidata":"Q459"},
+  "razgrad": {"name":"Razgrad","zh":"拉兹格勒","zhHant":"拉茲格勒","subdivision":"17","position":[26.536,43.534],"wikidata":"Q189650"},
+  "ruse": {"name":"Ruse","zh":"鲁塞","zhHant":"魯塞","subdivision":"18","position":[25.9733,43.8537],"wikidata":"Q160173"},
+  "shumen": {"name":"Shumen","zh":"舒门","zhHant":"舒門","subdivision":"27","position":[26.9294,43.27],"wikidata":"Q181830"},
+  "sliven": {"name":"Sliven","zh":"斯利文","zhHant":"斯利文","subdivision":"20","position":[26.33,42.6794],"wikidata":"Q178385"},
+  "sofia": {"name":"Sofia","zh":"索非亚","zhHant":"索菲亞","subdivision":"22","position":[23.3147,42.6853],"wikidata":"Q472"},
+  "stara-zagora": {"name":"Stara Zagora","zh":"旧扎戈拉","zhHant":"舊扎戈拉","subdivision":"24","position":[25.6227,42.4231],"wikidata":"Q170415"},
+  "turnovo": {"name":"Turnovo","zh":"大特尔诺沃","zhHant":"大特爾諾沃","subdivision":"04","position":[25.6555,43.0862],"wikidata":"Q173474"},
+  "varna": {"name":"Varna","zh":"瓦尔纳","zhHant":"瓦爾納","subdivision":"03","position":[27.8953,43.2156],"wikidata":"Q6506"},
+  "vratsa": {"name":"Vratsa","zh":"弗拉察","zhHant":"弗拉察","subdivision":"06","position":[23.5625,43.21],"wikidata":"Q189502"}
+}

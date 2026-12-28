@@ -1,0 +1,16 @@
+{
+  "bubanza": {"name":"Bubanza","zh":"布班扎","zhHant":"布班扎","subdivision":"BB","position":[29.3667,-3.0833],"wikidata":"Q2020432"},
+  "bujumbura": {"name":"Bujumbura","zh":"布琼布拉","zhHant":"布瓊布拉","subdivision":"BM","position":[29.36,-3.3761],"wikidata":"Q3854"},
+  "bururi": {"name":"Bururi","zh":"布鲁里","zhHant":"布魯里","subdivision":"BR","position":[29.6166,-3.9507],"wikidata":"Q992247"},
+  "cankuzo": {"name":"Cankuzo","zh":"尚库佐省","zhHant":"尚庫佐省","subdivision":"CA","position":[30.5167,-3.1667],"wikidata":"Q2669640"},
+  "gitega": {"name":"Gitega","zh":"基特加","zhHant":"基特加","subdivision":"MW","position":[29.8436,-3.426],"wikidata":"Q167551"},
+  "karusi": {"name":"Karusi","zh":"卡鲁齐","zhHant":"卡魯齊","subdivision":"KR","position":[30.163,-3.1],"wikidata":"Q684152"},
+  "kayanza": {"name":"Kayanza","zh":"卡扬扎","zhHant":"卡揚扎","subdivision":"KY","position":[29.5667,-2.9],"wikidata":"Q2305839"},
+  "kirundo": {"name":"Kirundo","zh":"基龙多","zhHant":"基龍多","subdivision":"KI","position":[30.0972,-2.5847],"wikidata":"Q2640808"},
+  "makamba": {"name":"Makamba","zh":"马坎巴","zhHant":"馬坎巴","subdivision":"MA","position":[29.8,-4.1333],"wikidata":"Q1286083"},
+  "muramvya": {"name":"Muramvya","zh":"穆拉姆维亚","zhHant":"穆拉姆維亞","subdivision":"MU","position":[29.612,-3.261],"wikidata":"Q557529"},
+  "muyinga": {"name":"Muyinga","zh":"穆因加","zhHant":"穆因加","subdivision":"MY","position":[30.3173,-2.8523],"wikidata":"Q2006076"},
+  "ngozi": {"name":"Ngozi","zh":"恩戈齐","zhHant":"恩戈齊","subdivision":"NG","position":[29.825,-2.912],"wikidata":"Q929689"},
+  "rutana": {"name":"Rutana","zh":"鲁塔纳","zhHant":"魯塔納","subdivision":"RT","position":[29.993,-3.931],"wikidata":"Q246069"},
+  "ruyigi": {"name":"Ruyigi","zh":"鲁伊吉","zhHant":"魯伊吉","subdivision":"RY","position":[30.244,-3.481],"wikidata":"Q1018116"}
+}

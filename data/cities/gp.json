@@ -1,0 +1,6 @@
+{
+  "basse-terre": {"name":"Basse-Terre","zh":"巴斯特尔","zhHant":"巴士地","position":[-61.7055,16.0104],"wikidata":"Q167024"},
+  "grand-bourg": {"name":"Grand-Bourg","zh":"格朗堡","zhHant":"格朗堡","position":[-61.3161,15.8833],"wikidata":"Q651187"},
+  "la-desirade": {"name":"La Desirade","zh":"拉代西拉德岛","zhHant":"拉代西拉德島","position":[-61.0519,16.3184],"wikidata":"Q1024682"},
+  "pointe-a-pitre": {"name":"Pointe-à-Pitre","zh":"皮特尔角城","zhHant":"皮特爾角城","position":[-61.533,16.2415],"wikidata":"Q335322"}
+}

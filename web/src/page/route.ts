@@ -8,6 +8,8 @@ export interface Route {
   id?: string;
   /** The IATA code of an airport. */
   airport?: string;
+  /** The ID of a city. */
+  city?: string;
   ip?: string;
   /** The SWIFT code of an institution. */
   bic?: string;
@@ -16,7 +18,7 @@ export interface Route {
   /** The text of a search. It stands alone. */
   q?: string;
 }
-const PARTS = ['place', 'kind', 'type', 'id', 'airport', 'ip', 'bic', 'data', 'q'] as const;
+const PARTS = ['place', 'kind', 'type', 'id', 'airport', 'city', 'ip', 'bic', 'data', 'q'] as const;
 
 /** What an entry of the history knows about the ones around it. */
 interface Mark {

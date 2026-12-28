@@ -1,0 +1,14 @@
+{
+  "cicia": {"name":"Cicia","zh":"锡西亚岛","zhHant":"錫西亞島","subdivision":"E","position":[-179.3,-17.75],"wikidata":"Q48312"},
+  "gau-island": {"name":"Gau Island","zh":"恩高岛","zhHant":"恩高島","subdivision":"E","position":[179.3167,-18.0667],"wikidata":"Q48317"},
+  "koro-island": {"name":"Koro Island","zh":"科罗岛","zhHant":"科羅島","subdivision":"E","position":[179.4,-17.3],"wikidata":"Q1510685"},
+  "labasa": {"name":"Labasa","zh":"拉巴萨","zhHant":"拉巴薩","subdivision":"N","position":[179.3833,-16.4166],"wikidata":"Q579556"},
+  "lautoka": {"name":"Lautoka","zh":"劳托卡","zhHant":"勞托卡","subdivision":"W","position":[177.4666,-17.6161],"wikidata":"Q856662"},
+  "levuka": {"name":"Levuka","zh":"莱武卡","zhHant":"萊武卡","position":[178.8401,-17.684],"wikidata":"Q26692"},
+  "mana-island": {"name":"Mana Island","zh":"玛那岛","zhHant":"瑪那島","position":[177.1,-17.6833],"wikidata":"Q6746527"},
+  "moala-island": {"name":"Moala Island","zh":"莫阿拉岛","zhHant":"莫阿拉島","subdivision":"E","position":[179.8667,-18.6],"wikidata":"Q664031"},
+  "nadi": {"name":"Nadi","zh":"楠迪","zhHant":"楠迪","subdivision":"W","position":[177.4166,-17.7996],"wikidata":"Q619443"},
+  "rotuma": {"name":"Rotuma","zh":"罗图马岛","zhHant":"羅圖馬島","subdivision":"R","position":[177.08,-12.5],"wikidata":"Q459763"},
+  "suva": {"name":"Suva","zh":"苏瓦","zhHant":"蘇瓦","subdivision":"C","position":[178.4417,-18.133],"wikidata":"Q38807"},
+  "vanua-balavu": {"name":"Vanua Balavu","zh":"瓦努阿巴拉武","zhHant":"瓦努阿巴拉武","subdivision":"E","position":[-178.9333,-17.2167],"wikidata":"Q2291065"}
+}

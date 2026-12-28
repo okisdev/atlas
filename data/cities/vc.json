@@ -1,0 +1,6 @@
+{
+  "bequia": {"name":"Bequia","zh":"贝基亚岛","zhHant":"貝基亞島","subdivision":"06","position":[-61.23,13.015],"wikidata":"Q257857"},
+  "canouan": {"name":"Canouan","zh":"卡努安岛","zhHant":"卡諾安島","subdivision":"06","position":[-61.3333,12.7167],"wikidata":"Q647143"},
+  "kingstown": {"name":"Kingstown","zh":"金斯敦","zhHant":"金斯敦","subdivision":"04","position":[-61.2121,13.1483],"wikidata":"Q41474"},
+  "union-island": {"name":"Union Island","zh":"尤宁岛","zhHant":"尤寧島","subdivision":"06","position":[-61.4333,12.6],"wikidata":"Q536311"}
+}

@@ -1,0 +1,9 @@
+{
+  "agordat": {"name":"Agordat","zh":"阿科达特","zhHant":"阿科達特","subdivision":"GB","position":[37.8867,15.549],"wikidata":"Q395433"},
+  "asmara": {"name":"Asmara","zh":"阿斯马拉","zhHant":"阿斯馬拉","subdivision":"AN","position":[38.9333,15.3333],"wikidata":"Q3642"},
+  "assab": {"name":"Assab","zh":"阿萨布","zhHant":"阿薩布","subdivision":"DK","position":[42.73,13.01],"wikidata":"Q738496"},
+  "keren": {"name":"Keren","zh":"克伦","zhHant":"克倫","subdivision":"SK","position":[38.45,15.6804],"wikidata":"Q534409"},
+  "massawa": {"name":"Massawa","zh":"马萨瓦","zhHant":"馬薩瓦","subdivision":"DU","position":[39.45,15.6101],"wikidata":"Q275635"},
+  "mendefera": {"name":"Mendefera","zh":"门德费拉","zhHant":"門德費拉","subdivision":"MA","position":[38.8163,14.886],"wikidata":"Q1019356"},
+  "tessenei": {"name":"Tessenei","zh":"特瑟内","zhHant":"特瑟內","subdivision":"GB","position":[36.6575,15.1104],"wikidata":"Q1797764"}
+}

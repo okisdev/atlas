@@ -1,4 +1,4 @@
-import type { Airport, PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import type { Airport, PageBrand as Brand, PageCity as City, PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import {
@@ -22,6 +22,7 @@ import {
   airportsAt,
   BASE,
   callingCode,
+  cityMark,
   isAt,
   NOWHERE,
   operators,
@@ -124,6 +125,21 @@ export function PlaceRow({ place, go }: Pick<Shared, 'go'> & { place: string }) 
 const turn = (index: number) => ({ '--turn': index }) as CSSProperties;
 
 /** The head of a page. A page that a search led to goes back to the results, and any other one to `back`. */
+export function CityRow({ city, what, go }: Pick<Shared, 'go'> & { city: City; what?: string }) {
+  const words = useWords();
+  return (
+    <li>
+      <Go to={cityRoute(city)} go={go}>
+        <i aria-hidden>
+          <MapPinIcon />
+        </i>
+        <b>{city[words.field]}</b>
+        <Note what={what ?? words.city} />
+      </Go>
+    </li>
+  );
+}
+
 export function Head({
   title,
   note,
@@ -220,6 +236,7 @@ export function Kinds({ directory, route, go }: Shared) {
   );
 }
 
+const cityRoute = ({ id, region }: City): Route => ({ place: region, city: id });
 const airportRoute = ({ region, iata }: Airport): Route => ({ place: region, kind: TRAVEL.id, airport: iata });
 function AirportRow({ airport, go }: { airport: Airport; go: Shared['go'] }) {
   const words = useWords();
@@ -504,6 +521,7 @@ export function AirportCard({ directory, go, airport }: Pick<Shared, 'directory'
   const words = useWords();
   const { region, iata, icao, city, position } = airport;
   const brand = directory.brands.find(({ id }) => id === airport.brand);
+  const listed = directory.cities.find(({ id }) => id === city.id);
   const title = airport[words.field];
   const place = placeName(region, words);
   return (
@@ -535,6 +553,47 @@ export function AirportCard({ directory, go, airport }: Pick<Shared, 'directory'
         />
         <Fact sign={<MapPinIcon />} label={words.position} values={[position.toReversed().join(', ')]} />
       </dl>
+      {listed && (
+        <ul className="rows">
+          <CityRow city={listed} go={go} />
+        </ul>
+      )}
+    </>
+  );
+}
+
+export function CityCard({ directory, go, city }: Pick<Shared, 'directory' | 'go'> & { city: City }) {
+  const words = useWords();
+  const { region, position } = city;
+  const title = city[words.field];
+  const airports = directory.airports
+    .filter((airport) => airport.city.id === city.id)
+    .sort((a, b) => sizeOf(a) - sizeOf(b));
+  return (
+    <>
+      <Head
+        title={title}
+        mark={
+          <Sign>
+            <MapPinIcon />
+          </Sign>
+        }
+        note={[city.name !== title && city.name, cityMark(city, directory, words), placeName(region, words)]
+          .filter(Boolean)
+          .join(' · ')}
+        back={{ place: region }}
+        go={go}
+      />
+      <dl className="facts">
+        <Fact sign={<MapPinIcon />} label={words.position} values={[position.toReversed().join(', ')]} />
+      </dl>
+      {airports.length > 0 && (
+        <ul className="rows">
+          {airports.map((airport) => (
+            <AirportRow key={airport.iata} airport={airport} go={go} />
+          ))}
+        </ul>
+      )}
     </>
   );
 }

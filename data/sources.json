@@ -21,6 +21,13 @@
     "reads": ["https://api.github.com/repos/sapics/ip-location-db/"]
   },
   {
+    "name": "IP to City Lite of DB-IP",
+    "url": "https://db-ip.com/db/download/ip-to-city-lite",
+    "license": "CC BY 4.0",
+    "use": "The places of addresses in networks/places/ and /ip/. A page that shows them must link to https://db-ip.com with the text IP Geolocation by DB-IP.",
+    "reads": ["https://download.db-ip.com/free/"]
+  },
+  {
     "name": "Address ranges that AWS, Cloudflare, Fastly, GitHub, Google and Telegram publish about themselves",
     "url": "https://github.com/okisdev/atlas/blob/main/pipeline/src/refresh/networks.ts",
     "license": "Facts, no license stated",
@@ -66,14 +73,14 @@
     "name": "Natural Earth",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "license": "Public domain",
-    "use": "The base map of the page.",
+    "use": "The base map of the page, most of catalog/cities.json and the states in networks/places/.",
     "reads": ["https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"]
   },
   {
     "name": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
     "license": "CC0 1.0",
-    "use": "Chinese names of airports, corrected by hand.",
+    "use": "Chinese names of airports, corrected by hand, and names, positions and items in catalog/cities.json.",
     "reads": []
   }
 ]

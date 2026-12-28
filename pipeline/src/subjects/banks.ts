@@ -8,7 +8,7 @@ import type { Subject } from './subject.ts';
 /** The SWIFT codes of the brands that have one. A code missing from the table needs the page of the bank that states it. */
 export const banks: Subject<Bank> = {
   brand: { of: ({ id }) => id },
-  load(directory, { fail, keys }, institutions) {
+  load(directory, { fail, keys }, { institutions }) {
     const banks: Bank[] = [];
     for (const [id, entry] of Object.entries<{ bics: string[]; source?: string; checked?: string }>(
       JSON.parse(readFileSync(join(directory, 'banks.json'), 'utf8')),

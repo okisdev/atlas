@@ -1,12 +1,11 @@
-import type { Carrier, LookupChunk, LookupIndex, LookupRow } from '../formats.ts';
+import type { Carrier, LookupChunk, LookupRow } from '../formats.ts';
+import { digits, hex, tableFiles } from './files.ts';
 import { type Family, mergeRanges, networkFile, toNetworks } from './ranges.ts';
 import type { Row } from './snapshot.ts';
 
 type Owner = Pick<Carrier, 'id' | 'asns'>;
 
 const chunkSize = 2000;
-const digits = { 4: 8, 6: 32 };
-const hex = (family: Family, value: bigint) => value.toString(16).padStart(digits[family], '0');
 
 const ownerOf = (carriers: Owner[]) =>
   new Map(carriers.flatMap(({ id, asns }) => asns.map((asn) => [String(asn), id])));
@@ -67,32 +66,22 @@ export function stretches(family: Family, layers: [countries: Row[], networks: R
   return rows;
 }
 
-/**
- * An index of the first address of each chunk, and the chunks. A reader needs the index and one chunk for any address.
- * A chunk names the networks in it, so that its rows only carry their AS numbers.
- */
+/** The chunks behind `/ip/`. A chunk names the networks in it, so that its rows only carry their AS numbers. */
 export function lookupFiles(
   layers: [countries: Row[], networks: Row[], services: Row[]],
   networkNames: Map<string, string>,
   carriers: Owner[],
 ) {
   const owner = ownerOf(carriers);
-  const files = new Map<string, string>();
-  const index: LookupIndex = { 4: [], 6: [] };
-  for (const family of [4, 6] as const) {
+  const chunks = ([4, 6] as const).flatMap((family) => {
     const rows = stretches(family, layers);
-    for (let start = 0; start < rows.length; start += chunkSize) {
-      const chunk = rows.slice(start, start + chunkSize);
-      index[family].push(chunk[0][0]);
+    return Array.from({ length: Math.ceil(rows.length / chunkSize) }, (_, index) => {
+      const chunk = rows.slice(index * chunkSize, (index + 1) * chunkSize);
       const networks = Object.fromEntries(
         chunk.flatMap(([, , asn]) => (asn ? [[asn, { name: networkNames.get(asn)!, carrier: owner.get(asn) }]] : [])),
       );
-      files.set(
-        `lookup/${family}-${chunk[0][0]}.json`,
-        JSON.stringify({ networks, rows: chunk } satisfies LookupChunk),
-      );
-    }
-  }
-  files.set('lookup/index.json', JSON.stringify(index));
-  return files;
+      return { family, content: { networks, rows: chunk } satisfies Omit<LookupChunk, 'version'> };
+    });
+  });
+  return tableFiles('lookup', chunks);
 }

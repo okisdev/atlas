@@ -1,11 +1,11 @@
 {
-  "FON": {"icao":"MRAN","type":"medium","name":"La Fortuna Arenal Airport","zh":"拉福尔图纳机场","zhHant":"拉福爾圖納機場","city":{"name":"La Fortuna","zh":"拉福尔图纳","zhHant":"拉福爾圖納"},"position":[-84.5791,10.4693]},
-  "GLF": {"icao":"MRGF","type":"medium","name":"Golfito Airport","zh":"戈尔菲托机场","zhHant":"簡易機場","city":{"name":"Golfito","zh":"戈尔菲托","zhHant":"戈爾菲托"},"position":[-83.1822,8.654]},
-  "LIO": {"icao":"MRLM","type":"medium","name":"Limón International Airport","zh":"利蒙国际机场","zhHant":"利蒙國際機場","city":{"name":"Limón","zh":"利蒙","zhHant":"利蒙"},"position":[-83.022,9.958]},
-  "LIR": {"icao":"MRLB","type":"large","name":"Daniel Oduber Quirós International Airport","zh":"利韦里亚机场","zhHant":"利韋里亞機場","city":{"name":"Liberia","zh":"利韦里亚","zhHant":"利韋里亞"},"position":[-85.5444,10.5933]},
-  "NOB": {"icao":"MRNS","type":"medium","name":"Nosara Airport","zh":"诺萨拉机场","zhHant":"諾薩拉機場","city":{"name":"Nosara","zh":"诺萨拉","zhHant":"諾薩拉"},"position":[-85.653,9.9765]},
-  "PJM": {"icao":"MRPJ","type":"medium","name":"Puerto Jimenez Airport","zh":"希门尼斯港机场","zhHant":"希門尼斯港機場","city":{"name":"Puerto Jimenez","zh":"希门尼斯港","zhHant":"希門尼斯港"},"position":[-83.3,8.5333]},
-  "SJO": {"icao":"MROC","type":"large","name":"Juan Santamaría International Airport","zh":"胡安·圣玛丽亚国际机场","zhHant":"胡安·聖瑪麗亞國際機場","city":{"name":"San José","zh":"圣何塞","zhHant":"聖荷西"},"position":[-84.2088,9.9939]},
-  "SYQ": {"icao":"MRPV","type":"medium","name":"Tobías Bolaños International Airport","zh":"托维亚斯·博拉尼奥斯国际机场","zhHant":"托維亞斯·博拉尼奧斯國際機場","city":{"name":"San Jose","zh":"圣何塞","zhHant":"聖荷西"},"position":[-84.1398,9.9571]},
-  "XQP": {"icao":"MRQP","type":"medium","name":"Quepos Managua Airport","zh":"克波斯机场","zhHant":"克波斯機場","city":{"name":"Quepos","zh":"克波斯","zhHant":"克波斯"},"position":[-84.1298,9.4432]}
+  "FON": {"icao":"MRAN","type":"medium","name":"La Fortuna Arenal Airport","zh":"拉福尔图纳机场","zhHant":"拉福爾圖納機場","city":"cr-la-fortuna","position":[-84.5791,10.4693]},
+  "GLF": {"icao":"MRGF","type":"medium","name":"Golfito Airport","zh":"戈尔菲托机场","zhHant":"簡易機場","city":"cr-golfito","position":[-83.1822,8.654]},
+  "LIO": {"icao":"MRLM","type":"medium","name":"Limón International Airport","zh":"利蒙国际机场","zhHant":"利蒙國際機場","city":"cr-limon","position":[-83.022,9.958]},
+  "LIR": {"icao":"MRLB","type":"large","name":"Daniel Oduber Quirós International Airport","zh":"利韦里亚机场","zhHant":"利韋里亞機場","city":"cr-liberia","position":[-85.5444,10.5933]},
+  "NOB": {"icao":"MRNS","type":"medium","name":"Nosara Airport","zh":"诺萨拉机场","zhHant":"諾薩拉機場","city":"cr-nosara","position":[-85.653,9.9765]},
+  "PJM": {"icao":"MRPJ","type":"medium","name":"Puerto Jimenez Airport","zh":"希门尼斯港机场","zhHant":"希門尼斯港機場","city":"cr-puerto-jimenez","position":[-83.3,8.5333]},
+  "SJO": {"icao":"MROC","type":"large","name":"Juan Santamaría International Airport","zh":"胡安·圣玛丽亚国际机场","zhHant":"胡安·聖瑪麗亞國際機場","city":"cr-san-jose","position":[-84.2088,9.9939]},
+  "SYQ": {"icao":"MRPV","type":"medium","name":"Tobías Bolaños International Airport","zh":"托维亚斯·博拉尼奥斯国际机场","zhHant":"托維亞斯·博拉尼奧斯國際機場","city":"cr-san-jose","position":[-84.1398,9.9571]},
+  "XQP": {"icao":"MRQP","type":"medium","name":"Quepos Managua Airport","zh":"克波斯机场","zhHant":"克波斯機場","city":"cr-quepos","position":[-84.1298,9.4432]}
 }

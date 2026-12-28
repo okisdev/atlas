@@ -1,0 +1,6 @@
+{
+  "mindelo": {"name":"Mindelo","zh":"明德卢","zhHant":"明德盧","subdivision":"SV","position":[-25,16.8838],"wikidata":"Q495547"},
+  "praia": {"name":"Praia","zh":"普拉亚","zhHant":"普拉亞","subdivision":"PR","position":[-23.5167,14.9167],"wikidata":"Q3751"},
+  "sal": {"name":"Sal","zh":"萨尔岛","zhHant":"薩爾島","subdivision":"SL","position":[-22.9361,16.7372],"wikidata":"Q111989"},
+  "sao-filipe": {"name":"São Filipe","zh":"圣菲利佩","zhHant":"聖菲利佩","subdivision":"SF","position":[-24.4955,14.8966],"wikidata":"Q13957085"}
+}

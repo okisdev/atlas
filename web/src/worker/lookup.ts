@@ -1,6 +1,6 @@
 import { type Address, readAddress } from '../lookup/address.ts';
+import { holderAt, placeAt } from '../lookup/tables.ts';
 import { LICENSE } from './license.ts';
-import { holderAt } from '../lookup/tables.ts';
 
 const route = '/ip/';
 
@@ -26,11 +26,16 @@ export async function handleLookup(request: Request, assets: Fetcher): Promise<R
   }
   if (!address) return reply(400, { error: 'Not an IP address' });
 
-  const holder = await holderAt(address, async <T>(name: string) => {
-    const asset = await assets.fetch(new Request(`${origin}/latest/networks/lookup/${name}.json`));
-    return asset.ok ? asset.json<T>() : undefined;
-  });
-  return holder
-    ? reply(200, { ip: address.ip, ...holder })
-    : reply(503, { error: 'The address tables are not available' });
+  const tables =
+    (folder: string) =>
+    async <T>(name: string) => {
+      const asset = await assets.fetch(new Request(`${origin}/latest/networks/${folder}/${name}.json`));
+      return asset.ok ? asset.json<T>() : undefined;
+    };
+  const holder = await holderAt(address, tables('lookup'));
+  if (!holder) return reply(503, { error: 'The address tables are not available' });
+  const place = await placeAt(address, holder.country, tables('places'));
+  if (!place) return reply(200, { ip: address.ip, ...holder, place: null });
+  const { name, subdivision = null, city = null, position } = place;
+  return reply(200, { ip: address.ip, ...holder, place: { name, subdivision, city, position } });
 }

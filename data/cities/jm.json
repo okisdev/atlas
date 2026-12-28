@@ -1,0 +1,17 @@
+{
+  "black-river": {"name":"Black River","zh":"黑河","zhHant":"黑河","subdivision":"11","position":[-77.852,18.031],"wikidata":"Q880512"},
+  "falmouth": {"name":"Falmouth","zh":"法尔茅斯","zhHant":"法爾茅斯","subdivision":"07","position":[-77.656,18.4796],"wikidata":"Q1394786"},
+  "half-way-tree": {"name":"Half Way Tree","zh":"哈夫韦树","zhHant":"哈夫韋樹","subdivision":"02","position":[-76.8,18.0333],"wikidata":"Q1423367"},
+  "kingston": {"name":"Kingston","zh":"金斯敦","zhHant":"京士頓","subdivision":"01","position":[-76.7674,17.9771],"wikidata":"Q34692"},
+  "lucea": {"name":"Lucea","zh":"卢西","zhHant":"盧西","subdivision":"09","position":[-78.179,18.443],"wikidata":"Q1632220"},
+  "mandeville": {"name":"Mandeville","zh":"曼德维尔","zhHant":"曼德維爾","subdivision":"12","position":[-77.5,18.033],"wikidata":"Q1807660"},
+  "may-pen": {"name":"May Pen","zh":"梅彭","zhHant":"梅彭","subdivision":"13","position":[-77.2333,17.9666],"wikidata":"Q1677434"},
+  "montego-bay": {"name":"Montego Bay","zh":"蒙特哥贝","zhHant":"蒙特哥貝","subdivision":"08","position":[-77.9167,18.4667],"wikidata":"Q637555"},
+  "ocho-rios": {"name":"Ocho Rios","zh":"欧丘里欧","zhHant":"歐丘里歐","subdivision":"06","position":[-77.1031,18.3994],"wikidata":"Q602783"},
+  "port-antonio": {"name":"Port Antonio","zh":"安东尼奥港","zhHant":"安東尼奧港","subdivision":"04","position":[-76.38,18.159],"wikidata":"Q162782"},
+  "port-maria": {"name":"Port Maria","zh":"玛丽亚港","zhHant":"瑪麗亞港","subdivision":"05","position":[-76.9,18.377],"wikidata":"Q265115"},
+  "port-morant": {"name":"Port Morant","zh":"莫兰港","zhHant":"莫蘭港","subdivision":"03","position":[-76.329,17.891],"wikidata":"Q7230807"},
+  "saint-anns-bay": {"name":"Saint Ann's Bay","zh":"圣安斯贝","zhHant":"聖安斯貝","subdivision":"06","position":[-77.1995,18.4326],"wikidata":"Q630692"},
+  "savanna-la-mar": {"name":"Savanna-la-Mar","zh":"滨海萨凡纳","zhHant":"濱海薩凡納","subdivision":"10","position":[-77.948,18.164],"wikidata":"Q305508"},
+  "spanish-town": {"name":"Spanish Town","zh":"西班牙镇","zhHant":"西班牙鎮","subdivision":"14","position":[-76.95,17.9833],"wikidata":"Q846939"}
+}

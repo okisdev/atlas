@@ -2,6 +2,6 @@
   "EUA": {"icao":"NFTE","type":"small","name":"Kaufana Airport","zh":"埃瓦机场","zhHant":"埃瓦機場","city":{"name":"Eua","zh":"埃瓦岛","zhHant":"埃瓦島"},"position":[-174.958,-21.3783]},
   "HPA": {"icao":"NFTL","type":"medium","name":"Lifuka Island Airport","zh":"哈派机场","zhHant":"哈派機場","city":{"name":"Ha'apai","zh":"哈派","zhHant":"哈派"},"position":[-174.341,-19.777]},
   "NTT": {"icao":"NFTP","type":"small","name":"Kuini Lavenia Airport","zh":"Kuini Lavenia Airport","zhHant":"Kuini Lavenia Airport","city":{"name":"Niuatoputapu","zh":"Niuatoputapu","zhHant":"Niuatoputapu"},"position":[-173.7911,-15.9773]},
-  "TBU": {"icao":"NFTF","type":"large","name":"Fua'amotu International Airport","zh":"努瓜娄发国际机场","zhHant":"努瓜婁發國際機場","city":{"name":"Nuku'alofa","zh":"努库阿洛法","zhHant":"努庫阿洛法"},"position":[-175.1492,-21.2414]},
+  "TBU": {"icao":"NFTF","type":"large","name":"Fua'amotu International Airport","zh":"努瓜娄发国际机场","zhHant":"努瓜婁發國際機場","city":"to-nukualofa","position":[-175.1492,-21.2414]},
   "VAV": {"icao":"NFTV","type":"large","name":"Vava'u International Airport","zh":"瓦瓦乌机场","zhHant":"瓦瓦烏機場","city":{"name":"Vava'u","zh":"瓦瓦乌","zhHant":"瓦瓦烏"},"position":[-173.962,-18.5853]}
 }

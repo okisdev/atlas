@@ -1,3 +1,3 @@
 {
-  "JIB": {"icao":"HDAM","type":"large","name":"Djibouti-Ambouli Airport","zh":"吉布提-安布利国际机场","zhHant":"吉布提-安布利國際機場","city":{"name":"Djibouti","zh":"吉布提","zhHant":"吉布提"},"position":[43.1595,11.5473]}
+  "JIB": {"icao":"HDAM","type":"large","name":"Djibouti-Ambouli Airport","zh":"吉布提-安布利国际机场","zhHant":"吉布提-安布利國際機場","city":"dj-djibouti","position":[43.1595,11.5473]}
 }

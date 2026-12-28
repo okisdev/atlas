@@ -1,0 +1,10 @@
+{
+  "belgrade": {"name":"Belgrade","zh":"贝尔格莱德","zhHant":"貝爾格萊德","subdivision":"00","position":[20.466,44.8206],"wikidata":"Q3711"},
+  "cacak": {"name":"Čačak","zh":"查查克","zhHant":"查查克","subdivision":"17","position":[20.3301,43.8897],"wikidata":"Q208038"},
+  "kragujevac": {"name":"Kragujevac","zh":"克拉古耶瓦茨","zhHant":"克拉古耶瓦茨","subdivision":"12","position":[20.92,44.02],"wikidata":"Q167394"},
+  "kraljevo": {"name":"Kraljevo","zh":"克拉列沃","zhHant":"克拉列沃","subdivision":"18","position":[20.687,43.7234],"wikidata":"Q206317"},
+  "nis": {"name":"Niš","zh":"尼什","zhHant":"尼什","subdivision":"20","position":[21.9,43.3304],"wikidata":"Q129259"},
+  "novi-sad": {"name":"Novi Sad","zh":"诺维萨德","zhHant":"諾維薩德","subdivision":"06","position":[19.8499,45.2504],"wikidata":"Q55630"},
+  "subotica": {"name":"Subotica","zh":"苏博蒂察","zhHant":"蘇博蒂察","subdivision":"01","position":[19.68,46.07],"wikidata":"Q170287"},
+  "zrenjanin": {"name":"Zrenjanin","zh":"兹雷尼亚宁","zhHant":"茲雷尼亞寧","subdivision":"02","position":[20.3995,45.3786],"wikidata":"Q201125"}
+}

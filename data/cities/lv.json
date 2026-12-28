@@ -1,0 +1,8 @@
+{
+  "daugavpils": {"name":"Daugavpils","zh":"陶格夫匹尔斯","zhHant":"陶格夫匹爾斯","subdivision":"DGV","position":[26.51,55.88],"wikidata":"Q80021"},
+  "jelgava": {"name":"Jelgava","zh":"叶尔加瓦","zhHant":"葉爾加瓦","subdivision":"JEL","position":[23.7128,56.6527],"wikidata":"Q179830"},
+  "liepaga": {"name":"Liepaga","zh":"利耶帕亚","zhHant":"利耶帕亞","subdivision":"LPX","position":[21.01,56.51],"wikidata":"Q167668"},
+  "rezekne": {"name":"Rēzekne","zh":"雷泽克内","zhHant":"雷澤克內","subdivision":"REZ","position":[27.3166,56.5],"wikidata":"Q180379"},
+  "riga": {"name":"Riga","zh":"里加","zhHant":"里加","subdivision":"RIX","position":[24.1,56.95],"wikidata":"Q1773"},
+  "ventspils": {"name":"Ventspils","zh":"文茨皮尔斯","zhHant":"文茨皮爾斯","subdivision":"VEN","position":[21.5606,57.3899],"wikidata":"Q104036"}
+}

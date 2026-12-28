@@ -1,10 +1,10 @@
 {
-  "AZS": {"icao":"MDCY","type":"medium","name":"Samaná El Catey International Airport","zh":"萨马纳埃尔卡泰国际机场","zhHant":"山美納","city":{"name":"Samana","zh":"萨马纳","zhHant":"薩馬納"},"position":[-69.7374,19.2693]},
-  "BRX": {"icao":"MDBH","type":"medium","name":"Maria Montez International Airport","zh":"巴拉奥纳机场","zhHant":"巴拉奧納機場","city":{"name":"Barahona","zh":"巴拉奥纳","zhHant":"巴拉奧納"},"position":[-71.1204,18.2515]},
-  "JBQ": {"icao":"MDJB","type":"medium","name":"La Isabela International Airport","zh":"伊莎贝拉国际机场","zhHant":"伊莎貝拉國際機場","city":{"name":"Santo Domingo","zh":"圣多明各","zhHant":"聖多明哥"},"position":[-69.9856,18.5725]},
-  "LRM": {"icao":"MDLR","type":"large","name":"Casa De Campo International Airport","zh":"罗马纳国际机场","zhHant":"羅馬納國際機場","city":{"name":"La Romana","zh":"拉罗马纳","zhHant":"拉羅馬納"},"position":[-68.9111,18.4522]},
-  "POP": {"icao":"MDPP","type":"medium","name":"Gregorio Luperon International Airport","zh":"格雷戈里奥卢佩龙国际机场","zhHant":"聖斐利-銀港","city":{"name":"Puerto Plata","zh":"普拉塔港","zhHant":"聖斐利-銀港"},"position":[-70.57,19.7579]},
-  "PUJ": {"icao":"MDPC","type":"large","name":"Punta Cana International Airport","zh":"蓬塔卡纳国际机场","zhHant":"蓬塔卡納國際機場","city":{"name":"Punta Cana","zh":"蓬塔卡纳","zhHant":"蓬塔卡納"},"position":[-68.3646,18.5671]},
-  "SDQ": {"icao":"MDSD","type":"large","name":"Las Américas International Airport","zh":"圣多明各机场","zhHant":"聖多明各機場","city":{"name":"Santo Domingo","zh":"圣多明各","zhHant":"聖多明哥"},"position":[-69.6689,18.4297]},
-  "STI": {"icao":"MDST","type":"large","name":"Cibao International Airport","zh":"锡瓦奥国际机场","zhHant":"錫瓦奧國際機場","city":{"name":"Santiago","zh":"圣地亚哥","zhHant":"聖地亞哥"},"position":[-70.6044,19.4041]}
+  "AZS": {"icao":"MDCY","type":"medium","name":"Samaná El Catey International Airport","zh":"萨马纳埃尔卡泰国际机场","zhHant":"山美納","city":"do-samana","position":[-69.7374,19.2693]},
+  "BRX": {"icao":"MDBH","type":"medium","name":"Maria Montez International Airport","zh":"巴拉奥纳机场","zhHant":"巴拉奧納機場","city":"do-barahona","position":[-71.1204,18.2515]},
+  "JBQ": {"icao":"MDJB","type":"medium","name":"La Isabela International Airport","zh":"伊莎贝拉国际机场","zhHant":"伊莎貝拉國際機場","city":"do-santo-domingo","position":[-69.9856,18.5725]},
+  "LRM": {"icao":"MDLR","type":"large","name":"Casa De Campo International Airport","zh":"罗马纳国际机场","zhHant":"羅馬納國際機場","city":"do-la-romana","position":[-68.9111,18.4522]},
+  "POP": {"icao":"MDPP","type":"medium","name":"Gregorio Luperon International Airport","zh":"格雷戈里奥卢佩龙国际机场","zhHant":"聖斐利-銀港","city":"do-puerto-plata","position":[-70.57,19.7579]},
+  "PUJ": {"icao":"MDPC","type":"large","name":"Punta Cana International Airport","zh":"蓬塔卡纳国际机场","zhHant":"蓬塔卡納國際機場","city":"do-punta-cana","position":[-68.3646,18.5671]},
+  "SDQ": {"icao":"MDSD","type":"large","name":"Las Américas International Airport","zh":"圣多明各机场","zhHant":"聖多明各機場","city":"do-santo-domingo","position":[-69.6689,18.4297]},
+  "STI": {"icao":"MDST","type":"large","name":"Cibao International Airport","zh":"锡瓦奥国际机场","zhHant":"錫瓦奧國際機場","city":"do-santiago","position":[-70.6044,19.4041]}
 }

@@ -1,0 +1,6 @@
+{
+  "futuna-island": {"name":"Futuna Island","zh":"富图纳岛","zhHant":"富圖納島","position":[170.2167,-19.5333],"wikidata":"Q543031"},
+  "longana": {"name":"Longana","zh":"隆阿纳","zhHant":"隆阿納","subdivision":"PAM","position":[167.9672,-15.3056],"wikidata":"Q2636329"},
+  "luganville": {"name":"Luganville","zh":"卢甘维尔","zhHant":"盧甘維爾","subdivision":"SAM","position":[167.1766,-15.5126],"wikidata":"Q876557"},
+  "port-vila": {"name":"Port Vila","zh":"维拉港","zhHant":"維拉港","subdivision":"SEE","position":[168.3166,-17.7334],"wikidata":"Q37806"}
+}

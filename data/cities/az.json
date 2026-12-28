@@ -1,0 +1,19 @@
+{
+  "agdam": {"name":"Agdam","zh":"阿格达姆","zhHant":"阿格達姆","subdivision":"TOV","position":[45.5564,40.9053],"wikidata":"Q4056804"},
+  "baku": {"name":"Baku","zh":"巴库","zhHant":"巴庫","subdivision":"BA","position":[49.8603,40.3972],"wikidata":"Q9248"},
+  "gadabay": {"name":"Gadabay","zh":"凯达贝克","zhHant":"凱達貝克","subdivision":"GAD","position":[45.8161,40.5656],"wikidata":"Q2352160"},
+  "ganja": {"name":"Ganja","zh":"占贾","zhHant":"佔賈","subdivision":"GA","position":[46.35,40.685],"wikidata":"Q131290"},
+  "goranboy": {"name":"Goranboy","zh":"戈兰博伊","zhHant":"戈蘭博伊","subdivision":"GOR","position":[46.7897,40.6103],"wikidata":"Q2352148"},
+  "goycay": {"name":"Goycay","zh":"盖奥克恰伊","zhHant":"蓋奧克恰伊","subdivision":"GOY","position":[47.7406,40.6534],"wikidata":"Q1822209"},
+  "kapan": {"name":"Kapan","zh":"卡潘","zhHant":"卡潘","subdivision":"ZAN","position":[46.415,39.2015],"wikidata":"Q31583"},
+  "lankaran": {"name":"Lankaran","zh":"连科兰","zhHant":"連科蘭","subdivision":"LA","position":[48.8511,38.754],"wikidata":"Q228811"},
+  "nakhchivan": {"name":"Nakhchivan","zh":"纳希切万","zhHant":"納希切萬","subdivision":"NX","position":[45.4122,39.2092],"wikidata":"Q230104"},
+  "oguz": {"name":"Oğuz","zh":"奥古兹","zhHant":"奧古茲","subdivision":"OGU","position":[47.4583,41.0708],"wikidata":"Q1017630"},
+  "qabala": {"name":"Qabala","zh":"盖贝莱","zhHant":"蓋貝萊","subdivision":"QAB","position":[47.8458,40.9814],"wikidata":"Q244236"},
+  "saki": {"name":"Saki","zh":"舍基","zhHant":"舍基","subdivision":"SA","position":[47.1705,41.1923],"wikidata":"Q234783"},
+  "sirvan": {"name":"Şirvan","zh":"希尔万","zhHant":"希爾萬","subdivision":"SR","position":[48.9203,39.9323],"wikidata":"Q241116"},
+  "stepanakert": {"name":"Stepanakert","zh":"斯捷潘纳克特","zhHant":"斯捷潘納克特","subdivision":"XA","position":[46.752,39.8156],"wikidata":"Q129352"},
+  "sumqayt": {"name":"Sumqayt","zh":"苏姆盖特","zhHant":"蘇姆蓋特","subdivision":"SM","position":[49.63,40.58],"wikidata":"Q179833"},
+  "tovuz": {"name":"Tovuz","zh":"塔乌兹","zhHant":"塔烏茲","subdivision":"TOV","position":[45.6289,40.9922],"wikidata":"Q1026084"},
+  "yevlax": {"name":"Yevlax","zh":"叶夫拉赫","zhHant":"葉夫拉赫","subdivision":"YEV","position":[47.15,40.6172],"wikidata":"Q175459"}
+}

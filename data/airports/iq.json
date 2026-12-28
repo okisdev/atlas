@@ -1,8 +1,8 @@
 {
-  "BGW": {"icao":"ORBI","type":"large","name":"Baghdad International Airport","zh":"巴格达国际机场","zhHant":"巴格達國際機場","city":{"name":"Baghdad","zh":"巴格达","zhHant":"巴格達"},"position":[44.2346,33.2625]},
-  "BSR": {"icao":"ORMM","type":"large","name":"Basra International Airport","zh":"巴士拉国际机场","zhHant":"巴斯拉國際機場","city":{"name":"Basra","zh":"巴士拉","zhHant":"巴斯拉"},"position":[47.6621,30.5491]},
-  "EBL": {"icao":"ORER","type":"large","name":"Erbil International Airport","zh":"埃尔比勒国际机场","zhHant":"埃爾比勒國際機場","city":{"name":"Erbil","zh":"埃尔比勒","zhHant":"艾比爾"},"position":[43.9466,36.236]},
-  "ISU": {"icao":"ORSJ","type":"medium","name":"Jalal Talabani International Airport","zh":"苏莱曼尼亚机场","zhHant":"蘇萊曼尼亞國際機場機場","city":{"name":"Sulaymaniyah","zh":"苏莱曼尼亚","zhHant":"蘇萊曼尼亞"},"position":[45.3151,35.5605]},
-  "KIK": {"icao":"ORKK","type":"large","name":"Kirkuk International Airport","zh":"基尔库克国际机场","zhHant":"基爾庫克國際機場","city":{"name":"Kirkuk","zh":"基尔库克","zhHant":"基爾庫克"},"position":[44.3489,35.4695]},
-  "NJF": {"icao":"ORNI","type":"large","name":"Al Najaf International Airport","zh":"纳杰夫国际机场","zhHant":"納傑夫國際機場","city":{"name":"Najaf","zh":"纳杰夫","zhHant":"納傑夫"},"position":[44.405,31.9911]}
+  "BGW": {"icao":"ORBI","type":"large","name":"Baghdad International Airport","zh":"巴格达国际机场","zhHant":"巴格達國際機場","city":"iq-baghdad","position":[44.2346,33.2625]},
+  "BSR": {"icao":"ORMM","type":"large","name":"Basra International Airport","zh":"巴士拉国际机场","zhHant":"巴斯拉國際機場","city":"iq-basra","position":[47.6621,30.5491]},
+  "EBL": {"icao":"ORER","type":"large","name":"Erbil International Airport","zh":"埃尔比勒国际机场","zhHant":"埃爾比勒國際機場","city":"iq-erbil","position":[43.9466,36.236]},
+  "ISU": {"icao":"ORSJ","type":"medium","name":"Jalal Talabani International Airport","zh":"苏莱曼尼亚机场","zhHant":"蘇萊曼尼亞國際機場機場","city":"iq-sulaymaniyah","position":[45.3151,35.5605]},
+  "KIK": {"icao":"ORKK","type":"large","name":"Kirkuk International Airport","zh":"基尔库克国际机场","zhHant":"基爾庫克國際機場","city":"iq-kirkuk","position":[44.3489,35.4695]},
+  "NJF": {"icao":"ORNI","type":"large","name":"Al Najaf International Airport","zh":"纳杰夫国际机场","zhHant":"納傑夫國際機場","city":"iq-najaf","position":[44.405,31.9911]}
 }

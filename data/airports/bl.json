@@ -1,3 +1,3 @@
 {
-  "SBH": {"icao":"TFFJ","type":"medium","name":"St. Jean Airport","zh":"圣巴泰勒米机场","zhHant":"聖巴泰勒米機場","city":{"name":"Saint Barthélemy","zh":"圣巴泰勒米","zhHant":"聖巴泰勒米"},"position":[-62.8433,17.9044]}
+  "SBH": {"icao":"TFFJ","type":"medium","name":"St. Jean Airport","zh":"圣巴泰勒米机场","zhHant":"聖巴泰勒米機場","city":"bl-saint-barthelemy","position":[-62.8433,17.9044]}
 }

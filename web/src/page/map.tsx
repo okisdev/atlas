@@ -8,7 +8,7 @@ import {
 } from 'maplibre-gl';
 import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useRef, useState } from 'react';
-import type { Airport } from 'atlas-pipeline/formats';
+import type { Airport, Names } from 'atlas-pipeline/formats';
 import { placeName, sizeOf } from './directory.ts';
 import type { Kind } from './kinds.ts';
 import { useWords } from './language.ts';
@@ -33,6 +33,10 @@ const room = () =>
     ? { top: 64, right: 24, bottom: innerHeight * 0.55, left: 24 }
     : { top: 72, right: 72, bottom: Math.min(400, innerHeight * 0.42), left: 72 };
 
+export interface Spot extends Names {
+  position: [longitude: number, latitude: number];
+}
+
 interface WorldMapProps {
   /** What each place holds, drawn as a number when `counted`. */
   totals: Map<string, number>;
@@ -42,8 +46,8 @@ interface WorldMapProps {
   /** The places to color, which a search moves through without moving the map. */
   lit: string[];
   airports: Airport[];
-  /** The open airport. */
-  airport: Airport | undefined;
+  /** The open point: an airport, a city or where an address is. */
+  spot: Spot | undefined;
   onAirport: (airport: Airport) => void;
   layers: Kind['layers'];
   onPlace: (code: string | undefined) => void;
@@ -88,11 +92,24 @@ const airportsOf = (airports: Airport[]): GeoJSON.FeatureCollection => ({
   }),
 });
 
+const spotOf = (spot: Spot | undefined): GeoJSON.FeatureCollection => ({
+  type: 'FeatureCollection',
+  features: spot
+    ? [
+        {
+          type: 'Feature',
+          properties: { name: spot.name, zh: spot.zh, zhHant: spot.zhHant },
+          geometry: { type: 'Point', coordinates: spot.position },
+        },
+      ]
+    : [],
+});
+
 export default function WorldMap({
   totals,
   counted,
   airports,
-  airport,
+  spot,
   onAirport,
   chosen,
   lit,
@@ -216,8 +233,8 @@ export default function WorldMap({
         map!.setLayoutProperty(layer, 'visibility', layers?.includes(layer) ? 'visible' : 'none');
   }, [map, ready, layers]);
   useEffect(() => {
-    if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(airportsOf(airport ? [airport] : []));
-  }, [map, ready, airport]);
+    if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(spotOf(spot));
+  }, [map, ready, spot]);
 
   const colored = lit.join(' ');
   useEffect(() => {
@@ -233,8 +250,8 @@ export default function WorldMap({
   useEffect(() => {
     if (!map) return;
     const motion = { duration: still.matches ? 0 : 900 };
-    const frames = airport
-      ? [[...airport.position, ...airport.position]]
+    const frames = spot
+      ? [[...spot.position, ...spot.position]]
       : key
           .split(' ')
           .flatMap((code) => byCode.get(code) ?? [])
@@ -248,7 +265,7 @@ export default function WorldMap({
       Math.max(...frames.map(([, , , north]) => north)),
     ];
     map.fitBounds(bounds, { padding: room(), maxZoom: 8, ...motion });
-  }, [map, key, airport]);
+  }, [map, key, spot]);
 
   return <div className="map" ref={element} />;
 }

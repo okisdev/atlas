@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { placeFiles } from 'atlas-pipeline/places';
 import { readNames, readTable } from 'atlas-pipeline/snapshot';
 import { lookupFiles } from 'atlas-pipeline/tables';
 import worker from '../src/worker/index.ts';
@@ -11,6 +12,34 @@ const table = '10.0.0.128,10.0.1.127,64500,"Example, Inc."\n255.255.255.0,255.25
 const services = readTable('10.0.1.0,10.0.1.0,example');
 const files = lookupFiles([countries, readTable(table), services], readNames(table), [
   { id: 'example-mobile', asns: [64500] },
+]);
+
+const table4 = JSON.stringify({
+  family: 4,
+  places: [
+    ['hk', null, 'Central', 114.16, 22.2836],
+    ['sg', '01', 'Singapore', 103.85, 1.29],
+  ],
+  rows: [
+    ['0', null],
+    ['0a', 0],
+    ['0a0001c', 1],
+    ['0a0002', null],
+  ],
+});
+const table6 = JSON.stringify({
+  family: 6,
+  places: [['jp', '13', 'Ome', 139.27, 35.78]],
+  rows: [
+    ['0', null],
+    ['20010db8', 0],
+  ],
+});
+const located = new Map([
+  ...files,
+  ...placeFiles(`${table4}\n${table6}\n`, [
+    { id: 'hk-hong-kong', region: 'hk', name: 'Hong Kong', zh: '香港', zhHant: '香港', position: [114.1831, 22.3069] },
+  ]),
 ]);
 
 const assets = (entries) => ({
@@ -45,7 +74,7 @@ for (const [address, answer] of Object.entries({
     const response = await ask(address);
     assert.equal(response.status, 200);
     assert.equal(response.headers.get('Access-Control-Allow-Origin'), '*');
-    assert.deepEqual(await response.json(), { ip: address, ...answer });
+    assert.deepEqual(await response.json(), { ip: address, ...answer, place: null });
   });
 }
 
@@ -88,4 +117,32 @@ test('every chunk is reached at its edges', async () => {
     const at = `0.0.${(index * 2) >> 8}.${(index * 2) & 255}`;
     assert.equal((await (await ask(at, { entries })).json()).asn, index, at);
   }
+});
+
+test('a place counts only in the country of the address', async () => {
+  const placeOf = async (address) => (await (await ask(address, { entries: located })).json()).place;
+  const central = { name: 'Central', subdivision: null, city: 'hk-hong-kong', position: [114.16, 22.2836] };
+  assert.deepEqual(await placeOf('10.0.0.0'), central);
+  assert.deepEqual(await placeOf('10.0.0.255'), central);
+  assert.equal(await placeOf('10.0.1.0'), null, 'the table of places says hk and the address tables sg');
+  assert.equal((await placeOf('10.0.1.192')).name, 'Singapore');
+  assert.equal(await placeOf('10.0.2.0'), null);
+  assert.deepEqual(await placeOf('2001:db8::1'), {
+    name: 'Ome',
+    subdivision: '13',
+    city: null,
+    position: [139.27, 35.78],
+  });
+});
+
+test('an index and its chunks carry one version, which changes with the cuts only', () => {
+  const versions = (entries) => new Set([...entries.values()].map((text) => JSON.parse(text).version));
+  const rows = (value, first = 1n) => [{ family: 4, first, last: 9n, value }];
+  const [version] = versions(files);
+  assert.match(version, /^[0-9a-f]{12}$/);
+  assert.equal(versions(files).size, 1);
+  assert.deepEqual(
+    versions(lookupFiles([[], rows('1'), []], new Map(), [])),
+    versions(lookupFiles([[], rows('2'), []], new Map(), [])),
+  );
 });

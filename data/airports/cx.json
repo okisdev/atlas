@@ -1,3 +1,3 @@
 {
-  "XCH": {"icao":"YPXM","type":"medium","name":"Christmas Island International Airport","zh":"圣诞岛机场","zhHant":"聖誕島機場","city":{"name":"Christmas Island","zh":"圣诞岛","zhHant":"聖誕島"},"position":[105.6911,-10.4504]}
+  "XCH": {"icao":"YPXM","type":"medium","name":"Christmas Island International Airport","zh":"圣诞岛机场","zhHant":"聖誕島機場","city":"cx-christmas-island","position":[105.6911,-10.4504]}
 }

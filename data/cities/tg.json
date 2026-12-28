@@ -1,0 +1,9 @@
+{
+  "atakpame": {"name":"Atakpamé","zh":"阿塔帕梅","zhHant":"阿塔帕梅","subdivision":"P","position":[1.12,7.53],"wikidata":"Q126124"},
+  "bassar": {"name":"Bassar","zh":"巴萨","zhHant":"巴薩","subdivision":"K","position":[0.789,9.261],"wikidata":"Q810474"},
+  "kpalime": {"name":"Kpalimé","zh":"帕利梅","zhHant":"帕利梅","subdivision":"P","position":[0.63,6.9004],"wikidata":"Q995413"},
+  "lome": {"name":"Lomé","zh":"洛美","zhHant":"洛美","subdivision":"M","position":[1.2208,6.1339],"wikidata":"Q3792"},
+  "mango": {"name":"Mango","zh":"曼戈","zhHant":"曼戈","subdivision":"S","position":[0.4708,10.3596],"wikidata":"Q1392195"},
+  "sokode": {"name":"Sokodé","zh":"索科德","zhHant":"索科德","subdivision":"C","position":[1.15,8.9905],"wikidata":"Q845097"},
+  "sotouboua": {"name":"Sotouboua","zh":"索图布阿","zhHant":"索圖布阿","subdivision":"C","position":[0.985,8.557],"wikidata":"Q1120978"}
+}

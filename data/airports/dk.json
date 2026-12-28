@@ -1,13 +1,13 @@
 {
-  "AAL": {"icao":"EKYT","type":"large","name":"Aalborg Airport","zh":"奥尔堡机场","zhHant":"奧爾堡機場","city":{"name":"Aalborg","zh":"奥尔堡","zhHant":"奧爾堡"},"position":[9.8499,57.0948]},
-  "AAR": {"icao":"EKAH","type":"large","name":"Aarhus Airport","zh":"奥胡斯机场","zhHant":"奧胡斯機場","city":{"name":"Aarhus","zh":"奥胡斯","zhHant":"奧胡斯"},"position":[10.6183,56.3033]},
-  "BLL": {"icao":"EKBI","type":"large","name":"Billund Airport","zh":"比隆机场","zhHant":"比隆機場","city":{"name":"Billund","zh":"比隆","zhHant":"比隆"},"position":[9.157,55.7403]},
-  "BYR": {"icao":"EKLS","type":"small","name":"Læsø Airport","zh":"莱斯机场","zhHant":"萊斯機場","city":{"name":"Læsø","zh":"莱斯岛","zhHant":"萊斯島"},"position":[11.0001,57.2772]},
-  "CPH": {"icao":"EKCH","type":"hub","name":"Copenhagen Kastrup Airport","zh":"哥本哈根凯斯楚普机场","zhHant":"哥本哈根凱斯楚普機場","city":{"name":"Copenhagen","zh":"哥本哈根","zhHant":"哥本哈根"},"position":[12.656,55.6179]},
-  "EBJ": {"icao":"EKEB","type":"medium","name":"Esbjerg Airport","zh":"埃斯比约机场","zhHant":"埃斯比約機場","city":{"name":"Esbjerg","zh":"埃斯比约","zhHant":"埃斯比約"},"position":[8.5534,55.5259]},
+  "AAL": {"icao":"EKYT","type":"large","name":"Aalborg Airport","zh":"奥尔堡机场","zhHant":"奧爾堡機場","city":"dk-aalborg","position":[9.8499,57.0948]},
+  "AAR": {"icao":"EKAH","type":"large","name":"Aarhus Airport","zh":"奥胡斯机场","zhHant":"奧胡斯機場","city":"dk-aarhus","position":[10.6183,56.3033]},
+  "BLL": {"icao":"EKBI","type":"large","name":"Billund Airport","zh":"比隆机场","zhHant":"比隆機場","city":"dk-billund","position":[9.157,55.7403]},
+  "BYR": {"icao":"EKLS","type":"small","name":"Læsø Airport","zh":"莱斯机场","zhHant":"萊斯機場","city":"dk-laeso","position":[11.0001,57.2772]},
+  "CPH": {"icao":"EKCH","type":"hub","name":"Copenhagen Kastrup Airport","zh":"哥本哈根凯斯楚普机场","zhHant":"哥本哈根凱斯楚普機場","city":"dk-copenhagen","position":[12.656,55.6179]},
+  "EBJ": {"icao":"EKEB","type":"medium","name":"Esbjerg Airport","zh":"埃斯比约机场","zhHant":"埃斯比約機場","city":"dk-esbjerg","position":[8.5534,55.5259]},
   "KRP": {"icao":"EKKA","type":"medium","name":"Midtjyllands Airport","zh":"中日德兰机场","zhHant":"中日德蘭機場","city":{"name":"Karup","zh":"卡鲁普","zhHant":"卡魯普"},"position":[9.1043,56.2971]},
-  "ODE": {"icao":"EKOD","type":"large","name":"Odense Hans Christian Andersen Airport","zh":"欧登塞机场","zhHant":"歐登塞機場","city":{"name":"Odense","zh":"欧登塞","zhHant":"歐登塞"},"position":[10.3272,55.4753]},
-  "RKE": {"icao":"EKRK","type":"medium","name":"Copenhagen Roskilde Airport","zh":"哥本哈根罗斯基勒机场","zhHant":"哥本哈根羅斯基勒機場","city":{"name":"Copenhagen","zh":"哥本哈根","zhHant":"哥本哈根"},"position":[12.1314,55.5856]},
-  "RNN": {"icao":"EKRN","type":"medium","name":"Bornholm Airport","zh":"波恩霍姆岛机场","zhHant":"波恩霍姆島機場","city":{"name":"Bornholm","zh":"博恩霍尔姆岛","zhHant":"波恩霍姆島"},"position":[14.7596,55.0633]},
-  "SGD": {"icao":"EKSB","type":"medium","name":"Sønderborg Airport","zh":"森讷堡机场","zhHant":"森訥堡機場","city":{"name":"Sønderborg","zh":"森讷堡","zhHant":"森訥堡"},"position":[9.7917,54.9644]}
+  "ODE": {"icao":"EKOD","type":"large","name":"Odense Hans Christian Andersen Airport","zh":"欧登塞机场","zhHant":"歐登塞機場","city":"dk-odense","position":[10.3272,55.4753]},
+  "RKE": {"icao":"EKRK","type":"medium","name":"Copenhagen Roskilde Airport","zh":"哥本哈根罗斯基勒机场","zhHant":"哥本哈根羅斯基勒機場","city":"dk-copenhagen","position":[12.1314,55.5856]},
+  "RNN": {"icao":"EKRN","type":"medium","name":"Bornholm Airport","zh":"波恩霍姆岛机场","zhHant":"波恩霍姆島機場","city":"dk-bornholm","position":[14.7596,55.0633]},
+  "SGD": {"icao":"EKSB","type":"medium","name":"Sønderborg Airport","zh":"森讷堡机场","zhHant":"森訥堡機場","city":"dk-sonderborg","position":[9.7917,54.9644]}
 }

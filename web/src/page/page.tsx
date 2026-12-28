@@ -7,7 +7,7 @@ import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
 import { readAddress } from '../lookup/address.ts';
 import type { Hit } from '../search/hit.ts';
 import { isQuery } from '../search/text.ts';
-import { Address, readHolder, useAsked } from './address.tsx';
+import { Address, locate, readHolder, useAsked } from './address.tsx';
 import { operators } from './directory.ts';
 import { Contacts, Files } from './files.tsx';
 import { useFound } from './find.ts';
@@ -16,7 +16,7 @@ import { Institution, readInstitution } from './institution.tsx';
 import { useKeys } from './keys.ts';
 import { AIRPORT, ALL_KINDS, kindOf, TRAVEL } from './kinds.ts';
 import { choose, useWords } from './language.ts';
-import { AirportCard, Kinds, Listing, Profile } from './panel.tsx';
+import { AirportCard, CityCard, Kinds, Listing, Profile } from './panel.tsx';
 import { Failed, Looking, None } from './none.tsx';
 import { useQuery } from './query.ts';
 import { LIST, placesOf, Results, rowId } from './results.tsx';
@@ -77,11 +77,23 @@ export function Page() {
     () => (here.airport ? directory?.airports.find(({ iata }) => iata === here.airport) : undefined),
     [directory, here.airport],
   );
+  const city = useMemo(
+    () => (here.city ? directory?.cities.find(({ id }) => id === here.city) : undefined),
+    [directory, here.city],
+  );
   const kind = ALL_KINDS.find(({ id }) => id === here.kind);
   const ip = here.ip && readAddress(here.ip)?.ip;
   const bic = here.bic && /^[A-Z\d]{4}[A-Z]{2}[A-Z\d]{2}$/.test(here.bic) ? here.bic : undefined;
   const holder = useAsked(ip, readHolder);
   const institution = useAsked(bic, readInstitution);
+  const located = ip ? holder.value : undefined;
+  const spot = useMemo(() => {
+    if (!located || !directory) return airport ?? city;
+    const { place, city: near } = locate(located, directory);
+    if (!place) return;
+    const { name, zh, zhHant } = near ?? { name: place.name, zh: place.name, zhHant: place.name };
+    return { name, zh, zhHant, position: place.position };
+  }, [directory, airport, city, located]);
 
   useEffect(() => {
     import('virtual:directory').then(
@@ -190,6 +202,8 @@ export function Page() {
     <Institution {...shared} bic={bic} asked={institution} />
   ) : airport ? (
     <AirportCard {...shared} airport={airport} />
+  ) : city ? (
+    <CityCard {...shared} city={city} />
   ) : brand ? (
     <Profile {...shared} brand={brand} />
   ) : kind ? (
@@ -203,10 +217,11 @@ export function Page() {
     here.type,
     here.id,
     here.airport,
+    here.city,
     ip,
     bic,
     here.data,
-    here.airport || here.data === 'contacts' ? 'deeper' : undefined,
+    here.airport || here.city || here.data === 'contacts' ? 'deeper' : undefined,
   ];
   const searching = Boolean(directory ? found : query.trim());
   const view = !content ? undefined : searching ? 'search' : `at ${steps.join(' ')}`;
@@ -229,7 +244,7 @@ export function Page() {
             totals={totals}
             counted={Boolean(kind) && !brand && !here.place}
             airports={directory.airports}
-            airport={airport}
+            spot={spot}
             onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
             chosen={chosen}
             lit={hits.length ? placesOf(hits[current]) : chosen}

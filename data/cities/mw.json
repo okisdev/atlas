@@ -1,0 +1,22 @@
+{
+  "blantyre": {"name":"Blantyre","zh":"布兰太尔","zhHant":"布蘭太爾","subdivision":"BL","position":[34.9899,-15.79],"wikidata":"Q188693"},
+  "chiradzulu": {"name":"Chiradzulu","zh":"奇拉祖卢","zhHant":"奇拉祖盧","subdivision":"CR","position":[35.1833,-15.7],"wikidata":"Q1022529"},
+  "chiromo": {"name":"Chiromo","zh":"奇罗莫","zhHant":"奇羅莫","subdivision":"NS","position":[35.1332,-16.55],"wikidata":"Q5101966"},
+  "chitipa": {"name":"Chitipa","zh":"奇蒂帕","zhHant":"奇蒂帕","subdivision":"CT","position":[33.2666,-9.7162],"wikidata":"Q1074915"},
+  "dedza": {"name":"Dedza","zh":"代扎","zhHant":"代扎","subdivision":"DE","position":[34.3333,-14.3667],"wikidata":"Q1182266"},
+  "karonga": {"name":"Karonga","zh":"卡龙加","zhHant":"卡龍加","subdivision":"CT","position":[33.9333,-9.9329],"wikidata":"Q1022512"},
+  "lilongwe": {"name":"Lilongwe","zh":"利隆圭","zhHant":"利隆圭","subdivision":"LI","position":[33.7833,-13.9833],"wikidata":"Q3876"},
+  "machinga": {"name":"Machinga","zh":"马钦加","zhHant":"馬欽加","subdivision":"MH","position":[35.5167,-14.9667],"wikidata":"Q12810684"},
+  "mangochi": {"name":"Mangochi","zh":"曼戈切","zhHant":"曼戈切","subdivision":"MG","position":[35.27,-14.4596],"wikidata":"Q1890257"},
+  "mchinji": {"name":"Mchinji","zh":"姆钦吉","zhHant":"姆欽吉","subdivision":"MC","position":[32.9,-13.8],"wikidata":"Q1188150"},
+  "mulanje": {"name":"Mulanje","zh":"姆兰杰","zhHant":"姆蘭傑","subdivision":"MU","position":[35.5,-16.0333],"wikidata":"Q1865092"},
+  "mwanza": {"name":"Mwanza","zh":"姆万扎","zhHant":"姆萬扎","subdivision":"MW","position":[34.5167,-15.6167],"wikidata":"Q1416015"},
+  "mzimba": {"name":"Mzimba","zh":"姆津巴","zhHant":"姆津巴","subdivision":"MZ","position":[33.6,-11.9],"wikidata":"Q1666876"},
+  "mzuzu": {"name":"Mzuzu","zh":"姆祖祖","zhHant":"姆祖祖","subdivision":"MZ","position":[34.02,-11.46],"wikidata":"Q502216"},
+  "nkhata-bay": {"name":"Nkhata Bay","zh":"恩卡塔湾","zhHant":"恩卡塔灣","subdivision":"NB","position":[34.3,-11.5996],"wikidata":"Q1370650"},
+  "nkhotakota": {"name":"Nkhotakota","zh":"恩科塔科塔","zhHant":"恩科塔科塔","subdivision":"NK","position":[34.3,-12.9163],"wikidata":"Q1022510"},
+  "nsanje": {"name":"Nsanje","zh":"恩桑杰","zhHant":"恩桑傑","subdivision":"NS","position":[35.2667,-16.9167],"wikidata":"Q1939876"},
+  "ntcheu": {"name":"Ntcheu","zh":"恩彻乌","zhHant":"恩徹烏","subdivision":"NU","position":[34.6333,-14.8167],"wikidata":"Q1022517"},
+  "salima": {"name":"Salima","zh":"萨利马","zhHant":"薩利馬","subdivision":"SA","position":[34.4333,-13.7829],"wikidata":"Q979028"},
+  "zomba": {"name":"Zomba","zh":"松巴","zhHant":"松巴","subdivision":"ZO","position":[35.31,-15.39],"wikidata":"Q219117"}
+}

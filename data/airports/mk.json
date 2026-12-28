@@ -1,4 +1,4 @@
 {
-  "OHD": {"icao":"LWOH","type":"medium","name":"Ohrid St. Paul the Apostle Airport","zh":"奥赫里德圣使徒保罗机场","zhHant":"奧赫里德聖使徒保羅機場","city":{"name":"Ohrid","zh":"奥赫里德","zhHant":"奧赫里德"},"position":[20.7423,41.18]},
-  "SKP": {"icao":"LWSK","type":"large","name":"Skopje International Airport","zh":"斯科普里国际机场","zhHant":"斯科普里國際機場","city":{"name":"Skopje","zh":"斯科普里","zhHant":"斯科普里"},"position":[21.6226,41.9581]}
+  "OHD": {"icao":"LWOH","type":"medium","name":"Ohrid St. Paul the Apostle Airport","zh":"奥赫里德圣使徒保罗机场","zhHant":"奧赫里德聖使徒保羅機場","city":"mk-ohrid","position":[20.7423,41.18]},
+  "SKP": {"icao":"LWSK","type":"large","name":"Skopje International Airport","zh":"斯科普里国际机场","zhHant":"斯科普里國際機場","city":"mk-skopje","position":[21.6226,41.9581]}
 }

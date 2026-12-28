@@ -1,3 +1,3 @@
 {
-  "LUX": {"icao":"ELLX","type":"large","name":"Luxembourg-Findel International Airport","zh":"卢森堡机场","zhHant":"盧森堡-芬德爾國際機場機場","city":{"name":"Luxembourg","zh":"卢森堡","zhHant":"盧森堡"},"position":[6.2121,49.6268]}
+  "LUX": {"icao":"ELLX","type":"large","name":"Luxembourg-Findel International Airport","zh":"卢森堡机场","zhHant":"盧森堡-芬德爾國際機場機場","city":"lu-luxembourg","position":[6.2121,49.6268]}
 }

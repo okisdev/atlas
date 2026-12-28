@@ -1,0 +1,17 @@
+{
+  "babruysk": {"name":"Babruysk","zh":"博布鲁伊斯克","zhHant":"博布魯伊斯克","subdivision":"MA","position":[29.1928,53.1266],"wikidata":"Q207294"},
+  "baranavichy": {"name":"Baranavichy","zh":"巴拉诺维奇","zhHant":"巴拉諾維奇","subdivision":"BR","position":[26.0134,53.1368],"wikidata":"Q237655"},
+  "barysaw": {"name":"Barysaw","zh":"鲍里索夫","zhHant":"鮑里索夫","subdivision":"MI","position":[28.4922,54.226],"wikidata":"Q19313"},
+  "brest": {"name":"Brest","zh":"布列斯特","zhHant":"布列斯特","subdivision":"BR","position":[23.7,52.1],"wikidata":"Q140147"},
+  "gomel": {"name":"Gomel","zh":"戈梅利","zhHant":"戈梅利","subdivision":"HO","position":[31,52.43],"wikidata":"Q2678"},
+  "hrodna": {"name":"Hrodna","zh":"格罗德诺","zhHant":"格羅德諾","subdivision":"HR","position":[23.8341,53.6779],"wikidata":"Q181376"},
+  "lida": {"name":"Lida","zh":"利达","zhHant":"利達","subdivision":"HR","position":[25.2846,53.8885],"wikidata":"Q241475"},
+  "maladzyechna": {"name":"Maladzyechna","zh":"莫洛杰奇诺","zhHant":"莫洛傑奇諾","subdivision":"MI","position":[26.8653,54.3188],"wikidata":"Q201203"},
+  "mazyr": {"name":"Mazyr","zh":"莫济里","zhHant":"莫濟里","subdivision":"HO","position":[29.2722,52.046],"wikidata":"Q386487"},
+  "minsk": {"name":"Minsk","zh":"明斯克","zhHant":"明斯克","subdivision":"HM","position":[27.5647,53.9019],"wikidata":"Q2280"},
+  "mogilev": {"name":"Mogilev","zh":"莫吉廖夫","zhHant":"莫吉廖夫","subdivision":"MA","position":[30.3247,53.8985],"wikidata":"Q154835"},
+  "orsha": {"name":"Orsha","zh":"奥尔沙","zhHant":"奧爾沙","subdivision":"VI","position":[30.4215,54.5153],"wikidata":"Q208609"},
+  "pinsk": {"name":"Pinsk","zh":"平斯克","zhHant":"平斯克","subdivision":"BR","position":[26.0941,52.1279],"wikidata":"Q204150"},
+  "polatsk": {"name":"Polatsk","zh":"波洛茨克","zhHant":"波洛茨克","subdivision":"VI","position":[28.786,55.4894],"wikidata":"Q200797"},
+  "vitsyebsk": {"name":"Vitsyebsk","zh":"维捷布斯克","zhHant":"維捷布斯克","subdivision":"VI","position":[30.1853,55.1887],"wikidata":"Q102217"}
+}

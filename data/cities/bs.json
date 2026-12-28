@@ -1,0 +1,9 @@
+{
+  "andros-town": {"name":"Andros Town","zh":"安德罗斯","zhHant":"安德羅斯","subdivision":"NS","position":[-77.7894,24.7214],"wikidata":"Q1771818"},
+  "bimini": {"name":"Bimini","zh":"比米尼群岛","zhHant":"比米尼群島","position":[-79.25,25.7333],"wikidata":"Q863476"},
+  "freeport": {"name":"Freeport","zh":"弗里波特","zhHant":"弗里波特","subdivision":"WG","position":[-78.7,26.5333],"wikidata":"Q867573"},
+  "long-island": {"name":"Long Island","zh":"长岛","zhHant":"長島","subdivision":"LI","position":[-75.1,23.25],"wikidata":"Q890879"},
+  "marsh-harbour": {"name":"Marsh Harbour","zh":"马什港","zhHant":"馬什港","subdivision":"CO","position":[-77.0667,26.5333],"wikidata":"Q1337651"},
+  "nassau": {"name":"Nassau","zh":"拿骚","zhHant":"拿騷","position":[-77.35,25.0834],"wikidata":"Q2467"},
+  "treasure-cay": {"name":"Treasure Cay","zh":"特雷热礁","zhHant":"特雷熱礁","subdivision":"CO","position":[-77.2935,26.6764],"wikidata":"Q7836668"}
+}
