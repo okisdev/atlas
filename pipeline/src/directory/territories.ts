@@ -82,17 +82,18 @@ interface Found<Entry> {
   where: string;
 }
 
-/** Reads every entry of a folder that has a file for each territory. */
+/** Reads every entry of a folder that has a file for each territory, or for each of what `accepts` takes. */
 export function* readTerritories<Entry>(
   directory: string,
   folder: string,
   { fail }: Checks,
   accepts: (region: string) => boolean,
+  owner = 'a territory',
 ): Generator<Found<Entry>> {
   for (const file of readdirSync(join(directory, folder)).sort()) {
     const region = file.slice(0, -'.json'.length);
     if (!file.endsWith('.json') || !accepts(region)) {
-      fail(`data/${folder}/${file}: must be named after a territory`);
+      fail(`data/${folder}/${file}: must be named after ${owner}`);
       continue;
     }
     for (const [key, entry] of Object.entries<Entry>(JSON.parse(readFileSync(join(directory, folder, file), 'utf8')))) {

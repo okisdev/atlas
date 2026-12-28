@@ -14,7 +14,7 @@ export function loadSource(data: string) {
   const checks = validation();
   const directory = loadDirectory(data, checks);
   const networks = loadNetworks(join(data, 'generated/networks'), checks);
-  const { entries: subjects, bics } = loadSubjects(data, directory.brands, checks);
+  const { entries: subjects, bics, hotels } = loadSubjects(data, directory.brands, checks);
   const ids = new Set(directory.brands.map(({ id }) => id));
   for (const path of networks.keys()) {
     const [kind, id] = path.split('/');
@@ -24,5 +24,5 @@ export function loadSource(data: string) {
   const routing = loadRouting(join(data, 'routing'), directory.brands, networks, checks);
   const upstreams = loadUpstreams(data, checks);
   checks.finish();
-  return { upstreams, directory, subjects, bics, networks, routing };
+  return { upstreams, directory, subjects, bics, hotels, networks, routing };
 }

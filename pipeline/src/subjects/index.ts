@@ -6,6 +6,7 @@ import { banks } from './banks.ts';
 import { loadBics } from './bics.ts';
 import { carriers } from './carriers.ts';
 import { cities } from './cities.ts';
+import { loadHotels } from './hotels.ts';
 import type { Known, Subject } from './subject.ts';
 
 const subjects: { [Name in keyof Subjects]: Subject<Subjects[Name][number]> } = {
@@ -38,5 +39,5 @@ export function loadSubjects(directory: string, brands: Brand[], checks: Checks)
     ['cities', listed],
     ...Object.entries(others).map(([name, subject]) => [name, load(name, subject as Subject<unknown>)]),
   ]) as unknown as Subjects;
-  return { entries, bics };
+  return { entries, bics, hotels: loadHotels(directory, brands, checks) };
 }

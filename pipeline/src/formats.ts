@@ -109,6 +109,19 @@ export interface Institution {
   lei: string;
 }
 
+/** A hotel under the name of a brand. The published file of the brand lists them. */
+export interface Hotel extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
+  /** The code of the hotel group where it has one. */
+  id: string;
+  region: string;
+  city: string;
+  address?: string;
+  phone?: string;
+  /** Its own page. */
+  url?: string;
+  position: [longitude: number, latitude: number];
+}
+
 /** Where a stretch of addresses starts, with its territory, its AS number and its service. */
 export type LookupRow = [start: string, country: string | null, asn: string | null, service: string | null];
 export interface LookupChunk {
@@ -160,6 +173,10 @@ export interface PageDirectory extends PageSubjects {
   /** How many SWIFT codes each place has. */
   bics: Record<string, number>;
   callingCodes: CallingCode[];
+  /** How many hotels each brand has in each place. */
+  hotels: Record<string, Record<string, number>>;
+  /** The brands of a group with hotels, by the brand that stands for the group. */
+  groups: Record<string, string[]>;
   books: Record<string, number>;
   /** How many address ranges each place has. */
   networks: Record<string, number>;

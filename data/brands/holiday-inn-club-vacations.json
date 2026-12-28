@@ -1,0 +1,15 @@
+{
+  "name": "Holiday Inn Club Vacations",
+  "zh": "Holiday Inn Club Vacations",
+  "zhHant": "Holiday Inn Club Vacations",
+  "owner": "ihg",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "洲际旗下的分时度假",
+  "domains": [
+    "holidayinnclub.com"
+  ],
+  "statements": [
+    "^HOLIDAY INN CLUB\\b"
+  ]
+}
