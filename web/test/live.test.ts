@@ -15,7 +15,6 @@ const directory: PageDirectory = JSON.parse(readFileSync(new URL('../page.json',
 const asked: string[] = [];
 const { universities } = json('catalog/universities/names.json');
 const { hospitals } = json('catalog/hospitals/names.json');
-const { stations } = json('catalog/stations/names.json');
 const files = {
   readTable: async (name: string) => {
     asked.push(name);
@@ -26,9 +25,9 @@ const files = {
     asked.push(kind);
     return kind === 'hospitals' ? hospitals : universities;
   },
-  stationNames: async () => {
-    asked.push('stations');
-    return stations;
+  stationNames: async (shard: string) => {
+    asked.push(`stations ${shard}`);
+    return json(`catalog/stations/names/${shard}.json`).stations;
   },
   institutionsAt: async (place: string) => json(`catalog/bics/${place}.json`).bics,
 };
@@ -204,6 +203,9 @@ test('a station is found by its name in every language, its code and its territo
     ['首尔站', 'kr-q20415'],
     ['busan station korea', 'kr-q53118'],
     ['台北車站', 'tw-q700588'],
+    ['station of berlin hauptbahnhof', 'de-q1097'],
+    ['gare de lyon', 'fr-q614049'],
+    ['京南', 'cn-vnp'],
   ])
     assert.ok((await keys(text)).slice(0, 3).includes(`station ${id}`), `${text}: ${(await keys(text)).join(', ')}`);
   assert.deepEqual(

@@ -111,7 +111,10 @@ export interface Station extends Names {
 }
 /** What a search needs to know of a station. A Chinese name that repeats the English one is absent. */
 export type StationNames = Pick<Station, 'id' | 'region' | 'type' | 'code' | 'name' | 'local' | 'city'> &
-  Partial<Pick<Station, 'zh' | 'zhHant'>>;
+  Partial<Pick<Station, 'zh' | 'zhHant'>> & {
+    /** Its place among all of them, the best known first. */
+    rank: number;
+  };
 export interface Airport extends Names {
   iata: string;
   icao?: string;

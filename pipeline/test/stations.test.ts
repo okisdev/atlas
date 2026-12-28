@@ -44,6 +44,7 @@ const classes: Classes = {
 };
 const known = (own: Partial<Known> = {}): Known => ({
   classes: ['Q55488'],
+  countries: [],
   states: ['Q55654238'],
   position: [127, 37.5],
   labels: { en: 'Example Station (Seoul)', ko: '보기역' },

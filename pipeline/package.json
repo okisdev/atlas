@@ -4,6 +4,7 @@
   "type": "module",
   "exports": {
     "./formats": "./src/formats.ts",
+    "./names": "./src/names.ts",
     "./phones": "./src/directory/phones.ts",
     "./holders": "./src/networks/holders.ts",
     "./places": "./src/networks/places.ts",
