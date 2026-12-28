@@ -43,6 +43,7 @@ export const en = {
   region: 'Country or region',
   brands: (total: number) => count(total, 'brand', 'brands'),
   airports: (total: number) => count(total, 'airport', 'airports'),
+  hotels: (total: number) => count(total, 'hotel', 'hotels'),
   regions: (total: number) => count(total, 'region', 'regions'),
 
   website: 'Website',
@@ -53,6 +54,7 @@ export const en = {
   swiftCodes: (total: number) => count(total, 'SWIFT code', 'SWIFT codes'),
   legalName: 'Legal name',
   unknownCode: 'Nobody listed uses this code. Check it with the bank.',
+  address: 'Address',
   position: 'Position',
   city: 'City',
   near: 'Likely city',

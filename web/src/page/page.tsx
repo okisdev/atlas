@@ -13,6 +13,7 @@ import { Contacts, Files } from './files.tsx';
 import { useFound } from './find.ts';
 import { Fold } from './fold.tsx';
 import { Institution, readInstitution } from './institution.tsx';
+import { brandsOf, HotelCard, readHotels } from './hotels.tsx';
 import { useKeys } from './keys.ts';
 import { AIRPORT, ALL_KINDS, kindOf, TRAVEL } from './kinds.ts';
 import { choose, useWords } from './language.ts';
@@ -86,14 +87,16 @@ export function Page() {
   const bic = here.bic && /^[A-Z\d]{4}[A-Z]{2}[A-Z\d]{2}$/.test(here.bic) ? here.bic : undefined;
   const holder = useAsked(ip, readHolder);
   const institution = useAsked(bic, readInstitution);
+  const hotels = useAsked((directory && brand && brandsOf(directory, brand.id).join(' ')) || undefined, readHotels);
+  const hotel = here.hotel ? hotels.value?.find(({ id }) => id === here.hotel) : undefined;
   const located = ip ? holder.value : undefined;
   const spot = useMemo(() => {
-    if (!located || !directory) return airport ?? city;
+    if (!located || !directory) return hotel ?? airport ?? city;
     const { place, city: near } = locate(located, directory);
     if (!place) return;
     const { name, zh, zhHant } = near ?? { name: place.name, zh: place.name, zhHant: place.name };
     return { name, zh, zhHant, position: place.position };
-  }, [directory, airport, city, located]);
+  }, [directory, hotel, airport, city, located]);
 
   useEffect(() => {
     import('virtual:directory').then(
@@ -204,8 +207,10 @@ export function Page() {
     <AirportCard {...shared} airport={airport} />
   ) : city ? (
     <CityCard {...shared} city={city} />
+  ) : brand && hotel ? (
+    <HotelCard {...shared} brand={brand} hotel={hotel} />
   ) : brand ? (
-    <Profile {...shared} brand={brand} />
+    <Profile {...shared} brand={brand} hotels={hotels} />
   ) : kind ? (
     <Listing {...shared} kind={kind} />
   ) : (
@@ -218,6 +223,7 @@ export function Page() {
     here.id,
     here.airport,
     here.city,
+    hotel?.id,
     ip,
     bic,
     here.data,
@@ -245,6 +251,8 @@ export function Page() {
             counted={Boolean(kind) && !brand && !here.place}
             airports={directory.airports}
             spot={spot}
+            hotels={hotels.value}
+            onHotel={({ region, brand: id, id: code }) => visit({ place: region, id, hotel: code })}
             onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
             chosen={chosen}
             lit={hits.length ? placesOf(hits[current]) : chosen}

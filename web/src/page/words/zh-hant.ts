@@ -42,6 +42,7 @@ export const zhHant: Words = {
   region: '國家和地區',
   brands: (total) => `${number.format(total)} 家`,
   airports: (total) => `${number.format(total)} 個機場`,
+  hotels: (total) => `${number.format(total)} 家酒店`,
   regions: (total) => `${number.format(total)} 個地區`,
 
   website: '網站',
@@ -52,6 +53,7 @@ export const zhHant: Words = {
   swiftCodes: (total) => `${number.format(total)} 個 SWIFT 代碼`,
   legalName: '註冊名稱',
   unknownCode: '沒有收錄這個代碼，請向銀行核對。',
+  address: '地址',
   position: '位置',
   city: '城市',
   near: '大概位置',
