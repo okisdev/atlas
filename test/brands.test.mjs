@@ -235,6 +235,14 @@ test('a SWIFT code leads to one institution and keeps the notice of its table', 
   assert.deepEqual([hangSeng.name, hangSeng.local], ['HANG SENG BANK LIMITED', '恒生銀行有限公司']);
 });
 
+test('a bank has its SWIFT codes by territory', () => {
+  const { banks } = JSON.parse(files.get('catalog/banks.json'));
+  const holders = (bic) => banks.filter(({ bics }) => bics.includes(bic)).map(({ id, region }) => `${region} ${id}`);
+  assert.deepEqual(holders('HSBCHKHH'), ['hk hsbc-hk']);
+  assert.deepEqual(holders('WFBIUS6S'), ['us wells-fargo']);
+  assert.deepEqual(banks.filter(({ id }) => id === 'ing').map(({ region }) => region), ['nl', 'de', 'be']);
+});
+
 const airline = (rest) => ({ iata: ['ZZ'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
 const carrier = (rest) => ({ access: ['mobile'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
 
@@ -279,6 +287,9 @@ for (const [name, path, change, message] of [
   ['an airport without a city', 'airports/hk.json', (value) => { delete value.HKG.city; }, /city: must be an object/],
   ['a SWIFT code of another territory', 'bics/hk.json', (value) => { value.BKCHCNBJ = value.HSBCHKHH; }, /is not a code of hk/],
   ['a SWIFT code without an LEI', 'bics/hk.json', (value) => { delete value.HSBCHKHH.lei; }, /is not an LEI/],
+  ['a SWIFT code of an unknown id', 'banks.json', (value) => { value.nobody = { bics: ['HSBCHKHH'] }; }, /no service is called nobody/],
+  ['a SWIFT code outside the table without a source', 'banks.json', (value) => { value['hsbc-hk'].bics = ['ZZZZHKHH']; }, /ZZZZHKHH is not in source\/bics/],
+  ['a SWIFT code with a branch', 'banks.json', (value) => { value['hsbc-hk'].bics = ['HSBCHKHHXXX']; }, /codes of eight characters/],
   ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'nobody', name: 'Nobody', zh: 'Nobody', zhHant: 'Nobody', category: 'lifestyle' }); }, /nobody: needs a domain/],
 ]) {
   test(`rejects ${name}`, () => assert.throws(broken(path, change), message));

@@ -1,7 +1,7 @@
 import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import { ChevronLeftIcon, ChevronRightIcon, XIcon } from '@mokiea/react/icon';
-import { useMemo, type CSSProperties, type ReactNode } from 'react';
+import { Fragment, useMemo, type CSSProperties, type ReactNode } from 'react';
 import { aboutOf, airportsAt, BASE, callingCode, isAt, NOWHERE, operators, placeName, sizeOf, typeName, type Airport, type Brand, type Directory, type Match } from './directory.ts';
 import { AIRPORT, ALL_KINDS, kindOf, TRAVEL, type Kind } from './kinds.ts';
 import { useWords } from './language.ts';
@@ -46,11 +46,17 @@ export function Head({ title, note, mark, back, go }: { title: string; note?: Re
   );
 }
 
+const joined = (parts: ReactNode[]) => {
+  const shown = parts.filter(Boolean);
+  return shown.length > 0 && shown.map((part, index) => <Fragment key={index}>{index > 0 && ' · '}{part}</Fragment>);
+};
+
 /** Every kind with something here. */
 export function Kinds({ directory, route, go }: Shared) {
   const { place } = route;
   const words = useWords();
   const networks = place ? directory.networks[place] : undefined;
+  const codes = place ? directory.bics[place] : undefined;
   const calling = directory.callingCodes.find(({ region }) => region === place);
   const counts = useMemo(() => {
     const totals = new Map<Kind, number>();
@@ -62,7 +68,7 @@ export function Kinds({ directory, route, go }: Shared) {
   }, [directory, place]);
   return (
     <>
-      {place && <Head title={placeName(place, words)} note={(calling || networks) && <>{calling && callingCode(calling)}{calling && networks && ' · '}{networks && <a href={`/latest/networks/countries/${place}.txt`}>{words.ranges(networks)}</a>}</>} go={go} />}
+      {place && <Head title={placeName(place, words)} note={joined([calling && callingCode(calling), networks && <a href={`/latest/networks/countries/${place}.txt`}>{words.ranges(networks)}</a>, codes && <a href={`/latest/catalog/bics/${place}.json`}>{words.swiftCodes(codes)}</a>])} go={go} />}
       <nav className="chips" aria-label={words.kinds}>
         {ALL_KINDS.filter((kind) => counts.has(kind)).map((kind, index) => <Go key={kind.id} style={turn(index)} to={{ place, kind: kind.id }} go={go}>{words.kind[kind.id]}{place && <span>{counts.get(kind)}</span>}</Go>)}
       </nav>
@@ -146,10 +152,11 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
   const about = aboutOf(brand, directory, words);
   const runs = directory.carriers.filter(({ id, region }) => id === brand.id && (!place || (region ?? NOWHERE) === place));
   const flies = directory.airlines.filter(({ id, region }) => id === brand.id && (!place || region === place));
+  const banks = directory.banks.filter(({ id, region }) => id === brand.id && (!place || region === place));
   const phones = (brand.phones ?? []).filter(({ region }) => !place || region === place);
   /** Numbers mean nothing without their country, so a brand in many places lists them by place. */
   const spread = !place && brand.regions.length > 1;
-  const sample = (code: string) => (brand.phones ?? []).find(({ region }) => region === code)?.shown ?? runs.find(({ region }) => region === code)?.plmns[0] ?? flies.find(({ region }) => region === code)?.iata[0];
+  const sample = (code: string) => (brand.phones ?? []).find(({ region }) => region === code)?.shown ?? runs.find(({ region }) => region === code)?.plmns[0] ?? flies.find(({ region }) => region === code)?.iata[0] ?? banks.find(({ region }) => region === code)?.bics[0];
   const airports = directory.airports.filter((airport) => airport.brand === brand.id);
   const back = kind ? { place, kind, type } : place && brand.regions.length > 1 ? { id: brand.id } : undefined;
   return (
@@ -159,6 +166,7 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
         <Fact label={words.website} values={brand.domains} href={(domain) => `https://${domain}`} />
         {!spread && <>
           <Fact label={words.phone} values={[...new Set(phones.map(({ number, international }) => international ?? number))]} href={(number) => `tel:${number}`} show={(number) => phones.find(({ international }) => international === number)?.shown ?? number} />
+          <Fact label={words.swiftCode} values={banks.flatMap(({ bics }) => bics)} />
           <Fact label={words.airlineCode} values={[...new Set(flies.flatMap(({ iata, icao }) => [...iata, ...icao]))]} />
           <Fact label={words.networkCode} values={[...new Set(runs.flatMap(({ plmns }) => plmns))]} />
           <Fact label={words.asNumber} values={[...new Set(runs.flatMap(({ asns }) => asns.map((asn) => `AS${asn}`)))]} />

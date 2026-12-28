@@ -39,6 +39,7 @@ export function buildArtifacts(source) {
   files.set('catalog/carriers.json', json({ carriers: source.brands.carriers }));
   files.set('catalog/airlines.json', json({ airlines: source.brands.airlines }));
   files.set('catalog/airports.json', json({ airports: source.brands.airports }));
+  files.set('catalog/banks.json', json({ banks: source.brands.banks }));
   const { territories, notice } = source.brands.bics;
   for (const [region, entries] of territories) {
     files.set(`catalog/bics/${region}.json`, json({ notice, bics: [...entries].map(([bic, entry]) => ({ bic, ...entry })) }));

@@ -38,6 +38,11 @@ export interface Airport extends Texts {
   /** The brand that runs it. */
   brand?: string;
 }
+export interface Bank {
+  id: string;
+  region: string;
+  bics: string[];
+}
 export interface CallingCode {
   region: string;
   code: string;
@@ -50,6 +55,9 @@ export interface Directory {
   carriers: Carrier[];
   airlines: Airline[];
   airports: Airport[];
+  banks: Bank[];
+  /** How many SWIFT codes each place has. */
+  bics: Record<string, number>;
   callingCodes: CallingCode[];
   books: Record<string, number>;
   /** How many address ranges each place has. */
@@ -116,14 +124,23 @@ function byFlight({ airlines }: Directory, query: string, brands: Map<string, Br
   return matches.map(({ id, region }) => ({ brand: brands.get(id), place: region, note: code }));
 }
 
+/** The first eight characters of a SWIFT code, which name the institution. Its fifth and sixth name the place. */
+export const bicIn = (text: string, { bics }: Directory) => {
+  const code = /^([A-Z\d]{4}[A-Z]{2}[A-Z\d]{2})([A-Z\d]{3})?$/.exec(text.replaceAll(' ', '').toUpperCase())?.[1];
+  return code && bics[code.slice(4, 6).toLowerCase()] ? code : undefined;
+};
+
 const LIMIT = 40;
 
-/** Reads any text as a domain, a network code, a number, a calling code, an AS number, a flight, an airport, a place or a name. */
+/** Reads any text as a domain, a SWIFT code, a network code, a number, a calling code, an AS number, a flight, an airport, a place or a name. */
 export function search(directory: Directory, text: string): Match[] {
   const query = text.trim();
   if (!query) return [];
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
   const flights = byFlight(directory, query, brands);
+  const bic = bicIn(query, directory);
+  const banks: Match[] = bic ? directory.banks.filter(({ bics }) => bics.includes(bic)).map(({ id, region }) => ({ brand: brands.get(id), place: region, note: bic })) : [];
+  if (banks.length) return banks;
   const asn = /^as\s?(\d+)$/i.exec(query)?.[1];
   if (asn) {
     const matches: Match[] = directory.carriers.filter(({ asns }) => asns.includes(Number(asn))).map(({ id, region }) => ({ brand: brands.get(id), place: region ?? undefined, note: `AS${asn}` }));
