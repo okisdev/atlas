@@ -9,7 +9,7 @@ import { kilometers } from '../networks/places.ts';
 import { cacheFile, digest, type StoreSnapshot } from '../networks/snapshot.ts';
 import { cache, data } from '../paths.ts';
 import type { StoreLine } from '../stores.ts';
-import { type Chain, chains, moved } from './chains.ts';
+import { type Chain, chains, moved, nameless } from './chains.ts';
 import { type Feature, fileOf, type Properties, recentRuns, regionOf, round, statisticsOf } from './crawl.ts';
 
 const version = join(data, 'generated/stores.json');
@@ -27,8 +27,11 @@ const tidy = (text = '') =>
   text
     .replaceAll(/[！-～]/g, (sign) => sign.normalize('NFKC'))
     .replace(/[\s|]+/g, ' ')
+    .replace(/^undefined /, '')
     .replace(/[\s,]+(phone:?)?\s*$/i, '')
     .trim();
+/** A mobile number of South Korea, which is the one of whoever runs the store. */
+const personal = /^\+82 ?10.*/;
 /** Points of the compass, kinds of roads and numerals that stay in capitals, as do two letters after a comma, which are a state. */
 const abbreviation = /^(NE|NW|SE|SW|US|FM|CR|SR|RN|II|III|IV|VI|BP|SS|IC|PLC|LLC)$/;
 /** `3905 LA VISTA RD.` as `3905 La Vista Rd.`, when nothing in it is in small letters. */
@@ -36,18 +39,25 @@ export const calm = (text: string) =>
   /\p{Ll}/u.test(text)
     ? text
     : text
-        .replaceAll(/(?<![\p{L}\p{M}\d])\p{Lu}[\p{Lu}\p{M}]+(?![\p{L}\p{M}\d])/gu, (word, at: number) =>
+        .replaceAll(/(?<![\p{L}\p{M}\d'’])\p{Lu}[\p{Lu}\p{M}]+(?![\p{L}\p{M}\d])/gu, (word, at: number) =>
           abbreviation.test(word) || (word.length === 2 && text.slice(0, at).endsWith(', '))
             ? word
             : word[0] + word.slice(1).toLowerCase(),
         )
+        .replaceAll(/(?<=\p{Ll})['’]S(?!\p{L})/gu, (ending) => ending.toLowerCase())
         .replaceAll(/(?<=\d)(ST|ND|RD|TH)\b/g, (ending) => ending.toLowerCase());
 const plain = (text: string) => text.toLowerCase().replaceAll(/[^\p{L}\p{N}]/gu, '');
 
 /** What tells a store from the others of its brand, or nothing when the crawl has only the brand. */
-function nameOf({ branch, name, brand = '', 'brand:en': english = '', 'brand:ja': japanese = '' }: Properties) {
-  const own = tidy(branch) || tidy(name);
-  return [brand, english, japanese].some((known) => plain(known) === plain(own)) ? '' : calm(own);
+function nameOf(properties: Properties) {
+  const brands = Object.entries(properties).flatMap(([key, value]) =>
+    /^brand(:[a-z]{2})?$/.test(key) ? [tidy(value)] : [],
+  );
+  const said = tidy(properties.branch) || tidy(properties.name);
+  if (brands.some((brand) => plain(brand) === plain(said))) return '';
+  /* `Costa Coffee - Boucher Road`. */
+  const brand = brands.find((brand) => brand && said.startsWith(brand) && /[^\p{L}\p{N}]/u.test(said[brand.length]));
+  return calm(said.slice(brand?.length ?? 0).replace(/^[\s:|–-]+/, ''));
 }
 
 /** Whether a position can be in the territory at all. */
@@ -88,7 +98,7 @@ export function storesOf(
       const code = tidy(properties.ref).replace(/^https?:.*\/(?=[^/])|\/$/g, '') || spot;
       const id = ids.has(`${region} ${code}`) ? `${code} ${spot}` : code;
       ids.add(`${region} ${id}`);
-      const name = nameOf(properties);
+      const name = nameless.has(spider) ? '' : nameOf(properties);
       const city = calm(tidy(properties['addr:city']));
       const address = calm(
         tidy(
@@ -97,7 +107,7 @@ export function storesOf(
             [properties['addr:housenumber'], properties['addr:street']].filter(Boolean).join(' '),
         ),
       );
-      const phone = tidy(properties.phone?.split(/[;,/]/)[0]);
+      const phone = tidy(properties.phone?.split(/[;,/]/)[0]).replace(personal, '');
       if (!places.has(region)) places.set(region, []);
       places.get(region)!.push({
         id,

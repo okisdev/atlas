@@ -22,11 +22,17 @@ export async function recentRuns() {
 
 export const round = (degrees: number) => Math.round(degrees * 1e4) / 1e4;
 
-/** Some sites file these territories under China and the United States. Their phone numbers and postal codes tell. */
-export function regionOf({ 'addr:country': country, 'addr:postcode': postcode = '', phone = '' }: Properties) {
+/** Some sites file these territories under China, the United States and Ireland. Their phone numbers, postal codes and addresses tell. */
+export function regionOf({
+  'addr:country': country,
+  'addr:postcode': postcode = '',
+  'addr:full': full = '',
+  phone = '',
+}: Properties) {
   const own = {
     CN: { '+852': 'hk', '+853': 'mo', '+886': 'tw' }[phone.slice(0, 4)],
     US: { '006': 'pr', '007': 'pr', '008': 'vi', '009': 'pr' }[postcode.slice(0, 3)],
+    IE: /\bBT\d{1,2} ?\d[A-Z]{2}\b/.test(`${postcode} ${full}`) ? 'gb' : undefined,
   }[country ?? ''];
   return own ?? country?.toLowerCase();
 }
