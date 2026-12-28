@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import worker from '../src/index.ts';
+import worker from '../src/worker/index.ts';
 
 const origin = 'https://atlas.harisfox.com';
 const etag = '"asset-etag"';
@@ -58,16 +58,6 @@ test('preserves a conditional asset response and its cache headers', async () =>
   assert.equal(response.headers.get('ETag'), etag);
   assert.equal(response.headers.get('Cache-Control'), 'public, max-age=300');
   assert.equal(response.headers.get('Access-Control-Allow-Origin'), '*');
-});
-
-test('serves the site at the root for any query', async () => {
-  const binding = assets({ '/': '<!doctype html>' });
-  for (const path of ['/', '/?place=hk&kind=telecom']) {
-    const response = await worker.fetch(new Request(origin + path), { ASSETS: binding });
-    assert.equal(response.status, 200);
-    assert.equal(await response.text(), '<!doctype html>');
-  }
-  assert.equal((await worker.fetch(new Request(origin + '/', { method: 'PROPFIND' }), { ASSETS: binding })).status, 405);
 });
 
 test('keeps the hashed files of the site for good and never a miss', async () => {

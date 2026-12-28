@@ -1,5 +1,5 @@
 import type { InferEnv } from 'cf/config';
-import type config from '../cloudflare.config.ts';
+import type config from '../../cloudflare.config.ts';
 import { handleContacts, isContactsPath } from './carddav.ts';
 import { handleLookup, isLookupPath } from './lookup.ts';
 
@@ -44,7 +44,6 @@ export default {
     if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
 
     const { pathname } = new URL(request.url);
-    if (pathname === '/') return env.ASSETS.fetch(request);
     if (isLookupPath(pathname)) return handleLookup(request, env.ASSETS);
     if (pathname.startsWith('/assets/')) {
       const asset = await env.ASSETS.fetch(request);

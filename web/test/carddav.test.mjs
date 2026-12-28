@@ -1,6 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
-import worker from '../src/index.ts';
+import worker from '../src/worker/index.ts';
 
 const origin = 'https://atlas.harisfox.com';
 const card = 'BEGIN:VCARD\r\nFN:A & B\r\nEND:VCARD\r\n';

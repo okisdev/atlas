@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { readNames, readTable } from 'atlas-pipeline/snapshot';
 import { lookupFiles } from 'atlas-pipeline/tables';
-import worker from '../src/index.ts';
+import worker from '../src/worker/index.ts';
 
 const countries = readTable('10.0.0.0,10.0.0.255,hk\n10.0.1.0,10.0.1.255,sg\n2001:db8::,2001:db8:0:ffff:ffff:ffff:ffff:ffff,jp\nffff:ffff:ffff:ffff:ffff:ffff:ffff:0,ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff,us');
 const table = '10.0.0.128,10.0.1.127,64500,"Example, Inc."\n255.255.255.0,255.255.255.255,64501,Edge';

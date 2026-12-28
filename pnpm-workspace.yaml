@@ -1,7 +1,6 @@
 packages:
   - pipeline
-  - site
-  - worker
+  - web
 
 allowBuilds:
   fsevents: true

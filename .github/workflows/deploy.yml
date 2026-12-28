@@ -31,14 +31,10 @@ jobs:
       - run: pnpm run build
       - run: pnpm test
       - run: pnpm run typecheck
-      - run: pnpm --filter atlas-site build
-      - name: Build the Worker and assets
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        working-directory: worker
-        run: pnpm exec cf build --mode production
+      - run: pnpm --filter atlas-web build
       - name: Deploy the Worker and assets
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
-        working-directory: worker
+        working-directory: web
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
