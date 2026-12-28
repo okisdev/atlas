@@ -21,6 +21,10 @@ const largestChange = 0.2;
 const farthest = 330;
 /** Kilometers within which a second crawl means the store that the first one has. */
 const same = 0.15;
+/** Kilometers within which a store and its parts stand. */
+const site = 0.3;
+/** A part of a store that some sites list on its own. */
+const part = /pharmac|fuel|petrol|showroom|optician|(?<![a-z])(gas|caf[eé])(?![a-z])|-[FP]$/i;
 
 /** `１０` as `10`, on one line. */
 const tidy = (text = '') =>
@@ -55,7 +59,7 @@ function nameOf(properties: Properties) {
     /^brand(:[a-z]{2})?$/.test(key) ? [tidy(value)] : [],
   );
   const said = tidy(properties.branch) || tidy(properties.name);
-  if (brands.some((brand) => plain(brand) === plain(said))) return '';
+  if (brands.some((brand) => plain(brand).startsWith(plain(said)))) return '';
   /* `Costa Coffee - Boucher Road`. */
   const brand = brands.find((brand) => brand && said.startsWith(brand) && /[^\p{L}\p{N}]/u.test(said[brand.length]));
   return calm(said.slice(brand?.length ?? 0).replace(/^[\s:|–-]+/, ''));
@@ -70,7 +74,7 @@ export function placeChecker(cities: Pick<City, 'region' | 'position'>[]) {
 
 /** The stores of a chain by territory, from its crawls in order. A shop and a pump at one spot are one store. */
 export function storesOf(
-  { items, spiders }: Chain,
+  { items, spiders, whole }: Chain,
   crawls: Map<string, Feature[]>,
   fits: ReturnType<typeof placeChecker>,
 ) {
@@ -78,11 +82,21 @@ export function storesOf(
   const ids = new Set<string>();
   const spots = new Map<string, Store['position'][]>();
   let left = 0;
+  const remember = (position: Store['position']) => {
+    for (const east of [-1, 0, 1])
+      for (const north of [-1, 0, 1]) {
+        const cell = [Math.floor(position[0] * 100) + east, Math.floor(position[1] * 100) + north].join();
+        if (!spots.has(cell)) spots.set(cell, []);
+        spots.get(cell)!.push(position);
+      }
+  };
   for (const spider of spiders) {
     const added: Store['position'][] = [];
     const taken = new Set<string>();
     for (const { properties, geometry } of crawls.get(spider)!) {
       if (!items.includes(properties['brand:wikidata'] ?? '')) continue;
+      const { name, branch, ref, amenity } = properties;
+      if (whole && part.test([name, branch, amenity, ref].join(' '))) continue;
       const region = moved[`${spider} ${properties.ref}`] ?? regionOf(properties);
       const position =
         geometry && ([round(geometry.coordinates[0]), round(geometry.coordinates[1])] as [number, number]);
@@ -92,14 +106,19 @@ export function storesOf(
       }
       const spot = position.join();
       const cell = position.map((degrees) => Math.floor(degrees * 100)).join();
-      if (taken.has(spot) || (spots.get(cell) ?? []).some((other) => kilometers(other, position) < same)) continue;
+      if (
+        taken.has(spot) ||
+        (spots.get(cell) ?? []).some((other) => kilometers(other, position) < (whole ? site : same))
+      )
+        continue;
       taken.add(spot);
-      added.push(position);
+      if (whole) remember(position);
+      else added.push(position);
       /* Some sites have no code but the address of a page. */
       const code = tidy(properties.ref).replace(/^https?:.*\/(?=[^/])|\/$/g, '') || spot;
       const id = ids.has(`${region} ${code}`) ? `${code} ${spot}` : code;
       ids.add(`${region} ${id}`);
-      const name = nameless.has(spider) ? '' : nameOf(properties);
+      const own = nameless.has(spider) ? '' : nameOf(properties);
       const city = calm(tidy(properties['addr:city']));
       const address = calm(
         tidy(
@@ -112,7 +131,7 @@ export function storesOf(
       if (!places.has(region)) places.set(region, []);
       places.get(region)!.push({
         id,
-        ...(name ? { name } : {}),
+        ...(own ? { name: own } : {}),
         ...(city ? { city } : {}),
         ...(address ? { address } : {}),
         ...(phone ? { phone } : {}),
@@ -120,13 +139,7 @@ export function storesOf(
       });
     }
     /* Two stores of one crawl may face each other across a road, so only later crawls look at its spots. */
-    for (const position of added)
-      for (const east of [-1, 0, 1])
-        for (const north of [-1, 0, 1]) {
-          const cell = [Math.floor(position[0] * 100) + east, Math.floor(position[1] * 100) + north].join();
-          if (!spots.has(cell)) spots.set(cell, []);
-          spots.get(cell)!.push(position);
-        }
+    added.forEach(remember);
   }
   for (const listed of places.values()) listed.sort((a, b) => (a.id < b.id ? -1 : 1));
   return { places, left };

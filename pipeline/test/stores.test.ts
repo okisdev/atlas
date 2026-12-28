@@ -12,12 +12,12 @@ const store = (ref: string, position: [number, number] | null, properties = {}):
   properties: { ref, brand: 'Example', name: 'Example', 'brand:wikidata': 'Q1', 'addr:country': 'JP', ...properties },
   geometry: position && { coordinates: position },
 });
-const listed = (first: Feature[], second: Feature[] = []) => {
+const listed = (first: Feature[], second: Feature[] = [], whole?: true) => {
   const crawls = new Map([
     ['first', first],
     ['second', second],
   ]);
-  return storesOf({ items: ['Q1'], spiders: ['first', 'second'] }, crawls, fits);
+  return storesOf({ items: ['Q1'], spiders: ['first', 'second'], whole }, crawls, fits);
 };
 
 test('a store keeps what tells it from the others', () => {
@@ -62,6 +62,23 @@ test('one spot is one store, and a second crawl adds only what the first one mis
   assert.deepEqual(
     places.get('jp')!.map(({ id }) => id),
     ['1', '2', 'b'],
+  );
+});
+
+test('the pharmacy and the fuel of a store are not stores', () => {
+  const { places } = listed(
+    [
+      store('1-pharmacy', [139.7, 35.7]),
+      store('1', [139.7, 35.7]),
+      store('9', [139.702, 35.7]),
+      store('2', [139.8, 35.8], { name: 'Example Petrol' }),
+    ],
+    [],
+    true,
+  );
+  assert.deepEqual(
+    places.get('jp')!.map(({ id }) => id),
+    ['1'],
   );
 });
 
