@@ -2,7 +2,9 @@ import type { InferEnv } from 'cf/config';
 import type config from '../../cloudflare.config.ts';
 import { handleContacts, isContactsPath } from './carddav.ts';
 import { LICENSE } from './license.ts';
+import { isWithinLimit } from './limit.ts';
 import { handleLookup, isLookupPath } from './lookup.ts';
+import { SECURITY_PATH, securityText } from './security.ts';
 
 type Env = InferEnv<typeof config.worker>;
 
@@ -28,49 +30,64 @@ function contentType(path: string): string {
   return 'application/octet-stream';
 }
 
-function errorResponse(method: string, status: 404 | 405): Response {
-  const message = status === 404 ? 'Not found' : 'Method not allowed';
+const MESSAGES = { 404: 'Not found', 405: 'Method not allowed', 429: 'Too many requests' };
+
+function errorResponse(method: string, status: keyof typeof MESSAGES): Response {
   const headers = new Headers({
     'Access-Control-Allow-Origin': '*',
     'Content-Type': 'text/plain; charset=utf-8',
   });
   if (status === 405) headers.set('Allow', 'GET, HEAD');
-  return new Response(method === 'HEAD' ? null : message, { status, headers });
+  if (status === 429) headers.set('Retry-After', '60');
+  return new Response(method === 'HEAD' ? null : MESSAGES[status], { status, headers });
+}
+
+async function answer(request: Request, env: Env): Promise<Response> {
+  const { method } = request;
+  const { pathname } = new URL(request.url);
+  const contacts = isContactsPath(request.url);
+  if ((contacts || isLookupPath(pathname)) && !(await isWithinLimit(request, env.LIMITER)))
+    return errorResponse(method, 429);
+  if (contacts) return handleContacts(request, env.ASSETS);
+  if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
+
+  if (isLookupPath(pathname)) return handleLookup(request, env.ASSETS);
+  if (pathname === SECURITY_PATH)
+    return new Response(method === 'HEAD' ? null : securityText(), {
+      headers: { 'Content-Type': 'text/plain; charset=utf-8' },
+    });
+  if (pathname.startsWith('/assets/')) {
+    const asset = await env.ASSETS.fetch(request);
+    /* A page and its files can come from two deployments for a moment, and a miss must not outlive that. */
+    if (!asset.ok && asset.status !== 304) return errorResponse(method, 404);
+    const response = new Response(asset.body, asset);
+    response.headers.set('Cache-Control', 'public, max-age=31536000, immutable');
+    return response;
+  }
+
+  const route = /^https?:\/\/[^/?#]+\/latest\/([^?#]+)/.exec(request.url);
+  if (!route) return errorResponse(method, 404);
+  const path = artifactPath(route[1]);
+  if (!path) return errorResponse(method, 404);
+
+  const asset = await env.ASSETS.fetch(request);
+  if (!asset.ok && asset.status !== 304) return errorResponse(method, 404);
+  const response = new Response(asset.body, asset);
+  response.headers.set('Access-Control-Allow-Origin', '*');
+  response.headers.set('Cache-Control', path.startsWith('icons/') ? 'public, max-age=86400' : 'public, max-age=300');
+  response.headers.set('Content-Type', contentType(path));
+  response.headers.set('Link', LICENSE);
+  if (path.endsWith('.svg')) {
+    response.headers.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'");
+  }
+  return response;
 }
 
 export default {
   async fetch(request, env) {
-    const { method } = request;
-    if (isContactsPath(request.url)) return handleContacts(request, env.ASSETS);
-    if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
-
-    const { pathname } = new URL(request.url);
-    if (isLookupPath(pathname)) return handleLookup(request, env.ASSETS);
-    if (pathname.startsWith('/assets/')) {
-      const asset = await env.ASSETS.fetch(request);
-      /* A page and its files can come from two deployments for a moment, and a miss must not outlive that. */
-      if (!asset.ok && asset.status !== 304) return errorResponse(method, 404);
-      const response = new Response(asset.body, asset);
-      response.headers.set('Cache-Control', 'public, max-age=31536000, immutable');
-      return response;
-    }
-
-    const route = /^https?:\/\/[^/?#]+\/latest\/([^?#]+)/.exec(request.url);
-    if (!route) return errorResponse(method, 404);
-    const path = artifactPath(route[1]);
-    if (!path) return errorResponse(method, 404);
-
-    const asset = await env.ASSETS.fetch(request);
-    if (!asset.ok && asset.status !== 304) return errorResponse(method, 404);
-    const response = new Response(asset.body, asset);
-    response.headers.set('Access-Control-Allow-Origin', '*');
-    response.headers.set('Cache-Control', path.startsWith('icons/') ? 'public, max-age=86400' : 'public, max-age=300');
-    response.headers.set('Content-Type', contentType(path));
-    response.headers.set('Link', LICENSE);
-    if (path.endsWith('.svg')) {
-      response.headers.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'");
-      response.headers.set('X-Content-Type-Options', 'nosniff');
-    }
+    const response = await answer(request, env);
+    response.headers.set('Strict-Transport-Security', 'max-age=31536000');
+    response.headers.set('X-Content-Type-Options', 'nosniff');
     return response;
   },
 } satisfies ExportedHandler<Env>;

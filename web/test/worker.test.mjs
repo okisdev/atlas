@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import worker from '../src/worker/index.ts';
 
@@ -131,4 +132,62 @@ test('serves icons as images that cannot run anything', async () => {
   });
   assert.equal(png.headers.get('Content-Type'), 'image/png');
   assert.equal(png.headers.get('Cache-Control'), 'public, max-age=86400');
+});
+
+test('a client over the limit waits for answers that run code and never for files', async () => {
+  const keys = [];
+  const LIMITER = {
+    limit: async ({ key }) => {
+      keys.push(key);
+      return { success: false };
+    },
+  };
+  const env = { ASSETS: assets({ '/latest/manifest.json': '{}' }), LIMITER };
+  const ask = (path, address, method = 'GET') =>
+    worker.fetch(new Request(origin + path, { method, headers: { 'CF-Connecting-IP': address } }), env);
+  for (const [path, method] of [
+    ['/ip/1.1.1.1', 'GET'],
+    ['/dav/hk/', 'PROPFIND'],
+    ['/.well-known/carddav', 'PROPFIND'],
+  ]) {
+    const response = await ask(path, '203.0.113.7', method);
+    assert.equal(response.status, 429, path);
+    assert.equal(response.headers.get('Retry-After'), '60');
+  }
+  await ask('/ip/1.1.1.1', '2001:db8:1:2:3::1');
+  await ask('/ip/1.1.1.1', '2001:db8:1:2:4::9');
+  assert.deepEqual(keys, ['cb007107', 'cb007107', 'cb007107', '20010db800010002', '20010db800010002']);
+  assert.equal((await ask('/latest/manifest.json', '203.0.113.7')).status, 200);
+});
+
+test('a limiter that fails lets a client through', async () => {
+  const LIMITER = { limit: () => Promise.reject(new Error('down')) };
+  const request = new Request(origin + '/ip/nothing', { headers: { 'CF-Connecting-IP': '203.0.113.7' } });
+  assert.equal((await worker.fetch(request, { ASSETS: assets(), LIMITER })).status, 400);
+});
+
+test('says where to report a problem, with a date that has not passed', async () => {
+  const response = await worker.fetch(new Request(origin + '/.well-known/security.txt'), { ASSETS: assets() });
+  assert.equal(response.headers.get('Content-Type'), 'text/plain; charset=utf-8');
+  const text = await response.text();
+  assert.match(text, /^Contact: https:/m);
+  assert.ok(Date.parse(/^Expires: (.*)$/m.exec(text)[1]) > Date.now());
+});
+
+test('every answer of the Worker keeps its type and stays on https', async () => {
+  for (const path of ['/latest/manifest.json', '/nothing', '/.well-known/security.txt']) {
+    const response = await worker.fetch(new Request(origin + path), {
+      ASSETS: assets({ '/latest/manifest.json': '{}' }),
+    });
+    assert.equal(response.headers.get('X-Content-Type-Options'), 'nosniff', path);
+    assert.match(response.headers.get('Strict-Transport-Security'), /^max-age=\d+$/, path);
+  }
+});
+
+test('the file for models names only files that are published', () => {
+  const read = (path) => readFileSync(new URL(path, import.meta.url), 'utf8');
+  const paths = [...read('../public/llms.txt').matchAll(/\]\(https:\/\/atlas\.harisfox\.com\/(latest\/[^)]+)\)/g)];
+  assert.ok(paths.length > 5);
+  for (const [, path] of paths) assert.ok(existsSync(new URL(`../../dist/${path}`, import.meta.url)), path);
+  assert.match(read('../public/robots.txt'), /^User-agent: \*\nContent-Signal: /m);
 });
