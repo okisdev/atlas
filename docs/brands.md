@@ -71,6 +71,18 @@ An airport that has closed for a while, such as those of Ukraine, stays in the f
 
 The positions and codes start from OurAirports and the Chinese names from Wikidata, both free of copyright. Every IATA code was confirmed in the code search of IATA.
 
+## SWIFT codes
+
+A SWIFT code, or BIC, names a bank or another institution in a transfer. `catalog/bics/<region>.json` lists under `bics` the codes of one territory, which characters 5 and 6 of a code name: `HSBCHKHH` is in `hk.json`.
+
+- `bic` holds the eight characters that name the institution. A code of eleven adds a branch, and `XXX` stands for the head office. Look up the first eight.
+- `name` is the legal name in Latin letters. `local` is the registered name when it is in another script.
+- `lei` is the legal entity identifier of the holder. The branches of one company abroad share it.
+
+The codes and identifiers come from the BIC to LEI table that SWIFT and GLEIF publish every month, and the names from the LEI records of GLEIF, which are in the public domain. The table covers institutions that have an LEI, so a code that is absent is unknown, not invalid. Its license lets anyone reuse it for any purpose as long as every copy carries the text in `notice`. Keep that text when you pass the data on.
+
+A code says where money goes, never that a request for it is honest.
+
 ## Networks
 
 `networks/countries/<region>.txt` holds the addresses in use in a territory. `networks/carriers/<id>.txt` holds those that the `asns` of a carrier announce, in all its territories together. `networks/services/<id>.txt` holds those that a service publishes as its own. Each line is one CIDR, IPv4 first, and the ranges of a file never overlap.

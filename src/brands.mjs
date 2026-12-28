@@ -1,6 +1,7 @@
 import { join } from 'node:path';
 import { loadAirlines } from './facets/airlines.mjs';
 import { loadAirports } from './facets/airports.mjs';
+import { loadBics } from './facets/bics.mjs';
 import { loadCarriers } from './facets/carriers.mjs';
 import { loadIcons } from './facets/icons.mjs';
 import { loadMerchants } from './facets/merchants.mjs';
@@ -15,6 +16,7 @@ export function loadBrands(directory, catalog, checks) {
   const carriers = loadCarriers(join(directory, 'carriers'), checks);
   const airlines = loadAirlines(join(directory, 'airlines'), checks);
   const airports = loadAirports(join(directory, 'airports'), checks);
+  const bics = loadBics(join(directory, 'bics'), checks);
   const icons = loadIcons(join(directory, 'icons'), checks);
 
   const services = new Set(catalog.services.map(({ id }) => id));
@@ -67,6 +69,7 @@ export function loadBrands(directory, catalog, checks) {
     carriers: [...carriers].flatMap(([id, entries]) => entries.map(({ plmns = [], asns = [], ...entry }) => ({ id, ...entry, plmns, asns }))),
     airlines: [...airlines].flatMap(([id, entries]) => entries.map(({ iata = [], icao = [], ...entry }) => ({ id, ...entry, iata, icao }))),
     airports,
+    bics,
     directory: {
       types,
       owners: catalog.owners.map(withIcon),

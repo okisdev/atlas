@@ -76,6 +76,10 @@ Run `node scripts/airlines.mjs` to read who holds each code in `airlines/` now. 
 
 Run `node scripts/airports.mjs` to compare `airports/` with OurAirports. It prints JSON without changing files. `gone` lists the airports that closed or lost their scheduled flights there, `moved` a new ICAO code, territory or position, and `missing` those with scheduled flights and a code that IATA knows. Pass regions, such as `node scripts/airports.mjs hk jp`, to also read who holds each of their codes at IATA now, under `holders`. Keep an airport that has only closed for a while, and change one after its own site or an authority confirms the change.
 
+## SWIFT codes
+
+Never edit `bics/`. Run `node scripts/bics.mjs` to write it again from the newest BIC to LEI table of SWIFT and GLEIF, which appears at the end of each month. It takes about two minutes, because the names come from an API with a limit. `version.json` holds the date of the table for the notice that its license requires. The command fails without changes when a known code is missing or the total changes by more than a fifth. Pass `--accept` once the new size has been confirmed.
+
 ## Networks
 
 `networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Never edit these files. Run `node scripts/networks.mjs` to read them again from the pages of the services, which `scripts/networks.mjs` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
