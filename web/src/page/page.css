@@ -106,7 +106,8 @@ header + .rows { margin-block-start: 8px; }
 .sign { display: grid; place-items: center; flex: none; inline-size: 36px; block-size: 36px; border-radius: 22%; background: var(--fill-soft); color: var(--color-fg-2); }
 .flag { inline-size: 20px; block-size: auto; border-radius: 2px; outline: 0.5px solid color-mix(in srgb, var(--color-fg) 18%, transparent); outline-offset: -0.5px; }
 .sign .flag { inline-size: 24px; }
-.mark-image { flex: none; border-radius: 22%; object-fit: contain; }
+.mark-image { box-sizing: border-box; flex: none; border-radius: 22%; object-fit: contain; }
+@media (prefers-color-scheme: dark) { .mark-image[data-plate] { padding: 2px; background: #fff; } }
 .mark-mono { flex: none; background: var(--color-fg); mask: center / contain no-repeat; }
 
 .files b { flex: none; }

@@ -13,7 +13,16 @@ export function Mark({ brand, size }: { brand: Brand; size: number }) {
     );
   if (brand.icon.endsWith('.mono.svg'))
     return <span className="mark-mono" style={{ ...box, maskImage: `url(/latest/${brand.icon})` }} aria-hidden />;
-  return <img className="mark-image" style={box} src={`/latest/${brand.icon}`} alt="" loading="lazy" />;
+  return (
+    <img
+      className="mark-image"
+      data-plate={brand.plate}
+      style={box}
+      src={`/latest/${brand.icon}`}
+      alt=""
+      loading="lazy"
+    />
+  );
 }
 
 /** The place of a mark at the head of a page about something without one. */

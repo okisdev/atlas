@@ -133,6 +133,8 @@ export interface PageBrand extends Pick<
   'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'
 > {
   about?: Names;
+  /** The icon is dark on nothing, so a dark page puts it on a light plate. */
+  plate?: true;
   regions: string[];
   phones?: (Pick<Phone, 'region' | 'number' | 'international'> & { shown: string })[];
   /** The files of its address ranges, with how many each holds. */
