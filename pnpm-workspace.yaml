@@ -7,7 +7,7 @@ allowBuilds:
   workerd: true
 
 minimumReleaseAgeExclude:
-  - '@mokiea/fonts-cjk@0.0.0-beta.41'
-  - '@mokiea/fonts@0.0.0-beta.41'
-  - '@mokiea/inspect@0.0.0-beta.41'
-  - '@mokiea/react@0.0.0-beta.41'
+  - '@mokiea/fonts-cjk@0.0.0-beta.43'
+  - '@mokiea/fonts@0.0.0-beta.43'
+  - '@mokiea/inspect@0.0.0-beta.43'
+  - '@mokiea/react@0.0.0-beta.43'
