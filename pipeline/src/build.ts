@@ -1,12 +1,14 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
+import { isTerritory } from './directory/territories.ts';
 import { loadSource } from './load.ts';
-import { openTable, type PlaceSnapshot, type Snapshot } from './networks/snapshot.ts';
+import { openTable, type PlaceSnapshot, type Snapshot, type StoreSnapshot } from './networks/snapshot.ts';
 import { data, page, published } from './paths.ts';
 import { buildArtifacts } from './publish/artifacts.ts';
 import { buildNetworks } from './publish/networks.ts';
 import { buildNumbers } from './publish/numbers.ts';
 import { buildPage } from './publish/page.ts';
+import { readStores, storeFiles } from './stores.ts';
 
 type Files = Map<string, string | Buffer>;
 
@@ -40,18 +42,22 @@ async function build(check: boolean) {
   const pinned = (name: string) => JSON.parse(readFileSync(join(data, `generated/networks/${name}.json`), 'utf8'));
   const snapshot: Snapshot = pinned('snapshot');
   const placed: PlaceSnapshot = pinned('places');
-  const [country, network, holder, place] = await Promise.all([
+  const chains: StoreSnapshot = JSON.parse(readFileSync(join(data, 'generated/stores.json'), 'utf8'));
+  const [country, network, holder, place, store] = await Promise.all([
     openTable(snapshot, 'country'),
     openTable(snapshot, 'network'),
     openTable(snapshot, 'holder'),
     openTable(placed, 'place'),
+    openTable(chains, 'store'),
   ]);
+  const stores = readStores(store, source.directory.brands, isTerritory);
   const files: Files = new Map([
+    ...storeFiles(stores),
     ...buildArtifacts(source),
     ...buildNumbers(source),
     ...buildNetworks(source, { country, network, holder, place }),
   ]);
-  const pageText = JSON.stringify(buildPage(source, files));
+  const pageText = JSON.stringify(buildPage(source, stores, files));
   if (check) {
     const stale = staleFiles(published, files).map((path) => `latest/${path}`);
     if (!existsSync(page) || readFileSync(page, 'utf8') !== pageText) stale.push('page.json');

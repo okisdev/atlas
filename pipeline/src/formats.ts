@@ -155,6 +155,18 @@ export interface Hotel extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>>
   position: [longitude: number, latitude: number];
 }
 
+/** A store of a chain. The published file names the brand and the territory. */
+export interface Store {
+  /** The code that the chain gives it. */
+  id: string;
+  /** What tells it from the others. Absent when it is called like its brand. */
+  name?: string;
+  city?: string;
+  address?: string;
+  phone?: string;
+  position: [longitude: number, latitude: number];
+}
+
 /** Where a stretch of addresses starts, with its territory, its AS number and its service. */
 export type LookupRow = [start: string, country: string | null, asn: string | null, service: string | null];
 /** What the holder of an AS number does. A cloud and a content network are `hosting`. */
@@ -237,6 +249,8 @@ export interface PageDirectory extends PageSubjects {
   callingCodes: CallingCode[];
   /** How many hotels each brand has in each place. */
   hotels: Record<string, Record<string, number>>;
+  /** How many stores each brand has in each place. */
+  stores: Record<string, Record<string, number>>;
   /** The brands of a group with hotels, by the brand that stands for the group. */
   groups: Record<string, string[]>;
   books: Record<string, number>;

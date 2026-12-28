@@ -1,4 +1,4 @@
-import type { Hotel, Institution } from 'atlas-pipeline/formats';
+import type { Hotel, Institution, Store } from 'atlas-pipeline/formats';
 import type { ReadTable } from '../lookup/tables.ts';
 
 const kept = new Map<string, Promise<unknown>>();
@@ -44,6 +44,9 @@ export const readNumberTable = tableReader('numbers');
 
 export const hotelsUnder = (brand: string) =>
   readFile<{ hotels: Hotel[] }>(`catalog/hotels/${brand}.json`).then(({ hotels }) => hotels);
+
+export const storesUnder = (brand: string, place: string) =>
+  readFile<{ stores: Store[] }>(`catalog/stores/${brand}/${place}.json`).then(({ stores }) => stores);
 
 export interface Entry extends Institution {
   bic: string;

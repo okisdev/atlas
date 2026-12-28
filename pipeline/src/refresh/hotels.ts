@@ -4,15 +4,8 @@ import { download } from '../download.ts';
 import type { Hotel } from '../formats.ts';
 import { data } from '../paths.ts';
 import type { Hotels } from '../subjects/hotels.ts';
+import { type Feature, fileOf, type Properties, recentRuns, regionOf, round } from './crawl.ts';
 
-/** A hotel as a crawl has it. */
-interface Properties {
-  [name: string]: string | undefined;
-}
-interface Feature {
-  properties: Properties;
-  geometry: { coordinates: [number, number] } | null;
-}
 /** A hotel group: its file in the crawl, and the brand behind each name that the crawl gives. */
 export interface Group {
   spider: string;
@@ -47,9 +40,6 @@ export interface Group {
 
 const root = join(data, 'generated/hotels');
 const version = join(data, 'generated/hotels.json');
-const runs = 'https://data.alltheplaces.xyz/runs/history.json';
-const fileOf = (run: string, spider: string) =>
-  `https://alltheplaces-data.openaddresses.io/runs/${run}/output/${spider}.geojson`;
 /** How many crawls to look through for a complete one. */
 const tries = 24;
 const largestChange = 0.2;
@@ -447,17 +437,6 @@ const calm = (text: string) =>
         ? word[0] + word.slice(1).toLowerCase()
         : word,
   );
-const round = (degrees: number) => Math.round(degrees * 1e4) / 1e4;
-
-/** Some sites file these territories under China and the United States. Their phone numbers and postal codes tell. */
-function regionOf({ 'addr:country': country, 'addr:postcode': postcode = '', phone = '' }: Properties) {
-  const own = {
-    CN: { '+852': 'hk', '+853': 'mo', '+886': 'tw' }[phone.slice(0, 4)],
-    US: { '006': 'pr', '007': 'pr', '008': 'vi', '009': 'pr' }[postcode.slice(0, 3)],
-  }[country ?? ''];
-  return own ?? country?.toLowerCase();
-}
-
 /** `71 chemin de la Cristole, 84140 AVIGNON` ends with the city, after the postal code, and `北海道旭川市宮下通` starts with it. */
 function cityIn(address = '') {
   const japanese =
@@ -549,8 +528,7 @@ export const fileText = (hotels: Hotel[]) =>
 
 /** The newest complete crawl, with what the shorter ones after it say about its hotels and new ones. */
 async function newest({ spider, least, joined }: Group) {
-  const history: { run_id: string }[] = JSON.parse(String(await download(runs)));
-  const recent = history.map(({ run_id }) => run_id).toSorted((a, b) => b.localeCompare(a));
+  const recent = await recentRuns();
   const known = new Set<string | undefined>();
   const found: Feature[] = [];
   for (const run of recent.slice(0, tries)) {

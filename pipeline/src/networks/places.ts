@@ -67,7 +67,7 @@ export function* rawChunks(ranges: Iterable<Range & { place?: RawPlace }>): Gene
 }
 
 const radians = Math.PI / 180;
-function kilometers([ax, ay]: [number, number], [bx, by]: [number, number]) {
+export function kilometers([ax, ay]: [number, number], [bx, by]: [number, number]) {
   const half =
     Math.sin(((by - ay) * radians) / 2) ** 2 +
     Math.cos(ay * radians) * Math.cos(by * radians) * Math.sin(((bx - ax) * radians) / 2) ** 2;

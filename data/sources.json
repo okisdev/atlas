@@ -96,7 +96,7 @@
     "name": "All the Places",
     "url": "https://www.alltheplaces.xyz/",
     "license": "CC0 1.0",
-    "use": "The hotels in catalog/hotels/, except those of the brands that data/hotels/ holds.",
+    "use": "The stores in catalog/stores/, and the hotels in catalog/hotels/, except those of the brands that data/hotels/ holds.",
     "reads": ["https://data.alltheplaces.xyz/runs/", "https://alltheplaces-data.openaddresses.io/runs/"]
   },
   {

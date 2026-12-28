@@ -38,6 +38,8 @@ export const zhHans: Words = {
   station: '车站',
   stations: (total) => `${number.format(total)} 个车站`,
   hotels: (total) => `${number.format(total)} 家酒店`,
+  stores: (total) => `${number.format(total)} 家门店`,
+  more: '显示更多',
   regions: (total) => `${number.format(total)} 个地区`,
 
   website: '网站',
