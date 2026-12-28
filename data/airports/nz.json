@@ -9,12 +9,12 @@
   "HKK": {"icao":"NZHK","type":"medium","name":"Hokitika Airfield","zh":"霍基蒂卡机场","zhHant":"霍基蒂卡機場","city":"nz-hokitika","position":[170.985,-42.7136]},
   "HLZ": {"icao":"NZHN","type":"medium","name":"Hamilton International Airport","zh":"哈密尔顿国际机场","zhHant":"漢密爾頓國際機場","city":"nz-hamilton","position":[175.332,-37.867]},
   "IVC": {"icao":"NZNV","type":"medium","name":"Invercargill Airport","zh":"因弗卡吉尔国际机场","zhHant":"因弗卡吉爾國際機場","city":"nz-invercargill","position":[168.313,-46.4124]},
-  "KAT": {"icao":"NZKT","type":"medium","name":"Kaitaia Airport","zh":"Kaitaia Airport","zhHant":"Kaitaia Airport","city":"nz-kaitaia","position":[173.2871,-35.0698]},
+  "KAT": {"icao":"NZKT","type":"medium","name":"Kaitaia Airport","zh":"凯塔亚机场","zhHant":"凱塔亞機場","city":"nz-kaitaia","position":[173.2871,-35.0698]},
   "KKE": {"icao":"NZKK","type":"medium","name":"Kerikeri Airport","zh":"凯里凯里机场","zhHant":"凱里凱里機場","city":"nz-kerikeri","position":[173.9133,-35.2591]},
   "NPE": {"icao":"NZNR","type":"medium","name":"Hawke's Bay Airport","zh":"内皮尔机场","zhHant":"內皮爾機場","city":"nz-napier","position":[176.87,-39.4658]},
   "NPL": {"icao":"NZNP","type":"medium","name":"New Plymouth Airport","zh":"新普利茅斯机场","zhHant":"新普利茅斯機場","city":"nz-new-plymouth","position":[174.179,-39.0086]},
   "NSN": {"icao":"NZNS","type":"medium","name":"Nelson Airport","zh":"纳尔逊机场","zhHant":"納爾遜機場","city":"nz-nelson","position":[173.2243,-41.2967]},
-  "PCN": {"icao":"NZPN","type":"small","name":"Picton Aerodrome","zh":"Picton Aerodrome","zhHant":"Picton Aerodrome","city":"nz-picton","position":[173.956,-41.3461]},
+  "PCN": {"icao":"NZPN","type":"small","name":"Picton Aerodrome","zh":"皮克顿机场","zhHant":"皮克頓機場","city":"nz-picton","position":[173.956,-41.3461]},
   "PMR": {"icao":"NZPM","type":"medium","name":"Palmerston North Airport","zh":"北帕默斯顿机场","zhHant":"北帕默斯頓機場","city":"nz-palmerston-north","position":[175.617,-40.3206]},
   "ROT": {"icao":"NZRO","type":"medium","name":"Rotorua Regional Airport","zh":"罗托鲁瓦机场","zhHant":"羅托魯瓦機場","city":"nz-rotorua","position":[176.317,-38.1092]},
   "TIU": {"icao":"NZTU","type":"medium","name":"Timaru Airport","zh":"蒂马鲁机场","zhHant":"蒂馬魯機場","city":"nz-timaru","position":[171.225,-44.3028]},
@@ -25,6 +25,6 @@
   "WKA": {"icao":"NZWF","type":"medium","name":"Wanaka Airport","zh":"瓦纳卡机场","zhHant":"瓦納卡機場","city":"nz-wanaka","position":[169.2463,-44.7221]},
   "WLG": {"icao":"NZWN","type":"large","name":"Wellington International Airport","zh":"惠灵顿国际机场","zhHant":"威靈頓國際機場","city":"nz-wellington","position":[174.8069,-41.3268]},
   "WRE": {"icao":"NZWR","type":"medium","name":"Whangarei Airport","zh":"旺阿雷机场","zhHant":"旺阿雷機場","city":"nz-whangarei","position":[174.3637,-35.7693]},
-  "WSZ": {"icao":"NZWS","type":"medium","name":"Westport Airport","zh":"Westport Airport","zhHant":"Westport Airport","city":"nz-westport","position":[171.579,-41.7371]},
+  "WSZ": {"icao":"NZWS","type":"medium","name":"Westport Airport","zh":"韦斯特波特机场","zhHant":"韋斯特波特機場","city":"nz-westport","position":[171.579,-41.7371]},
   "ZQN": {"icao":"NZQN","type":"large","name":"Queenstown Airport","zh":"皇后镇国际机场","zhHant":"皇后鎮國際機場","city":"nz-queenstown","position":[168.7464,-45.0192]}
 }

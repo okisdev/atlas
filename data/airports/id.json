@@ -35,7 +35,7 @@
   "GNS": {"icao":"WIMB","type":"medium","name":"Binaka Airport","zh":"古农西托利机场","zhHant":"古農西托利機場","city":"id-gunung-sitoli","position":[97.7052,1.1663]},
   "GTO": {"icao":"WAMG","type":"small","name":"Jalaluddin Airport","zh":"加拉鲁丁机场","zhHant":"加拉魯丁機場","city":"id-gorontalo","position":[122.85,0.6371]},
   "HLP": {"icao":"WIHH","type":"large","name":"Halim Perdanakusuma International Airport","zh":"达哈利姆-珀达纳库苏马机场","zhHant":"達哈利姆-珀達納庫蘇馬機場","city":"id-jakarta","position":[106.8903,-6.267]},
-  "HMS": {"icao":"WAGB","type":"small","name":"Haji Muhammad Sidik Airport","zh":"Haji Muhammad Sidik Airport","zhHant":"Haji Muhammad Sidik Airport","city":"id-muara-teweh","position":[114.9288,-1.0258]},
+  "HMS": {"icao":"WAGB","type":"small","name":"Haji Muhammad Sidik Airport","zh":"穆阿拉·特维机场","zhHant":"穆阿拉·特維機場","city":"id-muara-teweh","position":[114.9288,-1.0258]},
   "JBB": {"icao":"WARE","type":"small","name":"Notohadinegoro Airport","zh":"诺托哈丁格罗机场","zhHant":"諾托哈丁格羅機場","city":"id-jember","position":[113.6935,-8.2425]},
   "JIO": {"icao":"WAPM","type":"small","name":"Jos Orno Imsula Airport","zh":"乔斯·奥诺·因苏拉机场","zhHant":"喬斯·奧諾·因蘇拉機場","city":"id-tiakur","position":[127.9097,-8.1407]},
   "JOG": {"icao":"WAHH","type":"medium","name":"Adisutjipto International Airport","zh":"阿迪苏吉普托国际机场","zhHant":"阿迪蘇吉普托國際機場","city":"id-yogyakarta","position":[110.432,-7.7882]},

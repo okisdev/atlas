@@ -7,7 +7,7 @@
   "GWD": {"icao":"OPGW","type":"large","name":"New Gwadar International Airport","zh":"新瓜达尔国际机场","zhHant":"新瓜達爾國際機場","city":"pk-gwadar","position":[62.4988,25.2967]},
   "HDD": {"icao":"OPKD","type":"small","name":"Hyderabad Airport","zh":"海得拉巴机场","zhHant":"海得拉巴機場","city":"pk-hyderabad","position":[68.3661,25.3181]},
   "ISB": {"icao":"OPIS","type":"large","name":"Islamabad International Airport","zh":"伊斯兰堡国际机场","zhHant":"伊斯蘭堡國際機場","city":"pk-islamabad","position":[72.8257,33.549]},
-  "KDD": {"icao":"OPKH","type":"small","name":"Khuzdar Airport","zh":"Khuzdar Airport","zhHant":"Khuzdar Airport","city":"pk-khuzdar","position":[66.6473,27.7906]},
+  "KDD": {"icao":"OPKH","type":"small","name":"Khuzdar Airport","zh":"胡兹达尔机场","zhHant":"胡茲達爾機場","city":"pk-khuzdar","position":[66.6473,27.7906]},
   "KDU": {"icao":"OPSD","type":"large","name":"Skardu International Airport","zh":"斯卡杜机场","zhHant":"斯卡杜機場","city":"pk-skardu","position":[75.5386,35.3387]},
   "KHI": {"icao":"OPKC","type":"large","name":"Jinnah International Airport","zh":"真纳国际机场","zhHant":"真納國際機場","city":"pk-karachi","position":[67.1608,24.9065]},
   "LHE": {"icao":"OPLA","type":"large","name":"Allama Iqbal International Airport","zh":"拉合尔阿拉马·伊克巴勒国际机场","zhHant":"拉合爾阿拉馬·伊克巴勒國際機場","city":"pk-lahore","position":[74.4036,31.5216]},

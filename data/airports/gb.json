@@ -46,7 +46,7 @@
   "PPW": {"icao":"EGEP","type":"small","name":"Papa Westray Airport","zh":"帕帕韦斯特雷机场","zhHant":"帕帕韋斯特雷機場","city":"gb-papa-westray","position":[-2.9004,59.351]},
   "SEN": {"icao":"EGMC","type":"medium","name":"London Southend Airport","zh":"伦敦绍森德机场","zhHant":"倫敦紹森德機場","city":"gb-london","position":[0.6936,51.5706]},
   "SOU": {"icao":"EGHI","type":"medium","name":"Southampton Airport","zh":"南安普敦机场","zhHant":"南安普敦機場","city":"gb-southampton","position":[-1.3568,50.9503]},
-  "SOY": {"icao":"EGER","type":"small","name":"Stronsay Airport","zh":"Stronsay Airport","zhHant":"Stronsay Airport","city":"gb-stronsay","position":[-2.6414,59.1553]},
+  "SOY": {"icao":"EGER","type":"small","name":"Stronsay Airport","zh":"斯特朗赛岛机场","zhHant":"斯特朗賽島機場","city":"gb-stronsay","position":[-2.6414,59.1553]},
   "STN": {"icao":"EGSS","type":"hub","name":"London Stansted Airport","zh":"伦敦斯坦斯特德机场","zhHant":"倫敦史丹斯特機場","city":"gb-london","position":[0.235,51.885]},
   "SYY": {"icao":"EGPO","type":"medium","name":"Stornoway Airport","zh":"斯多诺威机场","zhHant":"斯多諾威機場","city":"gb-stornoway","position":[-6.3311,58.2156]},
   "TRE": {"icao":"EGPU","type":"medium","name":"Tiree Airport","zh":"泰里岛机场","zhHant":"泰里島機場","city":"gb-tiree","position":[-6.8692,56.4992]},

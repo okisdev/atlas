@@ -22,7 +22,7 @@
   "LKL": {"icao":"ENNA","type":"medium","name":"Lakselv Airport","zh":"拉克塞尔夫机场","zhHant":"拉克塞爾夫機場","city":"no-lakselv","position":[24.9735,70.0688]},
   "LKN": {"icao":"ENLK","type":"medium","name":"Leknes Airport","zh":"莱克内斯机场","zhHant":"萊克內斯機場","city":"no-leknes","position":[13.6094,68.1525]},
   "LYR": {"icao":"ENSB","type":"medium","name":"Svalbard Airport","zh":"斯瓦尔巴机场","zhHant":"斯瓦爾巴機場","city":"sj-longyearbyen","position":[15.4656,78.2461]},
-  "MEH": {"icao":"ENMH","type":"medium","name":"Mehamn Airport","zh":"Mehamn Airport","zhHant":"Mehamn Airport","city":"no-mehamn","position":[27.8267,71.0297]},
+  "MEH": {"icao":"ENMH","type":"medium","name":"Mehamn Airport","zh":"梅港机场","zhHant":"梅港機場","city":"no-mehamn","position":[27.8267,71.0297]},
   "MJF": {"icao":"ENMS","type":"medium","name":"Mosjøen Airport","zh":"莫舍恩机场","zhHant":"莫舍恩機場","city":"no-mosjoen","position":[13.2149,65.784]},
   "MOL": {"icao":"ENML","type":"medium","name":"Molde Airport","zh":"莫尔德机场","zhHant":"莫爾德機場","city":"no-molde","position":[7.2625,62.7447]},
   "MQN": {"icao":"ENRA","type":"medium","name":"Mo i Rana Airport","zh":"摩城机场","zhHant":"摩城機場","city":"no-mo-i-rana","position":[14.3014,66.3639]},

@@ -21,6 +21,6 @@
   "TDK": {"icao":"UAAT","type":"medium","name":"Taldykorgan Airport","zh":"塔尔迪库尔干机场","zhHant":"塔爾迪庫爾干機場","city":"kz-taldykorgan","position":[78.4428,45.1225]},
   "UKK": {"icao":"UASK","type":"large","name":"Oskemen International Airport","zh":"厄斯克门机场","zhHant":"厄斯克門機場","city":"kz-oskemen","position":[82.4961,50.035]},
   "URA": {"icao":"UARR","type":"large","name":"Manshuk Mametova International Airport","zh":"乌拉尔斯克机场","zhHant":"烏拉爾斯克機場","city":"kz-oral","position":[51.5437,51.152]},
-  "USJ": {"icao":"UAAL","type":"small","name":"Usharal Airport","zh":"Usharal Airport","zhHant":"Usharal Airport","city":"kz-usharal","position":[80.8309,46.1908]},
+  "USJ": {"icao":"UAAL","type":"small","name":"Usharal Airport","zh":"乌沙拉尔机场","zhHant":"烏沙拉爾機場","city":"kz-usharal","position":[80.8309,46.1908]},
   "UZR": {"icao":"UASU","type":"small","name":"Urzhar Airport","zh":"乌尔扎尔机场","zhHant":"烏爾扎爾機場","city":"kz-urzhar","position":[81.6682,47.0918]}
 }

@@ -7,7 +7,7 @@
   "AXU": {"icao":"HAAX","type":"medium","name":"Axum Airport","zh":"阿克苏姆机场","zhHant":"阿克蘇姆機場","city":"et-axum","position":[38.7728,14.1468]},
   "BCO": {"icao":"HABC","type":"medium","name":"Jinka Airport","zh":"金卡机场","zhHant":"金卡機場","city":"et-jinka","position":[36.5602,5.7497]},
   "BJR": {"icao":"HABD","type":"medium","name":"Bahir Dar Airport","zh":"巴赫达尔机场","zhHant":"巴赫達爾機場","city":"et-bahir-dar","position":[37.3216,11.6081]},
-  "DBM": {"icao":"HADM","type":"small","name":"Debre Markos Airport","zh":"Debre Markos Airport","zhHant":"Debre Markos Airport","city":"et-debre-markos","position":[37.7419,10.3215]},
+  "DBM": {"icao":"HADM","type":"small","name":"Debre Markos Airport","zh":"德宝马曲思机场","zhHant":"德寶馬曲思機場","city":"et-debre-markos","position":[37.7419,10.3215]},
   "DEM": {"icao":"HADD","type":"small","name":"Dembidollo Airport","zh":"登比多洛机场","zhHant":"登比多洛機場","city":"et-dembidollo","position":[34.858,8.554]},
   "DIR": {"icao":"HADR","type":"large","name":"Aba Tenna Dejazmach Yilma International Airport","zh":"阿巴·德纳·D·伊尔马国际机场","zhHant":"阿巴·德納·D·伊爾馬國際機場","city":"et-dire-dawa","position":[41.855,9.6235]},
   "DSE": {"icao":"HADC","type":"small","name":"Kombolcha Airport","zh":"孔博勒查机场","zhHant":"孔博勒查機場","city":"et-dessie","position":[39.7259,11.1098]},
@@ -22,5 +22,5 @@
   "MTF": {"icao":"HAMT","type":"small","name":"Mizan Teferi Airport","zh":"米赞特费里机场","zhHant":"米贊特費里機場","city":"et-mizan-teferi","position":[35.5547,6.9571]},
   "SHC": {"icao":"HASR","type":"small","name":"Shire Inda Selassie Airport","zh":"希雷机场","zhHant":"希雷機場","city":"et-shire","position":[38.2736,14.0757]},
   "SZE": {"icao":"HASM","type":"small","name":"Semera Airport","zh":"塞梅拉机场","zhHant":"塞梅拉機場","city":"et-semera","position":[40.9915,11.7875]},
-  "TIE": {"icao":"HATP","type":"small","name":"Tippi Airport","zh":"Tippi Airport","zhHant":"Tippi Airport","city":"et-tippi","position":[35.415,7.2024]}
+  "TIE": {"icao":"HATP","type":"small","name":"Tippi Airport","zh":"特比机场","zhHant":"特比機場","city":"et-tippi","position":[35.415,7.2024]}
 }

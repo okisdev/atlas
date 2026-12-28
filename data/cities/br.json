@@ -155,7 +155,7 @@
   "governador-valadares": {"name":"Governador Valadares","zh":"瓦拉达里斯州长","zhHant":"瓦拉達里斯州長","subdivision":"MG","position":[-41.97,-18.87],"timezone":"America/Sao_Paulo","population":250000,"wikidata":"Q462218"},
   "grajau": {"name":"Grajau","zh":"格拉雅乌","zhHant":"格拉雅烏","subdivision":"MA","position":[-46.15,-5.81],"timezone":"America/Fortaleza","population":30000,"wikidata":"Q2043418"},
   "granja": {"name":"Granja","zh":"格兰哈","zhHant":"格蘭哈","subdivision":"CE","position":[-40.84,-3.1195],"timezone":"America/Fortaleza","population":26000,"wikidata":"Q2028672"},
-  "guaira": {"name":"Guaíra","zh":"萨尔托德尔瓜","zhHant":"薩爾托德爾瓜","subdivision":"PR","position":[-54.27,-24.09],"timezone":"America/Sao_Paulo","population":36000,"wikidata":"Q135983"},
+  "guaira": {"name":"Guaíra","zh":"瓜伊拉","zhHant":"瓜伊拉","subdivision":"PR","position":[-54.27,-24.09],"timezone":"America/Sao_Paulo","population":36000,"wikidata":"Q135983"},
   "guajara-miram": {"name":"Guajara-Miram","zh":"瓜亚拉米林","zhHant":"瓜亞拉米林","subdivision":"RO","position":[-65.3499,-10.8],"timezone":"America/Porto_Velho","population":70000,"wikidata":"Q983810"},
   "guanambi": {"name":"Guanambi","zh":"瓜南比","zhHant":"瓜南比","subdivision":"BA","position":[-42.79,-14.2296],"timezone":"America/Bahia","population":59000,"wikidata":"Q786924"},
   "guanhaes": {"name":"Guanhães","zh":"瓜尼扬伊斯","zhHant":"瓜尼揚伊斯","subdivision":"MG","position":[-42.95,-18.78],"timezone":"America/Sao_Paulo","population":24000,"wikidata":"Q1756864"},
