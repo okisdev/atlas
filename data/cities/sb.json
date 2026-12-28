@@ -1,6 +1,19 @@
 {
-  "gizo": {"name":"Gizo","zh":"吉佐","zhHant":"吉佐","subdivision":"CH","position":[156.835,-8.0996],"wikidata":"Q1236908"},
-  "honiara": {"name":"Honiara","zh":"霍尼亚拉","zhHant":"荷尼阿拉","subdivision":"CT","position":[159.9498,-9.438],"wikidata":"Q40921"},
-  "lata": {"name":"Lata","zh":"拉塔","zhHant":"拉塔","subdivision":"TE","position":[165.8567,-10.738],"wikidata":"Q646756"},
-  "yandina": {"name":"Yandina","zh":"扬迪纳","zhHant":"揚迪納","subdivision":"CE","position":[159.2167,-9.1167],"wikidata":"Q8048330"}
+  "auki": {"name":"Auki","zh":"奥基","zhHant":"奧基","position":[160.6969,-8.7683],"timezone":"Pacific/Guadalcanal","wikidata":"Q538476"},
+  "balalae": {"name":"Balalae","zh":"巴拉莱岛","zhHant":"巴拉萊島","position":[155.8815,-6.989],"timezone":"Pacific/Guadalcanal","wikidata":"Q4849900"},
+  "bellona": {"name":"Bellona","zh":"贝罗纳岛","zhHant":"貝羅納島","subdivision":"RB","position":[159.8,-11.3],"timezone":"Pacific/Guadalcanal","wikidata":"Q816036"},
+  "fera-island": {"name":"Fera Island","zh":"费拉岛","zhHant":"費拉島","position":[159.59,-8.1094],"timezone":"Pacific/Guadalcanal","wikidata":"Q5443736"},
+  "gizo": {"name":"Gizo","zh":"吉佐","zhHant":"吉佐","subdivision":"CH","position":[156.835,-8.0996],"timezone":"Pacific/Guadalcanal","population":6200,"wikidata":"Q1236908"},
+  "honiara": {"name":"Honiara","zh":"霍尼亚拉","zhHant":"荷尼阿拉","subdivision":"CT","position":[159.9498,-9.438],"timezone":"Pacific/Guadalcanal","population":76000,"wikidata":"Q40921"},
+  "kaghau-island": {"name":"Kaghau Island","zh":"Kaghau Island","zhHant":"Kaghau Island","position":[157.585,-7.3297],"timezone":"Pacific/Guadalcanal","wikidata":"Q49644979"},
+  "kirakira": {"name":"Kirakira","zh":"基拉基拉","zhHant":"基拉基拉","subdivision":"MK","position":[161.9204,-10.4544],"timezone":"Pacific/Guadalcanal","wikidata":"Q713152"},
+  "lata": {"name":"Lata","zh":"拉塔","zhHant":"拉塔","subdivision":"TE","position":[165.8567,-10.738],"timezone":"Pacific/Guadalcanal","population":550,"wikidata":"Q646756"},
+  "mono-island": {"name":"Mono Island","zh":"莫诺岛","zhHant":"莫諾島","subdivision":"CH","position":[155.5606,-7.3686],"timezone":"Pacific/Guadalcanal","wikidata":"Q1502653"},
+  "munda": {"name":"Munda","zh":"蒙达","zhHant":"蒙達","subdivision":"CH","position":[157.2708,-8.3281],"timezone":"Pacific/Guadalcanal","wikidata":"Q33695203"},
+  "ramata-island": {"name":"Ramata Island","zh":"Ramata Island","zhHant":"Ramata Island","position":[157.6534,-8.1745],"timezone":"Pacific/Guadalcanal","wikidata":"Q7289104"},
+  "rennell-island": {"name":"Rennell Island","zh":"拉纳尔岛","zhHant":"拉納爾島","position":[160.1667,-11.6667],"timezone":"Pacific/Guadalcanal","wikidata":"Q59580"},
+  "santa-ana-island": {"name":"Santa Ana Island","zh":"Santa Ana Island","zhHant":"Santa Ana Island","position":[162.4636,-10.8283],"timezone":"Pacific/Guadalcanal","wikidata":"Q2042567"},
+  "santa-cruz-island": {"name":"Santa Cruz Island","zh":"圣克鲁斯群岛","zhHant":"聖克魯斯群島","position":[165.8167,-10.7],"timezone":"Pacific/Guadalcanal","wikidata":"Q1267157"},
+  "suavanao": {"name":"Suavanao","zh":"苏阿瓦瑙","zhHant":"蘇阿瓦瑙","position":[158.7289,-7.588],"timezone":"Pacific/Guadalcanal","wikidata":"Q135841953"},
+  "yandina": {"name":"Yandina","zh":"扬迪纳","zhHant":"揚迪納","subdivision":"CE","position":[159.2167,-9.1167],"timezone":"Pacific/Guadalcanal","wikidata":"Q8048330"}
 }

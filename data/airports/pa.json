@@ -8,7 +8,7 @@
   "ONX": {"icao":"MPEJ","type":"medium","name":"Enrique Adolfo Jimenez Airport","zh":"科隆机场","zhHant":"科隆機場","city":"pa-colon","position":[-79.8674,9.3566]},
   "OTD": {"icao":"MPRA","type":"small","name":"Raul Arias Espinoza Airport","zh":"孔塔多拉岛机场","zhHant":"孔塔多拉島機場","city":"pa-contadora-island","position":[-79.0347,8.6288]},
   "PAC": {"icao":"MPMG","type":"medium","name":"Marcos A. Gelabert International Airport","zh":"阿尔布鲁克国际机场","zhHant":"阿爾布魯克國際機場","city":"pa-panama-city","position":[-79.5556,8.9733]},
-  "PDM": {"icao":"MPPD","type":"small","name":"Capt. J. Montenegro Airport","zh":"佩达西机场","zhHant":"佩達西機場","city":{"name":"Pedasí","zh":"佩达西","zhHant":"佩達西"},"position":[-80.0433,7.5348]},
+  "PDM": {"icao":"MPPD","type":"small","name":"Capt. J. Montenegro Airport","zh":"佩达西机场","zhHant":"佩達西機場","city":"pa-pedasi","position":[-80.0433,7.5348]},
   "PTY": {"icao":"MPTO","type":"hub","name":"Tocumen International Airport","zh":"托库门国际机场","zhHant":"托庫門國際機場","city":"pa-panama-city","position":[-79.3835,9.0714]},
   "RIH": {"icao":"MPSM","type":"small","name":"Scarlett Martinez International Airport","zh":"里奥阿托机场","zhHant":"里奧阿托機場","city":"pa-rio-hato","position":[-80.1279,8.3759]}
 }

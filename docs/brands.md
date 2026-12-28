@@ -79,6 +79,8 @@ The positions and codes start from OurAirports and the Chinese names from Wikida
 - `name`, `zh` and `zhHant` name the city. A Chinese name that is not known repeats the English one.
 - `subdivision` is the part of its ISO 3166-2 code after the country, `SN` of `CN-SN`. It is absent when none is known.
 - `position` is a longitude and a latitude in the city. An airport can be far from it.
+- `timezone` is its name in the IANA time zone database, `Asia/Shanghai`. All of mainland China keeps Beijing time. It is absent where the zone is not certain.
+- `population` is a rough number of people in and around the city, for putting cities in order and not for statistics. It is absent when none is known.
 - `wikidata` is its item in Wikidata, when it has one.
 
 The cities come from Natural Earth and Wikidata, both free of copyright. The list is a selection, so a place that is absent can still be a city.

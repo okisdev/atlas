@@ -5,7 +5,7 @@
   "DOD": {"icao":"HTDO","type":"medium","name":"Dodoma Airport","zh":"多多马机场","zhHant":"多多馬機場","city":"tz-dodoma","position":[35.756,-6.1706]},
   "JRO": {"icao":"HTKJ","type":"large","name":"Kilimanjaro International Airport","zh":"乞力马扎罗国际机场","zhHant":"乞力馬紮羅國際機場","city":"tz-kilimanjaro","position":[37.0735,-3.427]},
   "MBI": {"icao":"HTGW","type":"medium","name":"Songwe Airport","zh":"松圭机场","zhHant":"松圭機場","city":"tz-mbeya","position":[33.274,-8.9199]},
-  "MFA": {"icao":"HTMA","type":"small","name":"Mafia Airport","zh":"马菲亚机场","zhHant":"馬菲亞機場","city":{"name":"Mafia Island","zh":"马菲亚岛","zhHant":"馬菲亞島"},"position":[39.6685,-7.9175]},
+  "MFA": {"icao":"HTMA","type":"small","name":"Mafia Airport","zh":"马菲亚机场","zhHant":"馬菲亞機場","city":"tz-mafia-island","position":[39.6685,-7.9175]},
   "MUZ": {"icao":"HTMU","type":"small","name":"Musoma Airport","zh":"Musoma Airport","zhHant":"Musoma Airport","city":"tz-musoma","position":[33.8021,-1.503]},
   "MWZ": {"icao":"HTMW","type":"large","name":"Mwanza International Airport","zh":"姆万扎机场","zhHant":"姆萬紮機場","city":"tz-mwanza","position":[32.936,-2.4466]},
   "MYW": {"icao":"HTMT","type":"medium","name":"Mtwara Airport","zh":"姆特瓦拉机场","zhHant":"姆特瓦拉機場","city":"tz-mtwara","position":[40.182,-10.3362]},

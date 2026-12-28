@@ -1,4 +1,5 @@
 {
-  "george-town": {"name":"George Town","zh":"乔治敦","zhHant":"喬治敦","position":[-81.33,19.2804],"wikidata":"Q172996"},
-  "grand-cayman": {"name":"Grand Cayman","zh":"大开曼","zhHant":"大開曼","position":[-81.24,19.33],"wikidata":"Q737765"}
+  "cayman-brac": {"name":"Cayman Brac","zh":"开曼布拉克岛","zhHant":"開曼布拉克島","position":[-79.8083,19.7139],"timezone":"America/Cayman","wikidata":"Q516133"},
+  "george-town": {"name":"George Town","zh":"乔治敦","zhHant":"喬治敦","position":[-81.33,19.2804],"timezone":"America/Cayman","population":4300,"wikidata":"Q172996"},
+  "grand-cayman": {"name":"Grand Cayman","zh":"大开曼","zhHant":"大開曼","position":[-81.24,19.33],"timezone":"America/Cayman","wikidata":"Q737765"}
 }

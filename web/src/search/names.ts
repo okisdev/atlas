@@ -124,7 +124,8 @@ export function nameReader(directory: Directory) {
     ...directory.cities.flatMap((city) => {
       if (isTerritoryItself(city)) return [];
       const names = unique([city.name, city.zh, city.zhHant]);
-      const weight = busiest.get(city.id) ?? 0;
+      const size = city.population ?? 0;
+      const weight = Math.max(busiest.get(city.id) ?? 0, size >= 1e6 ? 40 : size >= 1e5 ? 10 : 0);
       return entry(
         cityKey(city),
         cityRoute(city),
@@ -173,6 +174,10 @@ export function nameReader(directory: Directory) {
       unique([airport.city.name, airport.city.zh, airport.city.zhHant]),
     ]),
   );
+  /** All that an entry is called in one text, which rules most entries out at once. */
+  const called = new Map(
+    entries.map((entry) => [entry, [...entry.names, entry.code, ...(cities.get(entry.key) ?? [])].join('\n')]),
+  );
   /** Han runs its words together, so a place at the front is cut off: `东京机场`, `香港银行`. */
   const heads = new Set([...places.flatMap(placeNames), ...[...cities.values()].flat()].filter(isHan));
   const longest = Math.max(...[...heads].map(({ length }) => length));
@@ -201,27 +206,32 @@ export function nameReader(directory: Directory) {
       });
     };
     /** Whether every word is in its names, says what it is or names one and the same place. A brand in Hong Kong and Belgium is no answer to `hk b`. */
-    const describes = ({ names, words, around, homes }: Entry) => {
+    const describes = ({ names, words, around, homes }: Entry, own: string) => {
       let places = homes;
       return apart.every((token) => {
-        if (starts(words, token) || tells(around, token)) return true;
-        if (isHan(token) && names.some((name) => name.includes(token))) return true;
+        if (tells(around, token)) return true;
+        if (
+          own.includes(token) &&
+          (starts(words, token) || (isHan(token) && names.some((name) => name.includes(token))))
+        )
+          return true;
         places = places.filter((home) => tells([home], token));
         return places.length > 0;
       });
     };
-    const fitOf = (entry: Entry): number | undefined => {
+    const fitOf = (entry: Entry, own: string): number | undefined => {
+      if (!own.includes(tokens[0])) return apart.length > 1 && describes(entry, own) ? AROUND : undefined;
       const { key, names, code, words } = entry;
       if (code === query || names.includes(query)) return WHOLE;
       const city = cities.get(key);
       if (names.some((name) => name.startsWith(query)) || city?.includes(query)) return START;
       if (tokens.every((token) => starts(words, token))) return code ? START : WORD;
       if (city?.some((name) => name.startsWith(query))) return WORD;
-      if (apart.length > 1 && describes(entry)) return AROUND;
+      if (apart.length > 1 && describes(entry, own)) return AROUND;
       if (query.length > 1 && names.some((name) => name.includes(query))) return INSIDE;
     };
-    return entries.flatMap((entry) => {
-      const fit = fitOf(entry);
+    return [...called].flatMap(([entry, own]) => {
+      const fit = fitOf(entry, own);
       return fit === undefined
         ? []
         : [

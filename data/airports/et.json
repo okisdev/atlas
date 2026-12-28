@@ -3,7 +3,7 @@
   "ADD": {"icao":"HAAB","type":"hub","name":"Addis Ababa Bole International Airport","zh":"博莱国际机场","zhHant":"博萊國際機場","city":"et-addis-ababa","position":[38.7993,8.9779]},
   "AMH": {"icao":"HAAM","type":"medium","name":"Arba Minch Airport","zh":"阿尔巴门奇机场","zhHant":"阿爾巴門奇機場","city":"et-arba-minch","position":[37.5905,6.0394]},
   "ASO": {"icao":"HASO","type":"medium","name":"Asosa Airport","zh":"阿索萨机场","zhHant":"阿索薩機場","city":"et-asosa","position":[34.5863,10.0185]},
-  "AWA": {"icao":"HALA","type":"large","name":"Hawassa International Airport","zh":"阿瓦萨机场","zhHant":"阿瓦薩機場","city":{"name":"Hawassa","zh":"阿瓦萨","zhHant":"阿瓦薩"},"position":[38.3965,7.1006]},
+  "AWA": {"icao":"HALA","type":"large","name":"Hawassa International Airport","zh":"阿瓦萨机场","zhHant":"阿瓦薩機場","city":"et-awasa","position":[38.3965,7.1006]},
   "AXU": {"icao":"HAAX","type":"medium","name":"Axum Airport","zh":"阿克苏姆机场","zhHant":"阿克蘇姆機場","city":"et-axum","position":[38.7728,14.1468]},
   "BCO": {"icao":"HABC","type":"medium","name":"Jinka Airport","zh":"金卡机场","zhHant":"金卡機場","city":"et-jinka","position":[36.5602,5.7497]},
   "BJR": {"icao":"HABD","type":"medium","name":"Bahir Dar Airport","zh":"巴赫达尔机场","zhHant":"巴赫達爾機場","city":"et-bahir-dar","position":[37.3216,11.6081]},
@@ -19,8 +19,8 @@
   "JIJ": {"icao":"HAJJ","type":"large","name":"Gerad Wilwal International Airport","zh":"吉吉加机场","zhHant":"吉吉加機場","city":"et-jijiga","position":[42.9118,9.3319]},
   "JIM": {"icao":"HAJM","type":"medium","name":"Jimma Airport","zh":"吉马机场","zhHant":"吉馬機場","city":"et-jimma","position":[36.8166,7.6661]},
   "MQX": {"icao":"HAMK","type":"medium","name":"Mekele Alula Aba Nega Airport","zh":"默格莱机场","zhHant":"默格萊機場","city":"et-mekele","position":[39.5335,13.4674]},
-  "MTF": {"icao":"HAMT","type":"small","name":"Mizan Teferi Airport","zh":"米赞特费里机场","zhHant":"米贊特費里機場","city":{"name":"Mizan Teferi","zh":"米赞特费里","zhHant":"米贊特費里"},"position":[35.5547,6.9571]},
-  "SHC": {"icao":"HASR","type":"small","name":"Shire Inda Selassie Airport","zh":"希雷机场","zhHant":"希雷機場","city":{"name":"Shire","zh":"希雷","zhHant":"希雷"},"position":[38.2736,14.0757]},
+  "MTF": {"icao":"HAMT","type":"small","name":"Mizan Teferi Airport","zh":"米赞特费里机场","zhHant":"米贊特費里機場","city":"et-mizan-teferi","position":[35.5547,6.9571]},
+  "SHC": {"icao":"HASR","type":"small","name":"Shire Inda Selassie Airport","zh":"希雷机场","zhHant":"希雷機場","city":"et-shire","position":[38.2736,14.0757]},
   "SZE": {"icao":"HASM","type":"small","name":"Semera Airport","zh":"塞梅拉机场","zhHant":"塞梅拉機場","city":"et-semera","position":[40.9915,11.7875]},
-  "TIE": {"icao":"HATP","type":"small","name":"Tippi Airport","zh":"Tippi Airport","zhHant":"Tippi Airport","city":{"name":"Tippi","zh":"Tippi","zhHant":"Tippi"},"position":[35.415,7.2024]}
+  "TIE": {"icao":"HATP","type":"small","name":"Tippi Airport","zh":"Tippi Airport","zhHant":"Tippi Airport","city":"et-tippi","position":[35.415,7.2024]}
 }

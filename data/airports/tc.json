@@ -2,6 +2,6 @@
   "GDT": {"icao":"MBGT","type":"medium","name":"JAGS McCartney International Airport","zh":"科伯恩城机场","zhHant":"科伯恩城機場","city":"tc-cockburn-town","position":[-71.1423,21.4445]},
   "NCA": {"icao":"MBNC","type":"medium","name":"North Caicos Airport","zh":"北凯科斯岛机场","zhHant":"北凱科斯島機場","city":"tc-north-caicos","position":[-71.943,21.9161]},
   "PLS": {"icao":"MBPV","type":"large","name":"Providenciales International Airport","zh":"普罗维登西亚莱斯国际机场","zhHant":"普羅維登西亞萊斯國際機場","city":"tc-providenciales","position":[-72.2683,21.7737]},
-  "SLX": {"icao":"MBSY","type":"small","name":"Salt Cay Airport","zh":"Salt Cay Airport","zhHant":"Salt Cay Airport","city":{"name":"Salt Cay","zh":"Salt Cay","zhHant":"Salt Cay"},"position":[-71.2,21.333]},
-  "XSC": {"icao":"MBSC","type":"medium","name":"South Caicos Airport","zh":"South Caicos Airport","zhHant":"South Caicos Airport","city":{"name":"South Caicos","zh":"South Caicos","zhHant":"South Caicos"},"position":[-71.5285,21.5157]}
+  "SLX": {"icao":"MBSY","type":"small","name":"Salt Cay Airport","zh":"Salt Cay Airport","zhHant":"Salt Cay Airport","city":"tc-salt-cay","position":[-71.2,21.333]},
+  "XSC": {"icao":"MBSC","type":"medium","name":"South Caicos Airport","zh":"South Caicos Airport","zhHant":"South Caicos Airport","city":"tc-south-caicos","position":[-71.5285,21.5157]}
 }
