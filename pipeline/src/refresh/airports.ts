@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { download } from '../download.ts';
 import { loadSource } from '../load.ts';
 import { data } from '../paths.ts';
@@ -68,5 +70,13 @@ export function compare(airports: Pick<Airport, 'iata' | 'icao' | 'region' | 'na
 if (import.meta.main) {
   const rows = readTable(String(await download(listing)));
   if (rows.length < 50_000) throw new Error(`${listing}: only ${rows.length} airports`);
-  console.log(JSON.stringify(compare(loadSource(data).subjects.airports, rows), null, 2));
+  const unlisted = JSON.parse(readFileSync(join(data, 'review/unlisted.json'), 'utf8'));
+  const { missing, ...rest } = compare(loadSource(data).subjects.airports, rows);
+  console.log(
+    JSON.stringify(
+      { ...rest, missing: missing.filter(({ iata }) => !Object.hasOwn(unlisted.airports, iata)) },
+      null,
+      2,
+    ),
+  );
 }

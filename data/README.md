@@ -51,13 +51,13 @@ Before adding a source, read its terms and leave it out when they forbid redistr
 
 ## Reviews
 
-`review/unlisted.json` states why a network code in use or a large network is left out of `carriers/`, by code under `plmns` and by AS number under `asns`. Remove the entry when the code is published.
+`review/unlisted.json` states why a network code in use or a large network is left out of `carriers/`, by code under `plmns` and by AS number under `asns`, and why an airport is left out of `airports/`, by IATA code under `airports`. Remove the entry when the code is published.
 
 Run `pnpm -s review:carriers` to compare the carriers with their sources. It needs `pdftotext` from Poppler and prints JSON without changing files. `codes` lists what the ITU bulletins after the last one cited in `carriers/` add (`ADD`), withdraw (`SUP`) or rename (`LIR`), with the carrier that holds the code now. `networks` lists each AS number with at least one percent of a territory's users that is neither published nor in `review/unlisted.json`. Pass `--since` and a bulletin number to start elsewhere. Decide on each line, because a code can move to another company under the same name.
 
 Run `pnpm -s review:airlines` to read who holds each ICAO code in `airlines/` now. It prints JSON without changing files and accepts regions, such as `pnpm -s review:airlines hk jp`, to read only those. `lost` lists the airlines with a code that nobody holds any more, which often means that they stopped flying or merged. `entries` gives the holder of every ICAO code and repeats the IATA codes. Compare each with the airline, because a code can pass to another company.
 
-Run `pnpm -s review:airports` to compare `airports/` with OurAirports. It prints JSON without changing files. `gone` lists the airports that closed or lost their scheduled flights there, `moved` a new ICAO code, territory or position, and `missing` those with scheduled flights that the directory lacks. OurAirports also gives codes that no ticket uses, so confirm each one first. Keep an airport that has only closed for a while, and change one after its own site or an authority confirms the change.
+Run `pnpm -s review:airports` to compare `airports/` with OurAirports. It prints JSON without changing files. `gone` lists the airports that closed or lost their scheduled flights there, `moved` a new ICAO code, territory or position, and `missing` those with scheduled flights that are neither published nor in `review/unlisted.json`. OurAirports also gives codes that no ticket uses, so confirm each one first. Keep an airport that has only closed for a while, and change one after its own site or an authority confirms the change.
 
 ## Generated data
 
