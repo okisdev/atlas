@@ -25,7 +25,8 @@ const same = 0.15;
 /** `１０` as `10`, on one line. */
 const tidy = (text = '') =>
   text
-    .replaceAll(/[！-～]/g, (sign) => sign.normalize('NFKC'))
+    .replaceAll(/[！-～]|[｡-ﾟ]+/g, (sign) => sign.normalize('NFKC'))
+    .replaceAll(/\bnull\b|_/gi, ' ')
     .replace(/[\s|]+/g, ' ')
     .replace(/^undefined /, '')
     .replace(/[\s,]+(phone:?)?\s*$/i, '')
