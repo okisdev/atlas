@@ -52,6 +52,8 @@ To add another subject, such as railways, add its data, its shape in `pipeline/s
 
 Before adding a source, read its terms and leave it out when they forbid redistribution. One that allows single facts only may confirm an entry, but never fill a file. When a license asks for a notice, put the notice into every published file that holds the data and into the generated files here.
 
+`hotels/<brand>.json` maps an ID to a hotel of a brand that the crawl behind `generated/hotels/` misses, one per line. The ID is the code of the hotel group, or the name in kebab case. Each hotel has its `region`, `name`, `city`, `position`, the https `source` that shows it and the date it was `checked`. `zh`, `zhHant`, `address`, `phone` and `url` are optional. Take a Chinese name only from the hotel or its group. List a hotel that is open, and compare the total with the one that the group publishes. When the crawl starts to hold a hotel, the build reports it twice and the one here goes.
+
 ## Reviews
 
 `review/unlisted.json` states why a network code in use or a large network is left out of `carriers/`, by code under `plmns` and by AS number under `asns`, and why an airport is left out of `airports/`, by IATA code under `airports`. Remove the entry when the code is published.
@@ -65,6 +67,8 @@ Run `pnpm -s review:airports` to compare `airports/` with OurAirports. It prints
 ## Generated data
 
 Run `pnpm refresh:bics` to write `generated/bics/` again from the newest BIC to LEI table of SWIFT and GLEIF, which appears at the end of each month. It takes about two minutes, because the names come from an API with a limit. `generated/bics.json` holds the date of the table and the notice that its license requires in every copy. The command fails without changes when a known code is missing or the total changes by more than a fifth. Pass `--accept` once the new size has been confirmed.
+
+Run `pnpm refresh:hotels` to write `generated/hotels/` again from the newest complete crawl of All the Places. `generated/hotels.json` names the crawl. A crawl is often cut short, so the command goes back until it finds a complete one. It prints the hotels that the crawl holds without a name or a position. It fails without changes when a brand is new or its total changes by more than a fifth. Pass `--accept` once the new size has been confirmed. To add a hotel group, list it in `pipeline/src/refresh/hotels.ts` with the brand behind each address of its site.
 
 `generated/networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Run `pnpm refresh:networks` to read them again from the pages of the services, which `pipeline/src/refresh/networks.ts` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
 

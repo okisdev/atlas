@@ -1,0 +1,16 @@
+{
+  "name": "Holiday Inn Express",
+  "zh": "智选假日酒店",
+  "zhHant": "智選假日酒店",
+  "owner": "ihg",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "洲际旗下的中端酒店",
+  "domains": [
+    "hiexpress.com"
+  ],
+  "statements": [
+    "^HOLIDAY INN (EXP|EXPRESS)\\b",
+    "^智选假日"
+  ]
+}

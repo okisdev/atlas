@@ -77,10 +77,24 @@
     "reads": ["https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"]
   },
   {
+    "name": "All the Places",
+    "url": "https://www.alltheplaces.xyz/",
+    "license": "CC0 1.0",
+    "use": "The hotels in catalog/hotels/, except those of the brands that data/hotels/ holds.",
+    "reads": ["https://data.alltheplaces.xyz/runs/", "https://alltheplaces-data.openaddresses.io/runs/"]
+  },
+  {
+    "name": "Overture Maps Foundation, places",
+    "url": "https://docs.overturemaps.org/attribution/",
+    "license": "CDLA Permissive 2.0, https://cdla.dev/permissive-2-0/",
+    "use": "The positions of some hotels in data/hotels/, which name it as their source.",
+    "reads": []
+  },
+  {
     "name": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
     "license": "CC0 1.0",
-    "use": "Chinese names of airports, corrected by hand, and names, positions and items in catalog/cities.json.",
+    "use": "Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/.",
     "reads": []
   }
 ]

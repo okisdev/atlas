@@ -10,6 +10,7 @@ import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useRef, useState } from 'react';
 import type { Airport, Names } from 'atlas-pipeline/formats';
 import { placeName, sizeOf } from './directory.ts';
+import type { Stay } from './hotels.tsx';
 import type { Kind } from './kinds.ts';
 import { useWords } from './language.ts';
 import land from './places.json';
@@ -33,7 +34,7 @@ const room = () =>
     ? { top: 64, right: 24, bottom: innerHeight * 0.55, left: 24 }
     : { top: 72, right: 72, bottom: Math.min(400, innerHeight * 0.42), left: 72 };
 
-export interface Spot extends Names {
+export interface Spot extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
   position: [longitude: number, latitude: number];
 }
 
@@ -46,9 +47,12 @@ interface WorldMapProps {
   /** The places to color, which a search moves through without moving the map. */
   lit: string[];
   airports: Airport[];
-  /** The open point: an airport, a city or where an address is. */
+  /** The open point: an airport, a hotel, a city or where an address is. */
   spot: Spot | undefined;
   onAirport: (airport: Airport) => void;
+  /** The hotels of the open brand, once they are here. */
+  hotels: Stay[] | undefined;
+  onHotel: (hotel: Stay) => void;
   layers: Kind['layers'];
   onPlace: (code: string | undefined) => void;
 }
@@ -105,12 +109,24 @@ const spotOf = (spot: Spot | undefined): GeoJSON.FeatureCollection => ({
     : [],
 });
 
+const hotelsOf = (hotels: Stay[]): GeoJSON.FeatureCollection => ({
+  type: 'FeatureCollection',
+  features: hotels.map(({ id: code, name, zh, zhHant, position }) => ({
+    type: 'Feature',
+    /* Eleven hotels need larger dots on a world map than seven thousand. */
+    properties: { code, name, zh, zhHant, dot: hotels.length < 100 ? 4 : hotels.length < 1000 ? 2.5 : 1.5 },
+    geometry: { type: 'Point', coordinates: position },
+  })),
+});
+
 export default function WorldMap({
   totals,
   counted,
   airports,
   spot,
   onAirport,
+  hotels,
+  onHotel,
   chosen,
   lit,
   layers,
@@ -120,8 +136,8 @@ export default function WorldMap({
   const [map, setMap] = useState<MapLibre>();
   const [ready, setReady] = useState(0);
   const words = useWords();
-  const latest = useRef({ totals, counted, airports, words, onAirport, onPlace });
-  latest.current = { totals, counted, airports, words, onAirport, onPlace };
+  const latest = useRef({ totals, counted, airports, hotels, words, onAirport, onHotel, onPlace });
+  latest.current = { totals, counted, airports, hotels, words, onAirport, onHotel, onPlace };
 
   useEffect(() => {
     const draw = () =>
@@ -166,27 +182,35 @@ export default function WorldMap({
       )[0];
       return (near ?? created.queryRenderedFeatures([x, y], { layers: ['territory'] })[0])?.properties.code;
     };
-    const airportUnder = ({ point: { x, y } }: MapMouseEvent): Airport | undefined => {
-      if (!created.getLayer('airport')) return;
-      const code = created.queryRenderedFeatures(
+    const codeUnder = ({ point: { x, y } }: MapMouseEvent, layer: string): string | undefined =>
+      created.getLayer(layer) &&
+      created.queryRenderedFeatures(
         [
           [x - 4, y - 4],
           [x + 4, y + 4],
         ],
-        { layers: ['airport'] },
+        { layers: [layer] },
       )[0]?.properties.code;
-      return code && latest.current.airports.find(({ iata }) => iata === code);
+    /** What a press here opens instead of a place. */
+    const pointUnder = (event: MapMouseEvent): (() => void) | undefined => {
+      const { airports, hotels, onAirport, onHotel } = latest.current;
+      const code = codeUnder(event, 'hotel');
+      const hotel = code && hotels?.find(({ id }) => id === code);
+      if (hotel) return () => onHotel(hotel);
+      const iata = codeUnder(event, 'airport');
+      const airport = iata && airports.find((airport) => airport.iata === iata);
+      return airport ? () => onAirport(airport) : undefined;
     };
     created.on('mousemove', (event) => {
-      const airport = airportUnder(event);
-      light(airport ? undefined : under(event));
-      if (airport) created.getCanvas().style.cursor = 'pointer';
+      const point = pointUnder(event);
+      light(point ? undefined : under(event));
+      if (point) created.getCanvas().style.cursor = 'pointer';
       else if (!hover) created.getCanvas().style.cursor = '';
     });
     created.on('mouseout', () => light(undefined));
     created.on('click', (event) => {
-      const airport = airportUnder(event);
-      if (airport) latest.current.onAirport(airport);
+      const point = pointUnder(event);
+      if (point) point();
       else latest.current.onPlace(under(event));
     });
     const flip = () => {
@@ -235,6 +259,9 @@ export default function WorldMap({
   useEffect(() => {
     if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(spotOf(spot));
   }, [map, ready, spot]);
+  useEffect(() => {
+    if (ready) void map!.getSource<GeoJSONSource>('hotels')?.setData(hotelsOf(hotels ?? []));
+  }, [map, ready, hotels]);
 
   const colored = lit.join(' ');
   useEffect(() => {
@@ -256,12 +283,15 @@ export default function WorldMap({
           .split(' ')
           .flatMap((code) => byCode.get(code) ?? [])
           .map(({ frame }) => frame);
-    if (!frames.length)
+    const west = Math.min(...frames.map(([west]) => west));
+    const east = Math.max(...frames.map(([, , east]) => east));
+    /* A brand on most continents would show them twice. */
+    if (!frames.length || east - west > 270)
       return void map.flyTo({ ...world(), ...motion, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
     const bounds: LngLatBoundsLike = [
-      Math.min(...frames.map(([west]) => west)),
+      west,
       Math.min(...frames.map(([, south]) => south)),
-      Math.max(...frames.map(([, , east]) => east)),
+      east,
       Math.max(...frames.map(([, , , north]) => north)),
     ];
     map.fitBounds(bounds, { padding: room(), maxZoom: 8, ...motion });

@@ -34,6 +34,7 @@ export const zhHans: Words = {
   region: '国家和地区',
   brands: (total) => `${number.format(total)} 家`,
   airports: (total) => `${number.format(total)} 个机场`,
+  hotels: (total) => `${number.format(total)} 家酒店`,
   regions: (total) => `${number.format(total)} 个地区`,
 
   website: '网站',
@@ -44,6 +45,7 @@ export const zhHans: Words = {
   swiftCodes: (total) => `${number.format(total)} 个 SWIFT 代码`,
   legalName: '注册名称',
   unknownCode: '没有收录这个代码，请向银行核对。',
+  address: '地址',
   position: '位置',
   city: '城市',
   near: '大致位置',

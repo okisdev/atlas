@@ -121,6 +121,18 @@ The lookup and the CardDAV server answer about 300 requests a minute from one cl
 
 The country and AS tables are in the public domain. The files follow them weekly. The places come from [IP Geolocation by DB-IP](https://db-ip.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and follow it monthly. Keep that credit when you pass them on, and link to DB-IP.com on every page that shows them.
 
+## Hotels
+
+`catalog/hotels/<id>.json` lists under `hotels` every hotel of the brand with that `id`. The file of a group, such as `ihg`, holds the hotels that carry no brand of the group. Its brands name it as their `owner` in `catalog/brands.json`.
+
+- `id` is the code that the group gives the hotel, `tperg` for Regent Taipei, or its name when the code is not known.
+- `region` is the lowercase code of the territory it stands in, `city` the city as the hotel states it.
+- `name` is English. `zh` and `zhHant` are present when the hotel or its group states them.
+- `position` is a longitude and a latitude.
+- `address`, `phone` and `url`, its own page, may be absent.
+
+The lists come from weekly crawls and hold some hotels that take bookings before they open.
+
 ## Contacts
 
 The cards cover mainland China and Hong Kong, so that an address book is not filled with numbers from the rest of the world. Those are in the brand directory only. `contacts/all.vcf` holds one card per brand with a number in either region. `contacts/cn.vcf` and `contacts/hk.vcf` hold the brands with a number in that region. A card is the same in every file and carries the numbers of its brand in both regions. Import one file, because importing two repeats the brands they share.

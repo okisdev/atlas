@@ -14,8 +14,10 @@ interface Entry extends Pick<Hit, 'key' | 'to' | 'subject' | 'weight'> {
   /** A code, which counts as the name but not as much. */
   code?: string;
   words: string[];
-  /** Words that describe it without naming it, such as its place and what it is. */
+  /** Words that describe it without naming it, such as what it is. */
   around: Around[];
+  /** The names of each place it is in. */
+  homes: Around[];
   /** Added when the whole of a name was typed. */
   prominence: number;
 }
@@ -78,6 +80,7 @@ export function nameReader(directory: Directory) {
     around: Around[],
     weight: number,
     prominence: number,
+    homes: Around[] = [],
   ): Entry => ({
     key,
     to,
@@ -85,6 +88,7 @@ export function nameReader(directory: Directory) {
     names,
     words: names.flatMap(wordsOf),
     around,
+    homes,
     weight,
     prominence,
   });
@@ -154,12 +158,12 @@ export function nameReader(directory: Directory) {
         { brand },
         unique([brand.name, brand.zh, brand.zhHant, brand.id, ...(brand.aliases ?? [])]),
         [
-          ...brand.regions.filter((place) => place !== NOWHERE).map(aroundPlace),
           aroundType(brand.type ?? ''),
           aroundOf(`kind ${kindOf(brand).id}`, () => LANGUAGES.map(({ kind }) => plain(kind[kindOf(brand).id]))),
         ],
         brandWeight(brand),
         1000,
+        brand.regions.filter((place) => place !== NOWHERE).map(aroundPlace),
       ),
     ),
   ];
@@ -196,22 +200,24 @@ export function nameReader(directory: Directory) {
         return known.get(words);
       });
     };
-    const fitOf = ({ key, names, code, words, around }: Entry): number | undefined => {
+    /** Whether every word is in its names, says what it is or names one and the same place. A brand in Hong Kong and Belgium is no answer to `hk b`. */
+    const describes = ({ names, words, around, homes }: Entry) => {
+      let places = homes;
+      return apart.every((token) => {
+        if (starts(words, token) || tells(around, token)) return true;
+        if (isHan(token) && names.some((name) => name.includes(token))) return true;
+        places = places.filter((home) => tells([home], token));
+        return places.length > 0;
+      });
+    };
+    const fitOf = (entry: Entry): number | undefined => {
+      const { key, names, code, words } = entry;
       if (code === query || names.includes(query)) return WHOLE;
       const city = cities.get(key);
       if (names.some((name) => name.startsWith(query)) || city?.includes(query)) return START;
       if (tokens.every((token) => starts(words, token))) return code ? START : WORD;
       if (city?.some((name) => name.startsWith(query))) return WORD;
-      if (
-        apart.length > 1 &&
-        apart.every(
-          (token) =>
-            starts(words, token) ||
-            tells(around, token) ||
-            (isHan(token) && names.some((name) => name.includes(token))),
-        )
-      )
-        return AROUND;
+      if (apart.length > 1 && describes(entry)) return AROUND;
       if (query.length > 1 && names.some((name) => name.includes(query))) return INSIDE;
     };
     return entries.flatMap((entry) => {

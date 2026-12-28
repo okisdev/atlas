@@ -34,7 +34,7 @@ export const DARK: Palette = {
 };
 
 const ground = { source: 'ground' };
-const wide = (...stops: number[]): ExpressionSpecification =>
+const wide = (...stops: (number | ExpressionSpecification)[]): ExpressionSpecification =>
   ['interpolate', ['exponential', 1.5], ['zoom'], ...stops] as unknown as ExpressionSpecification;
 const state = (name: string): ExpressionSpecification => ['boolean', ['feature-state', name], false];
 
@@ -235,6 +235,18 @@ export function styleOf(
       paint: { 'text-color': palette.ink, ...halo },
     },
     {
+      id: 'hotel',
+      type: 'circle',
+      source: 'hotels',
+      paint: {
+        'circle-color': palette.accent,
+        'circle-opacity': ['interpolate', ['linear'], ['zoom'], 1, 0.6, 5, 0.9],
+        'circle-radius': wide(1, ['get', 'dot'], 5, ['max', 3.5, ['get', 'dot']], 9, 6),
+        'circle-stroke-color': palette.land,
+        'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 1, ['case', ['>', ['get', 'dot'], 3], 1, 0], 5, 1],
+      },
+    },
+    {
       id: 'airport-dot',
       type: 'circle',
       source: 'open',
@@ -270,6 +282,7 @@ export function styleOf(
       },
       places: { type: 'geojson', data: places, promoteId: 'code' },
       airports: { type: 'geojson', data: airports },
+      hotels: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       open: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
     },
     layers,

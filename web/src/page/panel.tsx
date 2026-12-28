@@ -30,6 +30,8 @@ import {
   sizeOf,
   typeName,
 } from './directory.ts';
+import type { Asked } from './address.tsx';
+import { GroupBrands, hotelCounts, HotelList, type Stay } from './hotels.tsx';
 import { AIRPORT, ALL_KINDS, kindOf, TRAVEL, type Kind } from './kinds.ts';
 import { AirportIcon, Flag, KindIcon } from './icons.tsx';
 import { useWords } from './language.ts';
@@ -413,7 +415,7 @@ export function Fact({
   );
 }
 
-export function Profile({ directory, route, go, brand }: Shared & { brand: Brand }) {
+export function Profile({ directory, route, go, brand, hotels }: Shared & { brand: Brand; hotels: Asked<Stay[]> }) {
   const { place, kind, type } = route;
   const words = useWords();
   const title = brand[words.field];
@@ -432,13 +434,17 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
     flies.find(({ region }) => region === code)?.iata[0] ??
     banks.find(({ region }) => region === code)?.bics[0];
   const airports = directory.airports.filter((airport) => airport.brand === brand.id);
+  const stays = useMemo(() => hotelCounts(directory, brand.id), [directory, brand]);
+  const staying = place ? (stays.get(place) ?? 0) : [...stays.values()].reduce((sum, total) => sum + total, 0);
   const back = kind ? { place, kind, type } : place && brand.regions.length > 1 ? { id: brand.id } : undefined;
   return (
     <>
       <Head
         title={title}
         mark={<Mark brand={brand} size={36} />}
-        note={[brand.name !== title && brand.name, what, where].filter(Boolean).join(' · ')}
+        note={[brand.name !== title && brand.name, staying ? words.hotels(staying) : what, where]
+          .filter(Boolean)
+          .join(' · ')}
         back={back}
         go={go}
       />
@@ -491,6 +497,10 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
           ))}
         </ul>
       )}
+      <GroupBrands directory={directory} route={route} go={go} brand={brand} />
+      {place && directory.hotels[brand.id]?.[place] && (
+        <HotelList directory={directory} route={route} go={go} brand={brand} asked={hotels} />
+      )}
       {spread && (
         <section>
           <h2>
@@ -498,18 +508,20 @@ export function Profile({ directory, route, go, brand }: Shared & { brand: Brand
             {words.region}
           </h2>
           <ul className="rows">
-            {brand.regions.map((code) => (
-              <li key={code}>
-                <Go to={{ place: code, id: brand.id }} go={go}>
-                  <i aria-hidden>
-                    <Flag place={code} />
-                  </i>
-                  <b>{placeName(code, words)}</b>
-                  <small>{sample(code)}</small>
-                  <ChevronRightIcon />
-                </Go>
-              </li>
-            ))}
+            {brand.regions
+              .toSorted((a, b) => (stays.get(b) ?? 0) - (stays.get(a) ?? 0))
+              .map((code) => (
+                <li key={code}>
+                  <Go to={{ place: code, id: brand.id }} go={go}>
+                    <i aria-hidden>
+                      <Flag place={code} />
+                    </i>
+                    <b>{placeName(code, words)}</b>
+                    <small>{stays.has(code) ? words.hotels(stays.get(code)!) : sample(code)}</small>
+                    <ChevronRightIcon />
+                  </Go>
+                </li>
+              ))}
           </ul>
         </section>
       )}

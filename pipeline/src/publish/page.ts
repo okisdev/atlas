@@ -22,7 +22,7 @@ function withoutEvidence<Entry extends object>(entry: Entry) {
 
 /** What the map loads: the directory without its evidence, and how much each published file holds. */
 export function buildPage(
-  { directory, subjects, bics, routing }: Source,
+  { directory, subjects, bics, hotels, routing }: Source,
   files: Map<string, string | Buffer>,
 ): PageDirectory {
   const ranges = (kind: string) =>
@@ -49,6 +49,19 @@ export function buildPage(
     carried.set(id, [...(carried.get(id) ?? []), region]);
   }
 
+  const stays = Object.fromEntries(
+    [...hotels].map(([id, entries]) => [
+      id,
+      Object.fromEntries(
+        [...Map.groupBy(entries, ({ region }) => region)]
+          .map(([region, { length }]): [string, number] => [region, length])
+          .sort(([, a], [, b]) => b - a),
+      ),
+    ]),
+  );
+  const groups: Record<string, string[]> = {};
+  for (const { id, owner } of directory.brands) if (owner && hotels.has(id)) (groups[owner] ??= []).push(id);
+
   return {
     types: Object.fromEntries(directory.types.map(({ id, name, zh, zhHant }) => [id, { name, zh, zhHant }])),
     brands: directory.brands.map(({ id, name, zh, zhHant, aliases, domains, type, about, icon, phones, regions }) => {
@@ -67,6 +80,7 @@ export function buildPage(
         regions: [
           ...new Set([
             ...(carried.get(id) ?? []),
+            ...(groups[id] ?? [id]).flatMap((member) => Object.keys(stays[member] ?? {})),
             ...(placed ? [placed] : []),
             ...(phones ?? []).map(({ region }) => region),
             ...regions,
@@ -86,6 +100,8 @@ export function buildPage(
     ) as unknown as PageSubjects),
     bics: Object.fromEntries([...bics.territories].map(([region, { size }]) => [region, size])),
     callingCodes: callingCodes(),
+    hotels: stays,
+    groups,
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),
     networks: Object.fromEntries([...ranges('countries')].map(([code, { total }]) => [code, total])),
   };

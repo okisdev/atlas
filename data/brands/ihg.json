@@ -14,7 +14,7 @@
     "cn"
   ],
   "statements": [
-    "^IHG\\b",
+    "^IHG\\b(?! ARMY)",
     "^洲际酒店集团"
   ]
 }

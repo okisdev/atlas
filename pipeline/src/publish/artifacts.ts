@@ -28,7 +28,7 @@ const catalogEntry =
     ...rest,
   });
 
-export function buildArtifacts({ upstreams, directory, routing, subjects, bics, networks }: Source) {
+export function buildArtifacts({ upstreams, directory, routing, subjects, bics, hotels, networks }: Source) {
   const files = new Map<string, string | Buffer>();
   const lists: ListEntry[] = [];
   for (const list of routing.lists) {
@@ -82,6 +82,7 @@ export function buildArtifacts({ upstreams, directory, routing, subjects, bics, 
       json({ notice, bics: [...entries].map(([bic, entry]) => ({ bic, ...entry })) }),
     );
   }
+  for (const [brand, entries] of hotels) files.set(`catalog/hotels/${brand}.json`, json({ hotels: entries }));
   files.set('catalog/calling-codes.json', json({ callingCodes: callingCodes() }));
   for (const { path, content } of icons.values()) files.set(path, content);
   for (const [path, content] of renderContacts(directory)) files.set(path, content);
