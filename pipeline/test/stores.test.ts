@@ -25,7 +25,7 @@ test('a store keeps what tells it from the others', () => {
     store('1', [139.70001, 35.70004], {
       branch: '大山ＳＳ',
       'addr:city': 'TOKYO',
-      'addr:full': '東京都６－１',
+      'addr:full': '東京都６－１ ｱｳﾄﾚｯﾄ, null',
       phone: '+81 3-1234-5678;+81 3-0000-0000',
     }),
     store('2', [139.8, 35.8]),
@@ -35,7 +35,7 @@ test('a store keeps what tells it from the others', () => {
       id: '1',
       name: '大山SS',
       city: 'Tokyo',
-      address: '東京都6-1',
+      address: '東京都6-1 アウトレット',
       phone: '+81 3-1234-5678',
       position: [139.7, 35.7],
     },
