@@ -79,6 +79,7 @@ export const zhHant: Words = {
     view: '在新分頁開啟',
     contacts: '通訊錄',
     calls: '來電時顯示名稱和圖示',
+    license: '授權條款',
     anyone: '用戶名稱和密碼可隨意填寫',
     signIn: '登入',
     file: '檔案',

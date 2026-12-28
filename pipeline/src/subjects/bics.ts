@@ -20,8 +20,9 @@ export function loadBics(directory: string, checks: Checks): { territories: Inst
   const territories: Institutions = new Map();
   const version = join(directory, 'generated/bics.json');
   if (!existsSync(version)) return { territories };
-  const { date } = JSON.parse(readFileSync(version, 'utf8'));
+  const { date, notice } = JSON.parse(readFileSync(version, 'utf8'));
   if (!isDate(date)) fail('data/generated/bics.json: needs the date of the table');
+  else if (notice !== noticeOf(date)) fail('data/generated/bics.json: needs the notice of its table');
   for (const { region, key: bic, entry, where } of readTerritories<Institution>(
     directory,
     'generated/bics',
@@ -35,5 +36,5 @@ export function loadBics(directory: string, checks: Checks): { territories: Inst
     if (!territories.has(region)) territories.set(region, new Map());
     territories.get(region)!.set(bic, entry);
   }
-  return { territories, notice: noticeOf(date) };
+  return { territories, notice };
 }

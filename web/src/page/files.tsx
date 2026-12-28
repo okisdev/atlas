@@ -114,6 +114,16 @@ export function Files({ directory, go }: Shared) {
             <ChevronRightIcon />
           </Go>
         </li>
+        <li>
+          <a data-item href="/latest/NOTICE.txt">
+            <i aria-hidden>
+              <FileIcon />
+            </i>
+            <b>{data.license}</b>
+            <span>CC BY 4.0</span>
+            <ChevronRightIcon />
+          </a>
+        </li>
       </ul>
     </>
   );

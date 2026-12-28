@@ -236,7 +236,8 @@ test('a SWIFT code leads to one institution and keeps the notice of its table', 
 });
 
 test('a bank has its SWIFT codes by territory', () => {
-  const { banks } = JSON.parse(files.get('catalog/banks.json'));
+  const { notice, banks } = JSON.parse(files.get('catalog/banks.json'));
+  assert.match(notice, /^SWIFT ©/);
   const holders = (bic) => banks.filter(({ bics }) => bics.includes(bic)).map(({ id, region }) => `${region} ${id}`);
   assert.deepEqual(holders('HSBCHKHH'), ['hk hsbc-hk']);
   assert.deepEqual(holders('WFBIUS6S'), ['us wells-fargo']);

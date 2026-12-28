@@ -69,7 +69,7 @@ An ICAO code leads to one `id`. IATA lets two airlines share a code when their r
 
 An airport that has closed for a while, such as those of Ukraine, stays in the file. A listed airport is no promise that flights run today.
 
-The positions and codes start from OurAirports and the Chinese names from Wikidata, both free of copyright. Every IATA code was confirmed in the code search of IATA.
+The positions and codes start from OurAirports and the Chinese names from Wikidata, both free of copyright. An IATA code is listed when tickets use it.
 
 ## Cities
 
@@ -91,7 +91,7 @@ A SWIFT code, or BIC, names a bank or another institution in a transfer. `catalo
 - `name` is the legal name in Latin letters. `local` is the registered name when it is in another script.
 - `lei` is the legal entity identifier of the holder. The branches of one company abroad share it.
 
-The codes and identifiers come from the BIC to LEI table that SWIFT and GLEIF publish every month, and the names from the LEI records of GLEIF, which are in the public domain. The table covers institutions that have an LEI, so a code that is absent is unknown, not invalid. Its license lets anyone reuse it for any purpose as long as every copy carries the text in `notice`. Keep that text when you pass the data on.
+The codes and identifiers come from the BIC to LEI table that SWIFT and GLEIF publish every month, and the names from the LEI records of GLEIF, which are in the public domain. The table covers institutions that have an LEI, so a code that is absent is unknown, not invalid. Its license lets anyone reuse it for any purpose as long as every copy carries the text in `notice`, which `catalog/banks.json` holds too. Keep that text when you pass the data on.
 
 `catalog/banks.json` lists under `banks` the codes of the brands in the directory, one entry per brand and territory, with its `id`, `region` and `bics`. These are the codes of the head office or the main bank in that territory. Other branches and companies of a group have more, which the files above hold. Some banks ask for a longer code, so follow the instructions of the receiving bank when they differ.
 

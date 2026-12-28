@@ -5,6 +5,7 @@ import { join } from 'node:path';
 import { download } from '../download.ts';
 import type { Institution } from '../formats.ts';
 import { data } from '../paths.ts';
+import { noticeOf } from '../subjects/bics.ts';
 import type { Institutions } from '../subjects/subject.ts';
 
 interface OtherName {
@@ -140,6 +141,6 @@ if (import.meta.main) {
   mkdirSync(root, { recursive: true });
   for (const file of files) if (!territories.has(file.slice(0, 2))) rmSync(join(root, file));
   for (const [region, entries] of territories) writeFileSync(join(root, `${region}.json`), fileOf(entries));
-  writeFileSync(join(data, 'generated/bics.json'), `${JSON.stringify({ date })}\n`);
+  writeFileSync(join(data, 'generated/bics.json'), `${JSON.stringify({ date, notice: noticeOf(date) }, null, 2)}\n`);
   console.log(`${date}: ${total} codes in ${territories.size} territories, ${before} before.`);
 }

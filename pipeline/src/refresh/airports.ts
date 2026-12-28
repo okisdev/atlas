@@ -1,14 +1,13 @@
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
 import { download } from '../download.ts';
 import { loadSource } from '../load.ts';
 import { data } from '../paths.ts';
 import type { Airport } from '../formats.ts';
-import { readRows } from './airlines.ts';
 
 type Row = Record<string, string>;
 
 const listing = 'https://davidmegginson.github.io/ourairports-data/airports.csv';
-const codeSearch = 'https://www.iata.org/en/publications/directories/code-search/?airport.search=';
-const parallel = 5;
 /** Degrees of latitude and longitude, about five kilometers. */
 const near = 0.05;
 
@@ -68,42 +67,14 @@ export function compare(airports: Pick<Airport, 'iata' | 'icao' | 'region' | 'na
   return { gone, moved, missing };
 }
 
-/** The city and the airport behind each IATA code, null for a code that IATA does not know. */
-async function holders(codes: string[]) {
-  const found = new Map<string, string | null>();
-  const queue = [...codes];
-  await Promise.all(
-    Array.from({ length: parallel }, async () => {
-      for (let code = queue.pop(); code; code = queue.pop()) {
-        const row = readRows(String(await download(codeSearch + code)), 3).find(
-          ([, name, iata]) => iata === code && name !== 'Metropolitan Area',
-        );
-        found.set(code, row ? `${row[0]}, ${row[1]}` : null);
-      }
-    }),
-  );
-  return found;
-}
-
 if (import.meta.main) {
-  const regions = process.argv.slice(2);
-  const { airports } = loadSource(data).subjects;
   const rows = readTable(String(await download(listing)));
   if (rows.length < 50_000) throw new Error(`${listing}: only ${rows.length} airports`);
-  const { gone, moved, missing } = compare(airports, rows);
-  const added = await holders(missing.map(({ iata }) => iata));
-  const chosen = airports.filter(({ region }) => regions.includes(region));
-  const held = await holders(chosen.map(({ iata }) => iata));
+  const unlisted = JSON.parse(readFileSync(join(data, 'review/unlisted.json'), 'utf8'));
+  const { missing, ...rest } = compare(loadSource(data).subjects.airports, rows);
   console.log(
     JSON.stringify(
-      {
-        gone,
-        moved,
-        missing: missing
-          .filter(({ iata }) => added.get(iata))
-          .map((airport) => ({ ...airport, holder: added.get(airport.iata) })),
-        holders: chosen.map(({ iata, name }) => ({ iata, name, holder: held.get(iata) })),
-      },
+      { ...rest, missing: missing.filter(({ iata }) => !Object.hasOwn(unlisted.airports, iata)) },
       null,
       2,
     ),

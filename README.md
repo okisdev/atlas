@@ -28,6 +28,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Carrier networks | `networks/carriers/hkt.txt` | Read the addresses that the AS numbers of a carrier announce, one CIDR per line |
 | Address lookup | `https://atlas.harisfox.com/ip/203.198.7.66` | Find the country, the city, the network, the carrier and the service of an address |
 | Contacts | `contacts/all.vcf` | Import brand numbers so a phone names the caller |
+| Terms | `NOTICE.txt` | Read the license and the sources of the data |
 | Protected hosts | `protected.json` | Identify hosts that must remain reachable and the reasons they are protected |
 
 ## Routing layers
@@ -76,3 +77,11 @@ pnpm build && pnpm --filter atlas-web dev
 - A new language is one more file in `src/page/words/` and one more entry in `src/page/words/index.ts`.
 - Every category and type has an icon in `src/page/signs.ts`, and `test/search.test.ts` fails when one is missing. `flags.mjs` draws the flags in `public/flags/` from the component library. Run it by hand after an update of the library.
 - `ground.mjs` cuts the base map in `public/ground/` from Natural Earth, which is in the public domain. Run it by hand after changing a layer.
+
+## License
+
+The code is under the [MIT License](LICENSE). `data/` and the files built from it are under [CC BY 4.0](data/LICENSE): use them for anything, and credit Atlas with a link to [atlas.harisfox.com](https://atlas.harisfox.com/).
+
+Neither license covers the icons, names and logos, which are trademarks of their owners and appear only to identify them, nor the data of others, which stays under the terms in [`data/sources.json`](data/sources.json). [`NOTICE.txt`](https://atlas.harisfox.com/latest/NOTICE.txt) states all of this next to the published files, and every one of them names it in a `Link` header.
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) to correct or add an entry, or to have one removed.
