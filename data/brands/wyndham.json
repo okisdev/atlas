@@ -10,6 +10,6 @@
     "wyndhamhotels.com"
   ],
   "statements": [
-    "^WYNDHAM"
+    "^WYNDHAM(?! (GARDEN|GRAND|ALLTRA))"
   ]
 }

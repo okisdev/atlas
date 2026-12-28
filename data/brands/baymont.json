@@ -1,0 +1,12 @@
+{
+  "name": "Baymont",
+  "zh": "Baymont",
+  "zhHant": "Baymont",
+  "owner": "wyndham",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "温德姆旗下的中端酒店",
+  "statements": [
+    "^BAYMONT\\b"
+  ]
+}

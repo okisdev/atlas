@@ -1,0 +1,12 @@
+{
+  "name": "Wyndham Alltra",
+  "zh": "Wyndham Alltra",
+  "zhHant": "Wyndham Alltra",
+  "owner": "wyndham",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "温德姆旗下的全包度假酒店",
+  "statements": [
+    "^WYNDHAM ALLTRA\\b"
+  ]
+}

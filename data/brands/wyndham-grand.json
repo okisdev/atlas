@@ -1,0 +1,13 @@
+{
+  "name": "Wyndham Grand",
+  "zh": "温德姆至尊酒店",
+  "zhHant": "溫德姆至尊酒店",
+  "owner": "wyndham",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "温德姆旗下的高端酒店",
+  "statements": [
+    "^WYNDHAM GRAND\\b",
+    "^温德姆至尊"
+  ]
+}
