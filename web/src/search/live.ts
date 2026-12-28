@@ -13,7 +13,7 @@ export interface Files {
 /** What a file has to say about the text. A span over too many files is `wide`. */
 export type Live = Hit[] | 'wide';
 
-const NOBODY: Holder = { country: null, asn: null, network: null, carrier: null, service: null };
+const NOBODY: Holder = { country: null, asn: null, network: null, kind: null, carrier: null, service: null };
 const NETWORKS = 20;
 const INSTITUTIONS = 10;
 

@@ -110,16 +110,18 @@ A code says where money goes, never that a request for it is honest.
 `https://atlas.harisfox.com/ip/<address>` looks up one IPv4 or IPv6 address. Every field but `ip` is `null` when it is unknown, as for private addresses. Text that is not an address answers with status 400.
 
 ```json
-{"ip":"203.198.7.66","country":"hk","asn":4760,"network":"HKT Limited","carrier":"hkt","service":null,"place":{"name":"Central","subdivision":null,"city":"hk-hong-kong","position":[114.16,22.2836]}}
+{"ip":"203.198.7.66","country":"hk","asn":4760,"network":"HKT Limited","kind":"isp","carrier":"hkt","service":null,"place":{"name":"Central","subdivision":null,"city":"hk-hong-kong","position":[114.16,22.2836]}}
 ```
 
 The lookup and the CardDAV server answer about 300 requests a minute from one client, and then answer with status 429 and a `Retry-After` header. The published files have no such limit.
 
-`network` is the name of the AS, `carrier` the `id` that holds it and `service` the `id` that publishes the address as its own. To look up addresses without sending them, read `networks/lookup/index.json`. It lists under `4` and `6` the first address of every chunk in hex. The chunk `networks/lookup/<4 or 6>-<first address>.json` holds `rows` of a first address, a country, an AS number and a service. A row lasts until the next one starts. The index and its chunks carry the same `version`, which changes when the addresses are cut into other chunks. Read the index again when a chunk is missing or has another version.
+`network` is the name of the AS, `kind` what its holder does (`isp`, `hosting` for clouds and content networks, `business`, `education` or `government`), `carrier` the `id` that holds it and `service` the `id` that publishes the address as its own. To look up addresses without sending them, read `networks/lookup/index.json`. It lists under `4` and `6` the first address of every chunk in hex. The chunk `networks/lookup/<4 or 6>-<first address>.json` holds `rows` of a first address, a country, an AS number and a service. A row lasts until the next one starts. The `networks` of a chunk give the name, the `kind` and the `carrier` of each AS number in it. The index and its chunks carry the same `version`, which changes when the addresses are cut into other chunks. Read the index again when a chunk is missing or has another version.
 
 `place` is where the address is thought to be. Its `name` is in English and `city` the `id` in `catalog/cities.json` of the city that it is or is part of. It is an estimate and often names the place of the network and not of its user. It is `null` when the table of places puts the address in another country than `country`, which is the more reliable of the two.
 
 `networks/places/` holds the same places as files, cut like the lookup. The first addresses are in hex without their trailing zeros, so compare them as text. A row of a chunk is a first address and the index of an entry in its `places`, or `null`. Each entry has a `country`, a `name`, a `position` and, when known, a `subdivision` and a `city`. Ignore an entry whose `country` is not the one that `networks/lookup/` gives.
+
+A `kind` describes the company and not one address: a carrier also rents out servers, and a person can sit behind a VPN in a cloud. When one service publishes a range inside the range of another, the narrower one is the `service`. The addresses of `icloud` are the exits of Private Relay, which hide where a person is.
 
 The country and AS tables are in the public domain. The files follow them weekly. The places come from [IP Geolocation by DB-IP](https://db-ip.com) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) and follow it monthly. Keep that credit when you pass them on, and link to DB-IP.com on every page that shows them.
 

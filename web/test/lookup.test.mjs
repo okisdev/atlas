@@ -1,7 +1,8 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { placeFiles } from 'atlas-pipeline/places';
-import { readNames, readTable } from 'atlas-pipeline/snapshot';
+import { readHolders } from 'atlas-pipeline/holders';
+import { readTable } from 'atlas-pipeline/snapshot';
 import { lookupFiles } from 'atlas-pipeline/tables';
 import worker from '../src/worker/index.ts';
 
@@ -10,9 +11,11 @@ const countries = readTable(
 );
 const table = '10.0.0.128,10.0.1.127,64500,"Example, Inc."\n255.255.255.0,255.255.255.255,64501,Edge';
 const services = readTable('10.0.1.0,10.0.1.0,example');
-const files = lookupFiles([countries, readTable(table), services], readNames(table), [
-  { id: 'example-mobile', asns: [64500] },
-]);
+const files = lookupFiles(
+  [countries, readTable(table), services],
+  readHolders('64500,business,Example, Inc.\n64501,hosting,Edge\n'),
+  [{ id: 'example-mobile', asns: [64500] }],
+);
 
 const table4 = JSON.stringify({
   family: 4,
@@ -54,8 +57,8 @@ const ask = (address, { entries = files, method = 'GET' } = {}) =>
     LIMITER: { limit: async () => ({ success: true }) },
   });
 
-const nothing = { country: null, asn: null, network: null, carrier: null, service: null };
-const example = { asn: 64500, network: 'Example, Inc.', carrier: 'example-mobile' };
+const nothing = { country: null, asn: null, network: null, kind: null, carrier: null, service: null };
+const example = { asn: 64500, network: 'Example, Inc.', kind: 'isp', carrier: 'example-mobile' };
 for (const [address, answer] of Object.entries({
   '0.0.0.0': nothing,
   '10.0.0.127': { ...nothing, country: 'hk' },
@@ -64,7 +67,7 @@ for (const [address, answer] of Object.entries({
   '10.0.1.1': { ...nothing, country: 'sg', ...example },
   '10.0.1.128': { ...nothing, country: 'sg' },
   '10.0.2.0': nothing,
-  '255.255.255.255': { ...nothing, asn: 64501, network: 'Edge' },
+  '255.255.255.255': { ...nothing, asn: 64501, network: 'Edge', kind: 'hosting' },
   '::': nothing,
   '2001:db8::1': { ...nothing, country: 'jp' },
   '2001:db8:1::': nothing,
@@ -111,7 +114,7 @@ test('every chunk is reached at its edges', async () => {
     last: BigInt(index * 2),
     value: String(index),
   }));
-  const entries = lookupFiles([[], rows, []], new Map(), []);
+  const entries = lookupFiles([[], rows, []], new Map(rows.map(({ value }) => [value, { name: value }])), []);
   assert.equal(JSON.parse(entries.get('lookup/index.json'))[4].length, 5);
   for (const index of [0, 999, 1000, 1001, 2000, 4999]) {
     const at = `0.0.${(index * 2) >> 8}.${(index * 2) & 255}`;
@@ -138,11 +141,12 @@ test('a place counts only in the country of the address', async () => {
 test('an index and its chunks carry one version, which changes with the cuts only', () => {
   const versions = (entries) => new Set([...entries.values()].map((text) => JSON.parse(text).version));
   const rows = (value, first = 1n) => [{ family: 4, first, last: 9n, value }];
+  const some = readHolders('1,isp,One\n2,,Two\n');
   const [version] = versions(files);
   assert.match(version, /^[0-9a-f]{12}$/);
   assert.equal(versions(files).size, 1);
   assert.deepEqual(
-    versions(lookupFiles([[], rows('1'), []], new Map(), [])),
-    versions(lookupFiles([[], rows('2'), []], new Map(), [])),
+    versions(lookupFiles([[], rows('1'), []], some, [])),
+    versions(lookupFiles([[], rows('2'), []], some, [])),
   );
 });

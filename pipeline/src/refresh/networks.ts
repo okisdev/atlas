@@ -2,6 +2,8 @@ import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { download } from '../download.ts';
+import type { NetworkKind } from '../formats.ts';
+import { nameOf } from '../networks/holders.ts';
 import {
   countAddresses,
   mergeRanges,
@@ -12,7 +14,7 @@ import {
   subtractRanges,
   toNetworks,
 } from '../networks/ranges.ts';
-import { cacheFile, digest, readTable, type Row, type Snapshot } from '../networks/snapshot.ts';
+import { cacheFile, digest, readNames, readTable, type Row, type Snapshot } from '../networks/snapshot.ts';
 import { cache, data } from '../paths.ts';
 
 interface Publisher {
@@ -31,6 +33,12 @@ const lines = (text: string) =>
     .filter(Boolean);
 const googlePrefixes = (text: string): string[] =>
   JSON.parse(text).prefixes.map(({ ipv4Prefix, ipv6Prefix }: Record<string, string>) => ipv4Prefix ?? ipv6Prefix);
+/** The addresses in use, which end where the page lists the ones that were given up. */
+export const anthropicRanges = (text: string) => {
+  const [used, given, ...rest] = text.split('## Phased-out IP addresses');
+  if (given === undefined || rest.length) throw new Error('anthropic: the page has another outline');
+  return [...used.matchAll(/^[\da-f.:]+\/\d+$/gm)].map(([range]) => range);
+};
 /** The parts of GitHub's own service. The other keys are machines that run the code of its users. */
 const githubParts = ['hooks', 'web', 'shared_ingress', 'api', 'git', 'packages', 'pages'];
 
@@ -66,6 +74,37 @@ export const publishers: Record<string, Publisher> = {
     except: ['https://www.gstatic.com/ipranges/cloud.json'],
     read: googlePrefixes,
   },
+  anthropic: { urls: ['https://platform.claude.com/docs/en/api/ip-addresses.md'], read: anthropicRanges },
+  atlassian: {
+    urls: ['https://ip-ranges.atlassian.com/'],
+    read: (text) => JSON.parse(text).items.map(({ cidr }: { cidr: string }) => cidr),
+  },
+  bing: { urls: ['https://www.bing.com/toolbox/bingbot.json'], read: googlePrefixes },
+  /** The exits of Private Relay, which Apple rents from content networks. */
+  icloud: {
+    urls: ['https://mask-api.icloud.com/egress-ip-ranges.csv'],
+    read: (text) => lines(text).map((line) => line.split(',')[0]),
+  },
+  'microsoft-365': {
+    urls: ['https://endpoints.office.com/endpoints/worldwide?clientrequestid=b10c5ed1-bad1-445f-b386-b919946339a7'],
+    read: (text) => JSON.parse(text).flatMap(({ ips = [] }: { ips?: string[] }) => ips),
+  },
+  openai: {
+    urls: ['gptbot', 'searchbot', 'chatgpt-user'].map((name) => `https://openai.com/${name}.json`),
+    read: googlePrefixes,
+  },
+  perplexity: {
+    urls: ['perplexitybot', 'perplexity-user'].map((name) => `https://www.perplexity.com/${name}.json`),
+    read: googlePrefixes,
+  },
+  stripe: {
+    urls: ['api', 'armada_gator', 'webhooks'].map((name) => `https://stripe.com/files/ips/ips_${name}.json`),
+    read: (text) =>
+      Object.values<string[]>(JSON.parse(text))
+        .flat()
+        .map((range) => (range.includes('/') ? range : `${range}/32`)),
+  },
+  zoom: { urls: ['https://assets.zoom.us/docs/ipranges/Zoom.txt'], read: lines },
   telegram: { urls: ['https://core.telegram.org/resources/cidr.txt'], read: lines },
 };
 
@@ -103,6 +142,57 @@ export function checkCountries(rows: Row[]) {
   }
 }
 
+/** What every AS number is registered for. */
+const registry = 'https://raw.githubusercontent.com/ipverse/as-metadata/master/as.json';
+const kindNames: Record<string, NetworkKind> = {
+  isp: 'isp',
+  hosting: 'hosting',
+  business: 'business',
+  education_research: 'education',
+  government_admin: 'government',
+};
+/** Networks that are filed under the wrong kind, checked by hand. */
+const corrected: Record<string, NetworkKind> = {
+  145: 'isp',
+  163: 'business',
+  786: 'education',
+  795: 'isp',
+  1103: 'education',
+  2019: 'business',
+  19527: 'hosting',
+  31399: 'business',
+  37963: 'hosting',
+};
+/** One network of each kind, and how many the registry must hold at least. */
+const wellKnown: Record<string, NetworkKind> = {
+  7018: 'isp',
+  16509: 'hosting',
+  3: 'education',
+  749: 'government',
+  521: 'business',
+};
+const leastNetworks = 80_000;
+
+interface Registered {
+  asn: number;
+  metadata: { description: string | null; category: string | null };
+}
+
+/** One line for each AS number of the network table, with its kind and its name. */
+export function holderTable(names: Map<string, string>, registered: Registered[], least = leastNetworks) {
+  if (registered.length < least) throw new Error(`${registry}: only ${registered.length} networks`);
+  const known = new Map(registered.map(({ asn, metadata }) => [String(asn), metadata]));
+  const kindOf = (asn: string) => corrected[asn] ?? kindNames[known.get(asn)?.category ?? ''];
+  for (const [asn, kind] of Object.entries(wellKnown))
+    if (known.has(asn) && kindOf(asn) !== kind) throw new Error(`AS${asn} should be ${kind}, not ${kindOf(asn)}`);
+  return [...names]
+    .map(([asn, name]) => {
+      const { description } = known.get(asn) ?? {};
+      return `${asn},${kindOf(asn) ?? ''},${nameOf(name, description?.replace(/\s+/g, ' ').trim())}\n`;
+    })
+    .join('');
+}
+
 async function refreshSnapshot(accept: string[]) {
   const { assets }: { assets: { name: string; browser_download_url: string; digest: string }[] } = JSON.parse(
     String(await download(tables)),
@@ -118,6 +208,9 @@ async function refreshSnapshot(accept: string[]) {
       }),
     ),
   ) as Record<keyof Snapshot['files'], Buffer>;
+  contents.holder = Buffer.from(
+    holderTable(readNames(contents.network.toString('utf8')), JSON.parse(String(await download(registry, 300_000)))),
+  );
   const rows = readTable(contents.country.toString('utf8'));
   checkCountries(rows);
   readTable(contents.network.toString('utf8'));
@@ -129,7 +222,7 @@ async function refreshSnapshot(accept: string[]) {
 
   mkdirSync(cache, { recursive: true });
   const files = {} as Snapshot['files'];
-  for (const name of ['country', 'network'] as const) {
+  for (const name of ['country', 'network', 'holder'] as const) {
     const packed = gzipSync(contents[name], { level: 9 });
     files[name] = digest(packed);
     writeFileSync(join(cache, `${name}.csv.gz`), packed);

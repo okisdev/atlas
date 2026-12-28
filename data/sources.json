@@ -28,7 +28,14 @@
     "reads": ["https://download.db-ip.com/free/"]
   },
   {
-    "name": "Address ranges that AWS, Cloudflare, Fastly, GitHub, Google and Telegram publish about themselves",
+    "name": "as-metadata of ipverse",
+    "url": "https://github.com/ipverse/as-metadata",
+    "license": "CC0 1.0",
+    "use": "The kind of a network, and its name where the first table has none or only a street, in networks/lookup/ and /ip/.",
+    "reads": ["https://raw.githubusercontent.com/ipverse/as-metadata/"]
+  },
+  {
+    "name": "Address ranges that Anthropic, Apple, Atlassian, AWS, Bing, Cloudflare, Fastly, GitHub, Google, Microsoft, OpenAI, Perplexity, Stripe, Telegram and Zoom publish about themselves",
     "url": "https://github.com/okisdev/atlas/blob/main/pipeline/src/refresh/networks.ts",
     "license": "Facts, no license stated",
     "use": "networks/services/.",
@@ -38,7 +45,16 @@
       "https://api.fastly.com/public-ip-list",
       "https://api.github.com/meta",
       "https://www.gstatic.com/ipranges/",
-      "https://core.telegram.org/resources/cidr.txt"
+      "https://core.telegram.org/resources/cidr.txt",
+      "https://platform.claude.com/docs/en/api/ip-addresses",
+      "https://ip-ranges.atlassian.com/",
+      "https://www.bing.com/toolbox/bingbot.json",
+      "https://mask-api.icloud.com/egress-ip-ranges.csv",
+      "https://endpoints.office.com/endpoints/worldwide",
+      "https://openai.com/",
+      "https://www.perplexity.com/",
+      "https://stripe.com/files/ips/",
+      "https://assets.zoom.us/docs/ipranges/"
     ]
   },
   {

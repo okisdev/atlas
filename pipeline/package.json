@@ -5,6 +5,7 @@
   "exports": {
     "./formats": "./src/formats.ts",
     "./phones": "./src/directory/phones.ts",
+    "./holders": "./src/networks/holders.ts",
     "./places": "./src/networks/places.ts",
     "./snapshot": "./src/networks/snapshot.ts",
     "./tables": "./src/networks/tables.ts"
