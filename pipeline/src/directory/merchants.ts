@@ -1,14 +1,6 @@
 import { readFileSync } from 'node:fs';
-import { type Checks, isId, isText, type Names, nameError } from './validation.ts';
-
-export interface BrandType extends Names {
-  id: string;
-}
-export interface Merchant {
-  type: string;
-  about?: string;
-  aliases?: string[];
-}
+import type { BrandType, Merchant } from '../formats.ts';
+import { type Checks, isId, isText, nameError } from './validation.ts';
 
 export function loadMerchants(path: string, { fail, keys }: Checks) {
   const merchants = new Map<string, Merchant>();

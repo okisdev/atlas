@@ -1,7 +1,8 @@
 import { readFileSync } from 'node:fs';
-import type { AddBlock, Block, Service } from '../directory/catalog.ts';
+import type { AddBlock, Block } from '../directory/catalog.ts';
 import { regionName } from '../directory/territories.ts';
 import { type Checks, domain, isId, isText } from '../directory/validation.ts';
+import type { Service } from '../formats.ts';
 import { networkRule } from '../networks/ranges.ts';
 import { createHostMatcher } from './matcher.ts';
 import { orderRegionLists, regionRuleError } from './regions.ts';

@@ -1,8 +1,9 @@
+import type { Airport } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import { ChevronLeftIcon, ChevronRightIcon, XIcon } from '@mokiea/react/icon';
 import { Fragment, useMemo, type CSSProperties, type ReactNode } from 'react';
-import { aboutOf, airportsAt, BASE, callingCode, isAt, NOWHERE, operators, placeName, sizeOf, typeName, type Airport, type Brand, type Directory, type Match } from './directory.ts';
+import { aboutOf, airportsAt, BASE, callingCode, isAt, NOWHERE, operators, placeName, sizeOf, typeName, type Brand, type Directory, type Match } from './directory.ts';
 import { AIRPORT, ALL_KINDS, kindOf, TRAVEL, type Kind } from './kinds.ts';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';

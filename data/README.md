@@ -44,7 +44,7 @@ Each service claims its `DOMAIN` and `DOMAIN-SUFFIX` values plus any explicit `n
 
 ## Brand data
 
-Each kind of brand data has its own path and refers to services by `id`. Names, owners and domains stay in `services/`. To add another kind, add its data, a loader under `pipeline/src/subjects/` and its join in `pipeline/src/directory/brands.ts`.
+Each kind of brand data has its own path and refers to services by `id`. Names, owners and domains stay in `services/`. To add another subject, such as railways, add its data, its shape in `pipeline/src/formats.ts` and a definition in `pipeline/src/subjects/` that `index.ts` lists. The build then checks its brands and publishes it as `catalog/<name>.json`.
 
 `phones/<region>.json` maps a service ID to its numbers in that region. Each entry has the `number` as dialled inside the region, with the trunk prefix and without spaces or punctuation, a `use` array of `support`, `outbound` or `card-loss`, the https `source` that publishes it and the date it was `checked`. Accept only a source from the brand or its regulator. Outside mainland China the build accepts a number that is valid in the region's numbering plan or a short code of three to six digits. A number belongs to one service, except for such a short code, which every network answers itself. When brands share a line, give it to the operator.
 
@@ -80,7 +80,7 @@ Run `pnpm -s review:airports` to compare `airports/` with OurAirports. It prints
 
 `banks.json` maps a service ID to its SWIFT codes of eight characters in `bics`, the ones for money that arrives at its customers. A code that `bics/` does not hold needs the page of the bank that states it as `source` and the date it was `checked`.
 
-Never edit `bics/`. Run `pnpm refresh:bics` to write it again from the newest BIC to LEI table of SWIFT and GLEIF, which appears at the end of each month. It takes about two minutes, because the names come from an API with a limit. `version.json` holds the date of the table for the notice that its license requires. The command fails without changes when a known code is missing or the total changes by more than a fifth. Pass `--accept` once the new size has been confirmed.
+Never edit `bics/`. Run `pnpm refresh:bics` to write it again from the newest BIC to LEI table of SWIFT and GLEIF, which appears at the end of each month. It takes about two minutes, because the names come from an API with a limit. `bics.json` holds the date of the table for the notice that its license requires. The command fails without changes when a known code is missing or the total changes by more than a fifth. Pass `--accept` once the new size has been confirmed.
 
 ## Networks
 

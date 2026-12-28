@@ -22,7 +22,7 @@ export const holdersOf = (html: string, code: string) => readRows(html, 3)
 
 /** The holder of every code in `airlines/`, to compare with the airline it is listed under. */
 async function review(regions: string[]) {
-  const airlines = loadSource(data).brands.airlines.filter(({ region }) => !regions.length || regions.includes(region));
+  const airlines = loadSource(data).subjects.airlines.filter(({ region }) => !regions.length || regions.includes(region));
   const listed = new Map(readRows(String(await download(designators)), 3).map(([code, name, country]) => [code, { name, country }]));
   if (listed.size < 5000) throw new Error(`${designators}: only ${listed.size} designators`);
 

@@ -5,7 +5,7 @@ import { readNames, readTable } from '../networks/snapshot.ts';
 import { lookupFiles, networkFiles } from '../networks/tables.ts';
 
 /** The files of the address tables: the networks of each territory and carrier, and the chunks behind `/ip/`. */
-export function buildNetworks({ brands: { carriers }, networks: published }: Source, tables: Record<'country' | 'network', string>) {
+export function buildNetworks({ subjects: { carriers }, networks: published }: Source, tables: Record<'country' | 'network', string>) {
   const [countries, networks] = [tables.country, tables.network].map(readTable);
   const files = networkFiles(countries, networks, carriers, isTerritory);
   if (files.get('countries/cn.txt') !== networkFile(published.get('countries/cn')!)) {

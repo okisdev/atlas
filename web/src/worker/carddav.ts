@@ -1,12 +1,4 @@
-interface Book {
-  ctag: string;
-  ids: string[];
-}
-
-interface Directory {
-  books: Record<string, Book>;
-  cards: Record<string, { etag: string; card: string }>;
-}
+import type { Cards } from 'atlas-pipeline/formats';
 
 interface Property {
   namespace: string;
@@ -79,7 +71,7 @@ function homeProperties(book: string): Properties {
   };
 }
 
-function bookProperties(book: string, { ctag }: Book): Properties {
+function bookProperties(book: string, { ctag }: Cards['books'][string]): Properties {
   return {
     [key(DAV, 'resourcetype')]: '<d:resourcetype><d:collection/><c:addressbook/></d:resourcetype>',
     [key(DAV, 'displayname')]: `<d:displayname>${TITLES[book] ?? book}</d:displayname>`,
@@ -93,7 +85,7 @@ function bookProperties(book: string, { ctag }: Book): Properties {
   };
 }
 
-function cardProperties({ etag, card }: { etag: string; card: string }): Properties {
+function cardProperties({ etag, card }: Cards['cards'][string]): Properties {
   return {
     [key(DAV, 'resourcetype')]: '<d:resourcetype/>',
     [key(DAV, 'getetag')]: `<d:getetag>"${etag}"</d:getetag>`,
@@ -121,7 +113,7 @@ export async function handleContacts(request: Request, assets: { fetch(request: 
   const [, name, collection, id] = route;
   const asset = await assets.fetch(new Request(`${origin}/latest/contacts/cards.json`));
   if (!asset.ok) return reply(503, 'Contacts are unavailable');
-  const { books, cards } = await asset.json<Directory>();
+  const { books, cards } = await asset.json<Cards>();
   if (!Object.hasOwn(books, name)) return reply(404, 'Not found');
   const book = books[name];
   const members = new Set(book.ids);

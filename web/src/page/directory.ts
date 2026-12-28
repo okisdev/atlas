@@ -1,59 +1,22 @@
+import type { Airline, Airport, Bank, Brand as Published, CallingCode, Carrier, Names, Phone } from 'atlas-pipeline/formats';
 import { LANGUAGES } from './language.ts';
 import type { Words } from './words/en.ts';
 
-/** One text in each language of the catalog. */
-export type Texts = Record<Words['field'], string>;
-export interface Brand extends Texts {
-  id: string;
-  aliases?: string[];
-  domains: string[];
-  type?: string;
-  about?: Texts;
-  icon?: string;
+/** What the page leaves out of the published files. */
+type Evidence = 'sources' | 'checked' | 'access' | 'virtual' | 'hosts' | 'cargo';
+
+export interface Brand extends Pick<Published, 'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'> {
+  about?: Names;
   regions: string[];
-  /** A number without an international form works only inside its region. */
-  phones?: { region: string; number: string; international?: string; shown: string }[];
+  phones?: (Pick<Phone, 'region' | 'number' | 'international'> & { shown: string })[];
   /** The files of its address ranges, with how many each holds. */
   networks?: { file: string; total: number }[];
 }
-export interface Carrier {
-  id: string;
-  region: string | null;
-  plmns: string[];
-  asns: number[];
-}
-export interface Airline {
-  id: string;
-  region: string;
-  iata: string[];
-  icao: string[];
-}
-export interface Airport extends Texts {
-  iata: string;
-  icao?: string;
-  region: string;
-  type: 'hub' | 'large' | 'medium' | 'small' | 'heliport' | 'seaplane';
-  city: Texts;
-  position: [longitude: number, latitude: number];
-  /** The brand that runs it. */
-  brand?: string;
-}
-export interface Bank {
-  id: string;
-  region: string;
-  bics: string[];
-}
-export interface CallingCode {
-  region: string;
-  code: string;
-  /** What its numbers start with when other places share the code. */
-  areas: string[];
-}
 export interface Directory {
-  types: Record<string, Texts>;
+  types: Record<string, Names>;
   brands: Brand[];
-  carriers: Carrier[];
-  airlines: Airline[];
+  carriers: Omit<Carrier, Evidence>[];
+  airlines: Omit<Airline, Evidence>[];
   airports: Airport[];
   banks: Bank[];
   /** How many SWIFT codes each place has. */

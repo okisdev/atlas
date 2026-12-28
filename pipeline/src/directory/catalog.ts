@@ -1,7 +1,8 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
+import type { Names, Owner, Service } from '../formats.ts';
 import { isRegion } from './territories.ts';
-import { type Checks, domain, isId, nameError, type Names } from './validation.ts';
+import { type Checks, domain, isId, nameError } from './validation.ts';
 
 export interface Block {
   note?: string;
@@ -23,18 +24,6 @@ interface Entry extends Names {
 }
 /** Takes the rules of a service for a list, or for the list of its region when the path is null. */
 export type AddBlock = (path: string | null, block: Block, where: string, service: Entry) => void;
-
-export interface Owner extends Names {
-  id: string;
-}
-export interface Service extends Names {
-  id: string;
-  owner?: string;
-  category: string;
-  subcategory?: string;
-  region?: string;
-  domains: string[];
-}
 
 const categories = new Set([
   'ai',

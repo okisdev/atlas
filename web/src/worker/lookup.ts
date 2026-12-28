@@ -1,9 +1,6 @@
-type Family = 4 | 6;
-type Row = [start: string, country: string | null, asn: string | null, service: string | null];
-interface Chunk {
-  networks: Record<string, { name: string; carrier?: string }>;
-  rows: Row[];
-}
+import type { LookupChunk, LookupIndex } from 'atlas-pipeline/formats';
+
+type Family = keyof LookupIndex;
 
 const route = '/ip/';
 const octet = '(25[0-5]|2[0-4]\\d|1\\d\\d|[1-9]?\\d)';
@@ -59,8 +56,8 @@ export async function handleLookup(request: Request, assets: Fetcher): Promise<R
     const asset = await assets.fetch(new Request(`${origin}/latest/networks/lookup/${name}.json`));
     return asset.ok ? asset.json<T>() : undefined;
   };
-  const index = await read<Record<Family, string[]>>('index');
-  const chunk = index && await read<Chunk>(`${family}-${findLast(index[family], start => start, key)}`);
+  const index = await read<LookupIndex>('index');
+  const chunk = index && await read<LookupChunk>(`${family}-${findLast(index[family], start => start, key)}`);
   if (!chunk) return reply(503, { error: 'The address tables are not available' });
   const [, country, asn, service] = findLast(chunk.rows, ([start]) => start, key);
   const network = asn ? chunk.networks[asn] : undefined;

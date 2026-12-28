@@ -1,18 +1,7 @@
-import { readFileSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
-import { isTerritory } from '../directory/territories.ts';
-import { type Checks, nameError, type Names } from '../directory/validation.ts';
-
-export interface Airport extends Names {
-  iata: string;
-  icao?: string;
-  region: string;
-  type: 'hub' | 'large' | 'medium' | 'small' | 'heliport' | 'seaplane';
-  city: Names;
-  position: [longitude: number, latitude: number];
-  /** The brand that runs it. */
-  brand?: string;
-}
+import { isTerritory, readTerritories } from '../directory/territories.ts';
+import { nameError } from '../directory/validation.ts';
+import type { Airport } from '../formats.ts';
+import type { Subject } from './subject.ts';
 
 const iataCode = /^[A-Z]{3}$/;
 const icaoCode = /^[A-Z][A-Z0-9]{3}$/;
@@ -20,18 +9,13 @@ const types = ['hub', 'large', 'medium', 'small', 'heliport', 'seaplane'];
 
 const isDegree = (value: unknown, most: number) => typeof value === 'number' && Math.abs(value) <= most && Math.round(value * 1e4) / 1e4 === value;
 
-/** Every airport by its IATA code. */
-export function loadAirports(directory: string, { fail, keys }: Checks) {
-  const airports: Airport[] = [];
-  const claimed = new Map<string, string>();
-  for (const file of readdirSync(directory).sort()) {
-    const region = file.slice(0, -'.json'.length);
-    if (!file.endsWith('.json') || !isTerritory(region)) {
-      fail(`data/airports/${file}: must be named after a territory`);
-      continue;
-    }
-    for (const [iata, entry] of Object.entries<Omit<Airport, 'iata' | 'region'>>(JSON.parse(readFileSync(join(directory, file), 'utf8')))) {
-      const where = `airports ${region} ${iata}`;
+export const airports: Subject<Airport> = {
+  brand: { of: ({ brand }) => brand, types: ['airport'] },
+  load(directory, checks) {
+    const { fail, keys } = checks;
+    const airports: Airport[] = [];
+    const claimed = new Map<string, string>();
+    for (const { region, key: iata, entry, where } of readTerritories<Omit<Airport, 'iata' | 'region'>>(directory, 'airports', checks, isTerritory)) {
       if (!keys(entry, ['icao', 'type', 'name', 'zh', 'zhHant', 'city', 'position', 'brand'], where)) continue;
       const { icao, type, city, position, brand, ...names } = entry;
       if (!iataCode.test(iata)) fail(`${where}: an IATA code is three letters`);
@@ -52,6 +36,6 @@ export function loadAirports(directory: string, { fail, keys }: Checks) {
       }
       airports.push({ iata, ...(icao ? { icao } : {}), region, type, ...names, city, position, ...(brand ? { brand } : {}) });
     }
-  }
-  return airports;
-}
+    return airports;
+  },
+};

@@ -1,9 +1,4 @@
-/** One name in each language of the directory. */
-export interface Names {
-  name: string;
-  zh: string;
-  zhHant: string;
-}
+import type { Names } from '../formats.ts';
 
 export interface Checks {
   fail(message: string): void;

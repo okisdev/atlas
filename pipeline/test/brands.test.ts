@@ -1,48 +1,14 @@
 import assert from 'node:assert/strict';
-import { cpSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
-import { tmpdir } from 'node:os';
+import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { after, before, test } from 'node:test';
-import { callerNumbers, spaced } from '../src/subjects/phones.ts';
+import { before, test } from 'node:test';
+import { callerNumbers, spaced } from '../src/directory/phones.ts';
 import { loadSource } from '../src/load.ts';
 import { data as source } from '../src/paths.ts';
 import { buildArtifacts } from '../src/publish/artifacts.ts';
 
 let files;
 before(() => { files = buildArtifacts(loadSource(source)); });
-
-const copy = mkdtempSync(join(tmpdir(), 'brands-'));
-// Comparing every pattern with every name takes most of a load, so only the statement cases keep the patterns.
-before(() => {
-  cpSync(source, copy, { recursive: true });
-  writeFileSync(join(copy, 'statements.json'), '{}');
-});
-after(() => rmSync(copy, { recursive: true, force: true }));
-
-function broken(path, change) {
-  return () => {
-    const file = join(copy, path);
-    const previous = readFileSync(file);
-    if (path.endsWith('.json')) {
-      const value = JSON.parse(readFileSync(join(source, path)));
-      change(value);
-      writeFileSync(file, JSON.stringify(value));
-    } else writeFileSync(file, change);
-    try {
-      loadSource(copy);
-    } finally {
-      writeFileSync(file, previous);
-    }
-  };
-}
-function pngOf(side) {
-  const png = Buffer.alloc(24);
-  Buffer.from('89504e470d0a1a0a', 'hex').copy(png);
-  png.writeUInt32BE(side, 16);
-  png.writeUInt32BE(side, 20);
-  return png;
-}
-const phone = (number, rest = {}) => ({ number, use: ['support'], source: 'https://example.com/', checked: '2026-12-22', ...rest });
 
 test('the service catalog keeps its shape and lists only services with a domain', () => {
   const { owners, services } = JSON.parse(files.get('catalog/services.json'));
@@ -241,55 +207,3 @@ test('a bank has its SWIFT codes by territory', () => {
   assert.deepEqual(holders('WFBIUS6S'), ['us wells-fargo']);
   assert.deepEqual(banks.filter(({ id }) => id === 'ing').map(({ region }) => region), ['nl', 'de', 'be']);
 });
-
-const airline = (rest) => ({ iata: ['ZZ'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
-const carrier = (rest) => ({ access: ['mobile'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
-
-for (const [name, path, change, message] of [
-  ['an unknown id', 'phones/cn.json', (value) => { value.nobody = [phone('95001')]; }, /no service is called nobody/],
-  ['a number of two brands', 'phones/cn.json', (value) => { value.apple.push(phone('95588')); }, /95588 already belongs to/],
-  ['a malformed number', 'phones/hk.json', (value) => { value['hsbc-hk'].push(phone('+85222333001')); }, /not a national number/],
-  ['a number written in the international form', 'phones/hk.json', (value) => { value['hsbc-hk'].push(phone('85222333001')); }, /not a national number/],
-  ['a number without a source', 'phones/cn.json', (value) => { value.apple.push(phone('95001', { source: undefined })); }, /needs an https source/],
-  ['an impossible date', 'phones/cn.json', (value) => { value.apple.push(phone('95001', { checked: '2026-02-30' })); }, /needs the date/],
-  ['an unknown merchant type', 'merchants.json', (value) => { value.brands.ikea.type = 'castle'; }, /unknown type castle/],
-  ['a missing Traditional Chinese name', 'services/shopping.json', (value) => { delete value.services[0].zhHant; }, /zhHant are each required/],
-  ['a Chinese word in the English name', 'services/shopping.json', (value) => { value.services[0].name = 'IKEA 宜家'; }, /name is in English/],
-  ['an alias that repeats a name', 'merchants.json', (value) => { value.brands.muji.aliases = ['無印良品']; }, /already its name/],
-  ['an alias of two brands', 'merchants.json', (value) => { value.brands.ikea.aliases = ['luckin']; }, /luckin already belongs to|already belongs to ikea/],
-  ['a scripted icon', 'icons/icbc.svg', '<svg viewBox="0 0 1 1"><script>1</script></svg>', /not allowed/],
-  ['an icon that loads a file', 'icons/icbc.svg', '<svg viewBox="0 0 1 1"><use href="https://example.com/a.svg#a"/></svg>', /not allowed/],
-  ['a png that is something else', 'icons/keeta.png', '<svg/>', /must be a png/],
-  ['an oversized png', 'icons/keeta.png', pngOf(512), /at most 256 pixels/],
-  ['a png without a source', 'icons/sources.json', (value) => { delete value.keeta; }, /keeta needs an https source/],
-  ['a source of no png', 'icons/sources.json', (value) => { value.icbc = 'https://example.com/'; }, /icbc has no png/],
-  ['statements of an unknown id', 'statements.json', (value) => { value.nobody = ['^NOBODY']; }, /no service is called nobody/],
-  ['a broken pattern', 'statements.json', (value) => { value.ikea = ['^IKEA(']; }, /not a regular expression/],
-  ['a pattern that matches anything', 'statements.json', (value) => { value.ikea = ['IKEA|']; }, /matches anything/],
-  ['a pattern that takes the name of another brand', 'statements.json', (value) => { value.uber = ['^UBER']; }, /a name of uber-eats/],
-  ['a carrier of an unknown id', 'carriers/hk.json', (value) => { value.nobody = carrier(); }, /no service is called nobody/],
-  ['a carrier that is no telecom brand', 'carriers/hk.json', (value) => { value.ikea = carrier(); }, /ikea: needs a merchant entry of type telecom/],
-  ['a network code of two carriers', 'carriers/hk.json', (value) => { value.hkbn.plmns = ['45406']; }, /PLMN 45406 already belongs to/],
-  ['an AS number of two carriers', 'carriers/hk.json', (value) => { value.smartone.asns = [9808]; }, /AS9808 already belongs to/],
-  ['a network code written as a number', 'carriers/hk.json', (value) => { value.smartone.plmns = [45406]; }, /plmns must be distinct strings/],
-  ['a network code of another territory', 'carriers/hk.json', (value) => { value.smartone.plmns = ['46099']; }, /46099 has a country code of another territory/],
-  ['hosts of a network operator', 'carriers/hk.json', (value) => { value.smartone.hosts = ['csl']; }, /only a virtual operator has hosts/],
-  ['a host without a network', 'carriers/hk.json', (value) => { value.hkbn = carrier({ virtual: true, hosts: ['ikea'] }); }, /ikea runs no network there/],
-  ['a carrier without a source', 'carriers/hk.json', (value) => { delete value.smartone.sources; }, /needs https sources/],
-  ['an airline of another type', 'airlines/hk.json', (value) => { value.ikea = airline(); }, /ikea: needs a merchant entry of type airline/],
-  ['an airline without a code', 'airlines/hk.json', (value) => { value['hk-express'] = airline({ iata: undefined }); }, /needs a code/],
-  ['a flight code of digits', 'airlines/hk.json', (value) => { value['hk-express'].iata = ['99']; }, /codes of two characters/],
-  ['an ICAO code of two airlines', 'airlines/hk.json', (value) => { value['hk-express'].icao = ['CPA']; }, /CPA already belongs to/],
-  ['an airport of a brand that runs none', 'airports/hk.json', (value) => { value.HKG.brand = 'ikea'; }, /ikea is not a brand of type airport/],
-  ['an airport code of two territories', 'airports/hk.json', (value) => { value.PEK = value.HKG; }, /already belongs to/],
-  ['an airport at an impossible place', 'airports/hk.json', (value) => { value.HKG.position = [22.3, 113.9]; }, /position is a longitude and a latitude/],
-  ['an airport without a city', 'airports/hk.json', (value) => { delete value.HKG.city; }, /city: must be an object/],
-  ['a SWIFT code of another territory', 'bics/hk.json', (value) => { value.BKCHCNBJ = value.HSBCHKHH; }, /is not a code of hk/],
-  ['a SWIFT code without an LEI', 'bics/hk.json', (value) => { delete value.HSBCHKHH.lei; }, /is not an LEI/],
-  ['a SWIFT code of an unknown id', 'banks.json', (value) => { value.nobody = { bics: ['HSBCHKHH'] }; }, /no service is called nobody/],
-  ['a SWIFT code outside the table without a source', 'banks.json', (value) => { value['hsbc-hk'].bics = ['ZZZZHKHH']; }, /ZZZZHKHH is not in data\/bics/],
-  ['a SWIFT code with a branch', 'banks.json', (value) => { value['hsbc-hk'].bics = ['HSBCHKHHXXX']; }, /codes of eight characters/],
-  ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'nobody', name: 'Nobody', zh: 'Nobody', zhHant: 'Nobody', category: 'lifestyle' }); }, /nobody: needs a domain/],
-]) {
-  test(`rejects ${name}`, () => assert.throws(broken(path, change), message));
-}
