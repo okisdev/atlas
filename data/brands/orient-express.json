@@ -1,0 +1,12 @@
+{
+  "name": "Orient Express",
+  "zh": "东方快车酒店",
+  "zhHant": "東方快車酒店",
+  "owner": "accor",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "雅高旗下的奢华酒店",
+  "domains": [
+    "orient-express.com"
+  ]
+}

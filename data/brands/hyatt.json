@@ -10,7 +10,7 @@
     "hyatt.com"
   ],
   "statements": [
-    "^HYATT\\b(?! (REGENCY|PLACE))",
-    "^凯悦(?!酒店|嘉轩)"
+    "^HYATT\\b(?! (REGENCY|PLACE|HOUSE|CENTRIC|VACATION|SELECT|STUDIOS|ZIVA|ZILARA|VIVID))",
+    "^凯悦(?!酒店|嘉轩|嘉寓|尚萃|嘉荟|臻选|悠选)"
   ]
 }

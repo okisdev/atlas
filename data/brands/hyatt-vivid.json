@@ -1,0 +1,12 @@
+{
+  "name": "Hyatt Vivid",
+  "zh": "Hyatt Vivid",
+  "zhHant": "Hyatt Vivid",
+  "owner": "hyatt",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "凯悦旗下的仅限成人的全包度假酒店",
+  "statements": [
+    "^HYATT VIVID\\b"
+  ]
+}

@@ -15,6 +15,7 @@ const folders = { 'generated/hotels': fields, hotels: [...fields, 'source', 'che
 export function loadHotels(directory: string, brands: Brand[], checks: Checks): Hotels {
   const { fail, keys } = checks;
   const types = new Map(brands.map(({ id, type }) => [id, type]));
+  const owners = new Map(brands.map(({ id, owner }) => [id, owner ?? id]));
   const hotels: Hotels = new Map();
   const claimed = new Map<string, string>();
   for (const [folder, allowed] of Object.entries(folders)) {
@@ -25,8 +26,10 @@ export function loadHotels(directory: string, brands: Brand[], checks: Checks): 
       if (!keys(entry, allowed, where)) continue;
       const { source, checked, ...hotel } = entry;
       if (!isId(id)) fail(`${where}: an ID is in kebab case`);
-      if (claimed.has(id)) fail(`${where}: ${id} already belongs to ${claimed.get(id)}`);
-      claimed.set(id, brand);
+      /* Two groups may give the same code. */
+      const code = `${owners.get(brand)} ${id}`;
+      if (claimed.has(code)) fail(`${where}: ${id} already belongs to ${claimed.get(code)}`);
+      claimed.set(code, brand);
       if (!isTerritory(hotel.region)) fail(`${where}: ${hotel.region} is not a territory`);
       for (const field of ['name', 'city'] as const)
         if (!isText(hotel[field])) fail(`${where}: ${field} is one line of text`);

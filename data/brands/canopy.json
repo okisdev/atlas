@@ -1,0 +1,16 @@
+{
+  "name": "Canopy by Hilton",
+  "zh": "希尔顿嘉悦里酒店",
+  "zhHant": "希爾頓嘉悅里酒店",
+  "owner": "hilton",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "希尔顿旗下的酒店",
+  "domains": [
+    "canopybyhilton.com"
+  ],
+  "statements": [
+    "^CANOPY BY HILTON",
+    "^希尔顿嘉悦里"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "JdV by Hyatt",
+  "zh": "凯悦悠选酒店",
+  "zhHant": "凱悅悠選酒店",
+  "owner": "hyatt",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "凯悦旗下的酒店",
+  "domains": [
+    "jdvhotels.com"
+  ],
+  "statements": [
+    "^凯悦悠选"
+  ]
+}
