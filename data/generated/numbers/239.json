@@ -1,0 +1,41 @@
+{
+  "places": [
+    {"name":"Santo Amaro"},
+    {"name":"Água Grande"},
+    {"name":"Guadalupe"},
+    {"name":"Neves, Santa Catarina"},
+    {"name":"Autonomous Region of Príncipe"},
+    {"name":"Angolares, Porto Alegre"},
+    {"name":"Santana, Ribeira Afonso"},
+    {"name":"Trindade"},
+    {"name":"Madalena"}
+  ],
+  "carriers": [
+    {"name":"Unitel"},
+    {"name":"CSTmovel"}
+  ],
+  "prefixes": {
+    "2392220": [0,null],
+    "2392221": [1,null],
+    "2392222": [1,null],
+    "2392223": [1,null],
+    "2392224": [1,null],
+    "2392225": [1,null],
+    "2392226": [1,null],
+    "2392227": [1,null],
+    "2392228": [1,null],
+    "2392231": [2,null],
+    "2392233": [3,null],
+    "239224": [1,null],
+    "2392251": [4,null],
+    "2392261": [5,null],
+    "2392265": [6,null],
+    "2392271": [7,null],
+    "2392272": [8,null],
+    "239228": [1,null],
+    "239229": [1,null],
+    "23990": [null,0],
+    "23998": [null,1],
+    "23999": [null,1]
+  }
+}

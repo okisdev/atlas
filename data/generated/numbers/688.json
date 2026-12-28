@@ -1,0 +1,29 @@
+{
+  "places": [
+    {"name":"Funafuti"},
+    {"name":"Niulakita"},
+    {"name":"Nui"},
+    {"name":"Nukufetau"},
+    {"name":"Nukulaelae"},
+    {"name":"Nanumea"},
+    {"name":"Nanumaga"},
+    {"name":"Niutao"},
+    {"name":"Vaitupu"}
+  ],
+  "carriers": [
+    {"name":"Tuvalu Telecom"}
+  ],
+  "prefixes": {
+    "68820": [0,null],
+    "68822": [1,null],
+    "68823": [2,null],
+    "68824": [3,null],
+    "68825": [4,null],
+    "68826": [5,null],
+    "68827": [6,null],
+    "68828": [7,null],
+    "68829": [8,null],
+    "6887": [null,0],
+    "6889": [null,0]
+  }
+}

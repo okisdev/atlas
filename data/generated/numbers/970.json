@@ -1,0 +1,41 @@
+{
+  "places": [
+    {"name":"Jericho/Hebron"},
+    {"name":"Jerusalem"},
+    {"name":"Bethlehem"},
+    {"name":"Ramallah/Al-Bireh"},
+    {"name":"Jenin"},
+    {"name":"Khan Yunis"},
+    {"name":"Rafah"},
+    {"name":"North Gaza"},
+    {"name":"Deir al-Balah"},
+    {"name":"Gaza"},
+    {"name":"Nablus"},
+    {"name":"Tubas"},
+    {"name":"Tulkarm"},
+    {"name":"Qalqilya/Salfit"}
+  ],
+  "carriers": [
+    {"name":"Ooredoo Group"},
+    {"name":"Palestine Cellular Communications"}
+  ],
+  "prefixes": {
+    "970222": [0,null],
+    "970223": [1,null],
+    "970227": [2,null],
+    "970229": [3,null],
+    "970424": [4,null],
+    "97056": [null,0],
+    "97059": [null,1],
+    "970820": [5,null],
+    "970821": [6,null],
+    "970824": [7,null],
+    "970825": [8,null],
+    "970826": [9,null],
+    "970828": [9,null],
+    "970923": [10,null],
+    "970925": [11,null],
+    "970926": [12,null],
+    "970929": [13,null]
+  }
+}

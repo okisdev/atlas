@@ -16,6 +16,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Service catalog | `catalog/services.json` | Identify a service by its longest matching domain |
 | Brand directory | `catalog/brands.json` | Look up a brand's type, aliases, icon and phone numbers by ID |
 | Calling codes | `catalog/calling-codes.json` | Find the calling code of a territory, or the territory of a number |
+| Phone numbers | `numbers/index.json` | Find the city and the carrier that a phone number was issued in and to, one file per range |
 | Carriers | `catalog/carriers.json` | Find the operator behind a mobile network code or an AS number |
 | Service networks | `networks/services/telegram.txt` | Read the addresses that a service publishes, one CIDR per line |
 | Airlines | `catalog/airlines.json` | Find the airline behind an IATA or ICAO code |

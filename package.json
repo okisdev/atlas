@@ -10,6 +10,7 @@
     "refresh:networks": "node pipeline/src/refresh/networks.ts",
     "refresh:places": "node pipeline/src/refresh/places.ts",
     "refresh:bics": "node pipeline/src/refresh/bics.ts",
+    "refresh:numbers": "node pipeline/src/refresh/numbers.ts",
     "refresh:hotels": "node pipeline/src/refresh/hotels.ts",
     "review:carriers": "node pipeline/src/refresh/carriers.ts",
     "review:airlines": "node pipeline/src/refresh/airlines.ts",

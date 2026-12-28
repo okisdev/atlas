@@ -1,0 +1,12 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Monaco Telecom"}
+  ],
+  "prefixes": {
+    "3773": [null,0],
+    "3774": [null,0],
+    "3776": [null,0],
+    "3777": [null,0]
+  }
+}

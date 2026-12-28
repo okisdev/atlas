@@ -1,0 +1,10 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"EriTel"}
+  ],
+  "prefixes": {
+    "29117": [null,0],
+    "2917": [null,0]
+  }
+}

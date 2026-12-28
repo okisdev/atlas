@@ -121,10 +121,10 @@
     "reads": []
   },
   {
-    "name": "Short numbers of libphonenumber",
+    "name": "libphonenumber",
     "url": "https://github.com/google/libphonenumber",
-    "license": "Apache 2.0",
-    "use": "The emergency numbers in catalog/territories.json were checked against it.",
-    "reads": []
+    "license": "Apache 2.0, https://www.apache.org/licenses/LICENSE-2.0",
+    "use": "The places and carriers in numbers/, with cities, brands and Chinese names added. The emergency numbers in catalog/territories.json were checked against it.",
+    "reads": ["https://api.github.com/repos/google/libphonenumber/", "https://codeload.github.com/google/libphonenumber/"]
   }
 ]

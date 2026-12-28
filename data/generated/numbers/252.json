@@ -1,0 +1,53 @@
+{
+  "places": [
+    {"name":"Mogadishu"},
+    {"name":"Hargeisa"},
+    {"name":"Garowe"}
+  ],
+  "carriers": [
+    {"name":"Telesom"},
+    {"name":"Nationlink"},
+    {"name":"AirSom"},
+    {"name":"Golis Telecom"},
+    {"name":"Hormuud"},
+    {"name":"Somtel"},
+    {"name":"Somali Networks"},
+    {"name":"SomNet"},
+    {"name":"Amtel"},
+    {"name":"STG"}
+  ],
+  "prefixes": {
+    "2521": [0,null],
+    "25224": [null,0],
+    "25228": [null,1],
+    "2523": [1,null],
+    "25235": [1,2],
+    "25239": [1,2],
+    "2524": [2,null],
+    "25248": [2,2],
+    "25249": [2,2],
+    "25260": [null,3],
+    "25261": [null,4],
+    "25262": [null,5],
+    "25263": [null,0],
+    "25264": [null,6],
+    "25265": [null,5],
+    "25266": [null,5],
+    "25267": [null,1],
+    "25268": [null,7],
+    "25269": [null,1],
+    "25270": [null,3],
+    "25271": [null,8],
+    "25272": [null,3],
+    "25273": [null,0],
+    "25275": [null,8],
+    "25276": [null,5],
+    "25277": [null,4],
+    "25278": [null,4],
+    "25279": [null,5],
+    "25280": [null,6],
+    "25288": [null,6],
+    "2529": [null,9],
+    "25290": [null,3]
+  }
+}

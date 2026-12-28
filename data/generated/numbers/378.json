@@ -1,0 +1,11 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"TELENET"},
+    {"name":"Telecom Italia San Marino"}
+  ],
+  "prefixes": {
+    "37861": [null,0],
+    "37866": [null,1]
+  }
+}

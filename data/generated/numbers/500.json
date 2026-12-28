@@ -1,0 +1,10 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Sure South Atlantic Limited"}
+  ],
+  "prefixes": {
+    "5005": [null,0],
+    "5006": [null,0]
+  }
+}

@@ -1,0 +1,53 @@
+{
+  "places": [
+    {"name":"Algiers"},
+    {"name":"Boumerdès/Tipaza"},
+    {"name":"Blida/Médéa"},
+    {"name":"Bouira/Tizi Ouzou"},
+    {"name":"Chlef"},
+    {"name":"Ghardaia/Illizi/Tamanrasset"},
+    {"name":"Constantine"},
+    {"name":"El Oued"},
+    {"name":"Batna/Beskra"},
+    {"name":"Béjaïa/Jijel"},
+    {"name":"Bordj Bou Arreridj"},
+    {"name":"Tebessa"},
+    {"name":"Annaba/Skikda"},
+    {"name":"Skikda"},
+    {"name":"Oran"},
+    {"name":"Tlemcen"},
+    {"name":"Blida"},
+    {"name":"Adrar/Béchar/Tindouf"}
+  ],
+  "carriers": [
+    {"name":"Ooredoo"},
+    {"name":"Mobilis"},
+    {"name":"Djezzy"}
+  ],
+  "prefixes": {
+    "21321": [0,null],
+    "21322": [0,null],
+    "21323": [0,null],
+    "21324": [1,null],
+    "21325": [2,null],
+    "21326": [3,null],
+    "21327": [4,null],
+    "21328": [0,null],
+    "21329": [5,null],
+    "21331": [6,null],
+    "21332": [7,null],
+    "21333": [8,null],
+    "21334": [9,null],
+    "21335": [10,null],
+    "21337": [11,null],
+    "21338": [12,null],
+    "21339": [13,null],
+    "21341": [14,null],
+    "21343": [15,null],
+    "21344": [16,null],
+    "21349": [17,null],
+    "2135": [null,0],
+    "2136": [null,1],
+    "2137": [null,2]
+  }
+}

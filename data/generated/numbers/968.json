@@ -1,0 +1,52 @@
+{
+  "places": [
+    {"name":"Dhofar & Al Wusta"},
+    {"name":"Muscat"},
+    {"name":"A’Dakhliyah, Al Sharqiya & A’Dhahira"},
+    {"name":"Al Batinah & Musandam"}
+  ],
+  "carriers": [
+    {"name":"Ooredoo"},
+    {"name":"Omantel"},
+    {"name":"Vodafone Oman"}
+  ],
+  "prefixes": {
+    "9681": [null,0],
+    "96823": [0,null],
+    "96824": [1,null],
+    "96825": [2,null],
+    "96826": [3,null],
+    "96871": [null,1],
+    "96872": [null,1],
+    "96874": [null,0],
+    "96875": [null,2],
+    "96876": [null,2],
+    "96877": [null,2],
+    "96878": [null,0],
+    "968790": [null,0],
+    "968791": [null,0],
+    "968792": [null,0],
+    "968793": [null,0],
+    "968794": [null,0],
+    "968795": [null,0],
+    "968796": [null,0],
+    "968901": [null,1],
+    "968902": [null,1],
+    "968903": [null,1],
+    "968904": [null,1],
+    "968905": [null,1],
+    "968906": [null,1],
+    "968907": [null,1],
+    "968908": [null,1],
+    "968909": [null,1],
+    "96891": [null,1],
+    "96892": [null,1],
+    "96893": [null,1],
+    "96894": [null,0],
+    "96895": [null,0],
+    "96896": [null,0],
+    "96897": [null,0],
+    "96898": [null,1],
+    "96899": [null,1]
+  }
+}

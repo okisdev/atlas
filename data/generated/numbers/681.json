@@ -1,0 +1,11 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Service des Postes et Télécommunications"}
+  ],
+  "prefixes": {
+    "6817": [null,0],
+    "68182": [null,0],
+    "68183": [null,0]
+  }
+}

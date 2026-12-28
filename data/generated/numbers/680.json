@@ -1,0 +1,47 @@
+{
+  "places": [
+    {"name":"Sonsorol State and Hatohobei State"},
+    {"name":"Angaur State"},
+    {"name":"Peleliu State"},
+    {"name":"Koror State"},
+    {"name":"Ngatpang State"},
+    {"name":"Aimeliik State"},
+    {"name":"Airai State"},
+    {"name":"Ngchesar State"},
+    {"name":"Melekeok State"},
+    {"name":"Ngiwal State"},
+    {"name":"Ngaremlengui State"},
+    {"name":"Ngardmau State"},
+    {"name":"Ngaraard State"},
+    {"name":"Ngarchelong State"},
+    {"name":"Kayangel State"}
+  ],
+  "carriers": [
+    {"name":"PMCI"},
+    {"name":"PalauCel"},
+    {"name":"PalauTel"}
+  ],
+  "prefixes": {
+    "68025": [0,null],
+    "68027": [1,null],
+    "6803": [2,null],
+    "68045": [null,0],
+    "68046": [null,0],
+    "68048": [3,null],
+    "68053": [4,null],
+    "68054": [5,null],
+    "68058": [6,null],
+    "680622": [7,null],
+    "68065": [8,null],
+    "68067": [9,null],
+    "68073": [10,null],
+    "68074": [11,null],
+    "68077": [null,1],
+    "68078": [null,1],
+    "68082": [12,null],
+    "68083": [null,0],
+    "68085": [13,null],
+    "68087": [14,null],
+    "68088": [null,2]
+  }
+}

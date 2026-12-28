@@ -1,0 +1,32 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"NCell"},
+    {"name":"STM Telecom"},
+    {"name":"Smart Telecom"},
+    {"name":"NSTPL"},
+    {"name":"UTL"},
+    {"name":"NDCL"},
+    {"name":"Nepal Telecom"}
+  ],
+  "prefixes": {
+    "97790": [null,0],
+    "977960": [null,1],
+    "977961": [null,2],
+    "977962": [null,2],
+    "977963": [null,3],
+    "977970": [null,0],
+    "977971": [null,0],
+    "977972": [null,4],
+    "977974": [null,5],
+    "977975": [null,5],
+    "977976": [null,6],
+    "977980": [null,0],
+    "977981": [null,0],
+    "977982": [null,0],
+    "977984": [null,6],
+    "977985": [null,6],
+    "977986": [null,6],
+    "977988": [null,2]
+  }
+}

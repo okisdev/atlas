@@ -1,0 +1,49 @@
+{
+  "places": [
+    {"name":"Mitrovica"},
+    {"name":"Gjilan"},
+    {"name":"Prizren"},
+    {"name":"Ferizaj"},
+    {"name":"Prishtina"},
+    {"name":"Peja"},
+    {"name":"Gjakova"}
+  ],
+  "carriers": [
+    {"name":"IPKO"},
+    {"name":"vala"},
+    {"name":"Z Mobile"},
+    {"name":"mts d.o.o."}
+  ],
+  "prefixes": {
+    "38328": [0,null],
+    "383280": [1,null],
+    "38329": [2,null],
+    "383290": [3,null],
+    "38338": [4,null],
+    "38339": [5,null],
+    "383390": [6,null],
+    "38343": [null,0],
+    "38344": [null,1],
+    "383451": [null,1],
+    "383452": [null,1],
+    "383453": [null,1],
+    "383454": [null,1],
+    "383455": [null,2],
+    "383456": [null,2],
+    "383457": [null,1],
+    "383458": [null,1],
+    "383459": [null,1],
+    "383461": [null,1],
+    "383462": [null,1],
+    "383463": [null,1],
+    "383464": [null,1],
+    "383465": [null,1],
+    "383466": [null,1],
+    "383467": [null,1],
+    "383468": [null,1],
+    "383469": [null,1],
+    "38347": [null,3],
+    "38348": [null,0],
+    "38349": [null,0]
+  }
+}

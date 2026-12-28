@@ -1,0 +1,46 @@
+{
+  "places": [
+    {"name":"Dar-Es-Salaam"},
+    {"name":"Coast/Morogoro/Lindi/Mtwara"},
+    {"name":"Zanzibar"},
+    {"name":"Mbeya/Songwe/Ruvuma/Katavi/Rukwa"},
+    {"name":"Dodoma/Iringa/Njombe/Singida/Tabora"},
+    {"name":"Arusha/Manyara/Kilimanjaro/Tanga"},
+    {"name":"Mwanza/Shinyanga/Mara/Geita/Simiyu/Kagera/Kigoma"}
+  ],
+  "carriers": [
+    {"name":"Airtel"},
+    {"name":"Viettel"},
+    {"name":"Yas"},
+    {"name":"Vodacom"},
+    {"name":"Tanzania Telecom"}
+  ],
+  "prefixes": {
+    "25522": [0,null],
+    "25523": [1,null],
+    "25524": [2,null],
+    "25525": [3,null],
+    "25526": [4,null],
+    "25527": [5,null],
+    "25528": [6,null],
+    "25560": [null,0],
+    "25561": [null,1],
+    "25562": [null,1],
+    "25563": [null,1],
+    "25565": [null,2],
+    "25566": [null,0],
+    "25567": [null,2],
+    "25568": [null,0],
+    "25569": [null,0],
+    "25570": [null,2],
+    "25571": [null,2],
+    "25572": [null,3],
+    "25573": [null,4],
+    "25574": [null,3],
+    "25575": [null,3],
+    "25576": [null,3],
+    "25577": [null,2],
+    "25578": [null,0],
+    "25579": [null,3]
+  }
+}

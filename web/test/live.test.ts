@@ -4,6 +4,7 @@ import test from 'node:test';
 import type { PageDirectory } from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../src/lookup/address.ts';
 import { holderAt } from '../src/lookup/tables.ts';
+import type { Hit } from '../src/search/hit.ts';
 import { type Live, liveReader } from '../src/search/live.ts';
 
 const published = new URL('../../dist/latest/', import.meta.url);
@@ -15,6 +16,7 @@ const files = {
     asked.push(name);
     return json(`networks/lookup/${name}.json`);
   },
+  readNumberTable: async (name: string) => json(`numbers/${name}.json`),
   institutionsAt: async (place: string) => json(`catalog/bics/${place}.json`).bics,
 };
 const live = liveReader(directory, files);
@@ -107,4 +109,22 @@ test('a SWIFT code is looked up from its place on, without the ones of brands', 
   const hits = (await found('BKCHHK')) as Exclude<Live, 'wide'>;
   assert.ok(hits.every(({ to }) => to.bic?.startsWith('BKCHHK')));
   assert.ok(!(await keys('HSBCHKHH')).includes('bic HSBCHKHH'));
+});
+
+test('a phone number tells where it was given out and to whom, in every way people write it', async () => {
+  for (const text of ['+86 130 1668 1234', '0086 13016681234', '13016681234']) {
+    const [hit] = (await found(text)) as Hit[];
+    assert.equal(hit.key, 'number 8613016681234', text);
+    assert.ok('number' in hit.subject);
+    assert.equal(hit.subject.origin.place?.city, 'cn-shantou');
+    assert.equal(hit.subject.origin.carrier?.brand, 'china-unicom');
+  }
+  assert.deepEqual(await keys('13016681234'), ['number 8613016681234', 'number 13016681234']);
+});
+
+test('an unfinished number has an answer from its first digits on, and a short code asks for none', async () => {
+  const typed = '+8613016681234';
+  for (let length = 7; length <= typed.length; length++)
+    assert.equal((await keys(typed.slice(0, length))).length, 1, typed.slice(0, length));
+  for (const text of ['95580', '10086', '46000', '454 00', '+86']) assert.equal(live(text), undefined, text);
 });

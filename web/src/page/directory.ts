@@ -69,6 +69,20 @@ export const airportsAt = ({ airports }: Directory, place: string | undefined) =
 /** Brands that only stand for an airport of the directory, which is listed instead. */
 export const operators = ({ airports }: Directory) => new Set(airports.map(({ brand }) => brand));
 
+/** The calling code that a full number starts with. */
+const codeOf = (digits: string, { callingCodes }: Directory) =>
+  callingCodes.find(({ code }) => digits.startsWith(code))?.code;
+/** The territory of a full number, when no other shares its calling code. */
+export function territoryOf(digits: string, { callingCodes }: Directory) {
+  const sharing = callingCodes.filter(({ code }) => digits.startsWith(code));
+  return sharing.length === 1 ? sharing[0].region : undefined;
+}
+/** A full number with its calling code apart. */
+export function numberText(digits: string, directory: Directory) {
+  const code = codeOf(digits, directory) ?? '';
+  return `+${code} ${digits.slice(code.length)}`.trim();
+}
+
 /** North America tells its members apart by area code, so theirs belongs to the calling code. */
 export const callingCode = ({ code, areas }: CallingCode) =>
   `+${code}${code === '1' && areas.length ? ` ${areas.join(', ')}` : ''}`;

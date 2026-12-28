@@ -1,0 +1,16 @@
+{
+  "places": [
+    {"name":"Atafu Atoll"},
+    {"name":"Fakaofo Atoll"},
+    {"name":"Nakunonu Atoll"}
+  ],
+  "carriers": [
+    {"name":"Teletok telecommunications"}
+  ],
+  "prefixes": {
+    "6902": [0,null],
+    "6903": [1,null],
+    "6904": [2,null],
+    "6907": [null,0]
+  }
+}

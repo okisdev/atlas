@@ -1,0 +1,43 @@
+{
+  "places": [
+    {"name":"Guantánamo Province"},
+    {"name":"Santiago de Cuba Province"},
+    {"name":"Granma Province"},
+    {"name":"Holguín Province"},
+    {"name":"Las Tunas Province"},
+    {"name":"Camagüey Province"},
+    {"name":"Ciego de Ávila Province"},
+    {"name":"Sancti Spíritus Province"},
+    {"name":"Villa Clara Province"},
+    {"name":"Cienfuegos Province"},
+    {"name":"Matanzas Province"},
+    {"name":"Isle of Youth"},
+    {"name":"Mayabeque and Artemisa"},
+    {"name":"Pinar del Río Province"},
+    {"name":"Artemisa Province"},
+    {"name":"Havana City"}
+  ],
+  "carriers": [
+    {"name":"etecsa"}
+  ],
+  "prefixes": {
+    "5321": [0,null],
+    "5322": [1,null],
+    "5323": [2,null],
+    "5324": [3,null],
+    "5331": [4,null],
+    "5332": [5,null],
+    "5333": [6,null],
+    "5341": [7,null],
+    "5342": [8,null],
+    "5343": [9,null],
+    "5345": [10,null],
+    "5346": [11,null],
+    "5347": [12,null],
+    "5348": [13,null],
+    "5349": [14,null],
+    "535": [null,0],
+    "536": [null,0],
+    "537": [15,null]
+  }
+}

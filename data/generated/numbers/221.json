@@ -1,0 +1,25 @@
+{
+  "places": [
+    {"name":"Dakar"},
+    {"name":"Outside Dakar"}
+  ],
+  "carriers": [
+    {"name":"Expresso"},
+    {"name":"Orange"},
+    {"name":"HAYO"},
+    {"name":"Promobile"},
+    {"name":"Yas"}
+  ],
+  "prefixes": {
+    "221338": [0,null],
+    "221339": [1,null],
+    "22170": [null,0],
+    "22171": [null,1],
+    "22172": [null,2],
+    "22175": [null,3],
+    "22176": [null,4],
+    "22177": [null,1],
+    "22178": [null,1],
+    "22179": [null,4]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "places": [
+    {"name":"Cuvette"},
+    {"name":"Likouala/Sangha"},
+    {"name":"Pool"},
+    {"name":"Plateaux"},
+    {"name":"Bouenza/Lekoumou/Niari"},
+    {"name":"Brazzaville"},
+    {"name":"Pointe-Noire"}
+  ],
+  "carriers": [
+    {"name":"Equateur Telecom"},
+    {"name":"Congo telecom"},
+    {"name":"Warid"},
+    {"name":"Airtel"},
+    {"name":"MTN"}
+  ],
+  "prefixes": {
+    "24201": [null,0],
+    "24202": [null,1],
+    "24204": [null,2],
+    "24205": [null,3],
+    "24206": [null,4],
+    "2422221": [0,null],
+    "2422222": [1,null],
+    "2422223": [2,null],
+    "2422224": [3,null],
+    "2422225": [4,null],
+    "2422228": [5,null],
+    "2422229": [6,null]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Maritime Communications Partner (MCP)"},
+    {"name":"Oration Technologies"},
+    {"name":"BebbiCell AG"},
+    {"name":"AT&T Cingular Wireless Network"},
+    {"name":"Monaco Telecom"},
+    {"name":"Phonegroup"}
+  ],
+  "prefixes": {
+    "88232": [null,0],
+    "88233": [null,1],
+    "882342": [null,2],
+    "882347": [null,2],
+    "88237": [null,3],
+    "88249": [null,4],
+    "88250": [null,5]
+  }
+}

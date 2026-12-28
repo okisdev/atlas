@@ -1,0 +1,35 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"ITPC"},
+    {"name":"Itisaluna"},
+    {"name":"Kalimat"},
+    {"name":"Mobitel"},
+    {"name":"ITC Fanoos"},
+    {"name":"Imam Hussien Holy Shrine"},
+    {"name":"IraqTel"},
+    {"name":"Korek"},
+    {"name":"Omnnea"},
+    {"name":"Asiacell"},
+    {"name":"Zain"}
+  ],
+  "prefixes": {
+    "96473": [null,0],
+    "9647400": [null,1],
+    "9647401": [null,1],
+    "9647435": [null,2],
+    "9647436": [null,2],
+    "9647444": [null,3],
+    "9647480": [null,4],
+    "9647481": [null,4],
+    "9647491": [null,0],
+    "9647494": [null,5],
+    "9647495": [null,6],
+    "9647496": [null,6],
+    "96475": [null,7],
+    "96476": [null,8],
+    "96477": [null,9],
+    "96478": [null,10],
+    "96479": [null,10]
+  }
+}

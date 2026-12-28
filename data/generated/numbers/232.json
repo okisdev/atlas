@@ -1,0 +1,28 @@
+{
+  "places": [
+    {"name":"Freetown"}
+  ],
+  "carriers": [
+    {"name":"Sierratel"},
+    {"name":"Africell"},
+    {"name":"QCELL"},
+    {"name":"Onlime"},
+    {"name":"Orange"}
+  ],
+  "prefixes": {
+    "23222": [0,null],
+    "23225": [null,0],
+    "23230": [null,1],
+    "23231": [null,2],
+    "23232": [null,2],
+    "23233": [null,1],
+    "23234": [null,2],
+    "23235": [null,2],
+    "2326": [null,3],
+    "2327": [null,4],
+    "23270": [null,1],
+    "23277": [null,1],
+    "2328": [null,1],
+    "2329": [null,1]
+  }
+}

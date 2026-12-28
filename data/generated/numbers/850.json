@@ -1,0 +1,42 @@
+{
+  "places": [
+    {"name":"Pyongyang"},
+    {"name":"Nampo"},
+    {"name":"Sariwon"},
+    {"name":"Haeju"},
+    {"name":"Kaesong"},
+    {"name":"Hamhung"},
+    {"name":"Wonsan"},
+    {"name":"Sinuiju"},
+    {"name":"Kanggye"},
+    {"name":"Chongjin"},
+    {"name":"Hyesan"},
+    {"name":"Rason"}
+  ],
+  "carriers": [
+    {"name":"Koryolink"},
+    {"name":"KPTC"}
+  ],
+  "prefixes": {
+    "850191": [null,0],
+    "850192": [null,0],
+    "850193": [null,1],
+    "850195": [0,null],
+    "85021": [0,null],
+    "8502381": [0,null],
+    "85027": [0,null],
+    "85028": [0,null],
+    "85031": [0,null],
+    "85039": [1,null],
+    "85041": [2,null],
+    "85045": [3,null],
+    "85049": [4,null],
+    "85053": [5,null],
+    "85057": [6,null],
+    "85061": [7,null],
+    "85067": [8,null],
+    "85073": [9,null],
+    "85079": [10,null],
+    "8508": [11,null]
+  }
+}

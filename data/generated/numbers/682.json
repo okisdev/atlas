@@ -1,0 +1,36 @@
+{
+  "places": [
+    {"name":"Rarotonga"},
+    {"name":"Aitutaki"},
+    {"name":"Atiu"},
+    {"name":"Mangaia"},
+    {"name":"Mauke"},
+    {"name":"Mitiaro"},
+    {"name":"Palmerston"},
+    {"name":"Pukapuka"},
+    {"name":"Penrhyn"},
+    {"name":"Manihiki"},
+    {"name":"Rakahanga"},
+    {"name":"Nassau"}
+  ],
+  "carriers": [
+    {"name":"Bluesky"}
+  ],
+  "prefixes": {
+    "6822": [0,null],
+    "68231": [1,null],
+    "68233": [2,null],
+    "68234": [3,null],
+    "68235": [4,null],
+    "68236": [5,null],
+    "68237": [6,null],
+    "68241": [7,null],
+    "68242": [8,null],
+    "68243": [9,null],
+    "68244": [10,null],
+    "68245": [11,null],
+    "6825": [null,0],
+    "6827": [null,0],
+    "6828": [null,0]
+  }
+}

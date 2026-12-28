@@ -1,0 +1,24 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Cytamobile-Vodafone"},
+    {"name":"Cablenet"},
+    {"name":"Epic"},
+    {"name":"PrimeTel"},
+    {"name":"MTN"}
+  ],
+  "prefixes": {
+    "35791": [null,0],
+    "357940": [null,1],
+    "357941": [null,1],
+    "357942": [null,2],
+    "357943": [null,2],
+    "357944": [null,1],
+    "357945": [null,1],
+    "357946": [null,2],
+    "35795": [null,3],
+    "35796": [null,4],
+    "35797": [null,0],
+    "35799": [null,0]
+  }
+}

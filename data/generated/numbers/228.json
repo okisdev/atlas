@@ -1,0 +1,36 @@
+{
+  "places": [
+    {"name":"Lome"},
+    {"name":"Maritime region"},
+    {"name":"Plateaux region"},
+    {"name":"Central region"},
+    {"name":"Kara region"},
+    {"name":"Savannah region"}
+  ],
+  "carriers": [
+    {"name":"Togo Telecom"},
+    {"name":"Moov"}
+  ],
+  "prefixes": {
+    "22822": [0,null],
+    "22823": [1,null],
+    "22824": [2,null],
+    "22825": [3,null],
+    "22826": [4,null],
+    "22827": [5,null],
+    "22870": [null,0],
+    "22871": [null,0],
+    "22872": [null,0],
+    "22873": [null,0],
+    "22878": [null,1],
+    "22879": [null,1],
+    "22890": [null,0],
+    "22891": [null,0],
+    "22892": [null,0],
+    "22893": [null,0],
+    "22896": [null,1],
+    "22897": [null,1],
+    "22898": [null,1],
+    "22899": [null,1]
+  }
+}

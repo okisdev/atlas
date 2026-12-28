@@ -1,0 +1,36 @@
+{
+  "places": [
+    {"name":"NCD"},
+    {"name":"Madang"},
+    {"name":"Sepik"},
+    {"name":"Morobe"},
+    {"name":"Highlands"},
+    {"name":"MP/Gulf/Tabubil/Kiunga"},
+    {"name":"Islands"}
+  ],
+  "carriers": [
+    {"name":"Digicel"},
+    {"name":"bmobile"},
+    {"name":"Vodafone"}
+  ],
+  "prefixes": {
+    "6753": [0,null],
+    "67542": [1,null],
+    "67545": [2,null],
+    "67547": [3,null],
+    "6755": [4,null],
+    "6756": [5,null],
+    "6757": [null,0],
+    "67575": [null,1],
+    "67576": [null,1],
+    "67577": [null,1],
+    "67578": [null,1],
+    "67581": [null,2],
+    "67582": [null,2],
+    "67583": [null,2],
+    "67584": [null,2],
+    "67585": [null,2],
+    "67588": [null,0],
+    "6759": [6,null]
+  }
+}
