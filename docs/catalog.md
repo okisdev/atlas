@@ -1,6 +1,6 @@
 # Service catalog
 
-The build generates `dist/catalog/services.json` from the service definitions. The catalog identifies domain owners independently of routing policy and profile order. [Source format](../source/README.md#services)
+The build generates `dist/catalog/services.json` from the service definitions. The catalog identifies domain owners independently of routing policy and profile order. [Data format](../data/README.md#services)
 
 Append `catalog/services.json` to the published base URL to retrieve the catalog. [Published files](../README.md#published-files)
 

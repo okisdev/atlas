@@ -38,7 +38,7 @@ Domain ownership is independent of routing policy and order. The catalog identif
 
 ## Traffic review
 
-Run `node scripts/audit.mjs < /path/to/usage.json` from the repository root. Keep the input and report outside the repository. The command reads local source files and prints JSON without changing the rules.
+Run `pnpm -s traffic < /path/to/usage.json` from the repository root. Keep the input and report outside the repository. The command reads local source files and prints JSON without changing the rules.
 
 Use Unix milliseconds for the window and list the UTC dates with observations in `days`. Group flows by lowercase hostname, observed rule type (`FINAL`, `RULE-SET`, `OTHER` or `null` when unknown) and block status. Sum upload and download bytes within each group.
 
@@ -50,22 +50,20 @@ Check missing UTC dates before comparing windows. Service coverage uses the byte
 
 ## Build
 
-Edit the lists, services and protected hosts under `source/`. Run the build and tests from the repository root.
+`data/` holds the facts, `pipeline/` checks them and writes the published files, and `site/` and `worker/` serve them. Edit `data/`, then run the build and tests from the repository root.
 
 ```sh
-node scripts/build.mjs && node --test
+pnpm build && pnpm test
 ```
 
-`node scripts/tables.mjs` writes the country and carrier networks under `.networks/latest/` from the address tables that `source/networks/snapshot.json` pins. It downloads them once.
-
-The build writes both client targets, the catalog, brand directory, carriers, icons, contacts, protected hosts and the manifest under `dist/`. The site build copies both next to the page under `out/`, which the Worker serves as static assets. Git ignores the generated files. Run `node scripts/build.mjs --check` to verify an existing output tree. [Source format](source/README.md)
+The build writes everything under `/latest/` to `dist/`, and removes what is no longer part of it. It takes the country and carrier networks from the address tables that `data/networks/snapshot.json` pins, and downloads those once to `.cache/`. The site build copies `dist/` next to the page under `out/`, which the Worker serves as static assets. Git ignores the generated files. Run `pnpm check` to verify an existing `dist/`. [Data format](data/README.md)
 
 ## Site
 
-`site/` holds the map. It reads `dist/` and `.networks/latest/`, so build those first.
+`site/` holds the map. It reads `dist/`, so build that first.
 
 ```sh
-node scripts/build.mjs && node scripts/tables.mjs && pnpm --filter atlas-site dev
+pnpm build && pnpm --filter atlas-site dev
 ```
 
 - A new subject is one more entry in `src/kinds.ts`, with map layers of its own when it has lines or points.

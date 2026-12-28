@@ -3,14 +3,20 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node scripts/build.mjs",
-    "test": "node --test"
+    "build": "node pipeline/src/build.ts",
+    "check": "node pipeline/src/build.ts --check",
+    "test": "node --test",
+    "typecheck": "tsc -p pipeline --noEmit && tsc -p worker --noEmit && tsc -p site --noEmit",
+    "refresh:networks": "node pipeline/src/refresh/networks.ts",
+    "refresh:bics": "node pipeline/src/refresh/bics.ts",
+    "review:carriers": "node pipeline/src/refresh/carriers.ts",
+    "review:airlines": "node pipeline/src/refresh/airlines.ts",
+    "review:airports": "node pipeline/src/refresh/airports.ts",
+    "traffic": "node pipeline/src/routing/audit.ts"
   },
   "devDependencies": {
     "@cloudflare/workers-types": "5.20261125.1",
-    "@resvg/resvg-js": "2.6.2",
     "cf": "1.0.0-rc.4",
-    "libphonenumber-js": "1.13.19",
     "typescript": "7.0.2"
   }
 }

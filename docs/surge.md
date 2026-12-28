@@ -88,13 +88,13 @@ The port guards cover traffic that reaches a gateway without a name. Names in a 
 
 ## Checking a change
 
-`node scripts/build.mjs --check` verifies that every generated file matches the source, that no domain is claimed twice, and that no reject set matches a host in `source/protected.json`. It does not judge routing, so also check a change by replaying request log hosts through the old and new rule order. Compare which hosts change policy, what still lands on `FINAL`, and whether functional hosts meet the reject layer. Traffic arriving as a bare address appears without a host and, for QUIC on a proxy policy, can show `QUIC-BLOCK`.
+`pnpm check` verifies that every generated file matches the source, that no domain is claimed twice, and that no reject set matches a host in `data/protected.json`. It does not judge routing, so also check a change by replaying request log hosts through the old and new rule order. Compare which hosts change policy, what still lands on `FINAL`, and whether functional hosts meet the reject layer. Traffic arriving as a bare address appears without a host and, for QUIC on a proxy policy, can show `QUIC-BLOCK`.
 
 ## Triaging a page or app that does not load
 
 Three failure shapes look alike and need different fixes. The request log names the rule that matched each connection, so start there.
 
-**Blocked by a reject set.** A zero byte connection that closes immediately after the TCP connect, with a reject rule named in the log. Switch the reject policy to DIRECT; if the symptom clears within a second, narrow or remove the rule and add the host to `source/protected.json` with the symptom as its reason.
+**Blocked by a reject set.** A zero byte connection that closes immediately after the TCP connect, with a reject rule named in the log. Switch the reject policy to DIRECT; if the symptom clears within a second, narrow or remove the rule and add the host to `data/protected.json` with the symptom as its reason.
 
 **Sent abroad by the catch all.** A domestic service that no domestic list carries and that `GEOIP,CN` misses reaches `FINAL` and is proxied into an origin that refuses foreign exits. The handshake completes, a few kilobytes pass, then the connection closes. Widen the domestic classification instead of patching the single host, so the next service in the same position is caught too.
 
