@@ -323,6 +323,7 @@ const stated: Record<string, [total: number, known?: number]> = {
   'cambria-hotels': [79],
   'everhome-suites': [32],
   'radisson-americas': [165, 147],
+  'woodspring-suites': [300],
 };
 
 test('every brand of a group is listed with about as many hotels as the group states', () => {

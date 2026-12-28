@@ -322,7 +322,7 @@ export const groups: Group[] = [
     joined: true,
     pageless: true,
     brandOf: brandField,
-    /* The crawl misses most of WoodSpring. */
+    /* The crawl misses most of WoodSpring, which is listed by hand. */
     sold: ['Circus Circus', 'El Cid', 'Home', 'Penn', 'SSAW', 'Stopover', 'Westgate', 'WoodSpring Suites'],
     brands: {
       'Ascend Hotel Collection': 'ascend-hotel-collection',
@@ -345,6 +345,33 @@ export const groups: Group[] = [
       'Rodeway Inn': 'rodeway-inn',
       'Sleep Inn': 'sleep-inn',
       'Suburban Extended Stay Hotel': 'suburban-studios',
+    },
+  },
+  {
+    spider: 'best_western',
+    least: 3500,
+    joined: true,
+    brandOf: brandField,
+    named: [[/WorldHotels/, 'worldhotels']],
+    moved: { 83607: 'gg', 83731: 'gg', 83745: 'je', 83942: 'im', 84276: 'je', 87102: 'eh' },
+    brands: {
+      '@HOME': 'at-home-by-best-western',
+      Aiden: 'aiden',
+      'BW Premier Collection': 'bw-premier-collection',
+      'BW Signature Collection': 'bw-signature-collection',
+      'Best Western': 'best-western',
+      'Best Western Plus': 'best-western-plus',
+      'Best Western Premier': 'best-western-premier',
+      'Executive Residency': 'executive-residency',
+      'Sure Hotel': 'sure-hotel',
+      'Sure Hotel Collection': 'sure-hotel',
+      'Sure Hotel Studio': 'sure-hotel',
+      SureStay: 'surestay',
+      'SureStay Collection': 'surestay',
+      'SureStay Plus': 'surestay',
+      'SureStay Studio': 'surestay',
+      Vib: 'best-western',
+      WorldHotels: 'worldhotels',
     },
   },
 ];
