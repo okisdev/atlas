@@ -1,5 +1,6 @@
 import type { Carrier, LookupChunk, LookupRow } from '../formats.ts';
 import { digits, hex, tableFiles } from './files.ts';
+import type { AsHolder } from './holders.ts';
 import { type Family, mergeRanges, networkFile, toNetworks } from './ranges.ts';
 import type { Row } from './snapshot.ts';
 
@@ -69,17 +70,21 @@ export function stretches(family: Family, layers: [countries: Row[], networks: R
 /** The chunks behind `/ip/`. A chunk names the networks in it, so that its rows only carry their AS numbers. */
 export function lookupFiles(
   layers: [countries: Row[], networks: Row[], services: Row[]],
-  networkNames: Map<string, string>,
+  holders: Map<string, AsHolder>,
   carriers: Owner[],
 ) {
   const owner = ownerOf(carriers);
+  /* A listed carrier sells connections, whatever else its company does. */
+  const holderOf = (asn: string) => {
+    const { name, kind } = holders.get(asn)!;
+    const carrier = owner.get(asn);
+    return { name, kind: carrier ? 'isp' : kind, carrier } satisfies LookupChunk['networks'][string];
+  };
   const chunks = ([4, 6] as const).flatMap((family) => {
     const rows = stretches(family, layers);
     return Array.from({ length: Math.ceil(rows.length / chunkSize) }, (_, index) => {
       const chunk = rows.slice(index * chunkSize, (index + 1) * chunkSize);
-      const networks = Object.fromEntries(
-        chunk.flatMap(([, , asn]) => (asn ? [[asn, { name: networkNames.get(asn)!, carrier: owner.get(asn) }]] : [])),
-      );
+      const networks = Object.fromEntries(chunk.flatMap(([, , asn]) => (asn ? [[asn, holderOf(asn)]] : [])));
       return { family, content: { networks, rows: chunk } satisfies Omit<LookupChunk, 'version'> };
     });
   });

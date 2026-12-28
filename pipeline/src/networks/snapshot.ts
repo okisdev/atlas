@@ -12,7 +12,7 @@ export interface Row extends Range {
 /** Names the release of this repository that holds the tables, and their digests. */
 export interface Snapshot {
   release: string;
-  files: Record<'country' | 'network', string>;
+  files: Record<'country' | 'network' | 'holder', string>;
 }
 
 /** Names the release that holds the table of places, which changes once a month. */
@@ -23,7 +23,7 @@ export interface PlaceSnapshot {
   files: Record<'place', string>;
 }
 
-const extensions = { country: 'csv', network: 'csv', place: 'jsonl' };
+const extensions = { country: 'csv', network: 'csv', holder: 'csv', place: 'jsonl' };
 type Table = keyof typeof extensions;
 
 const release = 'https://github.com/okisdev/atlas/releases/download';

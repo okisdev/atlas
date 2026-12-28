@@ -39,12 +39,16 @@ async function build(check: boolean) {
   const pinned = (name: string) => JSON.parse(readFileSync(join(data, `generated/networks/${name}.json`), 'utf8'));
   const snapshot: Snapshot = pinned('snapshot');
   const placed: PlaceSnapshot = pinned('places');
-  const [country, network, place] = await Promise.all([
+  const [country, network, holder, place] = await Promise.all([
     openTable(snapshot, 'country'),
     openTable(snapshot, 'network'),
+    openTable(snapshot, 'holder'),
     openTable(placed, 'place'),
   ]);
-  const files: Files = new Map([...buildArtifacts(source), ...buildNetworks(source, { country, network, place })]);
+  const files: Files = new Map([
+    ...buildArtifacts(source),
+    ...buildNetworks(source, { country, network, holder, place }),
+  ]);
   const pageText = JSON.stringify(buildPage(source, files));
   if (check) {
     const stale = staleFiles(published, files).map((path) => `latest/${path}`);

@@ -1,5 +1,5 @@
 import type { PageDirectory as Directory, Place } from 'atlas-pipeline/formats';
-import { BuildingIcon, MapPinIcon, NetworkIcon } from '@mokiea/react/icon';
+import { BuildingIcon, MapPinIcon, NetworkIcon, ShapesIcon } from '@mokiea/react/icon';
 import { useEffect, useState } from 'react';
 import { readAddress } from '../lookup/address.ts';
 import { type Holder, holderAt, placeAt } from '../lookup/tables.ts';
@@ -71,7 +71,7 @@ export function Address({
 }: Pick<Shared, 'go'> & { ip: string; asked: Asked<Located>; directory: Directory }) {
   const words = useWords();
   const { value: holder } = asked;
-  const { country, asn, network } = holder ?? {};
+  const { country, asn, network, kind } = holder ?? {};
   const { place, city } = locate(holder, directory);
   const brands = holder
     ? [...new Set([holder.service, holder.carrier])].flatMap((id) =>
@@ -98,6 +98,7 @@ export function Address({
         <>
           <dl className="facts">
             <Fact sign={<BuildingIcon />} label={words.network} values={network ? [network] : []} />
+            <Fact sign={<ShapesIcon />} label={words.networkKind} values={kind ? [words.networkKinds[kind]] : []} />
             <Fact sign={<NetworkIcon />} label={words.asNumber} values={asn ? [`AS${asn}`] : []} />
             <Fact sign={<MapPinIcon />} label={words.near} values={place && !city ? [place.name] : []} />
           </dl>

@@ -72,7 +72,7 @@ Run `pnpm refresh:hotels` to write `generated/hotels/` again from the newest com
 
 `generated/networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Run `pnpm refresh:networks` to read them again from the pages of the services, which `pipeline/src/refresh/networks.ts` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
 
-The same command takes a snapshot of two public domain tables, which state the country that uses each address and the AS that announces it. `generated/networks/snapshot.json` names the release of this repository that holds them and their digests. `generated/networks/countries/cn.txt` is cut from the first one for `Library/Geo/CN.list`.
+The same command takes a snapshot of three free tables, which state the country that uses each address, the AS that announces it, and the kind and name of each AS. `corrected` in `pipeline/src/refresh/networks.ts` holds the kinds that the source has wrong. `generated/networks/snapshot.json` names the release of this repository that holds them and their digests. `generated/networks/countries/cn.txt` is cut from the first one for `Library/Geo/CN.list`.
 
 A source that fails, misplaces a known address or changes by more than a fifth leaves its files as they were and the command fails. Pass the name, such as `pnpm refresh:networks aws cn`, once the new size has been confirmed.
 
@@ -80,7 +80,7 @@ Publish the snapshot before the commit that names it, because the deployment rea
 
 ```sh
 tag=$(node -p 'require("./data/generated/networks/snapshot.json").release')
-gh release create "$tag" .cache/country.csv.gz .cache/network.csv.gz --latest=false --title "$tag" --notes "Address tables that data/generated/networks/snapshot.json names."
+gh release create "$tag" .cache/country.csv.gz .cache/network.csv.gz .cache/holder.csv.gz --latest=false --title "$tag" --notes "Address tables that data/generated/networks/snapshot.json names."
 ```
 
 Run `pnpm refresh:places` once a month to read the table of places again from DB-IP, which publishes it in the first days of the month under CC BY 4.0. It takes about a minute. `generated/networks/places.json` names the release that holds the table and its digest. The build matches the places with `cities/`, so a new city needs no refresh. The command fails without changes when a known address is misplaced or the table changes by more than a fifth. Pass `--accept` once the new size has been confirmed. Publish the table before the commit that names it, as above.

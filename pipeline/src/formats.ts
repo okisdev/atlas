@@ -128,9 +128,11 @@ export interface Hotel extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>>
 
 /** Where a stretch of addresses starts, with its territory, its AS number and its service. */
 export type LookupRow = [start: string, country: string | null, asn: string | null, service: string | null];
+/** What the holder of an AS number does. A cloud and a content network are `hosting`. */
+export type NetworkKind = 'isp' | 'hosting' | 'business' | 'education' | 'government';
 export interface LookupChunk {
   version: string;
-  networks: Record<string, { name: string; carrier?: string }>;
+  networks: Record<string, { name: string; kind?: NetworkKind; carrier?: string }>;
   rows: LookupRow[];
 }
 /** The first address of each chunk. The chunks of one index have its version. */

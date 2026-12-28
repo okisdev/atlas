@@ -1,4 +1,4 @@
-import type { LookupChunk, LookupIndex, LookupRow, Place, PlaceChunk } from 'atlas-pipeline/formats';
+import type { LookupChunk, LookupIndex, LookupRow, NetworkKind, Place, PlaceChunk } from 'atlas-pipeline/formats';
 import type { Address, Span } from './address.ts';
 
 /** Reads a file of the address tables by its name, or gives nothing when it is missing. */
@@ -9,6 +9,7 @@ export interface Holder {
   country: string | null;
   asn: number | null;
   network: string | null;
+  kind: NetworkKind | null;
   carrier: string | null;
   service: string | null;
 }
@@ -33,6 +34,7 @@ function holderOf([, country, asn, service]: LookupRow, { networks }: LookupChun
     country,
     asn: asn ? Number(asn) : null,
     network: network?.name ?? null,
+    kind: network?.kind ?? null,
     carrier: network?.carrier ?? null,
     service,
   };

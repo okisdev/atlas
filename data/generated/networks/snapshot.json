@@ -1,7 +1,8 @@
 {
-  "release": "networks-2026-12-27",
+  "release": "networks-2026-12-28",
   "files": {
     "country": "97f895ff4eecc0811f8f44fad5e58e47a1040f407a37ce3313174cf6a2169469",
-    "network": "d0184e4226e9a5a0383a2950cddb85257c9883619b359a0da60f1f91e39accb7"
+    "network": "d0184e4226e9a5a0383a2950cddb85257c9883619b359a0da60f1f91e39accb7",
+    "holder": "abba417bfb3c9aff772e48e435042990fd0eae2efab0a9770622d37b924013e7"
   }
 }
