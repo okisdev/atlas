@@ -16,7 +16,7 @@ const assets = (entries) => ({
   },
 });
 const ask = (address, { entries = files, method = 'GET' } = {}) =>
-  worker.fetch(new Request(`https://ruleset.harisfox.com/ip/${address}`, { method }), { ASSETS: assets(entries) });
+  worker.fetch(new Request(`https://atlas.harisfox.com/ip/${address}`, { method }), { ASSETS: assets(entries) });
 
 const nothing = { country: null, asn: null, network: null, carrier: null, service: null };
 const example = { asn: 64500, network: 'Example, Inc.', carrier: 'example-mobile' };

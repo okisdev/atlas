@@ -107,4 +107,4 @@ For each routing list, the build emits a Surge list under `dist/surge/` and a cl
 
 It joins the brand data into `dist/catalog/brands.json`, writes the carriers to `dist/catalog/carriers.json`, the airlines to `dist/catalog/airlines.json` and the airports to `dist/catalog/airports.json`, copies the icons and renders `dist/contacts/`. [Brand directory](../docs/brands.md)
 
-`dist/manifest.json` lists both client paths in profile order. Entries generated from a `region` declaration also contain the `subcategory` ID and the lowercase `region` code. The direct list has `region` set to `null`. Resolve each path against the published base URL. [Published rulesets](../README.md#published-rulesets)
+`dist/manifest.json` lists both client paths in profile order. Entries generated from a `region` declaration also contain the `subcategory` ID and the lowercase `region` code. The direct list has `region` set to `null`. Resolve each path against the published base URL. [Published files](../README.md#published-files)

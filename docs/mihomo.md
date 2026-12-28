@@ -1,6 +1,6 @@
 # mihomo rule providers
 
-mihomo and OpenClash use the same lists and the same profile order as Surge. Read `manifest.json` at the published base URL, then declare one provider per entry and reference the entries in array order. [Published rulesets](../README.md#published-rulesets) · [Order of the profile](surge.md#order-of-the-profile)
+mihomo and OpenClash use the same lists and the same profile order as Surge. Read `manifest.json` at the published base URL, then declare one provider per entry and reference the entries in array order. [Published files](../README.md#published-files) · [Order of the profile](surge.md#order-of-the-profile)
 
 ## Providers
 
@@ -12,8 +12,8 @@ rule-providers:
     type: http
     behavior: classical
     format: yaml
-    url: https://ruleset.harisfox.com/latest/mihomo/Library/Reject/Telemetry.yaml
-    path: ./rule_provider/ruleset/Library/Reject/Telemetry.yaml
+    url: https://atlas.harisfox.com/latest/mihomo/Library/Reject/Telemetry.yaml
+    path: ./rule_provider/atlas/Library/Reject/Telemetry.yaml
     interval: 86400
 
 rules:

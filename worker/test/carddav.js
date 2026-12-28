@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import worker from '../src/index.ts';
 
-const origin = 'https://ruleset.harisfox.com';
+const origin = 'https://atlas.harisfox.com';
 const card = 'BEGIN:VCARD\r\nFN:A & B\r\nEND:VCARD\r\n';
 const data = JSON.stringify({
   books: { all: { ctag: 'c-all', ids: ['icbc', 'hsbc-hk'] }, hk: { ctag: 'c-hk', ids: ['hsbc-hk'] } },

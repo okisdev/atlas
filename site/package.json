@@ -1,5 +1,5 @@
 {
-  "name": "ruleset-site",
+  "name": "atlas-site",
   "private": true,
   "type": "module",
   "scripts": {

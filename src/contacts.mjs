@@ -48,6 +48,7 @@ function fold(line) {
   return lines.join('\r\n');
 }
 
+/** The UID prefix is frozen: phones match an imported card by it, so another one would duplicate every contact. */
 function card(brand, image) {
   const name = escape(brand.zh);
   const others = [...new Set([brand.zhHant, brand.name])].filter((other) => other !== brand.zh);

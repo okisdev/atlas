@@ -72,7 +72,7 @@ const modules = { 'virtual:directory': () => parsed(directory()) };
 export function data() {
   let output;
   return {
-    name: 'ruleset-data',
+    name: 'atlas-data',
     configResolved({ root, build }) {
       output = resolve(root, build.outDir, 'latest');
     },

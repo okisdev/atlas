@@ -1,6 +1,6 @@
 # Brand directory and contacts
 
-Append each path to the published base URL. [Published rulesets](../README.md#published-rulesets)
+Append each path to the published base URL. [Published files](../README.md#published-files)
 
 ## Directory
 
@@ -93,7 +93,7 @@ A code says where money goes, never that a request for it is honest.
 - The networks of a carrier include those of companies that connect through it. An address there identifies the network and not the subscriber.
 - A carrier has no file when it has no AS number or its AS numbers announce nothing, which is common for virtual operators. Use the file of its host.
 
-`https://ruleset.harisfox.com/ip/<address>` looks up one IPv4 or IPv6 address. Every field but `ip` is `null` when it is unknown, as for private addresses. Text that is not an address answers with status 400.
+`https://atlas.harisfox.com/ip/<address>` looks up one IPv4 or IPv6 address. Every field but `ip` is `null` when it is unknown, as for private addresses. Text that is not an address answers with status 400.
 
 ```json
 {"ip":"203.198.7.66","country":"hk","asn":4760,"network":"HKT Limited","carrier":"hkt","service":null}
@@ -107,6 +107,6 @@ The country and AS tables are in the public domain. The files follow them weekly
 
 The cards cover mainland China and Hong Kong, so that an address book is not filled with numbers from the rest of the world. Those are in the brand directory only. `contacts/all.vcf` holds one card per brand with a number in either region. `contacts/cn.vcf` and `contacts/hk.vcf` hold the brands with a number in that region. A card is the same in every file and carries the numbers of its brand in both regions. Import one file, because importing two repeats the brands they share.
 
-A CardDAV account stays current and can be removed without touching other contacts. On an iPhone, add a CardDAV account with the server `ruleset.harisfox.com`. For one region, use `https://ruleset.harisfox.com/dav/cn/` or `https://ruleset.harisfox.com/dav/hk/` as the account URL. The server is read only and has no accounts, so any user name and password work.
+A CardDAV account stays current and can be removed without touching other contacts. On an iPhone, add a CardDAV account with the server `atlas.harisfox.com`. For one region, use `https://atlas.harisfox.com/dav/cn/` or `https://atlas.harisfox.com/dav/hk/` as the account URL. The server is read only and has no accounts, so any user name and password work.
 
 A name on an incoming call means only that the number matches. Callers can forge a number.

@@ -1,10 +1,10 @@
-# Ruleset
+# Atlas
 
-This repository publishes routing rules for Surge and mihomo, along with a service catalog that identifies domain owners and a brand directory with icons, merchant types and phone numbers. Both clients use the same source rules and profile order. The brand directory can be explored on a map at [ruleset.harisfox.com](https://ruleset.harisfox.com/).
+Atlas is an open directory of the brands, carriers, airlines, airports, banks and IP networks of every territory, with the domains, phone numbers and codes that belong to them. It also publishes routing rules for Surge and mihomo, which share the same source rules and profile order. Explore it on a map at [atlas.harisfox.com](https://atlas.harisfox.com/).
 
-## Published rulesets
+## Published files
 
-The base URL is `https://ruleset.harisfox.com/latest/`. It serves the ruleset from the most recent successful deployment of `main`.
+The base URL is `https://atlas.harisfox.com/latest/`. It serves the files from the most recent successful deployment of `main`.
 
 Read `manifest.json` at the base URL. Its ordered `lists` array gives each routing list’s path, title, expected policy, SNI flag and paths for both clients. Generated region lists include the `subcategory` ID and the required exit code in `region`. The subcategory’s direct list has `region: null`. Append the entry’s `surge` or `mihomo` path to the base URL, bind the policy to a profile group and reference the lists in array order. The first matching list wins.
 
@@ -24,7 +24,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Airports | `catalog/airports.json` | Find an airport, its city and its position by IATA or ICAO code |
 | Country networks | `networks/countries/hk.txt` | Read the addresses in use in a territory, one CIDR per line |
 | Carrier networks | `networks/carriers/hkt.txt` | Read the addresses that the AS numbers of a carrier announce, one CIDR per line |
-| Address lookup | `https://ruleset.harisfox.com/ip/203.198.7.66` | Find the country, the network, the carrier and the service of an address |
+| Address lookup | `https://atlas.harisfox.com/ip/203.198.7.66` | Find the country, the network, the carrier and the service of an address |
 | Contacts | `contacts/all.vcf` | Import brand numbers so a phone names the caller |
 | Protected hosts | `protected.json` | Identify hosts that must remain reachable and the reasons they are protected |
 
@@ -65,7 +65,7 @@ The build writes both client targets, the catalog, brand directory, carriers, ic
 `site/` holds the map. It reads `dist/` and `.networks/latest/`, so build those first.
 
 ```sh
-node scripts/build.mjs && node scripts/tables.mjs && pnpm --filter ruleset-site dev
+node scripts/build.mjs && node scripts/tables.mjs && pnpm --filter atlas-site dev
 ```
 
 - A new subject is one more entry in `src/kinds.ts`, with map layers of its own when it has lines or points.
