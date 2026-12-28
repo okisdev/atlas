@@ -1,0 +1,16 @@
+{
+  "name": "Marriott Vacation Club",
+  "zh": "万豪度假会",
+  "zhHant": "萬豪度假會",
+  "owner": "marriott",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "万豪旗下的分时度假",
+  "domains": [
+    "marriottvacationclub.com"
+  ],
+  "statements": [
+    "^MARRIOTT VACATION",
+    "^万豪度假会"
+  ]
+}

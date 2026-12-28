@@ -1,0 +1,16 @@
+{
+  "name": "Home2 Suites",
+  "zh": "希尔顿惠庭酒店",
+  "zhHant": "希爾頓惠庭酒店",
+  "owner": "hilton",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "希尔顿旗下的长住酒店",
+  "domains": [
+    "home2suites.com"
+  ],
+  "statements": [
+    "^HOME2 SUITES",
+    "^希尔顿惠庭"
+  ]
+}

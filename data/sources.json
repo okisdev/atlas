@@ -103,7 +103,7 @@
     "name": "Overture Maps Foundation, places",
     "url": "https://docs.overturemaps.org/attribution/",
     "license": "CDLA Permissive 2.0, https://cdla.dev/permissive-2-0/",
-    "use": "The positions of some hotels in data/hotels/, which name it as their source.",
+    "use": "Most hotels in data/hotels/, which name it as their source, and the positions of others.",
     "reads": []
   },
   {

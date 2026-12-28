@@ -1,0 +1,13 @@
+{
+  "name": "Hyatt House",
+  "zh": "凯悦嘉寓酒店",
+  "zhHant": "凱悅嘉寓酒店",
+  "owner": "hyatt",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "凯悦旗下的长住酒店",
+  "statements": [
+    "^HYATT HOUSE\\b",
+    "^凯悦嘉寓"
+  ]
+}

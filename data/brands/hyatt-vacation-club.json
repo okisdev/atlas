@@ -1,0 +1,15 @@
+{
+  "name": "Hyatt Vacation Club",
+  "zh": "Hyatt Vacation Club",
+  "zhHant": "Hyatt Vacation Club",
+  "owner": "hyatt",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "凯悦旗下的分时度假",
+  "domains": [
+    "hyattvacationclub.com"
+  ],
+  "statements": [
+    "^HYATT VACATION\\b"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Caption by Hyatt",
+  "zh": "凯悦嘉荟酒店",
+  "zhHant": "凱悅嘉薈酒店",
+  "owner": "hyatt",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "凯悦旗下的酒店",
+  "statements": [
+    "^CAPTION BY HYATT\\b",
+    "^凯悦嘉荟"
+  ]
+}

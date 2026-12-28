@@ -5,18 +5,34 @@ import type { Hotel } from '../formats.ts';
 import { data } from '../paths.ts';
 import type { Hotels } from '../subjects/hotels.ts';
 
-/** A hotel group: its file in the crawl, and the brand behind each address of its site. */
-interface Group {
+/** A hotel as a crawl has it. */
+interface Properties {
+  [name: string]: string | undefined;
+}
+interface Feature {
+  properties: Properties;
+  geometry: { coordinates: [number, number] } | null;
+}
+/** A hotel group: its file in the crawl, and the brand behind each name that the crawl gives. */
+export interface Group {
   spider: string;
   /** A crawl with fewer hotels was cut short. */
   least: number;
   brands: Record<string, string>;
+  /** What the crawl calls the brand of a hotel. */
+  brandOf: (properties: Properties) => string | undefined;
+  /** The brands of hotels that the crawl files under none or under another, by their names. */
+  named?: [name: RegExp, brand: string][];
+  /** Who has the hotels that no brand is known for. Without it they stay out. */
+  rest?: string;
+  /** Brands of others whose rooms the group only sells. */
+  sold?: string[];
+  /** Tests and hotels of others, by their names. */
+  left?: RegExp;
+  /** The language in the address of a page, and what stands there for English. */
+  local?: [language: RegExp, english: string];
   /** Hotels that the site puts in the wrong territory. */
   moved?: Record<string, string>;
-}
-interface Feature {
-  properties: Record<string, string | undefined>;
-  geometry: { coordinates: [number, number] } | null;
 }
 
 const root = join(data, 'generated/hotels');
@@ -24,14 +40,24 @@ const version = join(data, 'generated/hotels.json');
 const runs = 'https://data.alltheplaces.xyz/runs/history.json';
 const fileOf = (run: string, spider: string) =>
   `https://alltheplaces-data.openaddresses.io/runs/${run}/output/${spider}.geojson`;
-/** How many weekly crawls to look through for a complete one. */
-const tries = 10;
+/** How many crawls to look through for a complete one. */
+const tries = 24;
 const largestChange = 0.2;
 
-const groups: Group[] = [
+const ihgPage = ({ website = '' }: Properties) =>
+  /^https:\/\/[^/]+\/([^/]+)\/.*\/([a-z\d]+)\/hoteldetail$/.exec(website) ?? [];
+/** The code of a hotel, which some crawls give as the address of its page. */
+const idOf = (properties: Properties) =>
+  properties.ref?.includes('/') === false ? properties.ref.toLowerCase() : ihgPage(properties)[2];
+/** `Hotel Toulon Centre (Opening January 2027)`. */
+const planned = /\((opening|coming soon|[a-z]+ 20\d\d\))/i;
+const brandField = ({ brand }: Properties) => brand;
+
+export const groups: Group[] = [
   {
     spider: 'ihg_hotels',
     least: 6500,
+    brandOf: (properties) => ihgPage(properties)[1],
     brands: {
       armyhotels: 'ihg-army-hotels',
       atwellsuites: 'atwell-suites',
@@ -56,7 +82,187 @@ const groups: Group[] = [
       vignettecollection: 'vignette-collection',
       voco: 'voco',
     },
-    moved: { plsgc: 'tc', plsgr: 'tc' },
+    moved: { plsgc: 'tc', plsgr: 'tc', zuhgz: 'cn' },
+  },
+  {
+    spider: 'marriott_hotels',
+    least: 8500,
+    brandOf: brandField,
+    local: [/\.com\/[a-z-]+\//, '.com/'],
+    brands: {
+      'AC Hotel': 'ac-hotels',
+      Aloft: 'aloft',
+      'Bulgari Hotels': 'bulgari-hotels',
+      'City Express': 'city-express',
+      Courtyard: 'courtyard',
+      'Delta Hotels': 'delta-hotels',
+      'Design Hotels': 'design-hotels',
+      'Edition Hotels': 'edition-hotels',
+      Element: 'element-hotels',
+      'Fairfield Inn': 'fairfield',
+      'Four Points Express': 'four-points-flex',
+      'Four Points by Sheraton': 'four-points',
+      'Gaylord Hotels': 'gaylord-hotels',
+      'Le Méridien': 'le-meridien',
+      Marriott: 'marriott',
+      'Marriott Beach Apartments': 'apartments-by-marriott-bonvoy',
+      'Marriott Executive Apartments': 'marriott-executive-apartments',
+      'Marriott Vacation Club': 'marriott-vacation-club',
+      Moxy: 'moxy',
+      'Protea Hotel': 'protea-hotels',
+      Renaissance: 'renaissance-hotels',
+      'Residence Inn': 'residence-inn',
+      Sheraton: 'sheraton',
+      'SpringHill Suites': 'springhill-suites',
+      'St. Regis': 'st-regis',
+      'The Ritz-Carlton': 'ritz-carlton',
+      'TownePlace Suites': 'towneplace-suites',
+    },
+  },
+  {
+    spider: 'hilton',
+    least: 9000,
+    brandOf: brandField,
+    named: [
+      [/^Hampton /, 'hampton'],
+      [/LivSmart Studios/, 'livsmart-studios'],
+      [/Outset (Collection )?by Hilton/, 'outset-collection'],
+      [/Apartments by Hilton|Apartment Collection by Hilton/, 'apartment-collection-by-hilton'],
+      [/^YOTEL/, 'select-by-hilton'],
+    ],
+    rest: 'hilton',
+    local: [/\.com\/[a-z-]+\/hotels\//, '.com/en/hotels/'],
+    sold: ['AutoCamp', 'Small Luxury Hotels of the World'],
+    left: /^EXPLORA /,
+    brands: {
+      Canopy: 'canopy',
+      Conrad: 'conrad',
+      'Curio Collection': 'curio-collection',
+      DoubleTree: 'doubletree',
+      'Embassy Suites': 'embassy-suites',
+      Graduate: 'graduate-hotels',
+      Hampton: 'hampton',
+      Hilton: 'hilton',
+      'Hilton Garden Inn': 'hilton-garden-inn',
+      'Hilton Grand Vacations': 'hilton-grand-vacations',
+      'Home2 Suites': 'home2-suites',
+      'Homewood Suites': 'homewood-suites',
+      LXR: 'lxr-hotels',
+      Motto: 'motto-by-hilton',
+      NoMad: 'nomad-hotels',
+      Signia: 'signia',
+      'Spark by Hilton': 'spark-by-hilton',
+      'Tapestry Collection': 'tapestry-collection',
+      Tempo: 'tempo-by-hilton',
+      Tru: 'tru-by-hilton',
+      'Waldorf Astoria': 'waldorf-astoria',
+    },
+  },
+  {
+    spider: 'hyatt',
+    least: 1550,
+    brandOf: brandField,
+    named: [
+      [/^Impression .* by Secrets$/, 'impression-by-secrets'],
+      [/^The Standard/, 'the-standard'],
+      [/^Dream /, 'dream-hotels'],
+      [/^Hyatt on the Bund/, 'hyatt'],
+    ],
+    rest: 'hyatt',
+    sold: ['Hyatt Partners'],
+    moved: { sjuzs: 'pr' },
+    brands: {
+      Alila: 'alila',
+      'Alua Hotels & Resorts': 'alua',
+      Andaz: 'andaz',
+      'Bahia Principe Hotels & Resorts': 'bahia-principe',
+      'Breathless Resorts & Spas': 'breathless-resorts',
+      'Bunkhouse Hotels': 'bunkhouse',
+      'Caption by Hyatt': 'caption-by-hyatt',
+      'Destination by Hyatt': 'destination-by-hyatt',
+      'Dream Hotels': 'dream-hotels',
+      Dreams: 'dreams-resorts',
+      'Grand Hyatt': 'grand-hyatt',
+      'Hyatt Centric': 'hyatt-centric',
+      'Hyatt Hotels': 'hyatt',
+      'Hyatt House': 'hyatt-house',
+      'Hyatt Place': 'hyatt-place',
+      'Hyatt Regency': 'hyatt-regency',
+      'Hyatt Select': 'hyatt-select',
+      'Hyatt Studios': 'hyatt-studios',
+      'Hyatt Vacation Club': 'hyatt-vacation-club',
+      'Hyatt Vivid': 'hyatt-vivid',
+      'Hyatt Zilara': 'hyatt-zilara',
+      'Hyatt Ziva': 'hyatt-ziva',
+      'JdV by Hyatt': 'jdv-by-hyatt',
+      'Me and All Hotels': 'me-and-all-hotels',
+      Miraval: 'miraval',
+      'Park Hyatt': 'park-hyatt',
+      Secrets: 'secrets-resorts',
+      Sunscape: 'sunscape-resorts',
+      'The Standard': 'the-standard',
+      'The StandardX': 'the-standard',
+      'The Unbound Collection by Hyatt': 'unbound-collection',
+      'Thompson Hotels': 'thompson-hotels',
+      'Unscripted by Hyatt': 'unscripted-by-hyatt',
+      UrCove: 'urcove',
+      Zoëtry: 'zoetry',
+    },
+  },
+  {
+    spider: 'accor',
+    least: 5700,
+    brandOf: brandField,
+    local: [/\/index\.[a-z-]+\./, '/index.en.'],
+    named: [
+      [/^Grand Mercure/i, 'grand-mercure'],
+      [/^Mövenpick/i, 'movenpick'],
+      [/^Fairmont/, 'fairmont'],
+      [/-MGallery/, 'mgallery'],
+      [/^SLS /, 'sls-hotels'],
+      [/^Hyde /, 'hyde-hotels'],
+      [/^The Hoxton/, 'the-hoxton'],
+      [/Delano /, 'delano-hotels'],
+      [/Morgans Originals/i, 'morgans-originals'],
+      [/Faena /, 'faena'],
+      [/^Orient Express /, 'orient-express'],
+      [/Emblems Collection/, 'emblems-collection'],
+    ],
+    rest: 'accor',
+    sold: ['Angsana', 'Banyan Tree', 'Dhawa'],
+    left: /\btest\b|^(Cassia|Garrya|Homm|IntercityHotel|Jaz|Maxx|Steigenberger|Zleep) |Partner of ALL/i,
+    brands: {
+      '21c Museum Hotels': '21c-museum-hotels',
+      '25hours Hotels': '25hours',
+      Adagio: 'adagio',
+      'Art Series': 'art-series',
+      'BreakFree Hotels': 'breakfree',
+      Fairmont: 'fairmont',
+      'Handwritten Collection': 'handwritten-collection',
+      Ibis: 'ibis',
+      'Ibis Budget': 'ibis-budget',
+      'Ibis Styles': 'ibis-styles',
+      'JO&JOE': 'jo-and-joe',
+      MGallery: 'mgallery',
+      'Mama Shelter': 'mama-shelter',
+      Mantis: 'mantis',
+      'Mantra Hotels': 'mantra',
+      Mercure: 'mercure',
+      'Mondrian Hotel': 'mondrian',
+      Mövenpick: 'movenpick',
+      Novotel: 'novotel',
+      'Peppers Hotels': 'peppers',
+      Pullman: 'pullman',
+      Raffles: 'raffles-hotels',
+      'Rixos Hotels': 'rixos',
+      'SO/': 'so-hotels',
+      Sofitel: 'sofitel',
+      Swissôtel: 'swissotel',
+      TRIBE: 'tribe',
+      'The Sebel': 'the-sebel',
+      greet: 'greet',
+      hotelF1: 'hotelf1',
+    },
   },
 ];
 
@@ -67,40 +273,63 @@ const tidy = (text: string) =>
     .trim();
 const round = (degrees: number) => Math.round(degrees * 1e4) / 1e4;
 
+/** Some sites file these territories under China and the United States. Their phone numbers and postal codes tell. */
+function regionOf({ 'addr:country': country, 'addr:postcode': postcode = '', phone = '' }: Properties) {
+  const own = {
+    CN: { '+852': 'hk', '+853': 'mo', '+886': 'tw' }[phone.slice(0, 4)],
+    US: { '006': 'pr', '007': 'pr', '008': 'vi', '009': 'pr', '969': 'gu' }[postcode.slice(0, 3)],
+  }[country ?? ''];
+  return own ?? country?.toLowerCase();
+}
+
+/** `71 chemin de la Cristole, 84140 AVIGNON` ends with the city, after the postal code. */
+function cityIn(address = '') {
+  const [, city = ''] = /(?:^|[\s,])(?:\S*\d\S*\s+(?:[A-Z]{2}\s+(?=\S))?)?([^\d,]+)$/.exec(address) ?? [];
+  return city === city.toUpperCase()
+    ? city.toLowerCase().replaceAll(/(?<![\p{L}\p{M}'’])\p{L}/gu, (letter) => letter.toUpperCase())
+    : city;
+}
+
 /** The hotels of a crawl by brand. One that is listed under two brands belongs to the one its name starts with. */
-export function hotelsOf(features: Feature[], { brands, moved = {} }: Pick<Group, 'brands' | 'moved'>) {
+export function hotelsOf(
+  features: Feature[],
+  { brands, brandOf, named = [], rest, sold = [], left, local, moved = {} }: Omit<Group, 'spider' | 'least'>,
+) {
   const found = new Map<string, { brand: string; hotel: Hotel }>();
   const unknown = new Set<string>();
   const unread: string[] = [];
   for (const { properties, geometry } of features) {
-    const url = properties.website ?? '';
-    const [, slug, id] = /^https:\/\/[^/]+\/([^/]+)\/.*\/([a-z\d]+)\/hoteldetail$/.exec(url) ?? [];
-    if (!id) continue;
-    const brand = brands[slug];
+    const id = idOf(properties);
+    const called = brandOf(properties);
+    const name = tidy(properties.name ?? '');
+    if (!id || left?.test(name) || properties.opening_date || planned.test(name)) continue;
+    const own = named.find(([pattern]) => pattern.test(name))?.[1];
+    if (!own && called && sold.includes(called)) continue;
+    const brand = own ?? (called ? brands[called] : rest);
     if (!brand) {
-      unknown.add(slug);
+      unknown.add(called ?? name);
       continue;
     }
-    const region = moved[id] ?? properties['addr:country']?.toLowerCase();
-    if (!geometry || !region || !properties.name || properties.name.includes('${')) {
+    const url = local ? properties.website!.replace(...local) : properties.website!;
+    const region = moved[id] ?? regionOf(properties);
+    if (!geometry || !region || !name || name.includes('${')) {
       unread.push(url);
       continue;
     }
-    const name = tidy(properties.name);
     const spelled = (text: string) => text.toLowerCase().replaceAll(/[^a-z]/g, '');
     const fits = (brand: string) => (spelled(name).startsWith(spelled(brand)) ? brand.length : 0);
     const other = found.get(id);
     if (other && fits(other.brand) >= fits(brand)) continue;
     const [longitude, latitude] = geometry.coordinates;
-    const { phone, 'addr:street_address': street, 'addr:postcode': postcode } = properties;
-    const address = [street, postcode].filter(Boolean).join(', ');
+    const { phone, 'addr:street_address': street, 'addr:postcode': postcode, 'addr:full': full } = properties;
+    const address = full ?? [street, postcode].filter(Boolean).join(', ');
     found.set(id, {
       brand,
       hotel: {
         id,
         region,
         name,
-        city: tidy(properties['addr:city'] ?? '') || name,
+        city: tidy(properties['addr:city'] ?? cityIn(full)) || name,
         ...(address ? { address: tidy(address) } : {}),
         ...(phone ? { phone: tidy(phone) } : {}),
         url,
@@ -118,16 +347,22 @@ export function hotelsOf(features: Feature[], { brands, moved = {} }: Pick<Group
 export const fileText = (hotels: Hotel[]) =>
   `{\n${hotels.map(({ id, ...hotel }) => `  ${JSON.stringify(id)}: ${JSON.stringify(hotel)}`).join(',\n')}\n}\n`;
 
+/** The newest complete crawl, with what the shorter ones after it say about its hotels and new ones. */
 async function newest({ spider, least }: Group) {
   const history: { run_id: string }[] = JSON.parse(String(await download(runs)));
   const recent = history.map(({ run_id }) => run_id).toSorted((a, b) => b.localeCompare(a));
+  const known = new Set<string | undefined>();
+  const found: Feature[] = [];
   for (const run of recent.slice(0, tries)) {
     /* A crawl that was cut short may have no file or half of one. */
-    const features = await download(fileOf(run, spider))
+    const features = await download(fileOf(run, spider), 300_000)
       .then((file): Feature[] => JSON.parse(String(file)).features)
       .catch((): Feature[] => []);
     console.log(`${spider} ${run}: ${features.length}`);
-    if (features.length >= least) return { run, features };
+    const more = features.filter(({ properties }) => !known.has(idOf(properties)));
+    found.push(...more);
+    for (const { properties } of more) known.add(idOf(properties));
+    if (features.length >= least) return { run, features: found };
   }
   throw new Error(`${spider}: none of the last ${tries} crawls is complete`);
 }

@@ -1,0 +1,12 @@
+{
+  "name": "Hyatt Studios",
+  "zh": "Hyatt Studios",
+  "zhHant": "Hyatt Studios",
+  "owner": "hyatt",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "凯悦旗下的长住酒店",
+  "statements": [
+    "^HYATT STUDIOS\\b"
+  ]
+}
