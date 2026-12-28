@@ -3,10 +3,11 @@ import { IconButton } from '@mokiea/react/button';
 import { DatabaseIcon, LanguagesIcon, NetworkIcon, SearchIcon, XIcon } from '@mokiea/react/icon';
 import { Kbd, useShortcut } from '@mokiea/react/kbd';
 import * as Menu from '@mokiea/react/menu';
-import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import { readAddress } from '../lookup/address.ts';
 import type { Hit } from '../search/hit.ts';
 import { isQuery } from '../search/text.ts';
+import { again } from './again.ts';
 import { Address, locate, readHolder, useAsked } from './address.tsx';
 import { operators } from './directory.ts';
 import { Contacts, Files } from './files.tsx';
@@ -23,8 +24,8 @@ import { useQuery } from './query.ts';
 import { LIST, placesOf, Results, rowId } from './results.tsx';
 import { hrefOf, push, type Route, useRoute } from './route.ts';
 import { LANGUAGES } from './words/index.ts';
+import { World } from './world.tsx';
 
-const WorldMap = lazy(() => import('./map.tsx'));
 function Language() {
   const words = useWords();
   return (
@@ -103,7 +104,7 @@ export function Page() {
   }, [directory, hotel, airport, station, city, located]);
 
   useEffect(() => {
-    import('virtual:directory').then(
+    again(() => import('virtual:directory')).then(
       ({ default: loaded }) => setDirectory(loaded),
       () => setFailed(true),
     );
@@ -254,23 +255,21 @@ export function Page() {
   return (
     <main>
       {directory && (
-        <Suspense>
-          <WorldMap
-            totals={totals}
-            counted={Boolean(kind) && !brand && !here.place}
-            airports={directory.airports}
-            spot={spot}
-            stations={directory.stations}
-            onStation={({ region, id }) => visit({ place: region, station: id })}
-            hotels={hotels.value}
-            onHotel={({ region, brand: id, id: code }) => visit({ place: region, id, hotel: code })}
-            onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
-            chosen={chosen}
-            lit={hits.length ? placesOf(hits[current]) : chosen}
-            layers={kind?.layers}
-            onPlace={(code) => visit(code || here.place ? { place: code, kind: here.kind, type: here.type } : {})}
-          />
-        </Suspense>
+        <World
+          totals={totals}
+          counted={Boolean(kind) && !brand && !here.place}
+          airports={directory.airports}
+          spot={spot}
+          stations={directory.stations}
+          onStation={({ region, id }) => visit({ place: region, station: id })}
+          hotels={hotels.value}
+          onHotel={({ region, brand: id, id: code }) => visit({ place: region, id, hotel: code })}
+          onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
+          chosen={chosen}
+          lit={hits.length ? placesOf(hits[current]) : chosen}
+          layers={kind?.layers}
+          onPlace={(code) => visit(code || here.place ? { place: code, kind: here.kind, type: here.type } : {})}
+        />
       )}
       <header className="top">
         <strong>atlas</strong>

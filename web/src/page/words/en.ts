@@ -27,6 +27,7 @@ export const en = {
   language: 'Language',
   map: 'World map',
   failed: 'The data did not load.',
+  mapFailed: 'The map did not load.',
   reload: 'Reload',
   retry: 'Try again',
   looking: 'Looking up…',

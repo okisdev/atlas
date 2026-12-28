@@ -18,10 +18,11 @@ export function Looking() {
 }
 
 /** A file did not arrive. */
-export function Failed({ action, onAction }: { action: string; onAction: () => void }) {
+export function Failed({ action, onAction, children }: { action: string; onAction: () => void; children?: string }) {
+  const { failed } = useWords();
   return (
     <>
-      <None sign={<WifiOffIcon />}>{useWords().failed}</None>
+      <None sign={<WifiOffIcon />}>{children ?? failed}</None>
       <Button className="again" onClick={onAction}>
         {action}
       </Button>

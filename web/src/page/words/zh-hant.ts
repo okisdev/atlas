@@ -27,6 +27,7 @@ export const zhHant: Words = {
   language: '語言',
   map: '世界地圖',
   failed: '資料未能載入。',
+  mapFailed: '地圖未能載入。',
   reload: '重新載入',
   retry: '再試一次',
   looking: '正在查詢…',
