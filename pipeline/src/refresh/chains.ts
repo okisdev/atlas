@@ -2,6 +2,8 @@
 export interface Chain {
   items: string[];
   spiders: string[];
+  /** The site lists the pharmacy and the fuel of a store on their own, which are left out, and two entries close together are one store. */
+  whole?: true;
 }
 
 export const chains: Record<string, Chain> = {
@@ -287,10 +289,119 @@ export const chains: Record<string, Chain> = {
   fairwood: { items: ['Q5430935'], spiders: ['fairwood_hk'] },
   'freshness-burger': { items: ['Q5503087'], spiders: ['freshness_burger_jp'] },
   'waba-grill': { items: ['Q113163467'], spiders: ['waba_grill_us'] },
+
+  /* Supermarkets, drugstores and household goods. */
+  lidl: { items: ['Q151954', 'Q108169047', 'Q114509929'], spiders: ['lidl'] },
+  aldi: {
+    items: ['Q41171672', 'Q41171373'],
+    spiders: [
+      'aldi_sud_us',
+      'aldi_sud_de',
+      'aldi_sud_gb',
+      'aldi_sud_au',
+      'aldi_sud_it',
+      'aldi_sud_hu',
+      'aldi_sud_ie',
+      'aldi_sud_cn',
+      'aldi_nord_de',
+      'aldi_nord_fr',
+      'aldi_nord_es',
+      'aldi_nord_nl',
+      'aldi_nord_be',
+      'aldi_nord_pl',
+      'aldi_nord_pt',
+      'aldi_nord_lu',
+    ],
+  },
+  costco: {
+    items: ['Q715583'],
+    spiders: [
+      'costco_ca_gb_us',
+      'costco_mx',
+      'costco_jp',
+      'costco_au',
+      'costco_kr',
+      'costco_tw',
+      'costco_es',
+      'costco_fr',
+      'costco_se',
+      'costco_nz',
+      'costco_is',
+    ],
+    whole: true,
+  },
+  kroger: { items: ['Q153417'], spiders: ['kroger_us'], whole: true },
+  target: { items: ['Q1046951'], spiders: ['target_us'] },
+  'trader-joes': { items: ['Q688825'], spiders: ['trader_joes_us'] },
+  'h-e-b': { items: ['Q830621'], spiders: ['h_e_b_us'], whole: true },
+  meijer: { items: ['Q1917753'], spiders: ['meijer_us'], whole: true },
+  'food-lion': { items: ['Q1435950'], spiders: ['food_lion_us'] },
+  albertsons: { items: ['Q2831861'], spiders: ['albertsons'], whole: true },
+  'grocery-outlet': { items: ['Q5609934'], spiders: ['grocery_outlet_us'] },
+  'stop-and-shop': { items: ['Q3658429'], spiders: ['stop_and_shop_us'], whole: true },
+  wegmans: { items: ['Q11288478'], spiders: ['wegmans_us'] },
+  'giant-food': { items: ['Q5558336'], spiders: ['giant_food_us'] },
+  hmart: { items: ['Q5636306'], spiders: ['h_mart_us'] },
+  '99-ranch': { items: ['Q4646307'], spiders: ['99_ranch_market_us'] },
+  asda: { items: ['Q297410'], spiders: ['asda_gb'], whole: true },
+  morrisons: { items: ['Q922344'], spiders: ['morrisons_gb'], whole: true },
+  sainsburys: { items: ['Q152096'], spiders: ['sainsburys'], whole: true },
+  waitrose: { items: ['Q771734'], spiders: ['waitrose'] },
+  coles: { items: ['Q1108172'], spiders: ['coles_au'], whole: true },
+  'big-c': { items: ['Q858665'], spiders: ['big_c_th'] },
+  tops: { items: ['Q7825140'], spiders: ['central_food_retail_th'] },
+  'gyomu-super': { items: ['Q105687460'], spiders: ['gyomu_super_jp'] },
+  'seijo-ishii': { items: ['Q11495410'], spiders: ['seijoishii_jp'] },
+  'ito-yokado': { items: ['Q3088746'], spiders: ['itoyokado_jp'] },
+  fairprice: { items: ['Q6955519'], spiders: ['fairprice_sg'] },
+  rossmann: {
+    items: ['Q316004'],
+    spiders: ['rossmann_de', 'rossmann_pl', 'rossmann_hu', 'rossmann_cz', 'rossmann_tr'],
+  },
+  'dm-drogerie': { items: ['Q266572'], spiders: ['dm'] },
+  douglas: {
+    items: ['Q2052213'],
+    spiders: [
+      'douglas_it',
+      'douglas_de',
+      'douglas_nl',
+      'douglas_ad_es',
+      'douglas_at',
+      'douglas_cz',
+      'douglas_sk',
+      'douglas_be',
+      'douglas_ch',
+    ],
+  },
+  boots: { items: ['Q6123139'], spiders: ['boots_gb', 'boots_th', 'boots_no'] },
+  tsuruha: { items: ['Q11318826'], spiders: ['tsuruhadrug'] },
+  'olive-young': { items: ['Q55643246'], spiders: ['olive_young_kr'] },
+  'ulta-beauty': { items: ['Q7880076'], spiders: ['ulta_beauty_us'] },
+  marionnaud: { items: ['Q1129073'], spiders: ['marionnaud'] },
+  lush: { items: ['Q1585448'], spiders: ['lush'] },
+  aesop: { items: ['Q4688560'], spiders: ['aesop'] },
+  'chemist-warehouse': { items: ['Q48782120'], spiders: ['chemist_warehouse_au', 'chemist_warehouse_nz'] },
+  'family-dollar': { items: ['Q5433101'], spiders: ['family_dollar_us'] },
+  'five-below': { items: ['Q5455836'], spiders: ['five_below_us'] },
+  ollies: { items: ['Q7088304'], spiders: ['ollies_bargain_outlet'] },
+  daiso: { items: ['Q866991'], spiders: ['daiso_sangyo_jp', 'daiso_us'] },
+  seria: { items: ['Q11314509'], spiders: ['seria_jp'] },
+  'can-do': { items: ['Q11297367'], spiders: ['can_do_jp'] },
+  'three-coins': { items: ['Q60997353'], spiders: ['palcloset'] },
+  nitori: { items: ['Q10801453'], spiders: ['nitori_jp'] },
+  'don-quijote': { items: ['Q1185381'], spiders: ['don_quijote_jp'] },
+  poundland: { items: ['Q1434528'], spiders: ['poundland'] },
 };
 
 /** Crawls whose names are lines for a search engine, such as `Soft Pretzels in Nashua`, or say only what the chain sells. */
-export const nameless = new Set(['auntie_annes', 'chipotle', 'cinnabon_us', 'raising_canes_us']);
+export const nameless = new Set([
+  'auntie_annes',
+  'chipotle',
+  'cinnabon_us',
+  'food_lion_us',
+  'raising_canes_us',
+  'rossmann_de',
+]);
 
 /** Stores that a site puts in the wrong territory, by crawl and code. `none` leaves out one whose position is wrong too. */
 export const moved: Record<string, string> = Object.fromEntries(
