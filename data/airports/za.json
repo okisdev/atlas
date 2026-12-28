@@ -11,7 +11,7 @@
   "MBD": {"icao":"FAMM","type":"medium","name":"George Dick Montshioa Airport","zh":"姆马巴托国际机场","zhHant":"姆馬巴托國際機場","city":"za-mahikeng","position":[25.548,-25.7984]},
   "MGH": {"icao":"FAMG","type":"medium","name":"Margate Airport","zh":"马盖特机场","zhHant":"馬蓋特機場","city":"za-margate","position":[30.343,-30.8574]},
   "MQP": {"icao":"FAKN","type":"large","name":"Kruger Mpumalanga International Airport","zh":"克鲁格姆普马兰加国际机场","zhHant":"克魯格姆普馬蘭加國際機場","city":"za-mbombela","position":[31.1053,-25.3833]},
-  "MZQ": {"icao":"FAMU","type":"medium","name":"Mkuze Airport","zh":"Mkuze Airport","zhHant":"Mkuze Airport","city":"za-mkuze","position":[32.0443,-27.6261]},
+  "MZQ": {"icao":"FAMU","type":"medium","name":"Mkuze Airport","zh":"姆库泽机场","zhHant":"姆庫澤機場","city":"za-mkuze","position":[32.0443,-27.6261]},
   "PHW": {"icao":"FAPH","type":"medium","name":"Hendrik Van Eck Airport","zh":"亨德里凡埃克机场","zhHant":"亨德里凡埃克機場","city":"za-phalaborwa","position":[31.1554,-23.9372]},
   "PLZ": {"icao":"FAPE","type":"large","name":"Chief Dawid Stuurman International Airport","zh":"奇夫·达维德·斯图尔曼国际机场","zhHant":"奇夫·達維德·斯圖爾曼國際機場","city":"za-gqeberha","position":[25.6174,-33.9897]},
   "PTG": {"icao":"FAPP","type":"large","name":"Polokwane International Airport","zh":"波罗克瓦尼国际机场","zhHant":"波羅克瓦尼國際機場","city":"za-polokwane","position":[29.4586,-23.8453]},

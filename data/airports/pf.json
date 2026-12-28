@@ -34,7 +34,7 @@
   "TKV": {"icao":"NTGO","type":"small","name":"Tatakoto Airport","zh":"塔塔科托环礁机场","zhHant":"塔塔科托環礁機場","city":"pf-tatakoto","position":[-138.4473,-17.3552]},
   "TKX": {"icao":"NTKR","type":"medium","name":"Takaroa Airport","zh":"塔卡罗阿环礁机场","zhHant":"塔卡羅阿環礁機場","city":"pf-takaroa","position":[-145.025,-14.4558]},
   "TUB": {"icao":"NTAT","type":"medium","name":"Tubuai Airport","zh":"土布艾群岛机场","zhHant":"土布艾群島機場","city":"pf-tubuai","position":[-149.524,-23.3654]},
-  "UAH": {"icao":"NTMU","type":"small","name":"Ua Huka Airport","zh":"Ua Huka Airport","zhHant":"Ua Huka Airport","city":"pf-ua-huka","position":[-139.5541,-8.9362]},
-  "UAP": {"icao":"NTMP","type":"small","name":"Ua Pou Airport","zh":"Ua Pou Airport","zhHant":"Ua Pou Airport","city":"pf-ua-pou","position":[-140.0799,-9.3472]},
+  "UAH": {"icao":"NTMU","type":"small","name":"Ua Huka Airport","zh":"瓦胡卡岛机场","zhHant":"瓦胡卡島機場","city":"pf-ua-huka","position":[-139.5541,-8.9362]},
+  "UAP": {"icao":"NTMP","type":"small","name":"Ua Pou Airport","zh":"瓦普岛机场","zhHant":"瓦普島機場","city":"pf-ua-pou","position":[-140.0799,-9.3472]},
   "XMH": {"icao":"NTGI","type":"medium","name":"Manihi Airport","zh":"马尼希环礁机场","zhHant":"馬尼希環礁機場","city":"pf-manihi","position":[-146.0684,-14.4354]}
 }

@@ -7,7 +7,7 @@
   "CUM": {"icao":"SVCU","type":"medium","name":"Antonio José de Sucre Airport","zh":"安东尼奥·何塞·苏克雷机场","zhHant":"安東尼奧·何塞·蘇克雷機場","city":"ve-cumana","position":[-64.1305,10.4503]},
   "CUP": {"icao":"SVCP","type":"medium","name":"General Francisco Bermúdez Airport","zh":"卡鲁帕诺机场","zhHant":"卡魯帕諾機場","city":"ve-carupano","position":[-63.2617,10.66]},
   "CZE": {"icao":"SVCR","type":"medium","name":"José Leonardo Chirinos Airport","zh":"圣安娜德科罗机场","zhHant":"聖安娜德科羅機場","city":"ve-coro","position":[-69.6809,11.4149]},
-  "ICC": {"icao":"SVIE","type":"small","name":"Andrés Miguel Salazar Marcano Airport","zh":"Andrés Miguel Salazar Marcano Airport","zhHant":"Andrés Miguel Salazar Marcano Airport","city":"ve-isla-de-coche","position":[-63.9816,10.7944]},
+  "ICC": {"icao":"SVIE","type":"small","name":"Andrés Miguel Salazar Marcano Airport","zh":"科切岛机场","zhHant":"科切島機場","city":"ve-isla-de-coche","position":[-63.9816,10.7944]},
   "LRV": {"icao":"SVRS","type":"small","name":"Los Roques Airport","zh":"洛斯罗克斯机场","zhHant":"洛斯羅克斯機場","city":{"name":"Los Roques","zh":"洛斯罗克斯群岛","zhHant":"洛斯羅克斯群島"},"position":[-66.6683,11.9469]},
   "LSP": {"icao":"SVJC","type":"medium","name":"Josefa Camejo International Airport","zh":"蓬托菲霍机场","zhHant":"蓬托菲霍機場","city":"ve-las-piedras","position":[-70.1515,11.7808]},
   "MAR": {"icao":"SVMC","type":"large","name":"La Chinita International Airport","zh":"马拉开波机场","zhHant":"馬拉開波機場","city":"ve-maracaibo","position":[-71.7293,10.5575]},
@@ -20,5 +20,5 @@
   "SVZ": {"icao":"SVSA","type":"medium","name":"Juan Vicente Gómez International Airport","zh":"西普里亚诺·卡斯特罗将军国际机场","zhHant":"西普里亞諾·卡斯特羅將軍國際機場","city":{"name":"San Antonio Tachira","zh":"San Antonio Tachira","zhHant":"San Antonio Tachira"},"position":[-72.4399,7.8408]},
   "VIG": {"icao":"SVVG","type":"medium","name":"Juan Pablo Pérez Alfonso Airport","zh":"阿尔伯托阿德里阿尼机场","zhHant":"阿爾伯托阿德里阿尼機場","city":"ve-el-vigia","position":[-71.6727,8.6241]},
   "VLN": {"icao":"SVVA","type":"large","name":"Arturo Michelena International Airport","zh":"巴伦西亚机场","zhHant":"巴倫西亞機場","city":"ve-valencia","position":[-67.9284,10.1497]},
-  "VLV": {"icao":"SVVL","type":"medium","name":"Dr. Antonio Nicolás Briceño Airport","zh":"Dr. Antonio Nicolás Briceño Airport","zhHant":"Dr. Antonio Nicolás Briceño Airport","city":"ve-valera","position":[-70.5841,9.3405]}
+  "VLV": {"icao":"SVVL","type":"medium","name":"Dr. Antonio Nicolás Briceño Airport","zh":"巴莱拉机场","zhHant":"巴萊拉機場","city":"ve-valera","position":[-70.5841,9.3405]}
 }

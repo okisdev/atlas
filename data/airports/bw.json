@@ -3,5 +3,5 @@
   "FRW": {"icao":"FBPM","type":"large","name":"Phillip Gaonwe Matante International Airport","zh":"弗朗西斯敦机场","zhHant":"弗朗西斯敦機場","city":"bw-francistown","position":[27.4688,-21.1592]},
   "GBE": {"icao":"FBSK","type":"large","name":"Sir Seretse Khama International Airport","zh":"塞雷茨·卡马爵士国际机场","zhHant":"塞雷茨·卡馬爵士國際機場","city":"bw-gaborone","position":[25.9182,-24.5552]},
   "MUB": {"icao":"FBMN","type":"large","name":"Maun International Airport","zh":"马翁机场","zhHant":"馬翁機場","city":"bw-maun","position":[23.4314,-19.9705]},
-  "SWX": {"icao":"FBSW","type":"small","name":"Shakawe Airport","zh":"Shakawe Airport","zhHant":"Shakawe Airport","city":"bw-shakawe","position":[21.8326,-18.3739]}
+  "SWX": {"icao":"FBSW","type":"small","name":"Shakawe Airport","zh":"沙卡韦机场","zhHant":"沙卡韋機場","city":"bw-shakawe","position":[21.8326,-18.3739]}
 }

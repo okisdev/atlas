@@ -21,7 +21,7 @@
   "GYM": {"icao":"MMGM","type":"medium","name":"General José María Yáñez International Airport","zh":"瓜伊马斯机场","zhHant":"瓜伊馬斯機場","city":"mx-guaymas","position":[-110.925,27.969]},
   "HMO": {"icao":"MMHO","type":"large","name":"General Ignacio L. Pesqueira International Airport","zh":"埃莫西约国际机场","zhHant":"埃莫西約國際機場","city":"mx-hermosillo","position":[-111.053,29.0928]},
   "HUX": {"icao":"MMBT","type":"large","name":"Bahías de Huatulco International Airport","zh":"瓦图尔科国际机场","zhHant":"瓦圖爾科國際機場","city":"mx-huatulco","position":[-96.2605,15.7754]},
-  "IZT": {"icao":"MMIT","type":"medium","name":"General Antonio Cárdenas Rodríguez National Airport","zh":"General Antonio Cárdenas Rodríguez National Airport","zhHant":"General Antonio Cárdenas Rodríguez National Airport","city":"mx-ixtepec","position":[-95.0937,16.446]},
+  "IZT": {"icao":"MMIT","type":"medium","name":"General Antonio Cárdenas Rodríguez National Airport","zh":"伊斯德柏克机场","zhHant":"伊斯德柏克機場","city":"mx-ixtepec","position":[-95.0937,16.446]},
   "LAP": {"icao":"MMLP","type":"medium","name":"Manuel Márquez de León International Airport","zh":"拉巴斯机场","zhHant":"拉巴斯機場","city":"mx-la-paz","position":[-110.3627,24.0723]},
   "LMM": {"icao":"MMLM","type":"medium","name":"Valle del Fuerte International Airport","zh":"洛斯莫奇斯机场","zhHant":"洛斯莫奇斯機場","city":"mx-los-mochis","position":[-109.0812,25.6855]},
   "LTO": {"icao":"MMLT","type":"large","name":"Loreto International Airport","zh":"洛雷托国际机场","zhHant":"洛雷托國際機場","city":"mx-loreto","position":[-111.3484,25.9895]},

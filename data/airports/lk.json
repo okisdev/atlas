@@ -7,7 +7,7 @@
   "HRI": {"icao":"VCRI","type":"medium","name":"Mattala Rajapaksa International Airport","zh":"汉班托塔国际机场","zhHant":"漢班托塔國際機場","city":"lk-hambantota","position":[81.1242,6.2839]},
   "JAF": {"icao":"VCCJ","type":"large","name":"Jaffna International Airport","zh":"贾夫纳国际机场","zhHant":"賈夫納國際機場","city":"lk-jaffna","position":[80.0701,9.7923]},
   "KCT": {"icao":"VCCK","type":"medium","name":"Koggala Airport","zh":"Koggala Airport","zhHant":"Koggala Airport","city":"lk-koggala","position":[80.3203,5.9937]},
-  "KDZ": {"type":"seaplane","name":"Polgolla Reservoir Seaplane Base","zh":"Polgolla Reservoir Seaplane Base","zhHant":"Polgolla Reservoir Seaplane Base","city":"lk-kandy","position":[80.6422,7.3251]},
+  "KDZ": {"type":"seaplane","name":"Polgolla Reservoir Seaplane Base","zh":"康提水上飞机基地","zhHant":"康提水上飛機基地","city":"lk-kandy","position":[80.6422,7.3251]},
   "RML": {"icao":"VCCC","type":"large","name":"Colombo Ratmalana International Airport","zh":"拉特马拉纳机场","zhHant":"拉特馬拉納機場","city":"lk-colombo","position":[79.8859,6.8216]},
   "TRR": {"icao":"VCCT","type":"medium","name":"China Bay Airport","zh":"亭可马里机场","zhHant":"亭可馬里機場","city":"lk-trincomalee","position":[81.1813,8.5392]},
   "TTW": {"type":"seaplane","name":"Tissa Tank Waterdrome","zh":"Tissa Tank Waterdrome","zhHant":"Tissa Tank Waterdrome","city":"lk-tissamaharama","position":[81.2906,6.2876]}

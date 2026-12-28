@@ -9,14 +9,14 @@
   "FMI": {"icao":"FZRF","type":"medium","name":"Kalemie Airport","zh":"卡莱米机场","zhHant":"卡萊米機場","city":"cd-kalemie","position":[29.25,-5.8756]},
   "GMA": {"icao":"FZFK","type":"medium","name":"Gemena Airport","zh":"盖梅纳机场","zhHant":"蓋梅納機場","city":"cd-gemena","position":[19.7713,3.2354]},
   "GOM": {"icao":"FZNA","type":"large","name":"Goma International Airport","zh":"戈马国际机场","zhHant":"戈馬國際機場","city":"cd-goma","position":[29.238,-1.6668]},
-  "INO": {"icao":"FZBA","type":"small","name":"Inongo Airport","zh":"Inongo Airport","zhHant":"Inongo Airport","city":"cd-inongo","position":[18.2858,-1.9472]},
+  "INO": {"icao":"FZBA","type":"small","name":"Inongo Airport","zh":"伊农戈机场","zhHant":"伊農戈機場","city":"cd-inongo","position":[18.2858,-1.9472]},
   "IRP": {"icao":"FZJH","type":"medium","name":"Matari Airport","zh":"伊西罗机场","zhHant":"伊西羅機場","city":"cd-isiro","position":[27.5883,2.8276]},
   "KGA": {"icao":"FZUA","type":"medium","name":"Kananga Airport","zh":"卡南加机场","zhHant":"卡南加機場","city":"cd-kananga","position":[22.4692,-5.9]},
-  "KKW": {"icao":"FZCA","type":"medium","name":"Kikwit Airport","zh":"Kikwit Airport","zhHant":"Kikwit Airport","city":"cd-kikwit","position":[18.7856,-5.0358]},
+  "KKW": {"icao":"FZCA","type":"medium","name":"Kikwit Airport","zh":"基奎特机场","zhHant":"基奎特機場","city":"cd-kikwit","position":[18.7856,-5.0358]},
   "KMN": {"icao":"FZSB","type":"small","name":"Kamina City Airport","zh":"卡米纳机场","zhHant":"卡米納機場","city":"cd-kamina","position":[24.9914,-8.7289]},
-  "KND": {"icao":"FZOA","type":"medium","name":"Kindu Airport","zh":"Kindu Airport","zhHant":"Kindu Airport","city":"cd-kindu","position":[25.9154,-2.9192]},
+  "KND": {"icao":"FZOA","type":"medium","name":"Kindu Airport","zh":"金杜机场","zhHant":"金杜機場","city":"cd-kindu","position":[25.9154,-2.9192]},
   "KWZ": {"icao":"FZQM","type":"medium","name":"Kolwezi Airport","zh":"科卢韦齐机场","zhHant":"科盧韋齊機場","city":"cd-kolwezi","position":[25.5057,-10.7659]},
   "MDK": {"icao":"FZEA","type":"medium","name":"Mbandaka Airport","zh":"姆班达卡机场","zhHant":"姆班達卡機場","city":"cd-mbandaka","position":[18.2887,0.0226]},
   "MJM": {"icao":"FZWA","type":"medium","name":"Mbuji Mayi Airport","zh":"姆布吉马伊机场","zhHant":"姆布吉馬伊機場","city":"cd-mbuji-mayi","position":[23.569,-6.1212]},
-  "PFR": {"icao":"FZVS","type":"small","name":"Ilebo Airport","zh":"Ilebo Airport","zhHant":"Ilebo Airport","city":"cd-ilebo","position":[20.5901,-4.3299]}
+  "PFR": {"icao":"FZVS","type":"small","name":"Ilebo Airport","zh":"伊莱博机场","zhHant":"伊萊博機場","city":"cd-ilebo","position":[20.5901,-4.3299]}
 }

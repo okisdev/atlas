@@ -1,7 +1,7 @@
 {
   "AAC": {"icao":"HEAR","type":"large","name":"El Arish International Airport","zh":"阿里什国际机场","zhHant":"阿里什國際機場","city":"eg-el-arish","position":[33.828,31.0553]},
   "ABS": {"icao":"HEBL","type":"medium","name":"Abu Simbel Airport","zh":"阿布辛贝机场","zhHant":"阿布辛貝機場","city":"eg-abu-simbel","position":[31.6117,22.3759]},
-  "ALY": {"icao":"HEAX","type":"large","name":"Alexandria International Airport","zh":"Alexandria International Airport","zhHant":"Alexandria International Airport","city":"eg-alexandria","position":[29.6964,30.9325]},
+  "ALY": {"icao":"HEAX","type":"large","name":"Alexandria International Airport","zh":"阿拉伯堡机场","zhHant":"阿拉伯堡機場","city":"eg-alexandria","position":[29.6964,30.9325]},
   "ASW": {"icao":"HESN","type":"large","name":"Aswan International Airport","zh":"阿斯旺国际机场","zhHant":"阿斯旺國際機場","city":"eg-aswan","position":[32.8204,23.9611]},
   "ATZ": {"icao":"HEAT","type":"large","name":"Asyut International Airport","zh":"艾斯尤特国际机场","zhHant":"艾斯尤特國際機場","city":"eg-asyut","position":[31.0128,27.046]},
   "CAI": {"icao":"HECA","type":"hub","name":"Cairo International Airport","zh":"开罗国际机场","zhHant":"開羅國際機場","city":"eg-cairo","position":[31.3967,30.1115]},
