@@ -1,5 +1,5 @@
 dist/
-.networks/
+.cache/
 out/
 node_modules/
 .cf/

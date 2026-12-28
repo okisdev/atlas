@@ -2,13 +2,12 @@ import { cpSync, createReadStream, existsSync, readFileSync, readdirSync, statSy
 import { extname, join, normalize, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Converter } from 'opencc-js/cn2t';
-import { spaced } from '../src/facets/phones.mjs';
+import { spaced } from 'atlas-pipeline/phones';
 import { handleLookup, isLookupPath } from '../worker/src/lookup.ts';
 import trades from './trades.json' with { type: 'json' };
 import { partsOf, regionsOf } from './regions.mjs';
 
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
-const tables = fileURLToPath(new URL('../.networks/latest/', import.meta.url));
 const mime = { '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json', '.vcf': 'text/vcard; charset=utf-8', '.txt': 'text/plain; charset=utf-8' };
 
 const convert = Converter({ from: 'cn', to: 'hk' });
@@ -28,11 +27,11 @@ function describe(about) {
 const json = (path) => JSON.parse(readFileSync(join(dist, path), 'utf8'));
 
 /** The files of address ranges of one kind, with how many each holds. */
-const ranges = (root, kind) => new Map(readdirSync(join(root, kind)).map((name) =>
-  [name.slice(0, -'.txt'.length), { file: `networks/${kind}/${name}`, total: readFileSync(join(root, kind, name), 'utf8').split('\n').length - 1 }]));
+const ranges = (kind) => new Map(readdirSync(join(dist, 'networks', kind)).map((name) =>
+  [name.slice(0, -'.txt'.length), { file: `networks/${kind}/${name}`, total: readFileSync(join(dist, 'networks', kind, name), 'utf8').split('\n').length - 1 }]));
 
 function directory() {
-  const owned = [ranges(tables, 'carriers'), ranges(join(dist, 'networks'), 'services')];
+  const owned = [ranges('carriers'), ranges('services')];
   const { types, brands } = json('catalog/brands.json');
   const { carriers } = json('catalog/carriers.json');
   const { airlines } = json('catalog/airlines.json');
@@ -61,7 +60,7 @@ function directory() {
     bics: Object.fromEntries(readdirSync(join(dist, 'catalog/bics')).map((file) => [file.slice(0, 2), json(`catalog/bics/${file}`).bics.length])),
     callingCodes,
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),
-    networks: Object.fromEntries([...ranges(tables, 'countries')].map(([code, { total }]) => [code, total])),
+    networks: Object.fromEntries([...ranges('countries')].map(([code, { total }]) => [code, total])),
   };
 }
 
@@ -80,12 +79,11 @@ export function data() {
     load: (id) => (id.startsWith('\0') && Object.hasOwn(modules, id.slice(1)) ? modules[id.slice(1)]() : undefined),
     writeBundle() {
       cpSync(dist, output, { recursive: true });
-      cpSync(tables, join(output, 'networks'), { recursive: true });
     },
     configureServer(server) {
       const assets = {
         async fetch({ url }) {
-          const file = join(tables, new URL(url).pathname.replace('/latest/networks/', ''));
+          const file = join(dist, new URL(url).pathname.replace('/latest/', ''));
           return existsSync(file) ? new Response(readFileSync(file)) : new Response(null, { status: 404 });
         },
       };
@@ -96,8 +94,8 @@ export function data() {
       });
       server.middlewares.use('/latest/', (request, response, next) => {
         const path = normalize(decodeURIComponent(new URL(request.url, 'http://localhost').pathname));
-        const file = [join(dist, path), join(tables, path.replace(/^\/networks\//, ''))].find((file) => existsSync(file) && statSync(file).isFile());
-        if (path.includes('..') || !file) return next();
+        const file = join(dist, path);
+        if (path.includes('..') || !existsSync(file) || !statSync(file).isFile()) return next();
         response.setHeader('Content-Type', mime[extname(file)] ?? 'application/octet-stream');
         createReadStream(file).pipe(response);
       });
