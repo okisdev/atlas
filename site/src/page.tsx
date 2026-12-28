@@ -5,10 +5,11 @@ import * as Menu from '@mokiea/react/menu';
 import { lazy, Suspense, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { Address, addressIn } from './address.tsx';
 import { Contacts, Files } from './files.tsx';
-import { operators, search, type Directory } from './directory.ts';
+import { bicIn, operators, search, type Directory } from './directory.ts';
 import { Fold } from './fold.tsx';
 import { AIRPORT, ALL_KINDS, kindOf, TRAVEL } from './kinds.ts';
 import { choose, LANGUAGES, useWords } from './language.ts';
+import { Institution } from './institution.tsx';
 import { AirportCard, Kinds, Listing, Profile, Results, routeOf } from './panel.tsx';
 import { useRoute, type Route } from './route.ts';
 
@@ -40,6 +41,7 @@ export function Page() {
   const settled = useDeferredValue(query);
   const ip = addressIn(settled);
   const matches = useMemo(() => (directory && !ip ? search(directory, settled) : []), [directory, ip, settled]);
+  const bic = directory && !matches.length ? bicIn(settled, directory) : undefined;
   const brand = useMemo(() => (route.id ? directory?.brands.find(({ id }) => id === route.id) : undefined), [directory, route.id]);
   const airport = useMemo(() => (route.airport ? directory?.airports.find(({ iata }) => iata === route.airport) : undefined), [directory, route.airport]);
   const kind = ALL_KINDS.find(({ id }) => id === route.kind);
@@ -75,7 +77,7 @@ export function Page() {
     : !directory
       ? undefined
       : settled.trim()
-        ? ip ? <Address ip={ip} directory={directory} onPick={visit} /> : <Results directory={directory} matches={matches} onPick={visit} />
+        ? ip ? <Address ip={ip} directory={directory} onPick={visit} /> : bic ? <Institution bic={bic} onPick={visit} /> : <Results directory={directory} matches={matches} onPick={visit} />
         : route.data
           ? route.data === 'contacts' ? <Contacts {...shared} /> : <Files {...shared} />
           : airport

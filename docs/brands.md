@@ -81,6 +81,8 @@ A SWIFT code, or BIC, names a bank or another institution in a transfer. `catalo
 
 The codes and identifiers come from the BIC to LEI table that SWIFT and GLEIF publish every month, and the names from the LEI records of GLEIF, which are in the public domain. The table covers institutions that have an LEI, so a code that is absent is unknown, not invalid. Its license lets anyone reuse it for any purpose as long as every copy carries the text in `notice`. Keep that text when you pass the data on.
 
+`catalog/banks.json` lists under `banks` the codes of the brands in the directory, one entry per brand and territory, with its `id`, `region` and `bics`. These are the codes of the head office or the main bank in that territory. Other branches and companies of a group have more, which the files above hold. Some banks ask for a longer code, so follow the instructions of the receiving bank when they differ.
+
 A code says where money goes, never that a request for it is honest.
 
 ## Networks

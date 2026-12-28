@@ -1,6 +1,7 @@
 import { join } from 'node:path';
 import { loadAirlines } from './facets/airlines.mjs';
 import { loadAirports } from './facets/airports.mjs';
+import { loadBanks } from './facets/banks.mjs';
 import { loadBics } from './facets/bics.mjs';
 import { loadCarriers } from './facets/carriers.mjs';
 import { loadIcons } from './facets/icons.mjs';
@@ -17,6 +18,7 @@ export function loadBrands(directory, catalog, checks) {
   const airlines = loadAirlines(join(directory, 'airlines'), checks);
   const airports = loadAirports(join(directory, 'airports'), checks);
   const bics = loadBics(join(directory, 'bics'), checks);
+  const banks = loadBanks(join(directory, 'banks.json'), bics.territories, checks);
   const icons = loadIcons(join(directory, 'icons'), checks);
 
   const services = new Set(catalog.services.map(({ id }) => id));
@@ -27,6 +29,7 @@ export function loadBrands(directory, catalog, checks) {
     ['statements', statements, [services]],
     ['carriers', carriers, [services]],
     ['airlines', airlines, [services]],
+    ['banks', banks, [services]],
     ['icons', icons, [services, owners]],
   ]) {
     for (const id of entries.keys()) if (!known.some((ids) => ids.has(id))) fail(`${facet}: no service is called ${id}`);
@@ -70,6 +73,7 @@ export function loadBrands(directory, catalog, checks) {
     airlines: [...airlines].flatMap(([id, entries]) => entries.map(({ iata = [], icao = [], ...entry }) => ({ id, ...entry, iata, icao }))),
     airports,
     bics,
+    banks: [...banks].flatMap(([id, entries]) => entries.map((entry) => ({ id, ...entry }))),
     directory: {
       types,
       owners: catalog.owners.map(withIcon),

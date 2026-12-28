@@ -78,6 +78,8 @@ Run `node scripts/airports.mjs` to compare `airports/` with OurAirports. It prin
 
 ## SWIFT codes
 
+`banks.json` maps a service ID to its SWIFT codes of eight characters in `bics`, the ones for money that arrives at its customers. A code that `bics/` does not hold needs the page of the bank that states it as `source` and the date it was `checked`.
+
 Never edit `bics/`. Run `node scripts/bics.mjs` to write it again from the newest BIC to LEI table of SWIFT and GLEIF, which appears at the end of each month. It takes about two minutes, because the names come from an API with a limit. `version.json` holds the date of the table for the notice that its license requires. The command fails without changes when a known code is missing or the total changes by more than a fifth. Pass `--accept` once the new size has been confirmed.
 
 ## Networks

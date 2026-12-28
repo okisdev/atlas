@@ -69,6 +69,7 @@ header + .rows { margin-block-start: 8px; }
 
 .facts { display: grid; grid-template-columns: minmax(56px, max-content) minmax(0, 1fr); gap: 8px 16px; margin-block-start: 12px; }
 .facts:empty { display: none; }
+.facts:first-child { margin-block-start: 0; }
 .facts > div { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }
 .facts dt { color: var(--color-fg-3); line-height: 24px; }
 .facts dd > span { display: flex; align-items: center; justify-content: space-between; min-block-size: 24px; color: var(--color-fg); font-variant-numeric: tabular-nums; }
