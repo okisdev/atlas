@@ -23,7 +23,6 @@ test('the service catalog keeps its shape and lists only services with a domain'
   assert.ok(!services.some(({ id }) => id === 'wechat-pay-hk'));
   for (const { id, icon } of [...owners, ...services]) if (icon !== undefined) assert.ok(files.has(icon), id);
   assert.equal(services.find(({ id }) => id === 'icbc-asia').icon, 'icons/icbc.svg');
-  assert.equal(services.find(({ id }) => id === 'go-modules').icon, undefined);
 });
 
 test('the brand directory joins every facet by id', () => {
@@ -51,9 +50,16 @@ test('every brand, owner and type has a name in each language', () => {
   assert.deepEqual([name, zh, zhHant], ['HSBC Hong Kong', '汇丰香港', '滙豐香港']);
 });
 
-test('a brand never borrows the icon of its owner', () => {
+test('a brand borrows an icon only when the shared list says so', () => {
   const { brands } = JSON.parse(files.get('catalog/brands.json'));
-  assert.equal(brands.find(({ id }) => id === 'apple-notarization').icon, undefined);
+  const shared = JSON.parse(readFileSync(join(source, 'icons/shared.json'), 'utf8'));
+  const owns = ({ id, icon }) => [`${id}.svg`, `${id}.mono.svg`, `${id}.png`].includes(icon.slice('icons/'.length));
+  const borrowed = brands.filter((brand) => brand.icon && !owns(brand)).map(({ id }) => id);
+  assert.ok(borrowed.includes('alipay-hk'));
+  assert.deepEqual(
+    borrowed.filter((id) => !shared[id]),
+    [],
+  );
 });
 
 test('a png icon is published byte for byte', () => {
