@@ -1,0 +1,6 @@
+# The data is open. Read whole files instead of single pages: https://atlas.harisfox.com/llms.txt
+User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
+Disallow: /ip/
+Disallow: /dav/
+Disallow: /latest/networks/

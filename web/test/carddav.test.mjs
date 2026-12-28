@@ -9,6 +9,7 @@ const data = JSON.stringify({
   cards: { icbc: { etag: 'e1', card }, 'hsbc-hk': { etag: 'e2', card } },
 });
 const env = {
+  LIMITER: { limit: async () => ({ success: true }) },
   ASSETS: {
     fetch: async ({ url }) =>
       url === `${origin}/latest/contacts/cards.json` ? new Response(data) : new Response(null, { status: 404 }),
