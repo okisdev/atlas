@@ -17,7 +17,7 @@ const listed = (first: Feature[], second: Feature[] = []) => {
     ['first', first],
     ['second', second],
   ]);
-  return storesOf({ item: 'Q1', spiders: ['first', 'second'] }, crawls, fits);
+  return storesOf({ items: ['Q1'], spiders: ['first', 'second'] }, crawls, fits);
 };
 
 test('a store keeps what tells it from the others', () => {
@@ -75,10 +75,18 @@ test('stores without a code of their own keep apart, and Hong Kong is not China'
   assert.equal(places.get('hk')!.length, 1);
 });
 
+test('a page stands for a missing code, and a list of phones for its first', () => {
+  const { places } = listed([
+    store('https://www.example.com/station/example-stryn/', [139.7, 35.7], { phone: '02-870-5710,091-002-7748' }),
+  ]);
+  assert.deepEqual(places.get('jp'), [{ id: 'example-stryn', phone: '02-870-5710', position: [139.7, 35.7] }]);
+});
+
 test('capitals calm down only when there is nothing else', () => {
   assert.equal(calm('3905 LA VISTA RD.'), '3905 La Vista Rd.');
   assert.equal(calm('60 NW ÉCOLE ST, SW14 7ED'), '60 NW École St, SW14 7ED');
   assert.equal(calm('2105 6TH AVENUE SE'), '2105 6th Avenue SE');
+  assert.equal(calm('2142 LASALLE BLVD., SUDBURY, ON, P3A 2A7, CA'), '2142 Lasalle Blvd., Sudbury, ON, P3A 2A7, CA');
   assert.equal(calm('RN 193 CASAMOZZA'), 'RN 193 Casamozza');
   assert.equal(calm('KFC Drive'), 'KFC Drive');
 });

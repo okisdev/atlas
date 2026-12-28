@@ -9,33 +9,8 @@ import { kilometers } from '../networks/places.ts';
 import { cacheFile, digest, type StoreSnapshot } from '../networks/snapshot.ts';
 import { cache, data } from '../paths.ts';
 import type { StoreLine } from '../stores.ts';
+import { type Chain, chains, moved } from './chains.ts';
 import { type Feature, fileOf, type Properties, recentRuns, regionOf, round, statisticsOf } from './crawl.ts';
-
-/** A chain: its item in Wikidata, which the crawl gives every store, and the crawls of its own site, the widest first. */
-export interface Chain {
-  item: string;
-  spiders: string[];
-}
-
-export const chains: Record<string, Chain> = {
-  /* Fuel. */
-  '76': { item: 'Q1658320', spiders: ['phillips_66_conoco_76'] },
-  arco: { item: 'Q304769', spiders: ['marathon_petroleum_us'] },
-  bp: { item: 'Q152057', spiders: ['bp'] },
-  caltex: { item: 'Q277470', spiders: ['caltex', 'z_energy_nz'] },
-  chevron: { item: 'Q319642', spiders: ['chevron_us'] },
-  conoco: { item: 'Q109341187', spiders: ['phillips_66_conoco_76'] },
-  eneos: { item: 'Q1640290', spiders: ['eneos_jp'] },
-  gulf: { item: 'Q5617505', spiders: ['gulf_pr_us', 'gulf_gb', 'gulf_ge', 'gulf_ar'] },
-  idemitsu: { item: 'Q114731101', spiders: ['apollostation_jp'] },
-  'marathon-petroleum': { item: 'Q458363', spiders: ['marathon_petroleum_us'] },
-  'phillips-66': { item: 'Q1656230', spiders: ['phillips_66_conoco_76'] },
-  shell: { item: 'Q110716465', spiders: ['shell', 'shell_au'] },
-  speedway: { item: 'Q7575683', spiders: ['speedway_us'] },
-  sunoco: { item: 'Q1423218', spiders: ['sunoco_us'] },
-  'total-energies': { item: 'Q154037', spiders: ['total_energies'] },
-  valero: { item: 'Q1283291', spiders: ['valero', 'valero_gb_ie', 'valero_mx'] },
-};
 
 const version = join(data, 'generated/stores.json');
 /** How many crawls to compare. One with less than this part of the most stores was cut short. */
@@ -52,16 +27,19 @@ const tidy = (text = '') =>
   text
     .replaceAll(/[！-～]/g, (sign) => sign.normalize('NFKC'))
     .replace(/[\s|]+/g, ' ')
+    .replace(/[\s,]+(phone:?)?\s*$/i, '')
     .trim();
-/** Points of the compass, kinds of roads and numerals that stay in capitals. */
+/** Points of the compass, kinds of roads and numerals that stay in capitals, as do two letters after a comma, which are a state. */
 const abbreviation = /^(NE|NW|SE|SW|US|FM|CR|SR|RN|II|III|IV|VI|BP|SS|IC|PLC|LLC)$/;
 /** `3905 LA VISTA RD.` as `3905 La Vista Rd.`, when nothing in it is in small letters. */
 export const calm = (text: string) =>
   /\p{Ll}/u.test(text)
     ? text
     : text
-        .replaceAll(/(?<![\p{L}\p{M}\d])\p{Lu}[\p{Lu}\p{M}]+(?![\p{L}\p{M}\d])/gu, (word) =>
-          abbreviation.test(word) ? word : word[0] + word.slice(1).toLowerCase(),
+        .replaceAll(/(?<![\p{L}\p{M}\d])\p{Lu}[\p{Lu}\p{M}]+(?![\p{L}\p{M}\d])/gu, (word, at: number) =>
+          abbreviation.test(word) || (word.length === 2 && text.slice(0, at).endsWith(', '))
+            ? word
+            : word[0] + word.slice(1).toLowerCase(),
         )
         .replaceAll(/(?<=\d)(ST|ND|RD|TH)\b/g, (ending) => ending.toLowerCase());
 const plain = (text: string) => text.toLowerCase().replaceAll(/[^\p{L}\p{N}]/gu, '');
@@ -81,7 +59,7 @@ export function placeChecker(cities: Pick<City, 'region' | 'position'>[]) {
 
 /** The stores of a chain by territory, from its crawls in order. A shop and a pump at one spot are one store. */
 export function storesOf(
-  { item, spiders }: Chain,
+  { items, spiders }: Chain,
   crawls: Map<string, Feature[]>,
   fits: ReturnType<typeof placeChecker>,
 ) {
@@ -93,8 +71,8 @@ export function storesOf(
     const added: Store['position'][] = [];
     const taken = new Set<string>();
     for (const { properties, geometry } of crawls.get(spider)!) {
-      if (properties['brand:wikidata'] !== item) continue;
-      const region = regionOf(properties);
+      if (!items.includes(properties['brand:wikidata'] ?? '')) continue;
+      const region = moved[`${spider} ${properties.ref}`] ?? regionOf(properties);
       const position =
         geometry && ([round(geometry.coordinates[0]), round(geometry.coordinates[1])] as [number, number]);
       if (!position || !region || !isTerritory(region) || !fits(region, position)) {
@@ -106,7 +84,8 @@ export function storesOf(
       if (taken.has(spot) || (spots.get(cell) ?? []).some((other) => kilometers(other, position) < same)) continue;
       taken.add(spot);
       added.push(position);
-      const code = tidy(properties.ref) || spot;
+      /* Some sites have no code but the address of a page. */
+      const code = tidy(properties.ref).replace(/^https?:.*\/(?=[^/])|\/$/g, '') || spot;
       const id = ids.has(`${region} ${code}`) ? `${code} ${spot}` : code;
       ids.add(`${region} ${id}`);
       const name = nameOf(properties);
@@ -118,7 +97,7 @@ export function storesOf(
             [properties['addr:housenumber'], properties['addr:street']].filter(Boolean).join(' '),
         ),
       );
-      const phone = tidy(properties.phone?.split(';')[0]);
+      const phone = tidy(properties.phone?.split(/[;,/]/)[0]);
       if (!places.has(region)) places.set(region, []);
       places.get(region)!.push({
         id,
@@ -189,7 +168,7 @@ if (import.meta.main) {
   for (const [brand, chain] of Object.entries(chains).sort(([a], [b]) => (a < b ? -1 : 1))) {
     const { places, left } = storesOf(chain, features, fits);
     const total = [...places.values()].reduce((sum, { length }) => sum + length, 0);
-    if (!total) throw new Error(`${brand}: no store has the item ${chain.item}`);
+    if (!total) throw new Error(`${brand}: no store has the item ${chain.items.join(' or ')}`);
     const known = before?.totals[brand];
     if (!accept && known && Math.abs(total - known) > Math.max(10, known * largestChange))
       throw new Error(`${brand}: ${known} stores became ${total}. Pass --accept once that is confirmed.`);
