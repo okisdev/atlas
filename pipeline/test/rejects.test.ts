@@ -382,6 +382,14 @@ for (const [name, path, change, message] of [
     /regions must be distinct territory codes/,
   ],
   [
+    'a description that is a name',
+    'brands/ikea.json',
+    (value) => {
+      value.about = '宜家';
+    },
+    /says what it does, not its name/,
+  ],
+  [
     'a description without its English',
     'brands/ikea.json',
     (value) => {

@@ -69,5 +69,8 @@ pnpm build && pnpm --filter atlas-web dev
 ```
 
 - A new subject is one more entry in `src/page/kinds.ts`, with map layers of its own when it has lines or points.
-- A new language is one more file in `src/page/words/` and one more entry in `src/page/language.ts`.
+- Search asks every reader in `src/search/` at once and ranks what they find. A new kind of code or number is one more reader. `test/search.test.ts` checks that nothing goes missing while a query is typed.
+- `src/lookup/` reads the address tables for both the Worker and the page, which looks an address up without a request for each letter.
+- A new language is one more file in `src/page/words/` and one more entry in `src/page/words/index.ts`.
+- Every category and type has an icon in `src/page/signs.ts`, and `test/search.test.ts` fails when one is missing. `flags.mjs` draws the flags in `public/flags/` from the component library. Run it by hand after an update of the library.
 - `ground.mjs` cuts the base map in `public/ground/` from Natural Earth, which is in the public domain. Run it by hand after changing a layer.

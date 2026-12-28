@@ -37,8 +37,10 @@ interface WorldMapProps {
   /** What each place holds, drawn as a number when `counted`. */
   totals: Map<string, number>;
   counted: boolean;
-  /** The places in question: the open one, or every home of the open brand. */
+  /** The places to show: the open one, or every home of the open brand. */
   chosen: string[];
+  /** The places to color, which a search moves through without moving the map. */
+  lit: string[];
   airports: Airport[];
   /** The open airport. */
   airport: Airport | undefined;
@@ -93,6 +95,7 @@ export default function WorldMap({
   airport,
   onAirport,
   chosen,
+  lit,
   layers,
   onPlace,
 }: WorldMapProps) {
@@ -216,16 +219,17 @@ export default function WorldMap({
     if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(airportsOf(airport ? [airport] : []));
   }, [map, ready, airport]);
 
-  const key = chosen.join(' ');
+  const colored = lit.join(' ');
   useEffect(() => {
     if (!ready || !map!.getSource('places')) return;
-    const places = key.split(' ');
+    const places = colored.split(' ');
     for (const { code } of land) {
       const on = places.includes(code);
       map!.setFeatureState({ source: 'ground', sourceLayer: 'territory', id: code }, { on });
       map!.setFeatureState({ source: 'places', id: code }, { on });
     }
-  }, [map, ready, key]);
+  }, [map, ready, colored]);
+  const key = chosen.join(' ');
   useEffect(() => {
     if (!map) return;
     const motion = { duration: still.matches ? 0 : 900 };

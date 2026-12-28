@@ -1,10 +1,6 @@
 import { useSyncExternalStore } from 'react';
-import { en, type Words } from './words/en.ts';
-import { zhHans } from './words/zh-hans.ts';
-import { zhHant } from './words/zh-hant.ts';
-
-/** The first one serves every reader whose own language is missing. Another language is one more file and one more entry. */
-export const LANGUAGES: readonly Words[] = [en, zhHans, zhHant];
+import type { Words } from './words/en.ts';
+import { LANGUAGES } from './words/index.ts';
 
 const KEY = 'language';
 const scriptOf = (tag: string) => {

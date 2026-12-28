@@ -1,0 +1,194 @@
+import type { Airport, PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import { NOWHERE, placeName, sizeOf, standardName } from '../page/directory.ts';
+import { AIRPORT, KINDS, kindOf, TRAVEL } from '../page/kinds.ts';
+import type { Route } from '../page/route.ts';
+import { LANGUAGES } from '../page/words/index.ts';
+import { AROUND, type Hit, INSIDE, START, type Subject, WHOLE, WORD } from './hit.ts';
+import { byScript, isHan, plain, wordsOf } from './text.ts';
+
+interface Entry extends Pick<Hit, 'key' | 'to' | 'subject' | 'weight'> {
+  names: string[];
+  /** A code, which counts as the name but not as much. */
+  code?: string;
+  words: string[];
+  /** Words that describe it without naming it, such as its place and what it is. */
+  around: Set<string>;
+  /** Added when the whole of a name was typed. */
+  prominence: number;
+}
+
+const unique = (values: string[]) => [...new Set(values.map(plain))];
+export const airportRoute = ({ region, iata }: Airport): Route => ({ place: region, kind: TRAVEL.id, airport: iata });
+export const brandRoute = (brand: Brand, place?: string): Route => ({
+  place: place ?? (brand.regions.length === 1 ? brand.regions[0] : undefined),
+  id: brand.id,
+});
+const WEIGHTS = [60, 25, 1, 0, 0, 0];
+export const airportWeight = (airport: Airport) => WEIGHTS[sizeOf(airport)];
+export const brandWeight = (brand: Brand) => brand.regions.length + (brand.icon ? 1 : 0) + (brand.phones ? 1 : 0);
+export const brandKey = ({ id }: Pick<Brand, 'id'>) => `brand ${id}`;
+export const airportKey = ({ iata }: Airport) => `airport ${iata}`;
+export const placeKey = (place: string) => `place ${place}`;
+
+/** What people call a territory besides its names. */
+const CALLED: Record<string, string[]> = { ae: ['uae'], gb: ['uk', 'britain', 'england'], us: ['usa', 'america'] };
+
+/** Finds places, categories, airports and brands by their names in any language. */
+export function nameReader(directory: Directory) {
+  const spellings = new Map<string, string[]>();
+  const placeNames = (code: string) => {
+    if (!spellings.has(code))
+      spellings.set(
+        code,
+        unique([
+          ...(CALLED[code] ?? []),
+          ...LANGUAGES.flatMap((words) => [placeName(code, words), standardName(code, words)]),
+        ]),
+      );
+    return spellings.get(code)!;
+  };
+  const typeNames = new Map(
+    Object.entries(directory.types).map(([type, names]) => [
+      type,
+      unique([
+        names.name,
+        names.zh,
+        names.zhHant,
+        ...LANGUAGES.map((words) => (words.type as Record<string, string>)[type] ?? names[words.field]),
+      ]),
+    ]),
+  );
+  const entry = (
+    key: string,
+    to: Route,
+    subject: Subject,
+    names: string[],
+    around: string[],
+    weight: number,
+    prominence: number,
+  ): Entry => ({
+    key,
+    to,
+    subject,
+    names,
+    words: names.flatMap(wordsOf),
+    around: new Set(around.flatMap((text) => [text, ...wordsOf(text)])),
+    weight,
+    prominence,
+  });
+
+  const places = [
+    ...new Set([
+      ...directory.brands.flatMap(({ regions }) => regions),
+      ...directory.airports.map(({ region }) => region),
+    ]),
+  ];
+  const sizes = new Map<string, number>();
+  for (const { regions } of directory.brands)
+    for (const region of regions) sizes.set(region, (sizes.get(region) ?? 0) + 1);
+  const present = new Set(directory.brands.map(({ type }) => type));
+  const entries: Entry[] = [
+    ...places.map((place) => ({
+      ...entry(placeKey(place), { place }, { place }, placeNames(place), [], 380 + (sizes.get(place) ?? 0), 2000),
+      code: place,
+    })),
+    ...KINDS.flatMap(({ id, types }) => [
+      entry(`kind ${id}`, { kind: id }, { kind: id }, unique(LANGUAGES.map(({ kind }) => kind[id])), [], 200, 900),
+      ...types
+        .filter((type) => types.length > 1 && (type === AIRPORT || present.has(type)))
+        .map((type) =>
+          entry(`kind ${id} ${type}`, { kind: id, type }, { kind: id, type }, typeNames.get(type) ?? [], [], 190, 900),
+        ),
+    ]),
+    ...directory.airports.map((airport) => {
+      const { name, zh, zhHant, city, region } = airport;
+      return entry(
+        airportKey(airport),
+        airportRoute(airport),
+        { airport },
+        unique([name, zh, zhHant]),
+        [
+          ...unique([city.name, city.zh, city.zhHant]),
+          region,
+          ...placeNames(region),
+          ...(typeNames.get(AIRPORT) ?? []),
+        ],
+        airportWeight(airport),
+        100,
+      );
+    }),
+    ...directory.brands.map((brand) =>
+      entry(
+        brandKey(brand),
+        brandRoute(brand),
+        { brand },
+        unique([brand.name, brand.zh, brand.zhHant, brand.id, ...(brand.aliases ?? [])]),
+        [
+          ...brand.regions.filter((place) => place !== NOWHERE).flatMap((place) => [place, ...placeNames(place)]),
+          ...(typeNames.get(brand.type ?? '') ?? []),
+          ...LANGUAGES.map(({ kind }) => plain(kind[kindOf(brand).id])),
+        ],
+        brandWeight(brand),
+        1000,
+      ),
+    ),
+  ];
+  const cities = new Map(
+    directory.airports.map((airport) => [
+      airportKey(airport),
+      unique([airport.city.name, airport.city.zh, airport.city.zhHant]),
+    ]),
+  );
+  /** Han runs its words together, so a place at the front is cut off: `东京机场`, `香港银行`. */
+  const heads = new Set([...places.flatMap(placeNames), ...[...cities.values()].flat()].filter(isHan));
+  const longest = Math.max(...[...heads].map(({ length }) => length));
+  const split = (token: string): string[] => {
+    if (!isHan(token)) return [token];
+    for (let end = Math.min(longest, token.length - 1); end > 0; end--)
+      if (heads.has(token.slice(0, end))) return [token.slice(0, end), token.slice(end)];
+    return [token];
+  };
+
+  const starts = (words: Iterable<string>, token: string) => {
+    for (const word of words) if (word.startsWith(token)) return true;
+    return false;
+  };
+  return (text: string): Hit[] => {
+    const query = plain(text.trim()).replace(/\s+/g, ' ');
+    const tokens = wordsOf(query);
+    if (!tokens.length) return [];
+    const apart = tokens.flatMap(byScript).flatMap(split);
+    const fitOf = ({ key, names, code, words, around }: Entry): number | undefined => {
+      if (code === query || names.includes(query)) return WHOLE;
+      const city = cities.get(key);
+      if (names.some((name) => name.startsWith(query)) || city?.includes(query)) return START;
+      if (tokens.every((token) => starts(words, token))) return code ? START : WORD;
+      if (city?.some((name) => name.startsWith(query))) return WORD;
+      if (
+        apart.length > 1 &&
+        apart.every(
+          (token) =>
+            starts(words, token) ||
+            starts(around, token) ||
+            (isHan(token) && names.some((name) => name.includes(token))),
+        )
+      )
+        return AROUND;
+      if (query.length > 1 && names.some((name) => name.includes(query))) return INSIDE;
+    };
+    return entries.flatMap((entry) => {
+      const fit = fitOf(entry);
+      return fit === undefined
+        ? []
+        : [
+            {
+              key: entry.key,
+              to: entry.to,
+              subject: entry.subject,
+              fit,
+              weight: entry.weight + (fit === WHOLE && entry.names.includes(query) ? entry.prominence : 0),
+            },
+          ];
+    });
+  };
+}

@@ -1,5 +1,5 @@
 import { Converter } from 'opencc-js/cn2t';
-import { partsOf } from '../directory/descriptions.ts';
+import { tradeOf } from '../directory/descriptions.ts';
 import { callingCodes, spaced } from '../directory/phones.ts';
 import type { Cards, Evidence, Names, PageDirectory, PageSubjects } from '../formats.ts';
 import type { Source } from '../load.ts';
@@ -7,18 +7,11 @@ import type { Source } from '../load.ts';
 const convert = Converter({ from: 'cn', to: 'hk' });
 /** Hong Kong orders the word for a carrier the other way round. */
 const traditional = (text: string) => convert(text).replaceAll('運營商', '營運商');
-const namesIn = (tag: string) => new Intl.DisplayNames(tag, { type: 'region' });
-const [names, namesHant] = [namesIn('zh-Hans'), namesIn('zh-Hant-HK')];
 
-/** The page names the place on its own, so the English leaves it out. */
+/** What a brand does, without its place, which the page takes from the regions. */
 function describe(about: string, trades: Record<string, string>): Names {
-  const { place, trade } = partsOf(about);
-  const code = place?.toUpperCase();
-  const zhHant =
-    code && about.startsWith(`${names.of(code)}的`)
-      ? `${namesHant.of(code)}的${traditional(trade)}`
-      : traditional(about);
-  return { name: trades[trade], zh: about, zhHant };
+  const trade = tradeOf(about);
+  return { name: trades[trade], zh: trade, zhHant: traditional(trade) };
 }
 
 function withoutEvidence<Entry extends object>(entry: Entry) {

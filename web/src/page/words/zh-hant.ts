@@ -33,14 +33,16 @@ export const zhHant: Words = {
   unlisted: '沒有網絡在使用這個地址，可能是內網或保留地址。',
 
   kinds: '類別',
+  category: '類別',
   types: '細分',
   empty: '這裏還沒有收錄。',
-  missing:
-    '找不到。可以輸入國家、品牌、域名、電話、國際電話區號、航班編號、機場、SWIFT 代碼、網絡代碼、AS 號碼或 IP 地址。',
+  results: '搜尋結果',
+  missing: '找不到。',
+  wide: '這樣開頭的網絡很多，請繼續輸入。',
   region: '國家和地區',
   brands: (total) => `${number.format(total)} 家`,
   airports: (total) => `${number.format(total)} 個機場`,
-  regions: (total) => `${number.format(total)} 個國家和地區`,
+  regions: (total) => `${number.format(total)} 個地區`,
 
   website: '網站',
   phone: '電話',

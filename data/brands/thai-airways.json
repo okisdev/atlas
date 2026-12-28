@@ -4,7 +4,10 @@
   "zhHant": "泰國航空",
   "category": "lifestyle",
   "type": "airline",
-  "about": "泰航",
+  "about": "泰国的航空公司",
+  "aliases": [
+    "泰航"
+  ],
   "domains": [
     "thaiairways.com"
   ],

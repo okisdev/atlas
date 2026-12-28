@@ -25,13 +25,16 @@ export const zhHans: Words = {
   unlisted: '没有网络在使用这个地址，可能是内网或保留地址。',
 
   kinds: '类别',
+  category: '类别',
   types: '细分',
   empty: '这里还没有收录。',
-  missing: '没有找到。可以输入国家、品牌、域名、电话、国际区号、航班号、机场、SWIFT 代码、网络代码、AS 号或 IP 地址。',
+  results: '搜索结果',
+  missing: '没有找到。',
+  wide: '这样开头的网络很多，请继续输入。',
   region: '国家和地区',
   brands: (total) => `${number.format(total)} 家`,
   airports: (total) => `${number.format(total)} 个机场`,
-  regions: (total) => `${number.format(total)} 个国家和地区`,
+  regions: (total) => `${number.format(total)} 个地区`,
 
   website: '网站',
   phone: '电话',

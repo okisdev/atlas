@@ -1,97 +1,105 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { Button } from '@mokiea/react/button';
+import { BuildingIcon, NetworkIcon } from '@mokiea/react/icon';
 import { useEffect, useState } from 'react';
+import { readAddress } from '../lookup/address.ts';
+import { type Holder, holderAt } from '../lookup/tables.ts';
+import { readTable } from '../search/read.ts';
 import { placeName } from './directory.ts';
 import { useWords } from './language.ts';
-import { Mark } from './mark.tsx';
-import { Fact, Go } from './panel.tsx';
-import type { Route } from './route.ts';
+import { Sign } from './mark.tsx';
+import { Failed, Looking, None } from './none.tsx';
+import { BrandRow, Fact, Head, PlaceRow, type Shared } from './panel.tsx';
 
-interface Answer {
-  ip: string;
-  country: string | null;
-  asn: number | null;
-  network: string | null;
-  carrier: string | null;
-  service: string | null;
+/** What a file says about the open page, and a way to ask again. */
+export interface Asked<T> {
+  value?: T;
+  failed: boolean;
+  retry: () => void;
 }
 
-/** An address that is written out in full. Half of one could still become a name or a number. */
-export const addressIn = (query: string) => {
-  const text = query.trim().replace(/^\[(.*)\]$/, '$1');
-  if (/^(\d{1,3}\.){3}\d{1,3}$/.test(text))
-    return text.split('.').every((part) => Number(part) < 256) ? text.split('.').map(Number).join('.') : undefined;
-  return text.includes(':') && /^[\da-f:.]+$/i.test(text) && URL.canParse(`http://[${text}]`)
-    ? text.toLowerCase()
-    : undefined;
-};
+/** Reads the answer for a key, and forgets it when the key changes. */
+export function useAsked<T>(key: string | undefined, read: (key: string) => Promise<T>): Asked<T> {
+  const [attempt, setAttempt] = useState(0);
+  const [answer, setAnswer] = useState<{ key: string; value?: T }>();
+  useEffect(() => {
+    if (!key) return;
+    let left = false;
+    setAnswer((before) => (before?.key === key && before.value !== undefined ? before : undefined));
+    read(key).then(
+      (value) => left || setAnswer({ key, value }),
+      () => left || setAnswer({ key }),
+    );
+    return () => {
+      left = true;
+    };
+  }, [key, attempt, read]);
+  const own = answer?.key === key ? answer : undefined;
+  return { value: own?.value, failed: Boolean(own) && own!.value === undefined, retry: () => setAttempt(attempt + 1) };
+}
+
+export async function readHolder(ip: string): Promise<Holder> {
+  const address = readAddress(ip);
+  const holder = address && (await holderAt(address, readTable));
+  if (!holder) throw new Error(`${ip}: no answer`);
+  return holder;
+}
+
+export function Waiting({ failed, retry }: Pick<Asked<unknown>, 'failed' | 'retry'>) {
+  const words = useWords();
+  return failed ? <Failed action={words.retry} onAction={retry} /> : <Looking />;
+}
 
 /** Where an address is and who runs it. */
 export function Address({
   ip,
+  asked,
   directory,
-  onPick,
-}: {
-  ip: string;
-  directory: Directory;
-  onPick: (route: Route) => void;
-}) {
+  go,
+}: Pick<Shared, 'go'> & { ip: string; asked: Asked<Holder>; directory: Directory }) {
   const words = useWords();
-  const [attempt, setAttempt] = useState(0);
-  const [answer, setAnswer] = useState<Answer | 'failed'>();
-  useEffect(() => {
-    const leaving = new AbortController();
-    setAnswer(undefined);
-    fetch(`/ip/${ip}`, { signal: AbortSignal.any([leaving.signal, AbortSignal.timeout(10_000)]) })
-      .then((response) => (response.ok ? response.json() : Promise.reject(response)))
-      .then(setAnswer, () => leaving.signal.aborted || setAnswer('failed'));
-    return () => leaving.abort();
-  }, [ip, attempt]);
-  if (!answer)
-    return (
-      <p className="none" role="status">
-        {words.looking}
-      </p>
-    );
-  if (answer === 'failed')
-    return (
-      <p className="none">
-        {words.failed}
-        <Button onClick={() => setAttempt(attempt + 1)}>{words.retry}</Button>
-      </p>
-    );
-  const { country, asn, network } = answer;
-  const brands = [...new Set([answer.service, answer.carrier])].flatMap((id) =>
-    directory.brands.filter((brand) => brand.id === id),
-  );
-  if (!country && !asn && !brands.length) return <p className="none">{words.unlisted}</p>;
+  const { value: holder } = asked;
+  const { country, asn, network } = holder ?? {};
+  const brands = holder
+    ? [...new Set([holder.service, holder.carrier])].flatMap((id) =>
+        directory.brands.filter((brand) => brand.id === id),
+      )
+    : [];
   return (
     <>
-      <ul className="rows">
-        {brands.map((brand) => (
-          <li key={brand.id}>
-            <Go
-              to={{ id: brand.id, place: country && brand.regions.includes(country) ? country : undefined }}
-              go={onPick}
-            >
-              <Mark brand={brand} size={24} />
-              <b>{brand[words.field]}</b>
-            </Go>
-          </li>
-        ))}
-        {country && (
-          <li>
-            <Go to={{ place: country }} go={onPick}>
-              <b>{placeName(country, words)}</b>
-              <small>{words.region}</small>
-            </Go>
-          </li>
-        )}
-      </ul>
-      <dl className="facts">
-        <Fact label={words.network} values={network ? [network] : []} />
-        <Fact label={words.asNumber} values={asn ? [`AS${asn}`] : []} />
-      </dl>
+      <Head
+        title={ip}
+        mark={
+          <Sign>
+            <NetworkIcon />
+          </Sign>
+        }
+        note={country ? placeName(country, words) : undefined}
+        go={go}
+      />
+      {!holder ? (
+        <Waiting {...asked} />
+      ) : !country && !asn ? (
+        <None sign={<NetworkIcon />}>{words.unlisted}</None>
+      ) : (
+        <>
+          <dl className="facts">
+            <Fact sign={<BuildingIcon />} label={words.network} values={network ? [network] : []} />
+            <Fact sign={<NetworkIcon />} label={words.asNumber} values={asn ? [`AS${asn}`] : []} />
+          </dl>
+          <ul className="rows">
+            {brands.map((brand) => (
+              <BrandRow
+                key={brand.id}
+                brand={brand}
+                place={country && brand.regions.includes(country) ? country : undefined}
+                directory={directory}
+                go={go}
+              />
+            ))}
+            {country && <PlaceRow place={country} go={go} />}
+          </ul>
+        </>
+      )}
     </>
   );
 }
