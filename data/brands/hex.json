@@ -3,11 +3,10 @@
   "zh": "Hex",
   "zhHant": "Hex",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "hex.pm",
     "repo.hex.pm"
-  ],
-  "regions": [
-    "pm"
   ]
 }

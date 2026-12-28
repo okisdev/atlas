@@ -3,6 +3,8 @@
   "zh": "Linux Containers",
   "zhHant": "Linux Containers",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "images.linuxcontainers.org",
     "linuxcontainers.org"

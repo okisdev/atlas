@@ -3,6 +3,8 @@
   "zh": "国广视听",
   "zhHant": "國廣視聽",
   "category": "video",
+  "type": "streaming",
+  "about": "网络电视",
   "domains": [
     "cibntv.net"
   ]

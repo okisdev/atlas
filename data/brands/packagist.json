@@ -3,6 +3,8 @@
   "zh": "Packagist",
   "zhHant": "Packagist",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "packagist.org"
   ]

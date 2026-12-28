@@ -4,6 +4,8 @@
   "zhHant": "百度",
   "owner": "baidu",
   "category": "platform",
+  "type": "software",
+  "about": "搜索",
   "domains": [
     "baidu.com",
     "baidustatic.com",

@@ -4,6 +4,8 @@
   "zhHant": "UC 瀏覽器",
   "owner": "alibaba",
   "category": "platform",
+  "type": "software",
+  "about": "浏览器",
   "domains": [
     "shuqireader.com",
     "uc.cn",

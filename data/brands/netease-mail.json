@@ -4,6 +4,8 @@
   "zhHant": "網易郵箱",
   "owner": "netease",
   "category": "productivity",
+  "type": "software",
+  "about": "邮箱",
   "domains": [
     "126.com",
     "mail.163.com",

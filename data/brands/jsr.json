@@ -3,6 +3,8 @@
   "zh": "JSR",
   "zhHant": "JSR",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "jsr.io"
   ]

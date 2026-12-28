@@ -3,6 +3,8 @@
   "zh": "极光推送",
   "zhHant": "極光推送",
   "category": "platform",
+  "type": "software",
+  "about": "推送服务",
   "domains": [
     "jpush.cn",
     "jpush.io"

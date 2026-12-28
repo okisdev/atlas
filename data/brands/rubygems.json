@@ -3,6 +3,8 @@
   "zh": "RubyGems",
   "zhHant": "RubyGems",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "index.rubygems.org",
     "rubygems.org"

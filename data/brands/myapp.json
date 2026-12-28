@@ -4,6 +4,8 @@
   "zhHant": "應用寶",
   "owner": "tencent",
   "category": "platform",
+  "type": "software",
+  "about": "应用商店",
   "domains": [
     "myapp.com"
   ]

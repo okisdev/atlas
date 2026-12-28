@@ -3,6 +3,8 @@
   "zh": "个推",
   "zhHant": "個推",
   "category": "platform",
+  "type": "software",
+  "about": "推送服务",
   "domains": [
     "getui.com",
     "getui.net"

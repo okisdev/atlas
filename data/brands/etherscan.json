@@ -3,6 +3,8 @@
   "zh": "Etherscan",
   "zhHant": "Etherscan",
   "category": "finance",
+  "type": "crypto",
+  "about": "区块浏览器",
   "domains": [
     "etherscan.io"
   ]

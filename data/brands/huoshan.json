@@ -4,6 +4,8 @@
   "zhHant": "抖音火山版",
   "owner": "bytedance",
   "category": "video",
+  "type": "streaming",
+  "about": "短视频",
   "domains": [
     "huoshan.com",
     "huoshanimg.com"

@@ -4,6 +4,8 @@
   "zhHant": "MSN",
   "owner": "microsoft",
   "category": "news",
+  "type": "news",
+  "about": "门户",
   "domains": [
     "msn.com"
   ]

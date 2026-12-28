@@ -3,6 +3,8 @@
   "zh": "crates.io",
   "zhHant": "crates.io",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "crates.io"
   ]

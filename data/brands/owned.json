@@ -3,6 +3,7 @@
   "zh": "自有服务",
   "zhHant": "自有服務",
   "category": "developer",
+  "type": "software",
   "domains": [
     "harisfox.com",
     "okis.dev",

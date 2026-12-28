@@ -3,6 +3,8 @@
   "zh": "Kubernetes",
   "zhHant": "Kubernetes",
   "category": "developer",
+  "type": "software",
+  "about": "容器编排",
   "domains": [
     "dl.k8s.io",
     "k8s.io"

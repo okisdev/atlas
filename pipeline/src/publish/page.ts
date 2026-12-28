@@ -3,6 +3,7 @@ import { tradeOf } from '../directory/descriptions.ts';
 import { callingCodes, spaced } from '../directory/phones.ts';
 import type { Cards, Evidence, Names, PageDirectory, PageSubjects } from '../formats.ts';
 import type { Source } from '../load.ts';
+import { needsPlate } from './plates.ts';
 
 const convert = Converter({ from: 'cn', to: 'hk' });
 /** Hong Kong orders the word for a carrier the other way round. */
@@ -33,6 +34,11 @@ export function buildPage(
           { file, total: String(content).split('\n').length - 1 },
         ]),
     );
+  const plates = new Set(
+    [...files]
+      .filter(([path, content]) => /^icons\/.*(?<!\.mono)\.(svg|png)$/.test(path) && needsPlate(content))
+      .map(([path]) => path),
+  );
   const owned = [ranges('carriers'), ranges('services')];
   const { books }: Cards = JSON.parse(String(files.get('contacts/cards.json')));
   const carried = new Map<string, string[]>();
@@ -55,6 +61,7 @@ export function buildPage(
         domains,
         type,
         icon,
+        plate: (icon && plates.has(icon)) || undefined,
         about: about ? describe(about, directory.trades) : undefined,
         regions: [
           ...new Set([

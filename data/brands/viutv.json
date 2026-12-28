@@ -4,6 +4,8 @@
   "zhHant": "ViuTV",
   "owner": "pccw",
   "category": "video",
+  "type": "streaming",
+  "about": "电视",
   "domains": [
     "viu.tv"
   ]

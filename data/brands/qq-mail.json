@@ -4,6 +4,8 @@
   "zhHant": "QQ 郵箱",
   "owner": "tencent",
   "category": "productivity",
+  "type": "software",
+  "about": "邮箱",
   "domains": [
     "foxmail.com",
     "mail.qq.com",

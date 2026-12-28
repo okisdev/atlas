@@ -3,6 +3,8 @@
   "zh": "OpenStreetMap",
   "zhHant": "OpenStreetMap",
   "category": "lifestyle",
+  "type": "software",
+  "about": "地图",
   "domains": [
     "openstreetmap.org"
   ]

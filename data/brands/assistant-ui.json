@@ -3,6 +3,8 @@
   "zh": "assistant-ui",
   "zhHant": "assistant-ui",
   "category": "developer",
+  "type": "software",
+  "about": "界面组件",
   "domains": [
     "assistant-api.com",
     "assistant-billing.dev",

@@ -4,6 +4,8 @@
   "zhHant": "Apple 軟件更新",
   "owner": "apple",
   "category": "platform",
+  "type": "software",
+  "about": "系统更新",
   "domains": [
     "mesu.apple.com",
     "swcdn.apple.com",

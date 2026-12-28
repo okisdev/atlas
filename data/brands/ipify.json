@@ -3,6 +3,8 @@
   "zh": "ipify",
   "zhHant": "ipify",
   "category": "developer",
+  "type": "software",
+  "about": "开发工具",
   "domains": [
     "ipify.org"
   ]

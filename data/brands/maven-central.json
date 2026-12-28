@@ -3,6 +3,8 @@
   "zh": "Maven Central",
   "zhHant": "Maven Central",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "repo.maven.apache.org",
     "repo1.maven.org"

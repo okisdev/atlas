@@ -3,6 +3,8 @@
   "zh": "shadcn/ui",
   "zhHant": "shadcn/ui",
   "category": "developer",
+  "type": "software",
+  "about": "界面组件",
   "domains": [
     "shadcn.com"
   ]

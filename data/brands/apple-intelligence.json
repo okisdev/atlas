@@ -4,6 +4,7 @@
   "zhHant": "Apple 智能",
   "owner": "apple",
   "category": "ai",
+  "type": "ai",
   "domains": [
     "apple-relay.apple.com",
     "apple-relay.cloudflare.com",

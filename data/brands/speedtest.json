@@ -3,6 +3,8 @@
   "zh": "Speedtest",
   "zhHant": "Speedtest",
   "category": "platform",
+  "type": "software",
+  "about": "测速",
   "domains": [
     "ookla.com",
     "speedtest.net",

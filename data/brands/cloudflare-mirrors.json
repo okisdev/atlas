@@ -3,6 +3,8 @@
   "zh": "Cloudflare 镜像",
   "zhHant": "Cloudflare 鏡像",
   "category": "cloud",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "cloudflaremirrors.com"
   ]
