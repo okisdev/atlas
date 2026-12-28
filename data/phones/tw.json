@@ -122,5 +122,125 @@
       "source": "https://www.homeplus.net.tw/cable/contact",
       "checked": "2026-12-27"
     }
+  ],
+  "ever-rich": [
+    {
+      "number": "0800098668",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.everrich.com/tw/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "ipass-tw": [
+    {
+      "number": "077912000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.i-pass.com.tw/Inquire/Index",
+      "checked": "2026-12-28"
+    }
+  ],
+  "uni-president": [
+    {
+      "number": "0800037520",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.uni-president.com.tw/other_service/contact.asp",
+      "checked": "2026-12-28"
+    }
+  ],
+  "mandarin-airlines": [
+    {
+      "number": "024128008",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mandarin-airlines.com/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "china-airlines": [
+    {
+      "number": "024129000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.china-airlines.com/hk/zh/prepare-for-the-fly/support/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "taipei-metro": [
+    {
+      "number": "0225363001",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.metro.taipei/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "taishin-bank": [
+    {
+      "number": "0800023123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.taishinbank.com.tw/TSB/customer-service-center/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "watsons": [
+    {
+      "number": "0800051148",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.watsons.com.tw/contactUs",
+      "checked": "2026-12-28"
+    }
+  ],
+  "esun-bank": [
+    {
+      "number": "0800301313",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.esunbank.com/zh-tw/about/customer-service",
+      "checked": "2026-12-28"
+    }
+  ],
+  "taiwan-railway": [
+    {
+      "number": "0800765888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.railway.gov.tw/tra-tip-web/tip",
+      "checked": "2026-12-28"
+    }
+  ],
+  "thsr": [
+    {
+      "number": "0240663000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.thsrc.com.tw/ArticleContent/AFAC38BD-AC68-419A-9B7F-E5C0EBCE3CE8",
+      "checked": "2026-12-28"
+    }
+  ],
+  "line-pay": [
+    {
+      "number": "0266315166",
+      "use": [
+        "support"
+      ],
+      "source": "https://pay.line.me/portal/tw/ipo/contact",
+      "checked": "2026-12-28"
+    }
   ]
 }

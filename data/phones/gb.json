@@ -554,5 +554,315 @@
       "source": "https://uw.co.uk/help/making-a-complaint",
       "checked": "2026-12-27"
     }
+  ],
+  "barclays": [
+    {
+      "number": "03457345345",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.barclays.co.uk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "beryl": [
+    {
+      "number": "02030035044",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.beryl.cc/contact",
+      "checked": "2026-12-28"
+    }
+  ],
+  "bt": [
+    {
+      "number": "03301234150",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bt.com/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "british-gas": [
+    {
+      "number": "03332029802",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.britishgas.co.uk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "coyne-airways": [
+    {
+      "number": "02076056860",
+      "use": [
+        "support"
+      ],
+      "source": "https://coyneair.com/contact",
+      "checked": "2026-12-28"
+    }
+  ],
+  "dulux": [
+    {
+      "number": "03332227171",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dulux.co.uk/en/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "community-fibre": [
+    {
+      "number": "08000820770",
+      "use": [
+        "support"
+      ],
+      "source": "https://help.communityfibre.co.uk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "evri": [
+    {
+      "number": "03308085456",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.evri.com/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "cityfibre": [
+    {
+      "number": "08000836160",
+      "use": [
+        "support"
+      ],
+      "source": "https://cityfibre.com/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "imperial": [
+    {
+      "number": "02075895111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.imperial.ac.uk/study/help-centre/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "isles-of-scilly-skybus": [
+    {
+      "number": "01736334220",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.islesofscilly-travel.co.uk/contact/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "interflora": [
+    {
+      "number": "03330033588",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.interflora.co.uk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "gamma-gb": [
+    {
+      "number": "03330140000",
+      "use": [
+        "support"
+      ],
+      "source": "https://gammagroup.co/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "jet2": [
+    {
+      "number": "03333000042",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.jet2.com/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "loganair": [
+    {
+      "number": "03448002855",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.loganair.co.uk/contactus/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "john-lewis": [
+    {
+      "number": "03456100329",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.johnlewis.com/customer-services/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "lyddair": [
+    {
+      "number": "01797322207",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lyddair.com/contact-us.html",
+      "checked": "2026-12-28"
+    }
+  ],
+  "lloyds": [
+    {
+      "number": "03453000000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lloydsbank.com/help-guidance/call-us.html",
+      "checked": "2026-12-28"
+    }
+  ],
+  "lse": [
+    {
+      "number": "02074057686",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lse.ac.uk/find-support",
+      "checked": "2026-12-28"
+    }
+  ],
+  "monzo": [
+    {
+      "number": "08008021281",
+      "use": [
+        "support"
+      ],
+      "source": "https://monzo.com/money-worries",
+      "checked": "2026-12-28"
+    }
+  ],
+  "lycamobile-gb": [
+    {
+      "number": "02071320322",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lycamobile.co.uk/en/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "poundland": [
+    {
+      "number": "03332341877",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.poundland.co.uk/pages/contact",
+      "checked": "2026-12-28"
+    }
+  ],
+  "next": [
+    {
+      "number": "03337778000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.next.co.uk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "sky-gb": [
+    {
+      "number": "03337591018",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sky.com/help/articles/contacting-sky",
+      "checked": "2026-12-28"
+    }
+  ],
+  "octopus-energy": [
+    {
+      "number": "08081641088",
+      "use": [
+        "support"
+      ],
+      "source": "https://octopus.energy/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "premier-inn": [
+    {
+      "number": "03330038101",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.premierinn.com/gb/en/faq.html",
+      "checked": "2026-12-28"
+    }
+  ],
+  "wireless-logic": [
+    {
+      "number": "03300563300",
+      "use": [
+        "support"
+      ],
+      "source": "https://wirelesslogic.com/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "pod-point": [
+    {
+      "number": "02072474114",
+      "use": [
+        "support"
+      ],
+      "source": "https://podenergy.com/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "tui-airways": [
+    {
+      "number": "02034512688",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.tui.co.uk/shop-finder?vlid=opti_contact_us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "west-atlantic": [
+    {
+      "number": "02476882630",
+      "use": [
+        "support"
+      ],
+      "source": "https://westatlantic.eu/contact/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "tango-extend": [
+    {
+      "number": "01133971100",
+      "use": [
+        "support"
+      ],
+      "source": "https://tango-networks.com/contact",
+      "checked": "2026-12-28"
+    }
   ]
 }
