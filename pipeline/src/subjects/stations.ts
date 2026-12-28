@@ -3,7 +3,7 @@ import { isId, isText, nameError } from '../directory/validation.ts';
 import type { Station } from '../formats.ts';
 import { positionError, type Subject } from './subject.ts';
 
-const types = ['railway', 'metro', 'light-rail'];
+export const stationTypes = ['railway', 'metro', 'light-rail'];
 
 export const stations: Subject<Station> = {
   brand: { of: () => undefined },
@@ -23,7 +23,7 @@ export const stations: Subject<Station> = {
       if (code !== undefined && code.toLowerCase() !== key)
         fail(`${where}: the key of a station with a code is its code`);
       if (code !== undefined && !/^[A-Z0-9]{3}$/.test(code)) fail(`${where}: ${code} is not a station code`);
-      if (!types.includes(type)) fail(`${where}: type is one of ${types.join(', ')}`);
+      if (!stationTypes.includes(type)) fail(`${where}: type is one of ${stationTypes.join(', ')}`);
       const error = nameError(entry) ?? positionError(position);
       if (error) fail(`${where}: ${error}`);
       if (local !== undefined && !isText(local)) fail(`${where}: local is one line of text`);

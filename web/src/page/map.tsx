@@ -8,7 +8,7 @@ import {
 } from 'maplibre-gl';
 import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useRef, useState } from 'react';
-import type { Airport, Names, PageStation as Station } from 'atlas-pipeline/formats';
+import type { Airport, Names, Station } from 'atlas-pipeline/formats';
 import { placeName, sizeOf } from './directory.ts';
 import type { Stay } from './hotels.tsx';
 import type { Kind } from './kinds.ts';
@@ -50,7 +50,8 @@ interface WorldMapProps {
   /** The open point: an airport, a hotel, a city or where an address is. */
   spot: Spot | undefined;
   onAirport: (airport: Airport) => void;
-  stations: Station[];
+  /** The stations of the open place, once they are here. */
+  stations: Station[] | undefined;
   onStation: (station: Station) => void;
   /** The hotels of the open brand, once they are here. */
   hotels: Stay[] | undefined;
@@ -158,7 +159,7 @@ export default function WorldMap({
         dark.matches ? DARK : LIGHT,
         pointsOf(latest.current.totals, latest.current.counted, latest.current.words),
         airportsOf(latest.current.airports),
-        stationsOf(latest.current.stations),
+        stationsOf(latest.current.stations ?? []),
         latest.current.words,
       );
     const created = new MapLibre({
@@ -215,7 +216,7 @@ export default function WorldMap({
       const airport = iata && airports.find((airport) => airport.iata === iata);
       if (airport) return () => onAirport(airport);
       const stop = codeUnder(event, 'station');
-      const station = stop && stations.find(({ id }) => id === stop);
+      const station = stop && stations?.find(({ id }) => id === stop);
       return station ? () => onStation(station) : undefined;
     };
     created.on('mousemove', (event) => {
@@ -280,6 +281,9 @@ export default function WorldMap({
   useEffect(() => {
     if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(spotOf(spot));
   }, [map, ready, spot]);
+  useEffect(() => {
+    if (ready) void map!.getSource<GeoJSONSource>('stations')?.setData(stationsOf(stations ?? []));
+  }, [map, ready, stations]);
   useEffect(() => {
     if (ready) void map!.getSource<GeoJSONSource>('hotels')?.setData(hotelsOf(hotels ?? []));
   }, [map, ready, hotels]);

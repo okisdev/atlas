@@ -3,7 +3,7 @@ import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import type { Hit } from '../search/hit.ts';
 import { createSearch, ranked } from '../search/index.ts';
 import { isAddress, type Live, liveReader } from '../search/live.ts';
-import { institutionsAt, organizationNames, readNumberTable, readTable } from '../search/read.ts';
+import { institutionsAt, organizationNames, readNumberTable, readTable, stationNames } from '../search/read.ts';
 import { isQuery } from '../search/text.ts';
 
 export interface Found {
@@ -24,7 +24,9 @@ export function useFound(directory: Directory | undefined, query: string): Found
   const text = useDeferredValue(query);
   const search = useMemo(() => directory && createSearch(directory), [directory]);
   const read = useMemo(
-    () => directory && liveReader(directory, { readTable, readNumberTable, institutionsAt, organizationNames }),
+    () =>
+      directory &&
+      liveReader(directory, { readTable, readNumberTable, institutionsAt, organizationNames, stationNames }),
     [directory],
   );
   const known = useMemo(() => (search && isQuery(text) ? search(text) : NONE), [search, text]);

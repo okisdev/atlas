@@ -11,6 +11,7 @@ import { data } from '../paths.ts';
 import type { OrganizationKind } from '../formats.ts';
 import type { RawOrganization } from '../organizations.ts';
 import { round } from './crawl.ts';
+import { ask, last } from './wikidata.ts';
 
 /** A record of the Research Organization Registry. */
 export interface Registered {
@@ -29,7 +30,7 @@ export interface Known {
   classes: string[];
   gone?: boolean;
   position?: [number, number];
-  labels: Partial<Record<'zh' | 'zh-hans' | 'zh-hant' | 'zh-hk', string>>;
+  labels: Partial<Record<'zh' | 'zh-hans' | 'zh-hant' | 'zh-hk' | 'zh-tw', string>>;
   /** How many wikis write about it, which puts them in order. */
   links: number;
 }
@@ -64,9 +65,6 @@ export const kinds: Record<OrganizationKind, Kind> = {
 
 const releases = 'https://api.github.com/repos/ror-community/ror-data/contents';
 const dump = 'https://raw.githubusercontent.com/ror-community/ror-data/main/';
-const wikidata = 'https://query.wikidata.org/sparql';
-/** Wikidata wants to know which program asks. */
-const agent = 'atlas-directory/1.0';
 const batch = 350;
 const largestChange = 0.2;
 /** Kilometers from the city that the registry names, beyond which a position is not that of the organization. */
@@ -76,25 +74,6 @@ const toTraditional = Traditional({ from: 'cn', to: 'hk' });
 const toSimplified = Simplified({ from: 'hk', to: 'cn' });
 const tidy = (text: string) => text.replace(/[\s|]+/g, ' ').trim();
 const isHan = (text: string) => /\p{Script=Han}/u.test(text) && !/[\p{Script=Hiragana}\p{Script=Katakana}]/u.test(text);
-
-type Binding = Record<string, { value: string } | undefined>;
-async function ask(query: string, tries = 4): Promise<Binding[]> {
-  const response = await fetch(wikidata, {
-    method: 'POST',
-    headers: {
-      accept: 'application/sparql-results+json',
-      'content-type': 'application/x-www-form-urlencoded',
-      'user-agent': agent,
-    },
-    body: `query=${encodeURIComponent(query)}`,
-    signal: AbortSignal.timeout(70_000),
-  }).catch(() => undefined);
-  if (response?.ok) return ((await response.json()) as { results: { bindings: Binding[] } }).results.bindings;
-  if (!tries) throw new Error(`Wikidata: ${response ? `HTTP ${response.status}` : 'no answer'}`);
-  await new Promise((resolve) => setTimeout(resolve, (5 - tries) * 5000));
-  return ask(query, tries - 1);
-}
-const last = (address = '') => address.slice(address.lastIndexOf('/') + 1);
 
 async function knownOf(items: string[]) {
   const known = new Map<string, Known>();
@@ -141,11 +120,13 @@ export const itemOf = ({ external_ids }: Pick<Registered, 'external_ids'>) => {
 /** The Chinese names, from the registry or Wikidata. One script is turned into the other when only one is known. */
 export function chineseOf({ names }: Pick<Registered, 'names'>, labels: Known['labels'], region: string) {
   const own = names.find(({ lang, value }) => lang?.startsWith('zh') && isHan(value))?.value;
-  const written = [labels['zh-hans'], labels.zh, own, labels['zh-hant'], labels['zh-hk']].filter(
+  const written = [labels['zh-hans'], labels.zh, own, labels['zh-hant'], labels['zh-hk'], labels['zh-tw']].filter(
     (name): name is string => Boolean(name) && isHan(name!),
   );
   const abroad = ['hk', 'mo', 'tw'].includes(region);
-  const traditional = [labels['zh-hk'], labels['zh-hant'], abroad ? own : undefined].find(
+  /* The plain label is in either script. */
+  const plain = labels.zh && toSimplified(labels.zh) !== labels.zh ? labels.zh : undefined;
+  const traditional = [labels['zh-hk'], labels['zh-hant'], labels['zh-tw'], plain, abroad ? own : undefined].find(
     (name) => name && isHan(name),
   );
   if (!written.length) return undefined;

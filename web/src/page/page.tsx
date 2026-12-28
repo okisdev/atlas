@@ -20,7 +20,9 @@ import { brandsOf, HotelCard, readHotels } from './hotels.tsx';
 import { useKeys } from './keys.ts';
 import { AIRPORT, ALL_KINDS, kindOf, ORGANIZATIONS, PUBLIC, RAILWAY, TRAVEL } from './kinds.ts';
 import { choose, useWords } from './language.ts';
-import { AirportCard, CityCard, Kinds, Listing, Profile, StationCard } from './panel.tsx';
+import { AirportCard, CityCard, Kinds, Listing, Profile } from './panel.tsx';
+import { StationCard } from './stations.tsx';
+import { stationsAt } from '../search/read.ts';
 import { Failed, Looking, None } from './none.tsx';
 import { pointOf, readShops, StoreCard } from './stores.tsx';
 import { useQuery } from './query.ts';
@@ -86,11 +88,16 @@ export function Page() {
     () => (here.city ? directory?.cities.find(({ id }) => id === here.city) : undefined),
     [directory, here.city],
   );
-  const station = useMemo(
-    () => (here.station ? directory?.stations.find(({ id }) => id === here.station) : undefined),
-    [directory, here.station],
-  );
   const kind = ALL_KINDS.find(({ id }) => id === here.kind);
+  const stops = useAsked(
+    here.place &&
+      directory?.stations[here.place] &&
+      (here.station || here.city || (kind === TRAVEL && !brand && !airport && (!here.type || here.type === RAILWAY)))
+      ? here.place
+      : undefined,
+    stationsAt,
+  );
+  const station = here.station ? stops.value?.find(({ id }) => id === here.station) : undefined;
   const ip = here.ip && readAddress(here.ip)?.ip;
   const bic = here.bic && /^[A-Z\d]{4}[A-Z]{2}[A-Z\d]{2}$/.test(here.bic) ? here.bic : undefined;
   const number = here.number && /^[1-9]\d{2,14}$/.test(here.number) ? here.number : undefined;
@@ -153,7 +160,8 @@ export function Page() {
     if (kind === TRAVEL && (!here.type || here.type === AIRPORT))
       for (const { region } of directory.airports) count(region);
     if (kind === TRAVEL && (!here.type || here.type === RAILWAY))
-      for (const { region } of directory.stations) count(region);
+      for (const [region, total] of Object.entries(directory.stations))
+        counts.set(region, (counts.get(region) ?? 0) + total);
     for (const { kind: name, type } of ORGANIZATIONS)
       if (kind === PUBLIC && (!here.type || here.type === type))
         for (const [region, total] of Object.entries(directory.organizations[name]))
@@ -247,10 +255,10 @@ export function Page() {
     <OrganizationCard {...shared} set={set} id={member} place={here.place} asked={organizations} />
   ) : airport ? (
     <AirportCard {...shared} airport={airport} />
-  ) : station ? (
-    <StationCard {...shared} station={station} />
+  ) : here.station && here.place ? (
+    <StationCard {...shared} id={here.station} place={here.place} asked={stops} />
   ) : city ? (
-    <CityCard {...shared} city={city} />
+    <CityCard {...shared} city={city} stops={stops} />
   ) : brand && hotel ? (
     <HotelCard {...shared} brand={brand} hotel={hotel} />
   ) : brand && shop ? (
@@ -258,7 +266,7 @@ export function Page() {
   ) : brand ? (
     <Profile {...shared} brand={brand} hotels={hotels} shops={shops} />
   ) : kind ? (
-    <Listing {...shared} kind={kind} />
+    <Listing {...shared} kind={kind} stops={stops} />
   ) : (
     (here.place || active) && <Kinds {...shared} />
   );
@@ -302,7 +310,7 @@ export function Page() {
           counted={Boolean(kind) && !brand && !here.place}
           airports={directory.airports}
           spot={spot}
-          stations={directory.stations}
+          stations={stops.value}
           onStation={({ region, id }) => visit({ place: region, station: id })}
           hotels={shopPoints ?? hotels.value ?? sites}
           onHotel={({ region, brand: id, id: code }) =>

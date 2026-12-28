@@ -8,6 +8,7 @@ import type { OrganizationKind } from './formats.ts';
 import { loadOrganizations, organizationKinds } from './organizations.ts';
 import { loadRouting } from './routing/load.ts';
 import { loadUpstreams } from './sources.ts';
+import { loadStations } from './stations.ts';
 import { loadSubjects } from './subjects/index.ts';
 
 export type Source = ReturnType<typeof loadSource>;
@@ -25,6 +26,7 @@ export function loadSource(data: string) {
       loadOrganizations(data, name, { brands: directory.brands, cities: subjects.cities }, type, checks),
     ]),
   ) as Record<OrganizationKind, ReturnType<typeof loadOrganizations>>;
+  const stations = loadStations(data, subjects.stations, subjects.cities, checks);
   const ids = new Set(directory.brands.map(({ id }) => id));
   for (const path of networks.keys()) {
     const [kind, id] = path.split('/');
@@ -34,5 +36,5 @@ export function loadSource(data: string) {
   const routing = loadRouting(join(data, 'routing'), directory.brands, networks, checks);
   const upstreams = loadUpstreams(data, checks);
   checks.finish();
-  return { upstreams, directory, subjects, bics, hotels, networks, numbers, organizations, routing };
+  return { upstreams, directory, subjects, bics, hotels, networks, numbers, organizations, stations, routing };
 }

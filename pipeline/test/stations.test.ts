@@ -1,5 +1,6 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { type Classes, entryOf, type Known, merged } from '../src/refresh/stations.ts';
 import { load, sample } from './sample.ts';
 
 test('a station refers to its city and is found by its code', () => {
@@ -19,3 +20,70 @@ for (const [name, change, message] of [
     assert.throws(() => load(files), message);
   });
 }
+
+test('Wikidata adds stations to those listed by hand, the best known first', () => {
+  const files = sample();
+  files['stations/hk.json'].adm.wikidata = 'Q1';
+  const own = { type: 'metro', name: 'Example', position: [126.9, 37.5] };
+  files['generated/stations/hk.json'] = { q1: { links: 9 } };
+  files['generated/stations/kr.json'] = { q2: { ...own, links: 3 }, q3: { ...own, zh: '例', zhHant: '例', links: 12 } };
+  const { all, places } = load(files).stations;
+  assert.deepEqual(
+    all.map(({ id }) => id),
+    ['kr-q3', 'hk-adm', 'kr-q2'],
+  );
+  assert.deepEqual([places.get('kr')![1].zh, places.get('kr')![1].wikidata], ['Example', 'Q2']);
+  files['generated/stations/jp.json'] = { q2: { ...own, links: 3 } };
+  assert.throws(() => load(files), /stands in two territories/);
+});
+
+const classes: Classes = {
+  station: new Set(['Q55488', 'Q928830']),
+  metro: new Set(['Q928830']),
+  tram: new Set(['Q3']),
+};
+const known = (own: Partial<Known> = {}): Known => ({
+  classes: ['Q55488'],
+  states: ['Q55654238'],
+  position: [127, 37.5],
+  labels: { en: 'Example Station (Seoul)', ko: '보기역' },
+  links: 2,
+  ...own,
+});
+const read = (own?: Partial<Known>, region = 'kr') => entryOf(known(own), region, classes, '2026-12-28');
+
+test('a station counts when it is open', () => {
+  assert.deepEqual(read(), {
+    type: 'railway',
+    name: 'Example Station',
+    local: '보기역',
+    position: [127, 37.5],
+    links: 2,
+  });
+  assert.equal(read({ classes: ['Q928830'] })?.type, 'metro');
+  assert.equal(read({ states: ['Q11639308'] }), undefined);
+  assert.equal(read({ opened: '2027-03-01' }), undefined);
+  assert.equal(read({ states: [] }), undefined);
+  assert.ok(read({ states: [], coded: true }));
+  assert.equal(read({ states: [], coded: true, gone: true }), undefined);
+  assert.equal(read({ labels: { en: 'Example Signal', ko: '보기신호장' } }), undefined);
+});
+
+test('a tram stop is a station only where light rail is meant', () => {
+  assert.equal(read({ classes: ['Q3'] }), undefined);
+  assert.equal(read({ classes: ['Q3'] }, 'tw')?.type, 'light-rail');
+});
+
+test('stations of one name at one spot are one', () => {
+  const at = (longitude: number, links: number, name = 'Example Station') =>
+    ({ type: 'metro', name, position: [longitude, 37.5], links }) as const;
+  const found = merged([
+    ['Q1', { ...at(127, 1), position: [127, 37.5] }],
+    ['Q2', { ...at(127.002, 5, 'Example metro station'), position: [127.002, 37.5] }],
+    ['Q3', { ...at(128, 1), position: [128, 37.5] }],
+  ]);
+  assert.deepEqual(
+    found.map(([item]) => item),
+    ['Q2', 'Q3'],
+  );
+});
