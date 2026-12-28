@@ -11,6 +11,7 @@ export const empty = (): Files => ({
   'owners.json': {},
   'types.json': [],
   'trades.json': {},
+  'territories.json': {},
   'banks.json': {},
   'icons/shared.json': {},
   'icons/sources.json': {},
@@ -120,6 +121,9 @@ export const sample = (): Files => ({
   'airlines/hk.json': {
     'cathay-pacific': airline({ iata: ['CX'], icao: ['CPA'] }),
     'hk-express': airline({ iata: ['UO'], icao: ['HKE'] }),
+  },
+  'territories.json': {
+    hk: { currencies: ['HKD'], emergency: [{ number: '999' }], plugs: ['G'], voltage: 220, drives: 'left' },
   },
   'cities/hk.json': {
     'hong-kong': { name: 'Hong Kong', zh: '香港', zhHant: '香港', position: [114.1831, 22.3069], wikidata: 'Q8646' },

@@ -11,6 +11,7 @@ Read a whole file once instead of asking for one entry at a time. The files chan
 - [Carriers](https://atlas.harisfox.com/latest/catalog/carriers.json): mobile network codes and AS numbers
 - [Airlines](https://atlas.harisfox.com/latest/catalog/airlines.json): IATA and ICAO codes
 - [Airports](https://atlas.harisfox.com/latest/catalog/airports.json): codes, cities and positions
+- [Territories](https://atlas.harisfox.com/latest/catalog/territories.json): currencies, emergency numbers, sockets and the side of the road
 - [Stations](https://atlas.harisfox.com/latest/catalog/stations.json): railway stations of mainland China and the Shinkansen, and the MTR
 - [Cities](https://atlas.harisfox.com/latest/catalog/cities.json): names in English and Chinese, states and positions
 - [Banks](https://atlas.harisfox.com/latest/catalog/banks.json): SWIFT codes of the listed brands

@@ -25,6 +25,11 @@ export const cityMark = (city: City, { cities }: Directory, { field }: Words) =>
   cities.some((other) => other !== city && other.region === city.region && other[field] === city[field])
     ? city.subdivision
     : undefined;
+/** The emergency numbers of a place, each with the services it reaches when it does not reach all of them. */
+export const emergencyOf = ({ territories }: Directory, place: string, words: Words) =>
+  (territories.find(({ region }) => region === place)?.emergency ?? []).map(({ number, use }) =>
+    use ? `${number} ${use.map((service) => words.services[service]).join(words.comma)}` : number,
+  );
 export const typeName = (type: string | undefined, { types }: Directory, words: Words) =>
   type ? ((words.type as Record<string, string>)[type] ?? types[type]?.[words.field] ?? type) : words.kind.other;
 
