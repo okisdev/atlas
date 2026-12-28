@@ -888,5 +888,585 @@
       "source": "https://www.netvigator.com/eng/aboutus/contact-us.html",
       "checked": "2026-12-27"
     }
+  ],
+  "hutchgo": [
+    {
+      "number": "31630800",
+      "use": [
+        "support"
+      ],
+      "source": "https://WWW.HUTCHGO.COM.hk/zh-hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "wing-on-travel": [
+    {
+      "number": "29288882",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wingontravel.com/customer-service",
+      "checked": "2026-12-28"
+    }
+  ],
+  "starbucks": [
+    {
+      "number": "21011399",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.starbucks.com.hk/en/about-us/customer-service",
+      "checked": "2026-12-28"
+    }
+  ],
+  "wellcome": [
+    {
+      "number": "22991133",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wellcome.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "royal-park-hotel": [
+    {
+      "number": "26012111",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.royalpark.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hzmbus": [
+    {
+      "number": "37533888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hzmbus.com/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "ec-healthcare": [
+    {
+      "number": "21528574",
+      "use": [
+        "support"
+      ],
+      "source": "https://echealthcare.com/our-company/contact-us/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "bossini": [
+    {
+      "number": "23711633",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bossini.com/pages/contact-us?locale=zh-hant",
+      "checked": "2026-12-28"
+    }
+  ],
+  "dyson": [
+    {
+      "number": "30659666",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.dyson.hk/zh-HK/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "prudential-hk": [
+    {
+      "number": "22811333",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.prudential.com.hk/tc/general/contact/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "citysuper": [
+    {
+      "number": "27363866",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.citysuper.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "airsim": [
+    {
+      "number": "83001001",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.airsim.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "axa": [
+    {
+      "number": "28022812",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.axa.com.hk/zh/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hkkf": [
+    {
+      "number": "28156063",
+      "use": [
+        "support"
+      ],
+      "source": "https://hkkf.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "star-ferry": [
+    {
+      "number": "23677065",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.starferry.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hk-sanatorium": [
+    {
+      "number": "25720211",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hksh.com/about-hksh/li-shu-fan-medical-foundation/hong-kong-sanatorium-hospital",
+      "checked": "2026-12-28"
+    }
+  ],
+  "bowtie": [
+    {
+      "number": "30088123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bowtie.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "towngas": [
+    {
+      "number": "28806988",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.towngas.com/en",
+      "checked": "2026-12-28"
+    }
+  ],
+  "german-pool": [
+    {
+      "number": "27732888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.germanpool.com/chi/company/contactus.php",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hk-tramways": [
+    {
+      "number": "25487102",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hktramways.com/en/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "bright-smart": [
+    {
+      "number": "25371371",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.bsgroup.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "onedegree": [
+    {
+      "number": "28869892",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.onedegree.hk/zh-hk",
+      "checked": "2026-12-28"
+    }
+  ],
+  "msig": [
+    {
+      "number": "31226922",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.msig.com.hk/zh-hant",
+      "checked": "2026-12-28"
+    }
+  ],
+  "sun-ferry": [
+    {
+      "number": "21318181",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sunferry.com.hk/zh/sun-ferry/about-us/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "aia": [
+    {
+      "number": "22328888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.aia.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "quality-healthcare": [
+    {
+      "number": "83018301",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.qhms.com/contactus",
+      "checked": "2026-12-28"
+    }
+  ],
+  "broadway-hk": [
+    {
+      "number": "31441889",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.broadwaylifestyle.com/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "cuhk-medical-centre": [
+    {
+      "number": "39466888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cuhkmc.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "wall-street-english": [
+    {
+      "number": "25756888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wallstreetenglish.edu.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "red-box-storage": [
+    {
+      "number": "25561116",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.redboxstorage.com.hk/zh-HK",
+      "checked": "2026-12-28"
+    }
+  ],
+  "mcl-cinemas": [
+    {
+      "number": "24188841",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mclcinema.com/MCLContactUs.aspx",
+      "checked": "2026-12-28"
+    }
+  ],
+  "kwoon-chung": [
+    {
+      "number": "25781178",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kcbh.com.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "midland": [
+    {
+      "number": "23111200",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.midland.com.hk/zh-hk/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "sunflower-travel": [
+    {
+      "number": "27222888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.sunflower.com.hk/app",
+      "checked": "2026-12-28"
+    }
+  ],
+  "samsonite": [
+    {
+      "number": "25925388",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.samsonite.com.hk/en/contactus",
+      "checked": "2026-12-28"
+    }
+  ],
+  "stashaway": [
+    {
+      "number": "24565858",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.stashaway.hk/contact",
+      "checked": "2026-12-28"
+    }
+  ],
+  "aeon": [
+    {
+      "number": "25653656",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.aeonstores.com.hk/contactus",
+      "checked": "2026-12-28"
+    }
+  ],
+  "mpfa": [
+    {
+      "number": "29180102",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.mpfa.org.hk/home/enquiries",
+      "checked": "2026-12-28"
+    }
+  ],
+  "gleneagles-hk": [
+    {
+      "number": "31539000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.gleneagles.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "link-reit": [
+    {
+      "number": "21229000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.linkreit.com/en/contact-us/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "simmons": [
+    {
+      "number": "23784848",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.simmons.com.hk/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "rasonic": [
+    {
+      "number": "28612767",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.shew.com.hk/chinese/contact-us.aspx",
+      "checked": "2026-12-28"
+    }
+  ],
+  "broadway-circuit": [
+    {
+      "number": "23880002",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cinema.com.hk/en",
+      "checked": "2026-12-28"
+    }
+  ],
+  "lung-fung": [
+    {
+      "number": "26684802",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.lungfung.hk/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "swire-properties": [
+    {
+      "number": "28443888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.swireproperties.com/en/contact-us/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hk-electric": [
+    {
+      "number": "28873411",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hkelectric.com/en/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hk-water": [
+    {
+      "number": "28245000",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.wsd.gov.hk/en/contact-us/index.html",
+      "checked": "2026-12-28"
+    }
+  ],
+  "kmb": [
+    {
+      "number": "27454466",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.kmb.hk/en/contact.html",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hongkong-post": [
+    {
+      "number": "29212222",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hongkongpost.hk/en/contact_us/index.html",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hk-transport": [
+    {
+      "number": "28042600",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.td.gov.hk/en/contact_us/index.html",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hk-companies-registry": [
+    {
+      "number": "22349933",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.cr.gov.hk/en/contact/enquiries.htm",
+      "checked": "2026-12-28"
+    }
+  ],
+  "fwd": [
+    {
+      "number": "31233123",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.fwd.com.hk/en/support/contact/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "yf-life": [
+    {
+      "number": "25335555",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.yflife.com/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "empf": [
+    {
+      "number": "1832622",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.empf.org.hk/contactUs?language_id=1",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hk-government": [
+    {
+      "number": "1823",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.1823.gov.hk/en",
+      "checked": "2026-12-28"
+    }
+  ],
+  "sky-shuttle": [
+    {
+      "number": "21089898",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.skyshuttlehk.com/",
+      "checked": "2026-12-28"
+    }
+  ],
+  "ikea": [
+    {
+      "number": "31250888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.ikea.com.hk/en/contact-us",
+      "checked": "2026-12-28"
+    }
+  ],
+  "hkia": [
+    {
+      "number": "21818888",
+      "use": [
+        "support"
+      ],
+      "source": "https://www.hongkongairport.com/en/contact-us/",
+      "checked": "2026-12-28"
+    }
   ]
 }
