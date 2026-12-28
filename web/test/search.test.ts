@@ -19,7 +19,7 @@ for (const [text, wanted, from, within] of [
   ['86', 'place cn', 2, 1],
   ['+85222333000', 'brand hsbc-hk', 9, 10],
   ['22333000', 'brand hsbc-hk', 4, 5],
-  ['+86 95580', 'brand postal-savings-bank-of-china', 7, 20],
+  ['+86 95580', 'brand postal-savings-bank-of-china', 8, 20],
   ['+852', 'place hk', 3, 20],
   ['46000', 'brand china-mobile', 3, 5],
   ['460 00', 'brand china-mobile', 3, 5],
