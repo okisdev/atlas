@@ -33,14 +33,13 @@ export const readHotels = (ids: string): Promise<Stay[]> =>
 
 export const hotelName = ({ name, zh, zhHant }: Hotel, { field }: Words) => ({ name, zh, zhHant })[field] ?? name;
 
-/** The brands of a group, each with its hotels here. */
+/** The brands of a group, each with its hotels here. The one that is open stands among them without a link. */
 export function GroupBrands({ directory, route, go, brand }: Shared & { brand: Brand }) {
   const { place } = route;
   const words = useWords();
   const members = useMemo(
     () =>
       brandsOf(directory, brand.id)
-        .filter((id) => id !== brand.id)
         .map((id) => {
           const places = directory.hotels[id];
           const total = place ? (places[place] ?? 0) : Object.values(places).reduce((sum, placed) => sum + placed, 0);
@@ -50,7 +49,7 @@ export function GroupBrands({ directory, route, go, brand }: Shared & { brand: B
         .sort((a, b) => b.total - a.total),
     [directory, brand, place],
   );
-  if (!members.length) return null;
+  if (!members.some(({ member }) => member.id !== brand.id)) return null;
   return (
     <section>
       <h2>
@@ -58,16 +57,28 @@ export function GroupBrands({ directory, route, go, brand }: Shared & { brand: B
         {words.data.brands}
       </h2>
       <ul className="rows">
-        {members.map(({ member, total }) => (
-          <li key={member.id}>
-            <Go to={{ place, id: member.id }} go={go}>
+        {members.map(({ member, total }) => {
+          const own = member.id === brand.id;
+          const row = (
+            <>
               <Mark brand={member} size={24} />
               <b>{member[words.field]}</b>
               <small>{words.hotels(total)}</small>
-              <ChevronRightIcon />
-            </Go>
-          </li>
-        ))}
+              {!own && <ChevronRightIcon />}
+            </>
+          );
+          return (
+            <li key={member.id}>
+              {own ? (
+                <div>{row}</div>
+              ) : (
+                <Go to={{ place, id: member.id }} go={go}>
+                  {row}
+                </Go>
+              )}
+            </li>
+          );
+        })}
       </ul>
     </section>
   );

@@ -74,7 +74,7 @@ header + .chips { margin-block-start: 12px; }
 header + .rows { margin-block-start: 8px; }
 .rows li { content-visibility: auto; contain-intrinsic-size: auto 36px; }
 .rows li > span { display: block; }
-.rows :is(li, li > span) > :is(a, button) { display: flex; box-sizing: border-box; inline-size: 100%; text-align: start; align-items: center; gap: 10px; block-size: 36px; padding-inline: 8px; border-radius: 7px; }
+.rows :is(li, li > span) > :is(a, button, div) { display: flex; box-sizing: border-box; inline-size: 100%; text-align: start; align-items: center; gap: 10px; block-size: 36px; padding-inline: 8px; border-radius: 7px; }
 .rows [aria-expanded='true'] { background: var(--fill-hover); }
 .rows :is(li, li > span) > :is(a, button) > svg { flex: none; color: var(--color-fg-3); }
 .rows b { flex: 1 1 auto; min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--color-fg); font-weight: 400; }
