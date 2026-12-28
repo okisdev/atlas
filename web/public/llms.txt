@@ -1,0 +1,27 @@
+# Atlas
+
+> An open directory of the brands, carriers, airlines, airports, banks and IP networks of every territory, with the domains, phone numbers and codes that belong to them. It also publishes routing rules for Surge and mihomo.
+
+Read a whole file once instead of asking for one entry at a time. The files change at most a few times a day and answer conditional requests with an ETag. The data is under CC BY 4.0. Credit Atlas with a link to https://atlas.harisfox.com/.
+
+## Data
+
+- [Brands](https://atlas.harisfox.com/latest/catalog/brands.json): names in English and Chinese, domains, aliases, types and phone numbers
+- [Services](https://atlas.harisfox.com/latest/catalog/services.json): the service behind a domain, by its longest match
+- [Carriers](https://atlas.harisfox.com/latest/catalog/carriers.json): mobile network codes and AS numbers
+- [Airlines](https://atlas.harisfox.com/latest/catalog/airlines.json): IATA and ICAO codes
+- [Airports](https://atlas.harisfox.com/latest/catalog/airports.json): codes, cities and positions
+- [Cities](https://atlas.harisfox.com/latest/catalog/cities.json): names in English and Chinese, states and positions
+- [Banks](https://atlas.harisfox.com/latest/catalog/banks.json): SWIFT codes of the listed brands
+- [SWIFT codes of a territory](https://atlas.harisfox.com/latest/catalog/bics/hk.json): one file per territory
+- [Calling codes](https://atlas.harisfox.com/latest/catalog/calling-codes.json): the territory of a phone number
+- [Routing lists](https://atlas.harisfox.com/latest/manifest.json): every list for Surge and mihomo in order
+
+## Lookup
+
+- `https://atlas.harisfox.com/ip/<address>` says who uses one IP address and where it is thought to be. Places come from IP Geolocation by DB-IP (https://db-ip.com), so credit it too. To look up many, read the tables that the format describes.
+
+## Documentation
+
+- [Format of the directory](https://github.com/okisdev/atlas/blob/main/docs/brands.md)
+- [License and sources](https://atlas.harisfox.com/latest/NOTICE.txt)

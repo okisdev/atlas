@@ -111,6 +111,8 @@ A code says where money goes, never that a request for it is honest.
 {"ip":"203.198.7.66","country":"hk","asn":4760,"network":"HKT Limited","carrier":"hkt","service":null,"place":{"name":"Central","subdivision":null,"city":"hk-hong-kong","position":[114.16,22.2836]}}
 ```
 
+The lookup and the CardDAV server answer about 300 requests a minute from one client, and then answer with status 429 and a `Retry-After` header. The published files have no such limit.
+
 `network` is the name of the AS, `carrier` the `id` that holds it and `service` the `id` that publishes the address as its own. To look up addresses without sending them, read `networks/lookup/index.json`. It lists under `4` and `6` the first address of every chunk in hex. The chunk `networks/lookup/<4 or 6>-<first address>.json` holds `rows` of a first address, a country, an AS number and a service. A row lasts until the next one starts. The index and its chunks carry the same `version`, which changes when the addresses are cut into other chunks. Read the index again when a chunk is missing or has another version.
 
 `place` is where the address is thought to be. Its `name` is in English and `city` the `id` in `catalog/cities.json` of the city that it is or is part of. It is an estimate and often names the place of the network and not of its user. It is `null` when the table of places puts the address in another country than `country`, which is the more reliable of the two.

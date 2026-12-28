@@ -73,6 +73,8 @@ pnpm build && pnpm --filter atlas-web dev
 
 - A new subject is one more entry in `src/page/kinds.ts`, with map layers of its own when it has lines or points.
 - Search asks every reader in `src/search/` at once and ranks what they find. A new kind of code or number is one more reader. `test/search.test.ts` checks that nothing goes missing while a query is typed.
+- `public/robots.txt` and `public/llms.txt` tell crawlers what to read. Crawlers and models may use the data, so never turn on a zone setting that challenges bots: Surge, mihomo and phones cannot answer one.
+- `src/worker/limit.ts` limits `/ip/` and the contacts, which run code. Files stay without a limit, because a profile that fails to load its lists breaks the network of its owner.
 - `src/lookup/` reads the address tables for both the Worker and the page, which looks an address up without a request for each letter.
 - A new language is one more file in `src/page/words/` and one more entry in `src/page/words/index.ts`.
 - Every category and type has an icon in `src/page/signs.ts`, and `test/search.test.ts` fails when one is missing. `flags.mjs` draws the flags in `public/flags/` from the component library. Run it by hand after an update of the library.
@@ -84,4 +86,4 @@ The code is under the [MIT License](LICENSE). `data/` and the files built from i
 
 Neither license covers the icons, names and logos, which are trademarks of their owners and appear only to identify them, nor the data of others, which stays under the terms in [`data/sources.json`](data/sources.json). [`NOTICE.txt`](https://atlas.harisfox.com/latest/NOTICE.txt) states all of this next to the published files, and every one of them names it in a `Link` header.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) to correct or add an entry, or to have one removed.
+See [CONTRIBUTING.md](CONTRIBUTING.md) to correct or add an entry, or to have one removed, and [SECURITY.md](SECURITY.md) to report a security problem.
