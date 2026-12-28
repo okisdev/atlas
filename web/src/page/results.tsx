@@ -1,5 +1,5 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
+import { GraduationCapIcon, LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { Hit, Subject } from '../search/hit.ts';
 import { isHan } from '../search/text.ts';
@@ -65,6 +65,15 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
       where: place(holder.country),
     };
   }
+  if ('organization' in subject) {
+    const { organization } = subject;
+    return {
+      icon: <GraduationCapIcon />,
+      title: writtenName(organization, words),
+      what: words.university,
+      where: place(organization.region),
+    };
+  }
   if ('number' in subject) {
     const { number, region, origin } = subject;
     const { place: from, carrier } = origin;
@@ -98,6 +107,7 @@ export function placesOf({ subject }: Hit): string[] {
   if ('airport' in subject) return [subject.airport.region];
   if ('city' in subject) return [subject.city.region];
   if ('station' in subject) return [subject.station.region];
+  if ('organization' in subject) return [subject.organization.region];
   if ('number' in subject) return subject.region ? [subject.region] : [];
   if ('address' in subject) return subject.holder.country ? [subject.holder.country] : [];
   return 'place' in subject ? [subject.place] : [];

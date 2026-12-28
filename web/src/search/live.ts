@@ -1,17 +1,19 @@
-import type { PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import type { OrganizationNames, PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../lookup/address.ts';
 import { originOf, readNumbers } from '../lookup/numbers.ts';
 import { addressOf, type Holder, holderAt, holdersIn, type ReadTable, type Share } from '../lookup/tables.ts';
 import { territoryOf } from '../page/directory.ts';
 import { type Hit, START, WHOLE, WORD } from './hit.ts';
 import { brandKey, brandRoute, placeKey } from './names.ts';
-import type { Entry } from './read.ts';
+import { isNamed, organizationHits } from './organizations.ts';
+import type { Entry, OrganizationKind } from './read.ts';
 import { marked } from './text.ts';
 
 export interface Files {
   readTable: ReadTable;
   readNumberTable: ReadTable;
   institutionsAt: (place: string) => Promise<Entry[]>;
+  organizationNames: (kind: OrganizationKind) => Promise<OrganizationNames[]>;
 }
 /** What a file has to say about the text. A span over too many files is `wide`. */
 export type Live = Hit[] | 'wide';
@@ -40,8 +42,14 @@ export function bicIn(text: string, { bics }: Pick<Directory, 'bics'>) {
 /** An address without what people paste around it. */
 export const bare = (text: string) => text.trim().replace(/^\[(.*)\]$/, '$1');
 
+/** An address, or a part of one that already says so. */
+export const isAddress = (text: string) => Boolean(readAddress(bare(text)) ?? readSpans(bare(text))[0]);
+
 /** Answers that need a file: who has an address or a part of one, and who holds a SWIFT code that no brand has. */
-export function liveReader(directory: Directory, { readTable, readNumberTable, institutionsAt }: Files) {
+export function liveReader(
+  directory: Directory,
+  { readTable, readNumberTable, institutionsAt, organizationNames }: Files,
+) {
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
   const behind = ({ service, carrier }: Holder) =>
     [...new Set([service, carrier])].flatMap((id): Brand[] => (id && brands.has(id) ? [brands.get(id)!] : []));
@@ -121,20 +129,26 @@ export function liveReader(directory: Directory, { readTable, readNumberTable, i
       };
 
     const bic = bicIn(query, directory);
-    if (bic)
-      return async () => {
-        const listed = new Set(directory.banks.flatMap(({ bics }) => bics));
-        const found = (await institutionsAt(bic.place)).filter(
-          ({ bic: code }) => code.startsWith(bic.code) && !listed.has(code),
-        );
-        return found.slice(0, INSTITUTIONS).map(({ bic: code, name, local }, index): Hit => ({
-          key: `bic ${code}`,
-          to: { bic: code },
-          subject: { bic: code, name, local, place: bic.place },
-          fit: code === bic.code ? WHOLE : START,
-          weight: -index,
-          evidence: marked(code, 0, bic.code.length),
-        }));
-      };
+    const holders = bic
+      ? async () => {
+          const listed = new Set(directory.banks.flatMap(({ bics }) => bics));
+          const found = (await institutionsAt(bic.place)).filter(
+            ({ bic: code }) => code.startsWith(bic.code) && !listed.has(code),
+          );
+          return found.slice(0, INSTITUTIONS).map(({ bic: code, name, local }, index): Hit => ({
+            key: `bic ${code}`,
+            to: { bic: code },
+            subject: { bic: code, name, local, place: bic.place },
+            fit: code === bic.code ? WHOLE : START,
+            weight: -index,
+            evidence: marked(code, 0, bic.code.length),
+          }));
+        }
+      : undefined;
+    const named = isNamed(query)
+      ? async () => organizationHits('universities', await organizationNames('universities'), query)
+      : undefined;
+    const asked = [holders, named].filter((read) => read !== undefined);
+    if (asked.length) return async () => (await Promise.all(asked.map((read) => read()))).flat();
   };
 }

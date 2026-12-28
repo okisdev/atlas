@@ -1,5 +1,5 @@
 import { MapPinIcon, PhoneIcon, RadioTowerIcon } from '@mokiea/react/icon';
-import type { NumberCarrier, NumberPlace, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import type { Names, PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { type Origin, originOf } from '../lookup/numbers.ts';
 import { readNumberTable } from '../search/read.ts';
 import { type Asked, Waiting } from './address.tsx';
@@ -13,7 +13,8 @@ import type { Words } from './words/en.ts';
 export const originNow = (number: string): Promise<Origin> => originOf(number, readNumberTable);
 
 /** The name in the language of the page, or in English where the source has no other. */
-export const writtenName = (entry: NumberPlace | NumberCarrier, { field }: Words) => entry[field] ?? entry.name;
+export const writtenName = (entry: Pick<Names, 'name'> & Partial<Names>, { field }: Words) =>
+  entry[field] ?? entry.name;
 
 /** Where a phone number was given out and to whom. */
 export function PhoneNumber({

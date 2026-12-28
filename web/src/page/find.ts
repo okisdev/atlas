@@ -2,8 +2,8 @@ import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import type { Hit } from '../search/hit.ts';
 import { createSearch, ranked } from '../search/index.ts';
-import { type Live, liveReader } from '../search/live.ts';
-import { institutionsAt, readNumberTable, readTable } from '../search/read.ts';
+import { isAddress, type Live, liveReader } from '../search/live.ts';
+import { institutionsAt, organizationNames, readNumberTable, readTable } from '../search/read.ts';
 import { isQuery } from '../search/text.ts';
 
 export interface Found {
@@ -24,7 +24,7 @@ export function useFound(directory: Directory | undefined, query: string): Found
   const text = useDeferredValue(query);
   const search = useMemo(() => directory && createSearch(directory), [directory]);
   const read = useMemo(
-    () => directory && liveReader(directory, { readTable, readNumberTable, institutionsAt }),
+    () => directory && liveReader(directory, { readTable, readNumberTable, institutionsAt, organizationNames }),
     [directory],
   );
   const known = useMemo(() => (search && isQuery(text) ? search(text) : NONE), [search, text]);
@@ -43,7 +43,7 @@ export function useFound(directory: Directory | undefined, query: string): Found
 
   const settled = !ask || answer?.ask === ask;
   /* An address reads as a name too, `99.9` as one with 99 in it, so nothing stands in for the answer of its file. */
-  const address = Boolean(ask) && /[.:]/.test(text);
+  const address = Boolean(ask) && isAddress(text);
   const pending = !settled && (!known.length || address);
   /* Until then the answer to an earlier text fills in. */
   const live = ask && (settled || pending) ? answer?.live : undefined;

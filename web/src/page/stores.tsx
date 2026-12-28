@@ -12,6 +12,17 @@ import { Fact, Go, Head, type Shared } from './panel.tsx';
 
 /** How many more rows each press adds. Some brands have twenty thousand stores in one place. */
 const STEP = 100;
+/** How many rows to show, and a button for more. */
+export function useMore(total: number) {
+  const words = useWords();
+  const [shown, setShown] = useState(STEP);
+  const more = shown < total && (
+    <Button className="again" onClick={() => setShown(shown + STEP)}>
+      {words.more}
+    </Button>
+  );
+  return { shown, more };
+}
 
 /** Reads the stores of a brand in a place, written as `shell hk`. */
 export function readShops(key: string): Promise<Shop[]> {
@@ -31,7 +42,6 @@ export const pointOf = (shop: Shop): Stay => ({ ...shop, name: shopName(shop), c
 /** The stores of a brand in the open place, by city. The map shows all of them at once. */
 export function StoreList({ go, brand, asked }: Pick<Shared, 'go'> & { brand: Brand; asked: Asked<Shop[]> }) {
   const words = useWords();
-  const [shown, setShown] = useState(STEP);
   const listed = useMemo(() => {
     const { compare } = new Intl.Collator(words.tag);
     return asked.value?.toSorted(
@@ -39,6 +49,7 @@ export function StoreList({ go, brand, asked }: Pick<Shared, 'go'> & { brand: Br
         Number(!a.city) - Number(!b.city) || compare(a.city ?? '', b.city ?? '') || compare(shopName(a), shopName(b)),
     );
   }, [asked.value, words]);
+  const { shown, more } = useMore(listed?.length ?? 0);
   if (!listed) return <Waiting {...asked} />;
   return (
     <>
@@ -55,11 +66,7 @@ export function StoreList({ go, brand, asked }: Pick<Shared, 'go'> & { brand: Br
           </li>
         ))}
       </ul>
-      {shown < listed.length && (
-        <Button className="again" onClick={() => setShown(shown + STEP)}>
-          {words.more}
-        </Button>
-      )}
+      {more}
     </>
   );
 }

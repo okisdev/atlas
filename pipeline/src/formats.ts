@@ -167,6 +167,35 @@ export interface Store {
   position: [longitude: number, latitude: number];
 }
 
+/** A university of a territory. */
+export interface Organization extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
+  /** The last part of its ID in the Research Organization Registry. */
+  id: string;
+  region: string;
+  /** Its name where it stands, when that is neither English nor Chinese. */
+  local?: string;
+  aliases?: string[];
+  /** The city as the registry names it. */
+  place: string;
+  /** The ID of its city. */
+  city?: string;
+  position: [longitude: number, latitude: number];
+  /** The position is that of its city. */
+  near?: true;
+  domains?: string[];
+  url?: string;
+  /** The year it was founded. */
+  established?: number;
+  /** The brand of the directory that it is. */
+  brand?: string;
+}
+
+/** What a search needs to know of an organization. */
+export type OrganizationNames = Pick<
+  Organization,
+  'id' | 'region' | 'name' | 'zh' | 'zhHant' | 'local' | 'aliases' | 'domains' | 'brand'
+>;
+
 /** Where a stretch of addresses starts, with its territory, its AS number and its service. */
 export type LookupRow = [start: string, country: string | null, asn: string | null, service: string | null];
 /** What the holder of an AS number does. A cloud and a content network are `hosting`. */
@@ -251,6 +280,8 @@ export interface PageDirectory extends PageSubjects {
   hotels: Record<string, Record<string, number>>;
   /** How many stores each brand has in each place. */
   stores: Record<string, Record<string, number>>;
+  /** How many universities each place has. */
+  organizations: Record<'universities', Record<string, number>>;
   /** The brands of a group with hotels, by the brand that stands for the group. */
   groups: Record<string, string[]>;
   books: Record<string, number>;
