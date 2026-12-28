@@ -4,6 +4,8 @@
   "zhHant": "Apple 公證",
   "owner": "apple",
   "category": "developer",
+  "type": "software",
+  "about": "开发工具",
   "domains": [
     "notary-submissions-prod.s3-accelerate.amazonaws.com"
   ]

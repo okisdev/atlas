@@ -8,9 +8,6 @@
   "domains": [
     "obsidian.md"
   ],
-  "regions": [
-    "md"
-  ],
   "statements": [
     "^OBSIDIAN"
   ]

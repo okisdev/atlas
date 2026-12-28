@@ -3,6 +3,7 @@
   "zh": "Boat",
   "zhHant": "Boat",
   "category": "developer",
+  "type": "software",
   "domains": [
     "boat.dev"
   ]

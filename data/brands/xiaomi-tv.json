@@ -4,6 +4,8 @@
   "zhHant": "小米電視",
   "owner": "xiaomi",
   "category": "video",
+  "type": "streaming",
+  "about": "网络电视",
   "domains": [
     "duokanbox.com",
     "mitvos.com"

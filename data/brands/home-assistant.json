@@ -3,6 +3,8 @@
   "zh": "Home Assistant",
   "zhHant": "Home Assistant",
   "category": "platform",
+  "type": "software",
+  "about": "智能家居",
   "domains": [
     "home-assistant.io"
   ]

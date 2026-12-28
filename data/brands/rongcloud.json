@@ -3,6 +3,8 @@
   "zh": "融云",
   "zhHant": "融雲",
   "category": "platform",
+  "type": "software",
+  "about": "即时通讯接口",
   "domains": [
     "rong-edge.com",
     "rongnav.com"

@@ -3,6 +3,8 @@
   "zh": "Rust",
   "zhHant": "Rust",
   "category": "developer",
+  "type": "software",
+  "about": "开发工具",
   "domains": [
     "rust-lang.org",
     "static.rust-lang.org"

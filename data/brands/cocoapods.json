@@ -3,6 +3,8 @@
   "zh": "CocoaPods",
   "zhHant": "CocoaPods",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "cdn.cocoapods.org",
     "cocoapods.org"

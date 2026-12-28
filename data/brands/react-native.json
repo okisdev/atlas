@@ -4,6 +4,8 @@
   "zhHant": "React Native",
   "owner": "meta",
   "category": "developer",
+  "type": "software",
+  "about": "开发工具",
   "domains": [
     "reactnative.dev",
     "repo.reactnative.dev"

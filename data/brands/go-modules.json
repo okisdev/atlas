@@ -4,6 +4,8 @@
   "zhHant": "Go modules",
   "owner": "google",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "index.golang.org",
     "proxy.golang.org",

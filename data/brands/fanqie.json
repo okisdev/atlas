@@ -4,6 +4,8 @@
   "zhHant": "番茄小說",
   "owner": "bytedance",
   "category": "news",
+  "type": "books",
+  "about": "网络小说",
   "domains": [
     "fqnovel.com",
     "fqnovelpic.com",

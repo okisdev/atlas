@@ -3,6 +3,8 @@
   "zh": "PyPI",
   "zhHant": "PyPI",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "pypi.org",
     "pythonhosted.org"

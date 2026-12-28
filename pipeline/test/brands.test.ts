@@ -6,6 +6,7 @@ import { callerNumbers, spaced } from '../src/directory/phones.ts';
 import { loadSource } from '../src/load.ts';
 import { data as source } from '../src/paths.ts';
 import { buildArtifacts } from '../src/publish/artifacts.ts';
+import { isWhite } from '../src/publish/plates.ts';
 
 let files;
 before(() => {
@@ -22,7 +23,7 @@ test('the service catalog keeps its shape and lists only services with a domain'
   assert.ok(!services.some(({ id }) => id === 'wechat-pay-hk'));
   for (const { id, icon } of [...owners, ...services]) if (icon !== undefined) assert.ok(files.has(icon), id);
   assert.equal(services.find(({ id }) => id === 'icbc-asia').icon, 'icons/icbc.svg');
-  assert.equal(services.find(({ id }) => id === 'gmail').icon, undefined);
+  assert.equal(services.find(({ id }) => id === 'go-modules').icon, undefined);
 });
 
 test('the brand directory joins every facet by id', () => {
@@ -236,5 +237,21 @@ test('a bank has its SWIFT codes by territory', () => {
   assert.deepEqual(
     banks.filter(({ id }) => id === 'ing').map(({ region }) => region),
     ['nl', 'de', 'be'],
+  );
+});
+
+test('every brand has a type, so it is listed under a category', () => {
+  const { brands } = loadSource(source).directory;
+  assert.deepEqual(
+    brands.filter(({ type }) => !type).map(({ id }) => id),
+    [],
+  );
+});
+
+test('every icon can be seen on a light page', () => {
+  const colored = [...files].filter(([path]) => /^icons\/.*(?<!\.mono)\.(svg|png)$/.test(path));
+  assert.deepEqual(
+    colored.filter(([, content]) => isWhite(content)).map(([path]) => path),
+    [],
   );
 });

@@ -4,6 +4,7 @@
   "zhHant": "iCloud 內容",
   "owner": "apple",
   "category": "storage",
+  "type": "software",
   "domains": [
     "content.icloud.com",
     "icloud-content.com",

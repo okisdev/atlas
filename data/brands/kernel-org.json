@@ -3,6 +3,8 @@
   "zh": "kernel.org",
   "zhHant": "kernel.org",
   "category": "developer",
+  "type": "software",
+  "about": "软件源",
   "domains": [
     "cdn.kernel.org",
     "kernel.org"

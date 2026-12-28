@@ -3,6 +3,7 @@
   "zh": "UHD Now",
   "zhHant": "UHD Now",
   "category": "video",
+  "type": "streaming",
   "domains": [
     "smart.uhdnow.com",
     "speed.uhdnow.com",

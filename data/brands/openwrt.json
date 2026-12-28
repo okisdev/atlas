@@ -3,6 +3,8 @@
   "zh": "OpenWrt",
   "zhHant": "OpenWrt",
   "category": "developer",
+  "type": "software",
+  "about": "路由器系统",
   "domains": [
     "openwrt.org"
   ]

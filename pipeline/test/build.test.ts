@@ -451,6 +451,7 @@ test('catalog separates Viu and ViuTV under PCCW and leaves multi-market service
     {
       id: 'viutv',
       name: 'ViuTV',
+      icon: 'icons/viutv.png',
       owner: 'pccw',
       category: 'video',
       subcategory: 'streaming',

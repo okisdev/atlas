@@ -3,7 +3,7 @@
   "zh": "PASMO",
   "zhHant": "PASMO",
   "category": "finance",
-  "type": "payment",
+  "type": "public-transport",
   "about": "日本的交通卡",
   "domains": [
     "pasmo.co.jp"

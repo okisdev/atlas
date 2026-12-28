@@ -3,6 +3,8 @@
   "zh": "Ubuntu",
   "zhHant": "Ubuntu",
   "category": "developer",
+  "type": "software",
+  "about": "Linux系统",
   "domains": [
     "archive.ubuntu.com",
     "esm.ubuntu.com",

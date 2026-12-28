@@ -3,6 +3,8 @@
   "zh": "Alpine Linux",
   "zhHant": "Alpine Linux",
   "category": "developer",
+  "type": "software",
+  "about": "Linux系统",
   "domains": [
     "alpinelinux.org",
     "dl-cdn.alpinelinux.org"

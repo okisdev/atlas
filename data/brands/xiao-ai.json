@@ -4,6 +4,8 @@
   "zhHant": "小愛同學",
   "owner": "xiaomi",
   "category": "ai",
+  "type": "ai",
+  "about": "语音助手",
   "domains": [
     "xiaomixiaoai.com"
   ]

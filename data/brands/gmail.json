@@ -4,6 +4,8 @@
   "zhHant": "Gmail",
   "owner": "google",
   "category": "productivity",
+  "type": "software",
+  "about": "邮箱",
   "domains": [
     "gmail.com",
     "googlemail.com"
