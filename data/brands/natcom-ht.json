@@ -1,0 +1,16 @@
+{
+  "name": "Natcom",
+  "zh": "Natcom",
+  "zhHant": "Natcom",
+  "owner": "viettel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "海地的运营商",
+  "aliases": [
+    "National Telecom",
+    "Teleco"
+  ],
+  "domains": [
+    "natcom.com.ht"
+  ]
+}

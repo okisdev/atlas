@@ -1,0 +1,14 @@
+{
+  "name": "Ippudo",
+  "zh": "一风堂",
+  "zhHant": "一風堂",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "拉面",
+  "domains": [
+    "ippudo.com"
+  ],
+  "statements": [
+    "^IPPUDO"
+  ]
+}

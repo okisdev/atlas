@@ -1,0 +1,11 @@
+{
+  "name": "BeReal",
+  "zh": "BeReal",
+  "zhHant": "BeReal",
+  "category": "social",
+  "type": "social",
+  "about": "照片社交",
+  "domains": [
+    "bereal.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Satechi",
+  "zh": "Satechi",
+  "zhHant": "Satechi",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "充电配件",
+  "domains": [
+    "satechi.net"
+  ],
+  "statements": [
+    "^SATECHI\\b"
+  ]
+}

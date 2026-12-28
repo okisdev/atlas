@@ -1,0 +1,14 @@
+{
+  "name": "Vultr",
+  "zh": "Vultr",
+  "zhHant": "Vultr",
+  "category": "cloud",
+  "type": "software",
+  "about": "云服务器",
+  "domains": [
+    "vultr.com"
+  ],
+  "statements": [
+    "^VULTR"
+  ]
+}

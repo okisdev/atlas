@@ -1,0 +1,16 @@
+{
+  "name": "MegaFon",
+  "zh": "MegaFon",
+  "zhHant": "MegaFon",
+  "owner": "megafon",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的运营商",
+  "aliases": [
+    "МегаФон",
+    "North-West GSM"
+  ],
+  "domains": [
+    "megafon.ru"
+  ]
+}

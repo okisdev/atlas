@@ -1,0 +1,16 @@
+{
+  "name": "Nar",
+  "zh": "Nar",
+  "zhHant": "Nar",
+  "owner": "neqsol",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿塞拜疆的运营商",
+  "aliases": [
+    "Nar Mobile",
+    "Azerfon"
+  ],
+  "domains": [
+    "nar.az"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Avolta",
+  "zh": "杜福睿",
+  "zhHant": "杜福睿",
+  "category": "shopping",
+  "type": "duty-free",
+  "about": "机场免税店",
+  "aliases": [
+    "Dufry"
+  ],
+  "domains": [
+    "avoltaworld.com"
+  ],
+  "statements": [
+    "^(DUFRY|AVOLTA|WORLD DUTY FREE)"
+  ]
+}

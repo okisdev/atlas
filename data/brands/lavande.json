@@ -1,0 +1,13 @@
+{
+  "name": "Lavande Hotels",
+  "zh": "丽枫酒店",
+  "zhHant": "麗楓酒店",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的中端酒店",
+  "statements": [
+    "^LAVANDE ?HOTELS\\b",
+    "^丽枫酒店(?!.*(停车|车场))"
+  ]
+}

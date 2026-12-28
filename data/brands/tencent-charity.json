@@ -1,0 +1,16 @@
+{
+  "name": "Tencent Charity",
+  "zh": "腾讯公益",
+  "zhHant": "騰訊公益",
+  "owner": "tencent",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "捐款平台",
+  "domains": [
+    "gongyi.qq.com"
+  ],
+  "statements": [
+    "^TENCENT ?CHARITY\\b",
+    "^腾讯公益"
+  ]
+}

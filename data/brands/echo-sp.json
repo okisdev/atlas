@@ -1,0 +1,15 @@
+{
+  "name": "Echo Service Provider",
+  "zh": "Echo Service Provider",
+  "zhHant": "Echo Service Provider",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "南非的宽带",
+  "aliases": [
+    "Echo SP",
+    "Echotel"
+  ],
+  "domains": [
+    "echosp.co.za"
+  ]
+}

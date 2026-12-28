@@ -1,0 +1,14 @@
+{
+  "name": "DigitalOcean",
+  "zh": "DigitalOcean",
+  "zhHant": "DigitalOcean",
+  "category": "cloud",
+  "type": "software",
+  "about": "云服务器",
+  "domains": [
+    "digitalocean.com"
+  ],
+  "statements": [
+    "^DIGITALOCEAN"
+  ]
+}

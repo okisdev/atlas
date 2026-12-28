@@ -1,0 +1,11 @@
+{
+  "name": "Mox Bank",
+  "zh": "Mox Bank",
+  "zhHant": "Mox Bank",
+  "owner": "standard-chartered",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "mox.com"
+  ]
+}

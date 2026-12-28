@@ -1,0 +1,14 @@
+{
+  "name": "Flywire",
+  "zh": "Flywire",
+  "zhHant": "Flywire",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "学费汇款",
+  "domains": [
+    "flywire.com"
+  ],
+  "statements": [
+    "^FLYWIRE"
+  ]
+}

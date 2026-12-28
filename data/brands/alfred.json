@@ -1,0 +1,11 @@
+{
+  "name": "Alfred",
+  "zh": "Alfred",
+  "zhHant": "Alfred",
+  "category": "productivity",
+  "type": "software",
+  "about": "启动器",
+  "domains": [
+    "alfredapp.com"
+  ]
+}

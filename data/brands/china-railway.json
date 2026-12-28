@@ -1,0 +1,18 @@
+{
+  "name": "China Railway 12306",
+  "zh": "中国铁路12306",
+  "zhHant": "中國鐵路12306",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "中国铁路官方购票",
+  "aliases": [
+    "铁路12306"
+  ],
+  "domains": [
+    "12306.cn"
+  ],
+  "statements": [
+    "12306",
+    "^中国铁路网络"
+  ]
+}

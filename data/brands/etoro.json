@@ -1,0 +1,11 @@
+{
+  "name": "eToro",
+  "zh": "eToro",
+  "zhHant": "eToro",
+  "category": "finance",
+  "type": "broker",
+  "about": "社交交易",
+  "domains": [
+    "etoro.com"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Schlage",
+  "zh": "西勒奇",
+  "zhHant": "西勒奇",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "门锁",
+  "domains": [
+    "schlage.com"
+  ],
+  "statements": [
+    "^SCHLAGE\\b",
+    "^西勒奇"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Nissin",
+  "zh": "日清食品",
+  "zhHant": "日清食品",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "方便面",
+  "domains": [
+    "nissin.com",
+    "nissinfoods.com.hk"
+  ],
+  "statements": [
+    "^NISSIN FOOD"
+  ]
+}

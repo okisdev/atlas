@@ -1,0 +1,15 @@
+{
+  "name": "37 Interactive",
+  "zh": "三七互娱",
+  "zhHant": "三七互娛",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏",
+  "domains": [
+    "37.com",
+    "37wan.net"
+  ],
+  "statements": [
+    "^三七互娱"
+  ]
+}

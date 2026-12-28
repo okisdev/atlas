@@ -1,0 +1,15 @@
+{
+  "name": "Oakley",
+  "zh": "欧克利",
+  "zhHant": "歐克利",
+  "owner": "luxottica",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "运动眼镜",
+  "domains": [
+    "oakley.com"
+  ],
+  "statements": [
+    "^OAKLEY\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Bjango",
+  "zh": "Bjango",
+  "zhHant": "Bjango",
+  "category": "productivity",
+  "type": "software",
+  "about": "Mac 软件",
+  "domains": [
+    "bjango.com"
+  ],
+  "statements": [
+    "^BJANGO"
+  ]
+}

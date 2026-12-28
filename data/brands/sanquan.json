@@ -1,0 +1,15 @@
+{
+  "name": "Sanquan",
+  "zh": "三全食品",
+  "zhHant": "三全食品",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "速冻食品",
+  "domains": [
+    "sanquan.com"
+  ],
+  "statements": [
+    "^SANQUAN\\b",
+    "^三全食品"
+  ]
+}

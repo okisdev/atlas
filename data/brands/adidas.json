@@ -1,0 +1,21 @@
+{
+  "name": "adidas",
+  "zh": "阿迪达斯",
+  "zhHant": "阿迪達斯",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋服",
+  "domains": [
+    "adidas.com",
+    "adidas.com.cn",
+    "adidas.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^ADIDAS",
+    "^阿迪达斯"
+  ]
+}

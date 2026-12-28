@@ -1,0 +1,17 @@
+{
+  "name": "Zaxby's",
+  "zh": "Zaxby's",
+  "zhHant": "Zaxby's",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的炸鸡",
+  "domains": [
+    "zaxbys.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ZAXBY'?S\\b"
+  ]
+}

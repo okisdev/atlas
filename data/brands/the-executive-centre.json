@@ -1,0 +1,15 @@
+{
+  "name": "The Executive Centre",
+  "zh": "德事商务中心",
+  "zhHant": "德事商務中心",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "共享办公",
+  "domains": [
+    "executivecentre.com"
+  ],
+  "statements": [
+    "^THE ?EXECUTIVE ?CENTRE\\b",
+    "^德事商务中心"
+  ]
+}

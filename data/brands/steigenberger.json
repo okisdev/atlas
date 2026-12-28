@@ -1,0 +1,16 @@
+{
+  "name": "Steigenberger",
+  "zh": "施柏阁酒店",
+  "zhHant": "施柏閣酒店",
+  "owner": "huazhu",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "华住旗下的豪华酒店",
+  "domains": [
+    "steigenberger.com"
+  ],
+  "statements": [
+    "^STEIGENBERGER\\b",
+    "^施柏阁酒店(?!.*(停车|车场))"
+  ]
+}

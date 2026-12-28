@@ -1,0 +1,12 @@
+{
+  "name": "Huabei",
+  "zh": "花呗",
+  "zhHant": "花唄",
+  "owner": "ant-group",
+  "category": "finance",
+  "type": "credit",
+  "about": "支付宝的消费信贷",
+  "statements": [
+    "^花呗"
+  ]
+}

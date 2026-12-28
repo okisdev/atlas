@@ -1,0 +1,18 @@
+{
+  "name": "Amazon Pharmacy",
+  "zh": "Amazon Pharmacy",
+  "zhHant": "Amazon Pharmacy",
+  "owner": "amazon",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "网上药房",
+  "aliases": [
+    "PillPack"
+  ],
+  "domains": [
+    "pharmacy.amazon.com"
+  ],
+  "statements": [
+    "^AMAZON ?PHARMACY\\b"
+  ]
+}

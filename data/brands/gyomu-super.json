@@ -1,0 +1,17 @@
+{
+  "name": "Gyomu Super",
+  "zh": "业务超市",
+  "zhHant": "業務超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "日本的平价超市",
+  "domains": [
+    "gyomusuper.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^業務スーパー"
+  ]
+}

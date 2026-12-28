@@ -1,0 +1,17 @@
+{
+  "name": "Speedway",
+  "zh": "Speedway",
+  "zhHant": "Speedway",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "美国的加油站和便利店",
+  "domains": [
+    "speedway.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SPEEDWAY \\d"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Netlify",
+  "zh": "Netlify",
+  "zhHant": "Netlify",
+  "category": "cloud",
+  "type": "software",
+  "about": "网站托管",
+  "domains": [
+    "netlify.com"
+  ],
+  "statements": [
+    "^NETLIFY"
+  ]
+}

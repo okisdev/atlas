@@ -1,0 +1,16 @@
+{
+  "name": "Kölbi",
+  "zh": "Kölbi",
+  "zhHant": "Kölbi",
+  "owner": "grupo-ice",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "哥斯达黎加的运营商",
+  "aliases": [
+    "ICE",
+    "Instituto Costarricense de Electricidad"
+  ],
+  "domains": [
+    "kolbi.cr"
+  ]
+}

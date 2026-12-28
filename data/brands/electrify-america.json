@@ -1,0 +1,17 @@
+{
+  "name": "Electrify America",
+  "zh": "Electrify America",
+  "zhHant": "Electrify America",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "美国的电动车快充",
+  "domains": [
+    "electrifyamerica.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ELECTRIFY AMERICA"
+  ]
+}

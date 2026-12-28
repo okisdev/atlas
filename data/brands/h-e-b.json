@@ -1,0 +1,17 @@
+{
+  "name": "H-E-B",
+  "zh": "H-E-B",
+  "zhHant": "H-E-B",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国德州的超市",
+  "domains": [
+    "heb.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^H-?E-?B\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "iDEAL",
+  "zh": "iDEAL",
+  "zhHant": "iDEAL",
+  "category": "finance",
+  "type": "payment",
+  "about": "荷兰的支付",
+  "domains": [
+    "ideal.nl"
+  ],
+  "regions": [
+    "nl"
+  ]
+}

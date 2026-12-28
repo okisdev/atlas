@@ -1,0 +1,14 @@
+{
+  "name": "Mothercare",
+  "zh": "Mothercare",
+  "zhHant": "Mothercare",
+  "category": "shopping",
+  "type": "baby",
+  "about": "母婴连锁",
+  "domains": [
+    "mothercare.com"
+  ],
+  "statements": [
+    "^MOTHERCARE\\b"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Cargo Air",
+  "zh": "Cargo Air",
+  "zhHant": "Cargo Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "保加利亚的货运航空公司",
+  "domains": [
+    "cargoair.bg"
+  ]
+}

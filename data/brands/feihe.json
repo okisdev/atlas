@@ -1,0 +1,14 @@
+{
+  "name": "Feihe",
+  "zh": "飞鹤",
+  "zhHant": "飛鶴",
+  "category": "shopping",
+  "type": "baby",
+  "about": "奶粉",
+  "domains": [
+    "feihe.com"
+  ],
+  "statements": [
+    "^飞鹤(乳业|奶粉|官方)"
+  ]
+}

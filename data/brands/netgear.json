@@ -1,0 +1,14 @@
+{
+  "name": "Netgear",
+  "zh": "网件",
+  "zhHant": "網件",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "路由器",
+  "domains": [
+    "netgear.com"
+  ],
+  "statements": [
+    "^NETGEAR\\b"
+  ]
+}

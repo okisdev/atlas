@@ -1,0 +1,14 @@
+{
+  "name": "Figma",
+  "zh": "Figma",
+  "zhHant": "Figma",
+  "category": "productivity",
+  "type": "software",
+  "domains": [
+    "figma.com",
+    "figma.site"
+  ],
+  "statements": [
+    "^FIGMA"
+  ]
+}

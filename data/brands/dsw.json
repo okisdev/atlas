@@ -1,0 +1,17 @@
+{
+  "name": "DSW",
+  "zh": "DSW",
+  "zhHant": "DSW",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的鞋店",
+  "domains": [
+    "dsw.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DSW\\b"
+  ]
+}

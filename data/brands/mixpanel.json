@@ -1,0 +1,14 @@
+{
+  "name": "Mixpanel",
+  "zh": "Mixpanel",
+  "zhHant": "Mixpanel",
+  "category": "developer",
+  "type": "software",
+  "about": "产品分析",
+  "domains": [
+    "mixpanel.com"
+  ],
+  "statements": [
+    "^MIXPANEL"
+  ]
+}

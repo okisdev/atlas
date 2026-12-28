@@ -1,0 +1,14 @@
+{
+  "name": "Tubatu",
+  "zh": "土巴兔",
+  "zhHant": "土巴兔",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "装修平台",
+  "domains": [
+    "to8to.com"
+  ],
+  "statements": [
+    "^土巴兔"
+  ]
+}

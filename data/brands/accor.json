@@ -1,0 +1,17 @@
+{
+  "name": "Accor",
+  "zh": "雅高",
+  "zhHant": "雅高",
+  "owner": "accor",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "domains": [
+    "accor.com",
+    "all.accor.com"
+  ],
+  "statements": [
+    "^ACCOR\\b",
+    "^雅高"
+  ]
+}

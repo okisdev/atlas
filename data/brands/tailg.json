@@ -1,0 +1,18 @@
+{
+  "name": "Tailg",
+  "zh": "台铃",
+  "zhHant": "台鈴",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "电动车",
+  "domains": [
+    "tailg.com",
+    "tailg.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^台铃"
+  ]
+}

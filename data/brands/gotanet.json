@@ -1,0 +1,14 @@
+{
+  "name": "Gotanet",
+  "zh": "Gotanet",
+  "zhHant": "Gotanet",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "瑞典的虚拟运营商",
+  "aliases": [
+    "Götalandsnätet"
+  ],
+  "domains": [
+    "gotanet.se"
+  ]
+}

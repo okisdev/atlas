@@ -1,0 +1,18 @@
+{
+  "name": "Dedao",
+  "zh": "得到",
+  "zhHant": "得到",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "知识付费",
+  "domains": [
+    "dedao.cn",
+    "igetget.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^得到(APP|知识|（)"
+  ]
+}

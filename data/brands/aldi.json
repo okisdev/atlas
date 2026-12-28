@@ -1,0 +1,22 @@
+{
+  "name": "ALDI",
+  "zh": "奥乐齐",
+  "zhHant": "奧樂齊",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "德国的平价超市",
+  "domains": [
+    "aldi.cn",
+    "aldi.com",
+    "aldi.us"
+  ],
+  "regions": [
+    "de",
+    "cn",
+    "us"
+  ],
+  "statements": [
+    "^ALDI\\b(?! (MOBILE|TALK))",
+    "^奥乐齐"
+  ]
+}

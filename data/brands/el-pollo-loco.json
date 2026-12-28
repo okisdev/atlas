@@ -1,0 +1,17 @@
+{
+  "name": "El Pollo Loco",
+  "zh": "El Pollo Loco",
+  "zhHant": "El Pollo Loco",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的烤鸡",
+  "domains": [
+    "elpolloloco.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EL ?POLLO ?LOCO\\b"
+  ]
+}

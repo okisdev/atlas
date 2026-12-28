@@ -1,0 +1,17 @@
+{
+  "name": "Leyou",
+  "zh": "乐友孕婴童",
+  "zhHant": "樂友孕嬰童",
+  "category": "shopping",
+  "type": "baby",
+  "about": "母婴连锁",
+  "domains": [
+    "leyou.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^乐友孕婴童"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Harvey Norman",
+  "zh": "Harvey Norman",
+  "zhHant": "Harvey Norman",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "澳大利亚的家电家具",
+  "domains": [
+    "harveynorman.com.au"
+  ],
+  "regions": [
+    "au"
+  ],
+  "statements": [
+    "^HARVEY ?NORMAN\\b"
+  ]
+}

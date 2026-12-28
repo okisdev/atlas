@@ -1,0 +1,16 @@
+{
+  "name": "Econet Burundi",
+  "zh": "Econet 布隆迪",
+  "zhHant": "Econet 布隆迪",
+  "owner": "econet-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "布隆迪的运营商",
+  "aliases": [
+    "Econet Leo",
+    "U-COM Burundi"
+  ],
+  "domains": [
+    "econet.bi"
+  ]
+}

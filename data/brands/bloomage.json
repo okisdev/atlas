@@ -1,0 +1,14 @@
+{
+  "name": "Bloomage",
+  "zh": "华熙生物",
+  "zhHant": "華熙生物",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "润百颜等护肤",
+  "domains": [
+    "bloomagebiotech.com"
+  ],
+  "statements": [
+    "^华熙生物"
+  ]
+}

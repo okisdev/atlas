@@ -1,0 +1,15 @@
+{
+  "name": "Angelalign",
+  "zh": "时代天使",
+  "zhHant": "時代天使",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "牙齿矫正",
+  "domains": [
+    "angelalign.com"
+  ],
+  "statements": [
+    "^ANGELALIGN\\b",
+    "^时代天使"
+  ]
+}

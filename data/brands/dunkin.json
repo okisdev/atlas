@@ -1,0 +1,18 @@
+{
+  "name": "Dunkin'",
+  "zh": "唐恩都乐",
+  "zhHant": "唐恩都樂",
+  "owner": "inspire-brands",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "甜甜圈和咖啡",
+  "aliases": [
+    "Dunkin' Donuts"
+  ],
+  "domains": [
+    "dunkindonuts.com"
+  ],
+  "statements": [
+    "^DUNKIN"
+  ]
+}

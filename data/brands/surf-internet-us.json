@@ -1,0 +1,14 @@
+{
+  "name": "Surf Internet US",
+  "zh": "Surf Internet 美国",
+  "zhHant": "Surf Internet 美國",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的宽带",
+  "aliases": [
+    "Surf Air Wireless"
+  ],
+  "domains": [
+    "surfinternet.com"
+  ]
+}

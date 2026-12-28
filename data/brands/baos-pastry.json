@@ -1,0 +1,14 @@
+{
+  "name": "Bao's Pastry",
+  "zh": "鲍师傅糕点",
+  "zhHant": "鮑師傅糕點",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "糕点",
+  "aliases": [
+    "鲍师傅"
+  ],
+  "statements": [
+    "^鲍师傅"
+  ]
+}

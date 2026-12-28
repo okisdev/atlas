@@ -1,0 +1,20 @@
+{
+  "name": "Omron",
+  "zh": "欧姆龙",
+  "zhHant": "歐姆龍",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "自动化与血压计",
+  "domains": [
+    "omron.com",
+    "omron.com.cn",
+    "omronhealthcare.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^OMRON",
+    "^欧姆龙"
+  ]
+}

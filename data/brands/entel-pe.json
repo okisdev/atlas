@@ -1,0 +1,15 @@
+{
+  "name": "Entel Peru",
+  "zh": "Entel 秘鲁",
+  "zhHant": "Entel 秘魯",
+  "owner": "entel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "秘鲁的运营商",
+  "aliases": [
+    "Nextel Perú"
+  ],
+  "domains": [
+    "entel.pe"
+  ]
+}

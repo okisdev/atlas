@@ -1,0 +1,15 @@
+{
+  "name": "Xbox",
+  "zh": "Xbox",
+  "zhHant": "Xbox",
+  "owner": "microsoft",
+  "category": "gaming",
+  "type": "gaming",
+  "domains": [
+    "gamepass.com",
+    "xbox.com",
+    "xboxgamepass.com",
+    "xboxlive.com",
+    "xboxservices.com"
+  ]
+}

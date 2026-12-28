@@ -1,0 +1,14 @@
+{
+  "name": "The Economist",
+  "zh": "经济学人",
+  "zhHant": "經濟學人",
+  "category": "news",
+  "type": "news",
+  "about": "周刊",
+  "domains": [
+    "economist.com"
+  ],
+  "statements": [
+    "^(THE )?ECONOMIST"
+  ]
+}

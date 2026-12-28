@@ -1,0 +1,12 @@
+{
+  "name": "Bluesky",
+  "zh": "Bluesky",
+  "zhHant": "Bluesky",
+  "category": "social",
+  "type": "social",
+  "domains": [
+    "bsky.app",
+    "bsky.network",
+    "bsky.social"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Grubhub",
+  "zh": "Grubhub",
+  "zhHant": "Grubhub",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "美国的外卖平台",
+  "domains": [
+    "grubhub.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GRUBHUB"
+  ]
+}

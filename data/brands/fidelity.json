@@ -1,0 +1,13 @@
+{
+  "name": "Fidelity",
+  "zh": "富达投资",
+  "zhHant": "富達投資",
+  "category": "finance",
+  "type": "broker",
+  "domains": [
+    "fidelity.com"
+  ],
+  "statements": [
+    "^FIDELITY\\b"
+  ]
+}

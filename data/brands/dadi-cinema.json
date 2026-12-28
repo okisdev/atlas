@@ -1,0 +1,14 @@
+{
+  "name": "Dadi Cinema",
+  "zh": "大地影院",
+  "zhHant": "大地影院",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影院",
+  "domains": [
+    "dadicinema.com"
+  ],
+  "statements": [
+    "^大地(影院|数字)"
+  ]
+}

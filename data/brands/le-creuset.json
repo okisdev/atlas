@@ -1,0 +1,14 @@
+{
+  "name": "Le Creuset",
+  "zh": "酷彩",
+  "zhHant": "酷彩",
+  "category": "shopping",
+  "type": "household",
+  "about": "锅具",
+  "domains": [
+    "lecreuset.com"
+  ],
+  "statements": [
+    "^LE CREUSET"
+  ]
+}

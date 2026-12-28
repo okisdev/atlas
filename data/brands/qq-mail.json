@@ -1,0 +1,12 @@
+{
+  "name": "QQ Mail",
+  "zh": "QQ 邮箱",
+  "zhHant": "QQ 郵箱",
+  "owner": "tencent",
+  "category": "productivity",
+  "domains": [
+    "foxmail.com",
+    "mail.qq.com",
+    "qqmail.com"
+  ]
+}

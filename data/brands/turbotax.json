@@ -1,0 +1,18 @@
+{
+  "name": "TurboTax",
+  "zh": "TurboTax",
+  "zhHant": "TurboTax",
+  "owner": "intuit",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "美国的报税",
+  "domains": [
+    "turbotax.intuit.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "TURBOTAX"
+  ]
+}

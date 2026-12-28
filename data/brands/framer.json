@@ -1,0 +1,14 @@
+{
+  "name": "Framer",
+  "zh": "Framer",
+  "zhHant": "Framer",
+  "category": "productivity",
+  "type": "software",
+  "about": "建站",
+  "domains": [
+    "framer.com"
+  ],
+  "statements": [
+    "^FRAMER\\b"
+  ]
+}

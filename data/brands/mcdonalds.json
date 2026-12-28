@@ -1,0 +1,25 @@
+{
+  "name": "McDonald's",
+  "zh": "麦当劳",
+  "zhHant": "麥當勞",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "汉堡",
+  "aliases": [
+    "金拱门"
+  ],
+  "domains": [
+    "mcdonalds.com",
+    "mcdonalds.com.cn",
+    "mcdonalds.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^(?!.*美团).*麦当劳",
+    "金拱门",
+    "^MC ?DONALD"
+  ]
+}

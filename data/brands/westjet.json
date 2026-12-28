@@ -1,0 +1,14 @@
+{
+  "name": "WestJet",
+  "zh": "西捷航空",
+  "zhHant": "西捷航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "westjet.com"
+  ],
+  "statements": [
+    "^WESTJET"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "UNICEF",
+  "zh": "联合国儿童基金会",
+  "zhHant": "聯合國兒童基金會",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "儿童援助",
+  "domains": [
+    "unicef.cn",
+    "unicef.org",
+    "unicef.org.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^UNICEF"
+  ]
+}

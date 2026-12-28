@@ -1,0 +1,14 @@
+{
+  "name": "ALDI TALK Germany",
+  "zh": "ALDI TALK 德国",
+  "zhHant": "ALDI TALK 德國",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "德国的虚拟运营商",
+  "aliases": [
+    "MEDIONmobile"
+  ],
+  "domains": [
+    "alditalk.de"
+  ]
+}

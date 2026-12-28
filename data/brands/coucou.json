@@ -1,0 +1,14 @@
+{
+  "name": "Coucou",
+  "zh": "湊湊火锅",
+  "zhHant": "湊湊火鍋",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "台式火锅",
+  "aliases": [
+    "湊湊"
+  ],
+  "statements": [
+    "^(湊湊|凑凑)"
+  ]
+}

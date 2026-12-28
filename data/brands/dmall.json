@@ -1,0 +1,14 @@
+{
+  "name": "Dmall",
+  "zh": "多点",
+  "zhHant": "多點",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "超市配送",
+  "domains": [
+    "dmall.com"
+  ],
+  "statements": [
+    "^多点(APP|智联|新鲜)"
+  ]
+}

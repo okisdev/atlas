@@ -1,0 +1,17 @@
+{
+  "name": "Yunda Express",
+  "zh": "韵达快递",
+  "zhHant": "韻達快遞",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递",
+  "aliases": [
+    "韵达"
+  ],
+  "domains": [
+    "yundaex.com"
+  ],
+  "statements": [
+    "^韵达"
+  ]
+}

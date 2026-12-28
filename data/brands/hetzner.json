@@ -1,0 +1,14 @@
+{
+  "name": "Hetzner",
+  "zh": "Hetzner",
+  "zhHant": "Hetzner",
+  "category": "cloud",
+  "type": "software",
+  "about": "云服务器",
+  "domains": [
+    "hetzner.com"
+  ],
+  "statements": [
+    "^HETZNER"
+  ]
+}

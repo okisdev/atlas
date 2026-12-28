@@ -1,0 +1,14 @@
+{
+  "name": "Hitachi",
+  "zh": "日立",
+  "zhHant": "日立",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "家电与电梯",
+  "domains": [
+    "hitachi.com"
+  ],
+  "statements": [
+    "^HITACHI"
+  ]
+}

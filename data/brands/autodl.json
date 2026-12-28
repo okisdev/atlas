@@ -1,0 +1,14 @@
+{
+  "name": "AutoDL",
+  "zh": "AutoDL",
+  "zhHant": "AutoDL",
+  "category": "cloud",
+  "type": "software",
+  "about": "显卡租用",
+  "domains": [
+    "autodl.com"
+  ],
+  "statements": [
+    "^AUTODL"
+  ]
+}

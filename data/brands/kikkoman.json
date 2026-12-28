@@ -1,0 +1,15 @@
+{
+  "name": "Kikkoman",
+  "zh": "龟甲万",
+  "zhHant": "龜甲萬",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "酱油",
+  "domains": [
+    "kikkoman.com"
+  ],
+  "statements": [
+    "^KIKKOMAN\\b",
+    "^龟甲万"
+  ]
+}

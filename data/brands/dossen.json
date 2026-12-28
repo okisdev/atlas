@@ -1,0 +1,17 @@
+{
+  "name": "Dossen",
+  "zh": "东呈集团",
+  "zhHant": "東呈集團",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "城市便捷等酒店",
+  "aliases": [
+    "城市便捷酒店"
+  ],
+  "domains": [
+    "dossen.com"
+  ],
+  "statements": [
+    "^城市便捷酒店(?!.*(停车|车场))"
+  ]
+}

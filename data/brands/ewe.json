@@ -1,0 +1,15 @@
+{
+  "name": "EWE",
+  "zh": "EWE",
+  "zhHant": "EWE",
+  "owner": "ewe-group",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "德国的能源公司，兼营手机和宽带",
+  "aliases": [
+    "EWE TEL"
+  ],
+  "domains": [
+    "ewe.de"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "CGV",
+  "zh": "CGV影城",
+  "zhHant": "CGV影城",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "韩国的影院",
+  "aliases": [
+    "希杰希界维"
+  ],
+  "domains": [
+    "cgv.co.kr",
+    "cgv.com.cn"
+  ],
+  "regions": [
+    "kr",
+    "cn"
+  ],
+  "statements": [
+    "^CGV\\b"
+  ]
+}

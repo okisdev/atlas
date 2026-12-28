@@ -1,0 +1,18 @@
+{
+  "name": "C&S Paper",
+  "zh": "中顺洁柔",
+  "zhHant": "中順潔柔",
+  "category": "shopping",
+  "type": "household",
+  "about": "纸巾",
+  "aliases": [
+    "洁柔"
+  ],
+  "domains": [
+    "zsjr.com"
+  ],
+  "statements": [
+    "^C&S ?PAPER\\b",
+    "^中顺洁柔"
+  ]
+}

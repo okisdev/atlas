@@ -1,0 +1,14 @@
+{
+  "name": "Zwift",
+  "zh": "Zwift",
+  "zhHant": "Zwift",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "骑行平台",
+  "domains": [
+    "zwift.com"
+  ],
+  "statements": [
+    "^ZWIFT\\b"
+  ]
+}

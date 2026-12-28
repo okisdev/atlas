@@ -1,31 +1,6 @@
-import type { Airline, Airport, Bank, Brand as Published, CallingCode, Carrier, Names, Phone } from 'atlas-pipeline/formats';
+import type { Airport, CallingCode, PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { LANGUAGES } from './language.ts';
 import type { Words } from './words/en.ts';
-
-/** What the page leaves out of the published files. */
-type Evidence = 'sources' | 'checked' | 'access' | 'virtual' | 'hosts' | 'cargo';
-
-export interface Brand extends Pick<Published, 'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'> {
-  about?: Names;
-  regions: string[];
-  phones?: (Pick<Phone, 'region' | 'number' | 'international'> & { shown: string })[];
-  /** The files of its address ranges, with how many each holds. */
-  networks?: { file: string; total: number }[];
-}
-export interface Directory {
-  types: Record<string, Names>;
-  brands: Brand[];
-  carriers: Omit<Carrier, Evidence>[];
-  airlines: Omit<Airline, Evidence>[];
-  airports: Airport[];
-  banks: Bank[];
-  /** How many SWIFT codes each place has. */
-  bics: Record<string, number>;
-  callingCodes: CallingCode[];
-  books: Record<string, number>;
-  /** How many address ranges each place has. */
-  networks: Record<string, number>;
-}
 
 export const BASE = 'https://atlas.harisfox.com/latest/';
 /** The place of a brand that no single territory can claim. It has no spot on the map. */

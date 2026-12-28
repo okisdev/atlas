@@ -1,0 +1,24 @@
+{
+  "name": "Bilibili",
+  "zh": "哔哩哔哩",
+  "zhHant": "嗶哩嗶哩",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "biliapi.com",
+    "biliapi.net",
+    "bilibili.cn",
+    "bilibili.com",
+    "biligame.com",
+    "bilivideo.cn",
+    "bilivideo.com",
+    "hdslb.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^哔哩哔哩",
+    "^BILIBILI"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "EssilorLuxottica",
+  "zh": "依视路陆逊梯卡",
+  "zhHant": "依視路陸遜梯卡",
+  "owner": "luxottica",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "镜片与镜架",
+  "domains": [
+    "essilorluxottica.com"
+  ],
+  "statements": [
+    "^ESSILORLUXOTTICA\\b",
+    "^依视路陆逊梯卡"
+  ]
+}

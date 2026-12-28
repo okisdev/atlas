@@ -1,0 +1,14 @@
+{
+  "name": "Xiangdao",
+  "zh": "享道出行",
+  "zhHant": "享道出行",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "网约车",
+  "domains": [
+    "saicmobility.com"
+  ],
+  "statements": [
+    "^享道"
+  ]
+}

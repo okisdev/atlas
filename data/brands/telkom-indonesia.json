@@ -1,0 +1,15 @@
+{
+  "name": "Telkom Indonesia",
+  "zh": "Telkom 印度尼西亚",
+  "zhHant": "Telkom 印尼",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "印度尼西亚的宽带",
+  "aliases": [
+    "Telekomunikasi Indonesia",
+    "Telkomnet"
+  ],
+  "domains": [
+    "telkom.co.id"
+  ]
+}

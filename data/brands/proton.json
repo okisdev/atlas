@@ -1,0 +1,14 @@
+{
+  "name": "Proton",
+  "zh": "Proton",
+  "zhHant": "Proton",
+  "category": "productivity",
+  "type": "software",
+  "about": "加密邮箱和 VPN",
+  "domains": [
+    "proton.me"
+  ],
+  "statements": [
+    "^PROTON (AG|\\*)"
+  ]
+}

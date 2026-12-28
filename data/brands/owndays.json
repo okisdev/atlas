@@ -1,0 +1,17 @@
+{
+  "name": "OWNDAYS",
+  "zh": "OWNDAYS",
+  "zhHant": "OWNDAYS",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "日本的眼镜",
+  "domains": [
+    "owndays.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^OWNDAYS\\b"
+  ]
+}

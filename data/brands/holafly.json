@@ -1,0 +1,14 @@
+{
+  "name": "Holafly",
+  "zh": "Holafly",
+  "zhHant": "Holafly",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "旅行 eSIM",
+  "domains": [
+    "holafly.com"
+  ],
+  "statements": [
+    "^HOLAFLY"
+  ]
+}

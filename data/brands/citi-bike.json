@@ -1,0 +1,18 @@
+{
+  "name": "Citi Bike",
+  "zh": "Citi Bike",
+  "zhHant": "Citi Bike",
+  "owner": "lyft",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "纽约的共享单车",
+  "domains": [
+    "citibikenyc.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CITI ?BIKE"
+  ]
+}

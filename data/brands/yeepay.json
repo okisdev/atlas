@@ -1,0 +1,14 @@
+{
+  "name": "YeePay",
+  "zh": "易宝支付",
+  "zhHant": "易寶支付",
+  "category": "finance",
+  "type": "payment",
+  "about": "收单",
+  "domains": [
+    "yeepay.com"
+  ],
+  "statements": [
+    "^易宝支付"
+  ]
+}

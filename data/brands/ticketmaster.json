@@ -1,0 +1,15 @@
+{
+  "name": "Ticketmaster",
+  "zh": "Ticketmaster",
+  "zhHant": "Ticketmaster",
+  "owner": "live-nation",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "演出票务",
+  "domains": [
+    "ticketmaster.com"
+  ],
+  "statements": [
+    "^TICKETMASTER"
+  ]
+}

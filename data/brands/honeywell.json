@@ -1,0 +1,23 @@
+{
+  "name": "Honeywell",
+  "zh": "霍尼韦尔",
+  "zhHant": "霍尼韋爾",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "自动化、净化与安防",
+  "aliases": [
+    "霍尼威尔"
+  ],
+  "domains": [
+    "honeywell.com",
+    "honeywell.com.cn",
+    "honeywellhome.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HONEYWELL\\b",
+    "^霍尼(韦|威)尔"
+  ]
+}

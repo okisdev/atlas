@@ -1,0 +1,14 @@
+{
+  "name": "JBL",
+  "zh": "JBL",
+  "zhHant": "JBL",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "音箱与耳机",
+  "domains": [
+    "jbl.com"
+  ],
+  "statements": [
+    "^JBL\\b"
+  ]
+}

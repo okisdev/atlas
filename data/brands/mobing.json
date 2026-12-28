@@ -1,0 +1,14 @@
+{
+  "name": "Mobing",
+  "zh": "Mobing",
+  "zhHant": "Mobing",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "韩国的虚拟运营商",
+  "aliases": [
+    "Unicomz"
+  ],
+  "domains": [
+    "mobing.co.kr"
+  ]
+}

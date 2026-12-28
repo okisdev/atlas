@@ -1,0 +1,17 @@
+{
+  "name": "Juewei Duck Neck",
+  "zh": "绝味鸭脖",
+  "zhHant": "絕味鴨脖",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "卤味",
+  "domains": [
+    "juewei.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^绝味(鸭脖|食品)"
+  ]
+}

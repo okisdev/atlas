@@ -1,0 +1,14 @@
+{
+  "name": "CarryTel",
+  "zh": "CarryTel",
+  "zhHant": "CarryTel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的虚拟运营商",
+  "aliases": [
+    "Carry Telecom"
+  ],
+  "domains": [
+    "carrytel.ca"
+  ]
+}

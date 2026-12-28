@@ -1,0 +1,17 @@
+{
+  "name": "Aritzia",
+  "zh": "Aritzia",
+  "zhHant": "Aritzia",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "加拿大的服装",
+  "domains": [
+    "aritzia.com"
+  ],
+  "regions": [
+    "ca"
+  ],
+  "statements": [
+    "^ARITZIA\\b"
+  ]
+}

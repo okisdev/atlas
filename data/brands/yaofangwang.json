@@ -1,0 +1,15 @@
+{
+  "name": "Yao Fang Wang",
+  "zh": "药房网",
+  "zhHant": "藥房網",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "网上药房",
+  "domains": [
+    "yaofangwang.com"
+  ],
+  "statements": [
+    "^YAO ?FANG ?WANG\\b",
+    "^药房网"
+  ]
+}

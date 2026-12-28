@@ -1,0 +1,17 @@
+{
+  "name": "Jack in the Box",
+  "zh": "Jack in the Box",
+  "zhHant": "Jack in the Box",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的汉堡",
+  "domains": [
+    "jackinthebox.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^JACK IN THE BOX"
+  ]
+}

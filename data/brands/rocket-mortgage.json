@@ -1,0 +1,17 @@
+{
+  "name": "Rocket Mortgage",
+  "zh": "Rocket Mortgage",
+  "zhHant": "Rocket Mortgage",
+  "category": "finance",
+  "type": "credit",
+  "about": "美国的房贷",
+  "domains": [
+    "rocketmortgage.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ROCKET ?MORTGAGE\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "PARCO",
+  "zh": "帕尔可",
+  "zhHant": "帕爾可",
+  "category": "shopping",
+  "type": "mall",
+  "about": "日本的商场",
+  "domains": [
+    "parco.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(PARCO|パルコ)\\b"
+  ]
+}

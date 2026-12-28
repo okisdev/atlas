@@ -1,0 +1,17 @@
+{
+  "name": "Kowloon Motor Bus",
+  "zh": "九巴",
+  "zhHant": "九巴",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "香港九龙巴士",
+  "domains": [
+    "kmb.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^THE KOWLOON MOTOR BUS"
+  ]
+}

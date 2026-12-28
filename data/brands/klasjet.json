@@ -1,0 +1,11 @@
+{
+  "name": "KlasJet",
+  "zh": "KlasJet",
+  "zhHant": "KlasJet",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "立陶宛的航空公司",
+  "domains": [
+    "klasjet.aero"
+  ]
+}

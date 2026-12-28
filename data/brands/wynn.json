@@ -1,0 +1,16 @@
+{
+  "name": "Wynn Resorts",
+  "zh": "永利度假村",
+  "zhHant": "永利度假村",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店度假村",
+  "domains": [
+    "wynnmacau.com",
+    "wynnresorts.com"
+  ],
+  "statements": [
+    "^WYNN (LAS|MACAU|PALACE|RESORT)",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*(?:永利(皇宫|澳门))"
+  ]
+}

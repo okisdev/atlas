@@ -1,0 +1,9 @@
+{
+  "name": "Yarn",
+  "zh": "Yarn",
+  "zhHant": "Yarn",
+  "category": "developer",
+  "domains": [
+    "yarnpkg.com"
+  ]
+}

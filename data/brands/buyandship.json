@@ -1,0 +1,14 @@
+{
+  "name": "Buyandship",
+  "zh": "Buyandship",
+  "zhHant": "Buyandship",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "海外转运",
+  "domains": [
+    "buyandship.com"
+  ],
+  "statements": [
+    "^BUYANDSHIP"
+  ]
+}

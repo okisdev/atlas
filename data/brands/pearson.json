@@ -1,0 +1,15 @@
+{
+  "name": "Pearson",
+  "zh": "培生",
+  "zhHant": "培生",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "教材与考试",
+  "domains": [
+    "pearson.com",
+    "pearsonvue.com"
+  ],
+  "statements": [
+    "^PEARSON (EDU|VUE)"
+  ]
+}

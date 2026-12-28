@@ -1,0 +1,11 @@
+{
+  "name": "Star Air",
+  "zh": "Star Air",
+  "zhHant": "Star Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "印度的航空公司",
+  "domains": [
+    "starair.in"
+  ]
+}

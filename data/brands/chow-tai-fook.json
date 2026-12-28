@@ -1,0 +1,16 @@
+{
+  "name": "Chow Tai Fook",
+  "zh": "周大福",
+  "zhHant": "周大福",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝和黄金",
+  "domains": [
+    "chowtaifook.com",
+    "ctf.com.cn"
+  ],
+  "statements": [
+    "^周大福",
+    "^CHOW TAI FOOK (JEW|HK|HONG)"
+  ]
+}

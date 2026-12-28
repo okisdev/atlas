@@ -1,0 +1,16 @@
+{
+  "name": "Aiqicha",
+  "zh": "爱企查",
+  "zhHant": "愛企查",
+  "owner": "baidu",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "企业信息查询",
+  "domains": [
+    "aiqicha.baidu.com"
+  ],
+  "statements": [
+    "^AIQICHA\\b",
+    "^爱企查"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "WM",
+  "zh": "废物管理公司",
+  "zhHant": "廢物管理公司",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "美国的垃圾清运",
+  "aliases": [
+    "Waste Management"
+  ],
+  "domains": [
+    "wm.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(WASTE MANAGEMENT|WM\\.COM)"
+  ]
+}

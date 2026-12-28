@@ -1,0 +1,14 @@
+{
+  "name": "Instapaper",
+  "zh": "Instapaper",
+  "zhHant": "Instapaper",
+  "category": "news",
+  "type": "news",
+  "about": "稍后阅读",
+  "domains": [
+    "instapaper.com"
+  ],
+  "statements": [
+    "^INSTAPAPER\\b"
+  ]
+}

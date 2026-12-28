@@ -1,0 +1,12 @@
+{
+  "name": "MyWell Dental",
+  "zh": "美维口腔",
+  "zhHant": "美維口腔",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "牙科连锁",
+  "statements": [
+    "^MYWELL ?DENTAL\\b",
+    "^美维口腔"
+  ]
+}

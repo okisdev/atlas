@@ -1,0 +1,15 @@
+{
+  "name": "Papa Johns",
+  "zh": "棒约翰",
+  "zhHant": "棒約翰",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "比萨",
+  "domains": [
+    "papajohns.com"
+  ],
+  "statements": [
+    "^PAPA JOHN",
+    "^棒约翰"
+  ]
+}

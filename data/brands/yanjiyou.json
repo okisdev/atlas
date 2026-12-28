@@ -1,0 +1,15 @@
+{
+  "name": "Yanjiyou",
+  "zh": "言几又",
+  "zhHant": "言幾又",
+  "category": "shopping",
+  "type": "books",
+  "about": "书店",
+  "domains": [
+    "yanjiyou.com"
+  ],
+  "statements": [
+    "^YANJIYOU\\b",
+    "^言几又"
+  ]
+}

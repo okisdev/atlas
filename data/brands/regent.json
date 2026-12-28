@@ -1,0 +1,16 @@
+{
+  "name": "Regent Hotels",
+  "zh": "丽晶酒店",
+  "zhHant": "麗晶酒店",
+  "owner": "ihg",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "洲际旗下的奢华酒店",
+  "domains": [
+    "regenthotels.com"
+  ],
+  "statements": [
+    "^REGENT (HOTEL|HONG KONG|SHANGHAI|TAIPEI|SANTA|PHU)",
+    "(?:^(香港|上海|北京|重庆|台北|成都)?丽晶(酒店|大酒店))(?!.*(停车|车场))"
+  ]
+}

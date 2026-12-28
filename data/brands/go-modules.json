@@ -1,0 +1,12 @@
+{
+  "name": "Go modules",
+  "zh": "Go modules",
+  "zhHant": "Go modules",
+  "owner": "google",
+  "category": "developer",
+  "domains": [
+    "index.golang.org",
+    "proxy.golang.org",
+    "sum.golang.org"
+  ]
+}

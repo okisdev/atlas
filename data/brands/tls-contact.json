@@ -1,0 +1,14 @@
+{
+  "name": "TLScontact",
+  "zh": "TLScontact",
+  "zhHant": "TLScontact",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "签证中心",
+  "domains": [
+    "tlscontact.com"
+  ],
+  "statements": [
+    "^TLSCONTACT\\b"
+  ]
+}

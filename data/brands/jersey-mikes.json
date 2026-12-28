@@ -1,0 +1,17 @@
+{
+  "name": "Jersey Mike's",
+  "zh": "Jersey Mike's",
+  "zhHant": "Jersey Mike's",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的三明治",
+  "domains": [
+    "jerseymikes.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^JERSEY MIKE"
+  ]
+}

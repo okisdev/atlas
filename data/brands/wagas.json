@@ -1,0 +1,17 @@
+{
+  "name": "Wagas",
+  "zh": "沃歌斯",
+  "zhHant": "沃歌斯",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "轻食",
+  "domains": [
+    "wagas.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^WAGAS"
+  ]
+}

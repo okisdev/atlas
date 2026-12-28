@@ -1,0 +1,17 @@
+{
+  "name": "T3 Mobility",
+  "zh": "T3出行",
+  "zhHant": "T3出行",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "网约车",
+  "domains": [
+    "t3go.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^T3出行"
+  ]
+}

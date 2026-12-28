@@ -1,0 +1,15 @@
+{
+  "name": "VariFlight",
+  "zh": "飞常准",
+  "zhHant": "飛常準",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "航班信息",
+  "domains": [
+    "variflight.com"
+  ],
+  "statements": [
+    "^VARIFLIGHT\\b",
+    "^飞常准"
+  ]
+}

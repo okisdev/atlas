@@ -1,0 +1,15 @@
+{
+  "name": "Oral-B",
+  "zh": "欧乐 B",
+  "zhHant": "歐樂 B",
+  "owner": "procter-gamble",
+  "category": "shopping",
+  "type": "household",
+  "about": "牙刷",
+  "domains": [
+    "oralb.com"
+  ],
+  "statements": [
+    "^ORAL-?B"
+  ]
+}

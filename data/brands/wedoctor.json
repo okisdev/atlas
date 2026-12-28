@@ -1,0 +1,17 @@
+{
+  "name": "WeDoctor",
+  "zh": "微医",
+  "zhHant": "微醫",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "挂号",
+  "aliases": [
+    "挂号网"
+  ],
+  "domains": [
+    "guahao.com"
+  ],
+  "statements": [
+    "^WEDOCTOR\\b"
+  ]
+}

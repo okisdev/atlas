@@ -1,0 +1,15 @@
+{
+  "name": "Pluto TV",
+  "zh": "Pluto TV",
+  "zhHant": "Pluto TV",
+  "owner": "paramount",
+  "category": "video",
+  "type": "streaming",
+  "about": "免费影视",
+  "domains": [
+    "pluto.tv"
+  ],
+  "statements": [
+    "^PLUTO ?TV\\b"
+  ]
+}

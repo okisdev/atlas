@@ -1,0 +1,18 @@
+{
+  "name": "UGG",
+  "zh": "UGG",
+  "zhHant": "UGG",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "雪地靴",
+  "domains": [
+    "ugg.cn",
+    "ugg.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^UGG\\b"
+  ]
+}

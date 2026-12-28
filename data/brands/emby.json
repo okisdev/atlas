@@ -1,0 +1,10 @@
+{
+  "name": "Emby",
+  "zh": "Emby",
+  "zhHant": "Emby",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "mb3admin.com"
+  ]
+}

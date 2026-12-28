@@ -1,0 +1,14 @@
+{
+  "name": "KKTV",
+  "zh": "KKTV",
+  "zhHant": "KKTV",
+  "category": "video",
+  "type": "streaming",
+  "about": "台湾的影视会员",
+  "domains": [
+    "kktv.me"
+  ],
+  "regions": [
+    "tw"
+  ]
+}

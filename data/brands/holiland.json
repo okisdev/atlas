@@ -1,0 +1,14 @@
+{
+  "name": "Holiland",
+  "zh": "好利来",
+  "zhHant": "好利來",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "蛋糕",
+  "domains": [
+    "holiland.com"
+  ],
+  "statements": [
+    "^好利来"
+  ]
+}

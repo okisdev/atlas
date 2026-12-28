@@ -1,0 +1,14 @@
+{
+  "name": "Nelnet",
+  "zh": "Nelnet",
+  "zhHant": "Nelnet",
+  "category": "finance",
+  "type": "credit",
+  "about": "美国的学生贷款",
+  "domains": [
+    "nelnet.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

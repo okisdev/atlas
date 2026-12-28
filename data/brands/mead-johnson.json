@@ -1,0 +1,16 @@
+{
+  "name": "Mead Johnson",
+  "zh": "美赞臣",
+  "zhHant": "美贊臣",
+  "category": "shopping",
+  "type": "baby",
+  "about": "奶粉",
+  "domains": [
+    "enfamil.com",
+    "meadjohnson.com"
+  ],
+  "statements": [
+    "^MEAD ?JOHNSON\\b",
+    "^美赞臣"
+  ]
+}

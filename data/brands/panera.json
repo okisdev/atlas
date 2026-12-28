@@ -1,0 +1,17 @@
+{
+  "name": "Panera Bread",
+  "zh": "Panera Bread",
+  "zhHant": "Panera Bread",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的面包和三明治",
+  "domains": [
+    "panerabread.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PANERA\\b"
+  ]
+}

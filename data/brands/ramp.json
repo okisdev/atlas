@@ -1,0 +1,11 @@
+{
+  "name": "Ramp",
+  "zh": "Ramp",
+  "zhHant": "Ramp",
+  "category": "finance",
+  "type": "bank",
+  "about": "企业卡",
+  "domains": [
+    "ramp.com"
+  ]
+}

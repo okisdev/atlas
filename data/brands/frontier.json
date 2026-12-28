@@ -1,0 +1,14 @@
+{
+  "name": "Frontier Airlines",
+  "zh": "边疆航空",
+  "zhHant": "邊疆航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的廉价航空",
+  "domains": [
+    "flyfrontier.com"
+  ],
+  "statements": [
+    "^FRONTIER AI"
+  ]
+}

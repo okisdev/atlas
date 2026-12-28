@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Proxy/AppServices.list": [
+      "DOMAIN-SUFFIX,pilotmoon.com",
+      "DOMAIN-SUFFIX,popclip.app"
+    ]
+  }
+}

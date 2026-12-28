@@ -1,0 +1,15 @@
+{
+  "name": "Little Sheep",
+  "zh": "小肥羊",
+  "zhHant": "小肥羊",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "火锅",
+  "domains": [
+    "littlesheep.com"
+  ],
+  "statements": [
+    "^LITTLE ?SHEEP\\b",
+    "^小肥羊"
+  ]
+}

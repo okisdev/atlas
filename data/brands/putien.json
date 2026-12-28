@@ -1,0 +1,18 @@
+{
+  "name": "Putien",
+  "zh": "莆田",
+  "zhHant": "莆田",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "莆田菜",
+  "aliases": [
+    "莆田餐厅"
+  ],
+  "domains": [
+    "putien.com"
+  ],
+  "statements": [
+    "^PUTIEN",
+    "^莆田餐厅"
+  ]
+}

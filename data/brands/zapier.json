@@ -1,0 +1,14 @@
+{
+  "name": "Zapier",
+  "zh": "Zapier",
+  "zhHant": "Zapier",
+  "category": "productivity",
+  "type": "software",
+  "about": "自动化",
+  "domains": [
+    "zapier.com"
+  ],
+  "statements": [
+    "^ZAPIER"
+  ]
+}

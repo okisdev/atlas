@@ -1,0 +1,10 @@
+{
+  "name": "Tencent App Store",
+  "zh": "应用宝",
+  "zhHant": "應用寶",
+  "owner": "tencent",
+  "category": "platform",
+  "domains": [
+    "myapp.com"
+  ]
+}

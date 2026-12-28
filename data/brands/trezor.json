@@ -1,0 +1,11 @@
+{
+  "name": "Trezor",
+  "zh": "Trezor",
+  "zhHant": "Trezor",
+  "category": "finance",
+  "type": "crypto",
+  "about": "硬件钱包",
+  "domains": [
+    "trezor.io"
+  ]
+}

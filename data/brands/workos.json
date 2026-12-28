@@ -1,0 +1,14 @@
+{
+  "name": "WorkOS",
+  "zh": "WorkOS",
+  "zhHant": "WorkOS",
+  "category": "developer",
+  "type": "software",
+  "about": "企业登录",
+  "domains": [
+    "workos.com"
+  ],
+  "statements": [
+    "^WORKOS"
+  ]
+}

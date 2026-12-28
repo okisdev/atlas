@@ -1,0 +1,14 @@
+{
+  "name": "Snowman",
+  "zh": "Snowman",
+  "zhHant": "Snowman",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "韩国的虚拟运营商",
+  "aliases": [
+    "Sejong Telecom"
+  ],
+  "domains": [
+    "snowman.co.kr"
+  ]
+}

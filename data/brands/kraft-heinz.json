@@ -1,0 +1,19 @@
+{
+  "name": "Kraft Heinz",
+  "zh": "卡夫亨氏",
+  "zhHant": "卡夫亨氏",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "调味品",
+  "aliases": [
+    "亨氏"
+  ],
+  "domains": [
+    "heinz.com",
+    "kraftheinzcompany.com"
+  ],
+  "statements": [
+    "^KRAFT HEINZ",
+    "^亨氏"
+  ]
+}

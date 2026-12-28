@@ -1,0 +1,11 @@
+{
+  "name": "Ledger",
+  "zh": "Ledger",
+  "zhHant": "Ledger",
+  "category": "finance",
+  "type": "crypto",
+  "about": "硬件钱包",
+  "domains": [
+    "ledger.com"
+  ]
+}

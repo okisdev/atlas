@@ -1,0 +1,11 @@
+{
+  "name": "Chando",
+  "zh": "自然堂",
+  "zhHant": "自然堂",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "statements": [
+    "^自然堂(官方|旗舰)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Haitian",
+  "zh": "海天味业",
+  "zhHant": "海天味業",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "调味品",
+  "domains": [
+    "haitian-food.com"
+  ],
+  "statements": [
+    "^海天味业"
+  ]
+}

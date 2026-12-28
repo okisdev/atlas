@@ -1,0 +1,11 @@
+{
+  "name": "Dow",
+  "zh": "陶氏",
+  "zhHant": "陶氏",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "化工",
+  "domains": [
+    "dow.com"
+  ]
+}

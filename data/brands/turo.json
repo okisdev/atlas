@@ -1,0 +1,14 @@
+{
+  "name": "Turo",
+  "zh": "Turo",
+  "zhHant": "Turo",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "私家车租赁",
+  "domains": [
+    "turo.com"
+  ],
+  "statements": [
+    "^TURO\\b"
+  ]
+}

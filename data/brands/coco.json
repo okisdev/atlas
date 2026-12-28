@@ -1,0 +1,17 @@
+{
+  "name": "CoCo",
+  "zh": "CoCo都可",
+  "zhHant": "CoCo都可",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "台式奶茶",
+  "aliases": [
+    "CoCo奶茶"
+  ],
+  "domains": [
+    "coco-tea.com"
+  ],
+  "statements": [
+    "^COCO ?都可"
+  ]
+}

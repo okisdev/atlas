@@ -1,0 +1,17 @@
+{
+  "name": "Vi India",
+  "zh": "Vi 印度",
+  "zhHant": "Vi 印度",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "印度的运营商",
+  "aliases": [
+    "Vodafone Idea",
+    "Vodafone India",
+    "Idea Cellular",
+    "Hutch India"
+  ],
+  "domains": [
+    "myvi.in"
+  ]
+}

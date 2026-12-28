@@ -1,0 +1,23 @@
+{
+  "name": "Sephora",
+  "zh": "丝芙兰",
+  "zhHant": "絲芙蘭",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "法国的化妆品连锁",
+  "domains": [
+    "sephora.cn",
+    "sephora.com",
+    "sephora.hk"
+  ],
+  "regions": [
+    "fr",
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^SEPHORA",
+    "^丝芙兰"
+  ]
+}

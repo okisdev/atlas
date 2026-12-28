@@ -1,0 +1,17 @@
+{
+  "name": "Linsy",
+  "zh": "林氏家居",
+  "zhHant": "林氏家居",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "网售家具",
+  "aliases": [
+    "林氏木业"
+  ],
+  "domains": [
+    "linshimuye.com"
+  ],
+  "statements": [
+    "^林氏家居"
+  ]
+}

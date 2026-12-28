@@ -1,0 +1,12 @@
+{
+  "name": "blt",
+  "zh": "blt",
+  "zhHant": "blt",
+  "owner": "china-resources",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "华润的精品超市",
+  "statements": [
+    "^blt精品超市"
+  ]
+}

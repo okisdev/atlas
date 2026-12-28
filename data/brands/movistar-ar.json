@@ -1,0 +1,16 @@
+{
+  "name": "Movistar Argentina",
+  "zh": "Movistar 阿根廷",
+  "zhHant": "Movistar 阿根廷",
+  "owner": "telecom-argentina",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿根廷的运营商",
+  "aliases": [
+    "Telefónica de Argentina",
+    "Speedy"
+  ],
+  "domains": [
+    "movistar.com.ar"
+  ]
+}

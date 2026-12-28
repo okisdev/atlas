@@ -56,7 +56,7 @@ Check missing UTC dates before comparing windows. Service coverage uses the byte
 pnpm build && pnpm test
 ```
 
-The build writes everything under `/latest/` to `dist/`, and removes what is no longer part of it. It takes the country and carrier networks from the address tables that `data/networks/snapshot.json` pins, and downloads those once to `.cache/`. `web/public/latest` links to `dist/`, so the Worker serves it next to the page. Git ignores the generated files. Run `pnpm check` to verify an existing `dist/`. [Data format](data/README.md)
+The build writes everything under `/latest/` to `dist/latest/`, and removes what is no longer part of it. It takes the country and carrier networks from the address tables that `data/generated/networks/snapshot.json` pins, and downloads those once to `.cache/`. `web/public/latest` links to it, so the Worker serves it next to the page. Git ignores the generated files. Run `pnpm check` to verify an existing `dist/`. [Data format](data/README.md)
 
 ## Page and Worker
 
@@ -68,5 +68,4 @@ pnpm build && pnpm --filter atlas-web dev
 
 - A new subject is one more entry in `src/page/kinds.ts`, with map layers of its own when it has lines or points.
 - A new language is one more file in `src/page/words/` and one more entry in `src/page/language.ts`.
-- `trades.json` holds the English of every brand description. A test fails when one is missing.
 - `ground.mjs` cuts the base map in `public/ground/` from Natural Earth, which is in the public domain. Run it by hand after changing a layer.

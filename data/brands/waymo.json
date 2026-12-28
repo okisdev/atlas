@@ -1,0 +1,17 @@
+{
+  "name": "Waymo",
+  "zh": "Waymo",
+  "zhHant": "Waymo",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "美国的无人驾驶出租车",
+  "domains": [
+    "waymo.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^WAYMO"
+  ]
+}

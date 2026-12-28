@@ -1,0 +1,14 @@
+{
+  "name": "Next",
+  "zh": "Next",
+  "zhHant": "Next",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "英国的服装",
+  "domains": [
+    "next.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ]
+}

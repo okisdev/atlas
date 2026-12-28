@@ -1,0 +1,14 @@
+{
+  "name": "Stüssy",
+  "zh": "斯图西",
+  "zhHant": "斯圖西",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "潮流服装",
+  "domains": [
+    "stussy.com"
+  ],
+  "statements": [
+    "^ST[UÜ]SSY"
+  ]
+}

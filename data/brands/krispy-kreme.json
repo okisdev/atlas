@@ -1,0 +1,17 @@
+{
+  "name": "Krispy Kreme",
+  "zh": "Krispy Kreme",
+  "zhHant": "Krispy Kreme",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "美国的甜甜圈",
+  "domains": [
+    "krispykreme.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^KRISPY KREME"
+  ]
+}

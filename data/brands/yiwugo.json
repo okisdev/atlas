@@ -1,0 +1,14 @@
+{
+  "name": "Yiwugo",
+  "zh": "义乌购",
+  "zhHant": "義烏購",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "批发",
+  "domains": [
+    "yiwugo.com"
+  ],
+  "statements": [
+    "^义乌购"
+  ]
+}

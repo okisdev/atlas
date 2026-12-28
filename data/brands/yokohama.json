@@ -1,0 +1,16 @@
+{
+  "name": "Yokohama Tire",
+  "zh": "优科豪马",
+  "zhHant": "橫濱輪胎",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "轮胎",
+  "domains": [
+    "y-yokohama.com",
+    "yokohamatire.com"
+  ],
+  "statements": [
+    "^YOKOHAMA ?TIRE\\b",
+    "^优科豪马"
+  ]
+}

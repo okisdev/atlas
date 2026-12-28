@@ -1,0 +1,16 @@
+{
+  "name": "Airtel Tanzania",
+  "zh": "Airtel 坦桑尼亚",
+  "zhHant": "Airtel 坦桑尼亞",
+  "owner": "airtel-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "坦桑尼亚的运营商",
+  "aliases": [
+    "Celtel Tanzania",
+    "Zain Tanzania"
+  ],
+  "domains": [
+    "airtel.co.tz"
+  ]
+}

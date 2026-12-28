@@ -1,0 +1,17 @@
+{
+  "name": "Hy-Vee",
+  "zh": "Hy-Vee",
+  "zhHant": "Hy-Vee",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的超市",
+  "domains": [
+    "hy-vee.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^HY-?VEE"
+  ]
+}

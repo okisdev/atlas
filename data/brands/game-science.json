@@ -1,0 +1,16 @@
+{
+  "name": "Game Science",
+  "zh": "游戏科学",
+  "zhHant": "遊戲科學",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "黑神话：悟空",
+  "domains": [
+    "gamesci.com.cn",
+    "heishenhua.com"
+  ],
+  "statements": [
+    "^GAME ?SCIENCE\\b",
+    "^游戏科学"
+  ]
+}

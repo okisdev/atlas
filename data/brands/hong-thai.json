@@ -1,0 +1,17 @@
+{
+  "name": "Hong Thai Travel",
+  "zh": "康泰旅行社",
+  "zhHant": "康泰旅行社",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "香港的旅行社",
+  "domains": [
+    "hongthai.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HONG THAI"
+  ]
+}

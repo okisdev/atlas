@@ -1,0 +1,18 @@
+{
+  "name": "Loews Hotels",
+  "zh": "洛伊斯酒店",
+  "zhHant": "洛伊斯酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "美国的酒店",
+  "domains": [
+    "loewshotels.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LOEWS ?HOTELS\\b",
+    "^洛伊斯酒店(?!.*(停车|车场))"
+  ]
+}

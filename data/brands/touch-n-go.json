@@ -1,0 +1,20 @@
+{
+  "name": "Touch 'n Go",
+  "zh": "一触即通",
+  "zhHant": "一觸即通",
+  "category": "finance",
+  "type": "payment",
+  "about": "马来西亚的支付",
+  "aliases": [
+    "TNG"
+  ],
+  "domains": [
+    "touchngo.com.my"
+  ],
+  "regions": [
+    "my"
+  ],
+  "statements": [
+    "^(TOUCH ?'?N ?GO|TNG)\\b"
+  ]
+}

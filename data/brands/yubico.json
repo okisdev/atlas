@@ -1,0 +1,14 @@
+{
+  "name": "Yubico",
+  "zh": "Yubico",
+  "zhHant": "Yubico",
+  "category": "productivity",
+  "type": "software",
+  "about": "安全密钥",
+  "domains": [
+    "yubico.com"
+  ],
+  "statements": [
+    "^YUBICO"
+  ]
+}

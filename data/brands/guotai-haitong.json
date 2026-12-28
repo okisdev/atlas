@@ -1,0 +1,16 @@
+{
+  "name": "Guotai Haitong",
+  "zh": "国泰海通证券",
+  "zhHant": "國泰海通證券",
+  "category": "finance",
+  "type": "broker",
+  "about": "券商",
+  "domains": [
+    "gtht.com",
+    "gtja.com"
+  ],
+  "statements": [
+    "^GUOTAI ?HAITONG\\b",
+    "^国泰海通证券"
+  ]
+}

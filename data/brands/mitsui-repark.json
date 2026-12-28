@@ -1,0 +1,17 @@
+{
+  "name": "Mitsui Repark",
+  "zh": "三井 Repark",
+  "zhHant": "三井 Repark",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "日本的停车场",
+  "domains": [
+    "repark.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(REPARK|三井のリパーク)"
+  ]
+}

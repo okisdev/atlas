@@ -1,0 +1,17 @@
+{
+  "name": "Floor & Decor",
+  "zh": "Floor & Decor",
+  "zhHant": "Floor & Decor",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "美国的地板店",
+  "domains": [
+    "flooranddecor.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FLOOR ?& ?DECOR\\b"
+  ]
+}

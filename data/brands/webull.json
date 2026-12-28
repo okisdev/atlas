@@ -1,0 +1,11 @@
+{
+  "name": "Webull",
+  "zh": "微牛",
+  "zhHant": "微牛",
+  "category": "finance",
+  "type": "broker",
+  "domains": [
+    "webull.com",
+    "webull.hk"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "PG&E",
+  "zh": "太平洋煤电公司",
+  "zhHant": "太平洋煤電公司",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "加州的电力和燃气",
+  "aliases": [
+    "Pacific Gas and Electric"
+  ],
+  "domains": [
+    "pge.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PG ?& ?E\\b",
+    "^PACIFIC GAS"
+  ]
+}

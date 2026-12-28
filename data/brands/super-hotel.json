@@ -1,0 +1,14 @@
+{
+  "name": "Super Hotel",
+  "zh": "超级酒店",
+  "zhHant": "超級酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "日本的商务酒店",
+  "domains": [
+    "superhotel.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

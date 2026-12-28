@@ -1,0 +1,14 @@
+{
+  "name": "BritBox",
+  "zh": "BritBox",
+  "zhHant": "BritBox",
+  "category": "video",
+  "type": "streaming",
+  "about": "英剧",
+  "domains": [
+    "britbox.com"
+  ],
+  "statements": [
+    "^BRITBOX"
+  ]
+}

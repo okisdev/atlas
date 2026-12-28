@@ -1,0 +1,17 @@
+{
+  "name": "Personal Argentina",
+  "zh": "Personal 阿根廷",
+  "zhHant": "Personal 阿根廷",
+  "owner": "telecom-argentina",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿根廷的运营商",
+  "aliases": [
+    "Telecom Personal",
+    "Fibertel",
+    "Arnet"
+  ],
+  "domains": [
+    "personal.com.ar"
+  ]
+}

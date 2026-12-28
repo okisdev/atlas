@@ -1,0 +1,15 @@
+{
+  "name": "Ellassay",
+  "zh": "歌力思",
+  "zhHant": "歌力思",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "女装",
+  "domains": [
+    "ellassay.com"
+  ],
+  "statements": [
+    "^ELLASSAY\\b",
+    "^歌力思"
+  ]
+}

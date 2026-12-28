@@ -1,0 +1,15 @@
+{
+  "name": "Rockwell Automation",
+  "zh": "罗克韦尔自动化",
+  "zhHant": "羅克韋爾自動化",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "自动化",
+  "domains": [
+    "rockwellautomation.com"
+  ],
+  "statements": [
+    "^ROCKWELL ?AUTOMATION\\b",
+    "^罗克韦尔自动化"
+  ]
+}

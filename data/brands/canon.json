@@ -1,0 +1,20 @@
+{
+  "name": "Canon",
+  "zh": "佳能",
+  "zhHant": "佳能",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "相机与打印机",
+  "domains": [
+    "canon.com",
+    "canon.com.cn",
+    "usa.canon.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CANON (USA|HONG|CHINA|INC|HK)",
+    "^佳能"
+  ]
+}

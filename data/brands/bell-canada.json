@@ -1,0 +1,15 @@
+{
+  "name": "Bell Canada",
+  "zh": "加拿大贝尔",
+  "zhHant": "加拿大貝爾",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的运营商",
+  "domains": [
+    "bell.ca"
+  ],
+  "statements": [
+    "^BELL ?CANADA\\b",
+    "^加拿大贝尔"
+  ]
+}

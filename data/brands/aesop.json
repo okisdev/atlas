@@ -1,0 +1,14 @@
+{
+  "name": "Aesop",
+  "zh": "伊索",
+  "zhHant": "伊索",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "澳洲的护肤品",
+  "domains": [
+    "aesop.com"
+  ],
+  "statements": [
+    "^AESOP\\b"
+  ]
+}

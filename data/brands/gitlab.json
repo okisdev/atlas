@@ -1,0 +1,12 @@
+{
+  "name": "GitLab",
+  "zh": "GitLab",
+  "zhHant": "GitLab",
+  "category": "developer",
+  "type": "software",
+  "domains": [
+    "gitlab.com",
+    "gitlab.io",
+    "gitlab.net"
+  ]
+}

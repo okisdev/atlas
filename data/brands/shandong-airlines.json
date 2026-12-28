@@ -1,0 +1,15 @@
+{
+  "name": "Shandong Airlines",
+  "zh": "山东航空",
+  "zhHant": "山東航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "sda.cn"
+  ],
+  "statements": [
+    "^SHANDONG ?AIRLINES\\b",
+    "^山东航空"
+  ]
+}

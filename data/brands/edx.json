@@ -1,0 +1,14 @@
+{
+  "name": "edX",
+  "zh": "edX",
+  "zhHant": "edX",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "在线课程",
+  "domains": [
+    "edx.org"
+  ],
+  "statements": [
+    "^EDX\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Credit Karma",
+  "zh": "Credit Karma",
+  "zhHant": "Credit Karma",
+  "owner": "intuit",
+  "category": "finance",
+  "type": "credit",
+  "about": "信用分",
+  "domains": [
+    "creditkarma.com"
+  ],
+  "statements": [
+    "^CREDIT ?KARMA\\b"
+  ]
+}

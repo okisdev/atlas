@@ -1,0 +1,14 @@
+{
+  "name": "Zuzuche",
+  "zh": "租租车",
+  "zhHant": "租租車",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "境外租车",
+  "domains": [
+    "zuzuche.com"
+  ],
+  "statements": [
+    "^租租车"
+  ]
+}

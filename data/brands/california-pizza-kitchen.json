@@ -1,0 +1,14 @@
+{
+  "name": "California Pizza Kitchen",
+  "zh": "California Pizza Kitchen",
+  "zhHant": "California Pizza Kitchen",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "披萨",
+  "domains": [
+    "cpk.com"
+  ],
+  "statements": [
+    "^(CALIFORNIA PIZZA|CPK)"
+  ]
+}

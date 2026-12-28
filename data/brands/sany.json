@@ -1,0 +1,18 @@
+{
+  "name": "Sany",
+  "zh": "三一重工",
+  "zhHant": "三一重工",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "工程机械",
+  "domains": [
+    "sany.com.cn",
+    "sanyglobal.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^三一重工"
+  ]
+}

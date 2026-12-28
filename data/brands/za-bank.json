@@ -1,0 +1,13 @@
+{
+  "name": "ZA Bank",
+  "zh": "众安银行",
+  "zhHant": "眾安銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "za.group",
+    "zainvest.group",
+    "zajourney.com",
+    "zaticdn.com"
+  ]
+}

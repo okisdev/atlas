@@ -1,0 +1,17 @@
+{
+  "name": "Oscar Health",
+  "zh": "Oscar Health",
+  "zhHant": "Oscar Health",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的医疗保险",
+  "domains": [
+    "hioscar.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^OSCAR ?HEALTH\\b"
+  ]
+}

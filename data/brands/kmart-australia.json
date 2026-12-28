@@ -1,0 +1,17 @@
+{
+  "name": "Kmart Australia",
+  "zh": "Kmart Australia",
+  "zhHant": "Kmart Australia",
+  "category": "shopping",
+  "type": "household",
+  "about": "澳大利亚的平价百货",
+  "domains": [
+    "kmart.com.au"
+  ],
+  "regions": [
+    "au"
+  ],
+  "statements": [
+    "^KMART\\b"
+  ]
+}

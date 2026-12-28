@@ -1,0 +1,11 @@
+{
+  "name": "Harbour Air",
+  "zh": "Harbour Air",
+  "zhHant": "Harbour Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "加拿大的航空公司",
+  "domains": [
+    "harbourair.com"
+  ]
+}

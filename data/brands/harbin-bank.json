@@ -1,0 +1,14 @@
+{
+  "name": "Harbin Bank",
+  "zh": "哈尔滨银行",
+  "zhHant": "哈爾濱銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "hrbb.com.cn"
+  ],
+  "statements": [
+    "^HARBIN ?BANK\\b",
+    "^哈尔滨银行"
+  ]
+}

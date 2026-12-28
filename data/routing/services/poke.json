@@ -1,0 +1,13 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      {
+        "note": "authenticate.cx carries Poke's sign-in and integration links.",
+        "rules": [
+          "DOMAIN-SUFFIX,poke.com",
+          "DOMAIN-SUFFIX,authenticate.cx"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Haichang Ocean Park",
+  "zh": "海昌海洋公园",
+  "zhHant": "海昌海洋公園",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "海洋乐园",
+  "domains": [
+    "haichangoceanpark.com"
+  ],
+  "statements": [
+    "^HAICHANG ?OCEAN ?PARK\\b",
+    "^海昌海洋公园(?!.*(停车|车场))"
+  ]
+}

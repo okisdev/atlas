@@ -1,0 +1,15 @@
+{
+  "name": "CapCut",
+  "zh": "CapCut",
+  "zhHant": "CapCut",
+  "owner": "bytedance",
+  "category": "productivity",
+  "type": "software",
+  "about": "视频剪辑",
+  "domains": [
+    "capcut.com"
+  ],
+  "statements": [
+    "^CAPCUT"
+  ]
+}

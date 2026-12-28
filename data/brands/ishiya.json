@@ -1,0 +1,21 @@
+{
+  "name": "Ishiya",
+  "zh": "石屋制果",
+  "zhHant": "石屋製果",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "日本的伴手礼",
+  "aliases": [
+    "白色恋人"
+  ],
+  "domains": [
+    "ishiya.co.jp",
+    "shiroikoibitopark.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^石屋制果"
+  ]
+}

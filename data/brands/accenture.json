@@ -1,0 +1,19 @@
+{
+  "name": "Accenture",
+  "zh": "埃森哲",
+  "zhHant": "埃森哲",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "咨询",
+  "domains": [
+    "accenture.cn",
+    "accenture.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ACCENTURE\\b",
+    "^埃森哲"
+  ]
+}

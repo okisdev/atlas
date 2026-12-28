@@ -1,0 +1,17 @@
+{
+  "name": "O2 Germany",
+  "zh": "O2 德国",
+  "zhHant": "O2 德國",
+  "owner": "telefonica",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "德国的运营商",
+  "aliases": [
+    "Telefónica Germany",
+    "E-Plus",
+    "Viag Interkom"
+  ],
+  "domains": [
+    "o2online.de"
+  ]
+}

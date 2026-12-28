@@ -1,0 +1,18 @@
+{
+  "name": "Disney+",
+  "zh": "Disney+",
+  "zhHant": "Disney+",
+  "owner": "disney",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "bamgrid.com",
+    "disney-plus.net",
+    "disneyplus.com",
+    "disneystreaming.com",
+    "dssott.com"
+  ],
+  "statements": [
+    "^DISNEY ?PLUS"
+  ]
+}

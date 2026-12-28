@@ -1,0 +1,20 @@
+{
+  "name": "IHG",
+  "zh": "洲际酒店集团",
+  "zhHant": "洲際酒店集團",
+  "owner": "ihg",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "domains": [
+    "ihg.com",
+    "ihg.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^IHG\\b",
+    "^洲际酒店集团"
+  ]
+}

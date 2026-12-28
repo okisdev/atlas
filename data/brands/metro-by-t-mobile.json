@@ -1,0 +1,15 @@
+{
+  "name": "Metro by T-Mobile",
+  "zh": "Metro by T-Mobile",
+  "zhHant": "Metro by T-Mobile",
+  "owner": "t-mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的预付费",
+  "domains": [
+    "metrobyt-mobile.com"
+  ],
+  "statements": [
+    "^METRO BY T"
+  ]
+}

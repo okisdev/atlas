@@ -1,0 +1,10 @@
+{
+  "name": "AEON Credit Service",
+  "zh": "AEON 信贷财务",
+  "zhHant": "AEON 信貸財務",
+  "category": "finance",
+  "type": "credit",
+  "domains": [
+    "aeon.com.hk"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "La Colombe",
+  "zh": "La Colombe",
+  "zhHant": "La Colombe",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "lacolombe.com"
+  ],
+  "statements": [
+    "^LA ?COLOMBE\\b"
+  ]
+}

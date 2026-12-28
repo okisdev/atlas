@@ -1,0 +1,17 @@
+{
+  "name": "BIG W",
+  "zh": "BIG W",
+  "zhHant": "BIG W",
+  "category": "shopping",
+  "type": "household",
+  "about": "澳大利亚的平价百货",
+  "domains": [
+    "bigw.com.au"
+  ],
+  "regions": [
+    "au"
+  ],
+  "statements": [
+    "^BIG W\\b"
+  ]
+}

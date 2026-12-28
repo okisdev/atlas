@@ -1,0 +1,16 @@
+{
+  "name": "Moov Africa Burkina Faso",
+  "zh": "Moov Africa 布基纳法索",
+  "zhHant": "Moov Africa 布基納法索",
+  "owner": "maroc-telecom-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "布基纳法索的运营商",
+  "aliases": [
+    "ONATEL",
+    "Telmob"
+  ],
+  "domains": [
+    "moov-africa.bf"
+  ]
+}

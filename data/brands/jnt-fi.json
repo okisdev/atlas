@@ -1,0 +1,14 @@
+{
+  "name": "JNT",
+  "zh": "JNT",
+  "zhHant": "JNT",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "芬兰的宽带",
+  "aliases": [
+    "Jakobstadsnejdens Telefon"
+  ],
+  "domains": [
+    "jnt.fi"
+  ]
+}

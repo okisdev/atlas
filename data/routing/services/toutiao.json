@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "Library/Platforms/ByteDance.list": [
+      "DOMAIN-SUFFIX,365yg.com",
+      "DOMAIN-SUFFIX,toutiao.com",
+      "DOMAIN-SUFFIX,toutiaoapi.com",
+      "DOMAIN-SUFFIX,toutiaocloud.com"
+    ]
+  }
+}

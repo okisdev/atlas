@@ -1,0 +1,14 @@
+{
+  "name": "Afdian",
+  "zh": "爱发电",
+  "zhHant": "愛發電",
+  "category": "productivity",
+  "type": "software",
+  "about": "创作者赞助",
+  "domains": [
+    "afdian.com"
+  ],
+  "statements": [
+    "^爱发电"
+  ]
+}

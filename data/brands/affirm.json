@@ -1,0 +1,17 @@
+{
+  "name": "Affirm",
+  "zh": "Affirm",
+  "zhHant": "Affirm",
+  "category": "finance",
+  "type": "payment",
+  "about": "美国的分期付款",
+  "domains": [
+    "affirm.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^AFFIRM\\b"
+  ]
+}

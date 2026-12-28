@@ -1,0 +1,15 @@
+{
+  "name": "Chen Peng Peng",
+  "zh": "陈鹏鹏潮汕菜",
+  "zhHant": "陳鵬鵬潮汕菜",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "潮汕菜",
+  "aliases": [
+    "陈鹏鹏"
+  ],
+  "statements": [
+    "^CHEN ?PENG ?PENG\\b",
+    "^陈鹏鹏潮汕菜"
+  ]
+}

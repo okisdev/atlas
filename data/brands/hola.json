@@ -1,0 +1,14 @@
+{
+  "name": "Hola",
+  "zh": "特力和乐",
+  "zhHant": "特力和樂",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "家居",
+  "domains": [
+    "hola.com.tw"
+  ],
+  "regions": [
+    "tw"
+  ]
+}

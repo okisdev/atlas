@@ -1,0 +1,11 @@
+{
+  "name": "Hopson One",
+  "zh": "合生汇",
+  "zhHant": "合生匯",
+  "category": "shopping",
+  "type": "mall",
+  "about": "商场",
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*合生汇$"
+  ]
+}

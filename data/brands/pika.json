@@ -1,0 +1,11 @@
+{
+  "name": "Pika",
+  "zh": "Pika",
+  "zhHant": "Pika",
+  "category": "ai",
+  "type": "ai",
+  "about": "视频生成",
+  "domains": [
+    "pika.art"
+  ]
+}

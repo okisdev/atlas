@@ -1,0 +1,17 @@
+{
+  "name": "Alamo Drafthouse",
+  "zh": "Alamo Drafthouse",
+  "zhHant": "Alamo Drafthouse",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "美国的影院",
+  "domains": [
+    "drafthouse.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ALAMO DRAFT"
+  ]
+}

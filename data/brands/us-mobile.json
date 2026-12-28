@@ -1,0 +1,14 @@
+{
+  "name": "US Mobile",
+  "zh": "US Mobile",
+  "zhHant": "US Mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的手机卡",
+  "domains": [
+    "usmobile.com"
+  ],
+  "statements": [
+    "^US ?MOBILE\\b"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Unilever",
+  "zh": "联合利华",
+  "zhHant": "聯合利華",
+  "owner": "unilever",
+  "category": "shopping",
+  "type": "household",
+  "about": "日化",
+  "domains": [
+    "unilever.com",
+    "unilever.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^UNILEVER\\b",
+    "^联合利华"
+  ]
+}

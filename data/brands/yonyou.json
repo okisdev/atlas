@@ -1,0 +1,14 @@
+{
+  "name": "Yonyou",
+  "zh": "用友",
+  "zhHant": "用友",
+  "category": "productivity",
+  "type": "software",
+  "about": "财务软件",
+  "domains": [
+    "yonyou.com"
+  ],
+  "statements": [
+    "^用友(网络|软件|畅捷)"
+  ]
+}

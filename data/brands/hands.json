@@ -1,0 +1,20 @@
+{
+  "name": "Hands",
+  "zh": "东急手创",
+  "zhHant": "東急手創",
+  "category": "shopping",
+  "type": "household",
+  "about": "日本的杂货",
+  "aliases": [
+    "Tokyu Hands"
+  ],
+  "domains": [
+    "hands.net"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^TOKYU HANDS"
+  ]
+}

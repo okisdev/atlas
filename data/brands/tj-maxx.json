@@ -1,0 +1,22 @@
+{
+  "name": "T.J. Maxx",
+  "zh": "T.J. Maxx",
+  "zhHant": "T.J. Maxx",
+  "owner": "tjx",
+  "category": "shopping",
+  "type": "mall",
+  "about": "美国的折扣百货",
+  "aliases": [
+    "TJ Maxx"
+  ],
+  "domains": [
+    "tjmaxx.com",
+    "tjx.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^T\\.?J\\.? ?MAXX"
+  ]
+}

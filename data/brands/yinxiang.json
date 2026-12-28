@@ -1,0 +1,14 @@
+{
+  "name": "Yinxiang Biji",
+  "zh": "印象笔记",
+  "zhHant": "印象筆記",
+  "category": "productivity",
+  "type": "software",
+  "about": "笔记",
+  "domains": [
+    "yinxiang.com"
+  ],
+  "statements": [
+    "^印象笔记"
+  ]
+}

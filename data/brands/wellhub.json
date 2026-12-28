@@ -1,0 +1,18 @@
+{
+  "name": "Wellhub",
+  "zh": "Wellhub",
+  "zhHant": "Wellhub",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "企业健身",
+  "aliases": [
+    "Gympass"
+  ],
+  "domains": [
+    "gympass.com",
+    "wellhub.com"
+  ],
+  "statements": [
+    "^WELLHUB\\b"
+  ]
+}

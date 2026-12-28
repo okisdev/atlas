@@ -1,0 +1,12 @@
+{
+  "name": "Xiaolongkan",
+  "zh": "小龙坎",
+  "zhHant": "小龍坎",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "火锅",
+  "statements": [
+    "^XIAOLONGKAN\\b",
+    "^小龙坎"
+  ]
+}

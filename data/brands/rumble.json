@@ -1,0 +1,11 @@
+{
+  "name": "Rumble",
+  "zh": "Rumble",
+  "zhHant": "Rumble",
+  "category": "video",
+  "type": "streaming",
+  "about": "视频",
+  "domains": [
+    "rumble.com"
+  ]
+}

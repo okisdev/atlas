@@ -1,0 +1,17 @@
+{
+  "name": "Vodafone Kiribati",
+  "zh": "Vodafone 基里巴斯",
+  "zhHant": "Vodafone 吉里巴斯",
+  "owner": "ath",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "基里巴斯的运营商",
+  "aliases": [
+    "ATHKL",
+    "Amalgamated Telecom Holdings Kiribati",
+    "Frigate Net"
+  ],
+  "domains": [
+    "vodafone.com.ki"
+  ]
+}

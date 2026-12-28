@@ -1,0 +1,14 @@
+{
+  "name": "Hongqi",
+  "zh": "红旗汽车",
+  "zhHant": "紅旗汽車",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "hongqi-auto.com"
+  ],
+  "statements": [
+    "^红旗汽车"
+  ]
+}

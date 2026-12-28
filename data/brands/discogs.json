@@ -1,0 +1,14 @@
+{
+  "name": "Discogs",
+  "zh": "Discogs",
+  "zhHant": "Discogs",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "唱片交易",
+  "domains": [
+    "discogs.com"
+  ],
+  "statements": [
+    "^DISCOGS"
+  ]
+}

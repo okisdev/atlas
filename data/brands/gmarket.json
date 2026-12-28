@@ -1,0 +1,17 @@
+{
+  "name": "Gmarket",
+  "zh": "Gmarket",
+  "zhHant": "Gmarket",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "韩国的网购",
+  "domains": [
+    "gmarket.co.kr"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^GMARKET"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "HOKA",
+  "zh": "HOKA",
+  "zhHant": "HOKA",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "跑鞋",
+  "domains": [
+    "hoka.com"
+  ],
+  "statements": [
+    "^HOKA\\b"
+  ]
+}

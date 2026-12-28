@@ -1,0 +1,18 @@
+{
+  "name": "Universal Orlando Resort",
+  "zh": "奥兰多环球影城",
+  "zhHant": "奧蘭多環球影城",
+  "owner": "comcast",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "佛罗里达的主题乐园",
+  "domains": [
+    "universalorlando.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^UNIVERSAL ORLANDO"
+  ]
+}

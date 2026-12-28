@@ -1,0 +1,14 @@
+{
+  "name": "Hill's Pet",
+  "zh": "希尔思",
+  "zhHant": "希爾思",
+  "category": "shopping",
+  "type": "pet",
+  "about": "宠物粮",
+  "domains": [
+    "hillspet.com"
+  ],
+  "statements": [
+    "^HILL'?S PET"
+  ]
+}

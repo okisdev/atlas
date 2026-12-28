@@ -1,0 +1,14 @@
+{
+  "name": "Replit",
+  "zh": "Replit",
+  "zhHant": "Replit",
+  "category": "developer",
+  "type": "software",
+  "about": "在线编程",
+  "domains": [
+    "replit.com"
+  ],
+  "statements": [
+    "^REPLIT"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Fred Perry",
+  "zh": "Fred Perry",
+  "zhHant": "Fred Perry",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "fredperry.com"
+  ],
+  "statements": [
+    "^FRED ?PERRY\\b"
+  ]
+}

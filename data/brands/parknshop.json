@@ -1,0 +1,23 @@
+{
+  "name": "PARKnSHOP",
+  "zh": "百佳",
+  "zhHant": "百佳",
+  "owner": "as-watson",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "香港的超市",
+  "aliases": [
+    "百佳超市"
+  ],
+  "domains": [
+    "parknshop.com",
+    "pns.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^PARK ?N ?SHOP",
+    "^百佳(超级|超市)"
+  ]
+}

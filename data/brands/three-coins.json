@@ -1,0 +1,17 @@
+{
+  "name": "3COINS",
+  "zh": "3COINS",
+  "zhHant": "3COINS",
+  "category": "shopping",
+  "type": "household",
+  "about": "日本的平价杂货",
+  "domains": [
+    "3coins.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^3 ?COINS"
+  ]
+}

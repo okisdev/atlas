@@ -1,0 +1,15 @@
+{
+  "name": "Joyoung",
+  "zh": "九阳",
+  "zhHant": "九陽",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "豆浆机与小家电",
+  "domains": [
+    "joyoung.com"
+  ],
+  "statements": [
+    "^JOYOUNG",
+    "^九阳(官方|股份|厨房)"
+  ]
+}

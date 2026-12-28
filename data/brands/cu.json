@@ -1,0 +1,17 @@
+{
+  "name": "CU",
+  "zh": "CU",
+  "zhHant": "CU",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "韩国连锁便利店",
+  "aliases": [
+    "BGF Retail"
+  ],
+  "domains": [
+    "bgfretail.com"
+  ],
+  "statements": [
+    "^BGF ?RETAIL"
+  ]
+}

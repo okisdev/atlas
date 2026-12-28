@@ -1,0 +1,14 @@
+{
+  "name": "Banggood",
+  "zh": "棒谷",
+  "zhHant": "棒谷",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "跨境电商",
+  "domains": [
+    "banggood.com"
+  ],
+  "statements": [
+    "^BANGGOOD"
+  ]
+}

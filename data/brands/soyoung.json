@@ -1,0 +1,14 @@
+{
+  "name": "So-Young",
+  "zh": "新氧",
+  "zhHant": "新氧",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "医美平台",
+  "domains": [
+    "soyoung.com"
+  ],
+  "statements": [
+    "^新氧"
+  ]
+}

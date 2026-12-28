@@ -1,0 +1,14 @@
+{
+  "name": "Air Premia",
+  "zh": "Air Premia",
+  "zhHant": "Air Premia",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "airpremia.com"
+  ],
+  "statements": [
+    "^AIR ?PREMIA\\b"
+  ]
+}

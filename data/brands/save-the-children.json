@@ -1,0 +1,16 @@
+{
+  "name": "Save the Children",
+  "zh": "救助儿童会",
+  "zhHant": "救助兒童會",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "儿童",
+  "domains": [
+    "savethechildren.net",
+    "savethechildren.org"
+  ],
+  "statements": [
+    "^SAVE ?THE ?CHILDREN\\b",
+    "^救助儿童会"
+  ]
+}

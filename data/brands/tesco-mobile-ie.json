@@ -1,0 +1,15 @@
+{
+  "name": "Tesco Mobile Ireland",
+  "zh": "Tesco Mobile 爱尔兰",
+  "zhHant": "Tesco Mobile 愛爾蘭",
+  "owner": "tesco",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "爱尔兰的虚拟运营商",
+  "aliases": [
+    "Liffey Telecom"
+  ],
+  "domains": [
+    "tescomobile.ie"
+  ]
+}

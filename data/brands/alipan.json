@@ -1,0 +1,12 @@
+{
+  "name": "Alipan",
+  "zh": "阿里云盘",
+  "zhHant": "阿里雲盤",
+  "owner": "alibaba",
+  "category": "storage",
+  "type": "software",
+  "domains": [
+    "alipan.com",
+    "aliyundrive.com"
+  ]
+}

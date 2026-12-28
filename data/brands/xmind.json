@@ -1,0 +1,19 @@
+{
+  "name": "Xmind",
+  "zh": "Xmind",
+  "zhHant": "Xmind",
+  "category": "productivity",
+  "type": "software",
+  "about": "思维导图",
+  "domains": [
+    "xmind.app",
+    "xmind.cn",
+    "xmind.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^XMIND"
+  ]
+}

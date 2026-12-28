@@ -1,0 +1,15 @@
+{
+  "name": "Yu You",
+  "zh": "鱼你在一起",
+  "zhHant": "魚你在一起",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "酸菜鱼",
+  "domains": [
+    "yunizaiyiqi.com"
+  ],
+  "statements": [
+    "^YU ?YOU\\b",
+    "^鱼你在一起"
+  ]
+}

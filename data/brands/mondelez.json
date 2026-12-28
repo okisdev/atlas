@@ -1,0 +1,17 @@
+{
+  "name": "Mondelez",
+  "zh": "亿滋",
+  "zhHant": "億滋",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "奥利奥等零食",
+  "aliases": [
+    "奥利奥"
+  ],
+  "domains": [
+    "mondelezinternational.com"
+  ],
+  "statements": [
+    "^MONDELEZ\\b"
+  ]
+}

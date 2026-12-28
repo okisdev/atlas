@@ -1,0 +1,14 @@
+{
+  "name": "Sol de Janeiro",
+  "zh": "Sol de Janeiro",
+  "zhHant": "Sol de Janeiro",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "身体护理",
+  "domains": [
+    "soldejaneiro.com"
+  ],
+  "statements": [
+    "^SOL ?DE ?JANEIRO\\b"
+  ]
+}

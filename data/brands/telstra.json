@@ -1,0 +1,16 @@
+{
+  "name": "Telstra",
+  "zh": "澳大利亚电信",
+  "zhHant": "澳洲電訊",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "澳大利亚的运营商",
+  "domains": [
+    "telstra.com",
+    "telstra.com.au"
+  ],
+  "statements": [
+    "^TELSTRA\\b",
+    "^澳大利亚电信"
+  ]
+}

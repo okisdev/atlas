@@ -1,0 +1,17 @@
+{
+  "name": "Hand & Stone",
+  "zh": "Hand & Stone",
+  "zhHant": "Hand & Stone",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "美国的按摩",
+  "domains": [
+    "handandstone.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^HAND ?& ?STONE\\b"
+  ]
+}

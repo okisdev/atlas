@@ -1,0 +1,15 @@
+{
+  "name": "Superdry",
+  "zh": "极度干燥",
+  "zhHant": "極度乾燥",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "superdry.com"
+  ],
+  "statements": [
+    "^SUPERDRY\\b",
+    "^极度干燥"
+  ]
+}

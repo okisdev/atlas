@@ -1,0 +1,14 @@
+{
+  "name": "MUBI",
+  "zh": "MUBI",
+  "zhHant": "MUBI",
+  "category": "video",
+  "type": "streaming",
+  "about": "艺术电影",
+  "domains": [
+    "mubi.com"
+  ],
+  "statements": [
+    "^MUBI\\b"
+  ]
+}

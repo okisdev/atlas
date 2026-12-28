@@ -1,0 +1,15 @@
+{
+  "name": "Babolat",
+  "zh": "百宝力",
+  "zhHant": "百寶力",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "网球",
+  "domains": [
+    "babolat.com"
+  ],
+  "statements": [
+    "^BABOLAT\\b",
+    "^百宝力"
+  ]
+}

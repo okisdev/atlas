@@ -1,0 +1,18 @@
+{
+  "name": "Qoo10",
+  "zh": "趣天",
+  "zhHant": "趣天",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "跨境网购",
+  "domains": [
+    "qoo10.com",
+    "qoo10.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^QOO10"
+  ]
+}

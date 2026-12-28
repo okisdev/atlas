@@ -1,0 +1,17 @@
+{
+  "name": "Menards",
+  "zh": "Menards",
+  "zhHant": "Menards",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "美国的家装卖场",
+  "domains": [
+    "menards.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^MENARDS\\b"
+  ]
+}

@@ -1,7 +1,12 @@
+import { fileURLToPath } from 'node:url';
 import { cloudflare } from '@cloudflare/vite-plugin';
 import { mokieaInspect } from '@mokiea/inspect/vite';
 import react from '@vitejs/plugin-react';
 import { defineConfig } from 'vite';
-import { directoryModule } from './directory.mjs';
 
-export default defineConfig({ plugins: [react(), directoryModule(), mokieaInspect({ inject: false }), cloudflare()], worker: { format: 'es' } });
+export default defineConfig({
+  plugins: [react(), mokieaInspect({ inject: false }), cloudflare()],
+  resolve: { alias: { 'virtual:directory': fileURLToPath(new URL('../dist/page.json', import.meta.url)) } },
+  json: { namedExports: false, stringify: true },
+  worker: { format: 'es' },
+});

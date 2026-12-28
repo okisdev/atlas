@@ -1,0 +1,20 @@
+{
+  "name": "The North Face",
+  "zh": "北面",
+  "zhHant": "北面",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "户外服饰",
+  "domains": [
+    "thenorthface.com",
+    "thenorthface.com.cn",
+    "thenorthface.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^THE NORTH FACE"
+  ]
+}

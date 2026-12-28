@@ -1,0 +1,15 @@
+{
+  "name": "Herman Miller",
+  "zh": "赫曼米勒",
+  "zhHant": "赫曼米勒",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "人体工学椅",
+  "domains": [
+    "hermanmiller.com"
+  ],
+  "statements": [
+    "^HERMAN ?MILLER\\b",
+    "^赫曼米勒"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Fenbi",
+  "zh": "粉笔",
+  "zhHant": "粉筆",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "公考培训",
+  "domains": [
+    "fenbi.com"
+  ],
+  "statements": [
+    "^粉笔(网|教育|科技|蓝天)"
+  ]
+}

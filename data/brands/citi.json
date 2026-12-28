@@ -1,0 +1,14 @@
+{
+  "name": "Citibank",
+  "zh": "花旗银行",
+  "zhHant": "花旗銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "citi.com",
+    "citibank.com"
+  ],
+  "statements": [
+    "^CITI ?(CARD|AUTOPAY)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Government of the Hong Kong SAR",
+  "zh": "香港特别行政区政府",
+  "zhHant": "香港特別行政區政府",
+  "owner": "hk-government-group",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "签证、牌照和税款等政府收费",
+  "aliases": [
+    "香港政府"
+  ],
+  "domains": [
+    "gov.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^IMMD\\b"
+  ]
+}

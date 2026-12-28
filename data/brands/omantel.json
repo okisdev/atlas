@@ -1,0 +1,15 @@
+{
+  "name": "Omantel",
+  "zh": "阿曼电信",
+  "zhHant": "阿曼電信",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿曼的运营商",
+  "aliases": [
+    "Oman Telecommunications Company",
+    "Oman Mobile"
+  ],
+  "domains": [
+    "omantel.om"
+  ]
+}

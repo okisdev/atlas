@@ -1,0 +1,40 @@
+{
+  "name": "JD",
+  "zh": "京东",
+  "zhHant": "京東",
+  "owner": "jd",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "综合电商",
+  "aliases": [
+    "JINGDONG",
+    "京东商城"
+  ],
+  "domains": [
+    "3.cn",
+    "360buyimg.com",
+    "discover.300hu.com",
+    "img.300hu.com",
+    "jd.com",
+    "jd.hk",
+    "jddebug.com",
+    "jddj.com",
+    "jdpay.com",
+    "jvod.300hu.com",
+    "vod.300hu.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "京东自营",
+    "京东旗舰店",
+    "京东官方",
+    "^京东(?!健康|大药房|白条|云|养车|物流|快递|便利店|秒送|通信)",
+    "京东商城",
+    "^网银国际购",
+    "JINGDONG",
+    "^JD\\b(?! (SPORTS|HEALTH|BAITIAO|JINGXI|CLOUD|AUTO|LOGISTICS|MOBILE))",
+    "^江苏京东(?!货运航空)"
+  ]
+}

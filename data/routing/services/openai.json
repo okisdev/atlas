@@ -1,0 +1,17 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      {
+        "note": "The keyword covers Azure hosted deployments and the assorted api hosts.",
+        "rules": [
+          "DOMAIN-SUFFIX,openai.com",
+          "DOMAIN-SUFFIX,chatgpt.com",
+          "DOMAIN-SUFFIX,oaistatic.com",
+          "DOMAIN-SUFFIX,oaiusercontent.com",
+          "DOMAIN-SUFFIX,sora.com",
+          "DOMAIN-KEYWORD,openai"
+        ]
+      }
+    ]
+  }
+}

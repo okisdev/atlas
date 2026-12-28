@@ -1,0 +1,14 @@
+{
+  "name": "Zip",
+  "zh": "Zip",
+  "zhHant": "Zip",
+  "category": "finance",
+  "type": "payment",
+  "about": "先买后付",
+  "domains": [
+    "zip.co"
+  ],
+  "statements": [
+    "^ZIP ?PAY"
+  ]
+}

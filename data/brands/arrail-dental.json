@@ -1,0 +1,12 @@
+{
+  "name": "Arrail Dental",
+  "zh": "瑞尔齿科",
+  "zhHant": "瑞爾齒科",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "牙科连锁",
+  "statements": [
+    "^ARRAIL ?DENTAL\\b",
+    "^瑞尔齿科"
+  ]
+}

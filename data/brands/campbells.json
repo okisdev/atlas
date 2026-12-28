@@ -1,0 +1,15 @@
+{
+  "name": "Campbell's",
+  "zh": "金宝汤",
+  "zhHant": "金寶湯",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "汤罐头",
+  "domains": [
+    "campbells.com"
+  ],
+  "statements": [
+    "^CAMPBELL'?S\\b",
+    "^金宝汤"
+  ]
+}

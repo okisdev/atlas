@@ -1,0 +1,14 @@
+{
+  "name": "Adobe",
+  "zh": "Adobe",
+  "zhHant": "Adobe",
+  "category": "productivity",
+  "type": "software",
+  "about": "设计软件",
+  "domains": [
+    "adobe.com"
+  ],
+  "statements": [
+    "^ADOBE\\b"
+  ]
+}

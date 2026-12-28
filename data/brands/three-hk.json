@@ -1,0 +1,17 @@
+{
+  "name": "3 Hong Kong",
+  "zh": "3香港",
+  "zhHant": "3香港",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港电讯商",
+  "aliases": [
+    "3HK"
+  ],
+  "domains": [
+    "three.com.hk"
+  ],
+  "statements": [
+    "^HUTCHISON TEL(?!\\w* LANKA)"
+  ]
+}

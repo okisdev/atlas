@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Social/WhatsApp.list": [
+      "DOMAIN-SUFFIX,wa.me",
+      "DOMAIN-SUFFIX,whatsapp.com",
+      "DOMAIN-SUFFIX,whatsapp.net"
+    ]
+  }
+}

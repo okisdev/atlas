@@ -1,0 +1,17 @@
+{
+  "name": "Pods",
+  "zh": "Pods",
+  "zhHant": "Pods",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "美国的搬家仓储",
+  "domains": [
+    "pods.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PODS (ENT|#)"
+  ]
+}

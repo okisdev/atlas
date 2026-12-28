@@ -1,0 +1,18 @@
+{
+  "name": "Eaton HK",
+  "zh": "香港逸东酒店",
+  "zhHant": "香港逸東酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "香港的酒店",
+  "domains": [
+    "eatonworkshop.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^EATON (HK|HOTEL)",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*逸东酒店"
+  ]
+}

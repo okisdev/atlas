@@ -1,0 +1,14 @@
+{
+  "name": "Harry's",
+  "zh": "Harry's",
+  "zhHant": "Harry's",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "剃须刀",
+  "domains": [
+    "harrys.com"
+  ],
+  "statements": [
+    "^HARRY'?S (COM|SHAVE|\\*)"
+  ]
+}

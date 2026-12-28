@@ -1,0 +1,17 @@
+{
+  "name": "Huatai Securities",
+  "zh": "华泰证券",
+  "zhHant": "華泰證券",
+  "category": "finance",
+  "type": "broker",
+  "about": "券商",
+  "domains": [
+    "htsc.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^华泰证券"
+  ]
+}

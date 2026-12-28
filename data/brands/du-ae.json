@@ -1,0 +1,15 @@
+{
+  "name": "du",
+  "zh": "du",
+  "zhHant": "du",
+  "owner": "eitc",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿联酋的运营商",
+  "aliases": [
+    "EITC"
+  ],
+  "domains": [
+    "du.ae"
+  ]
+}

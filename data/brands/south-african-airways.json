@@ -1,0 +1,11 @@
+{
+  "name": "South African Airways",
+  "zh": "南非航空",
+  "zhHant": "南非航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "南非的航空公司",
+  "domains": [
+    "flysaa.com"
+  ]
+}

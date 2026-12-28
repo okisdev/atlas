@@ -44,7 +44,7 @@ test('a bulletin without an amendment to the list changes nothing', () => {
 
 test('what is left out has a reason and is not published', () => {
   const { carriers } = loadSource(data).subjects;
-  const unlisted = JSON.parse(readFileSync(join(data, 'unlisted.json'), 'utf8'));
+  const unlisted = JSON.parse(readFileSync(join(data, 'review/unlisted.json'), 'utf8'));
   const published = { plmns: new Set(carriers.flatMap(({ plmns }) => plmns)), asns: new Set(carriers.flatMap(({ asns }) => asns.map(String))) };
   assert.deepEqual(Object.keys(unlisted), ['plmns', 'asns']);
   for (const [kind, entries] of Object.entries(unlisted)) {

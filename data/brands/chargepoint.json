@@ -1,0 +1,17 @@
+{
+  "name": "ChargePoint",
+  "zh": "ChargePoint",
+  "zhHant": "ChargePoint",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "美国的电动车充电",
+  "domains": [
+    "chargepoint.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CHARGEPOINT"
+  ]
+}

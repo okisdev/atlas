@@ -1,0 +1,21 @@
+{
+  "name": "Alibaba Cloud",
+  "zh": "阿里云",
+  "zhHant": "阿里雲",
+  "owner": "alibaba",
+  "category": "cloud",
+  "type": "software",
+  "about": "云服务",
+  "domains": [
+    "alcasset.com",
+    "alibabacloud.com",
+    "aliyun.com",
+    "aliyuncs.com",
+    "alyasset.com",
+    "hichina.com",
+    "mxhichina.com"
+  ],
+  "statements": [
+    "^阿里云(?!盘)"
+  ]
+}

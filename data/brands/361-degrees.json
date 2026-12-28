@@ -1,0 +1,14 @@
+{
+  "name": "361 Degrees",
+  "zh": "361 度",
+  "zhHant": "361 度",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋",
+  "domains": [
+    "361sport.com"
+  ],
+  "statements": [
+    "^361度"
+  ]
+}

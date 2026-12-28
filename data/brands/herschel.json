@@ -1,0 +1,14 @@
+{
+  "name": "Herschel Supply",
+  "zh": "Herschel",
+  "zhHant": "Herschel",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "背包",
+  "domains": [
+    "herschel.com"
+  ],
+  "statements": [
+    "^HERSCHEL"
+  ]
+}

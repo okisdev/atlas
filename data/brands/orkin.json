@@ -1,0 +1,14 @@
+{
+  "name": "Orkin",
+  "zh": "Orkin",
+  "zhHant": "Orkin",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "除虫",
+  "domains": [
+    "orkin.com"
+  ],
+  "statements": [
+    "^ORKIN\\b"
+  ]
+}

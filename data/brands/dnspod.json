@@ -1,0 +1,16 @@
+{
+  "name": "DNSPod",
+  "zh": "DNSPod",
+  "zhHant": "DNSPod",
+  "owner": "tencent",
+  "category": "cloud",
+  "type": "software",
+  "about": "域名解析",
+  "domains": [
+    "dnspod.cn",
+    "dnspod.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

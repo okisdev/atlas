@@ -1,0 +1,20 @@
+{
+  "name": "Ya Kun Kaya Toast",
+  "zh": "亚坤",
+  "zhHant": "亞坤",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "新加坡的早餐",
+  "aliases": [
+    "亚坤咖椰吐司"
+  ],
+  "domains": [
+    "yakun.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^YA ?KUN"
+  ]
+}

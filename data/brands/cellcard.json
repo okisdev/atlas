@@ -1,0 +1,16 @@
+{
+  "name": "Cellcard",
+  "zh": "Cellcard",
+  "zhHant": "Cellcard",
+  "owner": "royal-group-kh",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "柬埔寨的运营商",
+  "aliases": [
+    "CamGSM",
+    "Mobitel Cambodia"
+  ],
+  "domains": [
+    "cellcard.com.kh"
+  ]
+}

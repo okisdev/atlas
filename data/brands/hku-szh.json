@@ -1,0 +1,15 @@
+{
+  "name": "HKU-Shenzhen Hospital",
+  "zh": "香港大学深圳医院",
+  "zhHant": "香港大學深圳醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "公立医院",
+  "domains": [
+    "hku-szh.org"
+  ],
+  "statements": [
+    "^HKU-SHENZHEN ?HOSPITAL\\b",
+    "^香港大学深圳医院"
+  ]
+}

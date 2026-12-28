@@ -1,0 +1,10 @@
+{
+  "name": "OCBC Hong Kong",
+  "zh": "华侨银行（香港）",
+  "zhHant": "華僑銀行（香港）",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "ocbc.com.hk"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Eslite",
+  "zh": "诚品",
+  "zhHant": "誠品",
+  "category": "shopping",
+  "type": "books",
+  "about": "书店和生活百货",
+  "aliases": [
+    "诚品书店",
+    "誠品書店"
+  ],
+  "domains": [
+    "eslite.com",
+    "esliteliving.com"
+  ],
+  "statements": [
+    "^ESLITE",
+    "^诚品"
+  ]
+}

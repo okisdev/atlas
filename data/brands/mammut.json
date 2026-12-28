@@ -1,0 +1,14 @@
+{
+  "name": "Mammut",
+  "zh": "猛犸象",
+  "zhHant": "猛獁象",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "户外服装",
+  "domains": [
+    "mammut.com"
+  ],
+  "statements": [
+    "^MAMMUT"
+  ]
+}

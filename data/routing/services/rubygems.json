@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      "DOMAIN,rubygems.org",
+      "DOMAIN,index.rubygems.org"
+    ]
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "O'Reilly Auto Parts",
+  "zh": "O'Reilly Auto Parts",
+  "zhHant": "O'Reilly Auto Parts",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "美国的汽配",
+  "domains": [
+    "oreillyauto.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^O'?REILLY (AUTO|\\d)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Heroku",
+  "zh": "Heroku",
+  "zhHant": "Heroku",
+  "category": "cloud",
+  "type": "software",
+  "about": "应用托管",
+  "domains": [
+    "heroku.com"
+  ],
+  "statements": [
+    "^HEROKU"
+  ]
+}

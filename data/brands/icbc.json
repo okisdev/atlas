@@ -1,0 +1,11 @@
+{
+  "name": "Industrial and Commercial Bank of China",
+  "zh": "工商银行",
+  "zhHant": "工商銀行",
+  "owner": "icbc",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "icbc.com.cn"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Sapporo Beer",
+  "zh": "札幌啤酒",
+  "zhHant": "札幌啤酒",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "啤酒",
+  "domains": [
+    "sapporobeer.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^SAPPORO ?BEER\\b",
+    "^札幌啤酒"
+  ]
+}

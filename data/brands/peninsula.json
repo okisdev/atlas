@@ -1,0 +1,21 @@
+{
+  "name": "The Peninsula",
+  "zh": "半岛酒店",
+  "zhHant": "半島酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "香港的奢华酒店",
+  "aliases": [
+    "Peninsula Hotels"
+  ],
+  "domains": [
+    "peninsula.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(THE )?PENINSULA (HOTEL|HONG|BEI|SHANG|TOKYO|NEW|BOUT)",
+    "^(香港|北京|上海)?半岛酒店(?!.*(停车|车场))"
+  ]
+}

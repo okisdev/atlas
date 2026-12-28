@@ -1,0 +1,14 @@
+{
+  "name": "Stone Island",
+  "zh": "石头岛",
+  "zhHant": "石頭島",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "stoneisland.com"
+  ],
+  "statements": [
+    "^STONE ISLAND"
+  ]
+}

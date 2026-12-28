@@ -1,0 +1,16 @@
+{
+  "name": "SFR Réunion",
+  "zh": "SFR 留尼汪",
+  "zhHant": "SFR 留尼旺",
+  "owner": "altice",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "留尼汪的运营商",
+  "aliases": [
+    "SRR",
+    "Société Réunionnaise du Radiotéléphone"
+  ],
+  "domains": [
+    "sfr.re"
+  ]
+}

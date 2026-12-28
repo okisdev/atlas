@@ -1,0 +1,12 @@
+{
+  "name": "Ole'",
+  "zh": "Ole'",
+  "zhHant": "Ole'",
+  "owner": "china-resources",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "华润的精品超市",
+  "statements": [
+    "^Ole'?精品超市"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Coursera",
+  "zh": "Coursera",
+  "zhHant": "Coursera",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "在线课程",
+  "domains": [
+    "coursera.org"
+  ],
+  "statements": [
+    "^COURSERA"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Zhuomuniao",
+  "zh": "啄木鸟维修",
+  "zhHant": "啄木鳥維修",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "家电维修",
+  "domains": [
+    "zmn.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^啄木鸟(维修|家庭)"
+  ]
+}

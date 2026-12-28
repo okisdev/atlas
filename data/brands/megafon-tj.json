@@ -1,0 +1,15 @@
+{
+  "name": "MegaFon Tajikistan",
+  "zh": "MegaFon 塔吉克斯坦",
+  "zhHant": "MegaFon 塔吉克",
+  "owner": "megafon",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "塔吉克斯坦的运营商",
+  "aliases": [
+    "TT Mobile"
+  ],
+  "domains": [
+    "megafon.tj"
+  ]
+}

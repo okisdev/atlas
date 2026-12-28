@@ -1,0 +1,10 @@
+{
+  "name": "Shanghai Commercial Bank",
+  "zh": "上海商业银行",
+  "zhHant": "上海商業銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "shacombank.com.hk"
+  ]
+}

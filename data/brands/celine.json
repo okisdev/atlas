@@ -1,0 +1,15 @@
+{
+  "name": "Celine",
+  "zh": "思琳",
+  "zhHant": "思琳",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "celine.com"
+  ],
+  "statements": [
+    "^CELINE (BOUT|HK|PARIS|CHINA)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Nexon",
+  "zh": "纳克森",
+  "zhHant": "納克森",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏",
+  "domains": [
+    "nexon.com"
+  ],
+  "statements": [
+    "^NEXON\\b"
+  ]
+}

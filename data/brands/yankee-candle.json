@@ -1,0 +1,14 @@
+{
+  "name": "Yankee Candle",
+  "zh": "Yankee Candle",
+  "zhHant": "Yankee Candle",
+  "category": "shopping",
+  "type": "household",
+  "about": "香薰蜡烛",
+  "domains": [
+    "yankeecandle.com"
+  ],
+  "statements": [
+    "^YANKEE ?CANDLE\\b"
+  ]
+}

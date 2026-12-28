@@ -1,0 +1,10 @@
+{
+  "name": "Alpine Linux",
+  "zh": "Alpine Linux",
+  "zhHant": "Alpine Linux",
+  "category": "developer",
+  "domains": [
+    "alpinelinux.org",
+    "dl-cdn.alpinelinux.org"
+  ]
+}

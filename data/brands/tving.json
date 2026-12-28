@@ -1,0 +1,17 @@
+{
+  "name": "TVING",
+  "zh": "TVING",
+  "zhHant": "TVING",
+  "category": "video",
+  "type": "streaming",
+  "about": "韩国的影视会员",
+  "domains": [
+    "tving.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^TVING"
+  ]
+}

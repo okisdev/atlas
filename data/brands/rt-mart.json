@@ -1,0 +1,17 @@
+{
+  "name": "RT-Mart",
+  "zh": "大润发",
+  "zhHant": "大潤發",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "大卖场",
+  "domains": [
+    "rt-mart.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^大润发"
+  ]
+}

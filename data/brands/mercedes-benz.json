@@ -1,0 +1,21 @@
+{
+  "name": "Mercedes-Benz",
+  "zh": "奔驰",
+  "zhHant": "平治",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "aliases": [
+    "梅赛德斯-奔驰"
+  ],
+  "domains": [
+    "mercedes-benz.com",
+    "mercedes-benz.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^MERCEDES"
+  ]
+}

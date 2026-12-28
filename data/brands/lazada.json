@@ -1,0 +1,18 @@
+{
+  "name": "Lazada",
+  "zh": "来赞达",
+  "zhHant": "來贊達",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "东南亚的综合电商",
+  "domains": [
+    "lazada.com",
+    "lazada.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^LAZADA\\b"
+  ]
+}

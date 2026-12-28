@@ -1,0 +1,19 @@
+{
+  "name": "Leroy Merlin",
+  "zh": "乐华梅兰",
+  "zhHant": "樂華梅蘭",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "欧洲的家装卖场",
+  "domains": [
+    "leroymerlin.com",
+    "leroymerlin.fr"
+  ],
+  "regions": [
+    "fr"
+  ],
+  "statements": [
+    "^LEROY ?MERLIN\\b",
+    "^乐华梅兰"
+  ]
+}

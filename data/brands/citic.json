@@ -1,0 +1,15 @@
+{
+  "name": "China CITIC Bank",
+  "zh": "中信银行",
+  "zhHant": "中信銀行",
+  "owner": "citic",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bank.ecitic.com",
+    "cfhc.citic",
+    "citicbank.cn",
+    "citicbank.com",
+    "tech.citic"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "I.T",
+  "zh": "I.T",
+  "zhHant": "I.T",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "香港的服饰集合店",
+  "domains": [
+    "ithk.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^I\\.T (E|HK|LTD|LIMITED)"
+  ]
+}

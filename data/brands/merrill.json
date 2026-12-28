@@ -1,0 +1,17 @@
+{
+  "name": "Merrill",
+  "zh": "美林",
+  "zhHant": "美林",
+  "category": "finance",
+  "type": "broker",
+  "about": "美国的券商",
+  "domains": [
+    "ml.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^MERRILL (LYNCH|EDGE)"
+  ]
+}

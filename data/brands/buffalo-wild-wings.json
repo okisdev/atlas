@@ -1,0 +1,15 @@
+{
+  "name": "Buffalo Wild Wings",
+  "zh": "Buffalo Wild Wings",
+  "zhHant": "Buffalo Wild Wings",
+  "owner": "inspire-brands",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "鸡翅",
+  "domains": [
+    "buffalowildwings.com"
+  ],
+  "statements": [
+    "^(BUFFALO WILD|BWW)"
+  ]
+}

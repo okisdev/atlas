@@ -1,0 +1,17 @@
+{
+  "name": "Wingstop",
+  "zh": "Wingstop",
+  "zhHant": "Wingstop",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的炸鸡翅",
+  "domains": [
+    "wingstop.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^WINGSTOP"
+  ]
+}

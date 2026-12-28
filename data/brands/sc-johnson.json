@@ -1,0 +1,14 @@
+{
+  "name": "SC Johnson",
+  "zh": "庄臣",
+  "zhHant": "莊臣",
+  "category": "shopping",
+  "type": "household",
+  "about": "清洁剂",
+  "domains": [
+    "scjohnson.com"
+  ],
+  "statements": [
+    "^SC ?JOHNSON\\b"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "The Colorist",
+  "zh": "调色师",
+  "zhHant": "調色師",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆集合店",
+  "statements": [
+    "^THE ?COLORIST\\b",
+    "^调色师"
+  ]
+}

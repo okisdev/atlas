@@ -1,0 +1,20 @@
+{
+  "name": "Ajisen Ramen",
+  "zh": "味千拉面",
+  "zhHant": "味千拉麵",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "日式拉面",
+  "domains": [
+    "ajisen.com.cn",
+    "ajisen.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^AJISEN",
+    "^味千"
+  ]
+}

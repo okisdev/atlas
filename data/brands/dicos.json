@@ -1,0 +1,17 @@
+{
+  "name": "Dicos",
+  "zh": "德克士",
+  "zhHant": "德克士",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "炸鸡",
+  "domains": [
+    "dicos.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^德克士"
+  ]
+}

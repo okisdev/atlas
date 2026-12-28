@@ -1,0 +1,18 @@
+{
+  "name": "Omni Hotels",
+  "zh": "欧姆尼酒店",
+  "zhHant": "歐姆尼酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "美国的酒店",
+  "domains": [
+    "omnihotels.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^OMNI ?HOTELS\\b",
+    "^欧姆尼酒店(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Hongqi Chain",
+  "zh": "红旗连锁",
+  "zhHant": "紅旗連鎖",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "成都的便利店",
+  "domains": [
+    "hqls.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HONGQI ?CHAIN\\b",
+    "^红旗连锁"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Raffles City",
+  "zh": "来福士",
+  "zhHant": "來福士",
+  "category": "shopping",
+  "type": "mall",
+  "about": "凯德的商场",
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*(?:来福士(广场|中心)?$)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "MoneyHero",
+  "zh": "MoneyHero",
+  "zhHant": "MoneyHero",
+  "category": "finance",
+  "type": "credit",
+  "about": "香港的信用卡比较",
+  "domains": [
+    "moneyhero.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MONEYHERO\\b"
+  ]
+}

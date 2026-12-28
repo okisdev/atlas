@@ -1,0 +1,15 @@
+{
+  "name": "Banyan Tree",
+  "zh": "悦榕庄",
+  "zhHant": "悦榕莊",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "度假酒店",
+  "domains": [
+    "banyantree.com"
+  ],
+  "statements": [
+    "^BANYAN TREE",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*悦榕庄"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Pepper Lunch",
+  "zh": "胡椒厨房",
+  "zhHant": "胡椒廚房",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "铁板饭",
+  "domains": [
+    "pepperlunch.com"
+  ],
+  "statements": [
+    "^PEPPER LUNCH"
+  ]
+}

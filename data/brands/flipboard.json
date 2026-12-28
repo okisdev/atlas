@@ -1,0 +1,15 @@
+{
+  "name": "Flipboard",
+  "zh": "红板报",
+  "zhHant": "紅板報",
+  "category": "news",
+  "type": "news",
+  "about": "新闻聚合",
+  "domains": [
+    "flipboard.com"
+  ],
+  "statements": [
+    "^FLIPBOARD\\b",
+    "^红板报"
+  ]
+}

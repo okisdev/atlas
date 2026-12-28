@@ -1,0 +1,12 @@
+{
+  "name": "Kuaidian",
+  "zh": "快电",
+  "zhHant": "快電",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "聚合充电",
+  "statements": [
+    "^快电",
+    "嘉裕大数据"
+  ]
+}

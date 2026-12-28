@@ -1,0 +1,14 @@
+{
+  "name": "Bandcamp",
+  "zh": "Bandcamp",
+  "zhHant": "Bandcamp",
+  "category": "music",
+  "type": "streaming",
+  "about": "独立音乐",
+  "domains": [
+    "bandcamp.com"
+  ],
+  "statements": [
+    "^BANDCAMP"
+  ]
+}

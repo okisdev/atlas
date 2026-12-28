@@ -1,0 +1,15 @@
+{
+  "name": "iTel Vietnam",
+  "zh": "iTel 越南",
+  "zhHant": "iTel 越南",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "越南的虚拟运营商",
+  "aliases": [
+    "I-Telecom",
+    "Indochina Telecom"
+  ],
+  "domains": [
+    "itel.vn"
+  ]
+}

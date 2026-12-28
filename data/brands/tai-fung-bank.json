@@ -1,0 +1,15 @@
+{
+  "name": "Tai Fung Bank",
+  "zh": "大丰银行",
+  "zhHant": "大豐銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "澳门的银行",
+  "domains": [
+    "taifungbank.com"
+  ],
+  "statements": [
+    "^TAI ?FUNG ?BANK\\b",
+    "^大丰银行"
+  ]
+}

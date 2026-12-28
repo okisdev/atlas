@@ -1,0 +1,12 @@
+{
+  "name": "CCB Asia",
+  "zh": "建行亚洲",
+  "zhHant": "建行亞洲",
+  "owner": "ccb",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "asia.ccb.com",
+    "ccbasia.com"
+  ]
+}

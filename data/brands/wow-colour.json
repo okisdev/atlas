@@ -1,0 +1,11 @@
+{
+  "name": "WOW COLOUR",
+  "zh": "WOW COLOUR",
+  "zhHant": "WOW COLOUR",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆集合店",
+  "statements": [
+    "^WOW ?COLOUR\\b"
+  ]
+}

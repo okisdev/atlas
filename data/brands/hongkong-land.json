@@ -1,0 +1,18 @@
+{
+  "name": "Hongkong Land",
+  "zh": "置地公司",
+  "zhHant": "置地公司",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "香港的开发商",
+  "domains": [
+    "hkland.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HONGKONG ?LAND\\b",
+    "^置地公司"
+  ]
+}

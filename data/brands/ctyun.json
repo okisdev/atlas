@@ -1,0 +1,11 @@
+{
+  "name": "China Telecom Cloud",
+  "zh": "天翼云",
+  "zhHant": "天翼雲",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "ctadns.cn",
+    "ctlcdn.cn"
+  ]
+}

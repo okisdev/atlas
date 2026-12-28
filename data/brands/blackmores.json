@@ -1,0 +1,19 @@
+{
+  "name": "Blackmores",
+  "zh": "澳佳宝",
+  "zhHant": "澳佳寶",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "保健品",
+  "domains": [
+    "blackmores.com",
+    "blackmores.com.au"
+  ],
+  "regions": [
+    "au"
+  ],
+  "statements": [
+    "^BLACKMORES\\b",
+    "^澳佳宝"
+  ]
+}

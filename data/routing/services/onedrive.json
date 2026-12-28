@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "Library/Platforms/Microsoft.list": [
+      "DOMAIN-SUFFIX,1drv.com",
+      "DOMAIN-SUFFIX,livefilestore.com",
+      "DOMAIN-SUFFIX,microsoftpersonalcontent.com",
+      "DOMAIN-SUFFIX,onedrive.com"
+    ]
+  }
+}

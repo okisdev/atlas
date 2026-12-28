@@ -1,0 +1,16 @@
+{
+  "name": "Kyivstar",
+  "zh": "Kyivstar",
+  "zhHant": "Kyivstar",
+  "owner": "veon",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌克兰的运营商",
+  "aliases": [
+    "Київстар",
+    "Djuice"
+  ],
+  "domains": [
+    "kyivstar.ua"
+  ]
+}

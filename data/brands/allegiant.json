@@ -1,0 +1,14 @@
+{
+  "name": "Allegiant Air",
+  "zh": "忠实航空",
+  "zhHant": "忠實航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "allegiantair.com"
+  ],
+  "statements": [
+    "^ALLEGIANT"
+  ]
+}

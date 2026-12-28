@@ -1,0 +1,15 @@
+{
+  "name": "Dolce & Gabbana",
+  "zh": "杜嘉班纳",
+  "zhHant": "杜嘉班納",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "dolcegabbana.com"
+  ],
+  "statements": [
+    "^DOLCE ?& ?GABBANA\\b",
+    "^杜嘉班纳"
+  ]
+}

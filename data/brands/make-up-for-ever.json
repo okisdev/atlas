@@ -1,0 +1,16 @@
+{
+  "name": "Make Up For Ever",
+  "zh": "玫珂菲",
+  "zhHant": "玫珂菲",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "makeupforever.com"
+  ],
+  "statements": [
+    "^MAKE ?UP ?FOR ?EVER\\b",
+    "^玫珂菲"
+  ]
+}

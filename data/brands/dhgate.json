@@ -1,0 +1,14 @@
+{
+  "name": "DHgate",
+  "zh": "敦煌网",
+  "zhHant": "敦煌網",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "跨境批发",
+  "domains": [
+    "dhgate.com"
+  ],
+  "statements": [
+    "^DHGATE"
+  ]
+}

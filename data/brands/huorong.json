@@ -1,0 +1,18 @@
+{
+  "name": "Huorong",
+  "zh": "火绒安全",
+  "zhHant": "火絨安全",
+  "category": "productivity",
+  "type": "software",
+  "about": "杀毒",
+  "domains": [
+    "huorong.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HUORONG\\b",
+    "^火绒安全"
+  ]
+}

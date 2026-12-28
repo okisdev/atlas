@@ -1,0 +1,18 @@
+{
+  "name": "VinFast",
+  "zh": "VinFast",
+  "zhHant": "VinFast",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "vinfastauto.com",
+    "vinfastauto.us"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^VINFAST\\b"
+  ]
+}

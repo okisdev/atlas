@@ -1,0 +1,21 @@
+{
+  "name": "Anker",
+  "zh": "安克",
+  "zhHant": "安克",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "充电配件",
+  "aliases": [
+    "安克创新"
+  ],
+  "domains": [
+    "anker.com",
+    "anker.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ANKER"
+  ]
+}

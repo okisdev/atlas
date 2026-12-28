@@ -1,0 +1,18 @@
+{
+  "name": "Midland Realty",
+  "zh": "美联物业",
+  "zhHant": "美聯物業",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "香港的地产代理",
+  "domains": [
+    "midland.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MIDLAND ?REALTY\\b",
+    "^美联物业"
+  ]
+}

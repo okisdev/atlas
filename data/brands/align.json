@@ -1,0 +1,16 @@
+{
+  "name": "Invisalign",
+  "zh": "隐适美",
+  "zhHant": "隱適美",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "牙齿矫正",
+  "domains": [
+    "aligntech.com",
+    "invisalign.com"
+  ],
+  "statements": [
+    "^INVISALIGN\\b",
+    "^隐适美"
+  ]
+}

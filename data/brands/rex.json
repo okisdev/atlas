@@ -1,0 +1,12 @@
+{
+  "name": "Rex",
+  "zh": "Rex",
+  "zhHant": "Rex",
+  "category": "productivity",
+  "type": "software",
+  "domains": [
+    "blob.superlogical.com",
+    "dl.superlogical.com",
+    "pkgs.superlogical.com"
+  ]
+}

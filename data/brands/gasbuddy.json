@@ -1,0 +1,17 @@
+{
+  "name": "GasBuddy",
+  "zh": "GasBuddy",
+  "zhHant": "GasBuddy",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "美国的油价",
+  "domains": [
+    "gasbuddy.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GASBUDDY\\b"
+  ]
+}

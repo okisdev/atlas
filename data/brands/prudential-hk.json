@@ -1,0 +1,17 @@
+{
+  "name": "Prudential Hong Kong",
+  "zh": "英国保诚（香港）",
+  "zhHant": "英國保誠（香港）",
+  "category": "finance",
+  "type": "insurance",
+  "about": "人身保险",
+  "domains": [
+    "prudential.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^PRUDENTIAL (HK|HONG)"
+  ]
+}

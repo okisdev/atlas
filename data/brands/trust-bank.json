@@ -1,0 +1,11 @@
+{
+  "name": "Trust Bank",
+  "zh": "Trust Bank",
+  "zhHant": "Trust Bank",
+  "category": "finance",
+  "type": "bank",
+  "about": "新加坡的数字银行",
+  "domains": [
+    "trustbank.sg"
+  ]
+}

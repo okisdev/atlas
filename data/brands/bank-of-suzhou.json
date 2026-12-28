@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Suzhou",
+  "zh": "苏州银行",
+  "zhHant": "蘇州銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "suzhoubank.com"
+  ],
+  "statements": [
+    "^BANK ?OF ?SUZHOU\\b",
+    "^苏州银行"
+  ]
+}

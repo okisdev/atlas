@@ -1,0 +1,15 @@
+{
+  "name": "Colour Life",
+  "zh": "彩生活",
+  "zhHant": "彩生活",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业服务",
+  "domains": [
+    "colourlife.com"
+  ],
+  "statements": [
+    "^COLOUR ?LIFE\\b",
+    "^彩生活"
+  ]
+}

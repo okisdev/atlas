@@ -1,0 +1,14 @@
+{
+  "name": "AllSaints",
+  "zh": "AllSaints",
+  "zhHant": "AllSaints",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "allsaints.com"
+  ],
+  "statements": [
+    "^ALL ?SAINTS"
+  ]
+}

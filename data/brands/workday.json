@@ -1,0 +1,12 @@
+{
+  "name": "Workday",
+  "zh": "Workday",
+  "zhHant": "Workday",
+  "category": "productivity",
+  "type": "software",
+  "about": "人事",
+  "domains": [
+    "myworkday.com",
+    "workday.com"
+  ]
+}

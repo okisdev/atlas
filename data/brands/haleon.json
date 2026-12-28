@@ -1,0 +1,15 @@
+{
+  "name": "Haleon",
+  "zh": "赫力昂",
+  "zhHant": "赫力昂",
+  "owner": "haleon",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "芬必得、善存与舒适达",
+  "domains": [
+    "haleon.com"
+  ],
+  "statements": [
+    "^赫力昂"
+  ]
+}

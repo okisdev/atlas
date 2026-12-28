@@ -1,0 +1,14 @@
+{
+  "name": "Boost Mobile",
+  "zh": "Boost Mobile",
+  "zhHant": "Boost Mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的运营商",
+  "domains": [
+    "boostmobile.com"
+  ],
+  "statements": [
+    "^BOOST ?MOBILE\\b(?! (AUSTRALIA|澳大利亚|澳洲))"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Interactive Brokers",
+  "zh": "盈透证券",
+  "zhHant": "盈透證券",
+  "category": "finance",
+  "type": "broker",
+  "aliases": [
+    "IBKR"
+  ],
+  "domains": [
+    "ibkr.com",
+    "interactivebrokers.com"
+  ],
+  "statements": [
+    "^INTERACTIVE BROK"
+  ]
+}

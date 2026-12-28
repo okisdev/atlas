@@ -1,0 +1,15 @@
+{
+  "name": "Dormy Inn",
+  "zh": "多美迎酒店",
+  "zhHant": "多美迎酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "日本的温泉商务酒店",
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^DORMY ?INN",
+    "^ドーミーイン"
+  ]
+}

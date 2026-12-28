@@ -1,0 +1,15 @@
+{
+  "name": "Grundfos",
+  "zh": "格兰富",
+  "zhHant": "格蘭富",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "水泵",
+  "domains": [
+    "grundfos.com"
+  ],
+  "statements": [
+    "^GRUNDFOS\\b",
+    "^格兰富"
+  ]
+}

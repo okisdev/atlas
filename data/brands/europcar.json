@@ -1,0 +1,14 @@
+{
+  "name": "Europcar",
+  "zh": "Europcar",
+  "zhHant": "Europcar",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "租车",
+  "domains": [
+    "europcar.com"
+  ],
+  "statements": [
+    "^EUROPCAR"
+  ]
+}

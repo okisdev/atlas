@@ -1,0 +1,14 @@
+{
+  "name": "Energy Monster",
+  "zh": "怪兽充电",
+  "zhHant": "怪獸充電",
+  "category": "lifestyle",
+  "type": "power-bank",
+  "about": "共享充电宝",
+  "domains": [
+    "enmonster.com"
+  ],
+  "statements": [
+    "^怪兽充电"
+  ]
+}

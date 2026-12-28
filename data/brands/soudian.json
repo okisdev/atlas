@@ -1,0 +1,11 @@
+{
+  "name": "Soudian",
+  "zh": "搜电",
+  "zhHant": "搜電",
+  "category": "lifestyle",
+  "type": "power-bank",
+  "about": "共享充电宝",
+  "statements": [
+    "^搜电"
+  ]
+}

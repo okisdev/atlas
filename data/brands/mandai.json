@@ -1,0 +1,18 @@
+{
+  "name": "Mandai Wildlife Reserve",
+  "zh": "万态野生动物保护区",
+  "zhHant": "萬態野生動物保護區",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "新加坡的动物园",
+  "domains": [
+    "mandai.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^MANDAI ?WILDLIFE ?RESERVE\\b",
+    "^万态野生动物保护区(?!.*(停车|车场))"
+  ]
+}

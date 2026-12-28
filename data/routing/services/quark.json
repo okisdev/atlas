@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "Library/Direct/Download.list": [
+      "DOMAIN-SUFFIX,quark.cn"
+    ],
+    "Library/Platforms/Alibaba.list": [
+      "DOMAIN-SUFFIX,myquark.cn"
+    ]
+  }
+}

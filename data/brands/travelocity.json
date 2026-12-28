@@ -1,0 +1,15 @@
+{
+  "name": "Travelocity",
+  "zh": "Travelocity",
+  "zhHant": "Travelocity",
+  "owner": "expedia-group",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "机酒预订",
+  "domains": [
+    "travelocity.com"
+  ],
+  "statements": [
+    "^TRAVELOCITY\\b"
+  ]
+}

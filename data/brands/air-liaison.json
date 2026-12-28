@@ -1,0 +1,11 @@
+{
+  "name": "Air Liaison",
+  "zh": "Air Liaison",
+  "zhHant": "Air Liaison",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "加拿大的航空公司",
+  "domains": [
+    "airliaison.ca"
+  ]
+}

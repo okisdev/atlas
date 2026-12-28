@@ -1,0 +1,20 @@
+{
+  "name": "QB House",
+  "zh": "QB House",
+  "zhHant": "QB House",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "快剪",
+  "domains": [
+    "qbhouse.co.jp",
+    "qbhouse.com",
+    "qbhouse.com.hk"
+  ],
+  "regions": [
+    "jp",
+    "hk"
+  ],
+  "statements": [
+    "^QB ?HOUSE"
+  ]
+}

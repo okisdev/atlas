@@ -1,0 +1,17 @@
+{
+  "name": "Dollar General",
+  "zh": "Dollar General",
+  "zhHant": "Dollar General",
+  "category": "shopping",
+  "type": "household",
+  "about": "美国的平价杂货店",
+  "domains": [
+    "dollargeneral.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DOLLAR ?GENERAL"
+  ]
+}

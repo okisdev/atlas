@@ -1,0 +1,14 @@
+{
+  "name": "EarthLink",
+  "zh": "EarthLink",
+  "zhHant": "EarthLink",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的宽带",
+  "aliases": [
+    "EarthLink Internet"
+  ],
+  "domains": [
+    "earthlink.net"
+  ]
+}

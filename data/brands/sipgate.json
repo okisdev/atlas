@@ -1,0 +1,14 @@
+{
+  "name": "sipgate",
+  "zh": "sipgate",
+  "zhHant": "sipgate",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "德国的虚拟运营商",
+  "aliases": [
+    "simquadrat"
+  ],
+  "domains": [
+    "sipgate.de"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "IQOS",
+  "zh": "IQOS",
+  "zhHant": "IQOS",
+  "category": "shopping",
+  "type": "tobacco",
+  "about": "加热烟",
+  "domains": [
+    "iqos.com"
+  ],
+  "statements": [
+    "^IQOS"
+  ]
+}

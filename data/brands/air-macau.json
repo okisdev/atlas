@@ -1,0 +1,15 @@
+{
+  "name": "Air Macau",
+  "zh": "澳门航空",
+  "zhHant": "澳門航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "airmacau.com.mo"
+  ],
+  "statements": [
+    "^AIR ?MACAU\\b",
+    "^澳门航空"
+  ]
+}

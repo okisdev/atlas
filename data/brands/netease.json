@@ -1,0 +1,16 @@
+{
+  "name": "NetEase",
+  "zh": "网易",
+  "zhHant": "網易",
+  "owner": "netease",
+  "category": "platform",
+  "domains": [
+    "126.net",
+    "127.net",
+    "163.com",
+    "163jiasu.com",
+    "163yun.com",
+    "netease.com",
+    "netease.im"
+  ]
+}

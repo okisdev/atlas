@@ -1,0 +1,14 @@
+{
+  "name": "Render",
+  "zh": "Render",
+  "zhHant": "Render",
+  "category": "cloud",
+  "type": "software",
+  "about": "应用托管",
+  "domains": [
+    "render.com"
+  ],
+  "statements": [
+    "^RENDER\\.COM"
+  ]
+}

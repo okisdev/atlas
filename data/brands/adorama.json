@@ -1,0 +1,17 @@
+{
+  "name": "Adorama",
+  "zh": "Adorama",
+  "zhHant": "Adorama",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "美国的相机店",
+  "domains": [
+    "adorama.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ADORAMA\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "HomeSquare",
+  "zh": "HomeSquare",
+  "zhHant": "HomeSquare",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "香港的家居商场",
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HOMESQUARE\\b"
+  ]
+}

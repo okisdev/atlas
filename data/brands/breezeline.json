@@ -1,0 +1,16 @@
+{
+  "name": "Breezeline",
+  "zh": "Breezeline",
+  "zhHant": "Breezeline",
+  "owner": "cogeco",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的虚拟运营商",
+  "aliases": [
+    "Atlantic Broadband",
+    "Breezeline Mobile"
+  ],
+  "domains": [
+    "breezeline.com"
+  ]
+}

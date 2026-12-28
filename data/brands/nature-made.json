@@ -1,0 +1,15 @@
+{
+  "name": "Nature Made",
+  "zh": "莱萃美",
+  "zhHant": "萊萃美",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "保健品",
+  "domains": [
+    "naturemade.com"
+  ],
+  "statements": [
+    "^NATURE ?MADE\\b",
+    "^莱萃美"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Turkish Airlines",
+  "zh": "土耳其航空",
+  "zhHant": "土耳其航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "turkishairlines.com"
+  ],
+  "statements": [
+    "^TURKISH ?AIRLINES\\b",
+    "^土耳其航空"
+  ]
+}

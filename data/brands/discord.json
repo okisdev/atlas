@@ -1,0 +1,19 @@
+{
+  "name": "Discord",
+  "zh": "Discord",
+  "zhHant": "Discord",
+  "category": "social",
+  "type": "software",
+  "about": "语音社群会员",
+  "domains": [
+    "discord.com",
+    "discord.gg",
+    "discord.gift",
+    "discord.media",
+    "discordapp.com",
+    "discordapp.net"
+  ],
+  "statements": [
+    "^DISCORD"
+  ]
+}

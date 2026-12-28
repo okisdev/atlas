@@ -1,0 +1,16 @@
+{
+  "name": "JetBrains",
+  "zh": "JetBrains",
+  "zhHant": "JetBrains",
+  "category": "developer",
+  "type": "software",
+  "domains": [
+    "api.jetbrains.ai",
+    "jetbrains.ai",
+    "jetbrains.com",
+    "jetbrains.net"
+  ],
+  "statements": [
+    "^JETBRAINS"
+  ]
+}

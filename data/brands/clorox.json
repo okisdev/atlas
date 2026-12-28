@@ -1,0 +1,15 @@
+{
+  "name": "Clorox",
+  "zh": "高乐氏",
+  "zhHant": "高樂氏",
+  "category": "shopping",
+  "type": "household",
+  "about": "清洁剂",
+  "domains": [
+    "clorox.com",
+    "thecloroxcompany.com"
+  ],
+  "statements": [
+    "^高乐氏"
+  ]
+}

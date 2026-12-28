@@ -1,0 +1,18 @@
+{
+  "name": "Sina",
+  "zh": "新浪",
+  "zhHant": "新浪",
+  "category": "news",
+  "type": "news",
+  "about": "新闻",
+  "domains": [
+    "sina.cn",
+    "sina.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^新浪(网|新闻|财经)"
+  ]
+}

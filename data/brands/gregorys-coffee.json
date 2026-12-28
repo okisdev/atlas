@@ -1,0 +1,14 @@
+{
+  "name": "Gregorys Coffee",
+  "zh": "Gregorys Coffee",
+  "zhHant": "Gregorys Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "gregoryscoffee.com"
+  ],
+  "statements": [
+    "^GREGORYS ?COFFEE\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Kodak",
+  "zh": "柯达",
+  "zhHant": "柯達",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "胶片与冲印",
+  "domains": [
+    "kodak.com",
+    "kodakmoments.com"
+  ],
+  "statements": [
+    "^KODAK"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Cell C",
+  "zh": "Cell C",
+  "zhHant": "Cell C",
+  "owner": "cell-c",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "南非的运营商",
+  "domains": [
+    "cellc.co.za"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Be & Cheery",
+  "zh": "百草味",
+  "zhHant": "百草味",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "零食",
+  "statements": [
+    "^BE ?& ?CHEERY\\b",
+    "^百草味"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Yunhaiyao",
+  "zh": "云海肴",
+  "zhHant": "雲海肴",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "云南菜",
+  "domains": [
+    "yunhaiyao.com"
+  ],
+  "statements": [
+    "^YUNHAIYAO\\b",
+    "^云海肴"
+  ]
+}

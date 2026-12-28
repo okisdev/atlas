@@ -1,0 +1,18 @@
+{
+  "name": "Food Lion",
+  "zh": "Food Lion",
+  "zhHant": "Food Lion",
+  "owner": "ahold-delhaize",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的超市",
+  "domains": [
+    "foodlion.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FOOD LION"
+  ]
+}

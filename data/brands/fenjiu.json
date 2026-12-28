@@ -1,0 +1,17 @@
+{
+  "name": "Fenjiu",
+  "zh": "汾酒",
+  "zhHant": "汾酒",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "白酒",
+  "domains": [
+    "fenjiu.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^(山西)?(杏花村)?汾酒"
+  ]
+}

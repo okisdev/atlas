@@ -1,0 +1,18 @@
+{
+  "name": "MISUMI",
+  "zh": "米思米",
+  "zhHant": "米思米",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "机械零件",
+  "domains": [
+    "misumi-ec.com",
+    "misumi.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^米思米"
+  ]
+}

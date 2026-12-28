@@ -1,0 +1,20 @@
+{
+  "name": "The Palace Museum",
+  "zh": "故宫博物院",
+  "zhHant": "故宮博物院",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "北京的博物馆",
+  "aliases": [
+    "故宫"
+  ],
+  "domains": [
+    "dpm.org.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "(?:^故宫(博物|文创|文化))(?!.*(停车|车场))"
+  ]
+}

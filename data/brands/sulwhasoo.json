@@ -1,0 +1,16 @@
+{
+  "name": "Sulwhasoo",
+  "zh": "雪花秀",
+  "zhHant": "雪花秀",
+  "owner": "amorepacific",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "sulwhasoo.com"
+  ],
+  "statements": [
+    "^SULWHASOO\\b",
+    "^雪花秀"
+  ]
+}

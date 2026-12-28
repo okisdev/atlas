@@ -1,0 +1,17 @@
+{
+  "name": "Anywheel",
+  "zh": "Anywheel",
+  "zhHant": "Anywheel",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "新加坡的共享单车",
+  "domains": [
+    "anywheel.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^ANYWHEEL\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Advance Auto Parts",
+  "zh": "Advance Auto Parts",
+  "zhHant": "Advance Auto Parts",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "美国的汽配",
+  "domains": [
+    "advanceautoparts.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ADVANCE AUTO"
+  ]
+}

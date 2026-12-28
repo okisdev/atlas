@@ -1,0 +1,15 @@
+{
+  "name": "Edible Arrangements",
+  "zh": "Edible Arrangements",
+  "zhHant": "Edible Arrangements",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "水果花束",
+  "domains": [
+    "edible.com",
+    "ediblearrangements.com"
+  ],
+  "statements": [
+    "^EDIBLE ARR"
+  ]
+}

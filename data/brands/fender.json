@@ -1,0 +1,14 @@
+{
+  "name": "Fender",
+  "zh": "芬达",
+  "zhHant": "芬達",
+  "category": "shopping",
+  "type": "instruments",
+  "about": "吉他",
+  "domains": [
+    "fender.com"
+  ],
+  "statements": [
+    "^FENDER (MUS|PLAY|\\*)"
+  ]
+}

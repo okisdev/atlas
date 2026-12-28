@@ -1,0 +1,10 @@
+{
+  "name": "Electron",
+  "zh": "Electron",
+  "zhHant": "Electron",
+  "category": "developer",
+  "domains": [
+    "artifacts.electronjs.org",
+    "electronjs.org"
+  ]
+}

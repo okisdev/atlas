@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/Alibaba.list": [
+      "DOMAIN-SUFFIX,uc.cn",
+      "DOMAIN-SUFFIX,ucweb.com",
+      "DOMAIN-SUFFIX,shuqireader.com"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Qiniu",
+  "zh": "七牛云",
+  "zhHant": "七牛雲",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "qiniucdn.com",
+    "qiniudn.com"
+  ]
+}

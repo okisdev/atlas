@@ -1,0 +1,17 @@
+{
+  "name": "Star Ferry",
+  "zh": "天星小轮",
+  "zhHant": "天星小輪",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "香港的渡轮",
+  "domains": [
+    "starferry.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(THE )?STAR FERRY"
+  ]
+}

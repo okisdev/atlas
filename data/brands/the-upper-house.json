@@ -1,0 +1,14 @@
+{
+  "name": "The Upper House",
+  "zh": "奕居",
+  "zhHant": "奕居",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "太古的奢华酒店",
+  "domains": [
+    "upperhouse.com"
+  ],
+  "statements": [
+    "^(THE )?UPPER HOUSE"
+  ]
+}

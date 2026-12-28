@@ -1,0 +1,20 @@
+{
+  "name": "X",
+  "zh": "X",
+  "zhHant": "X",
+  "category": "social",
+  "type": "software",
+  "about": "社交平台会员",
+  "domains": [
+    "periscope.tv",
+    "pscp.tv",
+    "t.co",
+    "tweetdeck.com",
+    "twimg.com",
+    "twitter.com",
+    "x.com"
+  ],
+  "statements": [
+    "^X CORP"
+  ]
+}

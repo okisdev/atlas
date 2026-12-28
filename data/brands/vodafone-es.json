@@ -1,0 +1,17 @@
+{
+  "name": "Vodafone Spain",
+  "zh": "Vodafone 西班牙",
+  "zhHant": "Vodafone 西班牙",
+  "owner": "zegona",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "西班牙的运营商",
+  "aliases": [
+    "Vodafone España",
+    "ONO",
+    "Airtel España"
+  ],
+  "domains": [
+    "vodafone.es"
+  ]
+}

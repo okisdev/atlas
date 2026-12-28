@@ -1,0 +1,15 @@
+{
+  "name": "Niantic",
+  "zh": "Niantic",
+  "zhHant": "Niantic",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "宝可梦 GO",
+  "domains": [
+    "nianticlabs.com",
+    "nianticspatial.com"
+  ],
+  "statements": [
+    "^NIANTIC"
+  ]
+}

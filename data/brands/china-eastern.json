@@ -1,0 +1,19 @@
+{
+  "name": "China Eastern",
+  "zh": "中国东方航空",
+  "zhHant": "中國東方航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "东航",
+  "aliases": [
+    "东航",
+    "东方航空"
+  ],
+  "domains": [
+    "ceair.com"
+  ],
+  "statements": [
+    "^CHINA EASTERN",
+    "^(中国)?东方航空"
+  ]
+}

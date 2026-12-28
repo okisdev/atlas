@@ -1,0 +1,16 @@
+{
+  "name": "Dijia",
+  "zh": "迪加",
+  "zhHant": "迪加",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "内地的虚拟运营商",
+  "aliases": [
+    "D.Phone",
+    "Dixintong",
+    "迪信通"
+  ],
+  "domains": [
+    "10026.cn"
+  ]
+}

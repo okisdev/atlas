@@ -1,0 +1,14 @@
+{
+  "name": "Superhuman",
+  "zh": "Superhuman",
+  "zhHant": "Superhuman",
+  "category": "productivity",
+  "type": "software",
+  "about": "邮件",
+  "domains": [
+    "superhuman.com"
+  ],
+  "statements": [
+    "^SUPERHUMAN"
+  ]
+}

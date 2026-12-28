@@ -1,0 +1,19 @@
+{
+  "name": "H World",
+  "zh": "华住会",
+  "zhHant": "華住會",
+  "owner": "huazhu",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "汉庭、全季、桔子等酒店",
+  "aliases": [
+    "华住"
+  ],
+  "domains": [
+    "huazhu.com",
+    "hworld.com"
+  ],
+  "statements": [
+    "^华住"
+  ]
+}

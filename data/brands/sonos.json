@@ -1,0 +1,14 @@
+{
+  "name": "Sonos",
+  "zh": "搜诺思",
+  "zhHant": "搜諾思",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "音箱",
+  "domains": [
+    "sonos.com"
+  ],
+  "statements": [
+    "^SONOS"
+  ]
+}

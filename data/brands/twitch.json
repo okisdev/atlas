@@ -1,0 +1,17 @@
+{
+  "name": "Twitch",
+  "zh": "Twitch",
+  "zhHant": "Twitch",
+  "owner": "amazon",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "jtvnw.net",
+    "ttvnw.net",
+    "twitch.tv",
+    "twitchcdn.net"
+  ],
+  "statements": [
+    "^TWITCH"
+  ]
+}

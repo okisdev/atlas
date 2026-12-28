@@ -1,0 +1,17 @@
+{
+  "name": "LAZ Parking",
+  "zh": "LAZ Parking",
+  "zhHant": "LAZ Parking",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "美国的停车场",
+  "domains": [
+    "lazparking.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LAZ PARK"
+  ]
+}

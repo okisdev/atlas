@@ -1,0 +1,14 @@
+{
+  "name": "Cinnabon",
+  "zh": "Cinnabon",
+  "zhHant": "Cinnabon",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "肉桂卷",
+  "domains": [
+    "cinnabon.com"
+  ],
+  "statements": [
+    "^CINNABON\\b"
+  ]
+}

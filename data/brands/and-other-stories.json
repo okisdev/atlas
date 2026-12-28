@@ -1,0 +1,15 @@
+{
+  "name": "& Other Stories",
+  "zh": "& Other Stories",
+  "zhHant": "& Other Stories",
+  "owner": "hm-group",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "stories.com"
+  ],
+  "statements": [
+    "^& ?OTHER ?STORIES\\b"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Acuvue",
+  "zh": "安视优",
+  "zhHant": "安視優",
+  "owner": "johnson-johnson",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "隐形眼镜",
+  "domains": [
+    "acuvue.com",
+    "acuvue.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ACUVUE"
+  ]
+}

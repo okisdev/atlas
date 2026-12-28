@@ -1,0 +1,15 @@
+{
+  "name": "General Mills",
+  "zh": "通用磨坊",
+  "zhHant": "通用磨坊",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "食品",
+  "domains": [
+    "generalmills.com"
+  ],
+  "statements": [
+    "^GENERAL ?MILLS\\b",
+    "^通用磨坊"
+  ]
+}

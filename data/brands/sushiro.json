@@ -1,0 +1,21 @@
+{
+  "name": "Sushiro",
+  "zh": "寿司郎",
+  "zhHant": "壽司郎",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "回转寿司",
+  "aliases": [
+    "スシロー"
+  ],
+  "domains": [
+    "sushiro.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "寿司郎",
+    "^SUSHIRO"
+  ]
+}

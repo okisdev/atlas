@@ -1,0 +1,15 @@
+{
+  "name": "E.SUN Bank",
+  "zh": "玉山银行",
+  "zhHant": "玉山銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "台湾的银行",
+  "domains": [
+    "esunbank.com",
+    "esunbank.com.tw"
+  ],
+  "statements": [
+    "^E\\.?SUN BANK"
+  ]
+}

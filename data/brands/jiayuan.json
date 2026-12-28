@@ -1,0 +1,14 @@
+{
+  "name": "Jiayuan",
+  "zh": "世纪佳缘",
+  "zhHant": "世紀佳緣",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "jiayuan.com"
+  ],
+  "statements": [
+    "^世纪佳缘"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Waldorf Astoria",
+  "zh": "华尔道夫酒店",
+  "zhHant": "華爾道夫酒店",
+  "owner": "hilton",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "希尔顿旗下的奢华酒店",
+  "domains": [
+    "waldorfastoria.com"
+  ],
+  "statements": [
+    "^WALDORF",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*华尔道夫"
+  ]
+}

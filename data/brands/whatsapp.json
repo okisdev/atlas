@@ -1,0 +1,13 @@
+{
+  "name": "WhatsApp",
+  "zh": "WhatsApp",
+  "zhHant": "WhatsApp",
+  "owner": "meta",
+  "category": "social",
+  "type": "social",
+  "domains": [
+    "wa.me",
+    "whatsapp.com",
+    "whatsapp.net"
+  ]
+}

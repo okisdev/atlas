@@ -1,0 +1,20 @@
+{
+  "name": "CLP Power",
+  "zh": "中电",
+  "zhHant": "中電",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "香港的电力公司",
+  "aliases": [
+    "CLP"
+  ],
+  "domains": [
+    "clp.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^CLP POWER"
+  ]
+}

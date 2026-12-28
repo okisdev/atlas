@@ -1,0 +1,16 @@
+{
+  "name": "China Merchants Securities",
+  "zh": "招商证券",
+  "zhHant": "招商證券",
+  "category": "finance",
+  "type": "broker",
+  "about": "券商",
+  "domains": [
+    "cmschina.com",
+    "newone.com.cn"
+  ],
+  "statements": [
+    "^CHINA ?MERCHANTS ?SECURITIES\\b",
+    "^招商证券"
+  ]
+}

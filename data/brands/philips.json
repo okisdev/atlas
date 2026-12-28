@@ -1,0 +1,19 @@
+{
+  "name": "Philips",
+  "zh": "飞利浦",
+  "zhHant": "飛利浦",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "小家电与照明",
+  "domains": [
+    "philips.com",
+    "philips.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^PHILIPS\\b(?! HUE)",
+    "^飞利浦"
+  ]
+}

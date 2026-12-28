@@ -1,0 +1,14 @@
+{
+  "name": "Levels.fyi",
+  "zh": "Levels.fyi",
+  "zhHant": "Levels.fyi",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "薪资查询",
+  "domains": [
+    "levels.fyi"
+  ],
+  "statements": [
+    "^LEVELS\\.FYI\\b"
+  ]
+}

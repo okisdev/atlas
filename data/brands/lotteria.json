@@ -1,0 +1,18 @@
+{
+  "name": "Lotteria",
+  "zh": "乐天利",
+  "zhHant": "樂天利",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "汉堡",
+  "domains": [
+    "lotteeatz.com",
+    "lotteria.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^LOTTERIA"
+  ]
+}

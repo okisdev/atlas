@@ -1,0 +1,12 @@
+{
+  "name": "NetEase Mail",
+  "zh": "网易邮箱",
+  "zhHant": "網易郵箱",
+  "owner": "netease",
+  "category": "productivity",
+  "domains": [
+    "126.com",
+    "mail.163.com",
+    "yeah.net"
+  ]
+}

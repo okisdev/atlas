@@ -1,0 +1,18 @@
+{
+  "name": "Just Eat",
+  "zh": "Just Eat",
+  "zhHant": "Just Eat",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "欧洲的外卖",
+  "domains": [
+    "just-eat.co.uk",
+    "justeattakeaway.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^JUST ?EAT\\b"
+  ]
+}

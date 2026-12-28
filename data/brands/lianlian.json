@@ -1,0 +1,16 @@
+{
+  "name": "LianLian Pay",
+  "zh": "连连支付",
+  "zhHant": "連連支付",
+  "category": "finance",
+  "type": "payment",
+  "about": "跨境收付",
+  "domains": [
+    "lianlian.com",
+    "lianlianpay.com"
+  ],
+  "statements": [
+    "^LIANLIAN ?PAY\\b",
+    "^连连支付"
+  ]
+}

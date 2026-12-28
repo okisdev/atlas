@@ -1,0 +1,16 @@
+{
+  "name": "Fendi",
+  "zh": "芬迪",
+  "zhHant": "芬迪",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "fendi.com"
+  ],
+  "statements": [
+    "^FENDI\\b",
+    "^芬迪"
+  ]
+}

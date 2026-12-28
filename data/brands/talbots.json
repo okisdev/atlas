@@ -1,0 +1,17 @@
+{
+  "name": "Talbots",
+  "zh": "Talbots",
+  "zhHant": "Talbots",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的服装",
+  "domains": [
+    "talbots.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TALBOTS\\b"
+  ]
+}

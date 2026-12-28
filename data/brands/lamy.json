@@ -1,0 +1,14 @@
+{
+  "name": "Lamy",
+  "zh": "凌美",
+  "zhHant": "凌美",
+  "category": "shopping",
+  "type": "books",
+  "about": "钢笔",
+  "domains": [
+    "lamy.com"
+  ],
+  "statements": [
+    "^LAMY\\b"
+  ]
+}

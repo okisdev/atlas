@@ -1,0 +1,18 @@
+{
+  "name": "Zhongsheng Group",
+  "zh": "中升集团",
+  "zhHant": "中升集團",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "汽车经销商",
+  "domains": [
+    "zs-group.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ZHONGSHENG ?GROUP\\b",
+    "^中升集团"
+  ]
+}

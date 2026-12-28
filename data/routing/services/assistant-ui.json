@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "Library/Proxy/AppServices.list": [
+      "DOMAIN-SUFFIX,assistant-ui.com",
+      "DOMAIN-SUFFIX,assistant-api.com",
+      "DOMAIN-SUFFIX,assistant-billing.dev",
+      "DOMAIN-SUFFIX,aui.dev",
+      "DOMAIN-SUFFIX,auiusercontent.com"
+    ]
+  }
+}

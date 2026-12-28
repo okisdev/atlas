@@ -1,0 +1,15 @@
+{
+  "name": "Thrifty",
+  "zh": "Thrifty",
+  "zhHant": "Thrifty",
+  "owner": "hertz-global",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "租车",
+  "domains": [
+    "thrifty.com"
+  ],
+  "statements": [
+    "^THRIFTY CAR"
+  ]
+}

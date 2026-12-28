@@ -1,0 +1,15 @@
+{
+  "name": "Citymesh",
+  "zh": "Citymesh",
+  "zhHant": "Citymesh",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "比利时的运营商",
+  "aliases": [
+    "Citymesh Connect",
+    "Cwave"
+  ],
+  "domains": [
+    "citymesh.com"
+  ]
+}

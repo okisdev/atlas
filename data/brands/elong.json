@@ -1,0 +1,18 @@
+{
+  "name": "eLong",
+  "zh": "艺龙",
+  "zhHant": "藝龍",
+  "owner": "tongcheng",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "同程的酒店预订",
+  "aliases": [
+    "艺龙旅行"
+  ],
+  "domains": [
+    "elong.com"
+  ],
+  "statements": [
+    "^艺龙"
+  ]
+}

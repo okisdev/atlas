@@ -1,0 +1,18 @@
+{
+  "name": "Wai Yuen Tong",
+  "zh": "位元堂",
+  "zhHant": "位元堂",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "香港的中药",
+  "domains": [
+    "wyteshop.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^WAI ?YUEN ?TONG\\b",
+    "^位元堂"
+  ]
+}

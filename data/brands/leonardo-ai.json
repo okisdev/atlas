@@ -1,0 +1,15 @@
+{
+  "name": "Leonardo.Ai",
+  "zh": "Leonardo.Ai",
+  "zhHant": "Leonardo.Ai",
+  "owner": "canva-group",
+  "category": "ai",
+  "type": "ai",
+  "about": "图像生成",
+  "domains": [
+    "leonardo.ai"
+  ],
+  "statements": [
+    "^LEONARDO\\.AI\\b"
+  ]
+}

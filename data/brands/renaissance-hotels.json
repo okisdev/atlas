@@ -1,0 +1,16 @@
+{
+  "name": "Renaissance Hotels",
+  "zh": "万丽酒店",
+  "zhHant": "萬麗酒店",
+  "owner": "marriott",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "万豪旗下的酒店",
+  "domains": [
+    "renaissancehotels.com"
+  ],
+  "statements": [
+    "^RENAISSANCE .*HOTEL",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*万丽酒店"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Luma Events",
+  "zh": "Luma Events",
+  "zhHant": "Luma Events",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "活动报名",
+  "domains": [
+    "lu.ma",
+    "luma.com"
+  ],
+  "statements": [
+    "^LUMA ?EVENTS\\b"
+  ]
+}

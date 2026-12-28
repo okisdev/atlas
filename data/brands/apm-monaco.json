@@ -1,0 +1,17 @@
+{
+  "name": "APM Monaco",
+  "zh": "APM 摩纳哥",
+  "zhHant": "APM 摩納哥",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "饰品",
+  "domains": [
+    "apm.mc"
+  ],
+  "regions": [
+    "mc"
+  ],
+  "statements": [
+    "^APM MONACO"
+  ]
+}

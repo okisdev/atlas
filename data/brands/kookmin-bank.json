@@ -1,0 +1,11 @@
+{
+  "name": "KB Kookmin Bank",
+  "zh": "国民银行",
+  "zhHant": "國民銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "韩国的银行",
+  "domains": [
+    "kbstar.com"
+  ]
+}

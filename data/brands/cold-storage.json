@@ -1,0 +1,18 @@
+{
+  "name": "Cold Storage",
+  "zh": "Cold Storage",
+  "zhHant": "Cold Storage",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "新加坡和马来西亚的超市",
+  "domains": [
+    "coldstorage.com.sg"
+  ],
+  "regions": [
+    "sg",
+    "my"
+  ],
+  "statements": [
+    "^COLD STORAGE"
+  ]
+}

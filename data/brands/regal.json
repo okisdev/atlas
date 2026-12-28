@@ -1,0 +1,17 @@
+{
+  "name": "Regal Cinemas",
+  "zh": "Regal Cinemas",
+  "zhHant": "Regal Cinemas",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "美国的影院",
+  "domains": [
+    "regmovies.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^REGAL (CINEMA|\\w+ ?STADIUM)"
+  ]
+}

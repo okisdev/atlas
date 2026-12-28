@@ -1,0 +1,14 @@
+{
+  "name": "Club Pilates",
+  "zh": "Club Pilates",
+  "zhHant": "Club Pilates",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "普拉提",
+  "domains": [
+    "clubpilates.com"
+  ],
+  "statements": [
+    "^CLUB ?PILATES\\b"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Bank of China (Hong Kong)",
+  "zh": "中银香港",
+  "zhHant": "中銀香港",
+  "owner": "boc",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bocgroup.com",
+    "bochk.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Build-A-Bear",
+  "zh": "Build-A-Bear",
+  "zhHant": "Build-A-Bear",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "玩具熊",
+  "domains": [
+    "buildabear.com"
+  ],
+  "statements": [
+    "^BUILD-?A-?BEAR"
+  ]
+}

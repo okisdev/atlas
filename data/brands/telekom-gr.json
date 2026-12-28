@@ -1,0 +1,20 @@
+{
+  "name": "Telekom Greece",
+  "zh": "Telekom 希腊",
+  "zhHant": "Telekom 希臘",
+  "owner": "telekom-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "希腊的运营商",
+  "aliases": [
+    "Cosmote",
+    "Cosmote Telekom",
+    "OTE",
+    "OTENET",
+    "Cosmokarta"
+  ],
+  "domains": [
+    "cosmote.gr",
+    "telekom.gr"
+  ]
+}

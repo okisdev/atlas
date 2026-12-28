@@ -1,0 +1,14 @@
+{
+  "name": "Hallmark",
+  "zh": "贺曼",
+  "zhHant": "賀曼",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "贺卡",
+  "domains": [
+    "hallmark.com"
+  ],
+  "statements": [
+    "^HALLMARK (CARD|GOLD|\\*)"
+  ]
+}

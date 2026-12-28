@@ -1,0 +1,19 @@
+{
+  "name": "San Diego Zoo",
+  "zh": "圣地亚哥动物园",
+  "zhHant": "聖地亞哥動物園",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "加州的动物园",
+  "domains": [
+    "sandiegozoo.org",
+    "sdzwa.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SAN ?DIEGO ?ZOO\\b",
+    "^圣地亚哥动物园(?!.*(停车|车场))"
+  ]
+}

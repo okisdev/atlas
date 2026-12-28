@@ -1,0 +1,17 @@
+{
+  "name": "Bunnings",
+  "zh": "Bunnings",
+  "zhHant": "Bunnings",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "澳大利亚的家装卖场",
+  "domains": [
+    "bunnings.com.au"
+  ],
+  "regions": [
+    "au"
+  ],
+  "statements": [
+    "^BUNNINGS\\b"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "inline",
+  "zh": "inline",
+  "zhHant": "inline",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "餐厅订位",
+  "domains": [
+    "inline.app"
+  ]
+}

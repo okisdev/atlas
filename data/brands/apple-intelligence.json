@@ -1,0 +1,13 @@
+{
+  "name": "Apple Intelligence",
+  "zh": "Apple 智能",
+  "zhHant": "Apple 智能",
+  "owner": "apple",
+  "category": "ai",
+  "domains": [
+    "apple-relay.apple.com",
+    "apple-relay.cloudflare.com",
+    "apple-relay.fastly-edge.com",
+    "cp4.cloudflare.com"
+  ]
+}

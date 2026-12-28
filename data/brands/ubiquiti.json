@@ -1,0 +1,15 @@
+{
+  "name": "Ubiquiti",
+  "zh": "优倍快",
+  "zhHant": "優倍快",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "网络设备",
+  "domains": [
+    "ui.com"
+  ],
+  "statements": [
+    "^UBIQUITI",
+    "^UI\\.COM"
+  ]
+}

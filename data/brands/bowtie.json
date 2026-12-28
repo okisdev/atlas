@@ -1,0 +1,17 @@
+{
+  "name": "Bowtie",
+  "zh": "保泰人寿",
+  "zhHant": "保泰人壽",
+  "category": "finance",
+  "type": "insurance",
+  "about": "香港的线上保险",
+  "domains": [
+    "bowtie.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^BOWTIE"
+  ]
+}

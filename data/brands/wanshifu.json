@@ -1,0 +1,15 @@
+{
+  "name": "Wanshifu",
+  "zh": "万师傅",
+  "zhHant": "萬師傅",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "安装维修",
+  "domains": [
+    "wanshifu.com"
+  ],
+  "statements": [
+    "^WANSHIFU\\b",
+    "^万师傅"
+  ]
+}

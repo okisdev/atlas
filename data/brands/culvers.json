@@ -1,0 +1,17 @@
+{
+  "name": "Culver's",
+  "zh": "Culver's",
+  "zhHant": "Culver's",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的汉堡",
+  "domains": [
+    "culvers.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CULVER'?S\\b"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "University of Washington",
+  "zh": "华盛顿大学",
+  "zhHant": "華盛頓大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "uw.edu",
+    "washington.edu"
+  ],
+  "statements": [
+    "^UNIVERSITY ?OF ?WASHINGTON\\b",
+    "^华盛顿大学(?!.*(出版|医院|附属))"
+  ]
+}

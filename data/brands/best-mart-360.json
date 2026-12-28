@@ -1,0 +1,20 @@
+{
+  "name": "Best Mart 360",
+  "zh": "优品 360",
+  "zhHant": "優品 360",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "香港的零食店",
+  "aliases": [
+    "优品360"
+  ],
+  "domains": [
+    "bestmart360.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^BEST ?MART"
+  ]
+}

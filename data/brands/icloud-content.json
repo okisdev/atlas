@@ -1,0 +1,15 @@
+{
+  "name": "iCloud Content",
+  "zh": "iCloud 内容",
+  "zhHant": "iCloud 內容",
+  "owner": "apple",
+  "category": "storage",
+  "domains": [
+    "content.icloud.com",
+    "icloud-content.com",
+    "icloud-content.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Wise",
+  "zh": "Wise",
+  "zhHant": "Wise",
+  "category": "finance",
+  "type": "payment",
+  "about": "跨境汇款和外币账户",
+  "aliases": [
+    "TransferWise"
+  ],
+  "domains": [
+    "transferwise.com",
+    "wise.com"
+  ],
+  "statements": [
+    "^WISE\\b(?! ?(TECH|CARE))"
+  ]
+}

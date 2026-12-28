@@ -1,0 +1,34 @@
+{
+  "lists": {
+    "Library/Social/WeChat.list": [
+      "DOMAIN,dl.wechat.com",
+      "DOMAIN,paydns.wechat.com",
+      "DOMAIN,sglong.wechat.com",
+      "DOMAIN,sgminorshort.wechat.com",
+      "DOMAIN,sgquic.wechat.com",
+      "DOMAIN,sgreport.wechat.com",
+      "DOMAIN,sgshort.wechat.com",
+      "DOMAIN,sgsupport.wechat.com",
+      "DOMAIN-SUFFIX,mixpay.wechat.com",
+      "DOMAIN-SUFFIX,pay.wechat.com",
+      "DOMAIN-SUFFIX,snspay.wechat.com"
+    ],
+    "Library/Social/Weixin.list": [
+      "DOMAIN-SUFFIX,qlogo.cn",
+      "DOMAIN-SUFFIX,qpic.cn",
+      "DOMAIN-SUFFIX,servicewechat.com",
+      "DOMAIN-SUFFIX,wechat.com",
+      "DOMAIN-SUFFIX,wechatlegal.com",
+      "DOMAIN-SUFFIX,wechatpay.cn",
+      "DOMAIN-SUFFIX,wechatpay.com",
+      "DOMAIN-SUFFIX,weixin.com",
+      "DOMAIN-SUFFIX,weixin.qq.com",
+      "DOMAIN-SUFFIX,weixinbridge.com",
+      "DOMAIN-SUFFIX,wxlivecdn.com",
+      "DOMAIN-SUFFIX,wxqcloud.qq.com.cn"
+    ],
+    "Library/Platforms/Tencent.list": [
+      "DOMAIN-SUFFIX,wxgateway.com"
+    ]
+  }
+}

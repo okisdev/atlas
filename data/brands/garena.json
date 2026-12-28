@@ -1,0 +1,18 @@
+{
+  "name": "Garena",
+  "zh": "Garena",
+  "zhHant": "Garena",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "东南亚的游戏平台",
+  "domains": [
+    "garena.com",
+    "garena.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^GARENA"
+  ]
+}

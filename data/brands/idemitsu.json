@@ -1,0 +1,17 @@
+{
+  "name": "Idemitsu",
+  "zh": "出光",
+  "zhHant": "出光",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "日本的加油站",
+  "domains": [
+    "idemitsu.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^IDEMITSU\\b"
+  ]
+}

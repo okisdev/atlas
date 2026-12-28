@@ -1,0 +1,17 @@
+{
+  "name": "Gyu-Kaku",
+  "zh": "牛角",
+  "zhHant": "牛角",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "日式烤肉",
+  "domains": [
+    "gyukaku.ne.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^GYU-?KAKU"
+  ]
+}

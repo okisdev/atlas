@@ -1,0 +1,18 @@
+{
+  "name": "Suvarnabhumi Airport",
+  "zh": "素万那普机场",
+  "zhHant": "素萬那普機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "泰国的机场",
+  "domains": [
+    "suvarnabhumi.airportthai.co.th"
+  ],
+  "regions": [
+    "th"
+  ],
+  "statements": [
+    "^SUVARNABHUMI ?AIRPORT\\b",
+    "^素万那普机场(?!.*(停车|车场))"
+  ]
+}

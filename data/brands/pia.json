@@ -1,0 +1,17 @@
+{
+  "name": "Ticket Pia",
+  "zh": "PIA",
+  "zhHant": "PIA",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "日本的演出票",
+  "domains": [
+    "pia.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^TICKET ?PIA\\b"
+  ]
+}

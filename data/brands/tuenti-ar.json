@@ -1,0 +1,15 @@
+{
+  "name": "Tuenti Argentina",
+  "zh": "Tuenti 阿根廷",
+  "zhHant": "Tuenti 阿根廷",
+  "owner": "telecom-argentina",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿根廷的虚拟运营商",
+  "aliases": [
+    "Quam"
+  ],
+  "domains": [
+    "tuenti.com.ar"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Recology",
+  "zh": "Recology",
+  "zhHant": "Recology",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "旧金山的垃圾清运",
+  "domains": [
+    "recology.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^RECOLOGY\\b"
+  ]
+}

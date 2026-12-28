@@ -1,0 +1,21 @@
+{
+  "name": "Yung Kee",
+  "zh": "镛记酒家",
+  "zhHant": "鏞記酒家",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "香港的烧鹅",
+  "aliases": [
+    "镛记"
+  ],
+  "domains": [
+    "yungkee.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^YUNG ?KEE\\b",
+    "^镛记酒家"
+  ]
+}

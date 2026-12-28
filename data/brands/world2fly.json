@@ -1,0 +1,12 @@
+{
+  "name": "World2Fly",
+  "zh": "World2Fly",
+  "zhHant": "World2Fly",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "西班牙的航空公司",
+  "domains": [
+    "w2fly.es",
+    "w2fly.pt"
+  ]
+}

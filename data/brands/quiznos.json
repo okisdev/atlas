@@ -1,0 +1,17 @@
+{
+  "name": "Quiznos",
+  "zh": "Quiznos",
+  "zhHant": "Quiznos",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的三明治",
+  "domains": [
+    "quiznos.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^QUIZNOS\\b"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Yongpu Coffee",
+  "zh": "永璞咖啡",
+  "zhHant": "永璞咖啡",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "statements": [
+    "^YONGPU ?COFFEE\\b",
+    "^永璞咖啡"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Yakult",
+  "zh": "养乐多",
+  "zhHant": "養樂多",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "乳酸菌饮料",
+  "domains": [
+    "yakult.co.jp",
+    "yakult.com.cn"
+  ],
+  "regions": [
+    "jp",
+    "cn"
+  ],
+  "statements": [
+    "^养乐多"
+  ]
+}

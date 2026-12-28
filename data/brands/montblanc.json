@@ -1,0 +1,15 @@
+{
+  "name": "Montblanc",
+  "zh": "万宝龙",
+  "zhHant": "萬寶龍",
+  "owner": "richemont",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "书写工具与腕表",
+  "domains": [
+    "montblanc.com"
+  ],
+  "statements": [
+    "^MONT ?BLANC"
+  ]
+}

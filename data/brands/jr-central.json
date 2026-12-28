@@ -1,0 +1,18 @@
+{
+  "name": "JR Central",
+  "zh": "JR 东海",
+  "zhHant": "JR 東海",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "东海道新干线",
+  "domains": [
+    "jr-central.co.jp",
+    "smart-ex.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(JR東海|JR CENTRAL|EX予約)"
+  ]
+}

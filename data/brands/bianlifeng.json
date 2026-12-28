@@ -1,0 +1,14 @@
+{
+  "name": "Bianlifeng",
+  "zh": "便利蜂",
+  "zhHant": "便利蜂",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "连锁便利店",
+  "domains": [
+    "bianlifeng.com"
+  ],
+  "statements": [
+    "^便利蜂"
+  ]
+}

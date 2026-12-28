@@ -1,0 +1,17 @@
+{
+  "name": "Zong",
+  "zh": "中国移动巴基斯坦",
+  "zhHant": "中國移動巴基斯坦",
+  "owner": "china-mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "巴基斯坦的运营商",
+  "aliases": [
+    "CMPak",
+    "China Mobile Pakistan",
+    "Paktel"
+  ],
+  "domains": [
+    "zong.com.pk"
+  ]
+}

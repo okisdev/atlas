@@ -1,0 +1,14 @@
+{
+  "name": "Pony.ai",
+  "zh": "小马智行",
+  "zhHant": "小馬智行",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "自动驾驶出租车",
+  "domains": [
+    "pony.ai"
+  ],
+  "statements": [
+    "^(PONY\\.?AI|小马智行)"
+  ]
+}

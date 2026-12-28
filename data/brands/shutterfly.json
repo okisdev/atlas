@@ -1,0 +1,14 @@
+{
+  "name": "Shutterfly",
+  "zh": "Shutterfly",
+  "zhHant": "Shutterfly",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "照片冲印",
+  "domains": [
+    "shutterfly.com"
+  ],
+  "statements": [
+    "^SHUTTERFLY"
+  ]
+}

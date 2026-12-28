@@ -1,0 +1,14 @@
+{
+  "name": "QVC",
+  "zh": "QVC",
+  "zhHant": "QVC",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "电视购物",
+  "domains": [
+    "qvc.com"
+  ],
+  "statements": [
+    "^QVC\\b"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "DIRECTV Latin America",
+  "zh": "DIRECTV Latin America",
+  "zhHant": "DIRECTV Latin America",
+  "owner": "vrio",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "多国的卫星宽带",
+  "domains": [
+    "directv.cl",
+    "directv.com.ar",
+    "directv.com.co",
+    "directv.com.ec",
+    "directv.com.pe",
+    "directv.com.uy",
+    "directvla.com"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Alexander McQueen",
+  "zh": "亚历山大·麦昆",
+  "zhHant": "亞歷山大·麥昆",
+  "owner": "kering",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "alexandermcqueen.com"
+  ],
+  "statements": [
+    "^ALEXANDER ?MCQUEEN\\b"
+  ]
+}

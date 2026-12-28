@@ -1,0 +1,17 @@
+{
+  "name": "ShopRite",
+  "zh": "ShopRite",
+  "zhHant": "ShopRite",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的超市",
+  "domains": [
+    "shoprite.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SHOPRITE(?! K'?NECT)"
+  ]
+}

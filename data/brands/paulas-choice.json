@@ -1,0 +1,15 @@
+{
+  "name": "Paula's Choice",
+  "zh": "宝拉珍选",
+  "zhHant": "寶拉珍選",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "paulaschoice.com"
+  ],
+  "statements": [
+    "^PAULA'?S ?CHOICE\\b",
+    "^宝拉珍选"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Deezer",
+  "zh": "Deezer",
+  "zhHant": "Deezer",
+  "category": "music",
+  "type": "streaming",
+  "about": "音乐",
+  "domains": [
+    "deezer.com"
+  ],
+  "statements": [
+    "^DEEZER"
+  ]
+}

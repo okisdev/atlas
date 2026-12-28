@@ -1,0 +1,15 @@
+{
+  "name": "Pandora Music",
+  "zh": "Pandora Music",
+  "zhHant": "Pandora Music",
+  "owner": "siriusxm-group",
+  "category": "music",
+  "type": "streaming",
+  "about": "网络电台",
+  "domains": [
+    "pandora.com"
+  ],
+  "statements": [
+    "^PANDORA (MED|MUS|\\*)"
+  ]
+}

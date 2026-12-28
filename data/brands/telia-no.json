@@ -1,0 +1,17 @@
+{
+  "name": "Telia Norway",
+  "zh": "Telia 挪威",
+  "zhHant": "Telia 挪威",
+  "owner": "telia-company",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "挪威的运营商",
+  "aliases": [
+    "NetCom",
+    "Get",
+    "Chess"
+  ],
+  "domains": [
+    "telia.no"
+  ]
+}

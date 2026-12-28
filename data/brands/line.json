@@ -1,0 +1,13 @@
+{
+  "name": "LINE",
+  "zh": "LINE",
+  "zhHant": "LINE",
+  "category": "social",
+  "type": "social",
+  "domains": [
+    "line-apps.com",
+    "line-scdn.net",
+    "line.me",
+    "line.naver.jp"
+  ]
+}

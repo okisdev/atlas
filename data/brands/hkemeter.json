@@ -1,0 +1,15 @@
+{
+  "name": "HKeMeter",
+  "zh": "入表易",
+  "zhHant": "入表易",
+  "owner": "hk-government-group",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "香港的路边停车",
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HKE ?METER"
+  ]
+}

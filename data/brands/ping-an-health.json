@@ -1,0 +1,21 @@
+{
+  "name": "Ping An Good Doctor",
+  "zh": "平安好医生",
+  "zhHant": "平安好醫生",
+  "owner": "ping-an",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "线上问诊",
+  "aliases": [
+    "平安健康"
+  ],
+  "domains": [
+    "jk.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^平安(好医生|健康)"
+  ]
+}

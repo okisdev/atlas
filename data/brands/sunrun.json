@@ -1,0 +1,11 @@
+{
+  "name": "Sunrun",
+  "zh": "Sunrun",
+  "zhHant": "Sunrun",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "家用太阳能",
+  "domains": [
+    "sunrun.com"
+  ]
+}

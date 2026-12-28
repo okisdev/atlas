@@ -1,0 +1,11 @@
+{
+  "name": "Telus",
+  "zh": "Telus",
+  "zhHant": "Telus",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的运营商",
+  "domains": [
+    "telus.com"
+  ]
+}

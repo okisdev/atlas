@@ -1,4 +1,4 @@
 declare module 'virtual:directory' {
-  const directory: import('./directory.ts').Directory;
+  const directory: import('atlas-pipeline/formats').PageDirectory;
   export default directory;
 }

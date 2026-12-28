@@ -1,0 +1,11 @@
+{
+  "name": "Go2Sky",
+  "zh": "Go2Sky",
+  "zhHant": "Go2Sky",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "斯洛伐克的航空公司",
+  "domains": [
+    "go2sky.aero"
+  ]
+}

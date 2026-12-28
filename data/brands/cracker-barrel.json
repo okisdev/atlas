@@ -1,0 +1,17 @@
+{
+  "name": "Cracker Barrel",
+  "zh": "Cracker Barrel",
+  "zhHant": "Cracker Barrel",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的餐厅",
+  "domains": [
+    "crackerbarrel.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CRACKER ?BARREL\\b"
+  ]
+}

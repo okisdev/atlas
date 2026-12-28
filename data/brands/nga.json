@@ -1,0 +1,15 @@
+{
+  "name": "NGA",
+  "zh": "NGA 玩家社区",
+  "zhHant": "NGA 玩家社區",
+  "category": "social",
+  "type": "social",
+  "about": "游戏论坛",
+  "domains": [
+    "nga.cn",
+    "ngabbs.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

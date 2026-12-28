@@ -1,0 +1,17 @@
+{
+  "name": "Red MR",
+  "zh": "Red MR",
+  "zhHant": "Red MR",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "香港的 KTV",
+  "domains": [
+    "redmr.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^RED ?MR\\b"
+  ]
+}

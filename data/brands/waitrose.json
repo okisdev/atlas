@@ -1,0 +1,18 @@
+{
+  "name": "Waitrose",
+  "zh": "Waitrose",
+  "zhHant": "Waitrose",
+  "owner": "john-lewis",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "英国的超市",
+  "domains": [
+    "waitrose.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^WAITROSE\\b"
+  ]
+}

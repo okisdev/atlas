@@ -1,0 +1,15 @@
+{
+  "lists": {
+    "Library/Social/Telegram.list": [
+      "DOMAIN-SUFFIX,cdn-telegram.org",
+      "DOMAIN-SUFFIX,graph.org",
+      "DOMAIN-SUFFIX,t.me",
+      "DOMAIN-SUFFIX,tdesktop.com",
+      "DOMAIN-SUFFIX,telegra.ph",
+      "DOMAIN-SUFFIX,telegram-cdn.org",
+      "DOMAIN-SUFFIX,telegram.me",
+      "DOMAIN-SUFFIX,telegram.org",
+      "DOMAIN-SUFFIX,telesco.pe"
+    ]
+  }
+}

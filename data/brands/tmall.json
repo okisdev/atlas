@@ -1,0 +1,17 @@
+{
+  "name": "Tmall",
+  "zh": "天猫",
+  "zhHant": "天貓",
+  "owner": "alibaba",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "品牌电商",
+  "aliases": [
+    "天猫超市",
+    "天猫国际"
+  ],
+  "statements": [
+    "^天猫(超市|国际|$)",
+    "浙江天猫"
+  ]
+}

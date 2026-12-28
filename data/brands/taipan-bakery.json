@@ -1,0 +1,18 @@
+{
+  "name": "Taipan Bakery",
+  "zh": "大班面包西饼",
+  "zhHant": "大班麵包西餅",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "香港的冰皮月饼",
+  "domains": [
+    "taipan.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^TAI ?PAN (BAK|BREAD)",
+    "^大班(面包|冰皮)"
+  ]
+}

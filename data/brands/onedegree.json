@@ -1,0 +1,17 @@
+{
+  "name": "OneDegree",
+  "zh": "OneDegree",
+  "zhHant": "OneDegree",
+  "category": "finance",
+  "type": "insurance",
+  "about": "香港的网络保险",
+  "domains": [
+    "onedegree.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^ONEDEGREE\\b"
+  ]
+}

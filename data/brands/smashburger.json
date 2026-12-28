@@ -1,0 +1,17 @@
+{
+  "name": "Smashburger",
+  "zh": "Smashburger",
+  "zhHant": "Smashburger",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的汉堡",
+  "domains": [
+    "smashburger.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SMASHBURGER\\b"
+  ]
+}

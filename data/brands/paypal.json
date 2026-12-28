@@ -1,0 +1,13 @@
+{
+  "name": "PayPal",
+  "zh": "贝宝",
+  "zhHant": "貝寶",
+  "owner": "paypal-holdings",
+  "category": "finance",
+  "type": "payment",
+  "domains": [
+    "braintreegateway.com",
+    "paypal.com",
+    "paypalobjects.com"
+  ]
+}

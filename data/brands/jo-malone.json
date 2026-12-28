@@ -1,0 +1,20 @@
+{
+  "name": "Jo Malone",
+  "zh": "祖玛珑",
+  "zhHant": "祖瑪瓏",
+  "owner": "estee-lauder-companies",
+  "category": "shopping",
+  "type": "household",
+  "about": "香氛",
+  "domains": [
+    "jomalone.com",
+    "jomalone.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^JO MALONE",
+    "^祖玛珑"
+  ]
+}

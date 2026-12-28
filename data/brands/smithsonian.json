@@ -1,0 +1,18 @@
+{
+  "name": "Smithsonian",
+  "zh": "史密森尼学会",
+  "zhHant": "史密森尼學會",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "华盛顿的博物馆",
+  "domains": [
+    "si.edu",
+    "smithsonianmag.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SMITHSONIAN"
+  ]
+}

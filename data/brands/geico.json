@@ -1,0 +1,17 @@
+{
+  "name": "GEICO",
+  "zh": "GEICO",
+  "zhHant": "GEICO",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的车险",
+  "domains": [
+    "geico.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GEICO"
+  ]
+}

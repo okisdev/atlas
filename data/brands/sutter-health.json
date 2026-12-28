@@ -1,0 +1,17 @@
+{
+  "name": "Sutter Health",
+  "zh": "Sutter Health",
+  "zhHant": "Sutter Health",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "美国的医院",
+  "domains": [
+    "sutterhealth.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SUTTER ?HEALTH\\b"
+  ]
+}

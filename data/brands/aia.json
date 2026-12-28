@@ -1,0 +1,24 @@
+{
+  "name": "AIA",
+  "zh": "友邦保险",
+  "zhHant": "友邦保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "人身保险",
+  "aliases": [
+    "友邦"
+  ],
+  "domains": [
+    "aia.com",
+    "aia.com.cn",
+    "aia.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^AIA\\b",
+    "^友邦"
+  ]
+}

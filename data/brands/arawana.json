@@ -1,0 +1,16 @@
+{
+  "name": "Arawana",
+  "zh": "金龙鱼",
+  "zhHant": "金龍魚",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "粮油",
+  "domains": [
+    "jinlongyu.cn",
+    "yihaikerry.net.cn"
+  ],
+  "statements": [
+    "^ARAWANA\\b",
+    "^金龙鱼"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Casey's",
+  "zh": "Casey's",
+  "zhHant": "Casey's",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "美国的便利店",
+  "domains": [
+    "caseys.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CASEY'?S"
+  ]
+}

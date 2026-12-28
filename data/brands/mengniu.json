@@ -1,0 +1,17 @@
+{
+  "name": "Mengniu",
+  "zh": "蒙牛",
+  "zhHant": "蒙牛",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "乳品",
+  "domains": [
+    "mengniu.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^蒙牛"
+  ]
+}

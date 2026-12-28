@@ -1,0 +1,12 @@
+{
+  "name": "OrbStack",
+  "zh": "OrbStack",
+  "zhHant": "OrbStack",
+  "category": "developer",
+  "type": "software",
+  "domains": [
+    "api-updates.orbstack.dev",
+    "cdn-updates.orbstack.dev",
+    "orbstack.dev"
+  ]
+}

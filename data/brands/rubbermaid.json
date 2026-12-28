@@ -1,0 +1,15 @@
+{
+  "name": "Rubbermaid",
+  "zh": "乐柏美",
+  "zhHant": "樂柏美",
+  "category": "shopping",
+  "type": "household",
+  "about": "收纳",
+  "domains": [
+    "rubbermaid.com"
+  ],
+  "statements": [
+    "^RUBBERMAID\\b",
+    "^乐柏美"
+  ]
+}

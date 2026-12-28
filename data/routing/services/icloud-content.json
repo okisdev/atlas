@@ -1,0 +1,16 @@
+{
+  "lists": {
+    "Apple/iCloudContent.list": [
+      "DOMAIN,content.icloud.com",
+      "DOMAIN-SUFFIX,icloud-content.com",
+      "DOMAIN-SUFFIX,icloud-content.com.cn",
+      "DOMAIN-WILDCARD,p*-content.icloud.com"
+    ],
+    "Library/Platforms/AppleChina.list": [
+      "DOMAIN-SUFFIX,icloud-content.com.cn"
+    ],
+    "Library/Platforms/Apple.list": [
+      "DOMAIN-SUFFIX,icloud-content.com"
+    ]
+  }
+}

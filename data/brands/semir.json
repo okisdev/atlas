@@ -1,0 +1,14 @@
+{
+  "name": "Semir",
+  "zh": "森马",
+  "zhHant": "森馬",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "休闲服饰",
+  "domains": [
+    "semir.com"
+  ],
+  "statements": [
+    "^森马"
+  ]
+}

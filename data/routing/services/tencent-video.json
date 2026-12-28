@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Media/China.list": [
+      "DOMAIN-SUFFIX,v.qq.com",
+      "DOMAIN-SUFFIX,video.qq.com",
+      "DOMAIN-SUFFIX,wetv.vip"
+    ]
+  }
+}

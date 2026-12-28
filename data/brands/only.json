@@ -1,0 +1,15 @@
+{
+  "name": "ONLY",
+  "zh": "ONLY",
+  "zhHant": "ONLY",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "女装",
+  "domains": [
+    "only.cn",
+    "only.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Baidu AI Cloud",
+  "zh": "百度智能云",
+  "zhHant": "百度智能雲",
+  "owner": "baidu",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "baidubce.com",
+    "bcebos.com"
+  ]
+}

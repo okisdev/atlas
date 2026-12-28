@@ -1,0 +1,18 @@
+{
+  "name": "LeetCode",
+  "zh": "力扣",
+  "zhHant": "力扣",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "编程刷题",
+  "domains": [
+    "leetcode.cn",
+    "leetcode.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LEETCODE\\b"
+  ]
+}

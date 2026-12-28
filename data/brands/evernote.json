@@ -1,0 +1,14 @@
+{
+  "name": "Evernote",
+  "zh": "Evernote",
+  "zhHant": "Evernote",
+  "category": "productivity",
+  "type": "software",
+  "about": "笔记",
+  "domains": [
+    "evernote.com"
+  ],
+  "statements": [
+    "^EVERNOTE"
+  ]
+}

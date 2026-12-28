@@ -1,0 +1,17 @@
+{
+  "name": "American Eagle",
+  "zh": "American Eagle",
+  "zhHant": "American Eagle",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的休闲服饰",
+  "domains": [
+    "ae.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^AMERICAN EAGLE (OUT|#|\\d)"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "EuroAtlantic Airways",
+  "zh": "欧洲大西洋航空",
+  "zhHant": "歐洲大西洋航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "葡萄牙的航空公司",
+  "domains": [
+    "flyeuroatlantic.pt"
+  ]
+}

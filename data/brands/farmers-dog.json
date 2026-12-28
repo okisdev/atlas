@@ -1,0 +1,14 @@
+{
+  "name": "The Farmer's Dog",
+  "zh": "The Farmer's Dog",
+  "zhHant": "The Farmer's Dog",
+  "category": "shopping",
+  "type": "pet",
+  "about": "宠物鲜粮",
+  "domains": [
+    "thefarmersdog.com"
+  ],
+  "statements": [
+    "^THE ?FARMER'?S ?DOG\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "CenturyLink",
+  "zh": "CenturyLink",
+  "zhHant": "CenturyLink",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的宽带",
+  "domains": [
+    "centurylink.com"
+  ],
+  "statements": [
+    "^CENTURYLINK\\b"
+  ]
+}

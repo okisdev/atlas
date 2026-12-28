@@ -1,0 +1,15 @@
+{
+  "name": "Campanile",
+  "zh": "康铂酒店",
+  "zhHant": "康鉑酒店",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的酒店",
+  "domains": [
+    "campanile.com"
+  ],
+  "statements": [
+    "^康铂酒店(?!.*(停车|车场))"
+  ]
+}

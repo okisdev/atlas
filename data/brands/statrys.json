@@ -1,0 +1,14 @@
+{
+  "name": "Statrys",
+  "zh": "Statrys",
+  "zhHant": "Statrys",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "公司账户",
+  "domains": [
+    "statrys.com"
+  ],
+  "statements": [
+    "^STATRYS\\b"
+  ]
+}

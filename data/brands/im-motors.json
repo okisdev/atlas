@@ -1,0 +1,14 @@
+{
+  "name": "IM Motors",
+  "zh": "智己汽车",
+  "zhHant": "智己汽車",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "immotors.com"
+  ],
+  "statements": [
+    "^智己"
+  ]
+}

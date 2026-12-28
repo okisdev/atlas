@@ -1,0 +1,14 @@
+{
+  "name": "Allegro",
+  "zh": "Allegro",
+  "zhHant": "Allegro",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "波兰的网购",
+  "domains": [
+    "allegro.pl"
+  ],
+  "regions": [
+    "pl"
+  ]
+}

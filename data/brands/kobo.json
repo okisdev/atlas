@@ -1,0 +1,14 @@
+{
+  "name": "Kobo",
+  "zh": "Kobo",
+  "zhHant": "Kobo",
+  "category": "shopping",
+  "type": "books",
+  "about": "电子书",
+  "domains": [
+    "kobo.com"
+  ],
+  "statements": [
+    "^KOBO\\b"
+  ]
+}

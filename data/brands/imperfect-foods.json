@@ -1,0 +1,17 @@
+{
+  "name": "Imperfect Produce",
+  "zh": "Imperfect Produce",
+  "zhHant": "Imperfect Produce",
+  "category": "shopping",
+  "type": "fresh-food",
+  "about": "美国的生鲜电商",
+  "domains": [
+    "imperfectfoods.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^IMPERFECT ?PRODUCE\\b"
+  ]
+}

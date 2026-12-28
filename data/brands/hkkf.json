@@ -1,0 +1,17 @@
+{
+  "name": "HKKF",
+  "zh": "港九小轮",
+  "zhHant": "港九小輪",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "香港的渡轮",
+  "domains": [
+    "hkkf.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HKKF"
+  ]
+}

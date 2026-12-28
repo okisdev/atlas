@@ -1,0 +1,14 @@
+{
+  "name": "YiFang Taiwan Fruit Tea",
+  "zh": "一芳",
+  "zhHant": "一芳",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "水果茶",
+  "domains": [
+    "yifangtea.com"
+  ],
+  "statements": [
+    "^YI ?FANG"
+  ]
+}

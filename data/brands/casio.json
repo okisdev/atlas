@@ -1,0 +1,19 @@
+{
+  "name": "Casio",
+  "zh": "卡西欧",
+  "zhHant": "卡西歐",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "手表与计算器",
+  "domains": [
+    "casio.com",
+    "casio.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CASIO",
+    "^卡西欧"
+  ]
+}

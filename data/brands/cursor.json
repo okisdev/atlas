@@ -1,0 +1,19 @@
+{
+  "name": "Cursor",
+  "zh": "Cursor",
+  "zhHant": "Cursor",
+  "owner": "anysphere",
+  "category": "ai",
+  "type": "software",
+  "about": "代码编辑器",
+  "domains": [
+    "cursor-cdn.com",
+    "cursor.com",
+    "cursor.sh",
+    "cursorapi.com",
+    "cursorvm.com"
+  ],
+  "statements": [
+    "^CURSOR\\b"
+  ]
+}

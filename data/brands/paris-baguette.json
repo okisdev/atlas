@@ -1,0 +1,15 @@
+{
+  "name": "Paris Baguette",
+  "zh": "巴黎贝甜",
+  "zhHant": "巴黎貝甜",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "韩系面包",
+  "domains": [
+    "parisbaguette.com"
+  ],
+  "statements": [
+    "^PARIS ?BAGUETTE",
+    "^巴黎贝甜"
+  ]
+}

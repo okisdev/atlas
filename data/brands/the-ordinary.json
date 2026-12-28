@@ -1,0 +1,19 @@
+{
+  "name": "The Ordinary",
+  "zh": "The Ordinary",
+  "zhHant": "The Ordinary",
+  "owner": "estee-lauder-companies",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "aliases": [
+    "Deciem"
+  ],
+  "domains": [
+    "deciem.com",
+    "theordinary.com"
+  ],
+  "statements": [
+    "^(THE ORDINARY|DECIEM)"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Danone",
+  "zh": "达能",
+  "zhHant": "達能",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "乳品",
+  "domains": [
+    "danone.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "N26",
+  "zh": "N26",
+  "zhHant": "N26",
+  "category": "finance",
+  "type": "bank",
+  "about": "欧洲的数字银行",
+  "domains": [
+    "n26.com"
+  ],
+  "statements": [
+    "^N26\\b"
+  ]
+}

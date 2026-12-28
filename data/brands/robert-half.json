@@ -1,0 +1,15 @@
+{
+  "name": "Robert Half",
+  "zh": "罗致恒富",
+  "zhHant": "羅致恆富",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "猎头",
+  "domains": [
+    "roberthalf.com"
+  ],
+  "statements": [
+    "^ROBERT ?HALF\\b",
+    "^罗致恒富"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Sanofi",
+  "zh": "赛诺菲",
+  "zhHant": "賽諾菲",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "医药",
+  "domains": [
+    "sanofi.com"
+  ],
+  "statements": [
+    "^赛诺菲"
+  ]
+}

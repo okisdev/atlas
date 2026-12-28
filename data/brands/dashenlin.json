@@ -1,0 +1,14 @@
+{
+  "name": "Dashenlin",
+  "zh": "大参林",
+  "zhHant": "大參林",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "连锁药店",
+  "domains": [
+    "dslyy.com"
+  ],
+  "statements": [
+    "^大参林"
+  ]
+}

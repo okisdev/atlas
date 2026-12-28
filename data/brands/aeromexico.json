@@ -1,0 +1,14 @@
+{
+  "name": "Aeroméxico",
+  "zh": "墨西哥航空",
+  "zhHant": "墨西哥航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "aeromexico.com"
+  ],
+  "statements": [
+    "^墨西哥航空"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Singtel",
+  "zh": "新加坡电信",
+  "zhHant": "新加坡電信",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "新加坡的运营商",
+  "domains": [
+    "singnet.com.sg",
+    "singtel.com"
+  ],
+  "statements": [
+    "^SINGTEL\\b",
+    "^新加坡电信"
+  ]
+}

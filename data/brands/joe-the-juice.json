@@ -1,0 +1,14 @@
+{
+  "name": "Joe & The Juice",
+  "zh": "Joe & The Juice",
+  "zhHant": "Joe & The Juice",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "果汁",
+  "domains": [
+    "joejuice.com"
+  ],
+  "statements": [
+    "^JOE ?& ?THE ?JUICE\\b"
+  ]
+}

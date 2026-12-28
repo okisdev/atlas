@@ -1,0 +1,18 @@
+{
+  "name": "The Metropolitan Museum of Art",
+  "zh": "大都会艺术博物馆",
+  "zhHant": "大都會藝術博物館",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "纽约的博物馆",
+  "domains": [
+    "metmuseum.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^THE ?METROPOLITAN ?MUSEUM ?OF ?ART\\b",
+    "^大都会艺术博物馆(?!.*(停车|车场))"
+  ]
+}

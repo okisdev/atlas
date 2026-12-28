@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Hangzhou",
+  "zh": "杭州银行",
+  "zhHant": "杭州銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "hzbank.com.cn"
+  ],
+  "statements": [
+    "^BANK ?OF ?HANGZHOU\\b",
+    "^杭州银行"
+  ]
+}

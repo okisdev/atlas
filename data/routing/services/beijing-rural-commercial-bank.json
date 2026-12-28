@@ -1,0 +1,7 @@
+{
+  "subcategory": "bank",
+  "region": "cn",
+  "routes": [
+    "DOMAIN-SUFFIX,bjrcb.com"
+  ]
+}

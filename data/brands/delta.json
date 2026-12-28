@@ -1,0 +1,14 @@
+{
+  "name": "Delta Air Lines",
+  "zh": "达美航空",
+  "zhHant": "達美航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的航空公司",
+  "domains": [
+    "delta.com"
+  ],
+  "statements": [
+    "^DELTA AIR"
+  ]
+}

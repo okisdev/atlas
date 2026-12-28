@@ -1,0 +1,21 @@
+{
+  "name": "CVS Pharmacy",
+  "zh": "CVS Pharmacy",
+  "zhHant": "CVS Pharmacy",
+  "owner": "cvs-health",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "美国的连锁药店",
+  "aliases": [
+    "CVS"
+  ],
+  "domains": [
+    "cvs.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CVS\\b"
+  ]
+}

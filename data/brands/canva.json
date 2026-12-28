@@ -1,0 +1,19 @@
+{
+  "name": "Canva",
+  "zh": "可画",
+  "zhHant": "可畫",
+  "owner": "canva-group",
+  "category": "productivity",
+  "type": "software",
+  "about": "在线设计",
+  "domains": [
+    "canva.cn",
+    "canva.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CANVA\\b"
+  ]
+}

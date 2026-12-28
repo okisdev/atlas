@@ -1,0 +1,15 @@
+{
+  "name": "Makita",
+  "zh": "牧田",
+  "zhHant": "牧田",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "电动工具",
+  "domains": [
+    "makita.com",
+    "makitatools.com"
+  ],
+  "statements": [
+    "^MAKITA"
+  ]
+}

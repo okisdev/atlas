@@ -1,0 +1,19 @@
+{
+  "name": "PepsiCo",
+  "zh": "百事",
+  "zhHant": "百事",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "饮料",
+  "aliases": [
+    "百事可乐"
+  ],
+  "domains": [
+    "pepsi.com",
+    "pepsico.com"
+  ],
+  "statements": [
+    "^PEPSI",
+    "^百事(可乐|食品)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Citizens Bank",
+  "zh": "Citizens Bank",
+  "zhHant": "Citizens Bank",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的银行",
+  "domains": [
+    "citizensbank.com"
+  ],
+  "statements": [
+    "^CITIZENS BANK"
+  ]
+}

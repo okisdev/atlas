@@ -1,0 +1,15 @@
+{
+  "name": "GOMO Thailand",
+  "zh": "GOMO 泰国",
+  "zhHant": "GOMO 泰國",
+  "owner": "ais",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "泰国的虚拟运营商",
+  "aliases": [
+    "GOMO by AIS"
+  ],
+  "domains": [
+    "gomo.th"
+  ]
+}

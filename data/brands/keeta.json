@@ -1,0 +1,17 @@
+{
+  "name": "Keeta",
+  "zh": "Keeta",
+  "zhHant": "Keeta",
+  "owner": "meituan",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "美团在香港的外卖平台",
+  "domains": [
+    "keeta-global.com",
+    "mykeeta.com"
+  ],
+  "statements": [
+    "^Kangaroo Limited",
+    "^KEETA"
+  ]
+}

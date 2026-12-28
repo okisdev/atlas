@@ -1,0 +1,18 @@
+{
+  "name": "Quality HealthCare",
+  "zh": "卓健医疗",
+  "zhHant": "卓健醫療",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "香港的诊所",
+  "domains": [
+    "qhms.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^QUALITY ?HEALTHCARE\\b",
+    "^卓健医疗"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Songcheng",
+  "zh": "宋城演艺",
+  "zhHant": "宋城演藝",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "演艺景区",
+  "domains": [
+    "songcn.com"
+  ],
+  "statements": [
+    "(?:^(杭州)?宋城(演艺|旅游))(?!.*(停车|车场))"
+  ]
+}

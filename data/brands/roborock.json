@@ -1,0 +1,15 @@
+{
+  "name": "Roborock",
+  "zh": "石头科技",
+  "zhHant": "石頭科技",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "扫地机器人",
+  "domains": [
+    "roborock.com"
+  ],
+  "statements": [
+    "^ROBOROCK\\b",
+    "^石头科技"
+  ]
+}

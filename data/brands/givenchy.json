@@ -1,0 +1,17 @@
+{
+  "name": "Givenchy",
+  "zh": "纪梵希",
+  "zhHant": "紀梵希",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "givenchy.com",
+    "givenchybeauty.com"
+  ],
+  "statements": [
+    "^GIVENCHY",
+    "^纪梵希"
+  ]
+}

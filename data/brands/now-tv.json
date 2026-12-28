@@ -1,0 +1,19 @@
+{
+  "name": "Now TV",
+  "zh": "Now TV",
+  "zhHant": "Now TV",
+  "owner": "pccw",
+  "category": "video",
+  "type": "streaming",
+  "about": "香港的收费电视",
+  "domains": [
+    "now.com",
+    "nowtv.now.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^NOW TV"
+  ]
+}

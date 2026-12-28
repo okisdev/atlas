@@ -1,0 +1,17 @@
+{
+  "name": "Lucky Supermarkets",
+  "zh": "Lucky Supermarkets",
+  "zhHant": "Lucky Supermarkets",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国加州的超市",
+  "domains": [
+    "luckysupermarkets.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LUCKY ?SUPERMARKETS\\b"
+  ]
+}

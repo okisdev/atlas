@@ -1,0 +1,15 @@
+{
+  "name": "MI NTA",
+  "zh": "MI NTA",
+  "zhHant": "MI NTA",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "马绍尔群岛的运营商",
+  "aliases": [
+    "Marshall Islands National Telecommunications Authority",
+    "MINTA"
+  ],
+  "domains": [
+    "nta.mh"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "AutoNation",
+  "zh": "AutoNation",
+  "zhHant": "AutoNation",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "美国的经销商",
+  "domains": [
+    "autonation.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^AUTONATION"
+  ]
+}

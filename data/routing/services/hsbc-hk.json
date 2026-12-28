@@ -1,0 +1,9 @@
+{
+  "subcategory": "bank",
+  "region": "hk",
+  "routes": [
+    "DOMAIN-SUFFIX,hsbc.com.hk",
+    "DOMAIN-SUFFIX,hsbc.com",
+    "DOMAIN-SUFFIX,hsbc"
+  ]
+}

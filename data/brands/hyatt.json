@@ -1,0 +1,16 @@
+{
+  "name": "Hyatt",
+  "zh": "凯悦",
+  "zhHant": "凱悅",
+  "owner": "hyatt",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "domains": [
+    "hyatt.com"
+  ],
+  "statements": [
+    "^HYATT\\b(?! (REGENCY|PLACE))",
+    "^凯悦(?!酒店|嘉轩)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Wanda Cinemas",
+  "zh": "万达影城",
+  "zhHant": "萬達影城",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影院",
+  "aliases": [
+    "万达电影"
+  ],
+  "domains": [
+    "wandacinemas.com"
+  ],
+  "statements": [
+    "^万达(影城|电影)"
+  ]
+}

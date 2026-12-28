@@ -1,0 +1,17 @@
+{
+  "name": "Maimai",
+  "zh": "脉脉",
+  "zhHant": "脈脈",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "职场社区",
+  "domains": [
+    "maimai.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^脉脉"
+  ]
+}

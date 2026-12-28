@@ -1,0 +1,16 @@
+{
+  "name": "Movistar Venezuela",
+  "zh": "Movistar 委内瑞拉",
+  "zhHant": "Movistar 委內瑞拉",
+  "owner": "telefonica",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "委内瑞拉的运营商",
+  "aliases": [
+    "Telefónica Venezolana",
+    "Telcel Venezuela"
+  ],
+  "domains": [
+    "movistar.com.ve"
+  ]
+}

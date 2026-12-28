@@ -1,0 +1,14 @@
+{
+  "name": "Express",
+  "zh": "Express",
+  "zhHant": "Express",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的服装",
+  "domains": [
+    "express.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

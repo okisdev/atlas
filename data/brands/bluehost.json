@@ -1,0 +1,14 @@
+{
+  "name": "Bluehost",
+  "zh": "Bluehost",
+  "zhHant": "Bluehost",
+  "category": "cloud",
+  "type": "software",
+  "about": "虚拟主机",
+  "domains": [
+    "bluehost.com"
+  ],
+  "statements": [
+    "^BLUEHOST"
+  ]
+}

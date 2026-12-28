@@ -1,0 +1,14 @@
+{
+  "name": "Valero",
+  "zh": "Valero",
+  "zhHant": "Valero",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "domains": [
+    "valero.com"
+  ],
+  "statements": [
+    "^VALERO"
+  ]
+}

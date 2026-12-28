@@ -1,0 +1,17 @@
+{
+  "lists": {
+    "Library/Direct/PrivateRelay.list": [
+      "DOMAIN,mask.icloud.com",
+      "DOMAIN,mask-api.icloud.com",
+      "DOMAIN,mask-h2.icloud.com",
+      "DOMAIN,mask-canary.icloud.com"
+    ],
+    "Library/Platforms/Apple.list": [
+      "DOMAIN-SUFFIX,icloud.com",
+      "DOMAIN-SUFFIX,me.com"
+    ],
+    "Library/Platforms/AppleChina.list": [
+      "DOMAIN-SUFFIX,icloud.com.cn"
+    ]
+  }
+}

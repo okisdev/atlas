@@ -1,0 +1,16 @@
+{
+  "name": "Safaricom Kenya",
+  "zh": "Safaricom 肯尼亚",
+  "zhHant": "Safaricom 肯尼亞",
+  "owner": "safaricom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "肯尼亚的运营商",
+  "aliases": [
+    "Safaricom",
+    "Safaricom Home Fibre"
+  ],
+  "domains": [
+    "safaricom.co.ke"
+  ]
+}

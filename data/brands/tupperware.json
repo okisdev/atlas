@@ -1,0 +1,19 @@
+{
+  "name": "Tupperware",
+  "zh": "特百惠",
+  "zhHant": "特百惠",
+  "category": "shopping",
+  "type": "household",
+  "about": "收纳",
+  "domains": [
+    "tupperware.com",
+    "tupperware.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^TUPPERWARE\\b",
+    "^特百惠"
+  ]
+}

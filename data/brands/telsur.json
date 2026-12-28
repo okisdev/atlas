@@ -1,0 +1,16 @@
+{
+  "name": "Telsur",
+  "zh": "Telsur",
+  "zhHant": "Telsur",
+  "owner": "grupo-gtd",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "智利的虚拟运营商",
+  "aliases": [
+    "Telefónica del Sur",
+    "Blue Two Chile"
+  ],
+  "domains": [
+    "telsur.cl"
+  ]
+}

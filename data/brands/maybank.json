@@ -1,0 +1,16 @@
+{
+  "name": "Maybank",
+  "zh": "马来亚银行",
+  "zhHant": "馬來亞銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "马来西亚的银行",
+  "domains": [
+    "maybank.com",
+    "maybank2u.com.my"
+  ],
+  "statements": [
+    "^MAYBANK\\b",
+    "^马来亚银行"
+  ]
+}

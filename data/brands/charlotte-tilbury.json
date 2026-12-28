@@ -1,0 +1,14 @@
+{
+  "name": "Charlotte Tilbury",
+  "zh": "Charlotte Tilbury",
+  "zhHant": "Charlotte Tilbury",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "charlottetilbury.com"
+  ],
+  "statements": [
+    "^CHARLOTTE ?TILBURY\\b"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,tbcdn.cn"
+    ],
+    "Library/Platforms/Alibaba.list": [
+      "DOMAIN-SUFFIX,taobao.com",
+      "DOMAIN-SUFFIX,taobaocdn.com",
+      "DOMAIN-SUFFIX,tbcache.com",
+      "DOMAIN-SUFFIX,tmall.com"
+    ]
+  }
+}

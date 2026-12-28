@@ -1,0 +1,17 @@
+{
+  "name": "Nikkei",
+  "zh": "日本经济新闻",
+  "zhHant": "日本經濟新聞",
+  "category": "news",
+  "type": "news",
+  "about": "报纸",
+  "aliases": [
+    "日经"
+  ],
+  "domains": [
+    "nikkei.com"
+  ],
+  "statements": [
+    "^NIKKEI"
+  ]
+}

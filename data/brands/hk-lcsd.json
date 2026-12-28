@@ -1,0 +1,20 @@
+{
+  "name": "LCSD",
+  "zh": "康乐及文化事务署",
+  "zhHant": "康樂及文化事務署",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "香港的场地与图书馆",
+  "aliases": [
+    "康文署"
+  ],
+  "domains": [
+    "lcsd.gov.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^LCSD\\b"
+  ]
+}

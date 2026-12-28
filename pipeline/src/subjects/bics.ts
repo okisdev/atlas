@@ -18,11 +18,11 @@ export function noticeOf(date: string) {
 export function loadBics(directory: string, checks: Checks): { territories: Institutions; notice?: string } {
   const { fail, keys } = checks;
   const territories: Institutions = new Map();
-  const version = join(directory, 'bics.json');
+  const version = join(directory, 'generated/bics.json');
   if (!existsSync(version)) return { territories };
   const { date } = JSON.parse(readFileSync(version, 'utf8'));
-  if (!isDate(date)) fail('data/bics.json: needs the date of the table');
-  for (const { region, key: bic, entry, where } of readTerritories<Institution>(directory, 'bics', checks, isTerritory)) {
+  if (!isDate(date)) fail('data/generated/bics.json: needs the date of the table');
+  for (const { region, key: bic, entry, where } of readTerritories<Institution>(directory, 'generated/bics', checks, isTerritory)) {
     if (bicCode.exec(bic)?.[1].toLowerCase() !== region) fail(`${where}: is not a code of ${region}`);
     if (!keys(entry, ['name', 'local', 'lei'], where)) continue;
     if (![entry.name, entry.local ?? entry.name].every(isText)) fail(`${where}: names are one line of text`);

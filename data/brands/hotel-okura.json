@@ -1,0 +1,17 @@
+{
+  "name": "Hotel Okura",
+  "zh": "大仓酒店",
+  "zhHant": "大倉酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "日本的酒店",
+  "domains": [
+    "okura-nikko.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(HOTEL )?OKURA (HOTEL|TOKYO|GARDEN)"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Ooredoo Algeria",
+  "zh": "Ooredoo 阿尔及利亚",
+  "zhHant": "Ooredoo 阿爾及利亞",
+  "owner": "ooredoo-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿尔及利亚的运营商",
+  "aliases": [
+    "Nedjma",
+    "Wataniya Télécom Algérie"
+  ],
+  "domains": [
+    "ooredoo.dz"
+  ]
+}

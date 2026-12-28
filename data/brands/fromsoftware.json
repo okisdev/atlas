@@ -1,0 +1,17 @@
+{
+  "name": "FromSoftware",
+  "zh": "FromSoftware",
+  "zhHant": "FromSoftware",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "艾尔登法环",
+  "domains": [
+    "fromsoftware.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^FROMSOFTWARE\\b"
+  ]
+}

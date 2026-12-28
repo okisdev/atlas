@@ -1,0 +1,14 @@
+{
+  "name": "Vimeo",
+  "zh": "Vimeo",
+  "zhHant": "Vimeo",
+  "category": "video",
+  "type": "streaming",
+  "about": "视频托管",
+  "domains": [
+    "vimeo.com"
+  ],
+  "statements": [
+    "^VIMEO"
+  ]
+}

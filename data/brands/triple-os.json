@@ -1,0 +1,14 @@
+{
+  "name": "Triple O's",
+  "zh": "Triple O's",
+  "zhHant": "Triple O's",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "汉堡",
+  "domains": [
+    "tripleos.com"
+  ],
+  "statements": [
+    "^TRIPLE ?O'?S\\b"
+  ]
+}

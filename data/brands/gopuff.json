@@ -1,0 +1,17 @@
+{
+  "name": "Gopuff",
+  "zh": "Gopuff",
+  "zhHant": "Gopuff",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "美国的即时配送",
+  "domains": [
+    "gopuff.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GO ?PUFF"
+  ]
+}

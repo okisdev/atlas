@@ -1,0 +1,15 @@
+{
+  "name": "Microscan",
+  "zh": "Microscan",
+  "zhHant": "Microscan",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "印度的宽带",
+  "aliases": [
+    "FiveNet",
+    "Five Network"
+  ],
+  "domains": [
+    "microscan.co.in"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "discovery+",
+  "zh": "探索频道",
+  "zhHant": "探索頻道",
+  "category": "video",
+  "type": "streaming",
+  "about": "纪录片",
+  "domains": [
+    "discovery.com",
+    "discoveryplus.com"
+  ],
+  "statements": [
+    "^DISCOVERY ?(PLUS|\\+)"
+  ]
+}

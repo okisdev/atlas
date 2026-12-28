@@ -1,0 +1,20 @@
+{
+  "name": "Baiyunshan",
+  "zh": "白云山",
+  "zhHant": "白雲山",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "药品",
+  "aliases": [
+    "广药集团"
+  ],
+  "domains": [
+    "gybys.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^(广药)?白云山(制药|药业|医药|和黄)"
+  ]
+}

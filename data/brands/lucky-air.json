@@ -1,0 +1,15 @@
+{
+  "name": "Lucky Air",
+  "zh": "祥鹏航空",
+  "zhHant": "祥鵬航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "luckyair.net"
+  ],
+  "statements": [
+    "^LUCKY ?AIR\\b",
+    "^祥鹏航空"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Fairwood",
+  "zh": "大快活",
+  "zhHant": "大快活",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "香港的快餐",
+  "domains": [
+    "fairwood.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^FAIRWOOD\\b"
+  ]
+}

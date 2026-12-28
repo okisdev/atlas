@@ -1,0 +1,20 @@
+{
+  "name": "Estée Lauder",
+  "zh": "雅诗兰黛",
+  "zhHant": "雅詩蘭黛",
+  "owner": "estee-lauder-companies",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美妆",
+  "domains": [
+    "esteelauder.com",
+    "esteelauder.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^EST[EÉ]E LAUDER",
+    "^雅诗兰黛"
+  ]
+}

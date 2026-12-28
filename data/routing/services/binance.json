@@ -1,0 +1,14 @@
+{
+  "lists": {
+    "Library/Finance/Binance.list": [
+      "DOMAIN-SUFFIX,binance.com",
+      "DOMAIN-SUFFIX,binance.me",
+      "DOMAIN-SUFFIX,binance.org",
+      "DOMAIN-SUFFIX,bnbstatic.com",
+      "DOMAIN-SUFFIX,bntrace.com"
+    ],
+    "Library/Finance/Crypto.list": [
+      "DOMAIN-SUFFIX,binance.com"
+    ]
+  }
+}

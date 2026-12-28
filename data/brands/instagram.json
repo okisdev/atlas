@@ -1,0 +1,13 @@
+{
+  "name": "Instagram",
+  "zh": "Instagram",
+  "zhHant": "Instagram",
+  "owner": "meta",
+  "category": "social",
+  "type": "social",
+  "domains": [
+    "cdninstagram.com",
+    "ig.me",
+    "instagram.com"
+  ]
+}

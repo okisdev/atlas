@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Shanghai",
+  "zh": "上海银行",
+  "zhHant": "上海銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bosc.cn"
+  ],
+  "statements": [
+    "^BANK ?OF ?SHANGHAI\\b",
+    "^上海银行"
+  ]
+}

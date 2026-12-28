@@ -1,0 +1,17 @@
+{
+  "name": "50 Lan",
+  "zh": "50 岚",
+  "zhHant": "50 嵐",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "奶茶",
+  "aliases": [
+    "50岚"
+  ],
+  "domains": [
+    "50lan.com"
+  ],
+  "statements": [
+    "^50 ?LAN\\b"
+  ]
+}

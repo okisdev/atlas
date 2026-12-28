@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,bdxiguavod.com"
+    ],
+    "Library/Platforms/ByteDance.list": [
+      "DOMAIN-SUFFIX,bdxiguastatic.com",
+      "DOMAIN-SUFFIX,ixigua.com"
+    ]
+  }
+}

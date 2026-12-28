@@ -1,0 +1,14 @@
+{
+  "name": "CorePower Yoga",
+  "zh": "CorePower Yoga",
+  "zhHant": "CorePower Yoga",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "瑜伽",
+  "domains": [
+    "corepoweryoga.com"
+  ],
+  "statements": [
+    "^COREPOWER ?YOGA\\b"
+  ]
+}

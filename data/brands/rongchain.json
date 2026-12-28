@@ -1,0 +1,17 @@
+{
+  "name": "Rongchain",
+  "zh": "荣昌 e 袋洗",
+  "zhHant": "榮昌 e 袋洗",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "洗衣",
+  "aliases": [
+    "e袋洗"
+  ],
+  "domains": [
+    "edaixi.com"
+  ],
+  "statements": [
+    "^e袋洗"
+  ]
+}

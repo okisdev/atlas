@@ -1,0 +1,11 @@
+{
+  "name": "Lumière Pavilions",
+  "zh": "卢米埃影城",
+  "zhHant": "盧米埃影城",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影院",
+  "statements": [
+    "^卢米埃影城"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Pagoda",
+  "zh": "百果园",
+  "zhHant": "百果園",
+  "category": "shopping",
+  "type": "fresh-food",
+  "about": "水果",
+  "domains": [
+    "pagoda.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^百果园"
+  ]
+}

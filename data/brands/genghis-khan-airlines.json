@@ -1,0 +1,11 @@
+{
+  "name": "Genghis Khan Airlines",
+  "zh": "天骄航空",
+  "zhHant": "天驕航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "中国的航空公司",
+  "domains": [
+    "tianjiao-air.com"
+  ]
+}

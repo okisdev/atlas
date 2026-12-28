@@ -1,0 +1,15 @@
+{
+  "name": "Jetstar",
+  "zh": "捷星航空",
+  "zhHant": "捷星航空",
+  "owner": "qantas-group",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "jetstar.com"
+  ],
+  "statements": [
+    "^JETSTAR"
+  ]
+}

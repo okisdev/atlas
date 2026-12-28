@@ -1,0 +1,16 @@
+{
+  "name": "Ferrero",
+  "zh": "费列罗",
+  "zhHant": "費列羅",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "巧克力",
+  "domains": [
+    "ferrero.com",
+    "ferrerorocher.com"
+  ],
+  "statements": [
+    "^FERRERO\\b",
+    "^费列罗"
+  ]
+}

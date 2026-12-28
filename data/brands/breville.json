@@ -1,0 +1,14 @@
+{
+  "name": "Breville",
+  "zh": "铂富",
+  "zhHant": "鉑富",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "咖啡机",
+  "domains": [
+    "breville.com"
+  ],
+  "statements": [
+    "^BREVILLE\\b"
+  ]
+}

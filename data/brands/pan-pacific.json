@@ -1,0 +1,18 @@
+{
+  "name": "Pan Pacific Hotels",
+  "zh": "泛太平洋酒店",
+  "zhHant": "泛太平洋酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "新加坡的酒店",
+  "domains": [
+    "panpacific.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^PAN ?PACIFIC ?HOTELS\\b",
+    "^泛太平洋酒店(?!.*(停车|车场))"
+  ]
+}

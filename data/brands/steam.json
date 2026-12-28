@@ -1,0 +1,26 @@
+{
+  "name": "Steam",
+  "zh": "Steam",
+  "zhHant": "Steam",
+  "category": "gaming",
+  "type": "gaming",
+  "domains": [
+    "s.team",
+    "steam-chat.com",
+    "steamcdn-a.akamaihd.net",
+    "steamcommunity.com",
+    "steamcontent.com",
+    "steamdeck.com",
+    "steamgames.com",
+    "steampipe.akamaized.net",
+    "steampowered.com",
+    "steamserver.net",
+    "steamstatic.com",
+    "steamusercontent.com",
+    "valvesoftware.com"
+  ],
+  "statements": [
+    "^STEAM ?(PURCHASE|GAMES)",
+    "^STEAMGAMES"
+  ]
+}

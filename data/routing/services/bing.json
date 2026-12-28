@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/Microsoft.list": [
+      "DOMAIN-SUFFIX,bing.com",
+      "DOMAIN-SUFFIX,bing.net",
+      "DOMAIN-SUFFIX,bingapis.com"
+    ]
+  }
+}

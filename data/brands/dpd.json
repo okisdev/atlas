@@ -1,0 +1,18 @@
+{
+  "name": "DPD",
+  "zh": "DPD",
+  "zhHant": "DPD",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "欧洲的快递",
+  "domains": [
+    "dpd.co.uk",
+    "dpd.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^DPD\\b"
+  ]
+}

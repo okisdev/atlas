@@ -1,0 +1,14 @@
+{
+  "name": "Lexar",
+  "zh": "雷克沙",
+  "zhHant": "雷克沙",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "存储卡",
+  "domains": [
+    "lexar.com"
+  ],
+  "statements": [
+    "^雷克沙"
+  ]
+}

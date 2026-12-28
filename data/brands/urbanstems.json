@@ -1,0 +1,17 @@
+{
+  "name": "UrbanStems",
+  "zh": "UrbanStems",
+  "zhHant": "UrbanStems",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "美国的鲜花",
+  "domains": [
+    "urbanstems.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^URBANSTEMS\\b"
+  ]
+}

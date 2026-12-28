@@ -1,0 +1,15 @@
+{
+  "name": "SK 7mobile",
+  "zh": "SK 7mobile",
+  "zhHant": "SK 7mobile",
+  "owner": "sk-telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "韩国的虚拟运营商",
+  "aliases": [
+    "SK Telink"
+  ],
+  "domains": [
+    "sk7mobile.com"
+  ]
+}

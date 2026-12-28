@@ -1,0 +1,14 @@
+{
+  "name": "Reformation",
+  "zh": "Reformation",
+  "zhHant": "Reformation",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的服装",
+  "domains": [
+    "thereformation.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

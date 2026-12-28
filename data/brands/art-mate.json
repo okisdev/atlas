@@ -1,0 +1,17 @@
+{
+  "name": "art-mate",
+  "zh": "art-mate",
+  "zhHant": "art-mate",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "香港的演出票",
+  "domains": [
+    "art-mate.net"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^ART-MATE\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Energie AG",
+  "zh": "Energie AG",
+  "zhHant": "Energie AG",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "奥地利的能源公司，兼营宽带",
+  "aliases": [
+    "PowerSpeed"
+  ],
+  "domains": [
+    "energieag.at"
+  ]
+}

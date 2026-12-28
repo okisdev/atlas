@@ -1,0 +1,15 @@
+{
+  "name": "Huntington Bank",
+  "zh": "亨廷顿银行",
+  "zhHant": "亨廷頓銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的银行",
+  "domains": [
+    "huntington.com"
+  ],
+  "statements": [
+    "^HUNTINGTON ?BANK\\b",
+    "^亨廷顿银行"
+  ]
+}

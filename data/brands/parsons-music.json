@@ -1,0 +1,19 @@
+{
+  "name": "Parsons Music",
+  "zh": "柏斯琴行",
+  "zhHant": "柏斯琴行",
+  "category": "shopping",
+  "type": "instruments",
+  "about": "琴行",
+  "domains": [
+    "parsonsmusic.com.cn",
+    "parsonsmusic.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^PARSONS MUSIC"
+  ]
+}

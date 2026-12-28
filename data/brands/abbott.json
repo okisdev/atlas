@@ -1,0 +1,14 @@
+{
+  "name": "Abbott",
+  "zh": "雅培",
+  "zhHant": "雅培",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "医药与奶粉",
+  "domains": [
+    "abbott.com"
+  ],
+  "statements": [
+    "^雅培"
+  ]
+}

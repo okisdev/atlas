@@ -20,8 +20,8 @@ export const banks: Subject<Bank> = {
       }
       const regionOf = (code: string) => bicCode.exec(code)![1].toLowerCase();
       const absent = bics.filter((code) => !institutions.get(regionOf(code))?.has(code));
-      if (absent.length && !(isOfficialSource(source) && isDate(checked))) fail(`${where}: ${absent.join(', ')} is not in data/bics and needs a source and the date it was checked`);
-      if (!absent.length && source !== undefined) fail(`${where}: data/bics already holds its codes, so it needs no source`);
+      if (absent.length && !(isOfficialSource(source) && isDate(checked))) fail(`${where}: ${absent.join(', ')} is not in data/generated/bics and needs a source and the date it was checked`);
+      if (!absent.length && source !== undefined) fail(`${where}: data/generated/bics already holds its codes, so it needs no source`);
       for (const region of new Set(bics.map(regionOf))) banks.push({ id, region, bics: bics.filter((code) => regionOf(code) === region) });
     }
     return banks;

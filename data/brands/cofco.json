@@ -1,0 +1,14 @@
+{
+  "name": "COFCO",
+  "zh": "中粮",
+  "zhHant": "中糧",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "粮油",
+  "domains": [
+    "cofco.com"
+  ],
+  "statements": [
+    "^中粮(集团|我买网|福临门)"
+  ]
+}

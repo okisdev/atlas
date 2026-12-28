@@ -1,0 +1,11 @@
+{
+  "name": "Xiaomi Youpin",
+  "zh": "小米有品",
+  "zhHant": "小米有品",
+  "owner": "xiaomi",
+  "category": "shopping",
+  "type": "online-shopping",
+  "domains": [
+    "xiaomiyoupin.com"
+  ]
+}

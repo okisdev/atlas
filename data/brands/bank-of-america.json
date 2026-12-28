@@ -1,0 +1,17 @@
+{
+  "name": "Bank of America",
+  "zh": "美国银行",
+  "zhHant": "美國銀行",
+  "category": "finance",
+  "type": "bank",
+  "aliases": [
+    "BofA"
+  ],
+  "domains": [
+    "bankofamerica.com",
+    "bofa.com"
+  ],
+  "statements": [
+    "^(BANK OF AMERICA|BOFA)\\b"
+  ]
+}

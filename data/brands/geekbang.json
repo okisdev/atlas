@@ -1,0 +1,15 @@
+{
+  "name": "Geekbang",
+  "zh": "极客时间",
+  "zhHant": "極客時間",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "技术课程",
+  "domains": [
+    "geekbang.org"
+  ],
+  "statements": [
+    "^GEEKBANG\\b",
+    "^极客时间"
+  ]
+}

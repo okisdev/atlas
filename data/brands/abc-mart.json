@@ -1,0 +1,17 @@
+{
+  "name": "ABC-MART",
+  "zh": "ABC-MART",
+  "zhHant": "ABC-MART",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日本的鞋店",
+  "domains": [
+    "abc-mart.net"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ABC-?MART"
+  ]
+}

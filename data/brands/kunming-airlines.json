@@ -1,0 +1,15 @@
+{
+  "name": "Kunming Airlines",
+  "zh": "昆明航空",
+  "zhHant": "昆明航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "airkunming.com"
+  ],
+  "statements": [
+    "^KUNMING ?AIRLINES\\b",
+    "^昆明航空"
+  ]
+}

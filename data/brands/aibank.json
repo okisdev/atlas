@@ -1,0 +1,13 @@
+{
+  "name": "AiBank",
+  "zh": "百信银行",
+  "zhHant": "百信銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "aibank.com"
+  ],
+  "statements": [
+    "^百信银行"
+  ]
+}

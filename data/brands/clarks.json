@@ -1,0 +1,18 @@
+{
+  "name": "Clarks",
+  "zh": "其乐",
+  "zhHant": "其樂",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "皮鞋",
+  "domains": [
+    "clarks.co.uk",
+    "clarks.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^CLARKS (SHOE|HK|OUT|#)"
+  ]
+}

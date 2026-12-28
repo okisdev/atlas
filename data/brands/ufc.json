@@ -1,0 +1,14 @@
+{
+  "name": "UFC",
+  "zh": "终极格斗冠军赛",
+  "zhHant": "終極格鬥冠軍賽",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "格斗",
+  "domains": [
+    "ufc.com"
+  ],
+  "statements": [
+    "^UFC\\b"
+  ]
+}

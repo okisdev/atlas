@@ -1,0 +1,13 @@
+{
+  "name": "ifanr",
+  "zh": "爱范儿",
+  "zhHant": "愛范兒",
+  "category": "news",
+  "type": "news",
+  "domains": [
+    "ifanr.com",
+    "ifanrusercontent.com",
+    "minapp.com",
+    "myminapp.com"
+  ]
+}

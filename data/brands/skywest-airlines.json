@@ -1,0 +1,11 @@
+{
+  "name": "SkyWest Airlines",
+  "zh": "天西航空",
+  "zhHant": "天西航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的航空公司",
+  "domains": [
+    "skywest.com"
+  ]
+}

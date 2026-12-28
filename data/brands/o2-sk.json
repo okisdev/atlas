@@ -1,0 +1,16 @@
+{
+  "name": "O2 Slovakia",
+  "zh": "O2 斯洛伐克",
+  "zhHant": "O2 斯洛伐克",
+  "owner": "e-and",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "斯洛伐克的运营商",
+  "aliases": [
+    "O2 Slovensko",
+    "Telefónica Slovakia"
+  ],
+  "domains": [
+    "o2.sk"
+  ]
+}

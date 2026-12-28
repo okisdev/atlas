@@ -1,0 +1,15 @@
+{
+  "name": "Xueersi",
+  "zh": "学而思",
+  "zhHant": "學而思",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "课外辅导",
+  "domains": [
+    "speiyou.com",
+    "xueersi.com"
+  ],
+  "statements": [
+    "^学而思"
+  ]
+}

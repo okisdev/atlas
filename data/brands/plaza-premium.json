@@ -1,0 +1,16 @@
+{
+  "name": "Plaza Premium",
+  "zh": "环亚机场贵宾室",
+  "zhHant": "環亞機場貴賓室",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场贵宾室",
+  "domains": [
+    "plazapremiumgroup.com",
+    "plazapremiumlounge.com"
+  ],
+  "statements": [
+    "^PLAZA ?PREMIUM\\b",
+    "^环亚机场贵宾室(?!.*(停车|车场))"
+  ]
+}

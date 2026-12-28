@@ -1,0 +1,14 @@
+{
+  "name": "ServiceNow",
+  "zh": "ServiceNow",
+  "zhHant": "ServiceNow",
+  "category": "productivity",
+  "type": "software",
+  "about": "企业流程",
+  "domains": [
+    "servicenow.com"
+  ],
+  "statements": [
+    "^SERVICENOW\\b"
+  ]
+}

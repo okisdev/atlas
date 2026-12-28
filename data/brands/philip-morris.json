@@ -1,0 +1,15 @@
+{
+  "name": "Philip Morris",
+  "zh": "菲利普莫里斯",
+  "zhHant": "菲利普莫里斯",
+  "category": "shopping",
+  "type": "tobacco",
+  "about": "烟草",
+  "domains": [
+    "pmi.com"
+  ],
+  "statements": [
+    "^PHILIP ?MORRIS\\b",
+    "^菲利普莫里斯"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "J.P. Morgan",
+  "zh": "摩根大通",
+  "zhHant": "摩根大通",
+  "category": "finance",
+  "type": "bank",
+  "about": "投资银行",
+  "domains": [
+    "jpmorgan.com"
+  ],
+  "statements": [
+    "^J\\.?P\\.? ?MORGAN"
+  ]
+}

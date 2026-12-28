@@ -1,0 +1,14 @@
+{
+  "name": "Avatr",
+  "zh": "阿维塔",
+  "zhHant": "阿維塔",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "avatr.com"
+  ],
+  "statements": [
+    "^阿维塔"
+  ]
+}

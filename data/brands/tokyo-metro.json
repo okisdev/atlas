@@ -1,0 +1,17 @@
+{
+  "name": "Tokyo Metro",
+  "zh": "东京地铁",
+  "zhHant": "東京地鐵",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "日本的地铁",
+  "domains": [
+    "tokyometro.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^TOKYO METRO"
+  ]
+}

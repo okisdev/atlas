@@ -1,0 +1,17 @@
+{
+  "name": "Realtor.com",
+  "zh": "Realtor.com",
+  "zhHant": "Realtor.com",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "美国的房产平台",
+  "domains": [
+    "realtor.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^REALTOR\\.COM\\b"
+  ]
+}

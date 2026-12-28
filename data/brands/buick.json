@@ -1,0 +1,19 @@
+{
+  "name": "Buick",
+  "zh": "别克",
+  "zhHant": "別克",
+  "owner": "general-motors",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "buick.com",
+    "buick.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^上汽通用别克"
+  ]
+}

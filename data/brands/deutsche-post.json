@@ -1,0 +1,17 @@
+{
+  "name": "Deutsche Post",
+  "zh": "德国邮政",
+  "zhHant": "德國郵政",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "德国的邮政",
+  "domains": [
+    "deutschepost.de"
+  ],
+  "regions": [
+    "de"
+  ],
+  "statements": [
+    "^DEUTSCHE POST"
+  ]
+}

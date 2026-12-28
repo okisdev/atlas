@@ -1,0 +1,21 @@
+{
+  "name": "Yamato Transport",
+  "zh": "黑猫宅急便",
+  "zhHant": "黑貓宅急便",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "日本的快递",
+  "aliases": [
+    "大和运输"
+  ],
+  "domains": [
+    "kuronekoyamato.co.jp",
+    "yamato-hd.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(YAMATO TRANS|ヤマト運輸)"
+  ]
+}

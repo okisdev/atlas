@@ -1,0 +1,19 @@
+{
+  "name": "Descente",
+  "zh": "迪桑特",
+  "zhHant": "迪桑特",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动服",
+  "domains": [
+    "descente.com",
+    "descente.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^DESCENTE\\b",
+    "^迪桑特"
+  ]
+}

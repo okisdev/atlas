@@ -1,0 +1,14 @@
+{
+  "name": "G Adventures",
+  "zh": "G Adventures",
+  "zhHant": "G Adventures",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "小团旅行",
+  "domains": [
+    "gadventures.com"
+  ],
+  "statements": [
+    "^G ?ADVENTURES\\b"
+  ]
+}

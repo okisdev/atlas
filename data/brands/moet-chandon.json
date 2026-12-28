@@ -1,0 +1,15 @@
+{
+  "name": "Moët & Chandon",
+  "zh": "酩悦香槟",
+  "zhHant": "酩悦香檳",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "香槟",
+  "domains": [
+    "moet.com"
+  ],
+  "statements": [
+    "^酩悦香槟"
+  ]
+}

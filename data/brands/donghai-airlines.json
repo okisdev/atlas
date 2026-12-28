@@ -1,0 +1,16 @@
+{
+  "name": "Donghai Airlines",
+  "zh": "东海航空",
+  "zhHant": "東海航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "donghaiair.cn",
+    "donghaiair.com"
+  ],
+  "statements": [
+    "^DONGHAI ?AIRLINES\\b",
+    "^东海航空"
+  ]
+}

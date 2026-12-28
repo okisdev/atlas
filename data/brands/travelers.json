@@ -1,0 +1,14 @@
+{
+  "name": "Travelers",
+  "zh": "旅行者保险",
+  "zhHant": "旅行者保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的车险",
+  "domains": [
+    "travelers.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

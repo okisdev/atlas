@@ -1,0 +1,20 @@
+{
+  "name": "999",
+  "zh": "三九药业",
+  "zhHant": "三九藥業",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "感冒灵等药品",
+  "aliases": [
+    "华润三九"
+  ],
+  "domains": [
+    "999.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^(华润)?三九(医药|药业)"
+  ]
+}

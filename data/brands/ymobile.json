@@ -1,0 +1,17 @@
+{
+  "name": "Y!mobile",
+  "zh": "Y!mobile",
+  "zhHant": "Y!mobile",
+  "owner": "softbank",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的虚拟运营商",
+  "aliases": [
+    "Ymobile",
+    "EMOBILE",
+    "Willcom"
+  ],
+  "domains": [
+    "ymobile.jp"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Reuters",
+  "zh": "路透社",
+  "zhHant": "路透社",
+  "category": "news",
+  "type": "news",
+  "about": "通讯社",
+  "domains": [
+    "reuters.com"
+  ],
+  "statements": [
+    "^REUTERS (NEWS|SUB|\\*)",
+    "^路透社"
+  ]
+}

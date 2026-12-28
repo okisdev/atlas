@@ -1,0 +1,16 @@
+{
+  "name": "Turkcell Superonline",
+  "zh": "Turkcell Superonline",
+  "zhHant": "Turkcell Superonline",
+  "owner": "turkcell",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "土耳其的宽带",
+  "aliases": [
+    "Superonline",
+    "Tellcom"
+  ],
+  "domains": [
+    "superonline.net"
+  ]
+}

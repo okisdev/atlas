@@ -1,0 +1,20 @@
+{
+  "name": "Gap",
+  "zh": "盖璞",
+  "zhHant": "蓋璞",
+  "owner": "gap",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的休闲服饰",
+  "domains": [
+    "gap.cn",
+    "gap.com"
+  ],
+  "regions": [
+    "us",
+    "cn"
+  ],
+  "statements": [
+    "^GAP\\b"
+  ]
+}

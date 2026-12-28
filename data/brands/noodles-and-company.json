@@ -1,0 +1,17 @@
+{
+  "name": "Noodles & Company",
+  "zh": "Noodles & Company",
+  "zhHant": "Noodles & Company",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的面",
+  "domains": [
+    "noodles.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^NOODLES (&|AND) CO"
+  ]
+}

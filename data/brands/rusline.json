@@ -1,0 +1,11 @@
+{
+  "name": "RusLine",
+  "zh": "RusLine",
+  "zhHant": "RusLine",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "俄罗斯的航空公司",
+  "domains": [
+    "rusline.aero"
+  ]
+}

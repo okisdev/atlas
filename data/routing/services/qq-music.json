@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "Library/Media/China.list": [
+      "DOMAIN-SUFFIX,qqmusic.qq.com",
+      "DOMAIN-SUFFIX,y.qq.com"
+    ],
+    "Library/Platforms/Tencent.list": [
+      "DOMAIN-SUFFIX,tencentmusic.com"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "name": "CNOOC",
+  "zh": "中国海油",
+  "zhHant": "中國海油",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "aliases": [
+    "中海油"
+  ],
+  "domains": [
+    "cnooc.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^中(国)?海油"
+  ]
+}

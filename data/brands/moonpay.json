@@ -1,0 +1,14 @@
+{
+  "name": "MoonPay",
+  "zh": "MoonPay",
+  "zhHant": "MoonPay",
+  "category": "finance",
+  "type": "crypto",
+  "about": "法币入金",
+  "domains": [
+    "moonpay.com"
+  ],
+  "statements": [
+    "^MOONPAY"
+  ]
+}

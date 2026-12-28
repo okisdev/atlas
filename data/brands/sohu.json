@@ -1,0 +1,11 @@
+{
+  "name": "Sohu",
+  "zh": "搜狐",
+  "zhHant": "搜狐",
+  "category": "news",
+  "type": "news",
+  "domains": [
+    "sohu.com",
+    "sohucs.com"
+  ]
+}

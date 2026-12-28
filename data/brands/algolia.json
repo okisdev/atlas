@@ -1,0 +1,14 @@
+{
+  "name": "Algolia",
+  "zh": "Algolia",
+  "zhHant": "Algolia",
+  "category": "developer",
+  "type": "software",
+  "about": "搜索",
+  "domains": [
+    "algolia.com"
+  ],
+  "statements": [
+    "^ALGOLIA"
+  ]
+}

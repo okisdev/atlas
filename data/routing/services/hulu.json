@@ -1,0 +1,16 @@
+{
+  "subcategory": "streaming",
+  "region": "us",
+  "routes": [
+    "DOMAIN-SUFFIX,hulu.com",
+    "DOMAIN-SUFFIX,huluim.com",
+    "DOMAIN-SUFFIX,hulustream.com"
+  ],
+  "lists": {
+    "Library/Media/Hulu.list": [
+      "DOMAIN-SUFFIX,hulu.com",
+      "DOMAIN-SUFFIX,huluim.com",
+      "DOMAIN-SUFFIX,hulustream.com"
+    ]
+  }
+}

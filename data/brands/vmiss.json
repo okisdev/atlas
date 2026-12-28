@@ -1,0 +1,14 @@
+{
+  "name": "VMISS",
+  "zh": "VMISS",
+  "zhHant": "VMISS",
+  "category": "cloud",
+  "type": "software",
+  "about": "云服务器",
+  "domains": [
+    "vmiss.com"
+  ],
+  "statements": [
+    "^VMISS"
+  ]
+}

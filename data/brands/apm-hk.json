@@ -1,0 +1,14 @@
+{
+  "name": "apm",
+  "zh": "apm",
+  "zhHant": "apm",
+  "category": "shopping",
+  "type": "mall",
+  "about": "香港的商场",
+  "domains": [
+    "hkapm.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

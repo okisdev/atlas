@@ -1,0 +1,15 @@
+{
+  "name": "T-Mobile",
+  "zh": "T-Mobile",
+  "zhHant": "T-Mobile",
+  "owner": "t-mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的电讯商",
+  "domains": [
+    "t-mobile.com"
+  ],
+  "statements": [
+    "^T-?MOBILE\\b(?! (CZECH|POLAND|POLSKA|捷克|波兰|波蘭|NETHERLANDS|NEDERLAND|AUSTRIA|CROATIA|HUNGARY|SLOVAKIA|MACEDONIA|MONTENEGRO|ALBANIA|ROMANIA))"
+  ]
+}

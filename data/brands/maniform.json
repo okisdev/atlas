@@ -1,0 +1,14 @@
+{
+  "name": "Maniform",
+  "zh": "曼妮芬",
+  "zhHant": "曼妮芬",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣",
+  "domains": [
+    "maniform.com"
+  ],
+  "statements": [
+    "^曼妮芬"
+  ]
+}

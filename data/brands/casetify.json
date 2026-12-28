@@ -1,0 +1,14 @@
+{
+  "name": "CASETiFY",
+  "zh": "CASETiFY",
+  "zhHant": "CASETiFY",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "手机壳",
+  "domains": [
+    "casetify.com"
+  ],
+  "statements": [
+    "^CASETIFY\\b"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Longfor Services",
+  "zh": "龙湖智创生活",
+  "zhHant": "龍湖智創生活",
+  "owner": "longfor",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业服务",
+  "statements": [
+    "^龙湖物业"
+  ]
+}

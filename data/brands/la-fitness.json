@@ -1,0 +1,17 @@
+{
+  "name": "LA Fitness",
+  "zh": "LA Fitness",
+  "zhHant": "LA Fitness",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "美国的健身房",
+  "domains": [
+    "lafitness.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(LA FITNESS|LAF)\\b"
+  ]
+}

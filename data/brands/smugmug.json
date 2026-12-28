@@ -1,0 +1,18 @@
+{
+  "name": "SmugMug",
+  "zh": "SmugMug",
+  "zhHant": "SmugMug",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "照片托管",
+  "aliases": [
+    "Flickr"
+  ],
+  "domains": [
+    "flickr.com",
+    "smugmug.com"
+  ],
+  "statements": [
+    "^(SMUGMUG|FLICKR)"
+  ]
+}

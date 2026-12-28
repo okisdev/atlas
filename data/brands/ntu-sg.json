@@ -1,0 +1,18 @@
+{
+  "name": "Nanyang Technological University",
+  "zh": "南洋理工大学",
+  "zhHant": "南洋理工大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "ntu.edu.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^NANYANG ?TECHNOLOGICAL ?UNIVERSITY\\b",
+    "^南洋理工大学(?!.*(出版|医院|附属))"
+  ]
+}

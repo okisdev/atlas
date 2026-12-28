@@ -1,0 +1,17 @@
+{
+  "name": "Orangetheory",
+  "zh": "Orangetheory",
+  "zhHant": "Orangetheory",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "美国的团课",
+  "domains": [
+    "orangetheory.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ORANGE ?THEORY"
+  ]
+}

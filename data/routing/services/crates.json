@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      {
+        "note": "Includes the sparse index and the static.crates.io crate files.",
+        "rules": [
+          "DOMAIN-SUFFIX,crates.io"
+        ]
+      }
+    ]
+  }
+}

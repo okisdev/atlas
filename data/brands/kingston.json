@@ -1,0 +1,15 @@
+{
+  "name": "Kingston",
+  "zh": "金士顿",
+  "zhHant": "金士頓",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "内存与闪存",
+  "domains": [
+    "kingston.com"
+  ],
+  "statements": [
+    "^KINGSTON TECH",
+    "^金士顿"
+  ]
+}

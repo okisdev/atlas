@@ -1,0 +1,17 @@
+{
+  "name": "Seiyu",
+  "zh": "西友",
+  "zhHant": "西友",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "日本的超市",
+  "domains": [
+    "seiyu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(SEIYU|西友)\\b"
+  ]
+}

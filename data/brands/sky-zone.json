@@ -1,0 +1,14 @@
+{
+  "name": "Sky Zone",
+  "zh": "Sky Zone",
+  "zhHant": "Sky Zone",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "蹦床",
+  "domains": [
+    "skyzone.com"
+  ],
+  "statements": [
+    "^SKY ?ZONE\\b"
+  ]
+}

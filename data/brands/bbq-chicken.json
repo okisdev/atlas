@@ -1,0 +1,15 @@
+{
+  "name": "BB.Q Chicken",
+  "zh": "BBQ 炸鸡",
+  "zhHant": "BBQ 炸雞",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "韩式炸鸡",
+  "domains": [
+    "bbdotqchicken.com",
+    "bbqchicken.com"
+  ],
+  "statements": [
+    "^BB\\.Q ?CHICKEN\\b"
+  ]
+}

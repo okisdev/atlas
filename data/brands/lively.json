@@ -1,0 +1,15 @@
+{
+  "name": "Lively",
+  "zh": "Lively",
+  "zhHant": "Lively",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的虚拟运营商",
+  "aliases": [
+    "GreatCall",
+    "Jitterbug"
+  ],
+  "domains": [
+    "lively.com"
+  ]
+}

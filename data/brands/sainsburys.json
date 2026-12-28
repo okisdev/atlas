@@ -1,0 +1,17 @@
+{
+  "name": "Sainsbury's",
+  "zh": "森宝利",
+  "zhHant": "森寶利",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "英国的超市",
+  "domains": [
+    "sainsburys.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^SAINSBURY"
+  ]
+}

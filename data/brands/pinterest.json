@@ -1,0 +1,15 @@
+{
+  "name": "Pinterest",
+  "zh": "缤趣",
+  "zhHant": "繽趣",
+  "category": "social",
+  "type": "social",
+  "about": "图片灵感",
+  "domains": [
+    "pinimg.com",
+    "pinterest.com"
+  ],
+  "statements": [
+    "^PINTEREST"
+  ]
+}

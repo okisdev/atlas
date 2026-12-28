@@ -1,0 +1,17 @@
+{
+  "name": "Shenzhen Water",
+  "zh": "深圳水务",
+  "zhHant": "深圳水務",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "自来水",
+  "domains": [
+    "sz-water.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^深圳(市)?水务"
+  ]
+}

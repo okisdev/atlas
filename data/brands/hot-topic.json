@@ -1,0 +1,17 @@
+{
+  "name": "Hot Topic",
+  "zh": "Hot Topic",
+  "zhHant": "Hot Topic",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的服装",
+  "domains": [
+    "hottopic.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^HOT TOPIC"
+  ]
+}

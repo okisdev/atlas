@@ -1,0 +1,15 @@
+{
+  "name": "GeekPark",
+  "zh": "极客公园",
+  "zhHant": "極客公園",
+  "category": "news",
+  "type": "news",
+  "about": "科技新闻",
+  "domains": [
+    "geekpark.net"
+  ],
+  "statements": [
+    "^GEEKPARK\\b",
+    "^极客公园"
+  ]
+}

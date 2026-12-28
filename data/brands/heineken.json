@@ -1,0 +1,14 @@
+{
+  "name": "Heineken",
+  "zh": "喜力",
+  "zhHant": "喜力",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "啤酒",
+  "domains": [
+    "heineken.com"
+  ],
+  "statements": [
+    "^HEINEKEN"
+  ]
+}

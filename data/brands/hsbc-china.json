@@ -1,0 +1,11 @@
+{
+  "name": "HSBC China",
+  "zh": "汇丰中国",
+  "zhHant": "滙豐中國",
+  "owner": "hsbc",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "hsbc.com.cn"
+  ]
+}

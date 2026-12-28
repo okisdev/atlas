@@ -1,0 +1,11 @@
+{
+  "name": "Lipton",
+  "zh": "立顿",
+  "zhHant": "立頓",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "茶",
+  "domains": [
+    "lipton.com"
+  ]
+}

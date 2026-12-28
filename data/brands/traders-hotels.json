@@ -1,0 +1,13 @@
+{
+  "name": "Traders Hotels",
+  "zh": "盛贸饭店",
+  "zhHant": "盛貿飯店",
+  "owner": "shangri-la",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "香格里拉旗下的酒店",
+  "statements": [
+    "^TRADERS ?HOTELS\\b",
+    "^盛贸饭店(?!.*(停车|车场))"
+  ]
+}

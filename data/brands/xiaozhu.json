@@ -1,0 +1,14 @@
+{
+  "name": "Xiaozhu",
+  "zh": "小猪民宿",
+  "zhHant": "小豬民宿",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "短租",
+  "domains": [
+    "xiaozhu.com"
+  ],
+  "statements": [
+    "^小猪民宿"
+  ]
+}

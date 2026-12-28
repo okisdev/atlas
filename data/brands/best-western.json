@@ -1,0 +1,14 @@
+{
+  "name": "Best Western",
+  "zh": "最佳西方",
+  "zhHant": "最佳西方",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "domains": [
+    "bestwestern.com"
+  ],
+  "statements": [
+    "^BEST WESTERN"
+  ]
+}

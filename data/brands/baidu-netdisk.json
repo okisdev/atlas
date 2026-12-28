@@ -1,0 +1,15 @@
+{
+  "name": "Baidu Netdisk",
+  "zh": "百度网盘",
+  "zhHant": "百度網盤",
+  "owner": "baidu",
+  "category": "storage",
+  "type": "software",
+  "domains": [
+    "baidupcs.com",
+    "pan.baidu.com"
+  ],
+  "statements": [
+    "^百度网盘"
+  ]
+}

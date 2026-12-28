@@ -1,0 +1,17 @@
+{
+  "name": "Xiaodian",
+  "zh": "小电",
+  "zhHant": "小電",
+  "category": "lifestyle",
+  "type": "power-bank",
+  "about": "共享充电宝",
+  "aliases": [
+    "小电科技"
+  ],
+  "domains": [
+    "dian.so"
+  ],
+  "statements": [
+    "^小电科技"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "CMLink",
+  "zh": "CMLink",
+  "zhHant": "CMLink",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "中国移动的境外手机卡",
+  "domains": [
+    "cmlink.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CMLINK"
+  ]
+}

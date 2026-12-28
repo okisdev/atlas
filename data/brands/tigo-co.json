@@ -1,0 +1,20 @@
+{
+  "name": "Tigo Colombia",
+  "zh": "Tigo 哥伦比亚",
+  "zhHant": "Tigo 哥倫比亞",
+  "owner": "millicom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "哥伦比亚的运营商",
+  "aliases": [
+    "Colombia Móvil",
+    "UNE",
+    "TigoUne",
+    "Movistar Colombia",
+    "Coltel",
+    "Colombia Telecomunicaciones"
+  ],
+  "domains": [
+    "tigo.com.co"
+  ]
+}

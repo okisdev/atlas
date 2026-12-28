@@ -1,0 +1,15 @@
+{
+  "name": "Xingfu Xibing",
+  "zh": "幸福西饼",
+  "zhHant": "幸福西餅",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "蛋糕",
+  "domains": [
+    "xfxb.net"
+  ],
+  "statements": [
+    "^XINGFU ?XIBING\\b",
+    "^幸福西饼"
+  ]
+}

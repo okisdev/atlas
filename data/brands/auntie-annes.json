@@ -1,0 +1,14 @@
+{
+  "name": "Auntie Anne's",
+  "zh": "安缇安",
+  "zhHant": "安緹安",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "椒盐卷饼",
+  "domains": [
+    "auntieannes.com"
+  ],
+  "statements": [
+    "^AUNTIE ANNE"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Xiaoxiang Supermarket",
+  "zh": "小象超市",
+  "zhHant": "小象超市",
+  "owner": "meituan",
+  "category": "shopping",
+  "type": "fresh-food",
+  "about": "美团的即时生鲜",
+  "statements": [
+    "^小象超市"
+  ]
+}

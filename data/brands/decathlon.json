@@ -1,0 +1,21 @@
+{
+  "name": "Decathlon",
+  "zh": "迪卡侬",
+  "zhHant": "迪卡儂",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "运动用品",
+  "domains": [
+    "decathlon.com",
+    "decathlon.com.cn",
+    "decathlon.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^DECATHLON",
+    "^迪卡侬"
+  ]
+}

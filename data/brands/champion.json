@@ -1,0 +1,11 @@
+{
+  "name": "Champion",
+  "zh": "冠军",
+  "zhHant": "冠軍",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动服",
+  "domains": [
+    "champion.com"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Friso",
+  "zh": "美素佳儿",
+  "zhHant": "美素佳兒",
+  "category": "shopping",
+  "type": "baby",
+  "about": "奶粉",
+  "domains": [
+    "friso.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^美素佳儿"
+  ]
+}

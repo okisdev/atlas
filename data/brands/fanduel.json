@@ -1,0 +1,17 @@
+{
+  "name": "FanDuel",
+  "zh": "FanDuel",
+  "zhHant": "FanDuel",
+  "category": "lifestyle",
+  "type": "lottery",
+  "about": "美国的体育竞猜",
+  "domains": [
+    "fanduel.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FANDUEL"
+  ]
+}

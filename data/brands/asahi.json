@@ -1,0 +1,18 @@
+{
+  "name": "Asahi",
+  "zh": "朝日啤酒",
+  "zhHant": "朝日啤酒",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "啤酒",
+  "domains": [
+    "asahibeer.co.jp",
+    "asahibeer.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^朝日啤酒"
+  ]
+}

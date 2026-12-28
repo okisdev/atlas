@@ -1,0 +1,14 @@
+{
+  "name": "Steelcase",
+  "zh": "世楷",
+  "zhHant": "世楷",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "办公家具",
+  "domains": [
+    "steelcase.com"
+  ],
+  "statements": [
+    "^STEELCASE\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "eSign",
+  "zh": "e 签宝",
+  "zhHant": "e 籤寶",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "电子签名",
+  "domains": [
+    "esign.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^e签宝"
+  ]
+}

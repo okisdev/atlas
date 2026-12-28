@@ -1,0 +1,15 @@
+{
+  "name": "Titleist",
+  "zh": "泰特利斯",
+  "zhHant": "泰特利斯",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "高尔夫",
+  "domains": [
+    "titleist.com"
+  ],
+  "statements": [
+    "^TITLEIST\\b",
+    "^泰特利斯"
+  ]
+}

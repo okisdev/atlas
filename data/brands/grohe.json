@@ -1,0 +1,15 @@
+{
+  "name": "Grohe",
+  "zh": "高仪",
+  "zhHant": "高儀",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "卫浴",
+  "domains": [
+    "grohe.cn",
+    "grohe.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

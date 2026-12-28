@@ -1,0 +1,17 @@
+{
+  "name": "Tuhu",
+  "zh": "途虎养车",
+  "zhHant": "途虎養車",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "轮胎和保养",
+  "domains": [
+    "tuhu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^途虎"
+  ]
+}

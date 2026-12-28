@@ -1,0 +1,27 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      "DOMAIN,ai-gateway.vercel.sh"
+    ],
+    "Library/Direct/Download.list": [
+      "DOMAIN-SUFFIX,vercel-storage.com"
+    ],
+    "Library/Developer/Vercel.list": [
+      "DOMAIN-SUFFIX,ai-sdk.dev",
+      "DOMAIN-SUFFIX,nextjs.org",
+      "DOMAIN-SUFFIX,now.sh",
+      "DOMAIN-SUFFIX,turbo.build",
+      "DOMAIN-SUFFIX,turborepo.com",
+      "DOMAIN-SUFFIX,vercel-insights.com",
+      "DOMAIN-SUFFIX,vercel-scripts.com",
+      "DOMAIN-SUFFIX,vercel-status.com",
+      "DOMAIN-SUFFIX,vercel.ai",
+      "DOMAIN-SUFFIX,vercel.app",
+      "DOMAIN-SUFFIX,vercel.com",
+      "DOMAIN-SUFFIX,vercel.sh",
+      "IP-CIDR,64.239.109.0/24,no-resolve",
+      "IP-CIDR,64.239.123.0/24,no-resolve",
+      "IP-CIDR,76.76.21.0/24,no-resolve"
+    ]
+  }
+}

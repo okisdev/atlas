@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Platforms/JD.list": [
+      "DOMAIN-SUFFIX,jdcloud.com",
+      "DOMAIN-SUFFIX,jdcloud-oss.com"
+    ]
+  }
+}

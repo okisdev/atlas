@@ -1,0 +1,17 @@
+{
+  "name": "Crate & Barrel",
+  "zh": "Crate & Barrel",
+  "zhHant": "Crate & Barrel",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "美国的家居用品",
+  "domains": [
+    "crateandbarrel.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CRATE (&|AND) BARREL"
+  ]
+}

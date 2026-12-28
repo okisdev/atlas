@@ -1,0 +1,14 @@
+{
+  "name": "Name.com",
+  "zh": "Name.com",
+  "zhHant": "Name.com",
+  "category": "cloud",
+  "type": "software",
+  "about": "域名",
+  "domains": [
+    "name.com"
+  ],
+  "statements": [
+    "^NAME\\.COM"
+  ]
+}

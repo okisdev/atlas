@@ -1,0 +1,17 @@
+{
+  "name": "Hello",
+  "zh": "哈啰",
+  "zhHant": "哈囉",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "共享单车",
+  "aliases": [
+    "哈啰出行"
+  ],
+  "domains": [
+    "hellobike.com"
+  ],
+  "statements": [
+    "^哈啰"
+  ]
+}

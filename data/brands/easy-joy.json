@@ -1,0 +1,14 @@
+{
+  "name": "Easy Joy",
+  "zh": "易捷",
+  "zhHant": "易捷",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "中石化的便利店",
+  "aliases": [
+    "易捷便利店"
+  ],
+  "statements": [
+    "^易捷(?!航空)"
+  ]
+}

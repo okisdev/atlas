@@ -1,0 +1,14 @@
+{
+  "name": "WeGene",
+  "zh": "微基因",
+  "zhHant": "微基因",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "基因检测",
+  "domains": [
+    "wegene.com"
+  ],
+  "statements": [
+    "^微基因"
+  ]
+}

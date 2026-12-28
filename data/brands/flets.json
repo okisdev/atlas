@@ -1,0 +1,17 @@
+{
+  "name": "FLET'S Hikari",
+  "zh": "FLET'S Hikari",
+  "zhHant": "FLET'S Hikari",
+  "owner": "ntt",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的宽带",
+  "aliases": [
+    "NTT East",
+    "NTT West"
+  ],
+  "domains": [
+    "flets-w.com",
+    "flets.com"
+  ]
+}

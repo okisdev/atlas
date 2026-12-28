@@ -1,0 +1,18 @@
+{
+  "name": "Albertsons",
+  "zh": "Albertsons",
+  "zhHant": "Albertsons",
+  "owner": "albertsons",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的连锁超市",
+  "domains": [
+    "albertsons.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ALBERTSONS"
+  ]
+}

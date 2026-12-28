@@ -1,0 +1,12 @@
+{
+  "name": "Bing",
+  "zh": "必应",
+  "zhHant": "必應",
+  "owner": "microsoft",
+  "category": "platform",
+  "domains": [
+    "bing.com",
+    "bing.net",
+    "bingapis.com"
+  ]
+}

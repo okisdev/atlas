@@ -1,0 +1,11 @@
+{
+  "name": "Chexiangjia",
+  "zh": "车享家",
+  "zhHant": "車享家",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "养车",
+  "statements": [
+    "^车享家"
+  ]
+}

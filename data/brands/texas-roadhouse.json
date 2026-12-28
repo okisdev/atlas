@@ -1,0 +1,17 @@
+{
+  "name": "Texas Roadhouse",
+  "zh": "Texas Roadhouse",
+  "zhHant": "Texas Roadhouse",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的牛排馆",
+  "domains": [
+    "texasroadhouse.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TEXAS ROADHOUSE"
+  ]
+}

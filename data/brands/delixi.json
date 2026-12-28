@@ -1,0 +1,15 @@
+{
+  "name": "Delixi Electric",
+  "zh": "德力西电气",
+  "zhHant": "德力西電氣",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "低压电器",
+  "domains": [
+    "delixi-electric.com"
+  ],
+  "statements": [
+    "^DELIXI ?ELECTRIC\\b",
+    "^德力西电气"
+  ]
+}

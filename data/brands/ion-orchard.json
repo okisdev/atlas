@@ -1,0 +1,17 @@
+{
+  "name": "ION Orchard",
+  "zh": "爱雍·乌节",
+  "zhHant": "愛雍·烏節",
+  "category": "shopping",
+  "type": "mall",
+  "about": "新加坡的商场",
+  "domains": [
+    "ionorchard.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^ION ?ORCHARD\\b"
+  ]
+}

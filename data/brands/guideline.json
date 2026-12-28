@@ -1,0 +1,14 @@
+{
+  "name": "Guideline",
+  "zh": "Guideline",
+  "zhHant": "Guideline",
+  "category": "finance",
+  "type": "fund",
+  "about": "美国的 401(k)",
+  "domains": [
+    "guideline.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

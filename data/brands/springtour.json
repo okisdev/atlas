@@ -1,0 +1,15 @@
+{
+  "name": "Spring Tour",
+  "zh": "春秋旅游",
+  "zhHant": "春秋旅遊",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "旅行社",
+  "domains": [
+    "springtour.com"
+  ],
+  "statements": [
+    "^SPRING ?TOUR\\b",
+    "^春秋旅游"
+  ]
+}

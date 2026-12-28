@@ -1,0 +1,15 @@
+{
+  "name": "Maogeping",
+  "zh": "毛戈平",
+  "zhHant": "毛戈平",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "maogepingbeauty.com"
+  ],
+  "statements": [
+    "^MAOGEPING\\b",
+    "^毛戈平"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Linksys",
+  "zh": "领势",
+  "zhHant": "領勢",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "路由器",
+  "domains": [
+    "linksys.com"
+  ],
+  "statements": [
+    "^LINKSYS\\b"
+  ]
+}

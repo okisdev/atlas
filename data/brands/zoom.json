@@ -1,0 +1,18 @@
+{
+  "name": "Zoom",
+  "zh": "Zoom",
+  "zhHant": "Zoom",
+  "category": "productivity",
+  "type": "software",
+  "about": "视频会议",
+  "domains": [
+    "zoom.com",
+    "zoom.us"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ZOOM\\.(US|COM|VIDEO)"
+  ]
+}

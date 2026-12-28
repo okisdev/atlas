@@ -1,0 +1,17 @@
+{
+  "name": "SenSat",
+  "zh": "SenSat",
+  "zhHant": "SenSat",
+  "owner": "rostelecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的卫星通信",
+  "aliases": [
+    "RTComm",
+    "РТКОММ"
+  ],
+  "domains": [
+    "rtcomm.ru",
+    "sensat.ru"
+  ]
+}

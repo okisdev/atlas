@@ -1,0 +1,15 @@
+{
+  "name": "Indosat HiFi",
+  "zh": "Indosat HiFi",
+  "zhHant": "Indosat HiFi",
+  "owner": "indosat",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "印度尼西亚的宽带",
+  "aliases": [
+    "MNC Play"
+  ],
+  "domains": [
+    "hifi.ioh.co.id"
+  ]
+}

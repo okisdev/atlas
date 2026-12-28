@@ -1,0 +1,14 @@
+{
+  "name": "Dorfnetz",
+  "zh": "Dorfnetz",
+  "zhHant": "Dorfnetz",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "列支敦士登的虚拟运营商",
+  "aliases": [
+    "TV-COM"
+  ],
+  "domains": [
+    "dorfnetz.li"
+  ]
+}

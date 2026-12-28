@@ -1,0 +1,18 @@
+{
+  "name": "Selfridges",
+  "zh": "塞尔福里奇",
+  "zhHant": "塞爾福裏奇",
+  "category": "shopping",
+  "type": "mall",
+  "about": "英国的百货",
+  "domains": [
+    "selfridges.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^SELFRIDGES\\b",
+    "^塞尔福里奇(?!.*(停车|车场))"
+  ]
+}

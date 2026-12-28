@@ -1,0 +1,14 @@
+{
+  "name": "Runpod",
+  "zh": "Runpod",
+  "zhHant": "Runpod",
+  "category": "cloud",
+  "type": "software",
+  "about": "显卡租用",
+  "domains": [
+    "runpod.io"
+  ],
+  "statements": [
+    "^RUNPOD"
+  ]
+}

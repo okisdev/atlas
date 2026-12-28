@@ -1,0 +1,14 @@
+{
+  "name": "Paul Smith",
+  "zh": "保罗·史密斯",
+  "zhHant": "保羅·史密斯",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "paulsmith.com"
+  ],
+  "statements": [
+    "^PAUL ?SMITH\\b"
+  ]
+}

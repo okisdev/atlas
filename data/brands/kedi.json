@@ -1,0 +1,17 @@
+{
+  "name": "Kedi",
+  "zh": "可的便利店",
+  "zhHant": "可的便利店",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "上海的便利店",
+  "aliases": [
+    "可的"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^可的便利店"
+  ]
+}

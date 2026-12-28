@@ -1,0 +1,15 @@
+{
+  "name": "Udacity",
+  "zh": "优达学城",
+  "zhHant": "優達學城",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "在线课程",
+  "domains": [
+    "udacity.com"
+  ],
+  "statements": [
+    "^UDACITY\\b",
+    "^优达学城"
+  ]
+}

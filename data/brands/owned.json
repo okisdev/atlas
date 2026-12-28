@@ -1,0 +1,13 @@
+{
+  "name": "Owned services",
+  "zh": "自有服务",
+  "zhHant": "自有服務",
+  "category": "developer",
+  "domains": [
+    "harisfox.com",
+    "okis.dev",
+    "okis.me",
+    "okisdev.com",
+    "okisdev.workers.dev"
+  ]
+}

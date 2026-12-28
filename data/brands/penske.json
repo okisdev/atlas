@@ -1,0 +1,17 @@
+{
+  "name": "Penske Truck Rental",
+  "zh": "Penske Truck Rental",
+  "zhHant": "Penske Truck Rental",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "美国的卡车租赁",
+  "domains": [
+    "pensketruckrental.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PENSKE TRUCK"
+  ]
+}

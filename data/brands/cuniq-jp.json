@@ -1,0 +1,15 @@
+{
+  "name": "CUniq Japan",
+  "zh": "中国联通日本",
+  "zhHant": "中國聯通日本",
+  "owner": "china-unicom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的虚拟运营商",
+  "aliases": [
+    "China Unicom Japan"
+  ],
+  "domains": [
+    "cuniq.jp"
+  ]
+}

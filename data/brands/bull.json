@@ -1,0 +1,20 @@
+{
+  "name": "Bull",
+  "zh": "公牛",
+  "zhHant": "公牛",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "插座",
+  "aliases": [
+    "公牛集团"
+  ],
+  "domains": [
+    "gongniu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^公牛(集团|插座|官方|电器)"
+  ]
+}

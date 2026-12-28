@@ -1,0 +1,15 @@
+{
+  "name": "Initium Media",
+  "zh": "端传媒",
+  "zhHant": "端傳媒",
+  "category": "news",
+  "type": "news",
+  "about": "网媒",
+  "domains": [
+    "theinitium.com"
+  ],
+  "statements": [
+    "^INITIUM ?MEDIA\\b",
+    "^端传媒"
+  ]
+}

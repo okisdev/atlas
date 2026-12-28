@@ -1,0 +1,21 @@
+{
+  "name": "Sony",
+  "zh": "索尼",
+  "zhHant": "索尼",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "相机、耳机和电视",
+  "domains": [
+    "sony.com",
+    "sony.com.cn",
+    "sony.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^SONY (?!BANK|MUSIC|INTER)",
+    "^索尼(官方|中国|旗舰)"
+  ]
+}

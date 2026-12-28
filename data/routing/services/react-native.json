@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      {
+        "note": "Android artifacts publish from a Maven repository of its own.",
+        "rules": [
+          "DOMAIN,repo.reactnative.dev"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Toast",
+  "zh": "Toast",
+  "zhHant": "Toast",
+  "category": "finance",
+  "type": "payment",
+  "about": "美国的餐厅收款系统",
+  "domains": [
+    "toasttab.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

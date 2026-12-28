@@ -1,0 +1,14 @@
+{
+  "name": "Hong Kong Airlines",
+  "zh": "香港航空",
+  "zhHant": "香港航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "香港的航空公司",
+  "domains": [
+    "hongkongairlines.com"
+  ],
+  "statements": [
+    "^Hong Kong Airlines"
+  ]
+}

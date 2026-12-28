@@ -1,0 +1,14 @@
+{
+  "name": "Nubank",
+  "zh": "Nubank",
+  "zhHant": "Nubank",
+  "category": "finance",
+  "type": "bank",
+  "about": "巴西的数字银行",
+  "domains": [
+    "nubank.com.br"
+  ],
+  "regions": [
+    "br"
+  ]
+}

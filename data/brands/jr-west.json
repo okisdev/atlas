@@ -1,0 +1,17 @@
+{
+  "name": "JR West",
+  "zh": "JR 西日本",
+  "zhHant": "JR 西日本",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的铁路",
+  "domains": [
+    "westjr.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(JR西日本|JR WEST)"
+  ]
+}

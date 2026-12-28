@@ -1,0 +1,14 @@
+{
+  "name": "Glassdoor",
+  "zh": "Glassdoor",
+  "zhHant": "Glassdoor",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "招聘",
+  "domains": [
+    "glassdoor.com"
+  ],
+  "statements": [
+    "^GLASSDOOR\\b"
+  ]
+}

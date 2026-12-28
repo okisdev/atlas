@@ -1,0 +1,17 @@
+{
+  "name": "Neway",
+  "zh": "Neway 卡拉OK",
+  "zhHant": "Neway 卡拉OK",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "香港的 KTV",
+  "domains": [
+    "newaykb.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^NEWAY KARA"
+  ]
+}

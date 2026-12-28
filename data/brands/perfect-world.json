@@ -1,0 +1,15 @@
+{
+  "name": "Perfect World",
+  "zh": "完美世界",
+  "zhHant": "完美世界",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏",
+  "domains": [
+    "perfectworld.com",
+    "wanmei.com"
+  ],
+  "statements": [
+    "^完美世界"
+  ]
+}

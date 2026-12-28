@@ -1,0 +1,14 @@
+{
+  "name": "Evergrande",
+  "zh": "恒大",
+  "zhHant": "恒大",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "开发商",
+  "domains": [
+    "evergrande.com"
+  ],
+  "statements": [
+    "^恒大(地产|集团)"
+  ]
+}

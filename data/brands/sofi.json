@@ -1,0 +1,13 @@
+{
+  "name": "SoFi",
+  "zh": "SoFi",
+  "zhHant": "SoFi",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "sofi.com"
+  ],
+  "statements": [
+    "^SOFI\\b"
+  ]
+}

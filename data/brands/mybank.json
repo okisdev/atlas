@@ -1,0 +1,10 @@
+{
+  "name": "MYbank",
+  "zh": "网商银行",
+  "zhHant": "網商銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "mybank.cn"
+  ]
+}

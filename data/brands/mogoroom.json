@@ -1,0 +1,15 @@
+{
+  "name": "Mogoroom",
+  "zh": "蘑菇租房",
+  "zhHant": "蘑菇租房",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "租房平台",
+  "domains": [
+    "mogoroom.com"
+  ],
+  "statements": [
+    "^MOGOROOM\\b",
+    "^蘑菇租房"
+  ]
+}

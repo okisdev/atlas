@@ -1,0 +1,18 @@
+{
+  "name": "Saint Honore",
+  "zh": "圣安娜饼屋",
+  "zhHant": "聖安娜餅屋",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "香港的饼店",
+  "domains": [
+    "sthonore.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^SAINT HONORE",
+    "^圣安娜"
+  ]
+}

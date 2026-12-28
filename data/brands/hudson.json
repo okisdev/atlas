@@ -1,0 +1,14 @@
+{
+  "name": "Hudson",
+  "zh": "Hudson",
+  "zhHant": "Hudson",
+  "category": "shopping",
+  "type": "duty-free",
+  "about": "机场的便利店",
+  "domains": [
+    "hudsongroup.com"
+  ],
+  "statements": [
+    "^HUDSON (NEWS|ST|BOOK)"
+  ]
+}

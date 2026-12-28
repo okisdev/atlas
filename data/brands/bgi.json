@@ -1,0 +1,15 @@
+{
+  "name": "BGI",
+  "zh": "华大基因",
+  "zhHant": "華大基因",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "基因检测",
+  "domains": [
+    "bgi.com",
+    "genomics.cn"
+  ],
+  "statements": [
+    "^华大基因"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Furong Xingsheng",
+  "zh": "芙蓉兴盛",
+  "zhHant": "芙蓉興盛",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "便利店",
+  "domains": [
+    "frxs.com"
+  ],
+  "statements": [
+    "^芙蓉兴盛"
+  ]
+}

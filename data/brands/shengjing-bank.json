@@ -1,0 +1,14 @@
+{
+  "name": "Shengjing Bank",
+  "zh": "盛京银行",
+  "zhHant": "盛京銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "shengjingbank.com.cn"
+  ],
+  "statements": [
+    "^SHENGJING ?BANK\\b",
+    "^盛京银行"
+  ]
+}

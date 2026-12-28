@@ -1,0 +1,14 @@
+{
+  "name": "simplehuman",
+  "zh": "simplehuman",
+  "zhHant": "simplehuman",
+  "category": "shopping",
+  "type": "household",
+  "about": "垃圾桶",
+  "domains": [
+    "simplehuman.com"
+  ],
+  "statements": [
+    "^SIMPLEHUMAN\\b"
+  ]
+}

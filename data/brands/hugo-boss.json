@@ -1,0 +1,14 @@
+{
+  "name": "Hugo Boss",
+  "zh": "雨果博斯",
+  "zhHant": "雨果博斯",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "男装",
+  "domains": [
+    "hugoboss.com"
+  ],
+  "statements": [
+    "^HUGO BOSS"
+  ]
+}

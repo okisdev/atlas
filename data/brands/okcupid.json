@@ -1,0 +1,15 @@
+{
+  "name": "OkCupid",
+  "zh": "OkCupid",
+  "zhHant": "OkCupid",
+  "owner": "match-group",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "okcupid.com"
+  ],
+  "statements": [
+    "^OK ?CUPID"
+  ]
+}

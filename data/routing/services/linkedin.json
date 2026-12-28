@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Social/LinkedIn.list": [
+      "DOMAIN-SUFFIX,licdn.com",
+      "DOMAIN-SUFFIX,linkedin.com",
+      "DOMAIN-SUFFIX,lnkd.in"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Grainger",
+  "zh": "固安捷",
+  "zhHant": "固安捷",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "工业品",
+  "domains": [
+    "grainger.com"
+  ],
+  "statements": [
+    "^GRAINGER\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Club Sim",
+  "zh": "Club Sim",
+  "zhHant": "Club Sim",
+  "owner": "pccw",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港的预付电话卡",
+  "domains": [
+    "clubsim.com.hk"
+  ],
+  "statements": [
+    "^CLUB ?SIM"
+  ]
+}

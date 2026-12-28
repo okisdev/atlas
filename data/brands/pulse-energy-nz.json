@@ -1,0 +1,11 @@
+{
+  "name": "Pulse Energy",
+  "zh": "Pulse Energy",
+  "zhHant": "Pulse Energy",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "新西兰的能源公司，兼营宽带",
+  "domains": [
+    "pulseenergy.co.nz"
+  ]
+}

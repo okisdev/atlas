@@ -1,0 +1,14 @@
+{
+  "name": "Liepin",
+  "zh": "猎聘",
+  "zhHant": "獵聘",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "招聘",
+  "domains": [
+    "liepin.com"
+  ],
+  "statements": [
+    "^猎聘"
+  ]
+}

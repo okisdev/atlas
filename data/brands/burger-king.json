@@ -1,0 +1,16 @@
+{
+  "name": "Burger King",
+  "zh": "汉堡王",
+  "zhHant": "漢堡王",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "汉堡",
+  "domains": [
+    "bkchina.cn",
+    "burgerking.com"
+  ],
+  "statements": [
+    "^BURGER KING",
+    "^汉堡王"
+  ]
+}

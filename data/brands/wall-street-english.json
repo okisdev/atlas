@@ -1,0 +1,16 @@
+{
+  "name": "Wall Street English",
+  "zh": "华尔街英语",
+  "zhHant": "華爾街英語",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "英语培训",
+  "domains": [
+    "wallstreet.edu.hk",
+    "wallstreetenglish.com"
+  ],
+  "statements": [
+    "^WALL ?STREET ?ENGLISH\\b",
+    "^华尔街英语"
+  ]
+}

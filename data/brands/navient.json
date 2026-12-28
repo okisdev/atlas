@@ -1,0 +1,17 @@
+{
+  "name": "Navient",
+  "zh": "Navient",
+  "zhHant": "Navient",
+  "category": "finance",
+  "type": "credit",
+  "about": "美国的学生贷款",
+  "domains": [
+    "navient.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^NAVIENT\\b"
+  ]
+}

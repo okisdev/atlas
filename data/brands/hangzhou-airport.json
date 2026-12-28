@@ -1,0 +1,18 @@
+{
+  "name": "Hangzhou Xiaoshan International Airport",
+  "zh": "杭州萧山国际机场",
+  "zhHant": "杭州蕭山國際機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场",
+  "aliases": [
+    "萧山机场"
+  ],
+  "domains": [
+    "hzairport.com"
+  ],
+  "statements": [
+    "^HANGZHOU ?XIAOSHAN ?INTERNATIONAL ?AIRPORT\\b",
+    "^杭州萧山国际机场(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Moncler",
+  "zh": "盟可睐",
+  "zhHant": "盟可睞",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "羽绒服",
+  "domains": [
+    "moncler.com"
+  ],
+  "statements": [
+    "^MONCLER\\b",
+    "^盟可睐"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Chaumet",
+  "zh": "尚美巴黎",
+  "zhHant": "尚美巴黎",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝",
+  "domains": [
+    "chaumet.com"
+  ],
+  "statements": [
+    "^CHAUMET\\b",
+    "^尚美巴黎"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Moov Africa Mali",
+  "zh": "Moov Africa 马里",
+  "zhHant": "Moov Africa 馬里",
+  "owner": "maroc-telecom-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "马里的运营商",
+  "aliases": [
+    "Malitel",
+    "SOTELMA"
+  ],
+  "domains": [
+    "moov-africa.ml"
+  ]
+}

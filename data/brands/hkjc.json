@@ -1,0 +1,17 @@
+{
+  "name": "Hong Kong Jockey Club",
+  "zh": "香港赛马会",
+  "zhHant": "香港賽馬會",
+  "category": "lifestyle",
+  "type": "lottery",
+  "about": "赛马、足球博彩和六合彩",
+  "aliases": [
+    "HKJC"
+  ],
+  "domains": [
+    "hkjc.com"
+  ],
+  "statements": [
+    "^(THE )?(HONG KONG|HK|H K) JOCKEY"
+  ]
+}

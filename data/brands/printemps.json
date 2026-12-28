@@ -1,0 +1,18 @@
+{
+  "name": "Printemps",
+  "zh": "巴黎春天",
+  "zhHant": "巴黎春天",
+  "category": "shopping",
+  "type": "mall",
+  "about": "法国的百货",
+  "domains": [
+    "printemps.com"
+  ],
+  "regions": [
+    "fr"
+  ],
+  "statements": [
+    "^PRINTEMPS\\b",
+    "^巴黎春天(?!.*(停车|车场))"
+  ]
+}

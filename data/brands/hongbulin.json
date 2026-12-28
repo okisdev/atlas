@@ -1,0 +1,12 @@
+{
+  "name": "Hongbulin",
+  "zh": "红布林",
+  "zhHant": "紅布林",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手奢侈品",
+  "statements": [
+    "^HONGBULIN\\b",
+    "^红布林"
+  ]
+}

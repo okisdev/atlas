@@ -1,0 +1,11 @@
+{
+  "name": "Carrier",
+  "zh": "开利",
+  "zhHant": "開利",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "空调",
+  "domains": [
+    "carrier.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Dickies",
+  "zh": "迪凯斯",
+  "zhHant": "迪凱斯",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "工装",
+  "domains": [
+    "dickies.com"
+  ],
+  "statements": [
+    "^DICKIES\\b"
+  ]
+}

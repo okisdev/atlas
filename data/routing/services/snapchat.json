@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Social/Snap.list": [
+      "DOMAIN-SUFFIX,sc-cdn.net",
+      "DOMAIN-SUFFIX,snapchat.com",
+      "DOMAIN-SUFFIX,snapkit.com"
+    ]
+  }
+}

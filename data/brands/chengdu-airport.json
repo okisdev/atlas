@@ -1,0 +1,15 @@
+{
+  "name": "Chengdu Airport",
+  "zh": "成都机场",
+  "zhHant": "成都機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场",
+  "domains": [
+    "cdairport.com"
+  ],
+  "statements": [
+    "^CHENGDU ?AIRPORT\\b",
+    "^成都机场(?!.*(停车|车场))"
+  ]
+}

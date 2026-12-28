@@ -1,0 +1,19 @@
+{
+  "name": "Changi Airport",
+  "zh": "樟宜机场",
+  "zhHant": "樟宜機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "新加坡的机场",
+  "domains": [
+    "changiairport.com",
+    "jewelchangiairport.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^CHANGI ?AIRPORT\\b",
+    "^樟宜机场(?!.*(停车|车场))"
+  ]
+}

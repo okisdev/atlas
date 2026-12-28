@@ -1,0 +1,14 @@
+{
+  "name": "TodayTix",
+  "zh": "TodayTix",
+  "zhHant": "TodayTix",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "戏剧票",
+  "domains": [
+    "todaytix.com"
+  ],
+  "statements": [
+    "^TODAYTIX"
+  ]
+}

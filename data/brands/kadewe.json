@@ -1,0 +1,17 @@
+{
+  "name": "KaDeWe",
+  "zh": "卡迪威",
+  "zhHant": "卡迪威",
+  "category": "shopping",
+  "type": "mall",
+  "about": "德国的百货",
+  "domains": [
+    "kadewe.de"
+  ],
+  "regions": [
+    "de"
+  ],
+  "statements": [
+    "^卡迪威(?!.*(停车|车场))"
+  ]
+}

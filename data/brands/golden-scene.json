@@ -1,0 +1,18 @@
+{
+  "name": "Golden Scene Cinema",
+  "zh": "高先电影院",
+  "zhHant": "高先電影院",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "香港的影院",
+  "domains": [
+    "goldenscenecinema.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^GOLDEN ?SCENE ?CINEMA\\b",
+    "^高先电影院"
+  ]
+}

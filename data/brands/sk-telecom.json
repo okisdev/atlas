@@ -1,0 +1,15 @@
+{
+  "name": "SK Telecom",
+  "zh": "SK 电讯",
+  "zhHant": "SK 電訊",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "韩国的运营商",
+  "domains": [
+    "sktelecom.com",
+    "tworld.co.kr"
+  ],
+  "statements": [
+    "^SK ?TELECOM\\b"
+  ]
+}

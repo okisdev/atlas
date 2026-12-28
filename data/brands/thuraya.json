@@ -1,0 +1,15 @@
+{
+  "name": "Thuraya",
+  "zh": "舒拉亚",
+  "zhHant": "舒拉亞",
+  "owner": "space42",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "全球的卫星通信",
+  "aliases": [
+    "Thuraya Satellite Telecommunications"
+  ],
+  "domains": [
+    "thuraya.com"
+  ]
+}

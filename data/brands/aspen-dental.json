@@ -1,0 +1,17 @@
+{
+  "name": "Aspen Dental",
+  "zh": "Aspen Dental",
+  "zhHant": "Aspen Dental",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "美国的牙科连锁",
+  "domains": [
+    "aspendental.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ASPEN ?DENTAL\\b"
+  ]
+}

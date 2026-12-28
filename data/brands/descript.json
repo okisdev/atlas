@@ -1,0 +1,14 @@
+{
+  "name": "Descript",
+  "zh": "Descript",
+  "zhHant": "Descript",
+  "category": "productivity",
+  "type": "software",
+  "about": "音视频剪辑",
+  "domains": [
+    "descript.com"
+  ],
+  "statements": [
+    "^DESCRIPT\\b"
+  ]
+}

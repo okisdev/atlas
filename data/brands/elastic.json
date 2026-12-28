@@ -1,0 +1,11 @@
+{
+  "name": "Elastic",
+  "zh": "Elastic",
+  "zhHant": "Elastic",
+  "category": "developer",
+  "type": "software",
+  "about": "搜索",
+  "domains": [
+    "elastic.co"
+  ]
+}

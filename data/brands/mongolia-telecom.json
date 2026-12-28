@@ -1,0 +1,15 @@
+{
+  "name": "Mongolia Telecom",
+  "zh": "Mongolia Telecom",
+  "zhHant": "Mongolia Telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "蒙古的宽带",
+  "aliases": [
+    "MICOM",
+    "MTC"
+  ],
+  "domains": [
+    "telecommongolia.mn"
+  ]
+}

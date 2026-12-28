@@ -1,0 +1,17 @@
+{
+  "name": "Best Buy",
+  "zh": "百思买",
+  "zhHant": "百思買",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "美国的电器连锁",
+  "domains": [
+    "bestbuy.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BEST ?BUY\\b"
+  ]
+}

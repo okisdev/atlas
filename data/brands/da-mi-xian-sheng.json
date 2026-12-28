@@ -1,0 +1,11 @@
+{
+  "name": "Mr. Rice",
+  "zh": "大米先生",
+  "zhHant": "大米先生",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "中式快餐",
+  "statements": [
+    "^大米先生"
+  ]
+}

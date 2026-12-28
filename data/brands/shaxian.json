@@ -1,0 +1,11 @@
+{
+  "name": "Shaxian Snacks",
+  "zh": "沙县小吃",
+  "zhHant": "沙縣小吃",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "福建小吃",
+  "statements": [
+    "^沙县小吃"
+  ]
+}

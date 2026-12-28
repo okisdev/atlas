@@ -1,0 +1,16 @@
+{
+  "name": "Tous Les Jours",
+  "zh": "多乐之日",
+  "zhHant": "多樂之日",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "面包",
+  "domains": [
+    "tlj.co.kr",
+    "tljus.com"
+  ],
+  "statements": [
+    "^TOUS LES JOURS",
+    "^多乐之日"
+  ]
+}

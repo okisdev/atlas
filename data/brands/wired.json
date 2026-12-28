@@ -1,0 +1,12 @@
+{
+  "name": "WIRED",
+  "zh": "连线",
+  "zhHant": "連線",
+  "owner": "conde-nast",
+  "category": "news",
+  "type": "news",
+  "about": "科技杂志",
+  "domains": [
+    "wired.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Back Market",
+  "zh": "Back Market",
+  "zhHant": "Back Market",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "翻新数码",
+  "domains": [
+    "backmarket.com"
+  ],
+  "statements": [
+    "^BACK ?MARKET\\b"
+  ]
+}

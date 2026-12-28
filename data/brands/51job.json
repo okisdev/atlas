@@ -1,0 +1,14 @@
+{
+  "name": "51job",
+  "zh": "前程无忧",
+  "zhHant": "前程無憂",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "招聘",
+  "domains": [
+    "51job.com"
+  ],
+  "statements": [
+    "^前程无忧"
+  ]
+}

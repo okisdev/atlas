@@ -1,0 +1,17 @@
+{
+  "name": "Nippon Rent-A-Car",
+  "zh": "日本租车",
+  "zhHant": "日本租車",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "日本的租车",
+  "domains": [
+    "nipponrentacar.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^NIPPON ?RENT"
+  ]
+}

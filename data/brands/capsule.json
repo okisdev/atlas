@@ -1,0 +1,14 @@
+{
+  "name": "Capsule",
+  "zh": "Capsule",
+  "zhHant": "Capsule",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "美国的网上药房",
+  "domains": [
+    "capsule.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

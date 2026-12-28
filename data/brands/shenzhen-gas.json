@@ -1,0 +1,20 @@
+{
+  "name": "Shenzhen Gas",
+  "zh": "深圳燃气",
+  "zhHant": "深圳燃氣",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "管道燃气",
+  "aliases": [
+    "深圳市燃气集团"
+  ],
+  "domains": [
+    "szgas.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^深圳燃气"
+  ]
+}

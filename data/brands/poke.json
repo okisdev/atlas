@@ -1,0 +1,11 @@
+{
+  "name": "Poke",
+  "zh": "Poke",
+  "zhHant": "Poke",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "authenticate.cx",
+    "poke.com"
+  ]
+}

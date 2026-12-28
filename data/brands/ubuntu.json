@@ -1,0 +1,13 @@
+{
+  "name": "Ubuntu",
+  "zh": "Ubuntu",
+  "zhHant": "Ubuntu",
+  "category": "developer",
+  "domains": [
+    "archive.ubuntu.com",
+    "esm.ubuntu.com",
+    "ports.ubuntu.com",
+    "security.ubuntu.com",
+    "ubuntu.com"
+  ]
+}

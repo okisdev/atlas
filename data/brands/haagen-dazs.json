@@ -1,0 +1,21 @@
+{
+  "name": "Häagen-Dazs",
+  "zh": "哈根达斯",
+  "zhHant": "哈根達斯",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "冰淇淋",
+  "domains": [
+    "haagendazs.com",
+    "haagendazs.com.cn",
+    "haagendazs.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^H(A|Ä)AGEN",
+    "^哈根达斯"
+  ]
+}

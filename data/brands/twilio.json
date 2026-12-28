@@ -1,0 +1,14 @@
+{
+  "name": "Twilio",
+  "zh": "Twilio",
+  "zhHant": "Twilio",
+  "category": "developer",
+  "type": "software",
+  "about": "短信和电话接口",
+  "domains": [
+    "twilio.com"
+  ],
+  "statements": [
+    "^TWILIO"
+  ]
+}

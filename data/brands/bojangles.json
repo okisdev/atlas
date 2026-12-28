@@ -1,0 +1,17 @@
+{
+  "name": "Bojangles",
+  "zh": "Bojangles",
+  "zhHant": "Bojangles",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的炸鸡",
+  "domains": [
+    "bojangles.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BOJANGLES\\b"
+  ]
+}

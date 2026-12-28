@@ -1,0 +1,14 @@
+{
+  "name": "Zendesk",
+  "zh": "Zendesk",
+  "zhHant": "Zendesk",
+  "category": "productivity",
+  "type": "software",
+  "about": "客服",
+  "domains": [
+    "zendesk.com"
+  ],
+  "statements": [
+    "^ZENDESK"
+  ]
+}

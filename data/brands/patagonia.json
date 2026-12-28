@@ -1,0 +1,14 @@
+{
+  "name": "Patagonia",
+  "zh": "巴塔哥尼亚",
+  "zhHant": "巴塔哥尼亞",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "户外服饰",
+  "domains": [
+    "patagonia.com"
+  ],
+  "statements": [
+    "^PATAGONIA\\b"
+  ]
+}

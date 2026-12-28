@@ -1,0 +1,22 @@
+{
+  "name": "Mannings",
+  "zh": "万宁",
+  "zhHant": "萬寧",
+  "owner": "dfi-retail",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "香港的药妆和个人护理",
+  "domains": [
+    "mannings.com.cn",
+    "mannings.com.hk"
+  ],
+  "regions": [
+    "hk",
+    "cn"
+  ],
+  "statements": [
+    "^(万宁|萬寧)(中国|官方|海外|旗舰|[(（])",
+    "^MANNINGS\\b",
+    "^THE DAIRY FARM.*MANNIN"
+  ]
+}

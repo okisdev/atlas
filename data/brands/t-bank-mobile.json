@@ -1,0 +1,17 @@
+{
+  "name": "T-Bank Mobile",
+  "zh": "T-Bank Mobile",
+  "zhHant": "T-Bank Mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的虚拟运营商",
+  "aliases": [
+    "Т-Банк Мобайл",
+    "Tinkoff Mobile",
+    "Тинькофф Мобайл",
+    "Т-Мобайл"
+  ],
+  "domains": [
+    "mobile.tbank.ru"
+  ]
+}

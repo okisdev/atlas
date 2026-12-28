@@ -1,0 +1,14 @@
+{
+  "name": "De Rucci",
+  "zh": "慕思",
+  "zhHant": "慕思",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "床垫",
+  "domains": [
+    "derucci.com"
+  ],
+  "statements": [
+    "^慕思(寝具|健康|股份|官方)"
+  ]
+}

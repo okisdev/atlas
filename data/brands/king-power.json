@@ -1,0 +1,17 @@
+{
+  "name": "King Power",
+  "zh": "王权免税",
+  "zhHant": "王權免稅",
+  "category": "shopping",
+  "type": "duty-free",
+  "about": "泰国的免税店",
+  "domains": [
+    "kingpower.com"
+  ],
+  "regions": [
+    "th"
+  ],
+  "statements": [
+    "^KING POWER"
+  ]
+}

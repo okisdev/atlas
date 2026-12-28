@@ -1,0 +1,15 @@
+{
+  "name": "Harvard University",
+  "zh": "哈佛大学",
+  "zhHant": "哈佛大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "harvard.edu"
+  ],
+  "statements": [
+    "^HARVARD ?UNIVERSITY\\b",
+    "^哈佛大学(?!.*(出版|医院|附属))"
+  ]
+}

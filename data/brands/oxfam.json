@@ -1,0 +1,18 @@
+{
+  "name": "Oxfam",
+  "zh": "乐施会",
+  "zhHant": "樂施會",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "扶贫",
+  "domains": [
+    "oxfam.org",
+    "oxfam.org.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^OXFAM"
+  ]
+}

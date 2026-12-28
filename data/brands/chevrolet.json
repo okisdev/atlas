@@ -1,0 +1,19 @@
+{
+  "name": "Chevrolet",
+  "zh": "雪佛兰",
+  "zhHant": "雪佛蘭",
+  "owner": "general-motors",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "chevrolet.com",
+    "chevrolet.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CHEVROLET"
+  ]
+}

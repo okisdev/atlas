@@ -1,0 +1,16 @@
+{
+  "name": "Maybelline",
+  "zh": "美宝莲",
+  "zhHant": "美寶蓮",
+  "owner": "loreal",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "maybelline.com"
+  ],
+  "statements": [
+    "^MAYBELLINE",
+    "^美宝莲"
+  ]
+}

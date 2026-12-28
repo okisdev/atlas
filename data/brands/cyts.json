@@ -1,0 +1,15 @@
+{
+  "name": "CYTS",
+  "zh": "中青旅",
+  "zhHant": "中青旅",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "旅行社",
+  "domains": [
+    "aoyou.com",
+    "cyts.com"
+  ],
+  "statements": [
+    "^中青旅"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "CANTV",
+  "zh": "CANTV",
+  "zhHant": "CANTV",
+  "owner": "cantv",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "委内瑞拉的宽带",
+  "aliases": [
+    "ABA",
+    "Compañía Anónima Nacional Teléfonos de Venezuela"
+  ],
+  "domains": [
+    "cantv.com.ve"
+  ]
+}

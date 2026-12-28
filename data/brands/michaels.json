@@ -1,0 +1,17 @@
+{
+  "name": "Michaels",
+  "zh": "Michaels",
+  "zhHant": "Michaels",
+  "category": "shopping",
+  "type": "books",
+  "about": "美国的手工材料店",
+  "domains": [
+    "michaels.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^MICHAELS (STORES|#|\\d)"
+  ]
+}

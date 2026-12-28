@@ -1,0 +1,15 @@
+{
+  "name": "Youngor",
+  "zh": "雅戈尔",
+  "zhHant": "雅戈爾",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "男装",
+  "domains": [
+    "youngor.com"
+  ],
+  "statements": [
+    "^YOUNGOR\\b",
+    "^雅戈尔"
+  ]
+}

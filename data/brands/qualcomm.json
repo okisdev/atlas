@@ -1,0 +1,14 @@
+{
+  "name": "Qualcomm",
+  "zh": "高通",
+  "zhHant": "高通",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "芯片",
+  "domains": [
+    "qualcomm.com"
+  ],
+  "statements": [
+    "^QUALCOMM\\b"
+  ]
+}

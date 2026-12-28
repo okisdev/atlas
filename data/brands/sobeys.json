@@ -1,0 +1,14 @@
+{
+  "name": "Sobeys",
+  "zh": "Sobeys",
+  "zhHant": "Sobeys",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "加拿大的超市",
+  "domains": [
+    "sobeys.com"
+  ],
+  "regions": [
+    "ca"
+  ]
+}

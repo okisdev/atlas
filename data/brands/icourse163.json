@@ -1,0 +1,15 @@
+{
+  "name": "China University MOOC",
+  "zh": "中国大学 MOOC",
+  "zhHant": "中國大學 MOOC",
+  "owner": "netease",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "在线课程",
+  "domains": [
+    "icourse163.org"
+  ],
+  "statements": [
+    "^CHINA ?UNIVERSITY ?MOOC\\b"
+  ]
+}

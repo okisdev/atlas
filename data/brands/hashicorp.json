@@ -1,0 +1,10 @@
+{
+  "name": "HashiCorp",
+  "zh": "HashiCorp",
+  "zhHant": "HashiCorp",
+  "category": "developer",
+  "type": "software",
+  "domains": [
+    "releases.hashicorp.com"
+  ]
+}

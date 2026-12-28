@@ -1,0 +1,17 @@
+{
+  "name": "mts Serbia",
+  "zh": "mts 塞尔维亚",
+  "zhHant": "mts 塞爾維亞",
+  "owner": "telekom-srbija",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "塞尔维亚的运营商",
+  "aliases": [
+    "Telekom Srbija",
+    "mt:s",
+    "Mobilna telefonija Srbije"
+  ],
+  "domains": [
+    "mts.rs"
+  ]
+}

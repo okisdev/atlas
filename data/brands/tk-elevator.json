@@ -1,0 +1,15 @@
+{
+  "name": "TK Elevator",
+  "zh": "蒂升电梯",
+  "zhHant": "蒂升電梯",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "电梯",
+  "domains": [
+    "tkelevator.com"
+  ],
+  "statements": [
+    "^TK ?ELEVATOR\\b",
+    "^蒂升电梯"
+  ]
+}

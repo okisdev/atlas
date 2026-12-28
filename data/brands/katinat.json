@@ -1,0 +1,17 @@
+{
+  "name": "Katinat",
+  "zh": "Katinat",
+  "zhHant": "Katinat",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "越南的咖啡和茶饮",
+  "domains": [
+    "katinat.vn"
+  ],
+  "regions": [
+    "vn"
+  ],
+  "statements": [
+    "^(CAFE )?KATINAT"
+  ]
+}

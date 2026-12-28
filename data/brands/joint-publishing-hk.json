@@ -1,0 +1,17 @@
+{
+  "name": "Joint Publishing",
+  "zh": "三联书店",
+  "zhHant": "三聯書店",
+  "category": "shopping",
+  "type": "books",
+  "about": "香港的书店",
+  "domains": [
+    "jointpublishing.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^JOINT PUBLISHING"
+  ]
+}

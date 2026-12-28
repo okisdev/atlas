@@ -1,0 +1,18 @@
+{
+  "name": "JTB",
+  "zh": "日本交通公社",
+  "zhHant": "日本交通公社",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "日本的旅行社",
+  "domains": [
+    "jtb.co.jp",
+    "jtb.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^JTB\\b"
+  ]
+}

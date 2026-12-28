@@ -1,0 +1,15 @@
+{
+  "name": "DeepSeek",
+  "zh": "DeepSeek",
+  "zhHant": "DeepSeek",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "deepseek.com"
+  ],
+  "statements": [
+    "^DEEPSEEK",
+    "^深度求索",
+    "杭州深度求索"
+  ]
+}

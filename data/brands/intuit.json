@@ -1,0 +1,15 @@
+{
+  "name": "Intuit",
+  "zh": "财捷",
+  "zhHant": "財捷",
+  "owner": "intuit",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "财税软件",
+  "domains": [
+    "intuit.com"
+  ],
+  "statements": [
+    "^INTUIT\\b"
+  ]
+}

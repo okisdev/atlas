@@ -1,0 +1,17 @@
+{
+  "name": "HotMaxx",
+  "zh": "好特卖",
+  "zhHant": "好特賣",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "折扣店",
+  "domains": [
+    "hotmaxx.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^好特卖"
+  ]
+}

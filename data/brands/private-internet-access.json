@@ -1,0 +1,14 @@
+{
+  "name": "Private Internet Access",
+  "zh": "Private Internet Access",
+  "zhHant": "Private Internet Access",
+  "category": "productivity",
+  "type": "software",
+  "about": "网络加密",
+  "domains": [
+    "privateinternetaccess.com"
+  ],
+  "statements": [
+    "^PRIVATE ?INTERNET ?ACCESS\\b"
+  ]
+}

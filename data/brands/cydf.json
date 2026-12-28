@@ -1,0 +1,21 @@
+{
+  "name": "China Youth Development Foundation",
+  "zh": "中国青少年发展基金会",
+  "zhHant": "中國青少年發展基金會",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "希望工程",
+  "aliases": [
+    "希望工程"
+  ],
+  "domains": [
+    "cydf.org.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CHINA ?YOUTH ?DEVELOPMENT ?FOUNDATION\\b",
+    "^中国青少年发展基金会"
+  ]
+}

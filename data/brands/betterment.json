@@ -1,0 +1,11 @@
+{
+  "name": "Betterment",
+  "zh": "Betterment",
+  "zhHant": "Betterment",
+  "category": "finance",
+  "type": "fund",
+  "about": "智能投顾",
+  "domains": [
+    "betterment.com"
+  ]
+}

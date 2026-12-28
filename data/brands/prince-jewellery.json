@@ -1,0 +1,18 @@
+{
+  "name": "Prince Jewellery & Watch",
+  "zh": "太子珠宝钟表",
+  "zhHant": "太子珠寶鐘錶",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "香港的钟表店",
+  "domains": [
+    "princejewellerywatch.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^PRINCE ?JEWELLERY ?& ?WATCH\\b",
+    "^太子珠宝钟表"
+  ]
+}

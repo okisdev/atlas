@@ -1,0 +1,16 @@
+{
+  "name": "Unifi Malaysia",
+  "zh": "Unifi 马来西亚",
+  "zhHant": "Unifi 馬來西亞",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "马来西亚的运营商",
+  "aliases": [
+    "Unifi Mobile",
+    "Webe",
+    "P1"
+  ],
+  "domains": [
+    "unifi.com.my"
+  ]
+}

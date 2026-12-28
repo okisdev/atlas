@@ -1,0 +1,15 @@
+{
+  "name": "Lemon Squeezy",
+  "zh": "Lemon Squeezy",
+  "zhHant": "Lemon Squeezy",
+  "category": "productivity",
+  "type": "software",
+  "about": "软件的代收款方",
+  "domains": [
+    "lemonsqueezy.com"
+  ],
+  "statements": [
+    "^LEMON ?SQUEEZY",
+    "^LEMSQZY"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Handy",
+  "zh": "Handy",
+  "zhHant": "Handy",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "美国的家政",
+  "domains": [
+    "handy.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

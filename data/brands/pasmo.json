@@ -1,0 +1,17 @@
+{
+  "name": "PASMO",
+  "zh": "PASMO",
+  "zhHant": "PASMO",
+  "category": "finance",
+  "type": "payment",
+  "about": "日本的交通卡",
+  "domains": [
+    "pasmo.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^PASMO"
+  ]
+}

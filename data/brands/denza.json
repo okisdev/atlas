@@ -1,0 +1,15 @@
+{
+  "name": "Denza",
+  "zh": "腾势",
+  "zhHant": "騰勢",
+  "owner": "byd-group",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "denza.com"
+  ],
+  "statements": [
+    "^腾势"
+  ]
+}

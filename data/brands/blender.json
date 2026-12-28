@@ -1,0 +1,11 @@
+{
+  "name": "Blender",
+  "zh": "Blender",
+  "zhHant": "Blender",
+  "category": "productivity",
+  "type": "software",
+  "about": "三维建模",
+  "domains": [
+    "blender.org"
+  ]
+}

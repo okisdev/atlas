@@ -1,0 +1,14 @@
+{
+  "name": "Netmarble",
+  "zh": "网石",
+  "zhHant": "網石",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "手机游戏",
+  "domains": [
+    "netmarble.com"
+  ],
+  "statements": [
+    "^NETMARBLE\\b"
+  ]
+}

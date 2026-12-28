@@ -1,0 +1,14 @@
+{
+  "name": "Starlink",
+  "zh": "星链",
+  "zhHant": "星鏈",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "SpaceX 的卫星宽带",
+  "domains": [
+    "starlink.com"
+  ],
+  "statements": [
+    "^STARLINK(?! MOSCOW)"
+  ]
+}

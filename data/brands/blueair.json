@@ -1,0 +1,15 @@
+{
+  "name": "Blueair",
+  "zh": "布鲁雅尔",
+  "zhHant": "布魯雅爾",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "空气净化器",
+  "domains": [
+    "blueair.com"
+  ],
+  "statements": [
+    "^BLUEAIR\\b",
+    "^布鲁雅尔"
+  ]
+}

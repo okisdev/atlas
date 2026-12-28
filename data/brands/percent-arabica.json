@@ -1,0 +1,14 @@
+{
+  "name": "% Arabica",
+  "zh": "% Arabica",
+  "zhHant": "% Arabica",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "精品咖啡",
+  "domains": [
+    "arabica.com"
+  ],
+  "statements": [
+    "^% ?ARABICA"
+  ]
+}

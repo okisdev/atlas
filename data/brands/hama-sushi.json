@@ -1,0 +1,19 @@
+{
+  "name": "Hama Sushi",
+  "zh": "滨寿司",
+  "zhHant": "濱壽司",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "回转寿司",
+  "domains": [
+    "hama-sushi.co.jp",
+    "hamazushi.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^HAMA ?SUSHI\\b",
+    "^滨寿司"
+  ]
+}

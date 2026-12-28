@@ -1,0 +1,21 @@
+{
+  "name": "Amway",
+  "zh": "安利",
+  "zhHant": "安利",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "直销",
+  "domains": [
+    "amway.com",
+    "amway.com.cn",
+    "amway.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^AMWAY",
+    "^安利(中国|日用)"
+  ]
+}

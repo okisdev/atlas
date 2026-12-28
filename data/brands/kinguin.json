@@ -1,0 +1,14 @@
+{
+  "name": "Kinguin",
+  "zh": "Kinguin",
+  "zhHant": "Kinguin",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏激活码",
+  "domains": [
+    "kinguin.net"
+  ],
+  "statements": [
+    "^KINGUIN\\b"
+  ]
+}

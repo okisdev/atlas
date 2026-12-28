@@ -1,0 +1,14 @@
+{
+  "name": "Care.com",
+  "zh": "Care.com",
+  "zhHant": "Care.com",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "保姆与看护",
+  "domains": [
+    "care.com"
+  ],
+  "statements": [
+    "^CARE\\.COM"
+  ]
+}

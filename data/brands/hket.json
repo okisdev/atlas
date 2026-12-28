@@ -1,0 +1,17 @@
+{
+  "name": "HKET",
+  "zh": "香港经济日报",
+  "zhHant": "香港經濟日報",
+  "category": "news",
+  "type": "news",
+  "about": "香港的报纸",
+  "domains": [
+    "hket.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^香港经济日报"
+  ]
+}

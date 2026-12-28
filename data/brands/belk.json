@@ -1,0 +1,17 @@
+{
+  "name": "Belk",
+  "zh": "Belk",
+  "zhHant": "Belk",
+  "category": "shopping",
+  "type": "mall",
+  "about": "美国的百货",
+  "domains": [
+    "belk.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BELK\\b"
+  ]
+}

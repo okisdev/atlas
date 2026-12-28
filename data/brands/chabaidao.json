@@ -1,0 +1,14 @@
+{
+  "name": "ChaPanda",
+  "zh": "茶百道",
+  "zhHant": "茶百道",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "茶饮",
+  "domains": [
+    "chabaidao.com"
+  ],
+  "statements": [
+    "^茶百道"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Jamba",
+  "zh": "Jamba",
+  "zhHant": "Jamba",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "果昔",
+  "domains": [
+    "jamba.com"
+  ],
+  "statements": [
+    "^JAMBA\\b"
+  ]
+}

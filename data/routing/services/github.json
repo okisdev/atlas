@@ -1,0 +1,26 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      {
+        "note": "Copilot's model endpoint is githubcopilot.com; api.github.com is ordinary GitHub API traffic and lives in GitHub/GitHub.list.",
+        "rules": [
+          "DOMAIN-SUFFIX,githubcopilot.com"
+        ]
+      }
+    ],
+    "GitHub/GitHub.list": [
+      "DOMAIN-SUFFIX,github.com",
+      "DOMAIN-SUFFIX,githubassets.com",
+      "DOMAIN-SUFFIX,githubusercontent.com",
+      "DOMAIN-SUFFIX,githubapp.com",
+      "DOMAIN-SUFFIX,githubnext.com",
+      "DOMAIN-SUFFIX,ghcr.io",
+      "DOMAIN,github-cloud.s3.amazonaws.com",
+      "DOMAIN-WILDCARD,github-production-*.s3.amazonaws.com",
+      "DOMAIN,copilotprodattachments.blob.core.windows.net",
+      "DOMAIN-WILDCARD,productionresultssa*.blob.core.windows.net",
+      "IP-CIDR,20.205.243.0/24,no-resolve",
+      "IP-CIDR,185.199.108.0/22,no-resolve"
+    ]
+  }
+}

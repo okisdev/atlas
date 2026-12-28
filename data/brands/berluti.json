@@ -1,0 +1,16 @@
+{
+  "name": "Berluti",
+  "zh": "伯尔鲁帝",
+  "zhHant": "伯爾魯帝",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "皮鞋",
+  "domains": [
+    "berluti.com"
+  ],
+  "statements": [
+    "^BERLUTI\\b",
+    "^伯尔鲁帝"
+  ]
+}

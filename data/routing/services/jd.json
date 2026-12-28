@@ -1,0 +1,15 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,360buyimg.com"
+    ],
+    "Library/Platforms/JD.list": [
+      "DOMAIN-SUFFIX,3.cn",
+      "DOMAIN-SUFFIX,jd.com",
+      "DOMAIN-SUFFIX,jd.hk",
+      "DOMAIN-SUFFIX,jddj.com",
+      "DOMAIN-SUFFIX,jdpay.com",
+      "DOMAIN-SUFFIX,jddebug.com"
+    ]
+  }
+}

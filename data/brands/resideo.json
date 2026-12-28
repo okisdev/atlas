@@ -1,0 +1,14 @@
+{
+  "name": "Resideo",
+  "zh": "Resideo",
+  "zhHant": "Resideo",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "家庭温控与安防",
+  "domains": [
+    "resideo.com"
+  ],
+  "statements": [
+    "^RESIDEO\\b"
+  ]
+}

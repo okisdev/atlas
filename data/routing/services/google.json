@@ -1,0 +1,43 @@
+{
+  "lists": {
+    "Library/Platforms/Google.list": [
+      "DOMAIN-SUFFIX,1e100.net",
+      "DOMAIN-SUFFIX,ampproject.org",
+      "DOMAIN-SUFFIX,android.com",
+      "DOMAIN-SUFFIX,appspot.com",
+      "DOMAIN-SUFFIX,blogger.com",
+      "DOMAIN-SUFFIX,blogspot.com",
+      "DOMAIN-SUFFIX,chrome.com",
+      "DOMAIN-SUFFIX,chromium.org",
+      "DOMAIN-SUFFIX,g.co",
+      "DOMAIN-SUFFIX,goo.gl",
+      "DOMAIN-SUFFIX,goog",
+      "DOMAIN-SUFFIX,google",
+      "DOMAIN-SUFFIX,google.co.jp",
+      "DOMAIN-SUFFIX,google.com",
+      "DOMAIN-SUFFIX,google.com.hk",
+      "DOMAIN-SUFFIX,google.com.sg",
+      "DOMAIN-SUFFIX,google.com.tw",
+      "DOMAIN-SUFFIX,google.dev",
+      "DOMAIN-SUFFIX,googleapis.com",
+      "DOMAIN-SUFFIX,googledomains.com",
+      "DOMAIN-SUFFIX,googlesource.com",
+      "DOMAIN-SUFFIX,googletagmanager.com",
+      "DOMAIN-SUFFIX,googleusercontent.com",
+      "DOMAIN-SUFFIX,googlezip.net",
+      "DOMAIN-SUFFIX,gstatic.com",
+      "DOMAIN-SUFFIX,gvt1.com",
+      "DOMAIN-SUFFIX,gvt2.com",
+      "DOMAIN-SUFFIX,gvt3.com",
+      "DOMAIN-SUFFIX,withgoogle.com"
+    ],
+    "Library/Platforms/GoogleChina.list": [
+      "DOMAIN-SUFFIX,google.cn",
+      "DOMAIN-SUFFIX,googleapis.cn",
+      "DOMAIN-SUFFIX,gstatic.cn",
+      "DOMAIN-SUFFIX,gvt1-cn.com",
+      "DOMAIN-SUFFIX,recaptcha.net",
+      "DOMAIN,app-analytics-services.com"
+    ]
+  }
+}

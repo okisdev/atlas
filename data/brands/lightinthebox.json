@@ -1,0 +1,15 @@
+{
+  "name": "LightInTheBox",
+  "zh": "兰亭集势",
+  "zhHant": "蘭亭集勢",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "跨境电商",
+  "domains": [
+    "lightinthebox.com"
+  ],
+  "statements": [
+    "^LIGHTINTHEBOX\\b",
+    "^兰亭集势"
+  ]
+}

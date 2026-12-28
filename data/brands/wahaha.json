@@ -1,0 +1,17 @@
+{
+  "name": "Wahaha",
+  "zh": "娃哈哈",
+  "zhHant": "娃哈哈",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "饮料",
+  "domains": [
+    "wahaha.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^娃哈哈"
+  ]
+}

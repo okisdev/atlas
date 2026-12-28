@@ -1,0 +1,15 @@
+{
+  "name": "China Overseas",
+  "zh": "中海地产",
+  "zhHant": "中海地產",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "开发商",
+  "domains": [
+    "coli.com.hk",
+    "coli688.com"
+  ],
+  "statements": [
+    "^中海地产"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "TamJai Yunnan Mixian",
+  "zh": "谭仔云南米线",
+  "zhHant": "譚仔雲南米線",
+  "owner": "tam-jai-international",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "香港的米线",
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^TAM ?JAI YUNNAN"
+  ]
+}

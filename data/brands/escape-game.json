@@ -1,0 +1,14 @@
+{
+  "name": "The Escape Game",
+  "zh": "The Escape Game",
+  "zhHant": "The Escape Game",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "密室逃脱",
+  "domains": [
+    "theescapegame.com"
+  ],
+  "statements": [
+    "^THE ?ESCAPE ?GAME\\b"
+  ]
+}

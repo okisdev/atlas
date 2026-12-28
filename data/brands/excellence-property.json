@@ -1,0 +1,15 @@
+{
+  "name": "Excellence CM",
+  "zh": "卓越商企服务",
+  "zhHant": "卓越商企服務",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业服务",
+  "domains": [
+    "excepm.com"
+  ],
+  "statements": [
+    "^EXCELLENCE ?CM\\b",
+    "^卓越商企服务"
+  ]
+}

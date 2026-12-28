@@ -1,0 +1,17 @@
+{
+  "name": "Dominion Energy",
+  "zh": "Dominion Energy",
+  "zhHant": "Dominion Energy",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "美国的电力",
+  "domains": [
+    "dominionenergy.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DOMINION ?ENERGY\\b"
+  ]
+}

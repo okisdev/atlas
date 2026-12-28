@@ -1,0 +1,19 @@
+{
+  "name": "LEGO",
+  "zh": "乐高",
+  "zhHant": "樂高",
+  "category": "shopping",
+  "type": "toys",
+  "about": "积木",
+  "domains": [
+    "lego.cn",
+    "lego.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LEGO\\b",
+    "^乐高(?!乐园)"
+  ]
+}

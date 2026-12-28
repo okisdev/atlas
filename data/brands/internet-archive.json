@@ -1,0 +1,15 @@
+{
+  "name": "Internet Archive",
+  "zh": "互联网档案馆",
+  "zhHant": "互聯網檔案館",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "数字图书馆",
+  "domains": [
+    "archive.org"
+  ],
+  "statements": [
+    "^INTERNET ?ARCHIVE\\b",
+    "^互联网档案馆"
+  ]
+}

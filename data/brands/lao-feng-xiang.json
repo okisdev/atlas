@@ -1,0 +1,14 @@
+{
+  "name": "Lao Feng Xiang",
+  "zh": "老凤祥",
+  "zhHant": "老鳳祥",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝和黄金",
+  "domains": [
+    "laofengxiang.com"
+  ],
+  "statements": [
+    "^老凤祥"
+  ]
+}

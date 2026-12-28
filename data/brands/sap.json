@@ -1,0 +1,11 @@
+{
+  "name": "SAP",
+  "zh": "思爱普",
+  "zhHant": "思愛普",
+  "category": "productivity",
+  "type": "software",
+  "about": "企业软件",
+  "domains": [
+    "sap.com"
+  ]
+}

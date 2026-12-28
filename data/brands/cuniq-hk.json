@@ -1,0 +1,15 @@
+{
+  "name": "CUniq Hong Kong",
+  "zh": "中国联通香港",
+  "zhHant": "中國聯通香港",
+  "owner": "china-unicom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港的虚拟运营商",
+  "aliases": [
+    "China Unicom Hong Kong"
+  ],
+  "domains": [
+    "cuniq.com"
+  ]
+}

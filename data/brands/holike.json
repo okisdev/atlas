@@ -1,0 +1,14 @@
+{
+  "name": "Holike",
+  "zh": "好莱客",
+  "zhHant": "好萊客",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "定制衣柜",
+  "domains": [
+    "holike.com"
+  ],
+  "statements": [
+    "^好莱客"
+  ]
+}

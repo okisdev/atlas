@@ -1,0 +1,18 @@
+{
+  "name": "Supor",
+  "zh": "苏泊尔",
+  "zhHant": "蘇泊爾",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "炊具与小家电",
+  "domains": [
+    "supor.com",
+    "supor.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^苏泊尔"
+  ]
+}

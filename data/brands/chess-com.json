@@ -1,0 +1,14 @@
+{
+  "name": "Chess.com",
+  "zh": "Chess.com",
+  "zhHant": "Chess.com",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "国际象棋",
+  "domains": [
+    "chess.com"
+  ],
+  "statements": [
+    "^CHESS\\.COM"
+  ]
+}

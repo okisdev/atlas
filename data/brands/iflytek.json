@@ -1,0 +1,19 @@
+{
+  "name": "iFLYTEK",
+  "zh": "科大讯飞",
+  "zhHant": "科大訊飛",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "语音与学习机",
+  "aliases": [
+    "讯飞"
+  ],
+  "domains": [
+    "iflytek.com",
+    "xfyun.cn"
+  ],
+  "statements": [
+    "^IFLYTEK",
+    "^(科大)?讯飞"
+  ]
+}

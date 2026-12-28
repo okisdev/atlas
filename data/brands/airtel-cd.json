@@ -1,0 +1,16 @@
+{
+  "name": "Airtel DR Congo",
+  "zh": "Airtel 刚果（金）",
+  "zhHant": "Airtel 剛果（金）",
+  "owner": "airtel-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "刚果（金）的运营商",
+  "aliases": [
+    "Celtel DRC",
+    "Zain RDC"
+  ],
+  "domains": [
+    "airtel.cd"
+  ]
+}

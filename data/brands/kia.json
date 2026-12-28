@@ -1,0 +1,14 @@
+{
+  "name": "Kia",
+  "zh": "起亚",
+  "zhHant": "起亞",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "kia.com"
+  ],
+  "statements": [
+    "^KIA (OF|MOT|FIN|AM)"
+  ]
+}

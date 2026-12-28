@@ -1,0 +1,14 @@
+{
+  "name": "Zoho",
+  "zh": "Zoho",
+  "zhHant": "Zoho",
+  "category": "productivity",
+  "type": "software",
+  "about": "办公套件",
+  "domains": [
+    "zoho.com"
+  ],
+  "statements": [
+    "^ZOHO\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Medium",
+  "zh": "Medium",
+  "zhHant": "Medium",
+  "category": "news",
+  "type": "software",
+  "about": "付费文章",
+  "domains": [
+    "medium.com"
+  ],
+  "statements": [
+    "^MEDIUM (CORP|MONTHLY|ANNUAL)"
+  ]
+}

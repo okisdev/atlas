@@ -1,0 +1,14 @@
+{
+  "name": "Tai Er",
+  "zh": "太二酸菜鱼",
+  "zhHant": "太二酸菜魚",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "酸菜鱼",
+  "aliases": [
+    "太二"
+  ],
+  "statements": [
+    "^太二"
+  ]
+}

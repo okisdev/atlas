@@ -1,0 +1,15 @@
+{
+  "name": "Jeju Air",
+  "zh": "济州航空",
+  "zhHant": "濟州航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "jejuair.net"
+  ],
+  "statements": [
+    "^JEJU ?AIR\\b",
+    "^济州航空"
+  ]
+}

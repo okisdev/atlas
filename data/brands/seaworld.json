@@ -1,0 +1,17 @@
+{
+  "name": "SeaWorld",
+  "zh": "海洋世界",
+  "zhHant": "海洋世界",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "美国的主题乐园",
+  "domains": [
+    "seaworld.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SEAWORLD"
+  ]
+}

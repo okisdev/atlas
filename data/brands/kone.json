@@ -1,0 +1,15 @@
+{
+  "name": "KONE",
+  "zh": "通力电梯",
+  "zhHant": "通力電梯",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "电梯",
+  "domains": [
+    "kone.cn",
+    "kone.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

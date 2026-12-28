@@ -1,0 +1,11 @@
+{
+  "name": "Copilot",
+  "zh": "Copilot",
+  "zhHant": "Copilot",
+  "owner": "microsoft",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "copilot.microsoft.com"
+  ]
+}

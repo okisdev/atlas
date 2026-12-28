@@ -1,0 +1,15 @@
+{
+  "name": "Dell",
+  "zh": "戴尔",
+  "zhHant": "戴爾",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "电脑",
+  "domains": [
+    "dell.com"
+  ],
+  "statements": [
+    "^DELL\\b",
+    "^戴尔"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Yikatong",
+  "zh": "北京一卡通",
+  "zhHant": "北京一卡通",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "北京的交通卡",
+  "aliases": [
+    "北京市政交通一卡通"
+  ],
+  "domains": [
+    "bmac.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^YIKATONG\\b",
+    "^北京一卡通"
+  ]
+}

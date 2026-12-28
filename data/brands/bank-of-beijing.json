@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Beijing",
+  "zh": "北京银行",
+  "zhHant": "北京銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bankofbeijing.com.cn"
+  ],
+  "statements": [
+    "^BANK ?OF ?BEIJING\\b",
+    "^北京银行"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "HMRC",
+  "zh": "英国税务海关总署",
+  "zhHant": "英國税務海關總署",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "英国的税务",
+  "domains": [
+    "hmrc.gov.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^HMRC"
+  ]
+}

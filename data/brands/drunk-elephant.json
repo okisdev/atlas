@@ -1,0 +1,15 @@
+{
+  "name": "Drunk Elephant",
+  "zh": "醉象",
+  "zhHant": "醉象",
+  "owner": "shiseido",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "drunkelephant.com"
+  ],
+  "statements": [
+    "^DRUNK ?ELEPHANT\\b"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Deutsche Bahn",
+  "zh": "德国铁路",
+  "zhHant": "德國鐵路",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "德国的铁路",
+  "domains": [
+    "bahn.com",
+    "bahn.de",
+    "deutschebahn.com"
+  ],
+  "regions": [
+    "de"
+  ],
+  "statements": [
+    "^(DB VERTRIEB|DEUTSCHE BAHN)"
+  ]
+}

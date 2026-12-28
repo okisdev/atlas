@@ -1,0 +1,14 @@
+{
+  "name": "Paychex",
+  "zh": "Paychex",
+  "zhHant": "Paychex",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "发薪",
+  "domains": [
+    "paychex.com"
+  ],
+  "statements": [
+    "^PAYCHEX\\b"
+  ]
+}

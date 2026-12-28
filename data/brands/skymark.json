@@ -1,0 +1,14 @@
+{
+  "name": "Skymark Airlines",
+  "zh": "天马航空",
+  "zhHant": "天馬航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "skymark.co.jp"
+  ],
+  "statements": [
+    "^SKYMARK"
+  ]
+}

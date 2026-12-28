@@ -1,0 +1,14 @@
+{
+  "name": "Oatly",
+  "zh": "噢麦力",
+  "zhHant": "噢麥力",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "燕麦奶",
+  "domains": [
+    "oatly.com"
+  ],
+  "statements": [
+    "^噢麦力"
+  ]
+}

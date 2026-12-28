@@ -1,0 +1,14 @@
+{
+  "name": "Fitness First",
+  "zh": "Fitness First",
+  "zhHant": "Fitness First",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "健身房",
+  "domains": [
+    "fitnessfirst.com"
+  ],
+  "statements": [
+    "^FITNESS ?FIRST\\b"
+  ]
+}

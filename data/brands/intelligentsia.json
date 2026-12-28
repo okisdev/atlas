@@ -1,0 +1,15 @@
+{
+  "name": "Intelligentsia Coffee",
+  "zh": "Intelligentsia Coffee",
+  "zhHant": "Intelligentsia Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "intelligentsia.com",
+    "intelligentsiacoffee.com"
+  ],
+  "statements": [
+    "^INTELLIGENTSIA ?COFFEE\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Bath & Body Works",
+  "zh": "Bath & Body Works",
+  "zhHant": "Bath & Body Works",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美国的沐浴和香氛",
+  "domains": [
+    "bathandbodyworks.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BATH ?(&|AND) ?BODY"
+  ]
+}

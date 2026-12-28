@@ -1,0 +1,19 @@
+{
+  "name": "Duravit",
+  "zh": "杜拉维特",
+  "zhHant": "杜拉維特",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "卫浴",
+  "domains": [
+    "duravit.cn",
+    "duravit.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^DURAVIT\\b",
+    "^杜拉维特"
+  ]
+}

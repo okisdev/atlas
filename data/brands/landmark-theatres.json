@@ -1,0 +1,17 @@
+{
+  "name": "Landmark Theatres",
+  "zh": "Landmark Theatres",
+  "zhHant": "Landmark Theatres",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "美国的影院",
+  "domains": [
+    "landmarktheatres.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LANDMARK ?THEATRES\\b"
+  ]
+}

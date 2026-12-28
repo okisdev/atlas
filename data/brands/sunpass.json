@@ -1,0 +1,17 @@
+{
+  "name": "SunPass",
+  "zh": "SunPass",
+  "zhHant": "SunPass",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "佛罗里达的收费公路",
+  "domains": [
+    "sunpass.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SUNPASS"
+  ]
+}

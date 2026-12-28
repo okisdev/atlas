@@ -1,0 +1,21 @@
+{
+  "name": "Uniqlo",
+  "zh": "优衣库",
+  "zhHant": "優衣庫",
+  "owner": "fast-retailing",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日系休闲服饰",
+  "domains": [
+    "uniqlo.cn",
+    "uniqlo.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^UNIQLO",
+    "^优衣库",
+    "^迅销"
+  ]
+}

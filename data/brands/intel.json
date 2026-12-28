@@ -1,0 +1,18 @@
+{
+  "name": "Intel",
+  "zh": "英特尔",
+  "zhHant": "英特爾",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "处理器",
+  "domains": [
+    "intel.cn",
+    "intel.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^INTEL (CORP|\\*)"
+  ]
+}

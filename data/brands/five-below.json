@@ -1,0 +1,17 @@
+{
+  "name": "Five Below",
+  "zh": "Five Below",
+  "zhHant": "Five Below",
+  "category": "shopping",
+  "type": "household",
+  "about": "美国的平价杂货店",
+  "domains": [
+    "fivebelow.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FIVE BELOW"
+  ]
+}

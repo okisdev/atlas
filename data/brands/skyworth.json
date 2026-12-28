@@ -1,0 +1,15 @@
+{
+  "name": "Skyworth",
+  "zh": "创维",
+  "zhHant": "創維",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "电视",
+  "domains": [
+    "skyworth.com"
+  ],
+  "statements": [
+    "^SKYWORTH",
+    "^创维(官方|电视)"
+  ]
+}

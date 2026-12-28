@@ -1,0 +1,14 @@
+{
+  "name": "Feedly",
+  "zh": "Feedly",
+  "zhHant": "Feedly",
+  "category": "news",
+  "type": "news",
+  "about": "订阅阅读器",
+  "domains": [
+    "feedly.com"
+  ],
+  "statements": [
+    "^FEEDLY"
+  ]
+}

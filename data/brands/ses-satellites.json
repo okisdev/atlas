@@ -1,0 +1,16 @@
+{
+  "name": "SES",
+  "zh": "SES",
+  "zhHant": "SES",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "全球的卫星通信",
+  "aliases": [
+    "SES Satellites",
+    "O3b Networks",
+    "Intelsat"
+  ],
+  "domains": [
+    "ses.com"
+  ]
+}

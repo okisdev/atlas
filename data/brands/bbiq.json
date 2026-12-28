@@ -1,0 +1,15 @@
+{
+  "name": "BBIQ",
+  "zh": "BBIQ",
+  "zhHant": "BBIQ",
+  "owner": "qtnet",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的宽带",
+  "aliases": [
+    "QTnet"
+  ],
+  "domains": [
+    "bbiq.jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "eBay",
+  "zh": "易贝",
+  "zhHant": "易貝",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "综合电商",
+  "domains": [
+    "ebay.com"
+  ],
+  "statements": [
+    "^EBAY\\b"
+  ]
+}

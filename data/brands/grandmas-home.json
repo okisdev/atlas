@@ -1,0 +1,14 @@
+{
+  "name": "Grandma's Home",
+  "zh": "外婆家",
+  "zhHant": "外婆家",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "杭帮菜",
+  "domains": [
+    "waipojia.com"
+  ],
+  "statements": [
+    "^外婆家"
+  ]
+}

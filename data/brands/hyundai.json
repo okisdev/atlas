@@ -1,0 +1,16 @@
+{
+  "name": "Hyundai",
+  "zh": "现代汽车",
+  "zhHant": "現代汽車",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "hyundai.com",
+    "hyundaiusa.com"
+  ],
+  "statements": [
+    "^HYUNDAI MOT",
+    "^北京现代"
+  ]
+}

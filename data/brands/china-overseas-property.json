@@ -1,0 +1,18 @@
+{
+  "name": "China Overseas Property",
+  "zh": "中海物业",
+  "zhHant": "中海物業",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业服务",
+  "domains": [
+    "copl.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^CHINA ?OVERSEAS ?PROPERTY\\b",
+    "^中海物业"
+  ]
+}

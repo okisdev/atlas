@@ -1,0 +1,15 @@
+{
+  "name": "Fengyi Zushi",
+  "zh": "丰 e 足食",
+  "zhHant": "豐 e 足食",
+  "owner": "sf-holding",
+  "category": "shopping",
+  "type": "vending",
+  "about": "办公室零食柜",
+  "aliases": [
+    "丰e足食"
+  ],
+  "statements": [
+    "^FENGYI ?ZUSHI\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Carfax",
+  "zh": "Carfax",
+  "zhHant": "Carfax",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "车辆历史",
+  "domains": [
+    "carfax.com"
+  ],
+  "statements": [
+    "^CARFAX"
+  ]
+}

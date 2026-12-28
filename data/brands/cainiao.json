@@ -1,0 +1,16 @@
+{
+  "name": "Cainiao",
+  "zh": "菜鸟",
+  "zhHant": "菜鳥",
+  "owner": "alibaba",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "阿里的物流",
+  "domains": [
+    "cainiao.com"
+  ],
+  "statements": [
+    "^菜鸟",
+    "杭州菜鸟"
+  ]
+}

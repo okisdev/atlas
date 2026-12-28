@@ -1,0 +1,18 @@
+{
+  "name": "Maoyan",
+  "zh": "猫眼",
+  "zhHant": "貓眼",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "电影和演出票",
+  "aliases": [
+    "猫眼电影",
+    "猫眼娱乐"
+  ],
+  "domains": [
+    "maoyan.com"
+  ],
+  "statements": [
+    "^猫眼"
+  ]
+}

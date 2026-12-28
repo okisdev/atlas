@@ -10,7 +10,8 @@
   },
   "dependencies": {
     "@resvg/resvg-js": "2.6.2",
-    "libphonenumber-js": "1.13.19"
+    "libphonenumber-js": "1.13.19",
+    "opencc-js": "1.4.2"
   },
   "devDependencies": {
     "@types/node": "24.19.5"

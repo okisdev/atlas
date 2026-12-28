@@ -1,0 +1,15 @@
+{
+  "name": "Movistar Mexico",
+  "zh": "Movistar 墨西哥",
+  "zhHant": "Movistar 墨西哥",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "墨西哥的虚拟运营商",
+  "aliases": [
+    "Pegaso PCS",
+    "Telefónica México"
+  ],
+  "domains": [
+    "movistar.com.mx"
+  ]
+}

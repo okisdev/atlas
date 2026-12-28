@@ -1,0 +1,18 @@
+{
+  "name": "Acer",
+  "zh": "宏碁",
+  "zhHant": "宏碁",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "电脑",
+  "domains": [
+    "acer.com",
+    "acer.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ACER (INC|AMERICA|STORE)"
+  ]
+}

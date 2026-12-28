@@ -1,0 +1,14 @@
+{
+  "name": "Bitstamp",
+  "zh": "Bitstamp",
+  "zhHant": "Bitstamp",
+  "category": "finance",
+  "type": "crypto",
+  "about": "欧洲的交易所",
+  "domains": [
+    "bitstamp.net"
+  ],
+  "statements": [
+    "^BITSTAMP\\b"
+  ]
+}

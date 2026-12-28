@@ -1,0 +1,14 @@
+{
+  "name": "South China Telecommunications",
+  "zh": "中国南方电信（香港）",
+  "zhHant": "中國南方電信（香港）",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港的虚拟运营商",
+  "aliases": [
+    "SCT"
+  ],
+  "domains": [
+    "south.com.hk"
+  ]
+}

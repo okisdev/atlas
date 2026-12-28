@@ -1,0 +1,14 @@
+{
+  "name": "FlightAware",
+  "zh": "FlightAware",
+  "zhHant": "FlightAware",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "航班信息",
+  "domains": [
+    "flightaware.com"
+  ],
+  "statements": [
+    "^FLIGHTAWARE\\b"
+  ]
+}

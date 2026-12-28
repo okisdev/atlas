@@ -1,0 +1,14 @@
+{
+  "name": "Trek",
+  "zh": "崔克",
+  "zhHant": "崔克",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "自行车",
+  "domains": [
+    "trekbikes.com"
+  ],
+  "statements": [
+    "^TREK BIC"
+  ]
+}

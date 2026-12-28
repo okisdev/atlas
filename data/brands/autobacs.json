@@ -1,0 +1,18 @@
+{
+  "name": "Autobacs",
+  "zh": "澳德巴克斯",
+  "zhHant": "澳德巴克斯",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "日本的汽配",
+  "domains": [
+    "autobacs.co.jp",
+    "autobacs.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^AUTOBACS"
+  ]
+}

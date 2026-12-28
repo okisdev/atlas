@@ -1,0 +1,18 @@
+{
+  "name": "NOC Coffee",
+  "zh": "NOC Coffee",
+  "zhHant": "NOC Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "香港的咖啡",
+  "domains": [
+    "noc.coffee",
+    "noccoffee.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^NOC COFFEE"
+  ]
+}

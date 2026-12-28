@@ -1,0 +1,14 @@
+{
+  "name": "Baihe",
+  "zh": "百合网",
+  "zhHant": "百合網",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "baihe.com"
+  ],
+  "statements": [
+    "^百合网"
+  ]
+}

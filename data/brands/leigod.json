@@ -1,0 +1,14 @@
+{
+  "name": "Leigod",
+  "zh": "雷神加速器",
+  "zhHant": "雷神加速器",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏加速器",
+  "domains": [
+    "leigod.com"
+  ],
+  "statements": [
+    "^雷神加速"
+  ]
+}

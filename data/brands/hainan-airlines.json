@@ -1,0 +1,19 @@
+{
+  "name": "Hainan Airlines",
+  "zh": "海南航空",
+  "zhHant": "海南航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "海航",
+  "aliases": [
+    "海航"
+  ],
+  "domains": [
+    "hainanairlines.com",
+    "hnair.com"
+  ],
+  "statements": [
+    "^HAINAN AIR",
+    "^海南航空"
+  ]
+}

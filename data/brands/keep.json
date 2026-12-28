@@ -1,0 +1,14 @@
+{
+  "name": "Keep",
+  "zh": "Keep",
+  "zhHant": "Keep",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "健身课程和用品",
+  "domains": [
+    "gotokeep.com"
+  ],
+  "statements": [
+    "^KEEP(官方|会员)"
+  ]
+}

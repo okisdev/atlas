@@ -1,0 +1,14 @@
+{
+  "name": "Ola",
+  "zh": "Ola",
+  "zhHant": "Ola",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "印度的打车",
+  "domains": [
+    "olacabs.com"
+  ],
+  "regions": [
+    "in"
+  ]
+}

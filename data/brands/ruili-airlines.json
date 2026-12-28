@@ -1,0 +1,15 @@
+{
+  "name": "Ruili Airlines",
+  "zh": "瑞丽航空",
+  "zhHant": "瑞麗航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "rlair.net"
+  ],
+  "statements": [
+    "^RUILI ?AIRLINES\\b",
+    "^瑞丽航空"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Nakau",
+  "zh": "中卯",
+  "zhHant": "中卯",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "日本的牛丼",
+  "domains": [
+    "nakau.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

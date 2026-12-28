@@ -1,0 +1,15 @@
+{
+  "name": "MATE",
+  "zh": "MATE",
+  "zhHant": "MATE",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "澳大利亚的虚拟运营商",
+  "aliases": [
+    "MATE Communicate",
+    "Barefoot Telecom"
+  ],
+  "domains": [
+    "letsbemates.com.au"
+  ]
+}

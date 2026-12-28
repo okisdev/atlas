@@ -1,7 +1,7 @@
 import { renderContacts } from './contacts.ts';
 import type { Icon } from '../directory/icons.ts';
 import { callingCodes } from '../directory/phones.ts';
-import type { Owner } from '../formats.ts';
+import type { Brand, Owner, Service } from '../formats.ts';
 import type { Source } from '../load.ts';
 import { networkFile } from '../networks/ranges.ts';
 import type { List } from '../routing/lists.ts';
@@ -20,10 +20,10 @@ const catalogEntry = (icons: Map<string, Icon>) => ({ zh, zhHant, id, name, ...r
   id, name, ...(zh !== name ? { zh } : {}), ...(icons.has(id) ? { icon: icons.get(id)!.path } : {}), ...rest,
 });
 
-export function buildArtifacts(source: Source) {
+export function buildArtifacts({ directory, routing, subjects, bics, networks }: Source) {
   const files = new Map<string, string | Buffer>();
   const lists: ListEntry[] = [];
-  for (const list of source.lists) {
+  for (const list of routing.lists) {
     const { path, title, policy, sni } = list;
     const entry = { path, title, policy, sni } as ListEntry;
     if (list.kind === 'region') {
@@ -37,24 +37,30 @@ export function buildArtifacts(source: Source) {
     }
     if (list.kind !== 'legacy') lists.push(entry);
   }
-  const { owners, subcategories, services } = source.catalog;
-  const describe = catalogEntry(source.brands.icons);
+  const { types, owners, icons } = directory;
+  const services = directory.brands.map(({ id, name, zh, zhHant, owner, category, domains }): Service =>
+    ({ id, name, zh, zhHant, ...(owner ? { owner } : {}), category, ...routing.placements.get(id), domains }));
+  const describe = catalogEntry(icons);
   files.set('catalog/services.json', json({
     owners: owners.map(describe),
-    subcategories,
+    subcategories: routing.subcategories,
     services: services.filter(({ domains }) => domains.length).map(describe),
   }));
-  files.set('catalog/brands.json', json(source.brands.directory));
-  for (const [name, entries] of Object.entries(source.subjects)) files.set(`catalog/${name}.json`, json({ [name]: entries }));
-  const { territories, notice } = source.bics;
+  files.set('catalog/brands.json', json({
+    types,
+    owners: owners.map((owner) => (icons.has(owner.id) ? { ...owner, icon: icons.get(owner.id)!.path } : owner)),
+    brands: directory.brands.map(({ regions, ...brand }, index): Brand => ({ ...services[index], ...brand })),
+  }));
+  for (const [name, entries] of Object.entries(subjects)) files.set(`catalog/${name}.json`, json({ [name]: entries }));
+  const { territories, notice } = bics;
   for (const [region, entries] of territories) {
     files.set(`catalog/bics/${region}.json`, json({ notice, bics: [...entries].map(([bic, entry]) => ({ bic, ...entry })) }));
   }
   files.set('catalog/calling-codes.json', json({ callingCodes: callingCodes() }));
-  for (const { path, content } of source.brands.icons.values()) files.set(path, content);
-  for (const [path, content] of renderContacts(source.brands)) files.set(path, content);
-  for (const [path, networks] of source.networks) files.set(`networks/${path}.txt`, networkFile(networks));
-  files.set('protected.json', source.protectedText);
+  for (const { path, content } of icons.values()) files.set(path, content);
+  for (const [path, content] of renderContacts(directory)) files.set(path, content);
+  for (const [path, values] of networks) files.set(`networks/${path}.txt`, networkFile(values));
+  files.set('protected.json', routing.protectedText);
 
   files.set('manifest.json', json({ lists }));
   return files;

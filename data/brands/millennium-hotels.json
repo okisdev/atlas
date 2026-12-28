@@ -1,0 +1,15 @@
+{
+  "name": "Millennium Hotels",
+  "zh": "千禧酒店",
+  "zhHant": "千禧酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "domains": [
+    "millenniumhotels.com"
+  ],
+  "statements": [
+    "^MILLENNIUM .*HOTEL",
+    "^(香港|北京|上海|广州|深圳|成都|重庆|杭州|三亚|澳门|台北)?千禧(大)?酒店(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Craigslist",
+  "zh": "Craigslist",
+  "zhHant": "Craigslist",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "美国的分类信息",
+  "domains": [
+    "craigslist.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CRAIGSLIST"
+  ]
+}

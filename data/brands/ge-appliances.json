@@ -1,0 +1,14 @@
+{
+  "name": "GE Appliances",
+  "zh": "GE 家电",
+  "zhHant": "GE 家電",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "海尔旗下的美国家电",
+  "domains": [
+    "geappliances.com"
+  ],
+  "statements": [
+    "^GE ?APPLIANCES\\b"
+  ]
+}

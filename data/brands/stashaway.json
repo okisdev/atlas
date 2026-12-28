@@ -1,0 +1,20 @@
+{
+  "name": "StashAway",
+  "zh": "StashAway",
+  "zhHant": "StashAway",
+  "category": "finance",
+  "type": "fund",
+  "about": "智能投顾",
+  "domains": [
+    "stashaway.com",
+    "stashaway.hk",
+    "stashaway.sg"
+  ],
+  "regions": [
+    "hk",
+    "sg"
+  ],
+  "statements": [
+    "^STASHAWAY\\b"
+  ]
+}

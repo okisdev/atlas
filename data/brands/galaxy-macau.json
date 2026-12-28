@@ -1,0 +1,18 @@
+{
+  "name": "Galaxy Macau",
+  "zh": "澳门银河",
+  "zhHant": "澳門銀河",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "澳门的度假村",
+  "domains": [
+    "galaxymacau.com"
+  ],
+  "regions": [
+    "mo"
+  ],
+  "statements": [
+    "^GALAXY ?MACAU\\b",
+    "^澳门银河(?!.*(停车|车场))"
+  ]
+}

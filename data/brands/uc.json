@@ -1,0 +1,15 @@
+{
+  "name": "UC Browser",
+  "zh": "UC 浏览器",
+  "zhHant": "UC 瀏覽器",
+  "owner": "alibaba",
+  "category": "platform",
+  "domains": [
+    "shuqireader.com",
+    "uc.cn",
+    "ucweb.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

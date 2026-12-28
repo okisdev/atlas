@@ -1,0 +1,18 @@
+{
+  "name": "Hong Kong Metropolitan University",
+  "zh": "香港都会大学",
+  "zhHant": "香港都會大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "hkmu.edu.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HONG ?KONG ?METROPOLITAN ?UNIVERSITY\\b",
+    "^香港都会大学(?!.*(出版|医院|附属))"
+  ]
+}

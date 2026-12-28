@@ -1,0 +1,14 @@
+{
+  "name": "Star Party",
+  "zh": "星聚会",
+  "zhHant": "星聚會",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "KTV",
+  "aliases": [
+    "星聚会KTV"
+  ],
+  "statements": [
+    "^星聚会"
+  ]
+}

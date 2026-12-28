@@ -1,0 +1,14 @@
+{
+  "name": "AIRSIM",
+  "zh": "无国界上网卡",
+  "zhHant": "無國界上網卡",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "全球的虚拟运营商",
+  "domains": [
+    "airsim.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

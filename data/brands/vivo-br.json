@@ -1,0 +1,17 @@
+{
+  "name": "Vivo Brazil",
+  "zh": "Vivo 巴西",
+  "zhHant": "Vivo 巴西",
+  "owner": "telefonica",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "巴西的运营商",
+  "aliases": [
+    "Telefônica Brasil",
+    "GVT",
+    "Vivo Fibra"
+  ],
+  "domains": [
+    "vivo.com.br"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Sun Ferry",
+  "zh": "新渡轮",
+  "zhHant": "新渡輪",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "香港的渡轮",
+  "aliases": [
+    "新轮"
+  ],
+  "domains": [
+    "sunferry.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^SUN FERRY"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Ally Bank",
+  "zh": "Ally Bank",
+  "zhHant": "Ally Bank",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "ally.com"
+  ],
+  "statements": [
+    "^ALLY (BANK|FINANCIAL)"
+  ]
+}

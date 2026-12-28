@@ -1,0 +1,14 @@
+{
+  "name": "SmarTone",
+  "zh": "数码通",
+  "zhHant": "數碼通",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港电讯商",
+  "domains": [
+    "smartone.com"
+  ],
+  "statements": [
+    "^SMARTONE"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "GX Airlines",
+  "zh": "北部湾航空",
+  "zhHant": "北部灣航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "中国的航空公司",
+  "domains": [
+    "gxairlines.com"
+  ]
+}

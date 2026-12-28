@@ -1,0 +1,18 @@
+{
+  "name": "JCPenney",
+  "zh": "杰西潘尼",
+  "zhHant": "傑西潘尼",
+  "category": "shopping",
+  "type": "mall",
+  "about": "美国的百货",
+  "domains": [
+    "jcp.com",
+    "jcpenney.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(JC ?PENNEY|JCP)"
+  ]
+}

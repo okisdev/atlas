@@ -1,0 +1,15 @@
+{
+  "name": "LATAM",
+  "zh": "南美航空",
+  "zhHant": "南美航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "latam.com",
+    "latamairlines.com"
+  ],
+  "statements": [
+    "^LATAM\\b(?! ?CARGO)"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Lynk & Co",
+  "zh": "领克",
+  "zhHant": "領克",
+  "owner": "geely",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "lynkco.com",
+    "lynkco.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^领克(汽车|中心)"
+  ]
+}

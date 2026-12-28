@@ -1,0 +1,15 @@
+{
+  "name": "Mandarin Oriental",
+  "zh": "文华东方酒店",
+  "zhHant": "文華東方酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "奢华酒店集团",
+  "domains": [
+    "mandarinoriental.com"
+  ],
+  "statements": [
+    "^MANDARIN ORIENTAL",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*文华东方"
+  ]
+}

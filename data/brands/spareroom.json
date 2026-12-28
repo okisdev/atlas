@@ -1,0 +1,18 @@
+{
+  "name": "SpareRoom",
+  "zh": "SpareRoom",
+  "zhHant": "SpareRoom",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "找室友",
+  "domains": [
+    "spareroom.co.uk",
+    "spareroom.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^SPAREROOM\\b"
+  ]
+}

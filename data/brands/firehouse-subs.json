@@ -1,0 +1,17 @@
+{
+  "name": "Firehouse Subs",
+  "zh": "Firehouse Subs",
+  "zhHant": "Firehouse Subs",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的三明治",
+  "domains": [
+    "firehousesubs.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FIREHOUSE ?SUBS\\b"
+  ]
+}

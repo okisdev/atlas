@@ -1,0 +1,18 @@
+{
+  "name": "Tokyo Banana",
+  "zh": "东京香蕉",
+  "zhHant": "東京香蕉",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "日本的伴手礼",
+  "domains": [
+    "tokyobanana.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^TOKYO ?BANANA\\b",
+    "^东京香蕉"
+  ]
+}

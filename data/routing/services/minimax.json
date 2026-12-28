@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "AI/AIChina.list": [
+      "DOMAIN-SUFFIX,minimaxi.com"
+    ],
+    "AI/AI.list": [
+      "DOMAIN-SUFFIX,minimax.io"
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Airbus",
+  "zh": "空客",
+  "zhHant": "空客",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "飞机",
+  "domains": [
+    "airbus.com"
+  ]
+}

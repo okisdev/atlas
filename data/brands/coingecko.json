@@ -1,0 +1,14 @@
+{
+  "name": "CoinGecko",
+  "zh": "CoinGecko",
+  "zhHant": "CoinGecko",
+  "category": "finance",
+  "type": "crypto",
+  "about": "币价行情",
+  "domains": [
+    "coingecko.com"
+  ],
+  "statements": [
+    "^COINGECKO\\b"
+  ]
+}

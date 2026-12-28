@@ -1,0 +1,14 @@
+{
+  "name": "NETS",
+  "zh": "NETS",
+  "zhHant": "NETS",
+  "category": "finance",
+  "type": "payment",
+  "about": "新加坡的支付",
+  "domains": [
+    "nets.com.sg"
+  ],
+  "regions": [
+    "sg"
+  ]
+}

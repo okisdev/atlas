@@ -1,0 +1,21 @@
+{
+  "name": "TSL",
+  "zh": "谢瑞麟",
+  "zhHant": "謝瑞麟",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "香港的珠宝",
+  "aliases": [
+    "TSL 谢瑞麟"
+  ],
+  "domains": [
+    "tslj.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^TSL (JEW|\\d)",
+    "^谢瑞麟"
+  ]
+}

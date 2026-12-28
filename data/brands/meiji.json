@@ -1,0 +1,14 @@
+{
+  "name": "Meiji",
+  "zh": "明治",
+  "zhHant": "明治",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "乳品与巧克力",
+  "domains": [
+    "meiji.com"
+  ],
+  "statements": [
+    "^明治(制果|乳业)"
+  ]
+}

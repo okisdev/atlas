@@ -1,0 +1,11 @@
+{
+  "name": "AeroLogic",
+  "zh": "AeroLogic",
+  "zhHant": "AeroLogic",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "德国的货运航空公司",
+  "domains": [
+    "aerologic.aero"
+  ]
+}

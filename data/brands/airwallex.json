@@ -1,0 +1,19 @@
+{
+  "name": "Airwallex",
+  "zh": "空中云汇",
+  "zhHant": "空中雲匯",
+  "category": "finance",
+  "type": "payment",
+  "about": "跨境收付",
+  "domains": [
+    "airwallex.com",
+    "airwallex.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^AIRWALLEX\\b",
+    "^空中云汇"
+  ]
+}

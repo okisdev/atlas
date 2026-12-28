@@ -1,0 +1,18 @@
+{
+  "name": "Shanghai Jiao Tong University",
+  "zh": "上海交通大学",
+  "zhHant": "上海交通大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "sjtu.edu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SHANGHAI ?JIAO ?TONG ?UNIVERSITY\\b",
+    "^上海交通大学(?!.*(出版|医院|附属))"
+  ]
+}

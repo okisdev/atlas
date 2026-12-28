@@ -1,0 +1,18 @@
+{
+  "name": "Korail",
+  "zh": "韩国铁道公社",
+  "zhHant": "韓國鐵道公社",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "韩国的铁路",
+  "domains": [
+    "korail.com",
+    "letskorail.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^KORAIL"
+  ]
+}

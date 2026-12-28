@@ -1,0 +1,15 @@
+{
+  "name": "Franklin Templeton",
+  "zh": "富兰克林邓普顿",
+  "zhHant": "富蘭克林鄧普頓",
+  "category": "finance",
+  "type": "fund",
+  "about": "基金公司",
+  "domains": [
+    "franklintempleton.com"
+  ],
+  "statements": [
+    "^FRANKLIN ?TEMPLETON\\b",
+    "^富兰克林邓普顿"
+  ]
+}

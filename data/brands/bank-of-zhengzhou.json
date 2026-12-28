@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Zhengzhou",
+  "zh": "郑州银行",
+  "zhHant": "鄭州銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "zzbank.cn"
+  ],
+  "statements": [
+    "^BANK ?OF ?ZHENGZHOU\\b",
+    "^郑州银行"
+  ]
+}

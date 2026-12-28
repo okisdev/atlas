@@ -1,0 +1,15 @@
+{
+  "name": "Qeelin",
+  "zh": "麒麟珠宝",
+  "zhHant": "麒麟珠寶",
+  "owner": "kering",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝",
+  "domains": [
+    "qeelin.com"
+  ],
+  "statements": [
+    "^麒麟珠宝"
+  ]
+}

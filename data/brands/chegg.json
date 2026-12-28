@@ -1,0 +1,14 @@
+{
+  "name": "Chegg",
+  "zh": "Chegg",
+  "zhHant": "Chegg",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "作业辅导",
+  "domains": [
+    "chegg.com"
+  ],
+  "statements": [
+    "^CHEGG"
+  ]
+}

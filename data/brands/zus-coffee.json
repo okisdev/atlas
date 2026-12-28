@@ -1,0 +1,17 @@
+{
+  "name": "ZUS Coffee",
+  "zh": "ZUS Coffee",
+  "zhHant": "ZUS Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "马来西亚的咖啡连锁",
+  "domains": [
+    "zuscoffee.com"
+  ],
+  "regions": [
+    "my"
+  ],
+  "statements": [
+    "^ZUS COFFEE"
+  ]
+}

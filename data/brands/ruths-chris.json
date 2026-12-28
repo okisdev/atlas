@@ -1,0 +1,15 @@
+{
+  "name": "Ruth's Chris Steak House",
+  "zh": "茹丝葵",
+  "zhHant": "茹絲葵",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "牛排",
+  "domains": [
+    "ruthschris.com"
+  ],
+  "statements": [
+    "^RUTH'?S ?CHRIS ?STEAK ?HOUSE\\b",
+    "^茹丝葵"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Bottega Veneta",
+  "zh": "葆蝶家",
+  "zhHant": "葆蝶家",
+  "owner": "kering",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "bottegaveneta.com"
+  ],
+  "statements": [
+    "^BOTTEGA ?VENETA\\b",
+    "^葆蝶家"
+  ]
+}

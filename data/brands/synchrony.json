@@ -1,0 +1,12 @@
+{
+  "name": "Synchrony",
+  "zh": "Synchrony",
+  "zhHant": "Synchrony",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的联名卡",
+  "domains": [
+    "synchrony.com",
+    "synchronybank.com"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "IWC",
+  "zh": "万国表",
+  "zhHant": "萬國表",
+  "owner": "richemont",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "iwc.com"
+  ],
+  "statements": [
+    "^IWC\\b"
+  ]
+}

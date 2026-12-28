@@ -1,0 +1,15 @@
+{
+  "name": "Hankook",
+  "zh": "韩泰轮胎",
+  "zhHant": "韓泰輪胎",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "轮胎",
+  "domains": [
+    "hankooktire.com"
+  ],
+  "statements": [
+    "^HANKOOK\\b",
+    "^韩泰轮胎"
+  ]
+}

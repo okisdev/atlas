@@ -1,0 +1,14 @@
+{
+  "name": "Seesaw Coffee",
+  "zh": "Seesaw Coffee",
+  "zhHant": "Seesaw Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "seesawcoffee.com"
+  ],
+  "statements": [
+    "^SEESAW ?COFFEE"
+  ]
+}

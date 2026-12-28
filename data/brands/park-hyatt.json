@@ -1,0 +1,13 @@
+{
+  "name": "Park Hyatt",
+  "zh": "柏悦酒店",
+  "zhHant": "柏悦酒店",
+  "owner": "hyatt",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "凯悦旗下的奢华酒店",
+  "statements": [
+    "^PARK HYATT",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*柏悦酒店"
+  ]
+}

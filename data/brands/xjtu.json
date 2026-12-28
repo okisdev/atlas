@@ -1,0 +1,18 @@
+{
+  "name": "Xi'an Jiaotong University",
+  "zh": "西安交通大学",
+  "zhHant": "西安交通大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "xjtu.edu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^XI'?AN ?JIAOTONG ?UNIVERSITY\\b",
+    "^西安交通大学(?!.*(出版|医院|附属))"
+  ]
+}

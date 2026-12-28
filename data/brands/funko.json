@@ -1,0 +1,14 @@
+{
+  "name": "Funko",
+  "zh": "Funko",
+  "zhHant": "Funko",
+  "category": "shopping",
+  "type": "toys",
+  "about": "公仔",
+  "domains": [
+    "funko.com"
+  ],
+  "statements": [
+    "^FUNKO"
+  ]
+}

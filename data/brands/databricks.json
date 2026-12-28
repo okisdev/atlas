@@ -1,0 +1,14 @@
+{
+  "name": "Databricks",
+  "zh": "Databricks",
+  "zhHant": "Databricks",
+  "category": "developer",
+  "type": "software",
+  "about": "数据平台",
+  "domains": [
+    "databricks.com"
+  ],
+  "statements": [
+    "^DATABRICKS"
+  ]
+}

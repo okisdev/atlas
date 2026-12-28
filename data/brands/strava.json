@@ -1,0 +1,14 @@
+{
+  "name": "Strava",
+  "zh": "Strava",
+  "zhHant": "Strava",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "跑步和骑行记录",
+  "domains": [
+    "strava.com"
+  ],
+  "statements": [
+    "^STRAVA"
+  ]
+}

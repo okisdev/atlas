@@ -1,0 +1,14 @@
+{
+  "name": "Kuro Games",
+  "zh": "库洛游戏",
+  "zhHant": "庫洛遊戲",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "鸣潮",
+  "domains": [
+    "kurogames.com"
+  ],
+  "statements": [
+    "^(广州)?库洛"
+  ]
+}

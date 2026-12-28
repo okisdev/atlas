@@ -1,0 +1,17 @@
+{
+  "name": "HelperChoice",
+  "zh": "HelperChoice",
+  "zhHant": "HelperChoice",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "香港的家佣中介",
+  "domains": [
+    "helperchoice.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HELPERCHOICE\\b"
+  ]
+}

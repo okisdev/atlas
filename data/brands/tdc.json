@@ -1,0 +1,17 @@
+{
+  "name": "TDC",
+  "zh": "TDC",
+  "zhHant": "TDC",
+  "owner": "tdc-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "丹麦的运营商",
+  "aliases": [
+    "TDC NET",
+    "TDC Erhverv"
+  ],
+  "domains": [
+    "tdc.dk",
+    "tdcnet.dk"
+  ]
+}

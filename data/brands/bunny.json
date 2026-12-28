@@ -1,0 +1,14 @@
+{
+  "name": "bunny.net",
+  "zh": "bunny.net",
+  "zhHant": "bunny.net",
+  "category": "cloud",
+  "type": "software",
+  "about": "内容分发",
+  "domains": [
+    "bunny.net"
+  ],
+  "statements": [
+    "^BUNNY\\.?NET"
+  ]
+}

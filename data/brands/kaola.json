@@ -1,0 +1,15 @@
+{
+  "name": "Kaola",
+  "zh": "考拉海购",
+  "zhHant": "考拉海購",
+  "owner": "alibaba",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "跨境电商",
+  "domains": [
+    "kaola.com"
+  ],
+  "statements": [
+    "^考拉海购"
+  ]
+}

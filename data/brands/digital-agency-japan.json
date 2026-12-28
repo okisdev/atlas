@@ -1,0 +1,21 @@
+{
+  "name": "Digital Agency Japan",
+  "zh": "日本数字厅",
+  "zhHant": "日本數字廳",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "入境手续",
+  "aliases": [
+    "Visit Japan Web"
+  ],
+  "domains": [
+    "digital.go.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^DIGITAL ?AGENCY ?JAPAN\\b",
+    "^日本数字厅"
+  ]
+}

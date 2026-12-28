@@ -1,0 +1,16 @@
+{
+  "name": "Innisfree",
+  "zh": "悦诗风吟",
+  "zhHant": "悦詩風吟",
+  "owner": "amorepacific",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "innisfree.com"
+  ],
+  "statements": [
+    "^INNISFREE\\b",
+    "^悦诗风吟"
+  ]
+}

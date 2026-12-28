@@ -1,0 +1,18 @@
+{
+  "name": "UnionPay",
+  "zh": "银联",
+  "zhHant": "銀聯",
+  "owner": "unionpay",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "云闪付"
+  ],
+  "domains": [
+    "95516.com",
+    "cup.com.cn",
+    "unionpay.com",
+    "unionpayintl.com"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Tiger Brokers",
+  "zh": "老虎证券",
+  "zhHant": "老虎證券",
+  "category": "finance",
+  "type": "broker",
+  "about": "美股港股券商",
+  "domains": [
+    "itiger.com",
+    "itigerup.com",
+    "tigerbrokers.com.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^TIGER ?BROKERS\\b",
+    "^老虎证券"
+  ]
+}

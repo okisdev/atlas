@@ -1,0 +1,15 @@
+{
+  "name": "Alaska Airlines",
+  "zh": "阿拉斯加航空",
+  "zhHant": "阿拉斯加航空",
+  "owner": "alaska-air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的航空公司",
+  "domains": [
+    "alaskaair.com"
+  ],
+  "statements": [
+    "^ALASKA AIR(?! TRANSIT)"
+  ]
+}

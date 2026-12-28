@@ -1,0 +1,17 @@
+{
+  "name": "ezCater",
+  "zh": "ezCater",
+  "zhHant": "ezCater",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "美国的团餐",
+  "domains": [
+    "ezcater.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EZCATER\\b"
+  ]
+}

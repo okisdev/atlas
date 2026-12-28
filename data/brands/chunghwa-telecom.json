@@ -1,0 +1,17 @@
+{
+  "name": "Chunghwa Telecom",
+  "zh": "中华电信",
+  "zhHant": "中華電信",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "台湾的运营商",
+  "domains": [
+    "cht.com.tw",
+    "emome.net",
+    "hinet.net"
+  ],
+  "statements": [
+    "^CHUNGHWA ?TELECOM\\b",
+    "^中华电信"
+  ]
+}

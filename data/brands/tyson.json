@@ -1,0 +1,15 @@
+{
+  "name": "Tyson Foods",
+  "zh": "泰森食品",
+  "zhHant": "泰森食品",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "肉类",
+  "domains": [
+    "tysonfoods.com"
+  ],
+  "statements": [
+    "^TYSON ?FOODS\\b",
+    "^泰森食品"
+  ]
+}

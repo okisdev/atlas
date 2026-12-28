@@ -1,0 +1,18 @@
+{
+  "name": "Shenzhen Bao'an International Airport",
+  "zh": "深圳宝安国际机场",
+  "zhHant": "深圳寶安國際機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场",
+  "aliases": [
+    "深圳机场"
+  ],
+  "domains": [
+    "szairport.com"
+  ],
+  "statements": [
+    "^SHENZHEN ?BAO'?AN ?INTERNATIONAL ?AIRPORT\\b",
+    "^深圳宝安国际机场(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Bear",
+  "zh": "Bear",
+  "zhHant": "Bear",
+  "category": "productivity",
+  "type": "software",
+  "about": "笔记",
+  "domains": [
+    "bear.app"
+  ]
+}

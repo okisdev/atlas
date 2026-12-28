@@ -1,0 +1,15 @@
+{
+  "name": "Nanchengxiang",
+  "zh": "南城香",
+  "zhHant": "南城香",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "北京的快餐",
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^NANCHENGXIANG\\b",
+    "^南城香"
+  ]
+}

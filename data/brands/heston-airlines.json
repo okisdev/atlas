@@ -1,0 +1,11 @@
+{
+  "name": "Heston Airlines",
+  "zh": "Heston Airlines",
+  "zhHant": "Heston Airlines",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "立陶宛的航空公司",
+  "domains": [
+    "heston.aero"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Raycast",
+  "zh": "Raycast",
+  "zhHant": "Raycast",
+  "category": "productivity",
+  "type": "software",
+  "domains": [
+    "raycast-ai-attachments.s3-accelerate.amazonaws.com",
+    "raycast-releases.com",
+    "raycast.com"
+  ],
+  "statements": [
+    "^RAYCAST"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Yanjing",
+  "zh": "燕京啤酒",
+  "zhHant": "燕京啤酒",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "啤酒",
+  "domains": [
+    "yanjing.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^燕京啤酒"
+  ]
+}

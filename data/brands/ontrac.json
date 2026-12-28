@@ -1,0 +1,17 @@
+{
+  "name": "OnTrac",
+  "zh": "OnTrac",
+  "zhHant": "OnTrac",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "美国的快递",
+  "domains": [
+    "ontrac.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ONTRAC"
+  ]
+}

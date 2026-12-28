@@ -1,0 +1,14 @@
+{
+  "name": "Shenzhen Rural Commercial Bank",
+  "zh": "深圳农商银行",
+  "zhHant": "深圳農商銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "4001961200.com"
+  ],
+  "statements": [
+    "^SHENZHEN ?RURAL ?COMMERCIAL ?BANK\\b",
+    "^深圳农商银行"
+  ]
+}

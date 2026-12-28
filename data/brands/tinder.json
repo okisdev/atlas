@@ -1,0 +1,16 @@
+{
+  "name": "Tinder",
+  "zh": "Tinder",
+  "zhHant": "Tinder",
+  "owner": "match-group",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "gotinder.com",
+    "tinder.com"
+  ],
+  "statements": [
+    "^TINDER"
+  ]
+}

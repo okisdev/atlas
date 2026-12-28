@@ -1,0 +1,12 @@
+{
+  "name": "Zhongshuge",
+  "zh": "钟书阁",
+  "zhHant": "鍾書閣",
+  "category": "shopping",
+  "type": "books",
+  "about": "书店",
+  "statements": [
+    "^ZHONGSHUGE\\b",
+    "^钟书阁"
+  ]
+}

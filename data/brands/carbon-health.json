@@ -1,0 +1,17 @@
+{
+  "name": "Carbon Health",
+  "zh": "Carbon Health",
+  "zhHant": "Carbon Health",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "美国的诊所",
+  "domains": [
+    "carbonhealth.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CARBON ?HEALTH\\b"
+  ]
+}

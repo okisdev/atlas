@@ -1,0 +1,14 @@
+{
+  "name": "GNC",
+  "zh": "健安喜",
+  "zhHant": "健安喜",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "保健品",
+  "domains": [
+    "gnc.com"
+  ],
+  "statements": [
+    "^GNC\\b(?!-ALFA)"
+  ]
+}

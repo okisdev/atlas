@@ -1,0 +1,19 @@
+{
+  "name": "Chanel",
+  "zh": "香奈儿",
+  "zhHant": "香奈兒",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "chanel.cn",
+    "chanel.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CHANEL\\b",
+    "^香奈儿"
+  ]
+}

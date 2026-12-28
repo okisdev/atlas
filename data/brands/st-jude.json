@@ -1,0 +1,17 @@
+{
+  "name": "St. Jude Children's Research Hospital",
+  "zh": "St. Jude Children's Research Hospital",
+  "zhHant": "St. Jude Children's Research Hospital",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "美国的儿童医院",
+  "domains": [
+    "stjude.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ST\\.? JUDE"
+  ]
+}

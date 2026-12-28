@@ -1,0 +1,14 @@
+{
+  "name": "Ruipeng Pet Hospital",
+  "zh": "瑞鹏宠物医院",
+  "zhHant": "瑞鵬寵物醫院",
+  "category": "shopping",
+  "type": "pet",
+  "about": "宠物医院",
+  "aliases": [
+    "瑞鹏"
+  ],
+  "statements": [
+    "^瑞鹏"
+  ]
+}

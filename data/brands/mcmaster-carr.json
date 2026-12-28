@@ -1,0 +1,14 @@
+{
+  "name": "McMaster-Carr",
+  "zh": "McMaster-Carr",
+  "zhHant": "McMaster-Carr",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "工业品",
+  "domains": [
+    "mcmaster.com"
+  ],
+  "statements": [
+    "^MCMASTER-CARR\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Liby",
+  "zh": "立白",
+  "zhHant": "立白",
+  "category": "shopping",
+  "type": "household",
+  "about": "洗衣液",
+  "domains": [
+    "liby.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^立白(集团|官方)"
+  ]
+}

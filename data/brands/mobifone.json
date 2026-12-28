@@ -1,0 +1,14 @@
+{
+  "name": "MobiFone",
+  "zh": "MobiFone",
+  "zhHant": "MobiFone",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "越南的运营商",
+  "aliases": [
+    "Vietnam Mobile Telecom Services"
+  ],
+  "domains": [
+    "mobifone.vn"
+  ]
+}

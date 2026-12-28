@@ -1,0 +1,19 @@
+{
+  "name": "Maxim's Palace",
+  "zh": "美心皇宫",
+  "zhHant": "美心皇宮",
+  "owner": "maxims",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "香港的点心",
+  "domains": [
+    "maximschinese.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MAXIM'?S ?PALACE\\b",
+    "^美心皇宫"
+  ]
+}

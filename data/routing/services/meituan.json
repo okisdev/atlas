@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/Meituan.list": [
+      "DOMAIN-SUFFIX,meituan.com",
+      "DOMAIN-SUFFIX,meituan.net",
+      "DOMAIN-SUFFIX,sankuai.com"
+    ]
+  }
+}

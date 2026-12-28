@@ -1,0 +1,15 @@
+{
+  "name": "Dollar Car Rental",
+  "zh": "Dollar Car Rental",
+  "zhHant": "Dollar Car Rental",
+  "owner": "hertz-global",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "租车",
+  "domains": [
+    "dollar.com"
+  ],
+  "statements": [
+    "^DOLLAR (RENT|CAR|RAC)"
+  ]
+}

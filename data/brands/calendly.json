@@ -1,0 +1,14 @@
+{
+  "name": "Calendly",
+  "zh": "Calendly",
+  "zhHant": "Calendly",
+  "category": "productivity",
+  "type": "software",
+  "about": "日程预约",
+  "domains": [
+    "calendly.com"
+  ],
+  "statements": [
+    "^CALENDLY"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ExpressVPN",
+  "zh": "ExpressVPN",
+  "zhHant": "ExpressVPN",
+  "category": "productivity",
+  "type": "software",
+  "about": "VPN",
+  "domains": [
+    "expressvpn.com"
+  ],
+  "statements": [
+    "^EXPRESSVPN"
+  ]
+}

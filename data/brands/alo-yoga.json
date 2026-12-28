@@ -1,0 +1,14 @@
+{
+  "name": "Alo Yoga",
+  "zh": "Alo Yoga",
+  "zhHant": "Alo Yoga",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "瑜伽服",
+  "domains": [
+    "aloyoga.com"
+  ],
+  "statements": [
+    "^ALO YOGA"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "NIO",
+  "zh": "蔚来",
+  "zhHant": "蔚來",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "电动车和换电",
+  "aliases": [
+    "蔚来汽车"
+  ],
+  "domains": [
+    "nio.cn",
+    "nio.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^蔚来"
+  ]
+}

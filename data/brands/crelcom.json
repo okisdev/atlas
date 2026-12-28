@@ -1,0 +1,17 @@
+{
+  "name": "Crelcom",
+  "zh": "Crelcom",
+  "zhHant": "Crelcom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌克兰的宽带",
+  "aliases": [
+    "Крэлком"
+  ],
+  "domains": [
+    "crelcom.ru"
+  ],
+  "regions": [
+    "ru"
+  ]
+}

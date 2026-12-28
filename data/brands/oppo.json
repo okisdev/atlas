@@ -1,0 +1,14 @@
+{
+  "name": "OPPO",
+  "zh": "OPPO",
+  "zhHant": "OPPO",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "手机",
+  "domains": [
+    "oppo.com"
+  ],
+  "statements": [
+    "^OPPO\\b"
+  ]
+}

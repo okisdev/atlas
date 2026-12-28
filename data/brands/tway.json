@@ -1,0 +1,18 @@
+{
+  "name": "Trinity Airways",
+  "zh": "德威航空",
+  "zhHant": "德威航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "aliases": [
+    "T'way Air"
+  ],
+  "domains": [
+    "trinityairways.com",
+    "twayair.com"
+  ],
+  "statements": [
+    "^T'?WAY"
+  ]
+}

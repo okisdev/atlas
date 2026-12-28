@@ -1,0 +1,14 @@
+{
+  "name": "Urban Revivo",
+  "zh": "Urban Revivo",
+  "zhHant": "Urban Revivo",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "urbanrevivo.com"
+  ],
+  "statements": [
+    "^URBAN REVIVO"
+  ]
+}

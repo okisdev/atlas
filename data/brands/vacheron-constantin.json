@@ -1,0 +1,16 @@
+{
+  "name": "Vacheron Constantin",
+  "zh": "江诗丹顿",
+  "zhHant": "江詩丹頓",
+  "owner": "richemont",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "vacheron-constantin.com"
+  ],
+  "statements": [
+    "^VACHERON ?CONSTANTIN\\b",
+    "^江诗丹顿"
+  ]
+}

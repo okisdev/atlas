@@ -1,0 +1,14 @@
+{
+  "name": "Cruise America",
+  "zh": "Cruise America",
+  "zhHant": "Cruise America",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "房车租赁",
+  "domains": [
+    "cruiseamerica.com"
+  ],
+  "statements": [
+    "^CRUISE AMERICA"
+  ]
+}

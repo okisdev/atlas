@@ -1,0 +1,17 @@
+{
+  "name": "Gelson's",
+  "zh": "Gelson's",
+  "zhHant": "Gelson's",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国加州的超市",
+  "domains": [
+    "gelsons.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GELSON'?S\\b"
+  ]
+}

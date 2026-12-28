@@ -1,0 +1,16 @@
+{
+  "name": "Choice Broadband",
+  "zh": "Choice Broadband",
+  "zhHant": "Choice Broadband",
+  "owner": "atn-international",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的宽带",
+  "aliases": [
+    "Choice Wireless",
+    "Commnet Wireless"
+  ],
+  "domains": [
+    "choice-wireless.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Philo",
+  "zh": "Philo",
+  "zhHant": "Philo",
+  "category": "video",
+  "type": "streaming",
+  "about": "网络电视",
+  "domains": [
+    "philo.com"
+  ],
+  "statements": [
+    "^PHILO\\b"
+  ]
+}

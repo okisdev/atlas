@@ -1,0 +1,14 @@
+{
+  "name": "Starlink Moscow",
+  "zh": "Starlink Moscow",
+  "zhHant": "Starlink Moscow",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的宽带",
+  "aliases": [
+    "Megasvyaz"
+  ],
+  "domains": [
+    "starlink.ru"
+  ]
+}

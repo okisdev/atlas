@@ -1,0 +1,18 @@
+{
+  "name": "Tung Wah Group of Hospitals",
+  "zh": "东华三院",
+  "zhHant": "東華三院",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "香港的慈善",
+  "domains": [
+    "tungwah.org.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^TUNG ?WAH ?GROUP ?OF ?HOSPITALS\\b",
+    "^东华三院"
+  ]
+}

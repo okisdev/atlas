@@ -1,0 +1,11 @@
+{
+  "name": "BHG Marketplace",
+  "zh": "华联超市",
+  "zhHant": "華聯超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "连锁超市",
+  "statements": [
+    "^BHG\\b"
+  ]
+}

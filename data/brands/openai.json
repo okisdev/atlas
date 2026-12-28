@@ -1,0 +1,19 @@
+{
+  "name": "OpenAI",
+  "zh": "OpenAI",
+  "zhHant": "OpenAI",
+  "category": "ai",
+  "type": "ai",
+  "about": "ChatGPT",
+  "domains": [
+    "chatgpt.com",
+    "oaistatic.com",
+    "oaiusercontent.com",
+    "openai.com",
+    "sora.com"
+  ],
+  "statements": [
+    "^OPENAI",
+    "^CHATGPT"
+  ]
+}

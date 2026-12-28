@@ -1,0 +1,14 @@
+{
+  "name": "Contact Energy",
+  "zh": "Contact Energy",
+  "zhHant": "Contact Energy",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "新西兰的能源公司，兼营手机和宽带",
+  "aliases": [
+    "Contact Mobile"
+  ],
+  "domains": [
+    "contact.co.nz"
+  ]
+}

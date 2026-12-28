@@ -1,0 +1,17 @@
+{
+  "name": "Chemist Warehouse",
+  "zh": "Chemist Warehouse",
+  "zhHant": "Chemist Warehouse",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "澳大利亚的药店",
+  "domains": [
+    "chemistwarehouse.com.au"
+  ],
+  "regions": [
+    "au"
+  ],
+  "statements": [
+    "^CHEMIST ?WAREHOUSE\\b"
+  ]
+}

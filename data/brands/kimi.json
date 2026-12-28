@@ -1,0 +1,16 @@
+{
+  "name": "Kimi",
+  "zh": "Kimi",
+  "zhHant": "Kimi",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "kimi.ai",
+    "kimi.com",
+    "moonshot.cn"
+  ],
+  "statements": [
+    "^月之暗面",
+    "北京月之暗面"
+  ]
+}

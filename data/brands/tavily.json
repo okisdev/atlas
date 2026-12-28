@@ -1,0 +1,14 @@
+{
+  "name": "Tavily",
+  "zh": "Tavily",
+  "zhHant": "Tavily",
+  "category": "ai",
+  "type": "ai",
+  "about": "搜索接口",
+  "domains": [
+    "tavily.com"
+  ],
+  "statements": [
+    "^TAVILY"
+  ]
+}

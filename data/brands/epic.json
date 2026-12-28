@@ -1,0 +1,18 @@
+{
+  "name": "Epic Games",
+  "zh": "Epic Games",
+  "zhHant": "Epic Games",
+  "category": "gaming",
+  "type": "gaming",
+  "domains": [
+    "easy.ac",
+    "easyanticheat.net",
+    "epicgames.com",
+    "epicgames.dev",
+    "fortnite.com",
+    "unrealengine.com"
+  ],
+  "statements": [
+    "^EPIC ?GAMES"
+  ]
+}

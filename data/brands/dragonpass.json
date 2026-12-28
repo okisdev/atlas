@@ -1,0 +1,18 @@
+{
+  "name": "DragonPass",
+  "zh": "龙腾出行",
+  "zhHant": "龍騰出行",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场贵宾室",
+  "domains": [
+    "dragonpass.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^DRAGONPASS\\b",
+    "^龙腾出行(?!.*(停车|车场))"
+  ]
+}

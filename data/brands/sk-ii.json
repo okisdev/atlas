@@ -1,0 +1,19 @@
+{
+  "name": "SK-II",
+  "zh": "SK-II",
+  "zhHant": "SK-II",
+  "owner": "procter-gamble",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "sk-ii.com",
+    "sk-ii.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SK-?II\\b"
+  ]
+}

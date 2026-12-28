@@ -1,0 +1,16 @@
+{
+  "name": "m:tel Bosnia and Herzegovina",
+  "zh": "m:tel Bosnia and Herzegovina",
+  "zhHant": "m:tel Bosnia and Herzegovina",
+  "owner": "telekom-srbija",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "波斯尼亚和黑塞哥维那的运营商",
+  "aliases": [
+    "Telekom Srpske",
+    "Telekomunikacije Republike Srpske"
+  ],
+  "domains": [
+    "mtel.ba"
+  ]
+}

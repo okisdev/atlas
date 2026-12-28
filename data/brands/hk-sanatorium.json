@@ -1,0 +1,22 @@
+{
+  "name": "Hong Kong Sanatorium & Hospital",
+  "zh": "养和医院",
+  "zhHant": "養和醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "香港的私立医院",
+  "aliases": [
+    "养和医疗"
+  ],
+  "domains": [
+    "hksh-hospital.com",
+    "hksh.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HONG ?KONG ?SANATORIUM ?& ?HOSPITAL\\b",
+    "^养和医院"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Ko-fi",
+  "zh": "Ko-fi",
+  "zhHant": "Ko-fi",
+  "category": "social",
+  "type": "social",
+  "about": "创作者赞助",
+  "domains": [
+    "ko-fi.com"
+  ],
+  "statements": [
+    "^KO-?FI"
+  ]
+}

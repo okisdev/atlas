@@ -1,0 +1,17 @@
+{
+  "name": "Fairway Market",
+  "zh": "Fairway Market",
+  "zhHant": "Fairway Market",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "纽约的超市",
+  "domains": [
+    "fairwaymarket.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FAIRWAY ?MARKET\\b"
+  ]
+}

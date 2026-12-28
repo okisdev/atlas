@@ -1,0 +1,14 @@
+{
+  "name": "Uxin",
+  "zh": "优信",
+  "zhHant": "優信",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "汽车交易",
+  "domains": [
+    "xin.com"
+  ],
+  "statements": [
+    "^优信(二手车|集团)"
+  ]
+}

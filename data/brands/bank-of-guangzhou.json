@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Guangzhou",
+  "zh": "广州银行",
+  "zhHant": "廣州銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "gzcb.com.cn"
+  ],
+  "statements": [
+    "^BANK ?OF ?GUANGZHOU\\b",
+    "^广州银行"
+  ]
+}

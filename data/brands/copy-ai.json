@@ -1,0 +1,14 @@
+{
+  "name": "Copy.ai",
+  "zh": "Copy.ai",
+  "zhHant": "Copy.ai",
+  "category": "ai",
+  "type": "ai",
+  "about": "文案写作",
+  "domains": [
+    "copy.ai"
+  ],
+  "statements": [
+    "^COPY\\.AI\\b"
+  ]
+}

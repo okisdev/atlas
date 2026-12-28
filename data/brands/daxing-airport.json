@@ -1,0 +1,21 @@
+{
+  "name": "Beijing Daxing International Airport",
+  "zh": "北京大兴国际机场",
+  "zhHant": "北京大興國際機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场",
+  "aliases": [
+    "大兴机场"
+  ],
+  "domains": [
+    "bdia.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^BEIJING ?DAXING ?INTERNATIONAL ?AIRPORT\\b",
+    "^北京大兴国际机场(?!.*(停车|车场))"
+  ]
+}

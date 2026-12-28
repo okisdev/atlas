@@ -1,0 +1,19 @@
+{
+  "name": "Sunlogin",
+  "zh": "向日葵远程控制",
+  "zhHant": "向日葵遠程控制",
+  "category": "productivity",
+  "type": "software",
+  "about": "远程控制与花生壳",
+  "aliases": [
+    "贝锐",
+    "花生壳"
+  ],
+  "domains": [
+    "oray.com",
+    "sunlogin.oray.com"
+  ],
+  "statements": [
+    "^(上海)?贝锐"
+  ]
+}

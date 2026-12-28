@@ -1,0 +1,17 @@
+{
+  "name": "Aimer",
+  "zh": "爱慕",
+  "zhHant": "愛慕",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣",
+  "domains": [
+    "aimer.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^爱慕(内衣|官方|股份)"
+  ]
+}

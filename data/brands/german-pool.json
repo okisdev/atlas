@@ -1,0 +1,18 @@
+{
+  "name": "German Pool",
+  "zh": "德国宝",
+  "zhHant": "德國寶",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "香港的家电",
+  "domains": [
+    "germanpool.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^GERMAN ?POOL\\b",
+    "^德国宝"
+  ]
+}

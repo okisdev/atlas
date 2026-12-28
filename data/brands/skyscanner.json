@@ -1,0 +1,15 @@
+{
+  "name": "Skyscanner",
+  "zh": "天巡",
+  "zhHant": "天巡",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "机票比价",
+  "domains": [
+    "skyscanner.com",
+    "skyscanner.net"
+  ],
+  "statements": [
+    "^SKYSCANNER\\b"
+  ]
+}

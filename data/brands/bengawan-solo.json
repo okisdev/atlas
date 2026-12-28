@@ -1,0 +1,17 @@
+{
+  "name": "Bengawan Solo",
+  "zh": "Bengawan Solo",
+  "zhHant": "Bengawan Solo",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "新加坡的糕点",
+  "domains": [
+    "bengawansolo.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^BENGAWAN ?SOLO\\b"
+  ]
+}

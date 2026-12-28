@@ -1,0 +1,19 @@
+{
+  "name": "Kohler",
+  "zh": "科勒",
+  "zhHant": "科勒",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "卫浴",
+  "domains": [
+    "kohler.com",
+    "kohler.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^KOHLER\\b",
+    "^科勒(卫浴|官方|中国)"
+  ]
+}

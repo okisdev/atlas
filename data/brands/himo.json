@@ -1,0 +1,20 @@
+{
+  "name": "HIMO",
+  "zh": "海马体照相馆",
+  "zhHant": "海馬體照相館",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "照相馆",
+  "aliases": [
+    "海马体"
+  ],
+  "domains": [
+    "haimati.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^海马体照相馆"
+  ]
+}

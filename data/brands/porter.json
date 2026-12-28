@@ -1,0 +1,15 @@
+{
+  "name": "Porter Airlines",
+  "zh": "波特航空",
+  "zhHant": "波特航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "flyporter.com"
+  ],
+  "statements": [
+    "^PORTER ?AIRLINES\\b",
+    "^波特航空"
+  ]
+}

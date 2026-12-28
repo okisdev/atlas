@@ -1,0 +1,11 @@
+{
+  "name": "Nebula",
+  "zh": "Nebula",
+  "zhHant": "Nebula",
+  "category": "video",
+  "type": "streaming",
+  "about": "创作者视频",
+  "domains": [
+    "nebula.tv"
+  ]
+}

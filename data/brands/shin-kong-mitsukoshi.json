@@ -1,0 +1,18 @@
+{
+  "name": "Shin Kong Mitsukoshi",
+  "zh": "新光三越",
+  "zhHant": "新光三越",
+  "category": "shopping",
+  "type": "mall",
+  "about": "台湾的百货",
+  "domains": [
+    "skm.com.tw"
+  ],
+  "regions": [
+    "tw"
+  ],
+  "statements": [
+    "^SHIN ?KONG ?MITSUKOSHI\\b",
+    "^新光三越(?!.*(停车|车场))"
+  ]
+}

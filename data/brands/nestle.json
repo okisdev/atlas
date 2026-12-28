@@ -1,0 +1,20 @@
+{
+  "name": "Nestlé",
+  "zh": "雀巢",
+  "zhHant": "雀巢",
+  "owner": "nestle",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "食品",
+  "domains": [
+    "nestle.com",
+    "nestle.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^NESTL[EÉ]\\b",
+    "^雀巢"
+  ]
+}

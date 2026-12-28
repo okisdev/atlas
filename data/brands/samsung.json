@@ -1,0 +1,19 @@
+{
+  "name": "Samsung",
+  "zh": "三星",
+  "zhHant": "三星",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "手机和家电",
+  "domains": [
+    "samsung.com",
+    "samsung.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SAMSUNG\\b",
+    "^三星(官方|电子|旗舰)"
+  ]
+}

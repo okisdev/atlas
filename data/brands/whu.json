@@ -1,0 +1,18 @@
+{
+  "name": "Wuhan University",
+  "zh": "武汉大学",
+  "zhHant": "武漢大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "whu.edu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^WUHAN ?UNIVERSITY\\b",
+    "^武汉大学(?!.*(出版|医院|附属))"
+  ]
+}

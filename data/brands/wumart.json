@@ -1,0 +1,14 @@
+{
+  "name": "Wumart",
+  "zh": "物美",
+  "zhHant": "物美",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "超市",
+  "domains": [
+    "wumart.com"
+  ],
+  "statements": [
+    "^物美(超市|商业|大卖场)"
+  ]
+}

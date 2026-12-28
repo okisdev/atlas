@@ -1,0 +1,14 @@
+{
+  "name": "Turso",
+  "zh": "Turso",
+  "zhHant": "Turso",
+  "category": "developer",
+  "type": "software",
+  "about": "数据库",
+  "domains": [
+    "turso.tech"
+  ],
+  "statements": [
+    "^TURSO"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "COS",
+  "zh": "COS",
+  "zhHant": "COS",
+  "owner": "hm-group",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "cos.com"
+  ],
+  "statements": [
+    "^COS (HK|STORE|STOCK)"
+  ]
+}

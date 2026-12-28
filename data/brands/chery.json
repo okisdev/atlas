@@ -1,0 +1,18 @@
+{
+  "name": "Chery",
+  "zh": "奇瑞汽车",
+  "zhHant": "奇瑞汽車",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "chery.cn",
+    "cheryinternational.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^奇瑞"
+  ]
+}

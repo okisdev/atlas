@@ -1,0 +1,20 @@
+{
+  "name": "Tencent Meeting",
+  "zh": "腾讯会议",
+  "zhHant": "騰訊會議",
+  "owner": "tencent",
+  "category": "productivity",
+  "type": "software",
+  "about": "视频会议",
+  "aliases": [
+    "VooV Meeting"
+  ],
+  "domains": [
+    "meeting.tencent.com",
+    "voovmeeting.com"
+  ],
+  "statements": [
+    "^TENCENT ?MEETING\\b",
+    "^腾讯会议"
+  ]
+}

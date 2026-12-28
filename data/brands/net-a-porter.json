@@ -1,0 +1,15 @@
+{
+  "name": "Net-a-Porter",
+  "zh": "颇特女士",
+  "zhHant": "頗特女士",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品电商",
+  "domains": [
+    "net-a-porter.com"
+  ],
+  "statements": [
+    "^NET-A-PORTER\\b",
+    "^颇特女士"
+  ]
+}

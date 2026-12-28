@@ -1,0 +1,14 @@
+{
+  "name": "SimpliSafe",
+  "zh": "SimpliSafe",
+  "zhHant": "SimpliSafe",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "家庭安防",
+  "domains": [
+    "simplisafe.com"
+  ],
+  "statements": [
+    "^SIMPLISAFE"
+  ]
+}

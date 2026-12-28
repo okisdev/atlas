@@ -1,0 +1,16 @@
+{
+  "name": "MTT Russia",
+  "zh": "MTT 俄罗斯",
+  "zhHant": "MTT 俄羅斯",
+  "owner": "mts-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的虚拟运营商",
+  "aliases": [
+    "МТТ",
+    "Multiregional TransitTelecom"
+  ],
+  "domains": [
+    "mtt.ru"
+  ]
+}

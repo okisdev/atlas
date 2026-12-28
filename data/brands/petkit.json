@@ -1,0 +1,23 @@
+{
+  "name": "PETKIT",
+  "zh": "小佩",
+  "zhHant": "小佩",
+  "category": "lifestyle",
+  "type": "pet",
+  "about": "智能宠物用品",
+  "domains": [
+    "api.petktasia.com",
+    "file.petktasia.com",
+    "petkit-cloud-storage-1-prod-sg.oss-ap-southeast-1.aliyuncs.com",
+    "petkit-cloud-storage-7-prod-sg.oss-ap-southeast-1.aliyuncs.com",
+    "petkit.cn",
+    "petkit.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^PETKIT",
+    "^小佩"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      {
+        "note": "nodejs.org serves its site and its dist from one host.",
+        "rules": [
+          "DOMAIN,nodejs.org"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Shopify",
+  "zh": "Shopify",
+  "zhHant": "Shopify",
+  "category": "productivity",
+  "type": "software",
+  "about": "开店工具",
+  "domains": [
+    "shopify.com"
+  ],
+  "statements": [
+    "^SHOPIFY\\*"
+  ]
+}

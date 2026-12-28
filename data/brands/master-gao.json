@@ -1,0 +1,15 @@
+{
+  "name": "Master Gao",
+  "zh": "高大师",
+  "zhHant": "高大師",
+  "category": "lifestyle",
+  "type": "bar",
+  "about": "酒吧",
+  "aliases": [
+    "精酿啤酒"
+  ],
+  "statements": [
+    "^MASTER ?GAO\\b",
+    "^高大师"
+  ]
+}

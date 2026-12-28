@@ -1,0 +1,17 @@
+{
+  "name": "Wetherspoon",
+  "zh": "Wetherspoon",
+  "zhHant": "Wetherspoon",
+  "category": "lifestyle",
+  "type": "bar",
+  "about": "英国的酒吧",
+  "domains": [
+    "jdwetherspoon.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^WETHERSPOON\\b"
+  ]
+}

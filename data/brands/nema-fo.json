@@ -1,0 +1,15 @@
+{
+  "name": "Nema",
+  "zh": "Nema",
+  "zhHant": "Nema",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "法罗群岛的运营商",
+  "aliases": [
+    "Hey",
+    "Vodafone Faroe Islands"
+  ],
+  "domains": [
+    "nema.fo"
+  ]
+}

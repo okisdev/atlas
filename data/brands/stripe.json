@@ -1,0 +1,17 @@
+{
+  "name": "Stripe",
+  "zh": "Stripe",
+  "zhHant": "Stripe",
+  "category": "finance",
+  "type": "software",
+  "about": "收款和公司注册",
+  "domains": [
+    "link.com",
+    "stripe.com",
+    "stripe.network",
+    "stripecdn.com"
+  ],
+  "statements": [
+    "^Stripe Inc"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Abercrombie & Fitch",
+  "zh": "Abercrombie & Fitch",
+  "zhHant": "Abercrombie & Fitch",
+  "owner": "abercrombie",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的休闲服饰",
+  "aliases": [
+    "A&F"
+  ],
+  "domains": [
+    "abercrombie.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ABERCROMBIE"
+  ]
+}

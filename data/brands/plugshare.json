@@ -1,0 +1,14 @@
+{
+  "name": "PlugShare",
+  "zh": "PlugShare",
+  "zhHant": "PlugShare",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "充电站地图",
+  "domains": [
+    "plugshare.com"
+  ],
+  "statements": [
+    "^PLUGSHARE\\b"
+  ]
+}

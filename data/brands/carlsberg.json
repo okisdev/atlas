@@ -1,0 +1,16 @@
+{
+  "name": "Carlsberg",
+  "zh": "嘉士伯",
+  "zhHant": "嘉士伯",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "啤酒",
+  "domains": [
+    "carlsberg.com",
+    "carlsberggroup.com"
+  ],
+  "statements": [
+    "^CARLSBERG\\b",
+    "^嘉士伯"
+  ]
+}

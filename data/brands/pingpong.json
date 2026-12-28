@@ -1,0 +1,11 @@
+{
+  "name": "PingPong",
+  "zh": "PingPong 支付",
+  "zhHant": "PingPong 支付",
+  "category": "finance",
+  "type": "payment",
+  "about": "跨境收付",
+  "domains": [
+    "pingpongx.com"
+  ]
+}

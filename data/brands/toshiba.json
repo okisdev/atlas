@@ -1,0 +1,14 @@
+{
+  "name": "Toshiba",
+  "zh": "东芝",
+  "zhHant": "東芝",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "家电",
+  "domains": [
+    "toshiba.com"
+  ],
+  "statements": [
+    "^TOSHIBA"
+  ]
+}

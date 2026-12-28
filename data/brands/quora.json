@@ -1,0 +1,11 @@
+{
+  "name": "Quora",
+  "zh": "Quora",
+  "zhHant": "Quora",
+  "category": "social",
+  "type": "social",
+  "about": "问答社区",
+  "domains": [
+    "quora.com"
+  ]
+}

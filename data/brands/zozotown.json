@@ -1,0 +1,20 @@
+{
+  "name": "ZOZOTOWN",
+  "zh": "ZOZOTOWN",
+  "zhHant": "ZOZOTOWN",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "日本的服装电商",
+  "aliases": [
+    "ZOZO"
+  ],
+  "domains": [
+    "zozo.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ZOZO"
+  ]
+}

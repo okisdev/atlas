@@ -1,0 +1,22 @@
+{
+  "name": "JD Logistics",
+  "zh": "京东物流",
+  "zhHant": "京東物流",
+  "owner": "jd",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递",
+  "aliases": [
+    "京东快递"
+  ],
+  "domains": [
+    "jdl.cn",
+    "jdl.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "京邦达"
+  ]
+}

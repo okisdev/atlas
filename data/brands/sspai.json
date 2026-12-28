@@ -1,0 +1,14 @@
+{
+  "name": "SSPAI",
+  "zh": "少数派",
+  "zhHant": "少數派",
+  "category": "news",
+  "type": "software",
+  "about": "数字生活媒体",
+  "domains": [
+    "sspai.com"
+  ],
+  "statements": [
+    "^少数派"
+  ]
+}

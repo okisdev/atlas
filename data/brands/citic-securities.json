@@ -1,0 +1,16 @@
+{
+  "name": "CITIC Securities",
+  "zh": "中信证券",
+  "zhHant": "中信證券",
+  "owner": "citic",
+  "category": "finance",
+  "type": "broker",
+  "about": "券商",
+  "domains": [
+    "citics.com"
+  ],
+  "statements": [
+    "^CITIC ?SECURITIES\\b",
+    "^中信证券"
+  ]
+}

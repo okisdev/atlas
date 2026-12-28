@@ -1,0 +1,15 @@
+{
+  "name": "Qichacha",
+  "zh": "企查查",
+  "zhHant": "企查查",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "企业信息查询",
+  "domains": [
+    "qcc.com"
+  ],
+  "statements": [
+    "^QICHACHA\\b",
+    "^企查查"
+  ]
+}

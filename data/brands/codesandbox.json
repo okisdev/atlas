@@ -1,0 +1,14 @@
+{
+  "name": "CodeSandbox",
+  "zh": "CodeSandbox",
+  "zhHant": "CodeSandbox",
+  "category": "developer",
+  "type": "software",
+  "about": "在线编程",
+  "domains": [
+    "codesandbox.io"
+  ],
+  "statements": [
+    "^CODESANDBOX\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "28Car",
+  "zh": "28Car",
+  "zhHant": "28Car",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "香港的二手车",
+  "domains": [
+    "28car.com"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

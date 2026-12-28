@@ -1,0 +1,18 @@
+{
+  "name": "APA Hotel",
+  "zh": "APA 酒店",
+  "zhHant": "APA 酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "日本的商务酒店",
+  "domains": [
+    "apahotel.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^APA ?HOTEL",
+    "^アパホテル"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Telkom Kenya",
+  "zh": "Telkom 肯尼亚",
+  "zhHant": "Telkom 肯尼亞",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "肯尼亚的运营商",
+  "aliases": [
+    "Orange Kenya"
+  ],
+  "domains": [
+    "telkom.co.ke"
+  ]
+}

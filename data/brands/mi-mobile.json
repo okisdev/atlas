@@ -1,0 +1,15 @@
+{
+  "name": "Xiaomi Mobile",
+  "zh": "小米移动",
+  "zhHant": "小米移動",
+  "owner": "xiaomi",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "内地的虚拟运营商",
+  "aliases": [
+    "Mi Mobile"
+  ],
+  "domains": [
+    "10046.mi.com"
+  ]
+}

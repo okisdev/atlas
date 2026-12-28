@@ -1,0 +1,17 @@
+{
+  "name": "Blue Moon",
+  "zh": "蓝月亮",
+  "zhHant": "藍月亮",
+  "category": "shopping",
+  "type": "household",
+  "about": "洗衣液",
+  "domains": [
+    "bluemoon.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^蓝月亮(官方|集团|\\(中国)"
+  ]
+}

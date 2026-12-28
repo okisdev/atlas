@@ -1,0 +1,17 @@
+{
+  "name": "Harbor Freight",
+  "zh": "Harbor Freight",
+  "zhHant": "Harbor Freight",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "美国的工具店",
+  "domains": [
+    "harborfreight.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^HARBOR ?FREIGHT\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "OTTO",
+  "zh": "OTTO",
+  "zhHant": "OTTO",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "德国的网购",
+  "domains": [
+    "otto.de"
+  ],
+  "regions": [
+    "de"
+  ]
+}

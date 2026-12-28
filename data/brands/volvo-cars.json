@@ -1,0 +1,20 @@
+{
+  "name": "Volvo Cars",
+  "zh": "沃尔沃汽车",
+  "zhHant": "富豪汽車",
+  "owner": "geely",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "volvocars.com",
+    "volvocars.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^VOLVO CARS",
+    "^沃尔沃汽车"
+  ]
+}

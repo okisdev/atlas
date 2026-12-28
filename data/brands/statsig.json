@@ -1,0 +1,14 @@
+{
+  "name": "Statsig",
+  "zh": "Statsig",
+  "zhHant": "Statsig",
+  "category": "developer",
+  "type": "software",
+  "about": "实验平台",
+  "domains": [
+    "statsig.com"
+  ],
+  "statements": [
+    "^STATSIG\\b"
+  ]
+}

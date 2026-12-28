@@ -1,0 +1,14 @@
+{
+  "name": "Sprintax",
+  "zh": "Sprintax",
+  "zhHant": "Sprintax",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "留学生报税",
+  "domains": [
+    "sprintax.com"
+  ],
+  "statements": [
+    "^SPRINTAX\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Chunyu Doctor",
+  "zh": "春雨医生",
+  "zhHant": "春雨醫生",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "网上问诊",
+  "domains": [
+    "chunyuyisheng.com"
+  ],
+  "statements": [
+    "^CHUNYU ?DOCTOR\\b",
+    "^春雨医生"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Groupon",
+  "zh": "Groupon",
+  "zhHant": "Groupon",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "团购",
+  "domains": [
+    "groupon.com"
+  ],
+  "statements": [
+    "^GROUPON"
+  ]
+}

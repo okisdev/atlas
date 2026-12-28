@@ -1,0 +1,15 @@
+{
+  "name": "Suica",
+  "zh": "西瓜卡",
+  "zhHant": "西瓜卡",
+  "owner": "jr-east",
+  "category": "finance",
+  "type": "payment",
+  "about": "日本的交通卡",
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(モバイル)?SUICA"
+  ]
+}

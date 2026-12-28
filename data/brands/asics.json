@@ -1,0 +1,19 @@
+{
+  "name": "ASICS",
+  "zh": "亚瑟士",
+  "zhHant": "亞瑟士",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋",
+  "domains": [
+    "asics.com",
+    "asics.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ASICS\\b",
+    "^亚瑟士"
+  ]
+}

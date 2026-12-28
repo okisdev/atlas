@@ -1,0 +1,17 @@
+{
+  "name": "Olive Garden",
+  "zh": "Olive Garden",
+  "zhHant": "Olive Garden",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的意大利菜",
+  "domains": [
+    "olivegarden.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^OLIVE GARDEN"
+  ]
+}

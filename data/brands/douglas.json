@@ -1,0 +1,14 @@
+{
+  "name": "Douglas",
+  "zh": "道格拉斯",
+  "zhHant": "道格拉斯",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "德国的美妆",
+  "domains": [
+    "douglas.de"
+  ],
+  "regions": [
+    "de"
+  ]
+}

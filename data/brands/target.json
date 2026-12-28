@@ -1,0 +1,14 @@
+{
+  "name": "Target",
+  "zh": "塔吉特",
+  "zhHant": "塔吉特",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国连锁百货超市",
+  "domains": [
+    "target.com"
+  ],
+  "statements": [
+    "^TARGET\\b"
+  ]
+}

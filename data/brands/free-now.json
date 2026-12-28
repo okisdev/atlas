@@ -1,0 +1,15 @@
+{
+  "name": "FREENOW",
+  "zh": "FREENOW",
+  "zhHant": "FREENOW",
+  "owner": "lyft",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "欧洲的打车",
+  "domains": [
+    "free-now.com"
+  ],
+  "statements": [
+    "^FREE ?NOW"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tanyu",
+  "zh": "探鱼",
+  "zhHant": "探魚",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "烤鱼",
+  "statements": [
+    "^探鱼"
+  ]
+}

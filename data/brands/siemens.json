@@ -1,0 +1,20 @@
+{
+  "name": "Siemens",
+  "zh": "西门子",
+  "zhHant": "西門子",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "工业与家电",
+  "domains": [
+    "siemens-home.bsh-group.com",
+    "siemens.com",
+    "siemens.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SIEMENS\\b",
+    "^西门子"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Azimuth",
+  "zh": "Azimuth",
+  "zhHant": "Azimuth",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "俄罗斯的航空公司",
+  "domains": [
+    "azimuth.ru"
+  ]
+}

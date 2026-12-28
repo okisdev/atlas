@@ -1,0 +1,14 @@
+{
+  "name": "Lightricks",
+  "zh": "Lightricks",
+  "zhHant": "Lightricks",
+  "category": "productivity",
+  "type": "software",
+  "about": "修图",
+  "domains": [
+    "lightricks.com"
+  ],
+  "statements": [
+    "^LIGHTRICKS\\b"
+  ]
+}

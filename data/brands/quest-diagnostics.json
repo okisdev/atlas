@@ -1,0 +1,17 @@
+{
+  "name": "Quest Diagnostics",
+  "zh": "Quest Diagnostics",
+  "zhHant": "Quest Diagnostics",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "美国的医学检验",
+  "domains": [
+    "questdiagnostics.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^QUEST DIAG"
+  ]
+}

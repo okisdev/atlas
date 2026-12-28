@@ -1,0 +1,14 @@
+{
+  "name": "Babycare",
+  "zh": "Babycare",
+  "zhHant": "Babycare",
+  "category": "shopping",
+  "type": "baby",
+  "about": "母婴用品",
+  "domains": [
+    "babycare.com"
+  ],
+  "statements": [
+    "^BABYCARE\\b"
+  ]
+}

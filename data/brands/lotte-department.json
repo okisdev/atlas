@@ -1,0 +1,18 @@
+{
+  "name": "Lotte Department Store",
+  "zh": "乐天百货",
+  "zhHant": "樂天百貨",
+  "category": "shopping",
+  "type": "mall",
+  "about": "韩国的百货",
+  "domains": [
+    "lotteshopping.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^LOTTE ?DEPARTMENT ?STORE\\b",
+    "^乐天百货(?!.*(停车|车场))"
+  ]
+}

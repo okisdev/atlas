@@ -1,0 +1,16 @@
+{
+  "name": "Ooredoo Tunisia",
+  "zh": "Ooredoo 突尼斯",
+  "zhHant": "Ooredoo 突尼西亞",
+  "owner": "ooredoo-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "突尼斯的运营商",
+  "aliases": [
+    "Tunisiana",
+    "Ooredoo Tunisie"
+  ],
+  "domains": [
+    "ooredoo.tn"
+  ]
+}

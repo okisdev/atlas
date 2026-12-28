@@ -1,0 +1,15 @@
+{
+  "name": "Metfone",
+  "zh": "Metfone",
+  "zhHant": "Metfone",
+  "owner": "viettel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "柬埔寨的运营商",
+  "aliases": [
+    "Viettel Cambodia"
+  ],
+  "domains": [
+    "metfone.com.kh"
+  ]
+}

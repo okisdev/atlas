@@ -1,0 +1,12 @@
+{
+  "name": "Mehood Hotel",
+  "zh": "美豪酒店",
+  "zhHant": "美豪酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "中端酒店",
+  "statements": [
+    "^MEHOOD ?HOTEL\\b",
+    "^美豪酒店(?!.*(停车|车场))"
+  ]
+}

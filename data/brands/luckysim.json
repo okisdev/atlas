@@ -1,0 +1,16 @@
+{
+  "name": "LuckySIM",
+  "zh": "LuckySIM",
+  "zhHant": "LuckySIM",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港的虚拟运营商",
+  "aliases": [
+    "Amoeba",
+    "Lucky2",
+    "Call2Love"
+  ],
+  "domains": [
+    "luckysim.com.hk"
+  ]
+}

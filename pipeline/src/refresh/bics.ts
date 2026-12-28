@@ -13,7 +13,7 @@ interface OtherName {
 }
 type Name = Omit<Institution, 'lei'>;
 
-const root = join(data, 'bics');
+const root = join(data, 'generated/bics');
 const page = 'https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files';
 const records = 'https://api.gleif.org/api/v1/lei-records?page%5Bsize%5D=200&filter%5Blei%5D=';
 const batch = 200;
@@ -110,6 +110,6 @@ if (import.meta.main) {
   mkdirSync(root, { recursive: true });
   for (const file of files) if (!territories.has(file.slice(0, 2))) rmSync(join(root, file));
   for (const [region, entries] of territories) writeFileSync(join(root, `${region}.json`), fileOf(entries));
-  writeFileSync(join(data, 'bics.json'), `${JSON.stringify({ date })}\n`);
+  writeFileSync(join(data, 'generated/bics.json'), `${JSON.stringify({ date })}\n`);
   console.log(`${date}: ${total} codes in ${territories.size} territories, ${before} before.`);
 }

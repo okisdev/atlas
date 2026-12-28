@@ -1,0 +1,17 @@
+{
+  "name": "OfferUp",
+  "zh": "OfferUp",
+  "zhHant": "OfferUp",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "美国的二手交易",
+  "domains": [
+    "offerup.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^OFFERUP\\b"
+  ]
+}

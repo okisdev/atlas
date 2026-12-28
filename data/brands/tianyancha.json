@@ -1,0 +1,15 @@
+{
+  "name": "Tianyancha",
+  "zh": "天眼查",
+  "zhHant": "天眼查",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "企业信息查询",
+  "domains": [
+    "tianyancha.com"
+  ],
+  "statements": [
+    "^TIANYANCHA\\b",
+    "^天眼查"
+  ]
+}

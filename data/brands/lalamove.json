@@ -1,0 +1,15 @@
+{
+  "name": "Lalamove",
+  "zh": "啦啦快送",
+  "zhHant": "啦啦快送",
+  "owner": "lalatech",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "同城货运",
+  "domains": [
+    "lalamove.com"
+  ],
+  "statements": [
+    "^LALAMOVE"
+  ]
+}

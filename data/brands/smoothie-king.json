@@ -1,0 +1,14 @@
+{
+  "name": "Smoothie King",
+  "zh": "Smoothie King",
+  "zhHant": "Smoothie King",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "果昔",
+  "domains": [
+    "smoothieking.com"
+  ],
+  "statements": [
+    "^SMOOTHIE ?KING\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Ikyu",
+  "zh": "一休",
+  "zhHant": "一休",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "日本的酒店预订",
+  "domains": [
+    "ikyu.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

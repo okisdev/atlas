@@ -1,0 +1,14 @@
+{
+  "name": "Trader Joe's",
+  "zh": "Trader Joe's",
+  "zhHant": "Trader Joe's",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国连锁超市",
+  "domains": [
+    "traderjoes.com"
+  ],
+  "statements": [
+    "^TRADER JOE"
+  ]
+}

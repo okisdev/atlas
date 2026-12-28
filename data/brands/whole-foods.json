@@ -1,0 +1,20 @@
+{
+  "name": "Whole Foods Market",
+  "zh": "全食超市",
+  "zhHant": "全食超市",
+  "owner": "amazon",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "亚马逊旗下的有机超市",
+  "aliases": [
+    "WHOLEFDS",
+    "Whole Foods"
+  ],
+  "domains": [
+    "wholefoodsmarket.com"
+  ],
+  "statements": [
+    "^WHOLEFDS",
+    "^WHOLE ?FOODS"
+  ]
+}

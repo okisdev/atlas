@@ -1,0 +1,17 @@
+{
+  "name": "Liberty London",
+  "zh": "Liberty London",
+  "zhHant": "Liberty London",
+  "category": "shopping",
+  "type": "mall",
+  "about": "英国的百货",
+  "domains": [
+    "libertylondon.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^LIBERTY ?LONDON\\b"
+  ]
+}

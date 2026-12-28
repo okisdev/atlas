@@ -1,0 +1,15 @@
+{
+  "name": "Zhishixingqiu",
+  "zh": "知识星球",
+  "zhHant": "知識星球",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "付费社群",
+  "domains": [
+    "zsxq.com"
+  ],
+  "statements": [
+    "^ZHISHIXINGQIU\\b",
+    "^知识星球"
+  ]
+}

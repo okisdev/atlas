@@ -1,0 +1,17 @@
+{
+  "name": "IHOP",
+  "zh": "IHOP",
+  "zhHant": "IHOP",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的松饼早餐",
+  "domains": [
+    "ihop.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^IHOP\\b"
+  ]
+}

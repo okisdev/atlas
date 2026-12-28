@@ -1,0 +1,14 @@
+{
+  "name": "Huishang Bank",
+  "zh": "徽商银行",
+  "zhHant": "徽商銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "hsbank.com.cn"
+  ],
+  "statements": [
+    "^HUISHANG ?BANK\\b",
+    "^徽商银行"
+  ]
+}

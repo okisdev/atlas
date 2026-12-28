@@ -1,0 +1,18 @@
+{
+  "name": "Langham Place",
+  "zh": "朗豪坊",
+  "zhHant": "朗豪坊",
+  "category": "shopping",
+  "type": "mall",
+  "about": "香港的商场",
+  "domains": [
+    "langhamplace.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^LANGHAM ?PLACE\\b",
+    "^朗豪坊(?!.*(停车|车场))"
+  ]
+}

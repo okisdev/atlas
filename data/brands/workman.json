@@ -1,0 +1,17 @@
+{
+  "name": "Workman",
+  "zh": "沃客曼",
+  "zhHant": "沃客曼",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日本的工装",
+  "domains": [
+    "workman.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ワークマン"
+  ]
+}

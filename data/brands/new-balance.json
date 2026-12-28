@@ -1,0 +1,18 @@
+{
+  "name": "New Balance",
+  "zh": "新百伦",
+  "zhHant": "新百倫",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋服",
+  "domains": [
+    "newbalance.com",
+    "newbalance.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^NEW BALANCE"
+  ]
+}

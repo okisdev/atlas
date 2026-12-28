@@ -1,0 +1,14 @@
+{
+  "name": "AION",
+  "zh": "埃安",
+  "zhHant": "埃安",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "aliases": [
+    "广汽埃安"
+  ],
+  "statements": [
+    "^(广汽)?埃安"
+  ]
+}

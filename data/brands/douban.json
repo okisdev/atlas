@@ -1,0 +1,15 @@
+{
+  "name": "Douban",
+  "zh": "豆瓣",
+  "zhHant": "豆瓣",
+  "category": "social",
+  "type": "social",
+  "about": "书影音社区",
+  "domains": [
+    "douban.com",
+    "doubanio.com"
+  ],
+  "statements": [
+    "^豆瓣"
+  ]
+}

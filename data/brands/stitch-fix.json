@@ -1,0 +1,14 @@
+{
+  "name": "Stitch Fix",
+  "zh": "Stitch Fix",
+  "zhHant": "Stitch Fix",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装订阅",
+  "domains": [
+    "stitchfix.com"
+  ],
+  "statements": [
+    "^STITCH ?FIX\\b"
+  ]
+}

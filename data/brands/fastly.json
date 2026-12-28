@@ -1,0 +1,12 @@
+{
+  "name": "Fastly",
+  "zh": "Fastly",
+  "zhHant": "Fastly",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "fastly-edge.com",
+    "fastly.net",
+    "fastlylb.net"
+  ]
+}

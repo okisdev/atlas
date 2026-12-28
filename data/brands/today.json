@@ -1,0 +1,14 @@
+{
+  "name": "Today",
+  "zh": "Today 便利店",
+  "zhHant": "Today 便利店",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "武汉的便利店",
+  "domains": [
+    "today36524.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

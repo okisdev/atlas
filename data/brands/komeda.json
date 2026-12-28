@@ -1,0 +1,18 @@
+{
+  "name": "Komeda's Coffee",
+  "zh": "客美多咖啡",
+  "zhHant": "客美多咖啡",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "日本的咖啡",
+  "domains": [
+    "komeda.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^KOMEDA'?S ?COFFEE\\b",
+    "^客美多咖啡"
+  ]
+}

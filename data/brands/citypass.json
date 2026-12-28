@@ -1,0 +1,14 @@
+{
+  "name": "CityPASS",
+  "zh": "CityPASS",
+  "zhHant": "CityPASS",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "景点通票",
+  "domains": [
+    "citypass.com"
+  ],
+  "statements": [
+    "^CITYPASS"
+  ]
+}

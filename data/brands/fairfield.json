@@ -1,0 +1,13 @@
+{
+  "name": "Fairfield by Marriott",
+  "zh": "万枫酒店",
+  "zhHant": "萬楓酒店",
+  "owner": "marriott",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "万豪旗下的酒店",
+  "statements": [
+    "^FAIRFIELD (INN|BY)",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*万枫酒店"
+  ]
+}

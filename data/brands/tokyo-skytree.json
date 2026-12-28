@@ -1,0 +1,17 @@
+{
+  "name": "Tokyo Skytree",
+  "zh": "东京晴空塔",
+  "zhHant": "東京晴空塔",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "东京的观景台",
+  "domains": [
+    "tokyo-skytree.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^TOKYO SKYTREE"
+  ]
+}

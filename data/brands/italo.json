@@ -1,0 +1,18 @@
+{
+  "name": "Italo",
+  "zh": "Italo",
+  "zhHant": "Italo",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "意大利的高铁",
+  "domains": [
+    "italotreno.com",
+    "italotreno.it"
+  ],
+  "regions": [
+    "it"
+  ],
+  "statements": [
+    "^ITALO\\b"
+  ]
+}

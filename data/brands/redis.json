@@ -1,0 +1,15 @@
+{
+  "name": "Redis",
+  "zh": "Redis",
+  "zhHant": "Redis",
+  "category": "developer",
+  "type": "software",
+  "about": "数据库",
+  "domains": [
+    "redis.com",
+    "redis.io"
+  ],
+  "statements": [
+    "^REDIS\\b"
+  ]
+}

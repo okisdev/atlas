@@ -1,0 +1,16 @@
+{
+  "name": "Eucerin",
+  "zh": "优色林",
+  "zhHant": "優色林",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "eucerin.com",
+    "eucerinus.com"
+  ],
+  "statements": [
+    "^EUCERIN\\b",
+    "^优色林"
+  ]
+}

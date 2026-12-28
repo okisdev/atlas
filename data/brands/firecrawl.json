@@ -1,0 +1,14 @@
+{
+  "name": "Firecrawl",
+  "zh": "Firecrawl",
+  "zhHant": "Firecrawl",
+  "category": "ai",
+  "type": "ai",
+  "about": "网页抓取",
+  "domains": [
+    "firecrawl.dev"
+  ],
+  "statements": [
+    "^FIRECRAWL"
+  ]
+}

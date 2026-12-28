@@ -1,0 +1,17 @@
+{
+  "name": "Moonpig",
+  "zh": "Moonpig",
+  "zhHant": "Moonpig",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "英国的贺卡",
+  "domains": [
+    "moonpig.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^MOONPIG\\b"
+  ]
+}

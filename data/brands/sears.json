@@ -1,0 +1,17 @@
+{
+  "name": "Sears",
+  "zh": "西尔斯",
+  "zhHant": "西爾斯",
+  "category": "shopping",
+  "type": "mall",
+  "about": "美国的百货",
+  "domains": [
+    "sears.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SEARS (ROE|HOME|\\d)"
+  ]
+}

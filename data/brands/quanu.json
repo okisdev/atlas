@@ -1,0 +1,17 @@
+{
+  "name": "QuanU",
+  "zh": "全友家居",
+  "zhHant": "全友家居",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "家具",
+  "domains": [
+    "quanyou.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^全友家居"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Priceline Pharmacy",
+  "zh": "Priceline Pharmacy",
+  "zhHant": "Priceline Pharmacy",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "澳大利亚的药店",
+  "domains": [
+    "priceline.com.au"
+  ],
+  "regions": [
+    "au"
+  ],
+  "statements": [
+    "^PRICELINE PHARM"
+  ]
+}

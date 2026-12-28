@@ -1,0 +1,14 @@
+{
+  "name": "Longchamp",
+  "zh": "珑骧",
+  "zhHant": "瓏驤",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "箱包",
+  "domains": [
+    "longchamp.com"
+  ],
+  "statements": [
+    "^LONGCHAMP\\b"
+  ]
+}

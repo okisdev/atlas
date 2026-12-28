@@ -1,0 +1,15 @@
+{
+  "name": "Naver",
+  "zh": "Naver",
+  "zhHant": "Naver",
+  "owner": "naver",
+  "category": "social",
+  "type": "social",
+  "about": "韩国的门户",
+  "domains": [
+    "naver.com"
+  ],
+  "regions": [
+    "kr"
+  ]
+}

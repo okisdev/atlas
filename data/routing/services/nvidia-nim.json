@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      "DOMAIN,build.nvidia.com",
+      "DOMAIN,integrate.api.nvidia.com"
+    ]
+  }
+}

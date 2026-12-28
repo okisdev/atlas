@@ -1,0 +1,11 @@
+{
+  "name": "Checkout.com",
+  "zh": "Checkout.com",
+  "zhHant": "Checkout.com",
+  "category": "finance",
+  "type": "payment",
+  "about": "收单",
+  "domains": [
+    "checkout.com"
+  ]
+}

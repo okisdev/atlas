@@ -1,0 +1,14 @@
+{
+  "name": "Pocket Casts",
+  "zh": "Pocket Casts",
+  "zhHant": "Pocket Casts",
+  "category": "music",
+  "type": "streaming",
+  "about": "播客",
+  "domains": [
+    "pocketcasts.com"
+  ],
+  "statements": [
+    "^POCKET ?CASTS\\b"
+  ]
+}

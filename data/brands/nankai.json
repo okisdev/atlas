@@ -1,0 +1,17 @@
+{
+  "name": "Nankai",
+  "zh": "南海电铁",
+  "zhHant": "南海電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "nankai.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^NANKAI"
+  ]
+}

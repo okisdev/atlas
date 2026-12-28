@@ -1,0 +1,14 @@
+{
+  "name": "Guinness",
+  "zh": "健力士",
+  "zhHant": "健力士",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "啤酒",
+  "domains": [
+    "guinness.com"
+  ],
+  "statements": [
+    "^GUINNESS (STORE|OPEN)"
+  ]
+}

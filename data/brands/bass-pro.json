@@ -1,0 +1,21 @@
+{
+  "name": "Bass Pro Shops",
+  "zh": "Bass Pro Shops",
+  "zhHant": "Bass Pro Shops",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "美国的户外店",
+  "aliases": [
+    "Cabela's"
+  ],
+  "domains": [
+    "basspro.com",
+    "cabelas.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(BASS PRO|CABELA)"
+  ]
+}

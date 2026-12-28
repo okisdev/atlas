@@ -1,0 +1,15 @@
+{
+  "name": "GO Taxi",
+  "zh": "GO 打车",
+  "zhHant": "GO 打車",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "日本的打车",
+  "domains": [
+    "go.goinc.jp",
+    "goinc.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Apple Notarization",
+  "zh": "Apple 公证",
+  "zhHant": "Apple 公證",
+  "owner": "apple",
+  "category": "developer",
+  "domains": [
+    "notary-submissions-prod.s3-accelerate.amazonaws.com"
+  ]
+}

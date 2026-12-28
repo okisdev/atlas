@@ -1,0 +1,21 @@
+{
+  "name": "KFC",
+  "zh": "肯德基",
+  "zhHant": "肯德基",
+  "owner": "yum",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "炸鸡",
+  "domains": [
+    "kfc.com",
+    "kfc.com.cn",
+    "kfchk.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^肯德基",
+    "^KFC\\b"
+  ]
+}

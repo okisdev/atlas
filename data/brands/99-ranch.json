@@ -1,0 +1,20 @@
+{
+  "name": "99 Ranch Market",
+  "zh": "大华超级市场",
+  "zhHant": "大華超級市場",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的华人超市",
+  "aliases": [
+    "大华99"
+  ],
+  "domains": [
+    "99ranch.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^99 RANCH"
+  ]
+}

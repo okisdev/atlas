@@ -1,0 +1,17 @@
+{
+  "name": "CarMax",
+  "zh": "CarMax",
+  "zhHant": "CarMax",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "美国的二手车",
+  "domains": [
+    "carmax.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CARMAX"
+  ]
+}

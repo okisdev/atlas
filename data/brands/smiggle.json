@@ -1,0 +1,19 @@
+{
+  "name": "Smiggle",
+  "zh": "Smiggle",
+  "zhHant": "Smiggle",
+  "category": "shopping",
+  "type": "books",
+  "about": "儿童文具",
+  "domains": [
+    "smiggle.com.au",
+    "smiggle.com.hk"
+  ],
+  "regions": [
+    "au",
+    "hk"
+  ],
+  "statements": [
+    "^SMIGGLE"
+  ]
+}

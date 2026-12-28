@@ -1,0 +1,16 @@
+{
+  "name": "APUA inet",
+  "zh": "APUA inet",
+  "zhHant": "APUA inet",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "安提瓜和巴布达的运营商",
+  "aliases": [
+    "Antigua Public Utilities Authority",
+    "APUA PCS"
+  ],
+  "domains": [
+    "apua.ag",
+    "apuainet.ag"
+  ]
+}

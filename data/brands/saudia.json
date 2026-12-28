@@ -1,0 +1,14 @@
+{
+  "name": "Saudia",
+  "zh": "沙特阿拉伯航空",
+  "zhHant": "沙特阿拉伯航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "saudia.com"
+  ],
+  "statements": [
+    "^SAUDIA"
+  ]
+}

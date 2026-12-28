@@ -1,0 +1,15 @@
+{
+  "name": "Gmobile Vietnam",
+  "zh": "Gmobile 越南",
+  "zhHant": "Gmobile 越南",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "越南的运营商",
+  "aliases": [
+    "GTEL Mobile",
+    "Beeline Vietnam"
+  ],
+  "domains": [
+    "gmobile.vn"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Flying Tiger",
+  "zh": "飞虎",
+  "zhHant": "飛虎",
+  "category": "shopping",
+  "type": "household",
+  "about": "丹麦的杂货",
+  "domains": [
+    "flyingtiger.com"
+  ],
+  "regions": [
+    "dk"
+  ],
+  "statements": [
+    "^FLYING TIGER"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "EVgo",
+  "zh": "EVgo",
+  "zhHant": "EVgo",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "美国的电动车快充",
+  "domains": [
+    "evgo.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EVGO\\b"
+  ]
+}

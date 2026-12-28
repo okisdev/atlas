@@ -1,0 +1,15 @@
+{
+  "name": "Funde Sino Life",
+  "zh": "富德生命人寿",
+  "zhHant": "富德生命人壽",
+  "category": "finance",
+  "type": "insurance",
+  "about": "保险",
+  "domains": [
+    "sino-life.com"
+  ],
+  "statements": [
+    "^FUNDE ?SINO ?LIFE\\b",
+    "^富德生命人寿"
+  ]
+}

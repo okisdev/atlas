@@ -1,0 +1,14 @@
+{
+  "name": "Sharetea",
+  "zh": "歇脚亭",
+  "zhHant": "歇腳亭",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "奶茶",
+  "domains": [
+    "1992sharetea.com"
+  ],
+  "statements": [
+    "^SHARETEA"
+  ]
+}

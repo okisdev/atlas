@@ -1,0 +1,18 @@
+{
+  "name": "AliExpress",
+  "zh": "速卖通",
+  "zhHant": "速賣通",
+  "owner": "alibaba",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "阿里的跨境电商",
+  "aliases": [
+    "全球速卖通"
+  ],
+  "domains": [
+    "aliexpress.com"
+  ],
+  "statements": [
+    "^ALIEXPRESS"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Amtrak",
+  "zh": "Amtrak",
+  "zhHant": "Amtrak",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "美国的铁路",
+  "domains": [
+    "amtrak.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^AMTRAK"
+  ]
+}

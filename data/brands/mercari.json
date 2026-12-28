@@ -1,0 +1,15 @@
+{
+  "name": "Mercari",
+  "zh": "煤炉",
+  "zhHant": "煤爐",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手交易",
+  "domains": [
+    "jp.mercari.com",
+    "mercari.com"
+  ],
+  "statements": [
+    "^MERCARI"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Valvoline",
+  "zh": "胜牌",
+  "zhHant": "勝牌",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "机油与换油",
+  "domains": [
+    "valvoline.com",
+    "vioc.com"
+  ],
+  "statements": [
+    "^VALVOLINE"
+  ]
+}

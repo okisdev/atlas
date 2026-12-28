@@ -1,0 +1,16 @@
+{
+  "name": "Ooredoo Oman",
+  "zh": "Ooredoo 阿曼",
+  "zhHant": "Ooredoo 阿曼",
+  "owner": "ooredoo-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿曼的运营商",
+  "aliases": [
+    "Nawras",
+    "Omani Qatari Telecommunications Company"
+  ],
+  "domains": [
+    "ooredoo.om"
+  ]
+}

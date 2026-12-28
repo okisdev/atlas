@@ -1,0 +1,17 @@
+{
+  "name": "Rite Aid",
+  "zh": "Rite Aid",
+  "zhHant": "Rite Aid",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "美国的药店",
+  "domains": [
+    "riteaid.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^RITE ?AID\\b"
+  ]
+}

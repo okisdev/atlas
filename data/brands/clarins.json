@@ -1,0 +1,19 @@
+{
+  "name": "Clarins",
+  "zh": "娇韵诗",
+  "zhHant": "嬌韻詩",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "clarins.com",
+    "clarins.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CLARINS\\b",
+    "^娇韵诗"
+  ]
+}

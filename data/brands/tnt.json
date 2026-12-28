@@ -1,0 +1,12 @@
+{
+  "name": "TNT",
+  "zh": "TNT",
+  "zhHant": "TNT",
+  "owner": "fedex",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递",
+  "domains": [
+    "tnt.com"
+  ]
+}

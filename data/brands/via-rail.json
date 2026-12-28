@@ -1,0 +1,17 @@
+{
+  "name": "VIA Rail",
+  "zh": "维亚铁路",
+  "zhHant": "維亞鐵路",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "加拿大的铁路",
+  "domains": [
+    "viarail.ca"
+  ],
+  "regions": [
+    "ca"
+  ],
+  "statements": [
+    "^VIA RAIL"
+  ]
+}

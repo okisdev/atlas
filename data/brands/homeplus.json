@@ -1,0 +1,14 @@
+{
+  "name": "Homeplus",
+  "zh": "Homeplus",
+  "zhHant": "Homeplus",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "韩国的大卖场",
+  "domains": [
+    "homeplus.co.kr"
+  ],
+  "regions": [
+    "kr"
+  ]
+}

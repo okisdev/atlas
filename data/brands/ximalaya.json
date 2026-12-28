@@ -1,0 +1,14 @@
+{
+  "name": "Ximalaya",
+  "zh": "喜马拉雅",
+  "zhHant": "喜馬拉雅",
+  "category": "music",
+  "type": "streaming",
+  "about": "播客和有声书",
+  "domains": [
+    "ximalaya.com"
+  ],
+  "statements": [
+    "^喜马拉雅(?!航空)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "JustPark",
+  "zh": "JustPark",
+  "zhHant": "JustPark",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "英国的停车",
+  "domains": [
+    "justpark.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^JUSTPARK\\b"
+  ]
+}

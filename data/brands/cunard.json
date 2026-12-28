@@ -1,0 +1,14 @@
+{
+  "name": "Cunard",
+  "zh": "冠达邮轮",
+  "zhHant": "冠達郵輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "cunard.com"
+  ],
+  "statements": [
+    "^冠达邮轮"
+  ]
+}

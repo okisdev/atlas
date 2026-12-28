@@ -1,0 +1,14 @@
+{
+  "name": "CLEAR",
+  "zh": "CLEAR",
+  "zhHant": "CLEAR",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场快速安检",
+  "domains": [
+    "clearme.com"
+  ],
+  "statements": [
+    "^CLEAR ?\\*"
+  ]
+}

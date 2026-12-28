@@ -1,0 +1,17 @@
+{
+  "name": "Wuzhen",
+  "zh": "乌镇",
+  "zhHant": "烏鎮",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "古镇景区",
+  "domains": [
+    "wuzhen.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^乌镇旅游(?!.*(停车|车场))"
+  ]
+}

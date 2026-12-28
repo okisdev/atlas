@@ -1,0 +1,16 @@
+{
+  "name": "Orange Senegal",
+  "zh": "Orange 塞内加尔",
+  "zhHant": "Orange 塞內加爾",
+  "owner": "orange-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "塞内加尔的运营商",
+  "aliases": [
+    "Sonatel",
+    "Alizé"
+  ],
+  "domains": [
+    "orange.sn"
+  ]
+}

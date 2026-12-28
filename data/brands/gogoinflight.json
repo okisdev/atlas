@@ -1,0 +1,14 @@
+{
+  "name": "Gogo Inflight",
+  "zh": "Gogo Inflight",
+  "zhHant": "Gogo Inflight",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "机上无线网",
+  "domains": [
+    "gogoinflight.com"
+  ],
+  "statements": [
+    "^GOGO ?(AIR|INFL)"
+  ]
+}

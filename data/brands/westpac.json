@@ -1,0 +1,15 @@
+{
+  "name": "Westpac",
+  "zh": "西太平洋银行",
+  "zhHant": "西太平洋銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "澳大利亚的银行",
+  "domains": [
+    "westpac.com.au"
+  ],
+  "statements": [
+    "^WESTPAC\\b",
+    "^西太平洋银行"
+  ]
+}

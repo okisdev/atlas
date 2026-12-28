@@ -1,0 +1,14 @@
+{
+  "name": "China Film Cinemas",
+  "zh": "中影国际影城",
+  "zhHant": "中影國際影城",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影院",
+  "aliases": [
+    "中影"
+  ],
+  "statements": [
+    "^中影(国际|影城|德金)"
+  ]
+}

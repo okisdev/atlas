@@ -1,0 +1,19 @@
+{
+  "name": "JINS",
+  "zh": "睛姿",
+  "zhHant": "睛姿",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日系眼镜",
+  "domains": [
+    "jins.com",
+    "jins.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^JINS\\b",
+    "^睛姿"
+  ]
+}

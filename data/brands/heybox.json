@@ -1,0 +1,17 @@
+{
+  "name": "Heybox",
+  "zh": "小黑盒",
+  "zhHant": "小黑盒",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏社区",
+  "domains": [
+    "xiaoheihe.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^小黑盒"
+  ]
+}

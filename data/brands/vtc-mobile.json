@@ -1,0 +1,16 @@
+{
+  "name": "VTC Mobile",
+  "zh": "VTC Mobile",
+  "zhHant": "VTC Mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的虚拟运营商",
+  "aliases": [
+    "ВТК-Мобайл",
+    "Voentelecom",
+    "Воентелеком"
+  ],
+  "domains": [
+    "voentelecom.ru"
+  ]
+}

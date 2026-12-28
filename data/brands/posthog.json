@@ -1,0 +1,14 @@
+{
+  "name": "PostHog",
+  "zh": "PostHog",
+  "zhHant": "PostHog",
+  "category": "developer",
+  "type": "software",
+  "about": "产品分析",
+  "domains": [
+    "posthog.com"
+  ],
+  "statements": [
+    "^POSTHOG"
+  ]
+}

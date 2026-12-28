@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/Meta.list": [
+      "DOMAIN-SUFFIX,meta.com",
+      "DOMAIN-SUFFIX,oculus.com",
+      "DOMAIN-SUFFIX,oculuscdn.com"
+    ]
+  }
+}

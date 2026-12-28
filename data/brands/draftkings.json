@@ -1,0 +1,17 @@
+{
+  "name": "DraftKings",
+  "zh": "DraftKings",
+  "zhHant": "DraftKings",
+  "category": "lifestyle",
+  "type": "lottery",
+  "about": "美国的体育竞猜",
+  "domains": [
+    "draftkings.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DRAFTKINGS"
+  ]
+}

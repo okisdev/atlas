@@ -1,0 +1,15 @@
+{
+  "name": "Raspberry Pi",
+  "zh": "树莓派",
+  "zhHant": "樹莓派",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "单板电脑",
+  "domains": [
+    "raspberrypi.com"
+  ],
+  "statements": [
+    "^RASPBERRY ?PI\\b",
+    "^树莓派"
+  ]
+}

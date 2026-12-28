@@ -1,0 +1,14 @@
+{
+  "name": "ClickUp",
+  "zh": "ClickUp",
+  "zhHant": "ClickUp",
+  "category": "productivity",
+  "type": "software",
+  "about": "项目管理",
+  "domains": [
+    "clickup.com"
+  ],
+  "statements": [
+    "^CLICKUP"
+  ]
+}

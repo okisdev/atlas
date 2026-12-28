@@ -1,0 +1,17 @@
+{
+  "name": "Five Guys",
+  "zh": "Five Guys",
+  "zhHant": "Five Guys",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的汉堡",
+  "domains": [
+    "fiveguys.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FIVE GUYS"
+  ]
+}

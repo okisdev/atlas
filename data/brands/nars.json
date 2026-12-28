@@ -1,0 +1,15 @@
+{
+  "name": "NARS",
+  "zh": "娜斯",
+  "zhHant": "娜斯",
+  "owner": "shiseido",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "narscosmetics.com"
+  ],
+  "statements": [
+    "^NARS (COS|\\*|ONLINE)"
+  ]
+}

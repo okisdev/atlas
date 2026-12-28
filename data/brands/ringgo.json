@@ -1,0 +1,18 @@
+{
+  "name": "RingGo",
+  "zh": "RingGo",
+  "zhHant": "RingGo",
+  "owner": "easypark",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "英国的停车",
+  "domains": [
+    "ringgo.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^RINGGO"
+  ]
+}

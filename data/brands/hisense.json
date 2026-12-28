@@ -1,0 +1,19 @@
+{
+  "name": "Hisense",
+  "zh": "海信",
+  "zhHant": "海信",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "电视与家电",
+  "domains": [
+    "hisense.cn",
+    "hisense.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HISENSE",
+    "^海信(电器|官方|家电)"
+  ]
+}

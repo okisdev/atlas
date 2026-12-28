@@ -1,0 +1,14 @@
+{
+  "name": "RackNerd",
+  "zh": "RackNerd",
+  "zhHant": "RackNerd",
+  "category": "cloud",
+  "type": "software",
+  "about": "云主机",
+  "domains": [
+    "racknerd.com"
+  ],
+  "statements": [
+    "^RACKNERD"
+  ]
+}

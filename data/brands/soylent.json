@@ -1,0 +1,14 @@
+{
+  "name": "Soylent",
+  "zh": "Soylent",
+  "zhHant": "Soylent",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "代餐",
+  "domains": [
+    "soylent.com"
+  ],
+  "statements": [
+    "^SOYLENT\\b"
+  ]
+}

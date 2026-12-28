@@ -1,0 +1,14 @@
+{
+  "name": "Blinkist",
+  "zh": "Blinkist",
+  "zhHant": "Blinkist",
+  "category": "video",
+  "type": "streaming",
+  "about": "书摘",
+  "domains": [
+    "blinkist.com"
+  ],
+  "statements": [
+    "^BLINKIST"
+  ]
+}

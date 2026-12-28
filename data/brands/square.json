@@ -1,0 +1,13 @@
+{
+  "name": "Square",
+  "zh": "Square",
+  "zhHant": "Square",
+  "owner": "block",
+  "category": "finance",
+  "type": "payment",
+  "about": "商家收款工具",
+  "domains": [
+    "square.com",
+    "squareup.com"
+  ]
+}

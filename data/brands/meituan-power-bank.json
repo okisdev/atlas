@@ -1,0 +1,12 @@
+{
+  "name": "Meituan Power Bank",
+  "zh": "美团充电宝",
+  "zhHant": "美團充電寶",
+  "owner": "meituan",
+  "category": "lifestyle",
+  "type": "power-bank",
+  "about": "共享充电宝",
+  "statements": [
+    "^美团充电宝"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Cigna",
+  "zh": "信诺",
+  "zhHant": "信諾",
+  "category": "finance",
+  "type": "insurance",
+  "about": "医疗保险",
+  "domains": [
+    "cigna.com"
+  ],
+  "statements": [
+    "^CIGNA\\b"
+  ]
+}

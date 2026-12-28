@@ -1,0 +1,18 @@
+{
+  "name": "CICC",
+  "zh": "中金公司",
+  "zhHant": "中金公司",
+  "category": "finance",
+  "type": "broker",
+  "about": "券商",
+  "domains": [
+    "cicc.com",
+    "cicc.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^中金公司"
+  ]
+}

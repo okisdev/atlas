@@ -1,0 +1,14 @@
+{
+  "name": "Yogurtland",
+  "zh": "Yogurtland",
+  "zhHant": "Yogurtland",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "冻酸奶",
+  "domains": [
+    "yogurt-land.com"
+  ],
+  "statements": [
+    "^YOGURTLAND\\b"
+  ]
+}

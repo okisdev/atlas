@@ -1,0 +1,18 @@
+{
+  "name": "Freshippo",
+  "zh": "盒马",
+  "zhHant": "盒馬",
+  "owner": "alibaba",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "阿里的生鲜超市",
+  "aliases": [
+    "盒马鲜生"
+  ],
+  "domains": [
+    "freshippo.com"
+  ],
+  "statements": [
+    "盒马"
+  ]
+}

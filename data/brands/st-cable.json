@@ -1,0 +1,15 @@
+{
+  "name": "ST Cable",
+  "zh": "ST Cable",
+  "zhHant": "ST Cable",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "塞尔维亚的虚拟运营商",
+  "aliases": [
+    "Sat-Trakt",
+    "ST Mobile"
+  ],
+  "domains": [
+    "stcable.tv"
+  ]
+}

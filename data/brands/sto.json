@@ -1,0 +1,20 @@
+{
+  "name": "STO Express",
+  "zh": "申通快递",
+  "zhHant": "申通快遞",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递",
+  "aliases": [
+    "申通"
+  ],
+  "domains": [
+    "sto.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^申通快递"
+  ]
+}

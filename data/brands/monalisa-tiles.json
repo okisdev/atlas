@@ -1,0 +1,18 @@
+{
+  "name": "Monalisa Tiles",
+  "zh": "蒙娜丽莎瓷砖",
+  "zhHant": "蒙娜麗莎瓷磚",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "瓷砖",
+  "domains": [
+    "monalisagroup.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^MONALISA ?TILES\\b",
+    "^蒙娜丽莎瓷砖"
+  ]
+}

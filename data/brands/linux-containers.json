@@ -1,0 +1,10 @@
+{
+  "name": "Linux Containers",
+  "zh": "Linux Containers",
+  "zhHant": "Linux Containers",
+  "category": "developer",
+  "domains": [
+    "images.linuxcontainers.org",
+    "linuxcontainers.org"
+  ]
+}

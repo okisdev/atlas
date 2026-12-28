@@ -1,0 +1,14 @@
+{
+  "name": "Geox",
+  "zh": "健乐士",
+  "zhHant": "健樂士",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "皮鞋",
+  "domains": [
+    "geox.com"
+  ],
+  "statements": [
+    "^GEOX\\b"
+  ]
+}

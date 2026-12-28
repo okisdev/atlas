@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,hihonorcdn.com"
+    ],
+    "Library/Platforms/China.list": [
+      "DOMAIN-SUFFIX,hihonor.com",
+      "DOMAIN-SUFFIX,hihonorcloud.com",
+      "DOMAIN-SUFFIX,honor.com"
+    ]
+  }
+}

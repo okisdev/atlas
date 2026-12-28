@@ -1,0 +1,14 @@
+{
+  "name": "Garrett Popcorn",
+  "zh": "Garrett Popcorn",
+  "zhHant": "Garrett Popcorn",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "爆米花",
+  "domains": [
+    "garrettpopcorn.com"
+  ],
+  "statements": [
+    "^GARRETT POP"
+  ]
+}

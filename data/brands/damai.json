@@ -1,0 +1,19 @@
+{
+  "name": "Damai",
+  "zh": "大麦",
+  "zhHant": "大麥",
+  "owner": "alibaba",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "演出票务",
+  "aliases": [
+    "大麦网"
+  ],
+  "domains": [
+    "damai.cn"
+  ],
+  "statements": [
+    "^大麦",
+    "北京大麦文化"
+  ]
+}

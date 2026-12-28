@@ -1,0 +1,17 @@
+{
+  "name": "Mandarake",
+  "zh": "Mandarake",
+  "zhHant": "Mandarake",
+  "category": "shopping",
+  "type": "toys",
+  "about": "日本的二手动漫",
+  "domains": [
+    "mandarake.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^MANDARAKE\\b"
+  ]
+}

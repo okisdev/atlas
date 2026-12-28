@@ -1,0 +1,17 @@
+{
+  "name": "Greystar",
+  "zh": "Greystar",
+  "zhHant": "Greystar",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "美国的公寓管理",
+  "domains": [
+    "greystar.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GREYSTAR\\b"
+  ]
+}

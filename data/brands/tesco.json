@@ -1,0 +1,17 @@
+{
+  "name": "Tesco",
+  "zh": "乐购",
+  "zhHant": "樂購",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "英国的超市",
+  "domains": [
+    "tesco.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^TESCO\\b(?! MOBILE)"
+  ]
+}

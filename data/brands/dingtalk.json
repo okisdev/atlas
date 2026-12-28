@@ -1,0 +1,11 @@
+{
+  "name": "DingTalk",
+  "zh": "钉钉",
+  "zhHant": "釘釘",
+  "owner": "alibaba",
+  "category": "productivity",
+  "type": "software",
+  "domains": [
+    "dingtalk.com"
+  ]
+}

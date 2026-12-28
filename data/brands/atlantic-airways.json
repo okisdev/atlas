@@ -1,0 +1,11 @@
+{
+  "name": "Atlantic Airways",
+  "zh": "大西洋航空",
+  "zhHant": "大西洋航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "法罗群岛的航空公司",
+  "domains": [
+    "atlantic.fo"
+  ]
+}

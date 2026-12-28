@@ -1,0 +1,17 @@
+{
+  "name": "Pricerite",
+  "zh": "实惠",
+  "zhHant": "實惠",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "香港的家居",
+  "domains": [
+    "pricerite.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^PRICERITE"
+  ]
+}

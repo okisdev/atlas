@@ -1,0 +1,14 @@
+{
+  "name": "Shutterstock",
+  "zh": "Shutterstock",
+  "zhHant": "Shutterstock",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "图片素材",
+  "domains": [
+    "shutterstock.com"
+  ],
+  "statements": [
+    "^SHUTTERSTOCK"
+  ]
+}

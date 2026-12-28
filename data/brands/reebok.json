@@ -1,0 +1,14 @@
+{
+  "name": "Reebok",
+  "zh": "锐步",
+  "zhHant": "鋭步",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋",
+  "domains": [
+    "reebok.com"
+  ],
+  "statements": [
+    "^REEBOK"
+  ]
+}

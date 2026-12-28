@@ -1,0 +1,14 @@
+{
+  "name": "UCAS",
+  "zh": "UCAS",
+  "zhHant": "UCAS",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "英国大学申请",
+  "domains": [
+    "ucas.com"
+  ],
+  "statements": [
+    "^UCAS\\b"
+  ]
+}

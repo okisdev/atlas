@@ -1,0 +1,11 @@
+{
+  "name": "HTX",
+  "zh": "火币",
+  "zhHant": "火幣",
+  "category": "finance",
+  "type": "crypto",
+  "about": "交易所",
+  "domains": [
+    "htx.com"
+  ]
+}

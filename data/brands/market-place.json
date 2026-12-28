@@ -1,0 +1,18 @@
+{
+  "name": "Market Place",
+  "zh": "Market Place",
+  "zhHant": "Market Place",
+  "owner": "dfi-retail",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "香港的精品超市",
+  "aliases": [
+    "Market Place by Jasons"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MARKET ?PLACE (BY JASONS|HK|HONG)"
+  ]
+}

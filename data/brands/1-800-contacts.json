@@ -1,0 +1,17 @@
+{
+  "name": "1-800 Contacts",
+  "zh": "1-800 Contacts",
+  "zhHant": "1-800 Contacts",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "美国的隐形眼镜",
+  "domains": [
+    "1800contacts.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^1-?800 ?CONTACTS"
+  ]
+}

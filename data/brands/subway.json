@@ -1,0 +1,19 @@
+{
+  "name": "Subway",
+  "zh": "赛百味",
+  "zhHant": "賽百味",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "三明治",
+  "domains": [
+    "subway.com",
+    "subway.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SUBWAY (?!STATION|LINE)",
+    "^赛百味"
+  ]
+}

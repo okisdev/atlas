@@ -1,0 +1,16 @@
+{
+  "name": "Vodafone Italy",
+  "zh": "Vodafone 意大利",
+  "zhHant": "Vodafone 意大利",
+  "owner": "swisscom-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "意大利的运营商",
+  "aliases": [
+    "Vodafone Italia",
+    "Omnitel"
+  ],
+  "domains": [
+    "vodafone.it"
+  ]
+}

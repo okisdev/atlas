@@ -1,0 +1,17 @@
+{
+  "name": "Dairy Queen",
+  "zh": "冰雪皇后",
+  "zhHant": "冰雪皇后",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "冰淇淋和汉堡",
+  "aliases": [
+    "DQ"
+  ],
+  "domains": [
+    "dairyqueen.com"
+  ],
+  "statements": [
+    "^DAIRY QUEEN"
+  ]
+}

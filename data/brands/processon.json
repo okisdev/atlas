@@ -1,0 +1,14 @@
+{
+  "name": "ProcessOn",
+  "zh": "ProcessOn",
+  "zhHant": "ProcessOn",
+  "category": "productivity",
+  "type": "software",
+  "about": "流程图",
+  "domains": [
+    "processon.com"
+  ],
+  "statements": [
+    "^PROCESSON"
+  ]
+}

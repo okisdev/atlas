@@ -1,0 +1,14 @@
+{
+  "name": "Tim Ho Wan",
+  "zh": "添好运",
+  "zhHant": "添好運",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "点心",
+  "domains": [
+    "timhowan.com"
+  ],
+  "statements": [
+    "^TIM HO WAN"
+  ]
+}

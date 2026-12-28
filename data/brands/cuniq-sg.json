@@ -1,0 +1,15 @@
+{
+  "name": "CUniq Singapore",
+  "zh": "中国联通新加坡",
+  "zhHant": "中國聯通新加坡",
+  "owner": "china-unicom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "新加坡的虚拟运营商",
+  "aliases": [
+    "China Unicom Singapore"
+  ],
+  "domains": [
+    "cuniq.sg"
+  ]
+}

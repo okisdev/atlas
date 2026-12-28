@@ -1,0 +1,14 @@
+{
+  "name": "a2 Milk",
+  "zh": "a2 牛奶",
+  "zhHant": "a2 牛奶",
+  "category": "shopping",
+  "type": "baby",
+  "about": "奶粉",
+  "domains": [
+    "thea2milkcompany.com"
+  ],
+  "statements": [
+    "^A2 ?MILK\\b"
+  ]
+}

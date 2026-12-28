@@ -1,0 +1,14 @@
+{
+  "name": "Greater Bay Airlines",
+  "zh": "大湾区航空",
+  "zhHant": "大灣區航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "香港的航空公司",
+  "domains": [
+    "greaterbay-airlines.com"
+  ],
+  "statements": [
+    "^GREATER BAY AIR"
+  ]
+}

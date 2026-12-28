@@ -1,0 +1,19 @@
+{
+  "name": "Atome",
+  "zh": "Atome",
+  "zhHant": "Atome",
+  "category": "finance",
+  "type": "payment",
+  "about": "先买后付",
+  "domains": [
+    "atome.hk",
+    "atome.sg"
+  ],
+  "regions": [
+    "hk",
+    "sg"
+  ],
+  "statements": [
+    "^ATOME\\b"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Madame Tussauds",
+  "zh": "杜莎夫人蜡像馆",
+  "zhHant": "杜莎夫人蠟像館",
+  "owner": "merlin",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "蜡像馆",
+  "domains": [
+    "madametussauds.com"
+  ],
+  "statements": [
+    "^MADAME TUSS",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*杜莎夫人"
+  ]
+}

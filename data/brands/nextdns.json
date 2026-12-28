@@ -1,0 +1,14 @@
+{
+  "name": "NextDNS",
+  "zh": "NextDNS",
+  "zhHant": "NextDNS",
+  "category": "productivity",
+  "type": "software",
+  "about": "域名解析",
+  "domains": [
+    "nextdns.io"
+  ],
+  "statements": [
+    "^NEXTDNS"
+  ]
+}

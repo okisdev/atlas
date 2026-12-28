@@ -1,0 +1,20 @@
+{
+  "name": "Bosch",
+  "zh": "博世",
+  "zhHant": "博世",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "家电、工具与汽车零件",
+  "domains": [
+    "bosch-home.com",
+    "bosch.com",
+    "bosch.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^BOSCH\\b",
+    "^博世(家电|中国|官方)"
+  ]
+}

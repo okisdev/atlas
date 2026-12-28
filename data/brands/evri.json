@@ -1,0 +1,17 @@
+{
+  "name": "Evri",
+  "zh": "Evri",
+  "zhHant": "Evri",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "英国的快递",
+  "domains": [
+    "evri.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^EVRI\\b"
+  ]
+}

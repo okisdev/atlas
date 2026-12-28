@@ -1,0 +1,11 @@
+{
+  "name": "Manning",
+  "zh": "Manning",
+  "zhHant": "Manning",
+  "category": "shopping",
+  "type": "books",
+  "about": "技术书",
+  "domains": [
+    "manning.com"
+  ]
+}

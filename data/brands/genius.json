@@ -1,0 +1,11 @@
+{
+  "name": "Genius",
+  "zh": "Genius",
+  "zhHant": "Genius",
+  "category": "music",
+  "type": "streaming",
+  "about": "歌词",
+  "domains": [
+    "genius.com"
+  ]
+}

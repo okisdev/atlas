@@ -1,0 +1,15 @@
+{
+  "name": "Tigo Honduras",
+  "zh": "Tigo 洪都拉斯",
+  "zhHant": "Tigo 洪都拉斯",
+  "owner": "millicom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "洪都拉斯的运营商",
+  "aliases": [
+    "Celtel"
+  ],
+  "domains": [
+    "tigo.com.hn"
+  ]
+}

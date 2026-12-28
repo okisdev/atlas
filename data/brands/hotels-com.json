@@ -1,0 +1,15 @@
+{
+  "name": "Hotels.com",
+  "zh": "好订",
+  "zhHant": "好訂",
+  "owner": "expedia-group",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "酒店预订",
+  "domains": [
+    "hotels.com"
+  ],
+  "statements": [
+    "^HOTELS\\.COM"
+  ]
+}

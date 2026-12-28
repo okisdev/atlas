@@ -1,0 +1,14 @@
+{
+  "name": "Rome2Rio",
+  "zh": "Rome2Rio",
+  "zhHant": "Rome2Rio",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "路线查询",
+  "domains": [
+    "rome2rio.com"
+  ],
+  "statements": [
+    "^ROME2RIO\\b"
+  ]
+}

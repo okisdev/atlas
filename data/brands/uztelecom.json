@@ -1,0 +1,16 @@
+{
+  "name": "Uztelecom",
+  "zh": "Uztelecom",
+  "zhHant": "Uztelecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌兹别克斯坦的运营商",
+  "aliases": [
+    "UzMobile",
+    "Uzbektelekom",
+    "Uzonline"
+  ],
+  "domains": [
+    "uztelecom.uz"
+  ]
+}

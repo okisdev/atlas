@@ -1,0 +1,11 @@
+{
+  "name": "RRS",
+  "zh": "日日顺",
+  "zhHant": "日日順",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "家电配送",
+  "statements": [
+    "^日日顺"
+  ]
+}

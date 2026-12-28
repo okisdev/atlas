@@ -1,0 +1,14 @@
+{
+  "name": "Triumph",
+  "zh": "黛安芬",
+  "zhHant": "黛安芬",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣",
+  "domains": [
+    "triumph.com"
+  ],
+  "statements": [
+    "^黛安芬"
+  ]
+}

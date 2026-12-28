@@ -1,0 +1,15 @@
+{
+  "name": "West Air",
+  "zh": "西部航空",
+  "zhHant": "西部航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "westair.cn"
+  ],
+  "statements": [
+    "^WEST ?AIR\\b(?! AVIATION)",
+    "^西部航空"
+  ]
+}

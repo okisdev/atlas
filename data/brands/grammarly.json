@@ -1,0 +1,14 @@
+{
+  "name": "Grammarly",
+  "zh": "Grammarly",
+  "zhHant": "Grammarly",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "英文写作",
+  "domains": [
+    "grammarly.com"
+  ],
+  "statements": [
+    "^GRAMMARLY"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Zwilling",
+  "zh": "双立人",
+  "zhHant": "雙立人",
+  "category": "shopping",
+  "type": "household",
+  "about": "刀具",
+  "domains": [
+    "zwilling.com",
+    "zwilling.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ZWILLING",
+    "^双立人"
+  ]
+}

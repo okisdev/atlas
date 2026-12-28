@@ -1,0 +1,21 @@
+{
+  "name": "Carrefour",
+  "zh": "家乐福",
+  "zhHant": "家樂福",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "法国的大卖场",
+  "domains": [
+    "carrefour.com",
+    "carrefour.com.tw",
+    "carrefour.fr"
+  ],
+  "regions": [
+    "fr",
+    "tw"
+  ],
+  "statements": [
+    "^CARREFOUR(?! MOBILE)",
+    "^家乐福"
+  ]
+}

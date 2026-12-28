@@ -1,0 +1,22 @@
+{
+  "name": "Shiseido",
+  "zh": "资生堂",
+  "zhHant": "資生堂",
+  "owner": "shiseido",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美妆",
+  "domains": [
+    "shiseido.co.jp",
+    "shiseido.com",
+    "shiseido.com.cn"
+  ],
+  "regions": [
+    "jp",
+    "cn"
+  ],
+  "statements": [
+    "^SHISEIDO\\b",
+    "^资生堂"
+  ]
+}

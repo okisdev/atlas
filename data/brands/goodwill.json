@@ -1,0 +1,18 @@
+{
+  "name": "Goodwill",
+  "zh": "Goodwill",
+  "zhHant": "Goodwill",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "美国的旧货店",
+  "domains": [
+    "goodwill.org",
+    "shopgoodwill.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GOODWILL"
+  ]
+}

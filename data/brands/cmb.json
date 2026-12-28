@@ -1,0 +1,14 @@
+{
+  "name": "China Merchants Bank",
+  "zh": "招商银行",
+  "zhHant": "招商銀行",
+  "owner": "cmb",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "cmbchina.cn",
+    "cmbchina.com",
+    "cmbimg.cn",
+    "cmbimg.com"
+  ]
+}

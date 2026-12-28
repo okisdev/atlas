@@ -1,0 +1,12 @@
+{
+  "name": "Debian",
+  "zh": "Debian",
+  "zhHant": "Debian",
+  "category": "developer",
+  "domains": [
+    "deb.debian.org",
+    "debian.map.fastlydns.net",
+    "debian.org",
+    "security.debian.org"
+  ]
+}

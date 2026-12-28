@@ -1,0 +1,12 @@
+{
+  "name": "Jiangxiaobai",
+  "zh": "江小白",
+  "zhHant": "江小白",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "白酒",
+  "statements": [
+    "^JIANGXIAOBAI\\b",
+    "^江小白"
+  ]
+}

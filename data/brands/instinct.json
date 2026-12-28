@@ -1,0 +1,14 @@
+{
+  "name": "Instinct",
+  "zh": "百利",
+  "zhHant": "百利",
+  "category": "shopping",
+  "type": "pet",
+  "about": "宠物粮",
+  "domains": [
+    "instinctpetfood.com"
+  ],
+  "statements": [
+    "^INSTINCT(天然百利|海外)"
+  ]
+}

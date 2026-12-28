@@ -1,0 +1,18 @@
+{
+  "name": "Incheon Airport",
+  "zh": "仁川机场",
+  "zhHant": "仁川機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "韩国的机场",
+  "domains": [
+    "airport.kr"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^INCHEON ?AIRPORT\\b",
+    "^仁川机场(?!.*(停车|车场))"
+  ]
+}

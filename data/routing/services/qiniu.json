@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,qiniucdn.com",
+      "DOMAIN-SUFFIX,qiniudn.com"
+    ]
+  }
+}

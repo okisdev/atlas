@@ -1,0 +1,17 @@
+{
+  "name": "Tian'e Daojia",
+  "zh": "天鹅到家",
+  "zhHant": "天鵝到家",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "保洁和保姆",
+  "aliases": [
+    "58到家"
+  ],
+  "domains": [
+    "daojia.com"
+  ],
+  "statements": [
+    "^(天鹅|五八|58)到家"
+  ]
+}

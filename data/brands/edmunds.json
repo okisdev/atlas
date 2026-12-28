@@ -1,0 +1,11 @@
+{
+  "name": "Edmunds",
+  "zh": "Edmunds",
+  "zhHant": "Edmunds",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "汽车资讯",
+  "domains": [
+    "edmunds.com"
+  ]
+}

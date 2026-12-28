@@ -1,0 +1,16 @@
+{
+  "name": "SFR",
+  "zh": "SFR",
+  "zhHant": "SFR",
+  "owner": "altice",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "法国的运营商",
+  "aliases": [
+    "Société Française du Radiotéléphone",
+    "Numericable"
+  ],
+  "domains": [
+    "sfr.fr"
+  ]
+}

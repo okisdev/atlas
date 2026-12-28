@@ -1,0 +1,20 @@
+{
+  "name": "GOME",
+  "zh": "国美",
+  "zhHant": "國美",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "家电连锁",
+  "aliases": [
+    "国美电器"
+  ],
+  "domains": [
+    "gome.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^国美(电器|在线)"
+  ]
+}

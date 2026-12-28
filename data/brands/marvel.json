@@ -1,0 +1,12 @@
+{
+  "name": "Marvel",
+  "zh": "漫威",
+  "zhHant": "漫威",
+  "owner": "disney",
+  "category": "shopping",
+  "type": "books",
+  "about": "漫画",
+  "domains": [
+    "marvel.com"
+  ]
+}

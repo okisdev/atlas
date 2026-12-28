@@ -1,0 +1,18 @@
+{
+  "name": "Bear Electric",
+  "zh": "小熊电器",
+  "zhHant": "小熊電器",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "小家电",
+  "domains": [
+    "bears.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^BEAR ?ELECTRIC\\b",
+    "^小熊电器"
+  ]
+}

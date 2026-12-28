@@ -1,0 +1,15 @@
+{
+  "name": "McKinsey",
+  "zh": "麦肯锡",
+  "zhHant": "麥肯錫",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "咨询",
+  "domains": [
+    "mckinsey.com"
+  ],
+  "statements": [
+    "^MCKINSEY\\b",
+    "^麦肯锡"
+  ]
+}

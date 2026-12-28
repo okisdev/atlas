@@ -1,0 +1,11 @@
+{
+  "name": "ANA Wings",
+  "zh": "ANA Wings",
+  "zhHant": "ANA Wings",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "日本的航空公司",
+  "domains": [
+    "anawings.co.jp"
+  ]
+}

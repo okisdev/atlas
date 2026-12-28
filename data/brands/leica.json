@@ -1,0 +1,15 @@
+{
+  "name": "Leica",
+  "zh": "徕卡",
+  "zhHant": "徠卡",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "相机",
+  "domains": [
+    "leica-camera.com"
+  ],
+  "statements": [
+    "^LEICA (CAM|STORE)",
+    "^徕卡"
+  ]
+}

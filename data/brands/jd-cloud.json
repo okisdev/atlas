@@ -1,0 +1,12 @@
+{
+  "name": "JD Cloud",
+  "zh": "京东云",
+  "zhHant": "京東雲",
+  "owner": "jd",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "jdcloud-oss.com",
+    "jdcloud.com"
+  ]
+}

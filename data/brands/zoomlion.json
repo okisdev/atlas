@@ -1,0 +1,15 @@
+{
+  "name": "Zoomlion",
+  "zh": "中联重科",
+  "zhHant": "中聯重科",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "工程机械",
+  "domains": [
+    "zoomlion.com"
+  ],
+  "statements": [
+    "^ZOOMLION\\b",
+    "^中联重科"
+  ]
+}

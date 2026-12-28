@@ -1,0 +1,17 @@
+{
+  "name": "Premier Inn",
+  "zh": "Premier Inn",
+  "zhHant": "Premier Inn",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "英国的经济酒店",
+  "domains": [
+    "premierinn.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^PREMIER ?INN\\b"
+  ]
+}

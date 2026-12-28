@@ -1,0 +1,14 @@
+{
+  "name": "Metropolis",
+  "zh": "Metropolis",
+  "zhHant": "Metropolis",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "美国的停车场",
+  "domains": [
+    "metropolis.io"
+  ],
+  "regions": [
+    "us"
+  ]
+}

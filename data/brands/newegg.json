@@ -1,0 +1,17 @@
+{
+  "name": "Newegg",
+  "zh": "新蛋",
+  "zhHant": "新蛋",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "美国的电脑配件电商",
+  "domains": [
+    "newegg.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^NEWEGG"
+  ]
+}

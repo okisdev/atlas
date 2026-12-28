@@ -1,0 +1,18 @@
+{
+  "name": "MOOV",
+  "zh": "MOOV",
+  "zhHant": "MOOV",
+  "owner": "pccw",
+  "category": "music",
+  "type": "streaming",
+  "about": "香港的音乐会员",
+  "domains": [
+    "moov.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MOOV\\b(?! (AFRICA|GABON))"
+  ]
+}

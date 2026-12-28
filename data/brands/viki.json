@@ -1,0 +1,15 @@
+{
+  "name": "Viki",
+  "zh": "Viki",
+  "zhHant": "Viki",
+  "owner": "rakuten",
+  "category": "video",
+  "type": "streaming",
+  "about": "亚洲剧集",
+  "domains": [
+    "viki.com"
+  ],
+  "statements": [
+    "^(RAKUTEN )?VIKI\\b"
+  ]
+}

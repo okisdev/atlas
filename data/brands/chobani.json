@@ -1,0 +1,14 @@
+{
+  "name": "Chobani",
+  "zh": "Chobani",
+  "zhHant": "Chobani",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "酸奶",
+  "domains": [
+    "chobani.com"
+  ],
+  "statements": [
+    "^CHOBANI\\b"
+  ]
+}

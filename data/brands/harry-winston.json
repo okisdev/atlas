@@ -1,0 +1,16 @@
+{
+  "name": "Harry Winston",
+  "zh": "海瑞温斯顿",
+  "zhHant": "海瑞温斯頓",
+  "owner": "swatch-group",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝",
+  "domains": [
+    "harrywinston.com"
+  ],
+  "statements": [
+    "^HARRY ?WINSTON\\b",
+    "^海瑞温斯顿"
+  ]
+}

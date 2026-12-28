@@ -1,0 +1,18 @@
+{
+  "name": "Amex Travel",
+  "zh": "美国运通旅行",
+  "zhHant": "美國運通旅遊",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "美国运通的旅行预订",
+  "domains": [
+    "amextravel.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^AMEXTRAVEL",
+    "^AMERICAN EXPRESS TLS"
+  ]
+}

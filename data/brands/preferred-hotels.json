@@ -1,0 +1,15 @@
+{
+  "name": "Preferred Hotels",
+  "zh": "璞富腾酒店",
+  "zhHant": "璞富騰酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "独立酒店联盟",
+  "domains": [
+    "preferredhotels.com"
+  ],
+  "statements": [
+    "^PREFERRED ?HOTELS\\b",
+    "^璞富腾酒店(?!.*(停车|车场))"
+  ]
+}

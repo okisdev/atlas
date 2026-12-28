@@ -1,0 +1,14 @@
+{
+  "name": "CyberGhost",
+  "zh": "CyberGhost",
+  "zhHant": "CyberGhost",
+  "category": "productivity",
+  "type": "software",
+  "about": "网络加密",
+  "domains": [
+    "cyberghostvpn.com"
+  ],
+  "statements": [
+    "^CYBERGHOST\\b"
+  ]
+}

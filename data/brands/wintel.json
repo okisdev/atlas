@@ -1,0 +1,15 @@
+{
+  "name": "Wintel",
+  "zh": "Wintel",
+  "zhHant": "Wintel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "越南的虚拟运营商",
+  "aliases": [
+    "Mobicast",
+    "Reddi"
+  ],
+  "domains": [
+    "wintel.vn"
+  ]
+}

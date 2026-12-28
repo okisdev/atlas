@@ -1,0 +1,17 @@
+{
+  "name": "E*TRADE",
+  "zh": "亿创理财",
+  "zhHant": "億創理財",
+  "category": "finance",
+  "type": "broker",
+  "about": "美国的券商",
+  "domains": [
+    "etrade.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^E\\*?TRADE"
+  ]
+}

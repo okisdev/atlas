@@ -1,0 +1,15 @@
+{
+  "name": "Yale University",
+  "zh": "耶鲁大学",
+  "zhHant": "耶魯大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "yale.edu"
+  ],
+  "statements": [
+    "^YALE ?UNIVERSITY\\b",
+    "^耶鲁大学(?!.*(出版|医院|附属))"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Crumbl",
+  "zh": "Crumbl",
+  "zhHant": "Crumbl",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "美国的曲奇",
+  "domains": [
+    "crumblcookies.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CRUMBL\\b"
+  ]
+}

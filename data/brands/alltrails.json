@@ -1,0 +1,14 @@
+{
+  "name": "AllTrails",
+  "zh": "AllTrails",
+  "zhHant": "AllTrails",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "徒步路线",
+  "domains": [
+    "alltrails.com"
+  ],
+  "statements": [
+    "^ALLTRAILS"
+  ]
+}

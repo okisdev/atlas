@@ -1,4 +1,4 @@
-import { readFileSync } from 'node:fs';
+import type { Brand } from '../formats.ts';
 import type { Checks } from './validation.ts';
 
 function patternError(pattern: unknown) {
@@ -10,16 +10,24 @@ function patternError(pattern: unknown) {
   }
 }
 
-export function loadStatements(path: string, { fail }: Checks) {
-  const statements = new Map<string, string[]>();
-  for (const [id, patterns] of Object.entries<string[]>(JSON.parse(readFileSync(path, 'utf8')))) {
-    if (!Array.isArray(patterns) || !patterns.length) {
+/** A pattern of one brand must not match a name of another. */
+export function checkStatements(brands: Pick<Brand, 'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'statements'>[], { fail }: Checks) {
+  const written = brands.flatMap(({ id, name, zh, zhHant, aliases = [] }) => [...new Set([name, zh, zhHant, ...aliases])].map((value) => ({ id, value })));
+  for (const { id, statements } of brands) {
+    if (statements === undefined) continue;
+    if (!Array.isArray(statements) || !statements.length) {
       fail(`statements ${id}: must be a non empty array`);
       continue;
     }
-    const errors = patterns.map(patternError).filter(Boolean);
-    for (const error of errors) fail(`statements ${id}: ${error}`);
-    if (!errors.length) statements.set(id, patterns);
+    for (const pattern of statements) {
+      const error = patternError(pattern);
+      if (error) {
+        fail(`statements ${id}: ${error}`);
+        continue;
+      }
+      const expression = new RegExp(pattern, 'iu');
+      const other = written.find((entry) => entry.id !== id && expression.test(entry.value));
+      if (other) fail(`statements ${id}: ${pattern} matches ${other.value}, a name of ${other.id}`);
+    }
   }
-  return statements;
 }

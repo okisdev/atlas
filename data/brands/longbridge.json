@@ -1,0 +1,15 @@
+{
+  "name": "Longbridge",
+  "zh": "长桥",
+  "zhHant": "長橋",
+  "category": "finance",
+  "type": "broker",
+  "domains": [
+    "lbctrl.com",
+    "lbkrs.com",
+    "longbridge.com",
+    "longportapp.com",
+    "pbkrs.com",
+    "wbrks.com"
+  ]
+}

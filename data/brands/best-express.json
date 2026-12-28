@@ -1,0 +1,15 @@
+{
+  "name": "BEST Express",
+  "zh": "百世快递",
+  "zhHant": "百世快遞",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递",
+  "domains": [
+    "800best.com"
+  ],
+  "statements": [
+    "^BEST ?EXPRESS\\b",
+    "^百世快递"
+  ]
+}

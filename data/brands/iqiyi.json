@@ -1,0 +1,19 @@
+{
+  "name": "iQIYI",
+  "zh": "爱奇艺",
+  "zhHant": "愛奇藝",
+  "owner": "baidu",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "71edge.com",
+    "gitv.tv",
+    "iq.com",
+    "iqiyi.com",
+    "iqiyipic.com",
+    "qy.net"
+  ],
+  "statements": [
+    "^爱奇艺"
+  ]
+}

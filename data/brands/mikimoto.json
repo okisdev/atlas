@@ -1,0 +1,15 @@
+{
+  "name": "Mikimoto",
+  "zh": "御木本",
+  "zhHant": "御木本",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珍珠",
+  "domains": [
+    "mikimoto.com"
+  ],
+  "statements": [
+    "^MIKIMOTO\\b",
+    "^御木本"
+  ]
+}

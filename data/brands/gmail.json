@@ -1,0 +1,11 @@
+{
+  "name": "Gmail",
+  "zh": "Gmail",
+  "zhHant": "Gmail",
+  "owner": "google",
+  "category": "productivity",
+  "domains": [
+    "gmail.com",
+    "googlemail.com"
+  ]
+}

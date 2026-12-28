@@ -1,0 +1,11 @@
+{
+  "name": "Apple Music",
+  "zh": "Apple Music",
+  "zhHant": "Apple Music",
+  "owner": "apple",
+  "category": "music",
+  "type": "streaming",
+  "domains": [
+    "music.apple.com"
+  ]
+}

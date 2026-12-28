@@ -1,0 +1,12 @@
+{
+  "name": "Caterpillar",
+  "zh": "卡特彼勒",
+  "zhHant": "卡特彼勒",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "工程机械",
+  "domains": [
+    "cat.com",
+    "caterpillar.com"
+  ]
+}

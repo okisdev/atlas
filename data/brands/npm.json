@@ -1,0 +1,17 @@
+{
+  "name": "npm",
+  "zh": "npm",
+  "zhHant": "npm",
+  "owner": "microsoft",
+  "category": "developer",
+  "type": "software",
+  "domains": [
+    "npm.cloudflare.com",
+    "npmjs.com",
+    "npmjs.org",
+    "registry.npmjs.com",
+    "registry.npmjs.org",
+    "replicate.npmjs.com",
+    "skimdb.npmjs.com"
+  ]
+}

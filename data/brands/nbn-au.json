@@ -1,0 +1,16 @@
+{
+  "name": "NBN",
+  "zh": "NBN",
+  "zhHant": "NBN",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "澳大利亚的卫星宽带",
+  "aliases": [
+    "NBN Co",
+    "National Broadband Network",
+    "Sky Muster"
+  ],
+  "domains": [
+    "nbnco.com.au"
+  ]
+}

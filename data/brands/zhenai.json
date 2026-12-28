@@ -1,0 +1,14 @@
+{
+  "name": "Zhenai",
+  "zh": "珍爱网",
+  "zhHant": "珍愛網",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "zhenai.com"
+  ],
+  "statements": [
+    "^珍爱网"
+  ]
+}

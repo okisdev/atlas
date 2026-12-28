@@ -1,4 +1,4 @@
-import type { Brand } from './directory.ts';
+import type { PageBrand as Brand } from 'atlas-pipeline/formats';
 import type { Words } from './words/en.ts';
 
 export interface Kind {

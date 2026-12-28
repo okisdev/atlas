@@ -1,0 +1,17 @@
+{
+  "name": "National Park Service",
+  "zh": "美国国家公园管理局",
+  "zhHant": "美國國家公園管理局",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "美国的国家公园",
+  "domains": [
+    "nps.gov"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(NPS|NATIONAL PARK)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Anytime Fitness",
+  "zh": "即健身",
+  "zhHant": "即健身",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "健身房",
+  "domains": [
+    "anytimefitness.com"
+  ],
+  "statements": [
+    "^ANYTIME FIT"
+  ]
+}

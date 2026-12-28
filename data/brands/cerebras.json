@@ -1,0 +1,10 @@
+{
+  "name": "Cerebras",
+  "zh": "Cerebras",
+  "zhHant": "Cerebras",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "cerebras.ai"
+  ]
+}

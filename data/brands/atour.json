@@ -1,0 +1,17 @@
+{
+  "name": "Atour",
+  "zh": "亚朵",
+  "zhHant": "亞朵",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店",
+  "aliases": [
+    "亚朵酒店"
+  ],
+  "domains": [
+    "yaduo.com"
+  ],
+  "statements": [
+    "^亚朵"
+  ]
+}

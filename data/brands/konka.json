@@ -1,0 +1,14 @@
+{
+  "name": "Konka",
+  "zh": "康佳",
+  "zhHant": "康佳",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "电视与家电",
+  "domains": [
+    "konka.com"
+  ],
+  "statements": [
+    "^康佳(官方|集团)"
+  ]
+}

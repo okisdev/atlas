@@ -1,0 +1,19 @@
+{
+  "name": "Boots",
+  "zh": "Boots",
+  "zhHant": "Boots",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "英国的药妆连锁",
+  "domains": [
+    "boots.co.th",
+    "boots.com"
+  ],
+  "regions": [
+    "gb",
+    "th"
+  ],
+  "statements": [
+    "^BOOTS\\b"
+  ]
+}

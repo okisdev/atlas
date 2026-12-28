@@ -1,0 +1,15 @@
+{
+  "name": "Tommy Hilfiger",
+  "zh": "汤米·希尔费格",
+  "zhHant": "湯米·希爾費格",
+  "owner": "pvh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "tommy.com"
+  ],
+  "statements": [
+    "^TOMMY HILF"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Snap Fitness",
+  "zh": "Snap Fitness",
+  "zhHant": "Snap Fitness",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "健身房",
+  "domains": [
+    "snapfitness.com"
+  ],
+  "statements": [
+    "^SNAP FITNESS"
+  ]
+}

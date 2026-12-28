@@ -1,0 +1,15 @@
+{
+  "name": "Taopiaopiao",
+  "zh": "淘票票",
+  "zhHant": "淘票票",
+  "owner": "alibaba",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "电影票",
+  "domains": [
+    "taopiaopiao.com"
+  ],
+  "statements": [
+    "^淘票票"
+  ]
+}

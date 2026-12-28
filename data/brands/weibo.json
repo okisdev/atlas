@@ -1,0 +1,17 @@
+{
+  "name": "Weibo",
+  "zh": "微博",
+  "zhHant": "微博",
+  "category": "social",
+  "type": "social",
+  "domains": [
+    "sinaimg.cn",
+    "weibo.cn",
+    "weibo.com",
+    "weibo.com.cn",
+    "weibocdn.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

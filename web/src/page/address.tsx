@@ -1,6 +1,7 @@
+import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { Button } from '@mokiea/react/button';
 import { useEffect, useState } from 'react';
-import { placeName, type Directory } from './directory.ts';
+import { placeName } from './directory.ts';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
 import { Fact, Go } from './panel.tsx';

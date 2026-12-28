@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "Library/Platforms/China.list": [
+      "DOMAIN-SUFFIX,ifanr.com",
+      "DOMAIN-SUFFIX,ifanrusercontent.com",
+      "DOMAIN-SUFFIX,minapp.com",
+      "DOMAIN-SUFFIX,myminapp.com"
+    ]
+  }
+}

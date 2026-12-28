@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Changsha",
+  "zh": "长沙银行",
+  "zhHant": "長沙銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bankofchangsha.com"
+  ],
+  "statements": [
+    "^BANK ?OF ?CHANGSHA\\b",
+    "^长沙银行"
+  ]
+}

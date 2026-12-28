@@ -1,0 +1,20 @@
+{
+  "name": "Emart",
+  "zh": "易买得",
+  "zhHant": "易買得",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "韩国的大卖场",
+  "aliases": [
+    "이마트"
+  ],
+  "domains": [
+    "emart.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^E-?MART\\b(?! ?24)"
+  ]
+}

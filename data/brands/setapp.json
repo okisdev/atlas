@@ -1,0 +1,14 @@
+{
+  "name": "Setapp",
+  "zh": "Setapp",
+  "zhHant": "Setapp",
+  "category": "productivity",
+  "type": "software",
+  "domains": [
+    "setapp.com",
+    "store.setapp.com"
+  ],
+  "statements": [
+    "^SETAPP"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Bakehouse",
+  "zh": "Bakehouse",
+  "zhHant": "Bakehouse",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "香港的面包",
+  "domains": [
+    "bakehouse.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^BAKEHOUSE"
+  ]
+}

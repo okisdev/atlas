@@ -1,0 +1,17 @@
+{
+  "name": "Redfin",
+  "zh": "Redfin",
+  "zhHant": "Redfin",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "美国的房产平台",
+  "domains": [
+    "redfin.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^REDFIN"
+  ]
+}

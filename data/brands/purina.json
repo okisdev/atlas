@@ -1,0 +1,15 @@
+{
+  "name": "Purina",
+  "zh": "普瑞纳",
+  "zhHant": "普瑞納",
+  "owner": "nestle",
+  "category": "shopping",
+  "type": "pet",
+  "about": "宠物粮",
+  "domains": [
+    "purina.com"
+  ],
+  "statements": [
+    "^普瑞纳"
+  ]
+}

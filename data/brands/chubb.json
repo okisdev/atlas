@@ -1,0 +1,14 @@
+{
+  "name": "Chubb",
+  "zh": "安达保险",
+  "zhHant": "安達保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "财产保险",
+  "domains": [
+    "chubb.com"
+  ],
+  "statements": [
+    "^CHUBB\\b"
+  ]
+}

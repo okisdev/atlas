@@ -1,0 +1,14 @@
+{
+  "name": "TradingView",
+  "zh": "TradingView",
+  "zhHant": "TradingView",
+  "category": "finance",
+  "type": "broker",
+  "about": "行情图表",
+  "domains": [
+    "tradingview.com"
+  ],
+  "statements": [
+    "^TRADINGVIEW"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Gucci",
+  "zh": "古驰",
+  "zhHant": "古馳",
+  "owner": "kering",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "gucci.cn",
+    "gucci.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^GUCCI\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Xunlei",
+  "zh": "迅雷",
+  "zhHant": "迅雷",
+  "category": "storage",
+  "type": "software",
+  "domains": [
+    "thunderurl.com",
+    "xunlei.com"
+  ],
+  "statements": [
+    "^迅雷",
+    "深圳市迅雷网络"
+  ]
+}

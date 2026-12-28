@@ -1,0 +1,14 @@
+{
+  "name": "Burton",
+  "zh": "伯顿",
+  "zhHant": "伯頓",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "滑雪板",
+  "domains": [
+    "burton.com"
+  ],
+  "statements": [
+    "^BURTON SNOW"
+  ]
+}

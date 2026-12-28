@@ -1,0 +1,15 @@
+{
+  "name": "Telesur",
+  "zh": "Telesur",
+  "zhHant": "Telesur",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "苏里南的运营商",
+  "aliases": [
+    "Telesur Mobiel",
+    "Telecommunicatiebedrijf Suriname"
+  ],
+  "domains": [
+    "telesur.sr"
+  ]
+}

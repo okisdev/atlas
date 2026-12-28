@@ -1,0 +1,15 @@
+{
+  "name": "Moldtelecom",
+  "zh": "Moldtelecom",
+  "zhHant": "Moldtelecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "摩尔多瓦的运营商",
+  "aliases": [
+    "Unité",
+    "MaxDSL"
+  ],
+  "domains": [
+    "moldtelecom.md"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Zales",
+  "zh": "Zales",
+  "zhHant": "Zales",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "美国的珠宝店",
+  "domains": [
+    "zales.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ZALES"
+  ]
+}

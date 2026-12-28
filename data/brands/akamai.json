@@ -1,0 +1,15 @@
+{
+  "name": "Akamai",
+  "zh": "Akamai",
+  "zhHant": "Akamai",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "akadns.net",
+    "akamai.net",
+    "akamaihd.net",
+    "akamaized.net",
+    "edgekey.net",
+    "edgesuite.net"
+  ]
+}

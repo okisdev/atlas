@@ -1,0 +1,15 @@
+{
+  "name": "Tracfone",
+  "zh": "Tracfone",
+  "zhHant": "Tracfone",
+  "owner": "verizon",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的虚拟运营商",
+  "aliases": [
+    "TracFone Wireless"
+  ],
+  "domains": [
+    "tracfone.com"
+  ]
+}

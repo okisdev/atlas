@@ -1,0 +1,11 @@
+{
+  "name": "Huxiu",
+  "zh": "虎嗅",
+  "zhHant": "虎嗅",
+  "category": "news",
+  "type": "news",
+  "about": "商业新闻",
+  "domains": [
+    "huxiu.com"
+  ]
+}

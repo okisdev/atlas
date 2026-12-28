@@ -1,0 +1,14 @@
+{
+  "name": "Potbelly",
+  "zh": "Potbelly",
+  "zhHant": "Potbelly",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的三明治",
+  "domains": [
+    "potbelly.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Virgin Media UK",
+  "zh": "Virgin Media 英国",
+  "zhHant": "Virgin Media 英國",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "英国的宽带",
+  "aliases": [
+    "NTL",
+    "Telewest"
+  ],
+  "domains": [
+    "virginmedia.com"
+  ]
+}

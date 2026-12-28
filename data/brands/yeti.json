@@ -1,0 +1,14 @@
+{
+  "name": "YETI",
+  "zh": "YETI",
+  "zhHant": "YETI",
+  "category": "shopping",
+  "type": "household",
+  "about": "保温杯",
+  "domains": [
+    "yeti.com"
+  ],
+  "statements": [
+    "^YETI (COOL|\\*|AUSTIN)"
+  ]
+}

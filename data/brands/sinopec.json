@@ -1,0 +1,19 @@
+{
+  "name": "Sinopec",
+  "zh": "中国石化",
+  "zhHant": "中國石化",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "aliases": [
+    "中石化"
+  ],
+  "domains": [
+    "sinopec.com",
+    "sinopecgroup.com"
+  ],
+  "statements": [
+    "^中国石化(?!.*易捷)",
+    "^SINOPEC"
+  ]
+}

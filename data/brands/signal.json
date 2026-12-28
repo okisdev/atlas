@@ -1,0 +1,11 @@
+{
+  "name": "Signal",
+  "zh": "Signal",
+  "zhHant": "Signal",
+  "category": "social",
+  "type": "social",
+  "about": "加密通讯",
+  "domains": [
+    "signal.org"
+  ]
+}

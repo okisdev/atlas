@@ -1,0 +1,17 @@
+{
+  "name": "Six Flags",
+  "zh": "六旗",
+  "zhHant": "六旗",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "美国的主题乐园",
+  "domains": [
+    "sixflags.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SIX FLAGS"
+  ]
+}

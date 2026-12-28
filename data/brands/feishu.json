@@ -1,0 +1,14 @@
+{
+  "name": "Feishu",
+  "zh": "飞书",
+  "zhHant": "飛書",
+  "owner": "bytedance",
+  "category": "productivity",
+  "type": "software",
+  "domains": [
+    "feishu.cn"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

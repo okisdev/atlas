@@ -1,0 +1,12 @@
+{
+  "name": "BTG Hotels",
+  "zh": "首旅酒店",
+  "zhHant": "首旅酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "statements": [
+    "^BTG ?HOTELS\\b",
+    "^首旅酒店(?!.*(停车|车场))"
+  ]
+}

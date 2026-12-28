@@ -1,0 +1,16 @@
+{
+  "name": "ETECSA",
+  "zh": "ETECSA",
+  "zhHant": "ETECSA",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "古巴的运营商",
+  "aliases": [
+    "Cubacel",
+    "Nauta Hogar",
+    "Empresa de Telecomunicaciones de Cuba"
+  ],
+  "domains": [
+    "etecsa.cu"
+  ]
+}

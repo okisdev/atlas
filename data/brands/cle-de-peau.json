@@ -1,0 +1,17 @@
+{
+  "name": "Clé de Peau Beauté",
+  "zh": "肌肤之钥",
+  "zhHant": "肌膚之鑰",
+  "owner": "shiseido",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美妆",
+  "domains": [
+    "cledepeau-beaute.com",
+    "cledepeaubeaute.com"
+  ],
+  "statements": [
+    "^CL[EÉ] DE PEAU",
+    "^肌肤之钥"
+  ]
+}

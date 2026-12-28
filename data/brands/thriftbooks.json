@@ -1,0 +1,17 @@
+{
+  "name": "ThriftBooks",
+  "zh": "ThriftBooks",
+  "zhHant": "ThriftBooks",
+  "category": "shopping",
+  "type": "books",
+  "about": "美国的二手书",
+  "domains": [
+    "thriftbooks.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^THRIFTBOOKS\\b"
+  ]
+}

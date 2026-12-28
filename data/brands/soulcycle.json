@@ -1,0 +1,14 @@
+{
+  "name": "SoulCycle",
+  "zh": "SoulCycle",
+  "zhHant": "SoulCycle",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "动感单车",
+  "domains": [
+    "soul-cycle.com"
+  ],
+  "statements": [
+    "^SOUL ?CYCLE"
+  ]
+}

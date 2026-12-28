@@ -1,0 +1,15 @@
+{
+  "name": "Columbia Sportswear",
+  "zh": "哥伦比亚运动",
+  "zhHant": "哥倫比亞運動",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "户外服装",
+  "domains": [
+    "columbia.com",
+    "columbiasports.cn"
+  ],
+  "statements": [
+    "^COLUMBIA SPORT"
+  ]
+}

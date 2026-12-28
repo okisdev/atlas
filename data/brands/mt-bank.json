@@ -1,0 +1,14 @@
+{
+  "name": "M&T Bank",
+  "zh": "M&T Bank",
+  "zhHant": "M&T Bank",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的银行",
+  "domains": [
+    "mtb.com"
+  ],
+  "statements": [
+    "^M&T ?BANK\\b"
+  ]
+}

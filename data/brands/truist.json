@@ -1,0 +1,14 @@
+{
+  "name": "Truist",
+  "zh": "Truist",
+  "zhHant": "Truist",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的银行",
+  "domains": [
+    "truist.com"
+  ],
+  "statements": [
+    "^TRUIST"
+  ]
+}

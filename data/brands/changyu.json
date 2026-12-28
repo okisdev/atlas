@@ -1,0 +1,17 @@
+{
+  "name": "Changyu",
+  "zh": "张裕",
+  "zhHant": "張裕",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "葡萄酒",
+  "domains": [
+    "changyu.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^张裕(葡萄酒|官方|酿酒)"
+  ]
+}

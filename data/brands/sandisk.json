@@ -1,0 +1,14 @@
+{
+  "name": "SanDisk",
+  "zh": "闪迪",
+  "zhHant": "閃迪",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "存储卡",
+  "domains": [
+    "sandisk.com"
+  ],
+  "statements": [
+    "^SANDISK\\b"
+  ]
+}

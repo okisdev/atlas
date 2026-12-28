@@ -1,0 +1,14 @@
+{
+  "name": "Douyu",
+  "zh": "斗鱼",
+  "zhHant": "鬥魚",
+  "category": "social",
+  "type": "social",
+  "about": "游戏直播",
+  "domains": [
+    "douyu.com"
+  ],
+  "statements": [
+    "^斗鱼"
+  ]
+}

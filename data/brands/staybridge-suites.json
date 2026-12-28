@@ -1,0 +1,16 @@
+{
+  "name": "Staybridge Suites",
+  "zh": "驻桥套房酒店",
+  "zhHant": "駐橋套房酒店",
+  "owner": "ihg",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "洲际旗下的长住酒店",
+  "domains": [
+    "staybridge.com"
+  ],
+  "statements": [
+    "^STAYBRIDGE ?SUITES\\b",
+    "^驻桥套房酒店(?!.*(停车|车场))"
+  ]
+}

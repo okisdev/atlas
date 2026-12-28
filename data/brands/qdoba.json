@@ -1,0 +1,14 @@
+{
+  "name": "QDOBA",
+  "zh": "QDOBA",
+  "zhHant": "QDOBA",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的墨西哥菜",
+  "domains": [
+    "qdoba.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

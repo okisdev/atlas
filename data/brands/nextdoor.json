@@ -1,0 +1,14 @@
+{
+  "name": "Nextdoor",
+  "zh": "Nextdoor",
+  "zhHant": "Nextdoor",
+  "category": "social",
+  "type": "social",
+  "about": "邻里社交",
+  "domains": [
+    "nextdoor.com"
+  ],
+  "statements": [
+    "^NEXTDOOR\\b"
+  ]
+}

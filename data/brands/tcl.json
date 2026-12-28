@@ -1,0 +1,14 @@
+{
+  "name": "TCL",
+  "zh": "TCL",
+  "zhHant": "TCL",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "电视与家电",
+  "domains": [
+    "tcl.com"
+  ],
+  "statements": [
+    "^TCL\\b"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Nike",
+  "zh": "耐克",
+  "zhHant": "耐克",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋服",
+  "domains": [
+    "nike.com",
+    "nike.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^NIKE\\b",
+    "^耐克"
+  ]
+}

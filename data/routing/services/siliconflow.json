@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "AI/AIChina.list": [
+      "DOMAIN-SUFFIX,siliconflow.cn"
+    ],
+    "AI/AI.list": [
+      "DOMAIN-SUFFIX,siliconflow.com"
+    ]
+  }
+}

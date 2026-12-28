@@ -1,0 +1,14 @@
+{
+  "name": "UTour",
+  "zh": "众信旅游",
+  "zhHant": "眾信旅遊",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "旅行社",
+  "domains": [
+    "utourworld.com"
+  ],
+  "statements": [
+    "^众信旅游"
+  ]
+}

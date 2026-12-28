@@ -1,0 +1,14 @@
+{
+  "name": "PayByPhone",
+  "zh": "PayByPhone",
+  "zhHant": "PayByPhone",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "停车缴费",
+  "domains": [
+    "paybyphone.com"
+  ],
+  "statements": [
+    "^PAY ?BY ?PHONE"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "AXS",
+  "zh": "AXS",
+  "zhHant": "AXS",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "演出票务",
+  "domains": [
+    "axs.com"
+  ],
+  "statements": [
+    "^AXS\\.COM"
+  ]
+}

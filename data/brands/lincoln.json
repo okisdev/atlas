@@ -1,0 +1,16 @@
+{
+  "name": "Lincoln",
+  "zh": "林肯",
+  "zhHant": "林肯",
+  "owner": "ford-motor",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "lincoln.com",
+    "lincoln.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

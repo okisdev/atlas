@@ -1,0 +1,14 @@
+{
+  "name": "Equifax",
+  "zh": "艾可菲",
+  "zhHant": "艾可菲",
+  "category": "finance",
+  "type": "credit",
+  "about": "征信",
+  "domains": [
+    "equifax.com"
+  ],
+  "statements": [
+    "^EQUIFAX"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Air Transat",
+  "zh": "越洋航空",
+  "zhHant": "越洋航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "加拿大的航空公司",
+  "domains": [
+    "airtransat.com"
+  ]
+}

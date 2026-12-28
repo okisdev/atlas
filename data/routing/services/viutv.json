@@ -1,0 +1,12 @@
+{
+  "subcategory": "streaming",
+  "region": "hk",
+  "routes": [
+    "DOMAIN-SUFFIX,viu.tv"
+  ],
+  "lists": {
+    "Library/Media/Viu.list": [
+      "DOMAIN-SUFFIX,viu.tv"
+    ]
+  }
+}

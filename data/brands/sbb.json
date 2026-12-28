@@ -1,0 +1,17 @@
+{
+  "name": "SBB",
+  "zh": "瑞士联邦铁路",
+  "zhHant": "瑞士聯邦鐵路",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "瑞士的铁路",
+  "domains": [
+    "sbb.ch"
+  ],
+  "regions": [
+    "ch"
+  ],
+  "statements": [
+    "^SBB\\b(?! (SERBIA|塞尔维亚|塞爾維亞))"
+  ]
+}

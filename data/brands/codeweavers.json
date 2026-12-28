@@ -1,0 +1,17 @@
+{
+  "name": "CodeWeavers",
+  "zh": "CodeWeavers",
+  "zhHant": "CodeWeavers",
+  "category": "productivity",
+  "type": "software",
+  "about": "在 Mac 上运行 Windows 软件",
+  "aliases": [
+    "CrossOver"
+  ],
+  "domains": [
+    "codeweavers.com"
+  ],
+  "statements": [
+    "^CODEWEAVERS\\b"
+  ]
+}

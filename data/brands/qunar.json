@@ -1,0 +1,17 @@
+{
+  "name": "Qunar",
+  "zh": "去哪儿",
+  "zhHant": "去哪兒",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "旅行平台",
+  "aliases": [
+    "去哪儿网"
+  ],
+  "domains": [
+    "qunar.com"
+  ],
+  "statements": [
+    "^去哪儿"
+  ]
+}

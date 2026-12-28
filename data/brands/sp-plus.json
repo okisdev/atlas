@@ -1,0 +1,21 @@
+{
+  "name": "SP+ Parking",
+  "zh": "SP+ Parking",
+  "zhHant": "SP+ Parking",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "美国的停车场",
+  "aliases": [
+    "SP+"
+  ],
+  "domains": [
+    "parking.com",
+    "spplus.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SP ?(\\+|PLUS)"
+  ]
+}

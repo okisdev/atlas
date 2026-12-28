@@ -1,0 +1,14 @@
+{
+  "name": "Qobuz",
+  "zh": "Qobuz",
+  "zhHant": "Qobuz",
+  "category": "music",
+  "type": "streaming",
+  "about": "无损音乐",
+  "domains": [
+    "qobuz.com"
+  ],
+  "statements": [
+    "^QOBUZ"
+  ]
+}

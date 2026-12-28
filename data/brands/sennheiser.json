@@ -1,0 +1,16 @@
+{
+  "name": "Sennheiser",
+  "zh": "森海塞尔",
+  "zhHant": "森海塞爾",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "耳机",
+  "domains": [
+    "sennheiser-hearing.com",
+    "sennheiser.com"
+  ],
+  "statements": [
+    "^SENNHEISER\\b",
+    "^森海塞尔"
+  ]
+}

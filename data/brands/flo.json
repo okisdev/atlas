@@ -1,0 +1,11 @@
+{
+  "name": "FLO",
+  "zh": "FLO",
+  "zhHant": "FLO",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "北美的充电站",
+  "domains": [
+    "flo.com"
+  ]
+}

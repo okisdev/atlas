@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "Library/Media/PrimeVideo.list": [
+      "DOMAIN-SUFFIX,aiv-cdn.net",
+      "DOMAIN-SUFFIX,aiv-delivery.net",
+      "DOMAIN-SUFFIX,primevideo.com",
+      "DOMAIN,atv-ps.amazon.com"
+    ]
+  }
+}

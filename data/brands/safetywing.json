@@ -1,0 +1,14 @@
+{
+  "name": "SafetyWing",
+  "zh": "SafetyWing",
+  "zhHant": "SafetyWing",
+  "category": "finance",
+  "type": "insurance",
+  "about": "旅居保险",
+  "domains": [
+    "safetywing.com"
+  ],
+  "statements": [
+    "^SAFETYWING\\b"
+  ]
+}

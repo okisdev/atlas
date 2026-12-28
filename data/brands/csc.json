@@ -1,0 +1,15 @@
+{
+  "name": "CSC Financial",
+  "zh": "中信建投证券",
+  "zhHant": "中信建投證券",
+  "category": "finance",
+  "type": "broker",
+  "about": "券商",
+  "domains": [
+    "csc108.com"
+  ],
+  "statements": [
+    "^CSC ?FINANCIAL\\b",
+    "^中信建投证券"
+  ]
+}

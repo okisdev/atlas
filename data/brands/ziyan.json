@@ -1,0 +1,17 @@
+{
+  "name": "Ziyan",
+  "zh": "紫燕百味鸡",
+  "zhHant": "紫燕百味雞",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "卤味",
+  "aliases": [
+    "紫燕食品"
+  ],
+  "domains": [
+    "ziyanfoods.com"
+  ],
+  "statements": [
+    "^紫燕百味鸡"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "KuCoin",
+  "zh": "库币",
+  "zhHant": "庫幣",
+  "category": "finance",
+  "type": "crypto",
+  "domains": [
+    "kucoin.com"
+  ]
+}

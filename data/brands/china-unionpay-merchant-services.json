@@ -1,0 +1,11 @@
+{
+  "name": "China UnionPay Merchant Services",
+  "zh": "银联商务",
+  "zhHant": "銀聯商務",
+  "owner": "unionpay",
+  "category": "finance",
+  "type": "payment",
+  "domains": [
+    "chinaums.com"
+  ]
+}

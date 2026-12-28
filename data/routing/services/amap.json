@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/Alibaba.list": [
+      "DOMAIN-SUFFIX,amap.com",
+      "DOMAIN-SUFFIX,autonavi.com",
+      "DOMAIN-SUFFIX,amap-cdn.com"
+    ]
+  }
+}

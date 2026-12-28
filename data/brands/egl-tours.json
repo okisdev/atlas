@@ -1,0 +1,17 @@
+{
+  "name": "EGL Tours",
+  "zh": "东瀛游",
+  "zhHant": "東瀛遊",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "香港的旅行社",
+  "domains": [
+    "egltours.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^EGL TOUR"
+  ]
+}

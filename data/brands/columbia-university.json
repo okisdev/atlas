@@ -1,0 +1,15 @@
+{
+  "name": "Columbia University",
+  "zh": "哥伦比亚大学",
+  "zhHant": "哥倫比亞大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "columbia.edu"
+  ],
+  "statements": [
+    "^COLUMBIA ?UNIVERSITY\\b",
+    "^哥伦比亚大学(?!.*(出版|医院|附属))"
+  ]
+}

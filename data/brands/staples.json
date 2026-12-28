@@ -1,0 +1,17 @@
+{
+  "name": "Staples",
+  "zh": "史泰博",
+  "zhHant": "史泰博",
+  "category": "shopping",
+  "type": "books",
+  "about": "美国的办公用品",
+  "domains": [
+    "staples.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^STAPLES\\b"
+  ]
+}

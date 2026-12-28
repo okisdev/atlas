@@ -1,0 +1,15 @@
+{
+  "name": "Lee Kum Kee",
+  "zh": "李锦记",
+  "zhHant": "李錦記",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "调味品",
+  "domains": [
+    "lkk.com"
+  ],
+  "statements": [
+    "^LEE ?KUM ?KEE\\b",
+    "^李锦记"
+  ]
+}

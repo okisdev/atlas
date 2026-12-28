@@ -1,0 +1,12 @@
+{
+  "name": "Anessa",
+  "zh": "安热沙",
+  "zhHant": "安熱沙",
+  "owner": "shiseido",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "防晒",
+  "statements": [
+    "^安热沙"
+  ]
+}

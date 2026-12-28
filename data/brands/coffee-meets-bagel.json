@@ -1,0 +1,14 @@
+{
+  "name": "Coffee Meets Bagel",
+  "zh": "Coffee Meets Bagel",
+  "zhHant": "Coffee Meets Bagel",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "coffeemeetsbagel.com"
+  ],
+  "statements": [
+    "^COFFEE ?MEETS ?BAGEL\\b"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Honeymoon Dessert",
+  "zh": "满记甜品",
+  "zhHant": "滿記甜品",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "港式甜品",
+  "statements": [
+    "^满记甜品",
+    "^HONEYMOON DESSERT"
+  ]
+}

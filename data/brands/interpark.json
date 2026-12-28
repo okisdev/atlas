@@ -1,0 +1,17 @@
+{
+  "name": "Interpark",
+  "zh": "Interpark",
+  "zhHant": "Interpark",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "韩国的演出票",
+  "domains": [
+    "interpark.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^INTERPARK\\b"
+  ]
+}

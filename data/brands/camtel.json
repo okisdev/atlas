@@ -1,0 +1,16 @@
+{
+  "name": "Camtel",
+  "zh": "Camtel",
+  "zhHant": "Camtel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "喀麦隆的运营商",
+  "aliases": [
+    "Cameroon Telecommunications",
+    "Blue by Camtel"
+  ],
+  "domains": [
+    "blue.cm",
+    "camtel.cm"
+  ]
+}

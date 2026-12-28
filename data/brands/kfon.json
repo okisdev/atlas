@@ -1,0 +1,14 @@
+{
+  "name": "KFON",
+  "zh": "KFON",
+  "zhHant": "KFON",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "印度的宽带",
+  "aliases": [
+    "Kerala Fibre Optic Network"
+  ],
+  "domains": [
+    "kfon.kerala.gov.in"
+  ]
+}

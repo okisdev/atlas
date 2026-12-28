@@ -1,0 +1,14 @@
+{
+  "name": "ZKH",
+  "zh": "震坤行",
+  "zhHant": "震坤行",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "工业品",
+  "domains": [
+    "zkh.com"
+  ],
+  "statements": [
+    "^震坤行"
+  ]
+}

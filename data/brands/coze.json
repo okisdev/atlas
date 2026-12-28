@@ -1,0 +1,19 @@
+{
+  "name": "Coze",
+  "zh": "扣子",
+  "zhHant": "釦子",
+  "owner": "bytedance",
+  "category": "ai",
+  "type": "ai",
+  "about": "智能体平台",
+  "domains": [
+    "coze.cn",
+    "coze.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^(COZE|扣子)"
+  ]
+}

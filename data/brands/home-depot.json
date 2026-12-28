@@ -1,0 +1,17 @@
+{
+  "name": "The Home Depot",
+  "zh": "家得宝",
+  "zhHant": "家得寶",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "美国的家装建材",
+  "domains": [
+    "homedepot.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(THE )?HOME DEPOT"
+  ]
+}

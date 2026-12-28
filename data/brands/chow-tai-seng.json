@@ -1,0 +1,14 @@
+{
+  "name": "Chow Tai Seng",
+  "zh": "周大生",
+  "zhHant": "周大生",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝",
+  "domains": [
+    "chowtaiseng.com"
+  ],
+  "statements": [
+    "^周大生"
+  ]
+}

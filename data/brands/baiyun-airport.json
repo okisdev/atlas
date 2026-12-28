@@ -1,0 +1,18 @@
+{
+  "name": "Guangzhou Baiyun International Airport",
+  "zh": "广州白云国际机场",
+  "zhHant": "廣州白雲國際機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场",
+  "aliases": [
+    "白云机场"
+  ],
+  "domains": [
+    "gbiac.net"
+  ],
+  "statements": [
+    "^GUANGZHOU ?BAIYUN ?INTERNATIONAL ?AIRPORT\\b",
+    "^广州白云国际机场(?!.*(停车|车场))"
+  ]
+}

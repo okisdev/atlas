@@ -1,0 +1,15 @@
+{
+  "name": "Carnegie Mellon University",
+  "zh": "卡内基梅隆大学",
+  "zhHant": "卡內基梅隆大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "cmu.edu"
+  ],
+  "statements": [
+    "^CARNEGIE ?MELLON ?UNIVERSITY\\b",
+    "^卡内基梅隆大学(?!.*(出版|医院|附属))"
+  ]
+}

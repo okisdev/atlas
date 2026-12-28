@@ -1,0 +1,15 @@
+{
+  "name": "BandwagonHost",
+  "zh": "搬瓦工",
+  "zhHant": "搬瓦工",
+  "category": "cloud",
+  "type": "software",
+  "about": "云主机",
+  "domains": [
+    "bandwagonhost.com",
+    "bwh81.net"
+  ],
+  "statements": [
+    "^(BANDWAGON|IT7 NET)"
+  ]
+}

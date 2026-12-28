@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,fbcontent.cn"
+    ],
+    "Library/Platforms/China.list": [
+      "DOMAIN-SUFFIX,yuanfudao.com",
+      "DOMAIN-SUFFIX,ybccode.com",
+      "DOMAIN-SUFFIX,zhenguanyu.com"
+    ]
+  }
+}

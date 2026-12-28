@@ -1,0 +1,14 @@
+{
+  "name": "EFF",
+  "zh": "电子前哨基金会",
+  "zhHant": "電子前哨基金會",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "数字权利",
+  "domains": [
+    "eff.org"
+  ],
+  "statements": [
+    "^电子前哨基金会"
+  ]
+}

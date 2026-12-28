@@ -1,0 +1,17 @@
+{
+  "name": "Equity Residential",
+  "zh": "Equity Residential",
+  "zhHant": "Equity Residential",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "美国的公寓",
+  "domains": [
+    "equityapartments.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EQUITY ?RESIDENTIAL\\b"
+  ]
+}

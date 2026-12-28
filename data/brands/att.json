@@ -1,0 +1,16 @@
+{
+  "name": "AT&T",
+  "zh": "AT&T",
+  "zhHant": "AT&T",
+  "owner": "att",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的电讯商",
+  "domains": [
+    "att.com"
+  ],
+  "statements": [
+    "^AT ?& ?T\\b(?! (MEXICO|墨西哥|PUERTO))",
+    "^ATT\\*"
+  ]
+}

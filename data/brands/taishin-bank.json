@@ -1,0 +1,15 @@
+{
+  "name": "Taishin Bank",
+  "zh": "台新银行",
+  "zhHant": "台新銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "台湾的银行",
+  "domains": [
+    "taishinbank.com.tw"
+  ],
+  "statements": [
+    "^TAISHIN ?BANK\\b",
+    "^台新银行"
+  ]
+}

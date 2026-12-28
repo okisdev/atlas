@@ -1,0 +1,15 @@
+{
+  "name": "Marc Jacobs",
+  "zh": "莫杰",
+  "zhHant": "莫傑",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "marcjacobs.com"
+  ],
+  "statements": [
+    "^MARC ?JACOBS\\b"
+  ]
+}

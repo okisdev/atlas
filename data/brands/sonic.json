@@ -1,0 +1,18 @@
+{
+  "name": "Sonic Drive-In",
+  "zh": "Sonic Drive-In",
+  "zhHant": "Sonic Drive-In",
+  "owner": "inspire-brands",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的汉堡",
+  "domains": [
+    "sonicdrivein.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SONIC DRIVE"
+  ]
+}

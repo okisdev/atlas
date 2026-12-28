@@ -1,0 +1,18 @@
+{
+  "name": "Vidu",
+  "zh": "Vidu",
+  "zhHant": "Vidu",
+  "category": "ai",
+  "type": "ai",
+  "about": "视频生成",
+  "domains": [
+    "vidu.cn",
+    "vidu.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^VIDU\\b"
+  ]
+}

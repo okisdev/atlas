@@ -1,0 +1,15 @@
+{
+  "name": "Kempinski",
+  "zh": "凯宾斯基酒店",
+  "zhHant": "凱賓斯基酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "欧洲的奢华酒店",
+  "domains": [
+    "kempinski.com"
+  ],
+  "statements": [
+    "^KEMPINSKI",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*凯宾斯基"
+  ]
+}

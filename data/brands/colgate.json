@@ -1,0 +1,16 @@
+{
+  "name": "Colgate",
+  "zh": "高露洁",
+  "zhHant": "高露潔",
+  "category": "shopping",
+  "type": "household",
+  "about": "牙膏",
+  "domains": [
+    "colgate.com",
+    "colgatepalmolive.com"
+  ],
+  "statements": [
+    "^COLGATE",
+    "^高露洁"
+  ]
+}

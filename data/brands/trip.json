@@ -1,0 +1,27 @@
+{
+  "name": "Trip.com",
+  "zh": "携程",
+  "zhHant": "攜程",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "机票、酒店和火车票",
+  "aliases": [
+    "Ctrip",
+    "携程旅行"
+  ],
+  "domains": [
+    "c-ctrip.com",
+    "ctrip.com",
+    "ctripins.com",
+    "trip.com",
+    "tripcdn.cn",
+    "tripcdn.com"
+  ],
+  "statements": [
+    "携程",
+    "TRIP\\.COM",
+    "^(HASE)?CTRIP",
+    "上海赫程国际",
+    "上海华程西南"
+  ]
+}

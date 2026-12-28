@@ -1,0 +1,15 @@
+{
+  "name": "Rosetta Stone",
+  "zh": "如师通",
+  "zhHant": "如師通",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "语言学习",
+  "domains": [
+    "rosettastone.com"
+  ],
+  "statements": [
+    "^ROSETTA ?STONE\\b",
+    "^如师通"
+  ]
+}

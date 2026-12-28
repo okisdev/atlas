@@ -1,0 +1,17 @@
+{
+  "name": "IRAS",
+  "zh": "新加坡税务局",
+  "zhHant": "新加坡税務局",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "新加坡的税务",
+  "domains": [
+    "iras.gov.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^IRAS\\b"
+  ]
+}

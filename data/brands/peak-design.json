@@ -1,0 +1,15 @@
+{
+  "name": "Peak Design",
+  "zh": "巅峰设计",
+  "zhHant": "巔峯設計",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "相机包",
+  "domains": [
+    "peakdesign.com"
+  ],
+  "statements": [
+    "^PEAK ?DESIGN\\b",
+    "^巅峰设计"
+  ]
+}

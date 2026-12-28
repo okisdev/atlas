@@ -1,0 +1,15 @@
+{
+  "name": "Wasabi",
+  "zh": "Wasabi",
+  "zhHant": "Wasabi",
+  "category": "storage",
+  "type": "software",
+  "about": "对象存储",
+  "domains": [
+    "wasabi.com",
+    "wasabisys.com"
+  ],
+  "statements": [
+    "^WASABI TECH"
+  ]
+}

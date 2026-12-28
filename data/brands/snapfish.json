@@ -1,0 +1,14 @@
+{
+  "name": "Snapfish",
+  "zh": "Snapfish",
+  "zhHant": "Snapfish",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "照片冲印",
+  "domains": [
+    "snapfish.com"
+  ],
+  "statements": [
+    "^SNAPFISH\\b"
+  ]
+}

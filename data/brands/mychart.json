@@ -1,0 +1,18 @@
+{
+  "name": "MyChart",
+  "zh": "MyChart",
+  "zhHant": "MyChart",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "美国的病历",
+  "domains": [
+    "mychart.com",
+    "mychart.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^MYCHART\\b"
+  ]
+}

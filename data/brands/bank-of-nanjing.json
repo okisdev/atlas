@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Nanjing",
+  "zh": "南京银行",
+  "zhHant": "南京銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "njcb.com.cn"
+  ],
+  "statements": [
+    "^BANK ?OF ?NANJING\\b",
+    "^南京银行"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Daikin",
+  "zh": "大金空调",
+  "zhHant": "大金空調",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "空调",
+  "domains": [
+    "daikin-china.com.cn",
+    "daikin.com"
+  ],
+  "statements": [
+    "^大金空调"
+  ]
+}

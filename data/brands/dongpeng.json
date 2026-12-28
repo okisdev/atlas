@@ -1,0 +1,14 @@
+{
+  "name": "Dongpeng",
+  "zh": "东鹏瓷砖",
+  "zhHant": "東鵬瓷磚",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "瓷砖",
+  "domains": [
+    "dongpeng.net"
+  ],
+  "statements": [
+    "^东鹏瓷砖"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "CubeSmart",
+  "zh": "CubeSmart",
+  "zhHant": "CubeSmart",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "美国的迷你仓",
+  "domains": [
+    "cubesmart.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CUBESMART"
+  ]
+}

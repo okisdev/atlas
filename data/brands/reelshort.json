@@ -1,0 +1,14 @@
+{
+  "name": "ReelShort",
+  "zh": "ReelShort",
+  "zhHant": "ReelShort",
+  "category": "video",
+  "type": "streaming",
+  "about": "短剧",
+  "domains": [
+    "reelshort.com"
+  ],
+  "statements": [
+    "^REELSHORT"
+  ]
+}

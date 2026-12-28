@@ -1,0 +1,15 @@
+{
+  "name": "Nowcoder",
+  "zh": "牛客网",
+  "zhHant": "牛客網",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "校招刷题",
+  "domains": [
+    "nowcoder.com"
+  ],
+  "statements": [
+    "^NOWCODER\\b",
+    "^牛客网"
+  ]
+}

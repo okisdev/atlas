@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "Library/Platforms/ByteDance.list": [
+      "DOMAIN-SUFFIX,ecombdapi.com",
+      "DOMAIN-SUFFIX,ecombdimg.com",
+      "DOMAIN-SUFFIX,ecombdpage.com",
+      "DOMAIN-SUFFIX,ecombdstatic.com",
+      "DOMAIN-SUFFIX,jinritemai.com"
+    ]
+  }
+}

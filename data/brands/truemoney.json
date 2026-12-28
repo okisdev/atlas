@@ -1,0 +1,17 @@
+{
+  "name": "TrueMoney",
+  "zh": "TrueMoney",
+  "zhHant": "TrueMoney",
+  "category": "finance",
+  "type": "payment",
+  "about": "泰国的支付",
+  "domains": [
+    "truemoney.com"
+  ],
+  "regions": [
+    "th"
+  ],
+  "statements": [
+    "^TRUEMONEY\\b"
+  ]
+}

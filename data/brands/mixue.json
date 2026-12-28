@@ -1,0 +1,14 @@
+{
+  "name": "Mixue",
+  "zh": "蜜雪冰城",
+  "zhHant": "蜜雪冰城",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "平价茶饮和冰淇淋",
+  "domains": [
+    "mxbc.com"
+  ],
+  "statements": [
+    "^蜜雪冰城"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "1919",
+  "zh": "1919 酒类直供",
+  "zhHant": "1919 酒類直供",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "酒类连锁",
+  "domains": [
+    "1919.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^1919酒"
+  ]
+}

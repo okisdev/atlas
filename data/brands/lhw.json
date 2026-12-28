@@ -1,0 +1,15 @@
+{
+  "name": "Leading Hotels of the World",
+  "zh": "立鼎世酒店",
+  "zhHant": "立鼎世酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "奢华酒店联盟",
+  "domains": [
+    "lhw.com"
+  ],
+  "statements": [
+    "^LEADING ?HOTELS ?OF ?THE ?WORLD\\b",
+    "^立鼎世酒店(?!.*(停车|车场))"
+  ]
+}

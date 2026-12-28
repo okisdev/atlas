@@ -1,0 +1,22 @@
+{
+  "name": "HKT",
+  "zh": "香港电讯",
+  "zhHant": "香港電訊",
+  "owner": "pccw",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港电讯商",
+  "aliases": [
+    "Hong Kong Telecommunications"
+  ],
+  "domains": [
+    "hkt-enterprise.com",
+    "hkt.com",
+    "imsbiz.com"
+  ],
+  "statements": [
+    "^HKT\\b",
+    "^HONG KONG TELECOMMUNICATIONS",
+    "^FPS QR HKT"
+  ]
+}

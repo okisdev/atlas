@@ -1,0 +1,14 @@
+{
+  "name": "Great Wall Broadband",
+  "zh": "长城宽带",
+  "zhHant": "長城寬帶",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "内地的宽带",
+  "aliases": [
+    "GWBN"
+  ],
+  "domains": [
+    "gwbn.net.cn"
+  ]
+}

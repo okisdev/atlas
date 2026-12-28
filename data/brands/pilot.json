@@ -1,0 +1,15 @@
+{
+  "name": "Pilot",
+  "zh": "百乐",
+  "zhHant": "百樂",
+  "category": "shopping",
+  "type": "books",
+  "about": "笔",
+  "domains": [
+    "pilot.co.jp",
+    "pilotpen.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

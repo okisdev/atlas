@@ -1,0 +1,14 @@
+{
+  "name": "Klarna",
+  "zh": "Klarna",
+  "zhHant": "Klarna",
+  "category": "finance",
+  "type": "payment",
+  "about": "分期付款",
+  "domains": [
+    "klarna.com"
+  ],
+  "statements": [
+    "^KLARNA"
+  ]
+}

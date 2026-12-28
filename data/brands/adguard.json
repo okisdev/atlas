@@ -1,0 +1,15 @@
+{
+  "name": "AdGuard",
+  "zh": "AdGuard",
+  "zhHant": "AdGuard",
+  "category": "productivity",
+  "type": "software",
+  "about": "广告过滤",
+  "domains": [
+    "adguard-dns.io",
+    "adguard.com"
+  ],
+  "statements": [
+    "^ADGUARD"
+  ]
+}

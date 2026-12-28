@@ -1,0 +1,14 @@
+{
+  "name": "Mubu",
+  "zh": "幕布",
+  "zhHant": "幕布",
+  "category": "productivity",
+  "type": "software",
+  "about": "大纲笔记",
+  "domains": [
+    "mubu.com"
+  ],
+  "statements": [
+    "^幕布"
+  ]
+}

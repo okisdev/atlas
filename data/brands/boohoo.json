@@ -1,0 +1,14 @@
+{
+  "name": "boohoo",
+  "zh": "boohoo",
+  "zhHant": "boohoo",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "网售服装",
+  "domains": [
+    "boohoo.com"
+  ],
+  "statements": [
+    "^BOOHOO"
+  ]
+}

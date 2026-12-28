@@ -1,0 +1,14 @@
+{
+  "name": "LatePost",
+  "zh": "晚点 LatePost",
+  "zhHant": "晚點 LatePost",
+  "category": "news",
+  "type": "news",
+  "about": "商业新闻",
+  "domains": [
+    "latepost.com"
+  ],
+  "statements": [
+    "^LATEPOST\\b"
+  ]
+}

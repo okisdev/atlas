@@ -1,0 +1,14 @@
+{
+  "name": "Spaceship",
+  "zh": "Spaceship",
+  "zhHant": "Spaceship",
+  "category": "cloud",
+  "type": "software",
+  "about": "域名",
+  "domains": [
+    "spaceship.com"
+  ],
+  "statements": [
+    "^SPACESHIP\\.COM"
+  ]
+}

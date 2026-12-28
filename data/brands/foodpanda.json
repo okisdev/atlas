@@ -1,0 +1,18 @@
+{
+  "name": "foodpanda",
+  "zh": "foodpanda",
+  "zhHant": "foodpanda",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "外卖平台",
+  "domains": [
+    "foodpanda.com",
+    "foodpanda.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(FP\\*)?FOOD ?PANDA"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Lawson",
+  "zh": "罗森",
+  "zhHant": "羅森",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "日系连锁便利店",
+  "domains": [
+    "lawson.co.jp",
+    "lawson.com.cn"
+  ],
+  "regions": [
+    "jp",
+    "cn"
+  ],
+  "statements": [
+    "罗森(?!票务)",
+    "^LAWSON(?! TICKET)"
+  ]
+}

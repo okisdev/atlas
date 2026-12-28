@@ -1,0 +1,19 @@
+{
+  "name": "Rakuten",
+  "zh": "乐天市场",
+  "zhHant": "樂天市場",
+  "owner": "rakuten",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "日本的综合电商",
+  "domains": [
+    "rakuten.co.jp",
+    "rakuten.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^RAKUTEN (ICHIBA|JP|JAPAN)"
+  ]
+}

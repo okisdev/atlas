@@ -1,0 +1,17 @@
+{
+  "name": "NEEA",
+  "zh": "中国教育考试网",
+  "zhHant": "中國教育考試網",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "考试报名",
+  "domains": [
+    "neea.edu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^中国教育考试网"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Kazakhtelecom",
+  "zh": "哈萨克电信",
+  "zhHant": "哈薩克電信",
+  "owner": "kazakhtelecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "哈萨克斯坦的运营商",
+  "aliases": [
+    "Megaline",
+    "iD Net"
+  ],
+  "domains": [
+    "telecom.kz"
+  ]
+}

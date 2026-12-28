@@ -1,0 +1,17 @@
+{
+  "name": "Baemin",
+  "zh": "外卖民族",
+  "zhHant": "外賣民族",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "韩国的外卖",
+  "domains": [
+    "baemin.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^外卖民族"
+  ]
+}

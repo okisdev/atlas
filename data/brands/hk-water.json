@@ -1,0 +1,17 @@
+{
+  "name": "Water Supplies Department",
+  "zh": "香港水务署",
+  "zhHant": "香港水務署",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "香港的自来水",
+  "domains": [
+    "wsd.gov.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^WATER SUPPLIES"
+  ]
+}

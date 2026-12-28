@@ -1,0 +1,14 @@
+{
+  "name": "Redbubble",
+  "zh": "Redbubble",
+  "zhHant": "Redbubble",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "设计周边",
+  "domains": [
+    "redbubble.com"
+  ],
+  "statements": [
+    "^REDBUBBLE"
+  ]
+}

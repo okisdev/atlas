@@ -1,0 +1,17 @@
+{
+  "name": "Kuaishou",
+  "zh": "快手",
+  "zhHant": "快手",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "gifshow.com",
+    "ks-live.com",
+    "kuaishou.com",
+    "kwaicdn.com",
+    "yximgs.com"
+  ],
+  "statements": [
+    "^快手"
+  ]
+}

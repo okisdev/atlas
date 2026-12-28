@@ -1,0 +1,21 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,alicdn.com"
+    ],
+    "Library/Platforms/Alibaba.list": [
+      "DOMAIN-SUFFIX,aliapp.org",
+      "DOMAIN-SUFFIX,alibaba.com",
+      "DOMAIN-SUFFIX,alibaba-inc.com",
+      "DOMAIN-SUFFIX,alibabachengdun.com",
+      "DOMAIN-SUFFIX,alibabachengdun.net",
+      "DOMAIN-SUFFIX,alibabausercontent.com",
+      "DOMAIN-SUFFIX,alidns.com",
+      "DOMAIN-SUFFIX,alikunlun.com",
+      "DOMAIN-SUFFIX,marmot-cloud.com",
+      "DOMAIN-SUFFIX,alimebot.com",
+      "DOMAIN-SUFFIX,koubei.com",
+      "DOMAIN-SUFFIX,umeng.com"
+    ]
+  }
+}

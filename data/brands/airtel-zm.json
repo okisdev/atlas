@@ -1,0 +1,16 @@
+{
+  "name": "Airtel Zambia",
+  "zh": "Airtel 赞比亚",
+  "zhHant": "Airtel 贊比亞",
+  "owner": "airtel-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "赞比亚的运营商",
+  "aliases": [
+    "Zain Zambia",
+    "Celtel Zambia"
+  ],
+  "domains": [
+    "airtel.co.zm"
+  ]
+}

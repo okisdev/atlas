@@ -1,0 +1,19 @@
+{
+  "name": "Arc'teryx",
+  "zh": "始祖鸟",
+  "zhHant": "始祖鳥",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "户外服饰",
+  "domains": [
+    "arcteryx.com",
+    "arcteryx.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ARC'?TERYX",
+    "^始祖鸟"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Messenger",
+  "zh": "Messenger",
+  "zhHant": "Messenger",
+  "owner": "meta",
+  "category": "social",
+  "type": "social",
+  "domains": [
+    "messenger.com"
+  ]
+}

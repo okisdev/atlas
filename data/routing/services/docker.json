@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Developer/Docker.list": [
+      "DOMAIN-SUFFIX,docker.com",
+      "DOMAIN-SUFFIX,docker.io",
+      "DOMAIN-SUFFIX,dockerhub.com"
+    ]
+  }
+}

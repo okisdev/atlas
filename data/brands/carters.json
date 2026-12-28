@@ -1,0 +1,14 @@
+{
+  "name": "Carter's",
+  "zh": "卡特",
+  "zhHant": "卡特",
+  "category": "shopping",
+  "type": "baby",
+  "about": "童装",
+  "domains": [
+    "carters.com"
+  ],
+  "statements": [
+    "^CARTER'?S"
+  ]
+}

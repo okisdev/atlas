@@ -1,0 +1,15 @@
+{
+  "name": "COSCO Shipping",
+  "zh": "中远海运",
+  "zhHant": "中遠海運",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "海运",
+  "domains": [
+    "coscoshipping.com"
+  ],
+  "statements": [
+    "^COSCO ?SHIPPING\\b",
+    "^中远海运"
+  ]
+}

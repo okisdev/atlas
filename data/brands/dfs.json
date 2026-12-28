@@ -1,0 +1,15 @@
+{
+  "name": "DFS",
+  "zh": "DFS",
+  "zhHant": "DFS",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "duty-free",
+  "about": "奢侈品和免税店",
+  "domains": [
+    "dfs.com"
+  ],
+  "statements": [
+    "^DFS\\b"
+  ]
+}

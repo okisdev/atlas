@@ -1,0 +1,14 @@
+{
+  "name": "Pinecone",
+  "zh": "Pinecone",
+  "zhHant": "Pinecone",
+  "category": "ai",
+  "type": "ai",
+  "about": "向量数据库",
+  "domains": [
+    "pinecone.io"
+  ],
+  "statements": [
+    "^PINECONE"
+  ]
+}

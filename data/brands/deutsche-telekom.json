@@ -1,0 +1,16 @@
+{
+  "name": "Deutsche Telekom",
+  "zh": "德国电信",
+  "zhHant": "德國電信",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "德国的运营商",
+  "domains": [
+    "telekom.com",
+    "telekom.de"
+  ],
+  "statements": [
+    "^DEUTSCHE ?TELEKOM\\b",
+    "^德国电信"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Arome Bakery",
+  "zh": "东海堂",
+  "zhHant": "東海堂",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "香港的面包",
+  "domains": [
+    "arome.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^AROME BAK",
+    "^东海堂"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Waterdrop",
+  "zh": "水滴保",
+  "zhHant": "水滴保",
+  "category": "finance",
+  "type": "insurance",
+  "about": "网络保险",
+  "aliases": [
+    "水滴筹"
+  ],
+  "domains": [
+    "shuidihuzhu.com",
+    "waterdrop-inc.com"
+  ],
+  "statements": [
+    "^水滴(保|筹|公司)"
+  ]
+}

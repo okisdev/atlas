@@ -1,0 +1,12 @@
+{
+  "name": "Lubandaojia",
+  "zh": "鲁班到家",
+  "zhHant": "魯班到家",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "安装维修",
+  "statements": [
+    "^LUBANDAOJIA\\b",
+    "^鲁班到家"
+  ]
+}

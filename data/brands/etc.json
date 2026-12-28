@@ -1,0 +1,17 @@
+{
+  "name": "ETC",
+  "zh": "ETC 高速通行费",
+  "zhHant": "ETC 高速通行費",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "高速通行费",
+  "aliases": [
+    "票根网"
+  ],
+  "domains": [
+    "txffp.com"
+  ],
+  "statements": [
+    "^ETC\\b"
+  ]
+}

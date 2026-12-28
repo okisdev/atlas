@@ -1,0 +1,17 @@
+{
+  "name": "The Community Chest",
+  "zh": "香港公益金",
+  "zhHant": "香港公益金",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "香港的慈善",
+  "domains": [
+    "commchest.org"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(THE )?COMMUNITY CHEST"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "XPeng",
+  "zh": "小鹏汽车",
+  "zhHant": "小鵬汽車",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "电动车和充电网络",
+  "domains": [
+    "xiaopeng.com"
+  ],
+  "statements": [
+    "^小鹏充电"
+  ]
+}

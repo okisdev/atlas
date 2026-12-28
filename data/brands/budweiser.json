@@ -1,0 +1,16 @@
+{
+  "name": "Budweiser",
+  "zh": "百威",
+  "zhHant": "百威",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "啤酒",
+  "domains": [
+    "ab-inbev.com",
+    "budweiser.com"
+  ],
+  "statements": [
+    "^BUDWEISER",
+    "^百威(啤酒|英博)"
+  ]
+}

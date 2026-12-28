@@ -1,0 +1,15 @@
+{
+  "name": "Jimmy Choo",
+  "zh": "周仰杰",
+  "zhHant": "周仰傑",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "鞋履",
+  "domains": [
+    "jimmychoo.com"
+  ],
+  "statements": [
+    "^JIMMY ?CHOO\\b",
+    "^周仰杰"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Blue Frog",
+  "zh": "蓝蛙",
+  "zhHant": "藍蛙",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "西餐",
+  "domains": [
+    "bluefrog.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^BLUE FROG"
+  ]
+}

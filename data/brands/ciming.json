@@ -1,0 +1,14 @@
+{
+  "name": "Ciming",
+  "zh": "慈铭体检",
+  "zhHant": "慈銘體檢",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "体检",
+  "domains": [
+    "ciming.com"
+  ],
+  "statements": [
+    "^慈铭体检"
+  ]
+}

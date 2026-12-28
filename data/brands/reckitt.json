@@ -1,0 +1,16 @@
+{
+  "name": "Reckitt",
+  "zh": "利洁时",
+  "zhHant": "利潔時",
+  "owner": "reckitt",
+  "category": "shopping",
+  "type": "household",
+  "about": "日化",
+  "domains": [
+    "reckitt.com"
+  ],
+  "statements": [
+    "^RECKITT\\b",
+    "^利洁时"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "YunExpress",
+  "zh": "云途物流",
+  "zhHant": "雲途物流",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "跨境物流",
+  "domains": [
+    "yunexpress.com",
+    "yuntrack.com"
+  ],
+  "statements": [
+    "^YUNEXPRESS\\b",
+    "^云途物流"
+  ]
+}

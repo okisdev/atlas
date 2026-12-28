@@ -1,0 +1,15 @@
+{
+  "name": "Jinke Services",
+  "zh": "金科服务",
+  "zhHant": "金科服務",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业服务",
+  "domains": [
+    "jinkeservice.com"
+  ],
+  "statements": [
+    "^JINKE ?SERVICES\\b",
+    "^金科服务"
+  ]
+}

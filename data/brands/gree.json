@@ -1,0 +1,14 @@
+{
+  "name": "Gree",
+  "zh": "格力",
+  "zhHant": "格力",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "空调",
+  "domains": [
+    "gree.com"
+  ],
+  "statements": [
+    "^格力(官方|电器|旗舰)"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Blancpain",
+  "zh": "宝珀",
+  "zhHant": "寶珀",
+  "owner": "swatch-group",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "blancpain.com"
+  ],
+  "statements": [
+    "^BLANCPAIN\\b"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "West China Hospital",
+  "zh": "四川大学华西医院",
+  "zhHant": "四川大學華西醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "公立医院",
+  "aliases": [
+    "华西医院"
+  ],
+  "domains": [
+    "wchscu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^WEST ?CHINA ?HOSPITAL\\b",
+    "^四川大学华西医院"
+  ]
+}

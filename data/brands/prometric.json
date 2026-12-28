@@ -1,0 +1,14 @@
+{
+  "name": "Prometric",
+  "zh": "Prometric",
+  "zhHant": "Prometric",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "考场",
+  "domains": [
+    "prometric.com"
+  ],
+  "statements": [
+    "^PROMETRIC\\b"
+  ]
+}

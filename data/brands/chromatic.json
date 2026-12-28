@@ -1,0 +1,11 @@
+{
+  "name": "Chromatic",
+  "zh": "Chromatic",
+  "zhHant": "Chromatic",
+  "category": "developer",
+  "type": "software",
+  "about": "界面测试",
+  "domains": [
+    "chromatic.com"
+  ]
+}

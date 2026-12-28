@@ -1,0 +1,17 @@
+{
+  "name": "H Mart",
+  "zh": "H Mart",
+  "zhHant": "H Mart",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的韩国超市",
+  "domains": [
+    "hmart.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^H ?MART\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Airalo",
+  "zh": "Airalo",
+  "zhHant": "Airalo",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "旅行 eSIM",
+  "domains": [
+    "airalo.com"
+  ],
+  "statements": [
+    "^AIRALO"
+  ]
+}

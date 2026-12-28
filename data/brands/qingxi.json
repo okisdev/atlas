@@ -1,0 +1,14 @@
+{
+  "name": "Qingxi",
+  "zh": "轻喜到家",
+  "zhHant": "輕喜到家",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "家政",
+  "domains": [
+    "qxdaojia.com"
+  ],
+  "statements": [
+    "^轻喜到家"
+  ]
+}

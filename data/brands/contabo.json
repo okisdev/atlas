@@ -1,0 +1,14 @@
+{
+  "name": "Contabo",
+  "zh": "Contabo",
+  "zhHant": "Contabo",
+  "category": "cloud",
+  "type": "software",
+  "about": "云主机",
+  "domains": [
+    "contabo.com"
+  ],
+  "statements": [
+    "^CONTABO"
+  ]
+}

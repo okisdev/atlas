@@ -1,0 +1,14 @@
+{
+  "name": "Viasat",
+  "zh": "Viasat",
+  "zhHant": "Viasat",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "卫星宽带",
+  "domains": [
+    "viasat.com",
+    "viasat.com.br",
+    "viasat.com.mx",
+    "viasatinternet.com"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Sonesta",
+  "zh": "Sonesta",
+  "zhHant": "Sonesta",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "美国的酒店",
+  "domains": [
+    "sonesta.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SONESTA\\b"
+  ]
+}

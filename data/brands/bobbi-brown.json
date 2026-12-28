@@ -1,0 +1,16 @@
+{
+  "name": "Bobbi Brown",
+  "zh": "芭比波朗",
+  "zhHant": "芭比波朗",
+  "owner": "estee-lauder-companies",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "bobbibrowncosmetics.com"
+  ],
+  "statements": [
+    "^BOBBI BROWN",
+    "^芭比波朗"
+  ]
+}

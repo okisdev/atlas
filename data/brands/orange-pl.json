@@ -1,0 +1,20 @@
+{
+  "name": "Orange Poland",
+  "zh": "Orange 波兰",
+  "zhHant": "Orange 波蘭",
+  "owner": "orange-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "波兰的运营商",
+  "aliases": [
+    "Orange Polska",
+    "Telekomunikacja Polska",
+    "TP SA",
+    "Idea",
+    "PTK Centertel",
+    "Neostrada"
+  ],
+  "domains": [
+    "orange.pl"
+  ]
+}

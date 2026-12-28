@@ -1,0 +1,15 @@
+{
+  "name": "Unitel Laos",
+  "zh": "Unitel 老挝",
+  "zhHant": "Unitel 老撾",
+  "owner": "viettel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "老挝的运营商",
+  "aliases": [
+    "Star Telecom"
+  ],
+  "domains": [
+    "unitel.com.la"
+  ]
+}

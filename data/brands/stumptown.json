@@ -1,0 +1,14 @@
+{
+  "name": "Stumptown Coffee",
+  "zh": "Stumptown Coffee",
+  "zhHant": "Stumptown Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "stumptowncoffee.com"
+  ],
+  "statements": [
+    "^STUMPTOWN ?COFFEE\\b"
+  ]
+}

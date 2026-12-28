@@ -1,0 +1,15 @@
+{
+  "name": "XGIMI",
+  "zh": "极米",
+  "zhHant": "極米",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "投影仪",
+  "domains": [
+    "xgimi.com"
+  ],
+  "statements": [
+    "^XGIMI",
+    "^极米科技"
+  ]
+}

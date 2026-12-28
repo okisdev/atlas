@@ -1,0 +1,17 @@
+{
+  "name": "ZTE",
+  "zh": "中兴",
+  "zhHant": "中興",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "手机与通信设备",
+  "domains": [
+    "zte.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^中兴通讯"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "seats.aero",
+  "zh": "seats.aero",
+  "zhHant": "seats.aero",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "里程票查询",
+  "domains": [
+    "seats.aero"
+  ],
+  "statements": [
+    "^SEATS\\.AERO"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "lists": {
+    "Library/Platforms/Xiaomi.list": [
+      "DOMAIN-SUFFIX,mi.com",
+      "DOMAIN-SUFFIX,mifile.cn",
+      "DOMAIN-SUFFIX,mi-img.com",
+      "DOMAIN-SUFFIX,mijia.tech",
+      "DOMAIN-SUFFIX,miui.com",
+      "DOMAIN-SUFFIX,miwifi.com",
+      "DOMAIN-SUFFIX,xiaomi.com",
+      "DOMAIN-SUFFIX,xiaomi.net",
+      "DOMAIN-SUFFIX,miinsurtech.com",
+      "DOMAIN-SUFFIX,miot-spec.org",
+      "DOMAIN-SUFFIX,mi-fds.com"
+    ]
+  }
+}

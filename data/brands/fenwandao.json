@@ -1,0 +1,15 @@
+{
+  "name": "Fenwandao",
+  "zh": "纷玩岛",
+  "zhHant": "紛玩島",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "演出票",
+  "domains": [
+    "fenwandao.com"
+  ],
+  "statements": [
+    "^FENWANDAO\\b",
+    "^纷玩岛"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "YATA",
+  "zh": "一田",
+  "zhHant": "一田",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "香港的百货超市",
+  "aliases": [
+    "一田百货"
+  ],
+  "domains": [
+    "yata.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^YATA\\b",
+    "^一田"
+  ]
+}

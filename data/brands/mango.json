@@ -1,0 +1,14 @@
+{
+  "name": "Mango",
+  "zh": "芒果",
+  "zhHant": "芒果",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "mango.com"
+  ],
+  "statements": [
+    "^MANGO (HK|STORE|SHOP|#)"
+  ]
+}

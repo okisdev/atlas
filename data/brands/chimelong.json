@@ -1,0 +1,17 @@
+{
+  "name": "Chimelong",
+  "zh": "长隆",
+  "zhHant": "長隆",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "主题乐园",
+  "aliases": [
+    "长隆集团"
+  ],
+  "domains": [
+    "chimelong.com"
+  ],
+  "statements": [
+    "^\\p{Script=Han}{0,2}长隆"
+  ]
+}

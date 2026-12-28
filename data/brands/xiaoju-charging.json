@@ -1,0 +1,11 @@
+{
+  "name": "Xiaoju Charging",
+  "zh": "小桔充电",
+  "zhHant": "小桔充電",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "滴滴的充电网络",
+  "statements": [
+    "^小桔(充电|新能源)"
+  ]
+}

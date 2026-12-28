@@ -1,0 +1,14 @@
+{
+  "name": "Invesco",
+  "zh": "景顺",
+  "zhHant": "景順",
+  "category": "finance",
+  "type": "fund",
+  "about": "基金公司",
+  "domains": [
+    "invesco.com"
+  ],
+  "statements": [
+    "^INVESCO\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bacha Coffee",
+  "zh": "夿萐咖啡",
+  "zhHant": "夿萐咖啡",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "bachacoffee.com"
+  ],
+  "statements": [
+    "^BACHA ?COFFEE\\b",
+    "^夿萐咖啡"
+  ]
+}

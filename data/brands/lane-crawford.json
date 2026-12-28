@@ -1,0 +1,18 @@
+{
+  "name": "Lane Crawford",
+  "zh": "连卡佛",
+  "zhHant": "連卡佛",
+  "category": "shopping",
+  "type": "mall",
+  "about": "香港的高级百货",
+  "domains": [
+    "lanecrawford.com",
+    "lanecrawford.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^LANE CRAWFORD"
+  ]
+}

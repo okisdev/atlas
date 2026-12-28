@@ -1,0 +1,14 @@
+{
+  "name": "Voi",
+  "zh": "Voi",
+  "zhHant": "Voi",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "欧洲的滑板车",
+  "domains": [
+    "voi.com"
+  ],
+  "statements": [
+    "^VOI (TECH|SCOOT)"
+  ]
+}

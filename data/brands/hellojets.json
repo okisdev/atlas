@@ -1,0 +1,11 @@
+{
+  "name": "HelloJets",
+  "zh": "HelloJets",
+  "zhHant": "HelloJets",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "罗马尼亚的航空公司",
+  "domains": [
+    "hellojets.com"
+  ]
+}

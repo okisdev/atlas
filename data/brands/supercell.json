@@ -1,0 +1,14 @@
+{
+  "name": "Supercell",
+  "zh": "超级细胞",
+  "zhHant": "超級細胞",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "部落冲突",
+  "domains": [
+    "supercell.com"
+  ],
+  "statements": [
+    "^SUPERCELL(?! NETWORK)"
+  ]
+}

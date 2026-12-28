@@ -1,0 +1,14 @@
+{
+  "name": "Bitwarden",
+  "zh": "Bitwarden",
+  "zhHant": "Bitwarden",
+  "category": "productivity",
+  "type": "software",
+  "about": "密码管理",
+  "domains": [
+    "bitwarden.com"
+  ],
+  "statements": [
+    "^BITWARDEN"
+  ]
+}

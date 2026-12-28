@@ -1,0 +1,14 @@
+{
+  "name": "Distinct Healthcare",
+  "zh": "卓正医疗",
+  "zhHant": "卓正醫療",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "私立诊所",
+  "domains": [
+    "distinctclinic.com"
+  ],
+  "statements": [
+    "^(深圳|北京|上海|广州)?卓正"
+  ]
+}

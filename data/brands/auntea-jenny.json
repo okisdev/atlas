@@ -1,0 +1,14 @@
+{
+  "name": "Auntea Jenny",
+  "zh": "沪上阿姨",
+  "zhHant": "滬上阿姨",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "茶饮",
+  "domains": [
+    "hsay.com"
+  ],
+  "statements": [
+    "^沪上阿姨"
+  ]
+}

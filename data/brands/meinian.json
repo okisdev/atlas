@@ -1,0 +1,20 @@
+{
+  "name": "Meinian Health",
+  "zh": "美年大健康",
+  "zhHant": "美年大健康",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "体检",
+  "aliases": [
+    "美年"
+  ],
+  "domains": [
+    "health-100.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^美年大?健康"
+  ]
+}

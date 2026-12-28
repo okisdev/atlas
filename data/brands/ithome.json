@@ -1,0 +1,17 @@
+{
+  "name": "IT Home",
+  "zh": "IT 之家",
+  "zhHant": "IT 之家",
+  "category": "news",
+  "type": "news",
+  "about": "科技新闻",
+  "aliases": [
+    "IT之家"
+  ],
+  "domains": [
+    "ithome.com"
+  ],
+  "statements": [
+    "^IT ?HOME\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "MINI",
+  "zh": "迷你",
+  "zhHant": "迷你",
+  "owner": "bmw-group",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "mini.com",
+    "mini.com.cn",
+    "miniusa.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

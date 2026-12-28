@@ -1,0 +1,17 @@
+{
+  "name": "HK Electric",
+  "zh": "港灯",
+  "zhHant": "港燈",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "香港岛的电力公司",
+  "domains": [
+    "hkelectric.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(HK|HONGKONG) ELECTRIC"
+  ]
+}

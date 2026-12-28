@@ -1,0 +1,17 @@
+{
+  "name": "TPG Australia",
+  "zh": "TPG 澳大利亚",
+  "zhHant": "TPG 澳洲",
+  "owner": "tpg-telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "澳大利亚的虚拟运营商",
+  "aliases": [
+    "TPG Internet",
+    "TPG Mobile"
+  ],
+  "domains": [
+    "tpg.com.au",
+    "tpgtelecom.com.au"
+  ]
+}

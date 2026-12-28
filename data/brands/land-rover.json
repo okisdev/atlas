@@ -1,0 +1,20 @@
+{
+  "name": "Land Rover",
+  "zh": "路虎",
+  "zhHant": "越野路華",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "aliases": [
+    "捷豹路虎"
+  ],
+  "domains": [
+    "jaguarlandrover.com",
+    "landrover.com",
+    "landroverusa.com"
+  ],
+  "statements": [
+    "^LAND ?ROVER",
+    "^(捷豹)?路虎"
+  ]
+}

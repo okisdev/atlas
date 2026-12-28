@@ -1,0 +1,14 @@
+{
+  "name": "CuriosityStream",
+  "zh": "CuriosityStream",
+  "zhHant": "CuriosityStream",
+  "category": "video",
+  "type": "streaming",
+  "about": "纪录片",
+  "domains": [
+    "curiositystream.com"
+  ],
+  "statements": [
+    "^CURIOSITYSTREAM\\b"
+  ]
+}

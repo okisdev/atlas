@@ -1,0 +1,15 @@
+{
+  "name": "Good Smile Company",
+  "zh": "Good Smile Company",
+  "zhHant": "Good Smile Company",
+  "category": "shopping",
+  "type": "toys",
+  "about": "手办",
+  "domains": [
+    "goodsmile.com",
+    "goodsmile.info"
+  ],
+  "statements": [
+    "^GOOD ?SMILE ?COMPANY\\b"
+  ]
+}

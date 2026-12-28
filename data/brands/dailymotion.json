@@ -1,0 +1,14 @@
+{
+  "name": "Dailymotion",
+  "zh": "Dailymotion",
+  "zhHant": "Dailymotion",
+  "category": "video",
+  "type": "streaming",
+  "about": "视频",
+  "domains": [
+    "dailymotion.com"
+  ],
+  "statements": [
+    "^DAILYMOTION\\b"
+  ]
+}

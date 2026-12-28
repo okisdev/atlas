@@ -1,0 +1,18 @@
+{
+  "name": "Ever Rich",
+  "zh": "升恒昌",
+  "zhHant": "昇恆昌",
+  "category": "shopping",
+  "type": "duty-free",
+  "about": "台湾的免税店",
+  "domains": [
+    "everrich.com"
+  ],
+  "regions": [
+    "tw"
+  ],
+  "statements": [
+    "^EVER ?RICH\\b",
+    "^升恒昌"
+  ]
+}

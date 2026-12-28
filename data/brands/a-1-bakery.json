@@ -1,0 +1,17 @@
+{
+  "name": "A-1 Bakery",
+  "zh": "A-1 Bakery",
+  "zhHant": "A-1 Bakery",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "香港的面包",
+  "domains": [
+    "a-1bakery.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^A-?1 BAKERY"
+  ]
+}

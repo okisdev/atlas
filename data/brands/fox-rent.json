@@ -1,0 +1,14 @@
+{
+  "name": "Fox Rent A Car",
+  "zh": "Fox Rent A Car",
+  "zhHant": "Fox Rent A Car",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "租车",
+  "domains": [
+    "foxrentacar.com"
+  ],
+  "statements": [
+    "^FOX RENT"
+  ]
+}

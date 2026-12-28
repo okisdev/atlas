@@ -1,0 +1,11 @@
+{
+  "name": "Wallace",
+  "zh": "华莱士",
+  "zhHant": "華萊士",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "炸鸡汉堡",
+  "statements": [
+    "^华莱士"
+  ]
+}

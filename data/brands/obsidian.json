@@ -1,0 +1,17 @@
+{
+  "name": "Obsidian",
+  "zh": "Obsidian",
+  "zhHant": "Obsidian",
+  "category": "productivity",
+  "type": "software",
+  "about": "笔记",
+  "domains": [
+    "obsidian.md"
+  ],
+  "regions": [
+    "md"
+  ],
+  "statements": [
+    "^OBSIDIAN"
+  ]
+}

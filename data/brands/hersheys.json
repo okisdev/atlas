@@ -1,0 +1,15 @@
+{
+  "name": "Hershey's",
+  "zh": "好时",
+  "zhHant": "好時",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "巧克力",
+  "domains": [
+    "hersheyland.com",
+    "hersheys.com"
+  ],
+  "statements": [
+    "^HERSHEY'?S"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "2nd STREET",
+  "zh": "2nd STREET",
+  "zhHant": "2nd STREET",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日系二手服饰",
+  "domains": [
+    "2ndstreet.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "2ND ?STREET"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Kleenex",
+  "zh": "舒洁",
+  "zhHant": "舒潔",
+  "owner": "kimberly-clark",
+  "category": "shopping",
+  "type": "household",
+  "about": "纸巾",
+  "domains": [
+    "kleenex.com"
+  ],
+  "statements": [
+    "^KLEENEX\\b"
+  ]
+}

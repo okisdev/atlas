@@ -1,0 +1,14 @@
+{
+  "name": "OYO",
+  "zh": "OYO 酒店",
+  "zhHant": "OYO 酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "经济酒店",
+  "domains": [
+    "oyorooms.com"
+  ],
+  "statements": [
+    "^OYO\\b"
+  ]
+}

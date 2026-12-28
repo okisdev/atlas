@@ -1,0 +1,17 @@
+{
+  "name": "HARMAY",
+  "zh": "话梅",
+  "zhHant": "話梅",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "化妆品集合店",
+  "aliases": [
+    "HARMAY话梅"
+  ],
+  "domains": [
+    "harmay.com"
+  ],
+  "statements": [
+    "^HARMAY"
+  ]
+}

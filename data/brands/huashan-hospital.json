@@ -1,0 +1,21 @@
+{
+  "name": "Huashan Hospital",
+  "zh": "复旦大学附属华山医院",
+  "zhHant": "復旦大學附屬華山醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "公立医院",
+  "aliases": [
+    "华山医院"
+  ],
+  "domains": [
+    "huashan.org.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HUASHAN ?HOSPITAL\\b",
+    "^复旦大学附属华山医院"
+  ]
+}

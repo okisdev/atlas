@@ -1,0 +1,14 @@
+{
+  "name": "CSDN",
+  "zh": "CSDN",
+  "zhHant": "CSDN",
+  "category": "developer",
+  "type": "software",
+  "about": "技术社区",
+  "domains": [
+    "csdn.net"
+  ],
+  "statements": [
+    "^CSDN\\b"
+  ]
+}

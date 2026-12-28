@@ -1,0 +1,17 @@
+{
+  "name": "HK01",
+  "zh": "香港 01",
+  "zhHant": "香港 01",
+  "category": "news",
+  "type": "news",
+  "about": "香港的网媒",
+  "aliases": [
+    "香港01"
+  ],
+  "domains": [
+    "hk01.com"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

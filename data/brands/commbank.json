@@ -1,0 +1,15 @@
+{
+  "name": "CommBank",
+  "zh": "澳大利亚联邦银行",
+  "zhHant": "澳洲聯邦銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "澳大利亚的银行",
+  "domains": [
+    "commbank.com.au"
+  ],
+  "statements": [
+    "^COMMBANK\\b",
+    "^澳大利亚联邦银行"
+  ]
+}

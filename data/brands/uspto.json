@@ -1,0 +1,14 @@
+{
+  "name": "USPTO",
+  "zh": "美国专利商标局",
+  "zhHant": "美國專利商標局",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "专利商标",
+  "domains": [
+    "uspto.gov"
+  ],
+  "statements": [
+    "^USPTO"
+  ]
+}

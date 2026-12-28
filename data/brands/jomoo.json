@@ -1,0 +1,17 @@
+{
+  "name": "Jomoo",
+  "zh": "九牧",
+  "zhHant": "九牧",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "卫浴",
+  "domains": [
+    "jomoo.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^九牧(卫浴|厨卫|官方)"
+  ]
+}

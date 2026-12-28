@@ -1,0 +1,14 @@
+{
+  "name": "Xiaocaiyuan",
+  "zh": "小菜园",
+  "zhHant": "小菜園",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "安徽菜",
+  "domains": [
+    "xiaocaiyuan.com"
+  ],
+  "statements": [
+    "^小菜园(餐饮|新徽菜)"
+  ]
+}

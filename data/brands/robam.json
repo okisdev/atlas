@@ -1,0 +1,14 @@
+{
+  "name": "Robam",
+  "zh": "老板电器",
+  "zhHant": "老闆電器",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "厨房电器",
+  "domains": [
+    "robam.com"
+  ],
+  "statements": [
+    "^老板电器"
+  ]
+}

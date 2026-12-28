@@ -1,0 +1,16 @@
+{
+  "name": "Telia Finland",
+  "zh": "Telia 芬兰",
+  "zhHant": "Telia 芬蘭",
+  "owner": "telia-company",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "芬兰的运营商",
+  "aliases": [
+    "Sonera",
+    "Tele Finland"
+  ],
+  "domains": [
+    "telia.fi"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Ziroom",
+  "zh": "自如",
+  "zhHant": "自如",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "长租公寓",
+  "domains": [
+    "ziroom.com"
+  ],
+  "statements": [
+    "自如(生活信息|$)"
+  ]
+}

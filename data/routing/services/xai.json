@@ -1,0 +1,14 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      {
+        "note": "grok.x.com is exact: a suffix would swallow x.com.",
+        "rules": [
+          "DOMAIN-SUFFIX,x.ai",
+          "DOMAIN-SUFFIX,grok.com",
+          "DOMAIN,grok.x.com"
+        ]
+      }
+    ]
+  }
+}

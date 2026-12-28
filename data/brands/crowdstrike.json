@@ -1,0 +1,14 @@
+{
+  "name": "CrowdStrike",
+  "zh": "CrowdStrike",
+  "zhHant": "CrowdStrike",
+  "category": "productivity",
+  "type": "software",
+  "about": "企业安全",
+  "domains": [
+    "crowdstrike.com"
+  ],
+  "statements": [
+    "^CROWDSTRIKE\\b"
+  ]
+}

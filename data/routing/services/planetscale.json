@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Developer/PlanetScale.list": [
+      "DOMAIN-SUFFIX,planetscale.com",
+      "DOMAIN-SUFFIX,psdb.cloud"
+    ]
+  }
+}

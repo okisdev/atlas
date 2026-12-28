@@ -1,0 +1,14 @@
+{
+  "name": "Lexin",
+  "zh": "分期乐",
+  "zhHant": "分期樂",
+  "category": "finance",
+  "type": "credit",
+  "about": "消费信贷",
+  "domains": [
+    "fenqile.com"
+  ],
+  "statements": [
+    "^分期乐"
+  ]
+}

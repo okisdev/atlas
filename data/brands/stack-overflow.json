@@ -1,0 +1,15 @@
+{
+  "name": "Stack Overflow",
+  "zh": "Stack Overflow",
+  "zhHant": "Stack Overflow",
+  "category": "developer",
+  "type": "software",
+  "about": "编程问答",
+  "domains": [
+    "stackexchange.com",
+    "stackoverflow.com"
+  ],
+  "statements": [
+    "^STACK ?OVERFLOW\\b"
+  ]
+}

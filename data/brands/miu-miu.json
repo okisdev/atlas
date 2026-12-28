@@ -1,0 +1,14 @@
+{
+  "name": "Miu Miu",
+  "zh": "缪缪",
+  "zhHant": "繆繆",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "miumiu.com"
+  ],
+  "statements": [
+    "^MIU ?MIU"
+  ]
+}

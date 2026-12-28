@@ -1,0 +1,16 @@
+{
+  "name": "MUFG Bank",
+  "zh": "三菱日联银行",
+  "zhHant": "三菱日聯銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "日本的银行",
+  "domains": [
+    "bk.mufg.jp",
+    "mufg.jp"
+  ],
+  "statements": [
+    "^MUFG ?BANK\\b",
+    "^三菱日联银行"
+  ]
+}

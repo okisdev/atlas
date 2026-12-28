@@ -1,0 +1,15 @@
+{
+  "lists": {
+    "Library/Media/PrimeVideo.list": [
+      "DOMAIN-SUFFIX,media-amazon.com"
+    ],
+    "Library/Platforms/Amazon.list": [
+      "DOMAIN-SUFFIX,amazon.co.jp",
+      "DOMAIN-SUFFIX,amazon.co.uk",
+      "DOMAIN-SUFFIX,amazon.com",
+      "DOMAIN-SUFFIX,amazon.dev",
+      "DOMAIN-SUFFIX,media-amazon.com",
+      "DOMAIN-SUFFIX,ssl-images-amazon.com"
+    ]
+  }
+}

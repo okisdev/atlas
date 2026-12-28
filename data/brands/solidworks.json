@@ -1,0 +1,15 @@
+{
+  "name": "SOLIDWORKS",
+  "zh": "SOLIDWORKS",
+  "zhHant": "SOLIDWORKS",
+  "category": "productivity",
+  "type": "software",
+  "about": "三维设计",
+  "domains": [
+    "3ds.com",
+    "solidworks.com"
+  ],
+  "statements": [
+    "^SOLIDWORKS\\b"
+  ]
+}

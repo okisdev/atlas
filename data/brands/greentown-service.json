@@ -1,0 +1,15 @@
+{
+  "name": "Greentown Service",
+  "zh": "绿城服务",
+  "zhHant": "綠城服務",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业服务",
+  "domains": [
+    "lvchengfuwu.com"
+  ],
+  "statements": [
+    "^GREENTOWN ?SERVICE\\b",
+    "^绿城服务"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Forbes",
+  "zh": "福布斯",
+  "zhHant": "福布斯",
+  "category": "news",
+  "type": "news",
+  "about": "商业杂志",
+  "domains": [
+    "forbes.com"
+  ],
+  "statements": [
+    "^FORBES (MEDIA|SUB)"
+  ]
+}

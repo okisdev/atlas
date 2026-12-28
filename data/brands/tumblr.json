@@ -1,0 +1,14 @@
+{
+  "name": "Tumblr",
+  "zh": "汤博乐",
+  "zhHant": "湯博樂",
+  "category": "social",
+  "type": "social",
+  "about": "博客",
+  "domains": [
+    "tumblr.com"
+  ],
+  "statements": [
+    "^汤博乐"
+  ]
+}

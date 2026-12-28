@@ -1,0 +1,17 @@
+{
+  "name": "LADWP",
+  "zh": "洛杉矶水电局",
+  "zhHant": "洛杉磯水電局",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "洛杉矶的水电",
+  "domains": [
+    "ladwp.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LADWP"
+  ]
+}

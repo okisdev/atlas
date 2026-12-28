@@ -1,0 +1,13 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      "DOMAIN,api.jetbrains.ai"
+    ],
+    "Library/Developer/JetBrains.list": [
+      "DOMAIN-SUFFIX,jetbrains.ai",
+      "DOMAIN-SUFFIX,jetbrains.com",
+      "DOMAIN-SUFFIX,jetbrains.net",
+      "DOMAIN,api.jetbrains.ai"
+    ]
+  }
+}

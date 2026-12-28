@@ -1,0 +1,17 @@
+{
+  "name": "emart24",
+  "zh": "emart24",
+  "zhHant": "emart24",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "韩国连锁便利店",
+  "domains": [
+    "emart24.co.kr"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^E-?MART ?24"
+  ]
+}

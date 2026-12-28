@@ -1,0 +1,18 @@
+{
+  "name": "Sagawa Express",
+  "zh": "佐川急便",
+  "zhHant": "佐川急便",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "日本的快递",
+  "domains": [
+    "sagawa-exp.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^SAGAWA ?EXPRESS\\b",
+    "^佐川急便"
+  ]
+}

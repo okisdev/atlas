@@ -1,0 +1,11 @@
+{
+  "name": "Clerk",
+  "zh": "Clerk",
+  "zhHant": "Clerk",
+  "category": "developer",
+  "type": "software",
+  "about": "登录",
+  "domains": [
+    "clerk.com"
+  ]
+}

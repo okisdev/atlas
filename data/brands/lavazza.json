@@ -1,0 +1,15 @@
+{
+  "name": "Lavazza",
+  "zh": "拉瓦萨",
+  "zhHant": "拉瓦薩",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "咖啡豆",
+  "domains": [
+    "lavazza.com"
+  ],
+  "statements": [
+    "^LAVAZZA\\b",
+    "^拉瓦萨"
+  ]
+}

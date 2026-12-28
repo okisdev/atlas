@@ -1,0 +1,17 @@
+{
+  "name": "Alliant Credit Union",
+  "zh": "Alliant Credit Union",
+  "zhHant": "Alliant Credit Union",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的信用合作社",
+  "domains": [
+    "alliantcreditunion.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ALLIANT ?CREDIT ?UNION\\b"
+  ]
+}

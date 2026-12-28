@@ -1,0 +1,15 @@
+{
+  "name": "SPOT",
+  "zh": "SPOT",
+  "zhHant": "SPOT",
+  "owner": "globalstar",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大、美国的卫星通信",
+  "aliases": [
+    "SPOT Satellite Messenger"
+  ],
+  "domains": [
+    "findmespot.com"
+  ]
+}

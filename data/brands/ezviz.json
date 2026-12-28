@@ -1,0 +1,16 @@
+{
+  "name": "EZVIZ",
+  "zh": "萤石",
+  "zhHant": "螢石",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "摄像头",
+  "domains": [
+    "ezviz.com",
+    "ys7.com"
+  ],
+  "statements": [
+    "^EZVIZ",
+    "^萤石"
+  ]
+}

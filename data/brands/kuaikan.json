@@ -1,0 +1,14 @@
+{
+  "name": "Kuaikan",
+  "zh": "快看漫画",
+  "zhHant": "快看漫畫",
+  "category": "shopping",
+  "type": "books",
+  "about": "漫画",
+  "domains": [
+    "kuaikanmanhua.com"
+  ],
+  "statements": [
+    "^快看(漫画|世界)"
+  ]
+}

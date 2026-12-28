@@ -1,0 +1,17 @@
+{
+  "name": "Progressive",
+  "zh": "Progressive",
+  "zhHant": "Progressive",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的车险",
+  "domains": [
+    "progressive.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PROGRESSIVE (INS|\\*)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Jiffy Lube",
+  "zh": "Jiffy Lube",
+  "zhHant": "Jiffy Lube",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "美国的汽车保养",
+  "domains": [
+    "jiffylube.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^JIFFY LUBE"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Aile TV",
+  "zh": "Aile TV",
+  "zhHant": "Aile TV",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿塞拜疆的宽带",
+  "aliases": [
+    "Caspian Telecom",
+    "Aile NET"
+  ],
+  "domains": [
+    "aile.tv"
+  ]
+}

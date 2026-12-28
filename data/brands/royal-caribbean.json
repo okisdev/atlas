@@ -1,0 +1,16 @@
+{
+  "name": "Royal Caribbean",
+  "zh": "皇家加勒比",
+  "zhHant": "皇家加勒比",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "rcclchina.com.cn",
+    "royalcaribbean.com"
+  ],
+  "statements": [
+    "^ROYAL CARIB",
+    "^皇家加勒比"
+  ]
+}

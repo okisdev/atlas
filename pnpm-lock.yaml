@@ -20,6 +20,9 @@ importers:
       libphonenumber-js:
         specifier: 1.13.19
         version: 1.13.19
+      opencc-js:
+        specifier: 1.4.2
+        version: 1.4.2
     devDependencies:
       '@types/node':
         specifier: 24.19.5

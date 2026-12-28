@@ -1,0 +1,14 @@
+{
+  "name": "OneDrive",
+  "zh": "OneDrive",
+  "zhHant": "OneDrive",
+  "owner": "microsoft",
+  "category": "storage",
+  "type": "software",
+  "domains": [
+    "1drv.com",
+    "livefilestore.com",
+    "microsoftpersonalcontent.com",
+    "onedrive.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Codashop",
+  "zh": "Codashop",
+  "zhHant": "Codashop",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏充值",
+  "domains": [
+    "codashop.com"
+  ],
+  "statements": [
+    "^CODA ?(SHOP|PAY)"
+  ]
+}

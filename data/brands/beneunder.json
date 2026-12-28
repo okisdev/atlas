@@ -1,0 +1,14 @@
+{
+  "name": "Beneunder",
+  "zh": "蕉下",
+  "zhHant": "蕉下",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "防晒服",
+  "domains": [
+    "beneunder.com"
+  ],
+  "statements": [
+    "^蕉下"
+  ]
+}

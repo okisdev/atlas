@@ -1,0 +1,14 @@
+{
+  "name": "Overcast",
+  "zh": "Overcast",
+  "zhHant": "Overcast",
+  "category": "music",
+  "type": "streaming",
+  "about": "播客",
+  "domains": [
+    "overcast.fm"
+  ],
+  "statements": [
+    "^OVERCAST"
+  ]
+}

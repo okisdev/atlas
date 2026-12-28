@@ -1,0 +1,15 @@
+{
+  "name": "Nauka-Svyaz",
+  "zh": "Nauka-Svyaz",
+  "zhHant": "Nauka-Svyaz",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的宽带",
+  "aliases": [
+    "Наука-Связь",
+    "NaukaNet"
+  ],
+  "domains": [
+    "naukanet.ru"
+  ]
+}

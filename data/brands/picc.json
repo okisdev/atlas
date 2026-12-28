@@ -1,0 +1,23 @@
+{
+  "name": "PICC",
+  "zh": "中国人民保险",
+  "zhHant": "中國人民保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "车险和人身保险",
+  "aliases": [
+    "中国人保",
+    "人保"
+  ],
+  "domains": [
+    "epicc.com.cn",
+    "picc.com",
+    "picc.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^中国(人民)?(人保|人民财产保险|人民保险)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Brother",
+  "zh": "兄弟",
+  "zhHant": "兄弟",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "打印机",
+  "domains": [
+    "brother.cn",
+    "brother.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^BROTHER INT"
+  ]
+}

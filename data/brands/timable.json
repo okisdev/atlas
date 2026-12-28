@@ -1,0 +1,14 @@
+{
+  "name": "Timable",
+  "zh": "Timable",
+  "zhHant": "Timable",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "香港的活动",
+  "domains": [
+    "timable.com"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

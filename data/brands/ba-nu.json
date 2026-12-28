@@ -1,0 +1,14 @@
+{
+  "name": "Banu",
+  "zh": "巴奴毛肚火锅",
+  "zhHant": "巴奴毛肚火鍋",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "火锅",
+  "aliases": [
+    "巴奴"
+  ],
+  "statements": [
+    "^巴奴"
+  ]
+}

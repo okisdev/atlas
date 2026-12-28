@@ -1,0 +1,11 @@
+{
+  "name": "Hana Bank",
+  "zh": "韩亚银行",
+  "zhHant": "韓亞銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "韩国的银行",
+  "domains": [
+    "kebhana.com"
+  ]
+}

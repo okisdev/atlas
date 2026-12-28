@@ -1,0 +1,14 @@
+{
+  "name": "KPay",
+  "zh": "KPay",
+  "zhHant": "KPay",
+  "category": "finance",
+  "type": "payment",
+  "about": "香港的商家收款工具",
+  "domains": [
+    "kpay-group.com"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

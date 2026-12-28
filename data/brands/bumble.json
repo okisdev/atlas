@@ -1,0 +1,14 @@
+{
+  "name": "Bumble",
+  "zh": "Bumble",
+  "zhHant": "Bumble",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "bumble.com"
+  ],
+  "statements": [
+    "^BUMBLE\\b"
+  ]
+}

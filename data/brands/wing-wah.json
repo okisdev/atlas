@@ -1,0 +1,18 @@
+{
+  "name": "Wing Wah",
+  "zh": "荣华饼家",
+  "zhHant": "榮華餅家",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "香港的月饼",
+  "domains": [
+    "wingwah.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^WING WAH CAKE",
+    "^(元朗)?荣华(饼家|月饼)"
+  ]
+}

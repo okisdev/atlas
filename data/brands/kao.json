@@ -1,0 +1,14 @@
+{
+  "name": "Kao",
+  "zh": "花王",
+  "zhHant": "花王",
+  "category": "shopping",
+  "type": "household",
+  "about": "日化",
+  "domains": [
+    "kao.com"
+  ],
+  "statements": [
+    "^花王(中国|官方|上海)"
+  ]
+}

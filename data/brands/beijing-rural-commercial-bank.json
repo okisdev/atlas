@@ -1,0 +1,14 @@
+{
+  "name": "Beijing Rural Commercial Bank",
+  "zh": "北京农商银行",
+  "zhHant": "北京農商銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bjrcb.com"
+  ],
+  "statements": [
+    "^BEIJING ?RURAL ?COMMERCIAL ?BANK\\b",
+    "^北京农商银行"
+  ]
+}

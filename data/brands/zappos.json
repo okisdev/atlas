@@ -1,0 +1,15 @@
+{
+  "name": "Zappos",
+  "zh": "Zappos",
+  "zhHant": "Zappos",
+  "owner": "amazon",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的网售鞋",
+  "domains": [
+    "zappos.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

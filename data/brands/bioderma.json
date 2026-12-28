@@ -1,0 +1,15 @@
+{
+  "name": "Bioderma",
+  "zh": "贝德玛",
+  "zhHant": "貝德瑪",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "bioderma.com"
+  ],
+  "statements": [
+    "^BIODERMA\\b",
+    "^贝德玛"
+  ]
+}

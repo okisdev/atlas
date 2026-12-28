@@ -1,0 +1,15 @@
+{
+  "name": "Škoda",
+  "zh": "斯柯达",
+  "zhHant": "斯柯達",
+  "owner": "volkswagen-group",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "skoda-auto.com"
+  ],
+  "statements": [
+    "^斯柯达"
+  ]
+}

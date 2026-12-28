@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Proxy/AppServices.list": [
+      "DOMAIN-SUFFIX,reasonmachines.com",
+      "DOMAIN-SUFFIX,reason.bot"
+    ]
+  }
+}

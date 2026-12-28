@@ -1,0 +1,17 @@
+{
+  "name": "China Mobile",
+  "zh": "中国移动",
+  "zhHant": "中國移動",
+  "category": "platform",
+  "type": "telecom",
+  "about": "电讯商",
+  "domains": [
+    "10086.cn",
+    "cmcc-cs.cn",
+    "cmecloud.cn",
+    "migu.cn"
+  ],
+  "statements": [
+    "^中国移动(?!香港|国际|巴基斯坦)"
+  ]
+}

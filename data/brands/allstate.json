@@ -1,0 +1,17 @@
+{
+  "name": "Allstate",
+  "zh": "好事达",
+  "zhHant": "好事達",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的车险和房屋险",
+  "domains": [
+    "allstate.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ALLSTATE"
+  ]
+}

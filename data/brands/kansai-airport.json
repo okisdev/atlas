@@ -1,0 +1,18 @@
+{
+  "name": "Kansai Airport",
+  "zh": "关西机场",
+  "zhHant": "關西機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "日本的机场",
+  "domains": [
+    "kansai-airport.or.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^KANSAI ?AIRPORT\\b",
+    "^关西机场(?!.*(停车|车场))"
+  ]
+}

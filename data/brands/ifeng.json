@@ -1,0 +1,14 @@
+{
+  "name": "Phoenix",
+  "zh": "凤凰网",
+  "zhHant": "鳳凰網",
+  "category": "news",
+  "type": "news",
+  "about": "新闻",
+  "domains": [
+    "ifeng.com"
+  ],
+  "statements": [
+    "^凤凰网"
+  ]
+}

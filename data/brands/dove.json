@@ -1,0 +1,12 @@
+{
+  "name": "Dove",
+  "zh": "多芬",
+  "zhHant": "多芬",
+  "owner": "unilever",
+  "category": "shopping",
+  "type": "household",
+  "about": "洗护",
+  "domains": [
+    "dove.com"
+  ]
+}

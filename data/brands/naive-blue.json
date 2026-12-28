@@ -1,0 +1,15 @@
+{
+  "name": "Naive Blue",
+  "zh": "天真蓝",
+  "zhHant": "天真藍",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "照相馆",
+  "domains": [
+    "naiveblue.com"
+  ],
+  "statements": [
+    "^NAIVE ?BLUE\\b",
+    "^天真蓝"
+  ]
+}

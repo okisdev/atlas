@@ -1,0 +1,16 @@
+{
+  "name": "Mytel",
+  "zh": "Mytel",
+  "zhHant": "Mytel",
+  "owner": "viettel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "缅甸的运营商",
+  "aliases": [
+    "Telecom International Myanmar",
+    "Myanmar National Tele & Communication"
+  ],
+  "domains": [
+    "mytel.com.mm"
+  ]
+}

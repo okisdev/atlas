@@ -1,0 +1,15 @@
+{
+  "name": "NRJ Mobile",
+  "zh": "NRJ Mobile",
+  "zhHant": "NRJ Mobile",
+  "owner": "bouygues",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "法国的虚拟运营商",
+  "aliases": [
+    "Euro Information Telecom"
+  ],
+  "domains": [
+    "nrjmobile.fr"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Trading 212",
+  "zh": "Trading 212",
+  "zhHant": "Trading 212",
+  "category": "finance",
+  "type": "broker",
+  "about": "英国的券商",
+  "domains": [
+    "trading212.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^TRADING ?212\\b"
+  ]
+}

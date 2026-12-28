@@ -1,0 +1,16 @@
+{
+  "name": "Boucheron",
+  "zh": "宝诗龙",
+  "zhHant": "寶詩龍",
+  "owner": "kering",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝",
+  "domains": [
+    "boucheron.com"
+  ],
+  "statements": [
+    "^BOUCHERON\\b",
+    "^宝诗龙"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Francfranc",
+  "zh": "Francfranc",
+  "zhHant": "Francfranc",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "日本的家居",
+  "domains": [
+    "francfranc.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^FRANCFRANC\\b"
+  ]
+}

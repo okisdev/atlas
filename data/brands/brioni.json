@@ -1,0 +1,15 @@
+{
+  "name": "Brioni",
+  "zh": "布里奥尼",
+  "zhHant": "布里奧尼",
+  "owner": "kering",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "西装",
+  "domains": [
+    "brioni.com"
+  ],
+  "statements": [
+    "^布里奥尼"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Vodafone Turkey",
+  "zh": "Vodafone 土耳其",
+  "zhHant": "Vodafone 土耳其",
+  "owner": "vodafone-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "土耳其的运营商",
+  "aliases": [
+    "Vodafone Türkiye",
+    "Telsim",
+    "Vodafone Net",
+    "Koç.net",
+    "Borusan Telekom"
+  ],
+  "domains": [
+    "vodafone.com.tr"
+  ]
+}

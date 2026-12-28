@@ -1,0 +1,14 @@
+{
+  "name": "Singapore Airlines",
+  "zh": "新加坡航空",
+  "zhHant": "新加坡航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "新航",
+  "domains": [
+    "singaporeair.com"
+  ],
+  "statements": [
+    "^SINGAPORE AIR"
+  ]
+}

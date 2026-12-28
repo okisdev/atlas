@@ -1,0 +1,14 @@
+{
+  "name": "Rentokil",
+  "zh": "能多洁",
+  "zhHant": "能多潔",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "除虫",
+  "domains": [
+    "rentokil.com"
+  ],
+  "statements": [
+    "^RENTOKIL"
+  ]
+}

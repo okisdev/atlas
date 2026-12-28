@@ -1,0 +1,15 @@
+{
+  "name": "Entel Chile",
+  "zh": "Entel 智利",
+  "zhHant": "Entel 智利",
+  "owner": "entel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "智利的运营商",
+  "aliases": [
+    "Entel PCS"
+  ],
+  "domains": [
+    "entel.cl"
+  ]
+}

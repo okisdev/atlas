@@ -1,0 +1,15 @@
+{
+  "name": "Cathay Bank",
+  "zh": "国泰银行",
+  "zhHant": "國泰銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的华资银行",
+  "domains": [
+    "cathaybank.com"
+  ],
+  "statements": [
+    "^CATHAY ?BANK\\b",
+    "^国泰银行"
+  ]
+}

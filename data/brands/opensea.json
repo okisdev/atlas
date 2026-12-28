@@ -1,0 +1,14 @@
+{
+  "name": "OpenSea",
+  "zh": "OpenSea",
+  "zhHant": "OpenSea",
+  "category": "finance",
+  "type": "crypto",
+  "about": "数字藏品",
+  "domains": [
+    "opensea.io"
+  ],
+  "statements": [
+    "^OPENSEA\\b"
+  ]
+}

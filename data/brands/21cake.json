@@ -1,0 +1,18 @@
+{
+  "name": "21Cake",
+  "zh": "廿一客",
+  "zhHant": "廿一客",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "蛋糕",
+  "aliases": [
+    "21客"
+  ],
+  "domains": [
+    "21cake.com"
+  ],
+  "statements": [
+    "^21 ?CAKE",
+    "^(廿一客|21客)"
+  ]
+}

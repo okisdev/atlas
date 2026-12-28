@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Tianjin",
+  "zh": "天津银行",
+  "zhHant": "天津銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bankoftianjin.com"
+  ],
+  "statements": [
+    "^BANK ?OF ?TIANJIN\\b",
+    "^天津银行"
+  ]
+}

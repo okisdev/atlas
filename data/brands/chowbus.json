@@ -1,0 +1,14 @@
+{
+  "name": "Chowbus",
+  "zh": "Chowbus",
+  "zhHant": "Chowbus",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "北美的中餐点单",
+  "domains": [
+    "chowbus.com"
+  ],
+  "statements": [
+    "^CHOWBUS\\b"
+  ]
+}

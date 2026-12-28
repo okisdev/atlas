@@ -1,0 +1,12 @@
+{
+  "name": "ING",
+  "zh": "荷兰国际集团",
+  "zhHant": "荷蘭國際集團",
+  "category": "finance",
+  "type": "bank",
+  "about": "荷兰的银行",
+  "domains": [
+    "ing.com",
+    "ing.nl"
+  ]
+}

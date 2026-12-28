@@ -1,0 +1,15 @@
+{
+  "name": "Zhang Liang",
+  "zh": "张亮麻辣烫",
+  "zhHant": "張亮麻辣燙",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "麻辣烫",
+  "domains": [
+    "zlmlt.com"
+  ],
+  "statements": [
+    "^ZHANG ?LIANG\\b",
+    "^张亮麻辣烫"
+  ]
+}

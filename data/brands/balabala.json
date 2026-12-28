@@ -1,0 +1,17 @@
+{
+  "name": "Balabala",
+  "zh": "巴拉巴拉",
+  "zhHant": "巴拉巴拉",
+  "category": "shopping",
+  "type": "baby",
+  "about": "童装",
+  "domains": [
+    "balabala.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^巴拉巴拉"
+  ]
+}

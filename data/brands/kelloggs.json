@@ -1,0 +1,15 @@
+{
+  "name": "Kellogg's",
+  "zh": "家乐氏",
+  "zhHant": "家樂氏",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "麦片",
+  "domains": [
+    "kelloggs.com"
+  ],
+  "statements": [
+    "^KELLOGG'?S\\b",
+    "^家乐氏"
+  ]
+}

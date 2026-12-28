@@ -1,0 +1,17 @@
+{
+  "name": "European Wax Center",
+  "zh": "European Wax Center",
+  "zhHant": "European Wax Center",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "美国的脱毛",
+  "domains": [
+    "waxcenter.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EUROPEAN ?WAX ?CENTER\\b"
+  ]
+}

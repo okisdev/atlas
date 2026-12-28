@@ -1,0 +1,14 @@
+{
+  "name": "Nutstore",
+  "zh": "坚果云",
+  "zhHant": "堅果雲",
+  "category": "storage",
+  "type": "software",
+  "about": "网盘",
+  "domains": [
+    "jianguoyun.com"
+  ],
+  "statements": [
+    "^坚果云"
+  ]
+}

@@ -1,62 +1,120 @@
+import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
-import type { Brand, Owner, Service } from '../formats.ts';
+import type { Brand, BrandType, Names, Owner } from '../formats.ts';
+import { partsOf } from './descriptions.ts';
 import { loadIcons } from './icons.ts';
-import { loadMerchants } from './merchants.ts';
 import { loadPhones } from './phones.ts';
-import { loadStatements } from './statements.ts';
-import type { Checks } from './validation.ts';
+import { checkStatements } from './statements.ts';
+import { isTerritory } from './territories.ts';
+import { type Checks, domain, isId, isList, isText, nameError } from './validation.ts';
 
-export type Brands = ReturnType<typeof loadBrands>;
+/** A brand of the directory, before routing adds the list and the region of its service. */
+export interface Listing extends Omit<Brand, 'subcategory' | 'region'> {
+  /** Territories it serves that its phones, networks and codes do not show. */
+  regions: string[];
+}
+export type Directory = ReturnType<typeof loadDirectory>;
 
-export function loadBrands(directory: string, catalog: { owners: Owner[]; services: Service[] }, checks: Checks) {
-  const { fail } = checks;
+const categories = ['ai', 'cloud', 'developer', 'finance', 'gaming', 'lifestyle', 'music', 'news', 'platform', 'productivity', 'shopping', 'social', 'storage', 'video'];
+const fields = ['name', 'zh', 'zhHant', 'owner', 'category', 'type', 'about', 'aliases', 'domains', 'regions', 'statements'];
+
+function loadTypes(file: string, { fail, keys }: Checks) {
+  const types: BrandType[] = JSON.parse(readFileSync(file, 'utf8'));
+  const ids = new Set<string>();
+  for (const type of types) {
+    if (!keys(type, ['id', 'name', 'zh', 'zhHant'], `type ${type?.id}`)) continue;
+    if (!isId(type.id)) fail(`type ${type.id}: needs an id`);
+    if (nameError(type)) fail(`type ${type.id}: ${nameError(type)}`);
+    if (ids.has(type.id)) fail(`type ${type.id}: listed twice`);
+    ids.add(type.id);
+  }
+  return types;
+}
+
+function loadOwners(file: string, { fail, keys }: Checks) {
+  const owners: Owner[] = [];
+  for (const [id, names] of Object.entries<Names>(JSON.parse(readFileSync(file, 'utf8')))) {
+    if (!keys(names, ['name', 'zh', 'zhHant'], `owner ${id}`)) continue;
+    if (!isId(id)) fail(`owner ${id}: needs an id`);
+    if (nameError(names)) fail(`owner ${id}: ${nameError(names)}`);
+    owners.push({ id, ...names });
+  }
+  return owners.sort((a, b) => (a.id < b.id ? -1 : 1));
+}
+
+/** Every description needs its English, by what the brand does. */
+function checkTrades(brands: Listing[], trades: Record<string, string>, { fail }: Checks) {
+  const used = new Set<string>();
+  for (const { id, about } of brands) {
+    if (about === undefined) continue;
+    const { trade } = partsOf(about);
+    used.add(trade);
+    if (!isText(trades[trade])) fail(`brand ${id}: data/trades.json has no English for ${trade}`);
+  }
+  for (const trade of Object.keys(trades)) if (!used.has(trade)) fail(`data/trades.json: no brand is described as ${trade}`);
+}
+
+/** Reads the brands with their owners, types, phone numbers and icons. */
+export function loadDirectory(directory: string, checks: Checks) {
+  const { fail, keys } = checks;
+  const types = loadTypes(join(directory, 'types.json'), checks);
+  const owners = loadOwners(join(directory, 'owners.json'), checks);
   const phones = loadPhones(directory, checks);
-  const { types, merchants } = loadMerchants(join(directory, 'merchants.json'), checks);
-  const statements = loadStatements(join(directory, 'statements.json'), checks);
   const icons = loadIcons(join(directory, 'icons'), checks);
+  const typeIds = new Set(types.map(({ id }) => id));
+  const members = new Map(owners.map(({ id }) => [id, 0]));
+  const aliasOwner = new Map<string, string>();
+  const domainOwner = new Map<string, string>();
+  const brands: Listing[] = [];
 
-  const services = new Set(catalog.services.map(({ id }) => id));
-  const owners = new Set(catalog.owners.map(({ id }) => id));
-  for (const [facet, entries, known] of [
-    ['phones', phones, [services]],
-    ['merchants', merchants, [services]],
-    ['statements', statements, [services]],
-    ['icons', icons, [services, owners]],
-  ] as const) {
-    for (const id of entries.keys()) if (!known.some((ids) => ids.has(id))) fail(`${facet}: no service is called ${id}`);
-  }
-  for (const { id, domains } of catalog.services) {
-    if (!domains.length && !phones.has(id) && !merchants.has(id)) fail(`service ${id}: needs a domain, a phone number or a merchant entry`);
-  }
-
-  for (const { id, name, zh, zhHant } of catalog.services) {
-    const names = [name, zh, zhHant].map((value) => value.toLowerCase());
-    const repeated = merchants.get(id)?.aliases?.find((alias) => names.includes(alias.toLowerCase()));
-    if (repeated) fail(`merchant ${id}: ${repeated} is already its name`);
-  }
-
-  const written = catalog.services.flatMap(({ id, name, zh, zhHant }) =>
-    [...new Set([name, zh, zhHant, ...(merchants.get(id)?.aliases ?? [])])].map((value) => ({ id, value })));
-  for (const [id, patterns] of statements) {
-    for (const pattern of patterns) {
-      const expression = new RegExp(pattern, 'iu');
-      const other = written.find((entry) => entry.id !== id && expression.test(entry.value));
-      if (other) fail(`statements ${id}: ${pattern} matches ${other.value}, a name of ${other.id}`);
+  for (const file of readdirSync(join(directory, 'brands'))) {
+    const id = file.slice(0, -'.json'.length);
+    if (!file.endsWith('.json') || !isId(id)) {
+      fail(`data/brands/${file}: must be named <id>.json with a lowercase kebab case id`);
+      continue;
     }
+    const where = `brand ${id}`;
+    const entry: Omit<Listing, 'id'> = JSON.parse(readFileSync(join(directory, 'brands', file), 'utf8'));
+    if (!keys(entry, fields, where)) continue;
+    const { name, zh, zhHant, owner, category, type, about, aliases, domains, regions, statements } = entry;
+    const error = nameError(entry);
+    if (error) {
+      fail(`${where}: ${error}`);
+      continue;
+    }
+    if (owner !== undefined && !members.has(owner)) fail(`${where}: unknown owner ${owner}`);
+    if (owner !== undefined) members.set(owner, (members.get(owner) ?? 0) + 1);
+    if (!categories.includes(category)) fail(`${where}: unknown category ${category}`);
+    if (type !== undefined && !typeIds.has(type)) fail(`${where}: unknown type ${type}`);
+    if (about !== undefined && !isText(about)) fail(`${where}: about is one line of text`);
+    if (aliases !== undefined && !isList(aliases, isText)) fail(`${where}: aliases must be distinct names`);
+    else for (const alias of aliases ?? []) {
+      const key = alias.toLowerCase();
+      if ([name, zh, zhHant].some((value) => value.toLowerCase() === key)) fail(`${where}: ${alias} is already its name`);
+      if (aliasOwner.has(key)) fail(`${where}: ${alias} already belongs to ${aliasOwner.get(key)}`);
+      aliasOwner.set(key, id);
+    }
+    if (domains !== undefined && !isList(domains, (value) => typeof value === 'string' && domain.test(value))) fail(`${where}: domains must be distinct lowercase domains`);
+    else for (const value of domains ?? []) {
+      if (domainOwner.has(value)) fail(`${where}: ${value} already belongs to ${domainOwner.get(value)}`);
+      domainOwner.set(value, id);
+    }
+    if (regions !== undefined && !isList(regions, isTerritory)) fail(`${where}: regions must be distinct territory codes`);
+    if (!domains && !phones.has(id) && type === undefined) fail(`${where}: needs a domain, a phone number or a type`);
+    brands.push({
+      id, name, zh, zhHant, ...(owner ? { owner } : {}), category, domains: (domains ?? []).toSorted(),
+      ...(type ? { type } : {}), ...(about ? { about } : {}), ...(aliases ? { aliases } : {}), ...(statements ? { statements } : {}),
+      ...(phones.has(id) ? { phones: phones.get(id) } : {}), ...(icons.has(id) ? { icon: icons.get(id)!.path } : {}), regions: regions ?? [],
+    });
   }
+  brands.sort((a, b) => (a.id < b.id ? -1 : 1));
 
-  const withIcon = <T extends { id: string }>(entity: T): T & { icon?: string } => (icons.has(entity.id) ? { ...entity, icon: icons.get(entity.id)!.path } : entity);
-  return {
-    icons,
-    directory: {
-      types,
-      owners: catalog.owners.map(withIcon),
-      brands: catalog.services.map((service): Brand => withIcon({
-        ...service,
-        ...merchants.get(service.id),
-        ...(statements.has(service.id) ? { statements: statements.get(service.id) } : {}),
-        ...(phones.has(service.id) ? { phones: phones.get(service.id) } : {}),
-      })),
-    },
-  };
+  for (const [id, count] of members) if (count < 2) fail(`owner ${id}: groups two or more brands`);
+  const ids = new Set(brands.map(({ id }) => id));
+  for (const id of phones.keys()) if (!ids.has(id)) fail(`phones: no brand is called ${id}`);
+  for (const id of icons.keys()) if (!ids.has(id) && !members.has(id)) fail(`icons: no brand or owner is called ${id}`);
+  checkStatements(brands, checks);
+  const trades: Record<string, string> = JSON.parse(readFileSync(join(directory, 'trades.json'), 'utf8'));
+  checkTrades(brands, trades, checks);
+  return { types, owners, brands, icons, trades };
 }

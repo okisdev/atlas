@@ -1,0 +1,18 @@
+{
+  "name": "Rostelecom",
+  "zh": "俄罗斯电信",
+  "zhHant": "俄羅斯電信",
+  "owner": "rostelecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的虚拟运营商",
+  "aliases": [
+    "Ростелеком",
+    "OnLime",
+    "National Cable Networks"
+  ],
+  "domains": [
+    "rostelecom.ru",
+    "rt.ru"
+  ]
+}

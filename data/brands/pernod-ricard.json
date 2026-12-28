@@ -1,0 +1,15 @@
+{
+  "name": "Pernod Ricard",
+  "zh": "保乐力加",
+  "zhHant": "保樂力加",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "洋酒",
+  "domains": [
+    "pernod-ricard.com"
+  ],
+  "statements": [
+    "^PERNOD ?RICARD\\b",
+    "^保乐力加"
+  ]
+}

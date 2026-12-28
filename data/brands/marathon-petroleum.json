@@ -1,0 +1,14 @@
+{
+  "name": "Marathon",
+  "zh": "Marathon",
+  "zhHant": "Marathon",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "domains": [
+    "marathonpetroleum.com"
+  ],
+  "statements": [
+    "^MARATHON PETRO"
+  ]
+}

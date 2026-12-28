@@ -1,0 +1,14 @@
+{
+  "name": "SwitchBot",
+  "zh": "SwitchBot",
+  "zhHant": "SwitchBot",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "智能家居",
+  "domains": [
+    "switch-bot.com"
+  ],
+  "statements": [
+    "^SWITCHBOT\\b"
+  ]
+}

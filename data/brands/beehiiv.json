@@ -1,0 +1,14 @@
+{
+  "name": "beehiiv",
+  "zh": "beehiiv",
+  "zhHant": "beehiiv",
+  "category": "news",
+  "type": "news",
+  "about": "邮件通讯",
+  "domains": [
+    "beehiiv.com"
+  ],
+  "statements": [
+    "^BEEHIIV\\b"
+  ]
+}

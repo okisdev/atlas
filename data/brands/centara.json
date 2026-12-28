@@ -1,0 +1,18 @@
+{
+  "name": "Centara Hotels",
+  "zh": "盛泰乐酒店",
+  "zhHant": "盛泰樂酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "泰国的酒店",
+  "domains": [
+    "centarahotelsresorts.com"
+  ],
+  "regions": [
+    "th"
+  ],
+  "statements": [
+    "^CENTARA ?HOTELS\\b",
+    "^盛泰乐酒店(?!.*(停车|车场))"
+  ]
+}

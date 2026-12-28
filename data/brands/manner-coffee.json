@@ -1,0 +1,17 @@
+{
+  "name": "Manner Coffee",
+  "zh": "Manner Coffee",
+  "zhHant": "Manner Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "平价精品咖啡",
+  "aliases": [
+    "Manner"
+  ],
+  "domains": [
+    "wearemanner.com"
+  ],
+  "statements": [
+    "^MANNER ?(COFFEE|咖啡)"
+  ]
+}

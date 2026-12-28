@@ -1,0 +1,10 @@
+{
+  "name": "Shanghai Pudong Development Bank",
+  "zh": "浦发银行",
+  "zhHant": "浦發銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "spdb.com.cn"
+  ]
+}

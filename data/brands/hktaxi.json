@@ -1,0 +1,14 @@
+{
+  "name": "HKTaxi",
+  "zh": "HKTaxi",
+  "zhHant": "HKTaxi",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "香港的的士预约",
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HKTAXI"
+  ]
+}

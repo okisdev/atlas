@@ -1,0 +1,18 @@
+{
+  "name": "Kailas",
+  "zh": "凯乐石",
+  "zhHant": "凱樂石",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "户外装备",
+  "domains": [
+    "kailas.com.cn",
+    "kailasgear.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^凯乐石"
+  ]
+}

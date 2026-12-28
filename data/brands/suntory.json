@@ -1,0 +1,19 @@
+{
+  "name": "Suntory",
+  "zh": "三得利",
+  "zhHant": "三得利",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "酒与饮料",
+  "domains": [
+    "suntory.co.jp",
+    "suntory.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^SUNTORY\\b",
+    "^三得利"
+  ]
+}

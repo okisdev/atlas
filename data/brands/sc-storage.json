@@ -1,0 +1,18 @@
+{
+  "name": "SC Storage",
+  "zh": "时昌迷你仓",
+  "zhHant": "時昌迷你倉",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "香港的迷你仓",
+  "aliases": [
+    "时昌"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^SC ?STORAGE\\b",
+    "^时昌迷你仓"
+  ]
+}

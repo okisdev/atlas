@@ -1,0 +1,17 @@
+{
+  "name": "earth music & ecology",
+  "zh": "earth music & ecology",
+  "zhHant": "earth music & ecology",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日本的服装",
+  "domains": [
+    "earth1999.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^EARTH ?MUSIC ?& ?ECOLOGY\\b"
+  ]
+}

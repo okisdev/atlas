@@ -1,0 +1,17 @@
+{
+  "name": "TrueCar",
+  "zh": "TrueCar",
+  "zhHant": "TrueCar",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "美国的新车",
+  "domains": [
+    "truecar.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TRUECAR\\b"
+  ]
+}

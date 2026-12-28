@@ -1,0 +1,11 @@
+{
+  "name": "Sezzle",
+  "zh": "Sezzle",
+  "zhHant": "Sezzle",
+  "category": "finance",
+  "type": "payment",
+  "about": "先买后付",
+  "domains": [
+    "sezzle.com"
+  ]
+}

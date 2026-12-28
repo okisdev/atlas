@@ -1,0 +1,14 @@
+{
+  "name": "Three Squirrels",
+  "zh": "三只松鼠",
+  "zhHant": "三隻松鼠",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "坚果零食",
+  "domains": [
+    "3songshu.com"
+  ],
+  "statements": [
+    "^三只松鼠"
+  ]
+}

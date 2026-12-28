@@ -1,0 +1,14 @@
+{
+  "name": "Windscribe",
+  "zh": "Windscribe",
+  "zhHant": "Windscribe",
+  "category": "productivity",
+  "type": "software",
+  "about": "网络加密",
+  "domains": [
+    "windscribe.com"
+  ],
+  "statements": [
+    "^WINDSCRIBE\\b"
+  ]
+}

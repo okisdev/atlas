@@ -1,0 +1,15 @@
+{
+  "name": "Sunmei",
+  "zh": "尚美数智",
+  "zhHant": "尚美數智",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "尚客优等酒店",
+  "aliases": [
+    "尚客优酒店",
+    "尚美生活"
+  ],
+  "statements": [
+    "^尚客优(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "WHOOP",
+  "zh": "WHOOP",
+  "zhHant": "WHOOP",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "健康手环",
+  "domains": [
+    "whoop.com"
+  ],
+  "statements": [
+    "^WHOOP"
+  ]
+}

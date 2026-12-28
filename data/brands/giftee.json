@@ -1,0 +1,15 @@
+{
+  "name": "giftee",
+  "zh": "giftee",
+  "zhHant": "giftee",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "日本的电子礼券",
+  "domains": [
+    "giftee.co",
+    "giftee.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

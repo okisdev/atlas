@@ -1,0 +1,15 @@
+{
+  "name": "Hurtigruten",
+  "zh": "海达路德",
+  "zhHant": "海達路德",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "hurtigruten.com"
+  ],
+  "statements": [
+    "^HURTIGRUTEN\\b",
+    "^海达路德"
+  ]
+}

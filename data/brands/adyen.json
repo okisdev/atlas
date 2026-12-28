@@ -1,0 +1,11 @@
+{
+  "name": "Adyen",
+  "zh": "Adyen",
+  "zhHant": "Adyen",
+  "category": "finance",
+  "type": "payment",
+  "about": "收单",
+  "domains": [
+    "adyen.com"
+  ]
+}

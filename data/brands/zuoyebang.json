@@ -1,0 +1,16 @@
+{
+  "name": "Zuoyebang",
+  "zh": "作业帮",
+  "zhHant": "作業幫",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "作业辅导",
+  "domains": [
+    "zuoyebang.com",
+    "zybang.com"
+  ],
+  "statements": [
+    "^ZUOYEBANG\\b",
+    "^作业帮"
+  ]
+}

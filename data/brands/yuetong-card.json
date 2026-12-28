@@ -1,0 +1,16 @@
+{
+  "name": "Yuetong Card",
+  "zh": "粤通卡",
+  "zhHant": "粵通卡",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "广东的 ETC 通行卡",
+  "domains": [
+    "96533.com"
+  ],
+  "statements": [
+    "ETC通行费",
+    "^粤通卡",
+    "联合电子服务"
+  ]
+}

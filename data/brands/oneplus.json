@@ -1,0 +1,14 @@
+{
+  "name": "OnePlus",
+  "zh": "一加",
+  "zhHant": "一加",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "手机",
+  "domains": [
+    "oneplus.com"
+  ],
+  "statements": [
+    "^一加(官方|旗舰|手机)"
+  ]
+}

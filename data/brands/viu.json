@@ -1,0 +1,11 @@
+{
+  "name": "Viu",
+  "zh": "Viu",
+  "zhHant": "Viu",
+  "owner": "pccw",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "viu.com"
+  ]
+}

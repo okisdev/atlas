@@ -1,0 +1,16 @@
+{
+  "name": "CHAGEE",
+  "zh": "霸王茶姬",
+  "zhHant": "霸王茶姬",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "新式茶饮",
+  "domains": [
+    "bwcj.com",
+    "chagee.com"
+  ],
+  "statements": [
+    "^霸王茶姬",
+    "^CHAGEE"
+  ]
+}

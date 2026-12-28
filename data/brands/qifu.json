@@ -1,0 +1,17 @@
+{
+  "name": "Qifu",
+  "zh": "奇富借条",
+  "zhHant": "奇富借條",
+  "category": "finance",
+  "type": "credit",
+  "about": "网络贷款",
+  "aliases": [
+    "360借条"
+  ],
+  "domains": [
+    "qifu.com"
+  ],
+  "statements": [
+    "^奇富借条"
+  ]
+}

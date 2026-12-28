@@ -1,0 +1,14 @@
+{
+  "name": "MOHELA",
+  "zh": "MOHELA",
+  "zhHant": "MOHELA",
+  "category": "finance",
+  "type": "credit",
+  "about": "美国的学生贷款",
+  "domains": [
+    "mohela.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

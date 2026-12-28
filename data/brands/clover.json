@@ -1,0 +1,11 @@
+{
+  "name": "Clover",
+  "zh": "Clover",
+  "zhHant": "Clover",
+  "category": "finance",
+  "type": "payment",
+  "about": "商户收单",
+  "domains": [
+    "clover.com"
+  ]
+}

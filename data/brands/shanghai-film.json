@@ -1,0 +1,11 @@
+{
+  "name": "Shanghai Film",
+  "zh": "上海影城",
+  "zhHant": "上海影城",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影院",
+  "domains": [
+    "sh-sfc.com"
+  ]
+}

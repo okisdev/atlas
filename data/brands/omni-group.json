@@ -1,0 +1,17 @@
+{
+  "name": "Omni Group",
+  "zh": "Omni Group",
+  "zhHant": "Omni Group",
+  "category": "productivity",
+  "type": "software",
+  "about": "OmniFocus",
+  "aliases": [
+    "OmniFocus"
+  ],
+  "domains": [
+    "omnigroup.com"
+  ],
+  "statements": [
+    "^OMNI ?GROUP\\b"
+  ]
+}

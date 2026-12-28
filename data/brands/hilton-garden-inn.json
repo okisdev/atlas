@@ -1,0 +1,16 @@
+{
+  "name": "Hilton Garden Inn",
+  "zh": "希尔顿花园酒店",
+  "zhHant": "希爾頓花園酒店",
+  "owner": "hilton",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "希尔顿旗下的酒店",
+  "domains": [
+    "hiltongardeninn.com"
+  ],
+  "statements": [
+    "^HILTON GARDEN",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*希尔顿花园"
+  ]
+}

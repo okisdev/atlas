@@ -1,0 +1,17 @@
+{
+  "name": "Buyee",
+  "zh": "Buyee",
+  "zhHant": "Buyee",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "日本的代购",
+  "domains": [
+    "buyee.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^BUYEE"
+  ]
+}

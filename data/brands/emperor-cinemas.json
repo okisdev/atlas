@@ -1,0 +1,15 @@
+{
+  "name": "Emperor Cinemas",
+  "zh": "英皇电影城",
+  "zhHant": "英皇戲院",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影院",
+  "domains": [
+    "emperorcinemas.com"
+  ],
+  "statements": [
+    "^英皇电影城",
+    "^EMPEROR CINEMA"
+  ]
+}

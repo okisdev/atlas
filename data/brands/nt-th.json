@@ -1,0 +1,19 @@
+{
+  "name": "National Telecom Thailand",
+  "zh": "National Telecom 泰国",
+  "zhHant": "National Telecom 泰國",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "泰国的运营商",
+  "aliases": [
+    "NT",
+    "CAT Telecom",
+    "TOT",
+    "NT Mobile",
+    "NT Broadband"
+  ],
+  "domains": [
+    "ntmobile.in.th",
+    "ntplc.co.th"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ADT",
+  "zh": "ADT",
+  "zhHant": "ADT",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "家庭安防",
+  "domains": [
+    "adt.com"
+  ],
+  "statements": [
+    "^ADT (SEC|\\*)"
+  ]
+}

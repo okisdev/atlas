@@ -1,0 +1,12 @@
+{
+  "name": "Taoyuan Village",
+  "zh": "桃园眷村",
+  "zhHant": "桃園眷村",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "早餐",
+  "statements": [
+    "^TAOYUAN ?VILLAGE\\b",
+    "^桃园眷村"
+  ]
+}

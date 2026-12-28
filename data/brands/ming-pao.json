@@ -1,0 +1,17 @@
+{
+  "name": "Ming Pao",
+  "zh": "明报",
+  "zhHant": "明報",
+  "category": "news",
+  "type": "news",
+  "about": "香港的报纸",
+  "domains": [
+    "mingpao.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MING ?PAO\\b"
+  ]
+}

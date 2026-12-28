@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      "DOMAIN-SUFFIX,huggingface.co",
+      "DOMAIN-SUFFIX,hf.co"
+    ]
+  }
+}

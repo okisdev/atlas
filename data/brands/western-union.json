@@ -1,0 +1,14 @@
+{
+  "name": "Western Union",
+  "zh": "西联汇款",
+  "zhHant": "西聯匯款",
+  "category": "finance",
+  "type": "payment",
+  "about": "跨境汇款",
+  "domains": [
+    "westernunion.com"
+  ],
+  "statements": [
+    "^WESTERN UNION"
+  ]
+}

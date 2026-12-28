@@ -1,0 +1,16 @@
+{
+  "name": "Commufa Hikari",
+  "zh": "Commufa Hikari",
+  "zhHant": "Commufa Hikari",
+  "owner": "kddi",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的宽带",
+  "aliases": [
+    "Chubu Telecommunications",
+    "CTC"
+  ],
+  "domains": [
+    "commufa.jp"
+  ]
+}

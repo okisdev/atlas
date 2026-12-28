@@ -1,0 +1,14 @@
+{
+  "name": "DoorDash",
+  "zh": "DoorDash",
+  "zhHant": "DoorDash",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "美国外卖平台",
+  "domains": [
+    "doordash.com"
+  ],
+  "statements": [
+    "^(BT\\*)?(DD \\*)?DOORDASH"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "GoPro",
+  "zh": "GoPro",
+  "zhHant": "GoPro",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "运动相机",
+  "domains": [
+    "gopro.com"
+  ],
+  "statements": [
+    "^GOPRO"
+  ]
+}

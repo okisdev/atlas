@@ -1,0 +1,12 @@
+{
+  "name": "CCTV",
+  "zh": "央视",
+  "zhHant": "央視",
+  "category": "video",
+  "type": "news",
+  "domains": [
+    "cctv.com",
+    "cctvpic.com",
+    "cntv.cn"
+  ]
+}

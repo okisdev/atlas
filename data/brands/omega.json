@@ -1,0 +1,20 @@
+{
+  "name": "Omega",
+  "zh": "欧米茄",
+  "zhHant": "歐米茄",
+  "owner": "swatch-group",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "omegawatches.cn",
+    "omegawatches.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^OMEGA (BOUT|WATCH|HK)",
+    "^欧米茄"
+  ]
+}

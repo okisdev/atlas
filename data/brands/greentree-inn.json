@@ -1,0 +1,14 @@
+{
+  "name": "GreenTree Inn",
+  "zh": "格林豪泰",
+  "zhHant": "格林豪泰",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "经济酒店",
+  "domains": [
+    "998.com"
+  ],
+  "statements": [
+    "^格林豪泰(?!.*(停车|车场))"
+  ]
+}

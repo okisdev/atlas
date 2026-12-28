@@ -1,0 +1,15 @@
+{
+  "name": "Mailchimp",
+  "zh": "Mailchimp",
+  "zhHant": "Mailchimp",
+  "owner": "intuit",
+  "category": "productivity",
+  "type": "software",
+  "about": "邮件营销",
+  "domains": [
+    "mailchimp.com"
+  ],
+  "statements": [
+    "^MAILCHIMP"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "China Gold",
+  "zh": "中国黄金",
+  "zhHant": "中國黃金",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "金饰",
+  "domains": [
+    "chnau99999.com"
+  ],
+  "statements": [
+    "^中国黄金(集团|珠宝)"
+  ]
+}

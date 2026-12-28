@@ -1,0 +1,20 @@
+{
+  "name": "Shopee",
+  "zh": "虾皮",
+  "zhHant": "蝦皮",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "东南亚的综合电商",
+  "domains": [
+    "shopee.com",
+    "shopee.sg",
+    "shopee.tw"
+  ],
+  "regions": [
+    "sg",
+    "tw"
+  ],
+  "statements": [
+    "^SHOPEE\\b"
+  ]
+}

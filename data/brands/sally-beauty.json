@@ -1,0 +1,17 @@
+{
+  "name": "Sally Beauty",
+  "zh": "Sally Beauty",
+  "zhHant": "Sally Beauty",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美国的美发用品",
+  "domains": [
+    "sallybeauty.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SALLY BEAUTY"
+  ]
+}

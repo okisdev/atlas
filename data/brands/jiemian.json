@@ -1,0 +1,15 @@
+{
+  "name": "Jiemian",
+  "zh": "界面新闻",
+  "zhHant": "界面新聞",
+  "category": "news",
+  "type": "news",
+  "about": "新闻",
+  "domains": [
+    "jiemian.com"
+  ],
+  "statements": [
+    "^JIEMIAN\\b",
+    "^界面新闻"
+  ]
+}

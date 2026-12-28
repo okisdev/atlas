@@ -1,0 +1,16 @@
+{
+  "name": "Air Dolomiti",
+  "zh": "多洛米蒂航空",
+  "zhHant": "多洛米蒂航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "意大利的航空公司",
+  "domains": [
+    "airdolomiti.de",
+    "airdolomiti.eu",
+    "airdolomiti.it"
+  ],
+  "regions": [
+    "de"
+  ]
+}

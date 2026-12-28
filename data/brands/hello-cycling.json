@@ -1,0 +1,17 @@
+{
+  "name": "Hello Cycling",
+  "zh": "Hello Cycling",
+  "zhHant": "Hello Cycling",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "日本的共享单车",
+  "domains": [
+    "hellocycling.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^HELLO ?CYCLING\\b"
+  ]
+}

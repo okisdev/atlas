@@ -1,0 +1,17 @@
+{
+  "name": "Esso",
+  "zh": "埃索",
+  "zhHant": "埃索",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "domains": [
+    "esso.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^ESSO\\b"
+  ]
+}

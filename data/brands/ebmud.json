@@ -1,0 +1,17 @@
+{
+  "name": "EBMUD",
+  "zh": "EBMUD",
+  "zhHant": "EBMUD",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "美国东湾的水务",
+  "domains": [
+    "ebmud.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EBMUD"
+  ]
+}

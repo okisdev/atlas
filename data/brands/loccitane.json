@@ -1,0 +1,15 @@
+{
+  "name": "L'Occitane",
+  "zh": "欧舒丹",
+  "zhHant": "歐舒丹",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "loccitane.com"
+  ],
+  "statements": [
+    "^L'?OCCITANE",
+    "^欧舒丹"
+  ]
+}

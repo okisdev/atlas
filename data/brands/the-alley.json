@@ -1,0 +1,11 @@
+{
+  "name": "The Alley",
+  "zh": "鹿角巷",
+  "zhHant": "鹿角巷",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "奶茶",
+  "statements": [
+    "^鹿角巷"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Bank of China",
+  "zh": "中国银行",
+  "zhHant": "中國銀行",
+  "owner": "boc",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bankofchina.com",
+    "boc.cn"
+  ]
+}

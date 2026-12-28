@@ -1,0 +1,15 @@
+{
+  "name": "Linktree",
+  "zh": "Linktree",
+  "zhHant": "Linktree",
+  "category": "social",
+  "type": "social",
+  "about": "个人主页",
+  "domains": [
+    "linktr.ee",
+    "linktree.com"
+  ],
+  "statements": [
+    "^LINKTREE\\b"
+  ]
+}

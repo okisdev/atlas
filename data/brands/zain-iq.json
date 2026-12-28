@@ -1,0 +1,17 @@
+{
+  "name": "Zain Iraq",
+  "zh": "Zain 伊拉克",
+  "zhHant": "Zain 伊拉克",
+  "owner": "zain-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "伊拉克的运营商",
+  "aliases": [
+    "Iraqna",
+    "Atheer",
+    "Al Atheer"
+  ],
+  "domains": [
+    "iq.zain.com"
+  ]
+}

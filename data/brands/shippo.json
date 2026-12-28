@@ -1,0 +1,14 @@
+{
+  "name": "Shippo",
+  "zh": "Shippo",
+  "zhHant": "Shippo",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "运单软件",
+  "domains": [
+    "goshippo.com"
+  ],
+  "statements": [
+    "^SHIPPO"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Mogujie",
+  "zh": "蘑菇街",
+  "zhHant": "蘑菇街",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "女装电商",
+  "domains": [
+    "mogujie.com"
+  ],
+  "statements": [
+    "^MOGUJIE\\b",
+    "^蘑菇街"
+  ]
+}

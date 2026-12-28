@@ -1,0 +1,15 @@
+{
+  "name": "Brooks Running",
+  "zh": "布鲁克斯",
+  "zhHant": "布魯克斯",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "跑鞋",
+  "domains": [
+    "brooksrunning.com"
+  ],
+  "statements": [
+    "^BROOKS ?RUNNING\\b",
+    "^布鲁克斯"
+  ]
+}

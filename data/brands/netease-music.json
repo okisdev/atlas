@@ -1,0 +1,16 @@
+{
+  "name": "NetEase Cloud Music",
+  "zh": "网易云音乐",
+  "zhHant": "網易雲音樂",
+  "owner": "netease",
+  "category": "music",
+  "type": "streaming",
+  "about": "音乐会员",
+  "domains": [
+    "music.126.net",
+    "music.163.com"
+  ],
+  "statements": [
+    "^网易云音乐"
+  ]
+}

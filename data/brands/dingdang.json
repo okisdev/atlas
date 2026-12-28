@@ -1,0 +1,14 @@
+{
+  "name": "Dingdang Health",
+  "zh": "叮当快药",
+  "zhHant": "叮噹快藥",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "送药上门",
+  "domains": [
+    "ddky.com"
+  ],
+  "statements": [
+    "^叮当(快药|智慧药房)"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "NCSOFT",
+  "zh": "NCSOFT",
+  "zhHant": "NCSOFT",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏",
+  "domains": [
+    "ncsoft.com",
+    "plaync.com"
+  ],
+  "statements": [
+    "^NCSOFT"
+  ]
+}

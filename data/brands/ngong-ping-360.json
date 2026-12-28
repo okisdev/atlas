@@ -1,0 +1,22 @@
+{
+  "name": "Ngong Ping 360",
+  "zh": "昂坪 360",
+  "zhHant": "昂坪 360",
+  "owner": "mtr-group",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "香港的缆车",
+  "aliases": [
+    "昂坪360"
+  ],
+  "domains": [
+    "np360.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^NGONG PING",
+    "^昂坪360(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "FPL",
+  "zh": "佛罗里达电力",
+  "zhHant": "佛羅里達電力",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "美国佛州的电力",
+  "domains": [
+    "fpl.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FPL\\b"
+  ]
+}

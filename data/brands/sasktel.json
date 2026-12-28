@@ -1,0 +1,16 @@
+{
+  "name": "SaskTel",
+  "zh": "SaskTel",
+  "zhHant": "SaskTel",
+  "owner": "sasktel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的运营商",
+  "aliases": [
+    "SaskTel Mobility",
+    "Saskatchewan Telecommunications"
+  ],
+  "domains": [
+    "sasktel.com"
+  ]
+}

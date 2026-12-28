@@ -1,0 +1,18 @@
+{
+  "name": "West Elm",
+  "zh": "West Elm",
+  "zhHant": "West Elm",
+  "owner": "williams-sonoma",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "美国的家具",
+  "domains": [
+    "westelm.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^WEST ELM"
+  ]
+}

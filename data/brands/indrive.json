@@ -1,0 +1,14 @@
+{
+  "name": "inDrive",
+  "zh": "inDrive",
+  "zhHant": "inDrive",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "打车",
+  "domains": [
+    "indrive.com"
+  ],
+  "statements": [
+    "^INDRIVE"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ZBOM",
+  "zh": "志邦家居",
+  "zhHant": "志邦家居",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "定制橱柜",
+  "domains": [
+    "zbom.com"
+  ],
+  "statements": [
+    "^志邦家居"
+  ]
+}

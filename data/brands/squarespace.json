@@ -1,0 +1,14 @@
+{
+  "name": "Squarespace",
+  "zh": "Squarespace",
+  "zhHant": "Squarespace",
+  "category": "productivity",
+  "type": "software",
+  "about": "建站",
+  "domains": [
+    "squarespace.com"
+  ],
+  "statements": [
+    "^SQSP"
+  ]
+}

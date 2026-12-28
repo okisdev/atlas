@@ -1,0 +1,16 @@
+{
+  "name": "Hulu",
+  "zh": "Hulu",
+  "zhHant": "Hulu",
+  "owner": "disney",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "hulu.com",
+    "huluim.com",
+    "hulustream.com"
+  ],
+  "statements": [
+    "^HULU\\b"
+  ]
+}

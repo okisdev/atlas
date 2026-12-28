@@ -1,0 +1,11 @@
+{
+  "name": "Ghost",
+  "zh": "Ghost",
+  "zhHant": "Ghost",
+  "category": "news",
+  "type": "news",
+  "about": "博客平台",
+  "domains": [
+    "ghost.org"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Fitbit",
+  "zh": "Fitbit",
+  "zhHant": "Fitbit",
+  "owner": "google",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "运动手环",
+  "domains": [
+    "fitbit.com"
+  ]
+}

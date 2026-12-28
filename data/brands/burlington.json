@@ -1,0 +1,17 @@
+{
+  "name": "Burlington",
+  "zh": "Burlington",
+  "zhHant": "Burlington",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的折扣服装",
+  "domains": [
+    "burlington.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BURLINGTON (STORE|COAT)"
+  ]
+}

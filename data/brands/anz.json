@@ -1,0 +1,15 @@
+{
+  "name": "ANZ",
+  "zh": "澳新银行",
+  "zhHant": "澳新銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "澳大利亚的银行",
+  "domains": [
+    "anz.com",
+    "anz.com.au"
+  ],
+  "statements": [
+    "^ANZ\\b"
+  ]
+}

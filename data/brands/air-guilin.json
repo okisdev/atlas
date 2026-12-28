@@ -1,0 +1,11 @@
+{
+  "name": "Air Guilin",
+  "zh": "桂林航空",
+  "zhHant": "桂林航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "中国的航空公司",
+  "domains": [
+    "airguilin.com"
+  ]
+}

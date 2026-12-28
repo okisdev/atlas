@@ -1,0 +1,20 @@
+{
+  "name": "Kiehl's",
+  "zh": "科颜氏",
+  "zhHant": "科顏氏",
+  "owner": "loreal",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "kiehls.com",
+    "kiehls.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^KIEHL'?S",
+    "^科颜氏"
+  ]
+}

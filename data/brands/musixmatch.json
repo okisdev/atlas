@@ -1,0 +1,14 @@
+{
+  "name": "Musixmatch",
+  "zh": "Musixmatch",
+  "zhHant": "Musixmatch",
+  "category": "music",
+  "type": "streaming",
+  "about": "歌词",
+  "domains": [
+    "musixmatch.com"
+  ],
+  "statements": [
+    "^MUSIXMATCH\\b"
+  ]
+}

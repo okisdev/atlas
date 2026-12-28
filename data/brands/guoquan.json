@@ -1,0 +1,14 @@
+{
+  "name": "Guoquan",
+  "zh": "锅圈食汇",
+  "zhHant": "鍋圈食匯",
+  "category": "shopping",
+  "type": "fresh-food",
+  "about": "火锅食材",
+  "domains": [
+    "zzgqsh.com"
+  ],
+  "statements": [
+    "^锅圈"
+  ]
+}

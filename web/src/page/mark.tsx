@@ -1,4 +1,4 @@
-import type { Brand } from './directory.ts';
+import type { PageBrand as Brand } from 'atlas-pipeline/formats';
 import { useWords } from './language.ts';
 
 export function Mark({ brand, size }: { brand: Brand; size: number }) {

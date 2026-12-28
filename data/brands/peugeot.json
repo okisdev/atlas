@@ -1,0 +1,19 @@
+{
+  "name": "Peugeot",
+  "zh": "标致",
+  "zhHant": "標緻",
+  "owner": "stellantis",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "peugeot.com",
+    "peugeot.fr"
+  ],
+  "regions": [
+    "fr"
+  ],
+  "statements": [
+    "^PEUGEOT"
+  ]
+}

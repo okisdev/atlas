@@ -1,0 +1,14 @@
+{
+  "name": "WASH Laundry",
+  "zh": "WASH Laundry",
+  "zhHant": "WASH Laundry",
+  "category": "shopping",
+  "type": "vending",
+  "about": "投币洗衣",
+  "domains": [
+    "wash.com"
+  ],
+  "statements": [
+    "^WASH LAUNDRY"
+  ]
+}

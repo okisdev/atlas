@@ -1,0 +1,14 @@
+{
+  "name": "Leapmotor",
+  "zh": "零跑",
+  "zhHant": "零跑",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "leapmotor.com"
+  ],
+  "statements": [
+    "^零跑"
+  ]
+}

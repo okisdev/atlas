@@ -1,0 +1,11 @@
+{
+  "name": "SumUp",
+  "zh": "SumUp",
+  "zhHant": "SumUp",
+  "category": "finance",
+  "type": "payment",
+  "about": "商户收单",
+  "domains": [
+    "sumup.com"
+  ]
+}

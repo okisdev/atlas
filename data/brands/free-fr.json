@@ -1,0 +1,17 @@
+{
+  "name": "Free France",
+  "zh": "Free 法国",
+  "zhHant": "Free 法國",
+  "owner": "iliad-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "法国的运营商",
+  "aliases": [
+    "Free Mobile",
+    "Freebox"
+  ],
+  "domains": [
+    "free.fr",
+    "mobile.free.fr"
+  ]
+}

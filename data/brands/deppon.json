@@ -1,0 +1,17 @@
+{
+  "name": "Deppon",
+  "zh": "德邦快递",
+  "zhHant": "德邦快遞",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "大件快递",
+  "aliases": [
+    "德邦"
+  ],
+  "domains": [
+    "deppon.com"
+  ],
+  "statements": [
+    "^德邦(快递|物流)"
+  ]
+}

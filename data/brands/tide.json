@@ -1,0 +1,12 @@
+{
+  "name": "Tide",
+  "zh": "汰渍",
+  "zhHant": "汰漬",
+  "owner": "procter-gamble",
+  "category": "shopping",
+  "type": "household",
+  "about": "洗衣",
+  "domains": [
+    "tide.com"
+  ]
+}

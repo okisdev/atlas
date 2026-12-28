@@ -1,0 +1,12 @@
+{
+  "name": "Ping An 1QianBao",
+  "zh": "壹钱包",
+  "zhHant": "壹錢包",
+  "category": "finance",
+  "type": "payment",
+  "domains": [
+    "1qianbao.com",
+    "yqb.com",
+    "yqbimg.net"
+  ]
+}

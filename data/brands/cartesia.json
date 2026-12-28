@@ -1,0 +1,14 @@
+{
+  "name": "Cartesia",
+  "zh": "Cartesia",
+  "zhHant": "Cartesia",
+  "category": "ai",
+  "type": "ai",
+  "about": "语音合成",
+  "domains": [
+    "cartesia.ai"
+  ],
+  "statements": [
+    "^CARTESIA\\b"
+  ]
+}

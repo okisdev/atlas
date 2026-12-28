@@ -1,0 +1,15 @@
+{
+  "name": "Dajia Insurance",
+  "zh": "大家保险",
+  "zhHant": "大家保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "保险",
+  "domains": [
+    "djbx.com"
+  ],
+  "statements": [
+    "^DAJIA ?INSURANCE\\b",
+    "^大家保险"
+  ]
+}

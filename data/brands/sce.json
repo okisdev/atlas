@@ -1,0 +1,20 @@
+{
+  "name": "Southern California Edison",
+  "zh": "南加州爱迪生公司",
+  "zhHant": "南加州愛迪生公司",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "加州的电力",
+  "aliases": [
+    "SCE"
+  ],
+  "domains": [
+    "sce.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SO(UTHERN)? ?CAL(IFORNIA)? EDISON"
+  ]
+}

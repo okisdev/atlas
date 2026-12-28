@@ -1,0 +1,20 @@
+{
+  "name": "Expedia",
+  "zh": "亿客行",
+  "zhHant": "智遊網",
+  "owner": "expedia-group",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "美国的旅行平台",
+  "domains": [
+    "expedia.com",
+    "expedia.com.hk"
+  ],
+  "regions": [
+    "us",
+    "hk"
+  ],
+  "statements": [
+    "^EXPEDIA"
+  ]
+}

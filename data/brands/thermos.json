@@ -1,0 +1,14 @@
+{
+  "name": "Thermos",
+  "zh": "膳魔师",
+  "zhHant": "膳魔師",
+  "category": "shopping",
+  "type": "household",
+  "about": "保温杯",
+  "domains": [
+    "thermos.com"
+  ],
+  "statements": [
+    "^膳魔师"
+  ]
+}

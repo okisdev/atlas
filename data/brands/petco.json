@@ -1,0 +1,17 @@
+{
+  "name": "Petco",
+  "zh": "Petco",
+  "zhHant": "Petco",
+  "category": "shopping",
+  "type": "pet",
+  "about": "美国的宠物用品",
+  "domains": [
+    "petco.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PETCO\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Lefit",
+  "zh": "乐刻运动",
+  "zhHant": "樂刻運動",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "月付健身房",
+  "aliases": [
+    "乐刻"
+  ],
+  "domains": [
+    "leoao.com"
+  ],
+  "statements": [
+    "^乐刻"
+  ]
+}

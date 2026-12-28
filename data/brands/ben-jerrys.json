@@ -1,0 +1,15 @@
+{
+  "name": "Ben & Jerry's",
+  "zh": "本杰瑞",
+  "zhHant": "本傑瑞",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "冰淇淋",
+  "domains": [
+    "benjerry.com"
+  ],
+  "statements": [
+    "^BEN ?& ?JERRY'?S\\b",
+    "^本杰瑞"
+  ]
+}

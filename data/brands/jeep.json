@@ -1,0 +1,12 @@
+{
+  "name": "Jeep",
+  "zh": "吉普",
+  "zhHant": "吉普",
+  "owner": "stellantis",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "jeep.com"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Lotus's",
+  "zh": "莲花超市",
+  "zhHant": "蓮花超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "泰国与马来西亚的大卖场",
+  "domains": [
+    "lotuss.com",
+    "lotuss.com.my"
+  ],
+  "regions": [
+    "th",
+    "my"
+  ],
+  "statements": [
+    "^LOTUS'?S"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Hong Kong Customs",
+  "zh": "香港海关",
+  "zhHant": "香港海關",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "海关",
+  "domains": [
+    "customs.gov.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HONG ?KONG ?CUSTOMS\\b",
+    "^香港海关"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "RaceTrac",
+  "zh": "RaceTrac",
+  "zhHant": "RaceTrac",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "美国的便利店",
+  "domains": [
+    "racetrac.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^RACETRAC"
+  ]
+}

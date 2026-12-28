@@ -1,0 +1,17 @@
+{
+  "name": "CHSI",
+  "zh": "学信网",
+  "zhHant": "學信網",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "学历查询",
+  "domains": [
+    "chsi.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^学信网"
+  ]
+}

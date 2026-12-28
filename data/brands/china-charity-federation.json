@@ -1,0 +1,15 @@
+{
+  "name": "China Charity Federation",
+  "zh": "中华慈善总会",
+  "zhHant": "中華慈善總會",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "慈善",
+  "domains": [
+    "chinacharityfederation.org"
+  ],
+  "statements": [
+    "^CHINA ?CHARITY ?FEDERATION\\b",
+    "^中华慈善总会"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "KakaoBank",
+  "zh": "KakaoBank",
+  "zhHant": "KakaoBank",
+  "category": "finance",
+  "type": "bank",
+  "about": "韩国的网络银行",
+  "domains": [
+    "kakaobank.com"
+  ],
+  "statements": [
+    "^KAKAOBANK\\b"
+  ]
+}

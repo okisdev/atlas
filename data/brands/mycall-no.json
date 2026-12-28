@@ -1,0 +1,15 @@
+{
+  "name": "MyCall",
+  "zh": "MyCall",
+  "zhHant": "MyCall",
+  "owner": "telia-company",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "挪威的虚拟运营商",
+  "aliases": [
+    "Lebara Norway"
+  ],
+  "domains": [
+    "mycall.no"
+  ]
+}

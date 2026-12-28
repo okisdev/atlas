@@ -1,0 +1,14 @@
+{
+  "name": "Southwest Airlines",
+  "zh": "西南航空",
+  "zhHant": "西南航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的廉价航空",
+  "domains": [
+    "southwest.com"
+  ],
+  "statements": [
+    "^SOUTHWES"
+  ]
+}

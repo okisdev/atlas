@@ -1,0 +1,15 @@
+{
+  "name": "Impark",
+  "zh": "Impark",
+  "zhHant": "Impark",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "北美的停车场",
+  "domains": [
+    "impark.com",
+    "reefparking.com"
+  ],
+  "statements": [
+    "^IMPARK"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "JD Jingxi",
+  "zh": "京喜",
+  "zhHant": "京喜",
+  "owner": "jd",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "京东的低价电商",
+  "statements": [
+    "^京喜"
+  ]
+}

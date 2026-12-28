@@ -1,0 +1,18 @@
+{
+  "name": "Singapore Pools",
+  "zh": "新加坡博彩公司",
+  "zhHant": "新加坡博彩公司",
+  "category": "lifestyle",
+  "type": "lottery",
+  "about": "新加坡的彩票",
+  "domains": [
+    "singaporepools.com.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^SINGAPORE ?POOLS\\b",
+    "^新加坡博彩公司"
+  ]
+}

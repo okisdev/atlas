@@ -1,0 +1,14 @@
+{
+  "name": "LINLEE",
+  "zh": "林里",
+  "zhHant": "林里",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "手打柠檬茶",
+  "aliases": [
+    "LINLEE林里"
+  ],
+  "statements": [
+    "^(App)?LINLEE"
+  ]
+}

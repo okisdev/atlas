@@ -1,0 +1,16 @@
+{
+  "name": "Lonestar Cell MTN",
+  "zh": "Lonestar Cell MTN",
+  "zhHant": "Lonestar Cell MTN",
+  "owner": "mtn-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "利比里亚的运营商",
+  "aliases": [
+    "MTN Liberia",
+    "Lonestar Communications"
+  ],
+  "domains": [
+    "lonestarcell.com"
+  ]
+}

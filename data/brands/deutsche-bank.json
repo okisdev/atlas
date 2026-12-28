@@ -1,0 +1,16 @@
+{
+  "name": "Deutsche Bank",
+  "zh": "德意志银行",
+  "zhHant": "德意志銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "德国的银行",
+  "domains": [
+    "db.com",
+    "deutsche-bank.de"
+  ],
+  "statements": [
+    "^DEUTSCHE ?BANK\\b",
+    "^德意志银行"
+  ]
+}

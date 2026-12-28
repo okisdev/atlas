@@ -1,0 +1,12 @@
+{
+  "name": "Naturade",
+  "zh": "奈瑞儿",
+  "zhHant": "奈瑞兒",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "美容连锁",
+  "statements": [
+    "^NATURADE\\b",
+    "^奈瑞儿"
+  ]
+}

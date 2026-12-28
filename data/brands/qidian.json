@@ -1,0 +1,19 @@
+{
+  "name": "China Literature",
+  "zh": "阅文集团",
+  "zhHant": "閲文集團",
+  "owner": "tencent",
+  "category": "shopping",
+  "type": "books",
+  "about": "网络小说",
+  "aliases": [
+    "起点中文网"
+  ],
+  "domains": [
+    "qidian.com",
+    "yuewen.com"
+  ],
+  "statements": [
+    "^(起点|阅文)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Total Wine & More",
+  "zh": "Total Wine & More",
+  "zhHant": "Total Wine & More",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "美国的酒类超市",
+  "domains": [
+    "totalwine.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TOTAL WINE"
+  ]
+}

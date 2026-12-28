@@ -1,0 +1,14 @@
+{
+  "name": "Seagate",
+  "zh": "希捷",
+  "zhHant": "希捷",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "硬盘",
+  "domains": [
+    "seagate.com"
+  ],
+  "statements": [
+    "^SEAGATE\\b"
+  ]
+}

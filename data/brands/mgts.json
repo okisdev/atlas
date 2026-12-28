@@ -1,0 +1,16 @@
+{
+  "name": "MGTS",
+  "zh": "MGTS",
+  "zhHant": "MGTS",
+  "owner": "mts-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的虚拟运营商",
+  "aliases": [
+    "МГТС",
+    "Moscow City Telephone Network"
+  ],
+  "domains": [
+    "mgts.ru"
+  ]
+}

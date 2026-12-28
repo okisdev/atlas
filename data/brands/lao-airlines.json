@@ -1,0 +1,11 @@
+{
+  "name": "Lao Airlines",
+  "zh": "老挝航空",
+  "zhHant": "老撾航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "老挝的航空公司",
+  "domains": [
+    "laoairlines.com"
+  ]
+}

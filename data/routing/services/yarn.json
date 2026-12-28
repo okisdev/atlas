@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      {
+        "note": "Yarn Classic still publishes from this zone. Modern Yarn uses the npm registry.",
+        "rules": [
+          "DOMAIN-SUFFIX,yarnpkg.com"
+        ]
+      }
+    ]
+  }
+}

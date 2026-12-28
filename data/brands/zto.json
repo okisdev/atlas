@@ -1,0 +1,13 @@
+{
+  "name": "ZTO Express",
+  "zh": "中通快递",
+  "zhHant": "中通快遞",
+  "category": "lifestyle",
+  "type": "courier",
+  "aliases": [
+    "中通"
+  ],
+  "domains": [
+    "zto.com"
+  ]
+}

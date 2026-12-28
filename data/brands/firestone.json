@@ -1,0 +1,17 @@
+{
+  "name": "Firestone Complete Auto Care",
+  "zh": "Firestone Complete Auto Care",
+  "zhHant": "Firestone Complete Auto Care",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "美国的修车",
+  "domains": [
+    "firestonecompleteautocare.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FIRESTONE"
+  ]
+}

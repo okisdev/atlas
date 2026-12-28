@@ -1,0 +1,17 @@
+{
+  "name": "B&Q",
+  "zh": "百安居",
+  "zhHant": "百安居",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "英国的家装卖场",
+  "domains": [
+    "diy.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^B&Q\\b"
+  ]
+}

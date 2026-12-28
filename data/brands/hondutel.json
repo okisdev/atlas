@@ -1,0 +1,14 @@
+{
+  "name": "Hondutel",
+  "zh": "Hondutel",
+  "zhHant": "Hondutel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "洪都拉斯的运营商",
+  "aliases": [
+    "Honducel"
+  ],
+  "domains": [
+    "hondutel.hn"
+  ]
+}

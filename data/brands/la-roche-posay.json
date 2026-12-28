@@ -1,0 +1,19 @@
+{
+  "name": "La Roche-Posay",
+  "zh": "理肤泉",
+  "zhHant": "理膚泉",
+  "owner": "loreal",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "laroche-posay.com",
+    "laroche-posay.us"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^理肤泉"
+  ]
+}

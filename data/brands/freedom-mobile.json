@@ -1,0 +1,14 @@
+{
+  "name": "Freedom Mobile",
+  "zh": "Freedom Mobile",
+  "zhHant": "Freedom Mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的运营商",
+  "domains": [
+    "freedommobile.ca"
+  ],
+  "statements": [
+    "^FREEDOM ?MOBILE\\b"
+  ]
+}

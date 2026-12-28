@@ -1,0 +1,14 @@
+{
+  "name": "Circle K",
+  "zh": "OK便利店",
+  "zhHant": "OK便利店",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "连锁便利店",
+  "domains": [
+    "circlek.com"
+  ],
+  "statements": [
+    "^CIRCLE K"
+  ]
+}

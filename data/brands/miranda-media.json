@@ -1,0 +1,19 @@
+{
+  "name": "Miranda-Media",
+  "zh": "Miranda-Media",
+  "zhHant": "Miranda-Media",
+  "owner": "miranda-media",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌克兰的运营商",
+  "aliases": [
+    "Миранда-медиа",
+    "Миранда"
+  ],
+  "domains": [
+    "miranda-media.ru"
+  ],
+  "regions": [
+    "ru"
+  ]
+}

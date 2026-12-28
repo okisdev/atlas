@@ -1,0 +1,17 @@
+{
+  "name": "WaBa Grill",
+  "zh": "WaBa Grill",
+  "zhHant": "WaBa Grill",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的盖饭",
+  "domains": [
+    "wabagrill.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^WABA ?GRILL\\b"
+  ]
+}

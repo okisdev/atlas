@@ -1,0 +1,14 @@
+{
+  "name": "CRRC",
+  "zh": "中国中车",
+  "zhHant": "中國中車",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "轨道车辆",
+  "domains": [
+    "crrcgc.cc"
+  ],
+  "statements": [
+    "^中国中车"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Unsplash",
+  "zh": "Unsplash",
+  "zhHant": "Unsplash",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "图片素材",
+  "domains": [
+    "unsplash.com"
+  ],
+  "statements": [
+    "^UNSPLASH\\b"
+  ]
+}

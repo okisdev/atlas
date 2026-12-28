@@ -1,0 +1,12 @@
+{
+  "name": "Firebase",
+  "zh": "Firebase",
+  "zhHant": "Firebase",
+  "owner": "google",
+  "category": "developer",
+  "domains": [
+    "crashlytics.com",
+    "firebase.com",
+    "firebaseio.com"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Visa",
+  "zh": "Visa",
+  "zhHant": "Visa",
+  "category": "finance",
+  "type": "payment",
+  "about": "卡组织",
+  "domains": [
+    "visa.com",
+    "visa.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

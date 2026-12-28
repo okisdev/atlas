@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Direct/Download.list": [
+      "DOMAIN,api-updates.orbstack.dev",
+      "DOMAIN,cdn-updates.orbstack.dev"
+    ]
+  }
+}

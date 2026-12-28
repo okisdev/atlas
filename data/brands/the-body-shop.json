@@ -1,0 +1,15 @@
+{
+  "name": "The Body Shop",
+  "zh": "美体小铺",
+  "zhHant": "美體小舖",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤和沐浴用品",
+  "domains": [
+    "thebodyshop.com"
+  ],
+  "statements": [
+    "^(THE )?BODY ?SHOP",
+    "^美体小铺"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Ticketflap",
+  "zh": "Ticketflap",
+  "zhHant": "Ticketflap",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "香港的演出票",
+  "domains": [
+    "ticketflap.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^TICKETFLAP"
+  ]
+}

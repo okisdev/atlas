@@ -1,0 +1,14 @@
+{
+  "name": "Porkbun",
+  "zh": "Porkbun",
+  "zhHant": "Porkbun",
+  "category": "cloud",
+  "type": "software",
+  "about": "域名",
+  "domains": [
+    "porkbun.com"
+  ],
+  "statements": [
+    "^PORKBUN"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Poly Property Services",
+  "zh": "保利物业",
+  "zhHant": "保利物業",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业",
+  "domains": [
+    "polywuye.com"
+  ],
+  "statements": [
+    "^保利物业"
+  ]
+}

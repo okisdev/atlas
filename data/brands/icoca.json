@@ -1,0 +1,17 @@
+{
+  "name": "ICOCA",
+  "zh": "ICOCA",
+  "zhHant": "ICOCA",
+  "category": "finance",
+  "type": "payment",
+  "about": "日本的交通卡",
+  "domains": [
+    "jr-odekake.net"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ICOCA"
+  ]
+}

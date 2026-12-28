@@ -1,0 +1,15 @@
+{
+  "name": "AITO",
+  "zh": "问界",
+  "zhHant": "問界",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "aito.auto",
+    "aitoauto.com"
+  ],
+  "statements": [
+    "^AITO问界"
+  ]
+}

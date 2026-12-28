@@ -1,0 +1,17 @@
+{
+  "name": "Walgreens",
+  "zh": "Walgreens",
+  "zhHant": "Walgreens",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "美国的连锁药店",
+  "domains": [
+    "walgreens.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^WALGREENS"
+  ]
+}

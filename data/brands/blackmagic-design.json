@@ -1,0 +1,17 @@
+{
+  "name": "Blackmagic Design",
+  "zh": "Blackmagic Design",
+  "zhHant": "Blackmagic Design",
+  "category": "productivity",
+  "type": "software",
+  "about": "视频剪辑与摄影机",
+  "aliases": [
+    "达芬奇"
+  ],
+  "domains": [
+    "blackmagicdesign.com"
+  ],
+  "statements": [
+    "^BLACKMAGIC ?DESIGN\\b"
+  ]
+}

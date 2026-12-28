@@ -1,0 +1,14 @@
+{
+  "name": "Norton",
+  "zh": "诺顿",
+  "zhHant": "諾頓",
+  "category": "productivity",
+  "type": "software",
+  "about": "杀毒",
+  "domains": [
+    "norton.com"
+  ],
+  "statements": [
+    "^NORTON ?(LIFE|\\*|360)"
+  ]
+}

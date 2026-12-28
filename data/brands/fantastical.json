@@ -1,0 +1,17 @@
+{
+  "name": "Fantastical",
+  "zh": "Fantastical",
+  "zhHant": "Fantastical",
+  "category": "productivity",
+  "type": "software",
+  "about": "日历",
+  "aliases": [
+    "Flexibits"
+  ],
+  "domains": [
+    "flexibits.com"
+  ],
+  "statements": [
+    "^FLEXIBITS"
+  ]
+}

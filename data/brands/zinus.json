@@ -1,0 +1,14 @@
+{
+  "name": "Zinus",
+  "zh": "际诺思",
+  "zhHant": "際諾思",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "床垫",
+  "domains": [
+    "zinus.com"
+  ],
+  "statements": [
+    "^际诺思"
+  ]
+}

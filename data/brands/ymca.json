@@ -1,0 +1,14 @@
+{
+  "name": "YMCA",
+  "zh": "基督教青年会",
+  "zhHant": "基督教青年會",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "社区健身",
+  "domains": [
+    "ymca.org"
+  ],
+  "statements": [
+    "^YMCA\\b"
+  ]
+}

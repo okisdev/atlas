@@ -1,0 +1,14 @@
+{
+  "name": "VistaPrint",
+  "zh": "VistaPrint",
+  "zhHant": "VistaPrint",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "名片印刷",
+  "domains": [
+    "vistaprint.com"
+  ],
+  "statements": [
+    "^VISTA ?PRINT"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "REI",
+  "zh": "REI",
+  "zhHant": "REI",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "美国的户外用品",
+  "domains": [
+    "rei.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^REI (#|CO-?OP|\\.COM)"
+  ]
+}

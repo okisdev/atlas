@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "Library/Developer/Notion.list": [
+      "DOMAIN-SUFFIX,notion.com",
+      "DOMAIN-SUFFIX,notion.site",
+      "DOMAIN-SUFFIX,notion.so",
+      "DOMAIN-SUFFIX,notion-static.com",
+      "DOMAIN-SUFFIX,notionusercontent.com"
+    ]
+  }
+}

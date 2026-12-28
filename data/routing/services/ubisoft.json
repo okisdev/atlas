@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Gaming/Ubisoft.list": [
+      "DOMAIN-SUFFIX,ubi.com",
+      "DOMAIN-SUFFIX,ubisoft.com",
+      "DOMAIN-SUFFIX,uplay.com"
+    ]
+  }
+}

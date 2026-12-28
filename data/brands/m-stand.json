@@ -1,0 +1,11 @@
+{
+  "name": "M Stand",
+  "zh": "M Stand",
+  "zhHant": "M Stand",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "精品咖啡",
+  "statements": [
+    "^M ?STAND"
+  ]
+}

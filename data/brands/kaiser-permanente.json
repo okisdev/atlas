@@ -1,0 +1,18 @@
+{
+  "name": "Kaiser Permanente",
+  "zh": "凯萨医疗",
+  "zhHant": "凱薩醫療",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "美国的医疗和保险",
+  "domains": [
+    "kaiserpermanente.org",
+    "kp.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^KAISER (PERM|FOUND)"
+  ]
+}

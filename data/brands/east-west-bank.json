@@ -1,0 +1,15 @@
+{
+  "name": "East West Bank",
+  "zh": "华美银行",
+  "zhHant": "華美銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的华资银行",
+  "domains": [
+    "eastwestbank.com"
+  ],
+  "statements": [
+    "^EAST ?WEST ?BANK\\b",
+    "^华美银行"
+  ]
+}

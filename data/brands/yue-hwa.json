@@ -1,0 +1,18 @@
+{
+  "name": "Yue Hwa",
+  "zh": "裕华国货",
+  "zhHant": "裕華國貨",
+  "category": "shopping",
+  "type": "mall",
+  "about": "香港的百货",
+  "domains": [
+    "yuehwa.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^YUE ?HWA",
+    "^裕华国产(?!.*(停车|车场))"
+  ]
+}

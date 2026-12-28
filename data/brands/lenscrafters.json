@@ -1,0 +1,20 @@
+{
+  "name": "LensCrafters",
+  "zh": "亮视点",
+  "zhHant": "亮視點",
+  "owner": "luxottica",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "眼镜连锁",
+  "domains": [
+    "lenscrafters.com",
+    "lenscrafters.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LENSCRAFTERS\\b",
+    "^亮视点"
+  ]
+}

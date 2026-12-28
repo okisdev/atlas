@@ -1,0 +1,14 @@
+{
+  "name": "Procreate",
+  "zh": "Procreate",
+  "zhHant": "Procreate",
+  "category": "productivity",
+  "type": "software",
+  "about": "绘画",
+  "domains": [
+    "procreate.com"
+  ],
+  "statements": [
+    "^PROCREATE"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      {
+        "note": "Exact hosts only: DOMAIN-SUFFIX npmjs.org would steal www.npmjs.com and api.npmjs.org from the global classification.",
+        "rules": [
+          "DOMAIN,registry.npmjs.org",
+          "DOMAIN,registry.npmjs.com",
+          "DOMAIN,skimdb.npmjs.com",
+          "DOMAIN,replicate.npmjs.com"
+        ]
+      }
+    ],
+    "Library/Developer/Npm.list": [
+      "DOMAIN-SUFFIX,npm.cloudflare.com",
+      "DOMAIN-SUFFIX,npmjs.com",
+      "DOMAIN-SUFFIX,npmjs.org"
+    ]
+  }
+}

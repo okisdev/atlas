@@ -1,0 +1,17 @@
+{
+  "name": "SMRT",
+  "zh": "SMRT",
+  "zhHant": "SMRT",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "新加坡的地铁",
+  "domains": [
+    "smrt.com.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^SMRT\\b"
+  ]
+}

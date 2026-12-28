@@ -1,0 +1,20 @@
+{
+  "name": "Bandai Namco Amusement",
+  "zh": "万代南梦宫乐园",
+  "zhHant": "萬代南夢宮樂園",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "街机",
+  "aliases": [
+    "NAMCO"
+  ],
+  "domains": [
+    "bandainamco-am.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^NAMCO\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Games Workshop",
+  "zh": "战锤",
+  "zhHant": "戰錘",
+  "category": "shopping",
+  "type": "toys",
+  "about": "模型",
+  "domains": [
+    "games-workshop.com",
+    "warhammer.com"
+  ],
+  "statements": [
+    "^(GAMES WORKSHOP|WARHAMMER)"
+  ]
+}

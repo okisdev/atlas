@@ -1,0 +1,14 @@
+{
+  "name": "Coles",
+  "zh": "Coles",
+  "zhHant": "Coles",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "澳大利亚的超市",
+  "domains": [
+    "coles.com.au"
+  ],
+  "regions": [
+    "au"
+  ]
+}

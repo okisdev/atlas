@@ -1,0 +1,17 @@
+{
+  "name": "TOHO Cinemas",
+  "zh": "TOHO 影院",
+  "zhHant": "TOHO 影院",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "日本的影院",
+  "domains": [
+    "tohotheater.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^TOHO ?CINEMA"
+  ]
+}

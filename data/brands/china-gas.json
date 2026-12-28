@@ -1,0 +1,15 @@
+{
+  "name": "China Gas",
+  "zh": "中国燃气",
+  "zhHant": "中國燃氣",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "燃气",
+  "domains": [
+    "chinagasholdings.com"
+  ],
+  "statements": [
+    "^CHINA ?GAS\\b",
+    "^中国燃气"
+  ]
+}

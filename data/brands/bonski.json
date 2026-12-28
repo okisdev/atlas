@@ -1,0 +1,11 @@
+{
+  "name": "Bonski",
+  "zh": "热雪奇迹",
+  "zhHant": "熱雪奇蹟",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "室内滑雪",
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*热雪奇迹"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Steve Madden",
+  "zh": "思美登",
+  "zhHant": "思美登",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "鞋履",
+  "domains": [
+    "stevemadden.com"
+  ],
+  "statements": [
+    "^STEVE ?MADDEN\\b",
+    "^思美登"
+  ]
+}
