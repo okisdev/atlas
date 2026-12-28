@@ -7,6 +7,6 @@
   "type": "lodging",
   "about": "精选国际旗下的酒店",
   "statements": [
-    "^COMFORT (INN|SUITES)"
+    "^COMFORT INN"
   ]
 }

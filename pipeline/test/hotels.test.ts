@@ -65,6 +65,18 @@ test('a hotel that the site puts in the wrong territory moves', () => {
   assert.equal(hotels.get('example')![0].region, 'tc');
 });
 
+test('hotels of the same name are told apart by their city', () => {
+  const named = (id: string, city: string) => hotel('example', id, { name: 'Example Inn', 'addr:city': city });
+  const { hotels } = hotelsOf(
+    [named('tpeaa', 'Taipei'), named('khhaa', 'Kaohsiung'), hotel('example', 'tpeab')],
+    example,
+  );
+  assert.deepEqual(
+    hotels.get('example')!.map(({ name }) => name),
+    ['Example Inn Kaohsiung', 'Example Inn Taipei', 'Example Taipei'],
+  );
+});
+
 test('a file holds one hotel on each line', () => {
   const [entries] = hotelsOf([hotel('example', 'tpeaa'), hotel('example', 'tpeab')], example).hotels.values();
   assert.equal(fileText(entries).split('\n').length, 5);
@@ -116,9 +128,9 @@ test('the city comes from the end of an address, and a territory from the phone 
 });
 
 /**
- * What the groups state for their brands: IHG, Marriott, Hilton and Hyatt as at 30 September 2026, Accor and
- * Wyndham as at the end of 2025. The second number is how many are known where that is less, because no open list of the brand is complete or
- * the group counts hotels that do not carry the brand yet.
+ * What the groups state for their brands: Accor and Wyndham as at the end of 2025, the others as at 30 September 2026.
+ * The second number is how many are known where that is less, because no open list of the brand is complete or the group
+ * counts hotels that do not carry the brand yet.
  */
 const stated: Record<string, [total: number, known?: number]> = {
   'six-senses': [28, 25],
@@ -299,6 +311,18 @@ const stated: Record<string, [total: number, known?: number]> = {
   'echo-suites': [18],
   'hawthorn-suites': [107],
   waterwalk: [11],
+  'quality-inn': [1868, 1762],
+  clarion: [276, 235],
+  'econo-lodge': [618],
+  'ascend-hotel-collection': [539, 302],
+  'sleep-inn': [429],
+  'rodeway-inn': [427],
+  'country-inn-suites': [400],
+  'mainstay-suites': [157, 155],
+  'suburban-studios': [121],
+  'cambria-hotels': [79],
+  'everhome-suites': [32],
+  'radisson-americas': [165, 147],
 };
 
 test('every brand of a group is listed with about as many hotels as the group states', () => {

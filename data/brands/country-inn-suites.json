@@ -1,0 +1,12 @@
+{
+  "name": "Country Inn & Suites",
+  "zh": "Country Inn & Suites",
+  "zhHant": "Country Inn & Suites",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的中端酒店",
+  "statements": [
+    "^COUNTRY INN (&|AND)"
+  ]
+}
