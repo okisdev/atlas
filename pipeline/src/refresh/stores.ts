@@ -24,19 +24,20 @@ const same = 0.15;
 /** Kilometers within which a store and its parts stand. */
 const site = 0.3;
 /** A part of a store that some sites list on its own. */
-const part = /pharmac|fuel|petrol|showroom|optician|(?<![a-z])(gas|caf[eé])(?![a-z])|-[FP]$/i;
+const part = /pharmac|fuel|petrol|showroom|optician|restaurant|bistro|(?<![a-z])(gas|caf[eé])(?![a-z])|-[FP]$/i;
 
 /** `１０` as `10`, on one line. */
 const tidy = (text = '') =>
   text
     .replaceAll(/[！-～]|[｡-ﾟ]+/g, (sign) => sign.normalize('NFKC'))
-    .replaceAll(/\bnull\b|_/gi, ' ')
+    .replaceAll(/&(amp;)+/g, '&')
+    .replaceAll(/<\/?[a-z][^>]*>|\bnull\b|_/gi, ' ')
     .replace(/[\s|]+/g, ' ')
     .replace(/^undefined /, '')
     .replace(/[\s,]+(phone:?)?\s*$/i, '')
     .trim();
-/** A mobile number of South Korea, which is the one of whoever runs the store. */
-const personal = /^\+82 ?10.*/;
+/** A mobile number of South Korea or mainland China, which is the one of whoever runs the store. */
+const personal = /^\+(82 ?10|86 ?1[3-9]\d).*/;
 /** Points of the compass, kinds of roads and numerals that stay in capitals, as do two letters after a comma, which are a state. */
 const abbreviation = /^(NE|NW|SE|SW|US|FM|CR|SR|RN|II|III|IV|VI|BP|SS|IC|PLC|LLC)$/;
 /** `3905 LA VISTA RD.` as `3905 La Vista Rd.`, when nothing in it is in small letters. */
@@ -97,7 +98,7 @@ export function storesOf(
       if (!items.includes(properties['brand:wikidata'] ?? '')) continue;
       const { name, branch, ref, amenity } = properties;
       if (whole && part.test([name, branch, amenity, ref].join(' '))) continue;
-      const region = moved[`${spider} ${properties.ref}`] ?? regionOf(properties);
+      const region = moved.get(`${spider} ${properties.ref}`) ?? regionOf(properties);
       const position =
         geometry && ([round(geometry.coordinates[0]), round(geometry.coordinates[1])] as [number, number]);
       if (!position || !region || !isTerritory(region) || !fits(region, position)) {
