@@ -413,6 +413,23 @@ export const groups: Group[] = [
       'Kyriad Hotels': 'kyriad',
     },
   },
+  {
+    spider: 'routeinn_jp',
+    least: 360,
+    brandOf: () => 'Route Inn',
+    nameOf: (properties) => {
+      const branch = properties['branch:en']?.replace(/ ?- *([^-]+?) *-$/, ' ($1)');
+      return branch && /^(route inn|grandvrio)/i.test(branch) ? branch : branch && `Hotel Route Inn ${branch}`;
+    },
+    brands: { 'Route Inn': 'route-inn' },
+  },
+  {
+    spider: 'super_hotel_jp',
+    least: 180,
+    brandOf: ({ name }) => name,
+    nameOf: (properties) => `${properties['name:ja']}${properties.branch}`,
+    brands: { 'Super Hotel': 'super-hotel' },
+  },
 ];
 
 const tidy = (text: string) =>
@@ -441,8 +458,13 @@ function regionOf({ 'addr:country': country, 'addr:postcode': postcode = '', pho
   return own ?? country?.toLowerCase();
 }
 
-/** `71 chemin de la Cristole, 84140 AVIGNON` ends with the city, after the postal code. */
+/** `71 chemin de la Cristole, 84140 AVIGNON` ends with the city, after the postal code, and `北海道旭川市宮下通` starts with it. */
 function cityIn(address = '') {
+  const japanese =
+    /^(?:東京都|北海道|(?:京都|大阪)府|.{2,3}県)?(?:.{1,4}?郡(?!山?市|上市)(.+?[町村])|(.+?市市?)|(.+?区))/.exec(
+      address,
+    );
+  if (japanese) return japanese[1] ?? japanese[2] ?? japanese[3];
   const [, city = ''] = /(?:^|[\s,])(?:\S*\d\S*\s+(?:[A-Z]{2}\s+(?=\S))?)?([^\d,]+)$/.exec(address) ?? [];
   return city === city.toUpperCase()
     ? city.toLowerCase().replaceAll(/(?<![\p{L}\p{M}'’])\p{L}/gu, (letter) => letter.toUpperCase())
@@ -483,7 +505,7 @@ export function hotelsOf(
       unknown.add(called ?? name);
       continue;
     }
-    const page = pageless ? undefined : properties.website;
+    const page = pageless ? undefined : properties.website?.replace(/^http:/, 'https:');
     const url = page && local ? page.replace(...local) : page;
     const region = moved[id] ?? regionOf(properties);
     if (!geometry || !region || !name || name.includes('${')) {

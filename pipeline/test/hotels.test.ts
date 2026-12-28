@@ -130,6 +130,12 @@ test('the city comes from the end of an address, and a territory from the phone 
     ['Stationplein ZW 951, 1117 CE AMSTERDAM', 'Amsterdam'],
     ['59 Rue Example, 59700 MARCQ EN BAROEUL', 'Marcq En Baroeul'],
     ['Vasant Vihar, 110057 New Delhi', 'New Delhi'],
+    ['北海道旭川市宮下通11丁目767-3', '旭川市'],
+    ['三重県四日市市諏訪栄町3-1', '四日市市'],
+    ['奈良県大和郡山市高田町1', '大和郡山市'],
+    ['北海道余市郡余市町黒川町1', '余市町'],
+    ['静岡市清水区八坂東1丁目20番2', '静岡市'],
+    ['東京都台東区上野7-9-14', '台東区'],
   ])
     assert.equal(first({ 'addr:full': address }).city, city);
   assert.equal(first({ 'addr:country': 'CN', phone: '+886 2 7703 8888' }).region, 'tw');
