@@ -95,6 +95,13 @@ test('the whole of a name comes before the start of another', () => {
   assert.equal(keys('m.online.hsbc.com.hk')[0], 'brand hsbc-hk');
 });
 
+test('two places in one text ask for nobody, however many places a brand is in', () => {
+  const { regions } = directory.brands.find(({ id }) => id === 'hotel-indigo')!;
+  assert.ok(regions.includes('hk') && regions.includes('jp'));
+  assert.ok(keys('hong kong indigo').includes('brand hotel-indigo'));
+  assert.ok(!keys('hong kong japan indigo').includes('brand hotel-indigo'));
+});
+
 test('nothing is found in signs, and nonsense stays empty', () => {
   for (const text of ['', ' ', '+', '(', '...', 'qqqzzzxx']) assert.deepEqual(keys(text), [], text);
 });
