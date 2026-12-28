@@ -7,8 +7,8 @@ import { carrierKey, type NumberStart } from '../numbers/load.ts';
 const notice =
   'Made from the geocoding and carrier data of libphonenumber (https://github.com/google/libphonenumber), Copyright The Libphonenumber Authors, licensed under the Apache License 2.0 (https://www.apache.org/licenses/LICENSE-2.0). Cities, brands and Chinese names were added.';
 const largestFile = 3000;
-/** The part of the places with one city name that a state needs before a city there counts as meant. */
-const leastShare = 0.1;
+/** The part of the people, or of the cities in Australia, that a subdivision needs among those found for a state to count as it. A digit of Australia stands for several. */
+const leastShare = (region: string) => (region === 'au' ? 0.1 : 0.5);
 
 type Place = NonNullable<NumberStart['place']>;
 
@@ -21,6 +21,7 @@ function partsOf({ name }: Place, region: string, digits: string) {
 /** Finds the city of a place by its name. The state counts, and what the other places of a state are in says which one that is. */
 export function placeReader(starts: Iterable<NumberStart>, cities: City[]) {
   const named = Map.groupBy(cities, ({ region, name }) => `${region} ${plainName(name)}`);
+  const codes = new Set(cities.map(({ region, subdivision }) => `${region} ${subdivision}`));
   const votes = new Map<string, Map<string, number>>();
   const counted = new Set<string>();
   for (const { digits, region, place } of starts) {
@@ -30,21 +31,21 @@ export function placeReader(starts: Iterable<NumberStart>, cities: City[]) {
     const key = `${region} ${state}`;
     if (!state || found?.length !== 1 || counted.has(`${key} ${city}`)) continue;
     counted.add(`${key} ${city}`);
-    const { subdivision = '' } = found[0];
+    const { subdivision = '', population = 1 } = found[0];
     const tally = votes.get(key) ?? new Map<string, number>();
-    votes.set(key, tally.set(subdivision, (tally.get(subdivision) ?? 0) + 1));
+    votes.set(key, tally.set(subdivision, (tally.get(subdivision) ?? 0) + (region === 'au' ? 1 : population)));
   }
-  const isIn = (key: string, { subdivision = '' }: City) => {
+  const isIn = (region: string, state: string, { subdivision = '' }: City) => {
+    const key = `${region} ${state}`;
+    if (codes.has(key)) return state === subdivision;
     const tally = votes.get(key);
     const total = [...(tally?.values() ?? [])].reduce((sum, count) => sum + count, 0);
-    return Boolean(tally && (tally.get(subdivision) ?? 0) >= total * leastShare);
+    return Boolean(tally && (tally.get(subdivision) ?? 0) >= total * leastShare(region));
   };
   return ({ digits, region }: NumberStart, place: Place): NumberPlace => {
     if (!region) return place;
     const { city: name, state } = partsOf(place, region, digits);
-    const found = (named.get(`${region} ${name}`) ?? []).filter(
-      (city) => !state || state === city.subdivision || isIn(`${region} ${state}`, city),
-    );
+    const found = (named.get(`${region} ${name}`) ?? []).filter((city) => !state || isIn(region, state, city));
     const [city] = found.length === 1 ? found : [];
     return {
       region,

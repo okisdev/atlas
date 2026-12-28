@@ -36,15 +36,21 @@ test('a city counts only in the state that the place names', () => {
   const cities = [
     city('us-springfield-il', 'Springfield', 'IL'),
     city('us-springfield-ma', 'Springfield', 'MA'),
+    city('us-saint-joseph', 'Saint Joseph', 'MO'),
+    city('us-monroe', 'Monroe', 'LA'),
     city('jp-date', 'Date', '07'),
     ...['Sapporo', 'Hakodate', 'Otaru'].map((name) => city(`jp-${name.toLowerCase()}`, name, '01')),
   ];
   const start = (region: string, name: string) => ({ digits: '1', region, place: { name } });
-  const starts = ['Sapporo', 'Hakodate', 'Otaru'].map((name) => start('jp', `${name}, Hokkaido`));
+  const starts = [
+    ...['Sapporo', 'Hakodate', 'Otaru'].map((name) => start('jp', `${name}, Hokkaido`)),
+    start('us', 'Saint Joseph, LA'),
+  ];
   const read = placeReader(starts, cities);
   const cityOf = (region: string, name: string) => read(start(region, name), { name }).city;
   assert.equal(cityOf('us', 'Springfield, IL'), 'us-springfield-il');
   assert.equal(cityOf('us', 'Springfield, OH'), undefined);
+  assert.equal(cityOf('us', 'Saint Joseph, LA'), undefined);
   assert.equal(cityOf('jp', 'Sapporo, Hokkaido'), 'jp-sapporo');
   assert.equal(cityOf('jp', 'Date, Hokkaido'), undefined);
 });
