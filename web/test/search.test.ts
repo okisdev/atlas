@@ -105,6 +105,12 @@ test('two places in one text ask for nobody, however many places a brand is in',
   assert.ok(!keys('hong kong japan indigo').includes('brand hotel-indigo'));
 });
 
+test('once a place is named, a brand of that place comes before one that is in many', () => {
+  const found = keys('hk hotel');
+  assert.ok(found.includes('brand hotel-indigo') && found.includes('brand harbour-plaza'));
+  assert.ok(found.indexOf('brand harbour-plaza') < found.indexOf('brand hotel-indigo'));
+});
+
 test('nothing is found in signs, and nonsense stays empty', () => {
   for (const text of ['', ' ', '+', '(', '...', 'qqqzzzxx']) assert.deepEqual(keys(text), [], text);
 });

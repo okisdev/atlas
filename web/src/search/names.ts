@@ -250,6 +250,12 @@ export function nameReader(directory: Directory) {
       if (apart.length > 1 && describes(entry, own)) return AROUND;
       if (query.length > 1 && names.some((name) => name.includes(query))) return INSIDE;
     };
+    /** Once the text names the place, how many others a brand is in says nothing. */
+    const weightOf = ({ names, weight, prominence, homes }: Entry, fit: number) => {
+      if (fit === WHOLE && names.includes(query)) return weight + prominence;
+      const placed = fit === AROUND && homes.length > 1 && apart.some((token) => tells(homes, token));
+      return placed ? weight - homes.length + 1 : weight;
+    };
     return [...called].flatMap(([entry, own]) => {
       const fit = fitOf(entry, own);
       return fit === undefined
@@ -260,7 +266,7 @@ export function nameReader(directory: Directory) {
               to: entry.to,
               subject: entry.subject,
               fit,
-              weight: entry.weight + (fit === WHOLE && entry.names.includes(query) ? entry.prominence : 0),
+              weight: weightOf(entry, fit),
             },
           ];
     });
