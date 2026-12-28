@@ -6,7 +6,7 @@ import { callerNumbers, spaced } from '../src/directory/phones.ts';
 import { loadSource } from '../src/load.ts';
 import { data as source } from '../src/paths.ts';
 import { buildArtifacts } from '../src/publish/artifacts.ts';
-import { isWhite } from '../src/publish/plates.ts';
+import { isWhite, needsPlate } from '../src/publish/plates.ts';
 
 let files;
 before(() => {
@@ -254,4 +254,12 @@ test('every icon can be seen on a light page', () => {
     colored.filter(([, content]) => isWhite(content)).map(([path]) => path),
     [],
   );
+});
+
+test('the soft edges of a thin icon count as the color they are drawn in', () => {
+  const ring = (color) =>
+    `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><circle cx="24" cy="24" r="20" fill="none" stroke="${color}" stroke-width="1.6"/></svg>`;
+  assert.deepEqual([isWhite(ring('#fff')), needsPlate(ring('#fff'))], [true, false]);
+  assert.deepEqual([isWhite(ring('#111')), needsPlate(ring('#111'))], [false, true]);
+  assert.deepEqual([isWhite(ring('#777')), needsPlate(ring('#777'))], [false, false]);
 });
