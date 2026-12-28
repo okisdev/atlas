@@ -1,4 +1,5 @@
 import { type Address, readAddress } from '../lookup/address.ts';
+import { LICENSE } from './license.ts';
 import { holderAt } from '../lookup/tables.ts';
 
 const route = '/ip/';
@@ -14,6 +15,7 @@ export async function handleLookup(request: Request, assets: Fetcher): Promise<R
         'Access-Control-Allow-Origin': '*',
         'Cache-Control': status === 200 ? 'public, max-age=300' : 'no-store',
         'Content-Type': 'application/json; charset=utf-8',
+        Link: LICENSE,
       },
     });
   let address: Address | undefined;

@@ -1,0 +1,79 @@
+[
+  {
+    "name": "BIC to LEI mapping table of SWIFT and GLEIF",
+    "url": "https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files",
+    "license": "BIC/LEI Mapping Table License Agreement",
+    "use": "The codes in catalog/bics/ and catalog/banks.json. Every copy, whole or in part, must carry the text in their notice field.",
+    "reads": ["https://www.gleif.org/en/lei-data/lei-mapping/"]
+  },
+  {
+    "name": "LEI records of GLEIF",
+    "url": "https://www.gleif.org/en/meta/lei-data-terms-of-use",
+    "license": "CC0 1.0",
+    "use": "The names in catalog/bics/.",
+    "reads": ["https://api.gleif.org/"]
+  },
+  {
+    "name": "ip-location-db, the user-country and origin-asn tables",
+    "url": "https://github.com/sapics/ip-location-db",
+    "license": "PDDL 1.0",
+    "use": "The country and the network of an address, in networks/countries/, networks/carriers/, networks/lookup/ and /ip/.",
+    "reads": ["https://api.github.com/repos/sapics/ip-location-db/"]
+  },
+  {
+    "name": "Address ranges that AWS, Cloudflare, Fastly, GitHub, Google and Telegram publish about themselves",
+    "url": "https://github.com/okisdev/atlas/blob/main/pipeline/src/refresh/networks.ts",
+    "license": "Facts, no license stated",
+    "use": "networks/services/.",
+    "reads": [
+      "https://ip-ranges.amazonaws.com/",
+      "https://www.cloudflare.com/ips-",
+      "https://api.fastly.com/public-ip-list",
+      "https://api.github.com/meta",
+      "https://www.gstatic.com/ipranges/",
+      "https://core.telegram.org/resources/cidr.txt"
+    ]
+  },
+  {
+    "name": "OurAirports",
+    "url": "https://ourairports.com/data/",
+    "license": "Public domain",
+    "use": "The list, positions and ICAO codes in catalog/airports.json.",
+    "reads": ["https://davidmegginson.github.io/ourairports-data/"]
+  },
+  {
+    "name": "FAA Order JO 7340.2, company designators",
+    "url": "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
+    "license": "Public domain, work of the United States government",
+    "use": "The ICAO codes in catalog/airlines.json were checked against it.",
+    "reads": ["https://www.faa.gov/air_traffic/publications/atpubs/"]
+  },
+  {
+    "name": "ITU Operational Bulletin",
+    "url": "https://www.itu.int/pub/T-SP-OB",
+    "license": "Copyright ITU, single facts only",
+    "use": "The network codes in catalog/carriers.json were checked against it. No part of the publication is copied.",
+    "reads": ["https://www.itu.int/dms_pub/itu-t/opb/sp/"]
+  },
+  {
+    "name": "APNIC Labs, users per AS number",
+    "url": "https://stats.labs.apnic.net/aspop",
+    "license": "No license stated, nothing published",
+    "use": "Points the review at large networks that no carrier claims yet.",
+    "reads": ["https://stats.labs.apnic.net/cgi-bin/aspop"]
+  },
+  {
+    "name": "Natural Earth",
+    "url": "https://www.naturalearthdata.com/about/terms-of-use/",
+    "license": "Public domain",
+    "use": "The base map of the page.",
+    "reads": ["https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"]
+  },
+  {
+    "name": "Wikidata",
+    "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
+    "license": "CC0 1.0",
+    "use": "Chinese names of airports, corrected by hand.",
+    "reads": []
+  }
+]

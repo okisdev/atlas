@@ -1,6 +1,7 @@
 import type { InferEnv } from 'cf/config';
 import type config from '../../cloudflare.config.ts';
 import { handleContacts, isContactsPath } from './carddav.ts';
+import { LICENSE } from './license.ts';
 import { handleLookup, isLookupPath } from './lookup.ts';
 
 type Env = InferEnv<typeof config.worker>;
@@ -65,6 +66,7 @@ export default {
     response.headers.set('Access-Control-Allow-Origin', '*');
     response.headers.set('Cache-Control', path.startsWith('icons/') ? 'public, max-age=86400' : 'public, max-age=300');
     response.headers.set('Content-Type', contentType(path));
+    response.headers.set('Link', LICENSE);
     if (path.endsWith('.svg')) {
       response.headers.set('Content-Security-Policy', "default-src 'none'; style-src 'unsafe-inline'");
       response.headers.set('X-Content-Type-Options', 'nosniff');

@@ -4,6 +4,7 @@ import { isRegion } from './directory/territories.ts';
 import { validation } from './directory/validation.ts';
 import { loadNetworks } from './networks/published.ts';
 import { loadRouting } from './routing/load.ts';
+import { loadUpstreams } from './sources.ts';
 import { loadSubjects } from './subjects/index.ts';
 
 export type Source = ReturnType<typeof loadSource>;
@@ -21,6 +22,7 @@ export function loadSource(data: string) {
       checks.fail(`networks: ${path} names no ${kind === 'services' ? 'brand' : 'territory'}`);
   }
   const routing = loadRouting(join(data, 'routing'), directory.brands, networks, checks);
+  const upstreams = loadUpstreams(data, checks);
   checks.finish();
-  return { directory, subjects, bics, networks, routing };
+  return { upstreams, directory, subjects, bics, networks, routing };
 }

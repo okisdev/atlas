@@ -2,6 +2,7 @@ import { mkdirSync, mkdtempSync, rmSync, writeFileSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { dirname, join } from 'node:path';
 import { loadSource } from '../src/load.ts';
+import { noticeOf } from '../src/subjects/bics.ts';
 
 /** Every file of a data folder by its path. Text and buffers are written as they are, anything else as JSON. */
 export type Files = Record<string, any>;
@@ -13,6 +14,7 @@ export const empty = (): Files => ({
   'banks.json': {},
   'icons/shared.json': {},
   'icons/sources.json': {},
+  'sources.json': [],
   'routing/lists.json': [],
   'routing/protected.json': [],
 });
@@ -129,7 +131,7 @@ export const sample = (): Files => ({
       brand: 'hkia',
     },
   },
-  'generated/bics.json': { date: '2026-12-25' },
+  'generated/bics.json': { date: '2026-12-25', notice: noticeOf('2026-12-25') },
   'generated/bics/hk.json': { HSBCHKHH: { name: 'HSBC', lei: '2HI3YI5320L3RW6NJ957' } },
   'banks.json': { 'hsbc-hk': { bics: ['HSBCHKHH'] } },
   'routing/lists.json': [{ path: 'Bank.list', title: 'Banks', kind: 'region', subcategory: 'bank', header: [] }],
