@@ -6,7 +6,7 @@
     "build": "node pipeline/src/build.ts",
     "check": "node pipeline/src/build.ts --check",
     "test": "node --test",
-    "typecheck": "tsc -p pipeline --noEmit && tsc -p web/src/worker --noEmit && tsc -p web/src/page --noEmit",
+    "typecheck": "vp check --no-fmt --no-lint",
     "refresh:networks": "node pipeline/src/refresh/networks.ts",
     "refresh:bics": "node pipeline/src/refresh/bics.ts",
     "review:carriers": "node pipeline/src/refresh/carriers.ts",
@@ -15,6 +15,7 @@
     "traffic": "node pipeline/src/routing/audit.ts"
   },
   "devDependencies": {
-    "typescript": "7.1.2"
+    "typescript": "7.1.2",
+    "vite-plus": "catalog:"
   }
 }

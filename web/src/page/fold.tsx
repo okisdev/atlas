@@ -40,8 +40,23 @@ export function Fold({ view, depth, children, ...rest }: FoldProps) {
 
   return (
     <div className="fold" ref={frame}>
-      {gone && <div className="card" key={`${gone.view} gone`} data-gone data-way={now.way} inert onAnimationEnd={(event) => event.target === event.currentTarget && setGone(undefined)}>{gone.node}</div>}
-      {view !== undefined && <div {...rest} className="card" key={view} ref={inner} data-way={now.way}>{children}</div>}
+      {gone && (
+        <div
+          className="card"
+          key={`${gone.view} gone`}
+          data-gone
+          data-way={now.way}
+          inert
+          onAnimationEnd={(event) => event.target === event.currentTarget && setGone(undefined)}
+        >
+          {gone.node}
+        </div>
+      )}
+      {view !== undefined && (
+        <div {...rest} className="card" key={view} ref={inner} data-way={now.way}>
+          {children}
+        </div>
+      )}
     </div>
   );
 }

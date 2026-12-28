@@ -14,7 +14,10 @@ const [names, namesHant] = [namesIn('zh-Hans'), namesIn('zh-Hant-HK')];
 function describe(about: string, trades: Record<string, string>): Names {
   const { place, trade } = partsOf(about);
   const code = place?.toUpperCase();
-  const zhHant = code && about.startsWith(`${names.of(code)}的`) ? `${namesHant.of(code)}的${traditional(trade)}` : traditional(about);
+  const zhHant =
+    code && about.startsWith(`${names.of(code)}的`)
+      ? `${namesHant.of(code)}的${traditional(trade)}`
+      : traditional(about);
   return { name: trades[trade], zh: about, zhHant };
 }
 
@@ -24,9 +27,19 @@ function withoutEvidence<Entry extends object>(entry: Entry) {
 }
 
 /** What the map loads: the directory without its evidence, and how much each published file holds. */
-export function buildPage({ directory, subjects, bics, routing }: Source, files: Map<string, string | Buffer>): PageDirectory {
-  const ranges = (kind: string) => new Map([...files].filter(([path]) => path.startsWith(`networks/${kind}/`)).map(([file, content]) =>
-    [file.slice(`networks/${kind}/`.length, -'.txt'.length), { file, total: String(content).split('\n').length - 1 }]));
+export function buildPage(
+  { directory, subjects, bics, routing }: Source,
+  files: Map<string, string | Buffer>,
+): PageDirectory {
+  const ranges = (kind: string) =>
+    new Map(
+      [...files]
+        .filter(([path]) => path.startsWith(`networks/${kind}/`))
+        .map(([file, content]) => [
+          file.slice(`networks/${kind}/`.length, -'.txt'.length),
+          { file, total: String(content).split('\n').length - 1 },
+        ]),
+    );
   const owned = [ranges('carriers'), ranges('services')];
   const { books }: Cards = JSON.parse(String(files.get('contacts/cards.json')));
   const carried = new Map<string, string[]>();
@@ -41,14 +54,35 @@ export function buildPage({ directory, subjects, bics, routing }: Source, files:
     brands: directory.brands.map(({ id, name, zh, zhHant, aliases, domains, type, about, icon, phones, regions }) => {
       const placed = routing.placements.get(id)?.region;
       return {
-        id, name, zh, zhHant, aliases, domains, type, icon,
+        id,
+        name,
+        zh,
+        zhHant,
+        aliases,
+        domains,
+        type,
+        icon,
         about: about ? describe(about, directory.trades) : undefined,
-        regions: [...new Set([...(carried.get(id) ?? []), ...(placed ? [placed] : []), ...(phones ?? []).map(({ region }) => region), ...regions])],
-        phones: phones?.map(({ region, number, international }) => ({ region, number, international, shown: international ? spaced(international) : number })),
+        regions: [
+          ...new Set([
+            ...(carried.get(id) ?? []),
+            ...(placed ? [placed] : []),
+            ...(phones ?? []).map(({ region }) => region),
+            ...regions,
+          ]),
+        ],
+        phones: phones?.map(({ region, number, international }) => ({
+          region,
+          number,
+          international,
+          shown: international ? spaced(international) : number,
+        })),
         networks: owned.some((found) => found.has(id)) ? owned.flatMap((found) => found.get(id) ?? []) : undefined,
       };
     }),
-    ...Object.fromEntries(Object.entries(subjects).map(([name, entries]) => [name, entries.map(withoutEvidence)])) as unknown as PageSubjects,
+    ...(Object.fromEntries(
+      Object.entries(subjects).map(([name, entries]) => [name, entries.map(withoutEvidence)]),
+    ) as unknown as PageSubjects),
     bics: Object.fromEntries([...bics.territories].map(([region, { size }]) => [region, size])),
     callingCodes: callingCodes(),
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),

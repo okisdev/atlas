@@ -18,10 +18,13 @@ export function loadSubjects(directory: string, brands: Brand[], checks: Checks)
     for (const id of new Set(entries.map(brand.of))) {
       if (id === undefined) continue;
       if (!types.has(id)) checks.fail(`${name}: no brand is called ${id}`);
-      else if (brand.types && !brand.types.includes(types.get(id) ?? '')) checks.fail(`${name} ${id}: needs the type ${brand.types.join(' or ')}`);
+      else if (brand.types && !brand.types.includes(types.get(id) ?? ''))
+        checks.fail(`${name} ${id}: needs the type ${brand.types.join(' or ')}`);
     }
     return entries;
   }
-  const entries = Object.fromEntries(Object.entries(subjects).map(([name, subject]) => [name, load(name, subject as Subject<unknown>)])) as unknown as Subjects;
+  const entries = Object.fromEntries(
+    Object.entries(subjects).map(([name, subject]) => [name, load(name, subject as Subject<unknown>)]),
+  ) as unknown as Subjects;
   return { entries, bics };
 }

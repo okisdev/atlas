@@ -42,10 +42,13 @@ for (const [path, mime] of [
       assert.equal(response.headers.get('ETag'), etag);
       assert.equal(await response.text(), method === 'GET' ? 'artifact' : '');
     }
-    assert.deepEqual(binding.calls.map(({ method, url }) => [method, url]), [
-      ['GET', origin + route + '?download=1'],
-      ['HEAD', origin + route + '?download=1'],
-    ]);
+    assert.deepEqual(
+      binding.calls.map(({ method, url }) => [method, url]),
+      [
+        ['GET', origin + route + '?download=1'],
+        ['HEAD', origin + route + '?download=1'],
+      ],
+    );
   });
 }
 
@@ -72,10 +75,20 @@ test('keeps the hashed files of the site for good and never a miss', async () =>
 test('rejects invalid routes and traversal before fetching assets', async () => {
   const binding = assets();
   for (const path of [
-    '/latest', '/index.html', '/latest/', '/v/012345abcdef/manifest.json', '/manifest.json',
-    '/latest//a.list', '/latest/a/../manifest.json', '/latest/./manifest.json',
-    '/latest/%2e%2E/manifest.json', '/latest/a%2fb.list', '/latest/a%5cb.list',
-    '/latest/%252e%252e/manifest.json', '/latest/bad%zz.list', '/latest/%00.list',
+    '/latest',
+    '/index.html',
+    '/latest/',
+    '/v/012345abcdef/manifest.json',
+    '/manifest.json',
+    '/latest//a.list',
+    '/latest/a/../manifest.json',
+    '/latest/./manifest.json',
+    '/latest/%2e%2E/manifest.json',
+    '/latest/a%2fb.list',
+    '/latest/a%5cb.list',
+    '/latest/%252e%252e/manifest.json',
+    '/latest/bad%zz.list',
+    '/latest/%00.list',
   ]) {
     const response = await worker.fetch({ url: origin + path, method: 'GET' }, { ASSETS: binding });
     assert.equal(response.status, 404, path);
@@ -106,11 +119,15 @@ test('rejects other methods before fetching assets', async () => {
 });
 
 test('serves icons as images that cannot run anything', async () => {
-  const response = await worker.fetch(new Request(origin + '/latest/icons/icbc.svg'), { ASSETS: assets({ '/latest/icons/icbc.svg': '<svg/>' }) });
+  const response = await worker.fetch(new Request(origin + '/latest/icons/icbc.svg'), {
+    ASSETS: assets({ '/latest/icons/icbc.svg': '<svg/>' }),
+  });
   assert.equal(response.headers.get('Content-Type'), 'image/svg+xml');
   assert.match(response.headers.get('Content-Security-Policy'), /^default-src 'none'/);
   assert.equal(response.headers.get('X-Content-Type-Options'), 'nosniff');
-  const png = await worker.fetch(new Request(origin + '/latest/icons/keeta.png'), { ASSETS: assets({ '/latest/icons/keeta.png': 'png' }) });
+  const png = await worker.fetch(new Request(origin + '/latest/icons/keeta.png'), {
+    ASSETS: assets({ '/latest/icons/keeta.png': 'png' }),
+  });
   assert.equal(png.headers.get('Content-Type'), 'image/png');
   assert.equal(png.headers.get('Cache-Control'), 'public, max-age=86400');
 });

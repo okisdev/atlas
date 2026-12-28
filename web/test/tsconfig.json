@@ -1,0 +1,10 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": {
+    "types": ["node", "vite-plus/client", "geojson"],
+    "allowJs": true,
+    "noImplicitAny": false
+  },
+  "include": ["."],
+  "exclude": []
+}

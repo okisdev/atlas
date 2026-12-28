@@ -51,14 +51,30 @@ export const policies = new Map([
   ['gaming', 'a gaming policy'],
 ]);
 
-export function createList({ path, title, kind, policy, sni = false, policySuffix = '', intro, header, subcategory, region }:
-  Pick<List, 'path' | 'title' | 'kind' | 'policy' | 'header' | 'subcategory' | 'region'> & Pick<Definition, 'sni' | 'policySuffix' | 'intro'>): List {
-  const expectation = policy === 'region'
-    ? `a policy that exits in ${regionName(region!)}, or DIRECT where the gateway sits in ${regionName(region!)}`
-    : policies.get(policy);
+export function createList({
+  path,
+  title,
+  kind,
+  policy,
+  sni = false,
+  policySuffix = '',
+  intro,
+  header,
+  subcategory,
+  region,
+}: Pick<List, 'path' | 'title' | 'kind' | 'policy' | 'header' | 'subcategory' | 'region'> &
+  Pick<Definition, 'sni' | 'policySuffix' | 'intro'>): List {
+  const expectation =
+    policy === 'region'
+      ? `a policy that exits in ${regionName(region!)}, or DIRECT where the gateway sits in ${regionName(region!)}`
+      : policies.get(policy);
   const opening = `Expects ${expectation}${policySuffix}.`;
   return {
-    path, title, kind, policy, sni,
+    path,
+    title,
+    kind,
+    policy,
+    sni,
     ...(subcategory !== undefined ? { subcategory, region } : {}),
     header: [intro ? `${opening} ${intro}` : opening, ...header],
     blocks: [],
@@ -67,7 +83,11 @@ export function createList({ path, title, kind, policy, sni = false, policySuffi
 }
 
 /** Fails when a reject list catches a protected host, or the list it names misses it. */
-export function checkProtected(entries: { host: string; list?: string; reason: string }[], lists: List[], { fail, keys }: Checks) {
+export function checkProtected(
+  entries: { host: string; list?: string; reason: string }[],
+  lists: List[],
+  { fail, keys }: Checks,
+) {
   if (!Array.isArray(entries)) return fail('data/routing/protected.json: must be an array');
   const matchers = new Map(lists.map((list) => [list.path, createHostMatcher([list])]));
   for (const [index, entry] of entries.entries()) {

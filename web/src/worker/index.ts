@@ -8,7 +8,7 @@ type Env = InferEnv<typeof config.worker>;
 function artifactPath(raw: string): string | undefined {
   try {
     const segments = raw.split('/').map(decodeURIComponent);
-    if (segments.some(segment => !segment || segment === '.' || segment === '..' || /[/\\%\x00-\x1f\x7f]/.test(segment))) {
+    if (segments.some((segment) => !segment || segment === '.' || segment === '..' || /[/\\%\p{Cc}]/u.test(segment))) {
       return;
     }
     return segments.join('/');

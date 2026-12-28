@@ -16,7 +16,10 @@ const TITLES: Record<string, string> = { all: '品牌号码', cn: '品牌号码 
 const escapeXml = (value: string) =>
   value.replace(/[&<>"]/g, (character) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[character]!);
 const unescapeXml = (value: string) =>
-  value.replace(/&(amp|lt|gt|quot|apos);/g, (_, name: string) => ({ amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" })[name]!);
+  value.replace(
+    /&(amp|lt|gt|quot|apos);/g,
+    (_, name: string) => ({ amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" })[name]!,
+  );
 const key = (namespace: string, name: string) => `${namespace} ${name}`;
 
 function reply(status: number, body: string | null = null, headers: Record<string, string> = {}): Response {
@@ -36,7 +39,8 @@ function requestedProperties(xml: string): Property[] | undefined {
   const prop = /<(?:[\w.-]+:)?prop(?:\s[^>]*)?>([\s\S]*?)<\/(?:[\w.-]+:)?prop\s*>/.exec(xml);
   if (!prop) return undefined;
   const namespaces = new Map<string, string>();
-  for (const [, prefix = '', , value] of xml.matchAll(/\sxmlns(?::([\w.-]+))?\s*=\s*(["'])(.*?)\2/g)) namespaces.set(prefix, unescapeXml(value));
+  for (const [, prefix = '', , value] of xml.matchAll(/\sxmlns(?::([\w.-]+))?\s*=\s*(["'])(.*?)\2/g))
+    namespaces.set(prefix, unescapeXml(value));
   return [...prop[1].matchAll(/<(?:([\w.-]+):)?([\w.-]+)([^>]*)>/g)].map(([, prefix = '', name, attributes]) => {
     const own = prefix === '' ? /\sxmlns\s*=\s*(["'])(.*?)\1/.exec(attributes) : null;
     return { namespace: own ? unescapeXml(own[2]) : (namespaces.get(prefix) ?? ''), name };
@@ -46,14 +50,21 @@ function requestedProperties(xml: string): Property[] | undefined {
 function describe(href: string, properties: Properties, requested: Property[] | undefined): string {
   const found: string[] = [];
   const missing: string[] = [];
-  if (!requested) found.push(...Object.entries(properties).filter(([name]) => name !== key(CARDDAV, 'address-data')).map(([, value]) => value));
+  if (!requested)
+    found.push(
+      ...Object.entries(properties)
+        .filter(([name]) => name !== key(CARDDAV, 'address-data'))
+        .map(([, value]) => value),
+    );
   for (const { namespace, name } of requested ?? []) {
     const value = properties[key(namespace, name)];
     if (value === undefined) missing.push(`<${name} xmlns="${escapeXml(namespace)}"/>`);
     else found.push(value);
   }
   const propstat = (values: string[], status: string) =>
-    values.length ? `<d:propstat><d:prop>${values.join('')}</d:prop><d:status>HTTP/1.1 ${status}</d:status></d:propstat>` : '';
+    values.length
+      ? `<d:propstat><d:prop>${values.join('')}</d:prop><d:status>HTTP/1.1 ${status}</d:status></d:propstat>`
+      : '';
   return `<d:response><d:href>${href}</d:href>${propstat(found, '200 OK')}${propstat(missing, '404 Not Found')}</d:response>`;
 }
 
@@ -75,7 +86,8 @@ function bookProperties(book: string, { ctag }: Cards['books'][string]): Propert
   return {
     [key(DAV, 'resourcetype')]: '<d:resourcetype><d:collection/><c:addressbook/></d:resourcetype>',
     [key(DAV, 'displayname')]: `<d:displayname>${TITLES[book] ?? book}</d:displayname>`,
-    [key(DAV, 'current-user-principal')]: `<d:current-user-principal><d:href>/dav/${book}/</d:href></d:current-user-principal>`,
+    [key(DAV, 'current-user-principal')]:
+      `<d:current-user-principal><d:href>/dav/${book}/</d:href></d:current-user-principal>`,
     [key(DAV, 'current-user-privilege-set')]: PRIVILEGES,
     [key(DAV, 'supported-report-set')]:
       '<d:supported-report-set><d:supported-report><d:report><c:addressbook-multiget/></d:report></d:supported-report><d:supported-report><d:report><c:addressbook-query/></d:report></d:supported-report></d:supported-report-set>',
@@ -100,10 +112,14 @@ export function isContactsPath(url: string): boolean {
 }
 
 /** A read only CardDAV server over the published cards. Each book has its own principal, so an account subscribes to one region. */
-export async function handleContacts(request: Request, assets: { fetch(request: Request): Promise<Response> }): Promise<Response> {
+export async function handleContacts(
+  request: Request,
+  assets: { fetch(request: Request): Promise<Response> },
+): Promise<Response> {
   const { method } = request;
   const { origin, pathname } = new URL(request.url);
-  if (pathname === '/.well-known/carddav' || pathname === '/dav' || pathname === '/dav/') return reply(301, null, { Location: '/dav/all/' });
+  if (pathname === '/.well-known/carddav' || pathname === '/dav' || pathname === '/dav/')
+    return reply(301, null, { Location: '/dav/all/' });
   const allow = 'OPTIONS, GET, HEAD, PROPFIND, REPORT';
   if (method === 'OPTIONS') return reply(200, null, { Allow: allow });
   if (!allow.split(', ').includes(method)) return reply(403, 'Read only');
@@ -139,18 +155,28 @@ export async function handleContacts(request: Request, assets: { fetch(request: 
       return multistatus(book.ids.map((card) => describe(cardHref(card), cardProperties(cards[card]), requested)));
     }
     if (!/<(?:[\w.-]+:)?addressbook-multiget[\s>]/.test(xml)) return reply(403, 'Unsupported report');
-    const hrefs = [...xml.matchAll(/<(?:[\w.-]+:)?href(?:\s[^>]*)?>\s*([^<]*?)\s*<\//g)].map(([, href]) => unescapeXml(href));
-    return multistatus([...new Set(hrefs)].map((href) => {
-      const card = book.ids.find((candidate) => href === cardHref(candidate) || href === origin + cardHref(candidate));
-      return card === undefined
-        ? `<d:response><d:href>${escapeXml(href)}</d:href><d:status>HTTP/1.1 404 Not Found</d:status></d:response>`
-        : describe(cardHref(card), cardProperties(cards[card]), requested);
-    }));
+    const hrefs = [...xml.matchAll(/<(?:[\w.-]+:)?href(?:\s[^>]*)?>\s*([^<]*?)\s*<\//g)].map(([, href]) =>
+      unescapeXml(href),
+    );
+    return multistatus(
+      [...new Set(hrefs)].map((href) => {
+        const card = book.ids.find(
+          (candidate) => href === cardHref(candidate) || href === origin + cardHref(candidate),
+        );
+        return card === undefined
+          ? `<d:response><d:href>${escapeXml(href)}</d:href><d:status>HTTP/1.1 404 Not Found</d:status></d:response>`
+          : describe(cardHref(card), cardProperties(cards[card]), requested);
+      }),
+    );
   }
 
   if (id !== undefined) return multistatus([describe(cardHref(id), cardProperties(cards[id]), requested)]);
   const deep = request.headers.get('Depth') !== '0';
   const addressBook = describe(`/dav/${name}/contacts/`, bookProperties(name, book), requested);
-  if (!collection) return multistatus([describe(`/dav/${name}/`, homeProperties(name), requested), ...(deep ? [addressBook] : [])]);
-  return multistatus([addressBook, ...(deep ? book.ids.map((card) => describe(cardHref(card), cardProperties(cards[card]), requested)) : [])]);
+  if (!collection)
+    return multistatus([describe(`/dav/${name}/`, homeProperties(name), requested), ...(deep ? [addressBook] : [])]);
+  return multistatus([
+    addressBook,
+    ...(deep ? book.ids.map((card) => describe(cardHref(card), cardProperties(cards[card]), requested)) : []),
+  ]);
 }

@@ -12,7 +12,8 @@ const widths = { 4: 32n, 6: 128n };
 /** The family and the value of an address, or undefined for any other text. */
 export function parseAddress(text: string): { family: Family; value: bigint } | undefined {
   const family = isIP(text);
-  if (family === 4) return { family, value: text.split('.').reduce((value, octet) => (value << 8n) | BigInt(octet), 0n) };
+  if (family === 4)
+    return { family, value: text.split('.').reduce((value, octet) => (value << 8n) | BigInt(octet), 0n) };
   if (family !== 6 || /[%.]/.test(text)) return undefined;
   const [head, tail] = text.split('::');
   const leading = head ? head.split(':') : [];
@@ -23,7 +24,11 @@ export function parseAddress(text: string): { family: Family; value: bigint } | 
 
 export function formatAddress(family: Family, value: bigint) {
   if (family === 4) return [24n, 16n, 8n, 0n].map((shift) => (value >> shift) & 255n).join('.');
-  const groups = value.toString(16).padStart(32, '0').match(/.{4}/g)!.map((group) => group.replace(/^0+(?=.)/, ''));
+  const groups = value
+    .toString(16)
+    .padStart(32, '0')
+    .match(/.{4}/g)!
+    .map((group) => group.replace(/^0+(?=.)/, ''));
   return new URL(`http://[${groups.join(':')}]`).hostname.slice(1, -1);
 }
 
@@ -34,14 +39,17 @@ export function parseNetwork(text: unknown): Range | undefined {
   if (!parsed || extra.length || !/^(0|[1-9]\d{0,2})$/.test(length ?? '')) return undefined;
   const { family, value: first } = parsed;
   const hostBits = widths[family] - BigInt(length);
-  if (hostBits < 0n || (first >> hostBits) << hostBits !== first || formatAddress(family, first) !== address) return undefined;
+  if (hostBits < 0n || (first >> hostBits) << hostBits !== first || formatAddress(family, first) !== address)
+    return undefined;
   return { family, first, last: first + (1n << hostBits) - 1n };
 }
 
 /** Sorts ranges, IPv4 first, and joins those that touch or overlap. */
 export function mergeRanges(ranges: Range[]) {
   const merged: Range[] = [];
-  const sorted = [...ranges].sort((a, b) => a.family - b.family || (a.first < b.first ? -1 : a.first > b.first ? 1 : 0));
+  const sorted = [...ranges].sort(
+    (a, b) => a.family - b.family || (a.first < b.first ? -1 : a.first > b.first ? 1 : 0),
+  );
   for (const { family, first, last } of sorted) {
     const previous = merged.at(-1);
     if (previous && previous.family === family && first <= previous.last + 1n) {
@@ -84,13 +92,16 @@ export function toNetworks(ranges: Range[]) {
 export const countAddresses = (ranges: Range[], family: Family) =>
   ranges.reduce((total, range) => (range.family === family ? total + range.last - range.first + 1n : total), 0n);
 
-export const networkRule = (network: string) => `${network.includes(':') ? 'IP-CIDR6' : 'IP-CIDR'},${network},no-resolve`;
+export const networkRule = (network: string) =>
+  `${network.includes(':') ? 'IP-CIDR6' : 'IP-CIDR'},${network},no-resolve`;
 export const networkFile = (networks: string[]) => networks.map((network) => `${network}\n`).join('');
 
 export function rangesOf(networks: string[], where: string) {
-  return mergeRanges(networks.map((network) => {
-    const range = parseNetwork(network);
-    if (!range) throw new Error(`${where}: ${network} is not a network`);
-    return range;
-  }));
+  return mergeRanges(
+    networks.map((network) => {
+      const range = parseNetwork(network);
+      if (!range) throw new Error(`${where}: ${network} is not a network`);
+      return range;
+    }),
+  );
 }

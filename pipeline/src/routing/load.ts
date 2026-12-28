@@ -4,7 +4,16 @@ import type { Listing } from '../directory/brands.ts';
 import { isRegion, regionName } from '../directory/territories.ts';
 import { type Checks, isId, isText } from '../directory/validation.ts';
 import { networkRule } from '../networks/ranges.ts';
-import { type Block, checkProtected, createList, type Definition, type List, policies, type Subcategory, unclaimedNames } from './lists.ts';
+import {
+  type Block,
+  checkProtected,
+  createList,
+  type Definition,
+  type List,
+  policies,
+  type Subcategory,
+  unclaimedNames,
+} from './lists.ts';
 import { orderRegionLists, regionRuleError } from './regions.ts';
 import { validRule } from './rules.ts';
 
@@ -68,10 +77,25 @@ export function loadRouting(directory: string, brands: Listing[], networks: Map<
   }
 
   for (const definition of definitions) {
-    const fields = definition?.kind === 'region' ? ['subcategory', 'zh', 'legacy'] : ['policy', 'policySuffix', 'blocks'];
-    if (!keys(definition, ['path', 'title', 'kind', 'sni', 'intro', 'header', ...fields], `list ${definition?.path}`)) continue;
-    const { path, title, kind, policy, sni = false, policySuffix, intro, header, blocks = [], subcategory, zh } = definition;
-    if (typeof path !== 'string' || !listPath.test(path)) fail(`${path}: a list path is relative, has no dot segments and ends in .list`);
+    const fields =
+      definition?.kind === 'region' ? ['subcategory', 'zh', 'legacy'] : ['policy', 'policySuffix', 'blocks'];
+    if (!keys(definition, ['path', 'title', 'kind', 'sni', 'intro', 'header', ...fields], `list ${definition?.path}`))
+      continue;
+    const {
+      path,
+      title,
+      kind,
+      policy,
+      sni = false,
+      policySuffix,
+      intro,
+      header,
+      blocks = [],
+      subcategory,
+      zh,
+    } = definition;
+    if (typeof path !== 'string' || !listPath.test(path))
+      fail(`${path}: a list path is relative, has no dot segments and ends in .list`);
     if (declaredPaths.has(path)) fail(`${path}: listed twice`);
     declaredPaths.add(path);
     if (!isText(title)) fail(`${path}: title is one line of text`);
@@ -99,14 +123,16 @@ export function loadRouting(directory: string, brands: Listing[], networks: Map<
     const list = createList({ ...definition, policy });
     listByPath.set(path, list);
     if (!Array.isArray(blocks)) fail(`${path}: blocks must be an array`);
-    else for (const block of blocks) {
-      if (block?.networks === undefined) addBlock(list, block, path);
-      else if (block.rules !== undefined || !networks.has(block.networks)) fail(`${path}: networks names a file of data/generated/networks and replaces the rules of a block`);
-      else {
-        const { networks: name, ...rest } = block;
-        addBlock(list, { ...rest, rules: networks.get(name!)!.map(networkRule) }, path);
+    else
+      for (const block of blocks) {
+        if (block?.networks === undefined) addBlock(list, block, path);
+        else if (block.rules !== undefined || !networks.has(block.networks))
+          fail(`${path}: networks names a file of data/generated/networks and replaces the rules of a block`);
+        else {
+          const { networks: name, ...rest } = block;
+          addBlock(list, { ...rest, rules: networks.get(name!)!.map(networkRule) }, path);
+        }
       }
-    }
   }
   for (const { path, legacy } of subcategories.values()) {
     if (legacy === undefined || !keys(legacy, ['proxy', 'direct'], `${path} legacy`)) continue;
@@ -119,10 +145,16 @@ export function loadRouting(directory: string, brands: Listing[], networks: Map<
       } else if (legacyLists.has(output)) {
         if (legacyLists.get(output)!.policy !== policy) fail(`${output}: conflicting legacy policies`);
       } else {
-        legacyLists.set(output, createList({
-          path: output, title: `Legacy ${policy} rules`, kind: 'legacy', policy,
-          header: ['This path remains available until profiles reference the region lists.'],
-        }));
+        legacyLists.set(
+          output,
+          createList({
+            path: output,
+            title: `Legacy ${policy} rules`,
+            kind: 'legacy',
+            policy,
+            header: ['This path remains available until profiles reference the region lists.'],
+          }),
+        );
       }
     }
   }
@@ -138,7 +170,8 @@ export function loadRouting(directory: string, brands: Listing[], networks: Map<
     const region = service.exit === 'direct' ? null : service.region!;
     if (!entry.lists.has(region)) {
       const path = `${entry.path.slice(0, -5)}/${region?.toUpperCase() ?? 'Direct'}.list`;
-      if (declaredPaths.has(path) || legacyLists.has(path)) return fail(`${where}: generated list ${path} is already declared`);
+      if (declaredPaths.has(path) || legacyLists.has(path))
+        return fail(`${where}: generated list ${path} is already declared`);
       const title = region ? `${entry.title} in ${regionName(region)}` : `${entry.title}, direct`;
       entry.lists.set(region, createList({ ...entry, path, title, policy: region ? 'region' : 'direct', region }));
     }
@@ -177,7 +210,8 @@ export function loadRouting(directory: string, brands: Listing[], networks: Map<
         for (const rule of Array.isArray(block?.rules) ? block.rules : []) {
           const [type, name] = String(rule).split(',');
           if (type !== 'DOMAIN' && type !== 'DOMAIN-SUFFIX') continue;
-          if (!brand.domains.some((domain) => name === domain || name.endsWith(`.${domain}`))) fail(`${where}: add ${name} to the domains of data/brands/${id}.json`);
+          if (!brand.domains.some((domain) => name === domain || name.endsWith(`.${domain}`)))
+            fail(`${where}: add ${name} to the domains of data/brands/${id}.json`);
         }
       }
     }
@@ -186,7 +220,8 @@ export function loadRouting(directory: string, brands: Listing[], networks: Map<
 
   const domainOwner = new Map(brands.flatMap(({ id, domains }) => domains.map((name) => [name, id] as const)));
   const lists = definitions.flatMap(({ kind, path, subcategory }) =>
-    kind === 'region' ? orderRegionLists(subcategories.get(subcategory!)!.lists) : listByPath.get(path)!);
+    kind === 'region' ? orderRegionLists(subcategories.get(subcategory!)!.lists) : listByPath.get(path)!,
+  );
   for (const list of lists) {
     const legacy = subcategories.get(list.subcategory!)?.legacy;
     if (!legacy) continue;

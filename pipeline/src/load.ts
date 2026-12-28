@@ -17,7 +17,8 @@ export function loadSource(data: string) {
   const ids = new Set(directory.brands.map(({ id }) => id));
   for (const path of networks.keys()) {
     const [kind, id] = path.split('/');
-    if (kind === 'services' ? !ids.has(id) : !isRegion(id)) checks.fail(`networks: ${path} names no ${kind === 'services' ? 'brand' : 'territory'}`);
+    if (kind === 'services' ? !ids.has(id) : !isRegion(id))
+      checks.fail(`networks: ${path} names no ${kind === 'services' ? 'brand' : 'territory'}`);
   }
   const routing = loadRouting(join(data, 'routing'), directory.brands, networks, checks);
   checks.finish();

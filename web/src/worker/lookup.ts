@@ -10,15 +10,24 @@ export const isLookupPath = (pathname: string) => pathname.startsWith(route);
 
 /** The address in the form a URL gives it, and as the fixed width hex that the tables are sorted by. */
 export function readAddress(text: string): { ip: string; family: Family; key: string } | undefined {
-  const hex = (part: string, width: number, radix: number) => Number.parseInt(part, radix).toString(16).padStart(width, '0');
-  if (ipv4.test(text)) return { ip: text, family: 4, key: text.split('.').map(part => hex(part, 2, 10)).join('') };
+  const hex = (part: string, width: number, radix: number) =>
+    Number.parseInt(part, radix).toString(16).padStart(width, '0');
+  if (ipv4.test(text))
+    return {
+      ip: text,
+      family: 4,
+      key: text
+        .split('.')
+        .map((part) => hex(part, 2, 10))
+        .join(''),
+    };
   if (!/^[\da-f:.]+$/i.test(text)) return;
   const ip = URL.parse(`http://[${text}]`)?.hostname.slice(1, -1);
   if (!ip) return;
   const [head = '', tail = ''] = ip.split('::');
-  const [leading, trailing] = [head, tail].map(part => (part ? part.split(':') : []));
+  const [leading, trailing] = [head, tail].map((part) => (part ? part.split(':') : []));
   const groups = [...leading, ...Array<string>(8 - leading.length - trailing.length).fill('0'), ...trailing];
-  return { ip, family: 6, key: groups.map(group => hex(group, 4, 16)).join('') };
+  return { ip, family: 6, key: groups.map((group) => hex(group, 4, 16)).join('') };
 }
 
 /** The last entry that starts at or before the key. The first entry of a table starts at zero. */
@@ -35,14 +44,15 @@ function findLast<T>(entries: T[], start: (entry: T) => string, key: string): T 
 
 export async function handleLookup(request: Request, assets: Fetcher): Promise<Response> {
   const { origin, pathname } = new URL(request.url);
-  const reply = (status: number, body: unknown) => new Response(request.method === 'HEAD' ? null : `${JSON.stringify(body)}\n`, {
-    status,
-    headers: {
-      'Access-Control-Allow-Origin': '*',
-      'Cache-Control': status === 200 ? 'public, max-age=300' : 'no-store',
-      'Content-Type': 'application/json; charset=utf-8',
-    },
-  });
+  const reply = (status: number, body: unknown) =>
+    new Response(request.method === 'HEAD' ? null : `${JSON.stringify(body)}\n`, {
+      status,
+      headers: {
+        'Access-Control-Allow-Origin': '*',
+        'Cache-Control': status === 200 ? 'public, max-age=300' : 'no-store',
+        'Content-Type': 'application/json; charset=utf-8',
+      },
+    });
   let address;
   try {
     address = readAddress(decodeURIComponent(pathname.slice(route.length)));
@@ -57,9 +67,16 @@ export async function handleLookup(request: Request, assets: Fetcher): Promise<R
     return asset.ok ? asset.json<T>() : undefined;
   };
   const index = await read<LookupIndex>('index');
-  const chunk = index && await read<LookupChunk>(`${family}-${findLast(index[family], start => start, key)}`);
+  const chunk = index && (await read<LookupChunk>(`${family}-${findLast(index[family], (start) => start, key)}`));
   if (!chunk) return reply(503, { error: 'The address tables are not available' });
   const [, country, asn, service] = findLast(chunk.rows, ([start]) => start, key);
   const network = asn ? chunk.networks[asn] : undefined;
-  return reply(200, { ip, country, asn: asn ? Number(asn) : null, network: network?.name ?? null, carrier: network?.carrier ?? null, service });
+  return reply(200, {
+    ip,
+    country,
+    asn: asn ? Number(asn) : null,
+    network: network?.name ?? null,
+    carrier: network?.carrier ?? null,
+    service,
+  });
 }

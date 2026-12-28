@@ -22,8 +22,17 @@ after(() => rmSync(fixture, { recursive: true, force: true }));
 
 test('a build leaves exactly its own files and a check names the others', () => {
   const directory = join(fixture, 'output');
-  writeFiles(directory, new Map([['a/old.txt', 'old'], ['same.txt', 'same']]));
-  const files = new Map([['same.txt', 'same'], ['a/new.txt', 'new']]);
+  writeFiles(
+    directory,
+    new Map([
+      ['a/old.txt', 'old'],
+      ['same.txt', 'same'],
+    ]),
+  );
+  const files = new Map([
+    ['same.txt', 'same'],
+    ['a/new.txt', 'new'],
+  ]);
   assert.deepEqual(staleFiles(directory, files), ['a/new.txt', 'a/old.txt']);
   writeFiles(directory, files);
   assert.deepEqual(staleFiles(directory, files), []);
@@ -32,11 +41,17 @@ test('a build leaves exactly its own files and a check names the others', () => 
 
 function sourceLists() {
   const definitions = json(join(source, 'routing/lists.json'));
-  const groups = new Map(definitions.filter(({ kind }) => kind === 'region').map(({ subcategory, path }) => [subcategory, path.slice(0, -5)]));
-  const rules = new Map(definitions.filter(({ kind }) => kind !== 'region').map(({ path }) => [path, []]));
+  const groups = new Map<string, string>(
+    definitions
+      .filter(({ kind }) => kind === 'region')
+      .map(({ subcategory, path }) => [subcategory, path.slice(0, -5)]),
+  );
+  const rules = new Map<string, string[]>(
+    definitions.filter(({ kind }) => kind !== 'region').map(({ path }) => [path, []]),
+  );
   for (const file of readdirSync(join(source, 'routing/services')).sort()) {
     const service = json(join(source, 'routing/services', file));
-    const destinations = Object.entries(service.lists ?? {});
+    const destinations = Object.entries<any[]>(service.lists ?? {});
     if (service.routes) {
       const region = service.exit === 'direct' ? 'Direct' : service.region.toUpperCase();
       const path = `${groups.get(service.subcategory)}/${region}.list`;
@@ -44,18 +59,29 @@ function sourceLists() {
       destinations.push([path, service.routes]);
     }
     for (const [path, blocks] of destinations) {
-      rules.get(path).push(...blocks.flatMap((block) => block.rules ?? block));
+      rules.get(path)!.push(...blocks.flatMap((block) => block.rules ?? block));
     }
   }
   for (const { path, blocks } of definitions) {
-    if (blocks) rules.get(path).push(...blocks.flatMap((block) => block.rules ?? readFileSync(join(source, 'generated/networks', `${block.networks}.txt`), 'utf8')
-      .trimEnd().split('\n').map((network) => `${network.includes(':') ? 'IP-CIDR6' : 'IP-CIDR'},${network},no-resolve`)));
+    if (blocks)
+      rules.get(path)!.push(
+        ...blocks.flatMap(
+          (block) =>
+            block.rules ??
+            readFileSync(join(source, 'generated/networks', `${block.networks}.txt`), 'utf8')
+              .trimEnd()
+              .split('\n')
+              .map((network) => `${network.includes(':') ? 'IP-CIDR6' : 'IP-CIDR'},${network},no-resolve`),
+        ),
+      );
   }
-  const order = new Map(json(join(dist, 'manifest.json')).lists.map(({ path }, index) => [path, index]));
-  return [...rules].sort(([a], [b]) => order.get(a) - order.get(b)).map(([path, rules]) => ({ path, rules }));
+  const order = new Map<string, number>(
+    json(join(dist, 'manifest.json')).lists.map(({ path }, index) => [path, index]),
+  );
+  return [...rules].sort(([a], [b]) => order.get(a)! - order.get(b)!).map(([path, rules]) => ({ path, rules }));
 }
 
-function parseRules(target, content, path) {
+function parseRules(target, content: string, path): string[] {
   const rules = content.split('\n').filter((line) => line !== '' && !line.startsWith('#'));
   if (target === 'surge') return rules;
   assert.equal(rules.shift(), 'payload:', path);
@@ -67,7 +93,8 @@ function parseRules(target, content, path) {
 
 function parseLists(target, read = (path) => readFileSync(join(dist, path), 'utf8')) {
   return JSON.parse(read('manifest.json')).lists.map((entry) => ({
-    path: entry.path, rules: parseRules(target, read(entry[target]), entry.path),
+    path: entry.path,
+    rules: parseRules(target, read(entry[target]), entry.path),
   }));
 }
 
@@ -75,40 +102,139 @@ test('manifest contains each list in source order with both target paths', () =>
   const manifest = json(join(dist, 'manifest.json'));
   const generated = {
     streaming: [
-      { path: 'Streaming/HK.list', title: 'Region-locked streaming in Hong Kong', policy: 'region', sni: false, region: 'hk', subcategory: 'streaming',
-        surge: 'surge/Streaming/HK.list', mihomo: 'mihomo/Streaming/HK.yaml' },
-      { path: 'Streaming/TW.list', title: 'Region-locked streaming in Taiwan', policy: 'region', sni: false, region: 'tw', subcategory: 'streaming',
-        surge: 'surge/Streaming/TW.list', mihomo: 'mihomo/Streaming/TW.yaml' },
-      { path: 'Streaming/US.list', title: 'Region-locked streaming in United States', policy: 'region', sni: false, region: 'us', subcategory: 'streaming',
-        surge: 'surge/Streaming/US.list', mihomo: 'mihomo/Streaming/US.yaml' },
+      {
+        path: 'Streaming/HK.list',
+        title: 'Region-locked streaming in Hong Kong',
+        policy: 'region',
+        sni: false,
+        region: 'hk',
+        subcategory: 'streaming',
+        surge: 'surge/Streaming/HK.list',
+        mihomo: 'mihomo/Streaming/HK.yaml',
+      },
+      {
+        path: 'Streaming/TW.list',
+        title: 'Region-locked streaming in Taiwan',
+        policy: 'region',
+        sni: false,
+        region: 'tw',
+        subcategory: 'streaming',
+        surge: 'surge/Streaming/TW.list',
+        mihomo: 'mihomo/Streaming/TW.yaml',
+      },
+      {
+        path: 'Streaming/US.list',
+        title: 'Region-locked streaming in United States',
+        policy: 'region',
+        sni: false,
+        region: 'us',
+        subcategory: 'streaming',
+        surge: 'surge/Streaming/US.list',
+        mihomo: 'mihomo/Streaming/US.yaml',
+      },
     ],
     broker: [
-      { path: 'Broker/HK.list', title: 'Brokerages in Hong Kong', policy: 'region', sni: false, region: 'hk', subcategory: 'broker',
-        surge: 'surge/Broker/HK.list', mihomo: 'mihomo/Broker/HK.yaml' },
+      {
+        path: 'Broker/HK.list',
+        title: 'Brokerages in Hong Kong',
+        policy: 'region',
+        sni: false,
+        region: 'hk',
+        subcategory: 'broker',
+        surge: 'surge/Broker/HK.list',
+        mihomo: 'mihomo/Broker/HK.yaml',
+      },
     ],
     bank: [
-      { path: 'Bank/Direct.list', title: 'Banks, direct', policy: 'direct', sni: false, region: null, subcategory: 'bank',
-        surge: 'surge/Bank/Direct.list', mihomo: 'mihomo/Bank/Direct.yaml' },
-      { path: 'Bank/GB.list', title: 'Banks in United Kingdom', policy: 'region', sni: false, region: 'gb', subcategory: 'bank',
-        surge: 'surge/Bank/GB.list', mihomo: 'mihomo/Bank/GB.yaml' },
-      { path: 'Bank/HK.list', title: 'Banks in Hong Kong', policy: 'region', sni: false, region: 'hk', subcategory: 'bank',
-        surge: 'surge/Bank/HK.list', mihomo: 'mihomo/Bank/HK.yaml' },
-      { path: 'Bank/CN.list', title: 'Banks in China', policy: 'region', sni: false, region: 'cn', subcategory: 'bank',
-        surge: 'surge/Bank/CN.list', mihomo: 'mihomo/Bank/CN.yaml' },
-      { path: 'Bank/US.list', title: 'Banks in United States', policy: 'region', sni: false, region: 'us', subcategory: 'bank',
-        surge: 'surge/Bank/US.list', mihomo: 'mihomo/Bank/US.yaml' },
+      {
+        path: 'Bank/Direct.list',
+        title: 'Banks, direct',
+        policy: 'direct',
+        sni: false,
+        region: null,
+        subcategory: 'bank',
+        surge: 'surge/Bank/Direct.list',
+        mihomo: 'mihomo/Bank/Direct.yaml',
+      },
+      {
+        path: 'Bank/GB.list',
+        title: 'Banks in United Kingdom',
+        policy: 'region',
+        sni: false,
+        region: 'gb',
+        subcategory: 'bank',
+        surge: 'surge/Bank/GB.list',
+        mihomo: 'mihomo/Bank/GB.yaml',
+      },
+      {
+        path: 'Bank/HK.list',
+        title: 'Banks in Hong Kong',
+        policy: 'region',
+        sni: false,
+        region: 'hk',
+        subcategory: 'bank',
+        surge: 'surge/Bank/HK.list',
+        mihomo: 'mihomo/Bank/HK.yaml',
+      },
+      {
+        path: 'Bank/CN.list',
+        title: 'Banks in China',
+        policy: 'region',
+        sni: false,
+        region: 'cn',
+        subcategory: 'bank',
+        surge: 'surge/Bank/CN.list',
+        mihomo: 'mihomo/Bank/CN.yaml',
+      },
+      {
+        path: 'Bank/US.list',
+        title: 'Banks in United States',
+        policy: 'region',
+        sni: false,
+        region: 'us',
+        subcategory: 'bank',
+        surge: 'surge/Bank/US.list',
+        mihomo: 'mihomo/Bank/US.yaml',
+      },
     ],
     payment: [
-      { path: 'Payment/CN.list', title: 'Payments in China', policy: 'region', sni: false, region: 'cn', subcategory: 'payment',
-        surge: 'surge/Payment/CN.list', mihomo: 'mihomo/Payment/CN.yaml' },
-      { path: 'Payment/HK.list', title: 'Payments in Hong Kong', policy: 'region', sni: false, region: 'hk', subcategory: 'payment',
-        surge: 'surge/Payment/HK.list', mihomo: 'mihomo/Payment/HK.yaml' },
+      {
+        path: 'Payment/CN.list',
+        title: 'Payments in China',
+        policy: 'region',
+        sni: false,
+        region: 'cn',
+        subcategory: 'payment',
+        surge: 'surge/Payment/CN.list',
+        mihomo: 'mihomo/Payment/CN.yaml',
+      },
+      {
+        path: 'Payment/HK.list',
+        title: 'Payments in Hong Kong',
+        policy: 'region',
+        sni: false,
+        region: 'hk',
+        subcategory: 'payment',
+        surge: 'surge/Payment/HK.list',
+        mihomo: 'mihomo/Payment/HK.yaml',
+      },
     ],
   };
-  const expected = json(join(source, 'routing/lists.json')).flatMap(({ path, title, kind, subcategory, policy, sni = false }) =>
-    kind === 'region' ? generated[subcategory] : [{
-      path, title, policy, sni, surge: 'surge/' + path, mihomo: 'mihomo/' + path.slice(0, -5) + '.yaml',
-    }]);
+  const expected = json(join(source, 'routing/lists.json')).flatMap(
+    ({ path, title, kind, subcategory, policy, sni = false }) =>
+      kind === 'region'
+        ? generated[subcategory]
+        : [
+            {
+              path,
+              title,
+              policy,
+              sni,
+              surge: 'surge/' + path,
+              mihomo: 'mihomo/' + path.slice(0, -5) + '.yaml',
+            },
+          ],
+  );
   assert.deepEqual(manifest, { lists: expected });
   assert.deepEqual(readFileSync(join(source, 'routing/protected.json')), readFileSync(join(dist, 'protected.json')));
 });
@@ -121,33 +247,91 @@ for (const target of ['surge', 'mihomo']) {
   test(`${target} routes downloads by endpoint and keeps collectors separate from app traffic`, () => {
     const match = createHostMatcher(parseLists(target));
     const cases = {
-      'Library/Proxy/AppServices.list': ['v1.uhdnow.com', 'v1-vod1.uhdnow.com', 'v1-vod2.uhdnow.com', 'relay.gode.sh', 'accounts.assistant-ui.com'],
+      'Library/Proxy/AppServices.list': [
+        'v1.uhdnow.com',
+        'v1-vod1.uhdnow.com',
+        'v1-vod2.uhdnow.com',
+        'relay.gode.sh',
+        'accounts.assistant-ui.com',
+      ],
       'Library/Direct/Download.list': ['www.uhdnow.com', 'smart.uhdnow.com', 'speed.uhdnow.com', 'edge.uhdnow.online'],
       'Registries/Registries.list': ['releases.hashicorp.com'],
       'Library/Developer/Notion.list': ['desktop-release.notion-static.com'],
-      'Apple/iCloudContent.list': ['content.icloud.com', 'p123-content.icloud.com', 'edge.icloud-content.com', 'edge-022.xacan1.icloud-content.com.cn'],
+      'Apple/iCloudContent.list': [
+        'content.icloud.com',
+        'p123-content.icloud.com',
+        'edge.icloud-content.com',
+        'edge-022.xacan1.icloud-content.com.cn',
+      ],
       'Library/Platforms/Apple.list': ['updates.cdn-apple.com', 'iosapps.itunes.apple.com', 'developer.apple.com'],
       'Library/Platforms/Amazon.list': ['notary-submissions-prod.s3-accelerate.amazonaws.com'],
       'Library/Direct/Certificates.list': ['crt.usertrust.com'],
-      'Library/Direct/CDNChina.list': ['v11.bdxiguavod.com', 'apppkg-p01-bg-drcn.hihonorcdn.com', 'conan-online.fbcontent.cn', 'v26-microapp-dcar.dcarvod.com'],
+      'Library/Direct/CDNChina.list': [
+        'v11.bdxiguavod.com',
+        'apppkg-p01-bg-drcn.hihonorcdn.com',
+        'conan-online.fbcontent.cn',
+        'v26-microapp-dcar.dcarvod.com',
+      ],
       'Library/Social/WeChat.list': ['sglong.wechat.com', 'sgminorshort.wechat.com'],
       'Library/Social/Weixin.list': ['pull-m1.wxlivecdn.com', 'c2c.cdn.wechat.com'],
       'Library/Platforms/Tencent.list': ['ta-cn-south-00001-1329476759.cos.accelerate.tencentcos.cn'],
       'Library/Platforms/Huawei.list': ['contentcenter-drcn.dbankcdn.cn'],
       'Library/Media/China.list': ['vali-g1.cp31.ott.cibntv.net'],
       'AI/AIChina.list': ['qwenwork.cn'],
-      'Bank/HK.list': ['integrate-appgw.zajourney.com', 'appmon-prd.zajourney.com', 'bank-stock.zainvest.group', 'cdn.zaticdn.com'],
+      'Bank/HK.list': [
+        'integrate-appgw.zajourney.com',
+        'appmon-prd.zajourney.com',
+        'bank-stock.zainvest.group',
+        'cdn.zaticdn.com',
+      ],
       'Bank/CN.list': ['www.pingan.com.cn', 'www.ccb.cn', 'www.ccb.com.cn', 'www.dongguanbank.cn'],
-      'Library/Platforms/China.list': ['grs.hihonorcloud.com', 'appmarket-api-drcn.hispace.hihonorcloud.com', 'remoteconfig-drcn.platform.hihonorcloud.com', 'www.yuanfudao.com', 'mcp.thecandysign.com'],
+      'Library/Platforms/China.list': [
+        'grs.hihonorcloud.com',
+        'appmarket-api-drcn.hispace.hihonorcloud.com',
+        'remoteconfig-drcn.platform.hihonorcloud.com',
+        'www.yuanfudao.com',
+        'mcp.thecandysign.com',
+      ],
       'Library/Reject/HttpDNS.list': ['httpdnsmultiapivip.meituan.com', 'resolvers-cn.httpdns.aliyuncs.com'],
-      'Library/Reject/Ads.list': ['ads-drcn.platform.hihonorcloud.com', 'adplatform-drcn.hihonorcdn.com', 'tracking.ads.honor.com', 'sdkreport.e.qq.com', 'tmead.y.qq.com', 'ad.tencentmusic.com', 'pgdt.gtimg.cn', 'ecmb.bdimg.com'],
-      'Library/Reject/Telemetry.list': ['tdsdk.cpatrk.net', 'me.cpatrk.net', 'data-sdk-uuid-log.d.meituan.net', 'track.lc.quark.cn', 'metrics-drcn.dt.hihonorcloud.com', 'logservice-drcn.dt.hihonorcloud.com', 'apm.yun.hihonor.com', 'tracking-data.platform.hihonorcloud.com', 'log.zijieapi.com', 'mon.snssdk.com', 'tracker.ai.xiaomi.com', 'logservice.hicloud.com', 'rlogs.youdao.com', 'sentry-internet.yuanfudao.com', 'aidevice.cn-hangzhou.log.aliyuncs.com'],
+      'Library/Reject/Ads.list': [
+        'ads-drcn.platform.hihonorcloud.com',
+        'adplatform-drcn.hihonorcdn.com',
+        'tracking.ads.honor.com',
+        'sdkreport.e.qq.com',
+        'tmead.y.qq.com',
+        'ad.tencentmusic.com',
+        'pgdt.gtimg.cn',
+        'ecmb.bdimg.com',
+      ],
+      'Library/Reject/Telemetry.list': [
+        'tdsdk.cpatrk.net',
+        'me.cpatrk.net',
+        'data-sdk-uuid-log.d.meituan.net',
+        'track.lc.quark.cn',
+        'metrics-drcn.dt.hihonorcloud.com',
+        'logservice-drcn.dt.hihonorcloud.com',
+        'apm.yun.hihonor.com',
+        'tracking-data.platform.hihonorcloud.com',
+        'log.zijieapi.com',
+        'mon.snssdk.com',
+        'tracker.ai.xiaomi.com',
+        'logservice.hicloud.com',
+        'rlogs.youdao.com',
+        'sentry-internet.yuanfudao.com',
+        'aidevice.cn-hangzhou.log.aliyuncs.com',
+      ],
       'Library/Platforms/Meituan.list': ['p14.d.meituan.net', 'maplocatesdksnapshot.d.meituan.net'],
     };
     for (const [path, hosts] of Object.entries(cases)) {
       for (const host of hosts) assert.equal(match(host)?.path, path, host);
     }
-    for (const host of ['unlisted.uhdnow.com', 'developer.hashicorp.com', 'cloudflaremirrors.com', 'push.cpatrk.net', 'status-ipv6.jpush.cn']) {
+    for (const host of [
+      'unlisted.uhdnow.com',
+      'developer.hashicorp.com',
+      'cloudflaremirrors.com',
+      'push.cpatrk.net',
+      'status-ipv6.jpush.cn',
+    ]) {
       assert.equal(match(host), undefined, host);
     }
   });
@@ -178,7 +362,15 @@ for (const target of ['surge', 'mihomo']) {
       'Streaming/HK.list': ['viu.tv'],
       'Streaming/TW.list': ['bahamut.com.tw', 'gamer.com.tw'],
       'Streaming/US.list': ['hulu.com', 'huluim.com', 'hulustream.com'],
-      'Broker/HK.list': ['futunn.com', 'lbctrl.com', 'lbkrs.com', 'longbridge.com', 'longportapp.com', 'pbkrs.com', 'wbrks.com'],
+      'Broker/HK.list': [
+        'futunn.com',
+        'lbctrl.com',
+        'lbkrs.com',
+        'longbridge.com',
+        'longportapp.com',
+        'pbkrs.com',
+        'wbrks.com',
+      ],
     };
     for (const [path, domains] of Object.entries(destinations)) {
       for (const domain of domains) {
@@ -189,11 +381,19 @@ for (const target of ['surge', 'mihomo']) {
     for (const path of ['Library/Media/HBO.list', 'Library/Media/Viu.list']) {
       const entry = manifest.find((entry) => entry.path === path);
       assert.equal(entry.policy, 'streaming', path);
-      assert.doesNotMatch(readFileSync(join(dist, entry[target]), 'utf8'), /until profiles reference the region lists/, path);
+      assert.doesNotMatch(
+        readFileSync(join(dist, entry[target]), 'utf8'),
+        /until profiles reference the region lists/,
+        path,
+      );
     }
     for (const path of ['Library/Media/Hulu.list', 'Library/Media/Bahamut.list', 'Library/Finance/Brokers.list']) {
       const entry = manifest.find((entry) => entry.path === path);
-      assert.match(readFileSync(join(dist, entry[target]), 'utf8'), /This path remains available until profiles reference the region lists\./, path);
+      assert.match(
+        readFileSync(join(dist, entry[target]), 'utf8'),
+        /This path remains available until profiles reference the region lists\./,
+        path,
+      );
     }
     for (const entry of manifest.filter(({ subcategory }) => subcategory === 'streaming')) {
       const content = readFileSync(join(dist, entry[target]), 'utf8');
@@ -206,7 +406,7 @@ for (const target of ['surge', 'mihomo']) {
     const snapshot = json(new URL('fixtures/legacy-bank-rules.json', import.meta.url));
     const manifest = json(join(dist, 'manifest.json')).lists;
     const regions = manifest.filter(({ subcategory }) => ['bank', 'payment'].includes(subcategory));
-    for (const [path, expected] of Object.entries(snapshot)) {
+    for (const [path, expected] of Object.entries<string[]>(snapshot)) {
       assert.ok(!manifest.some((entry) => entry.path === path));
       const file = target === 'surge' ? path : path.replace(/\.list$/, '.yaml');
       const readRules = (file) => parseRules(target, readFileSync(join(dist, file), 'utf8'), file);
@@ -214,7 +414,11 @@ for (const target of ['surge', 'mihomo']) {
       assert.deepEqual([...actual].sort(), [...expected].sort(), path);
       const direct = path === 'Library/Bank/Direct.list';
       const contributors = regions.filter(({ region }) => (region === null || region === 'cn') === direct);
-      assert.deepEqual(actual, contributors.flatMap((entry) => readRules(entry[target])), path);
+      assert.deepEqual(
+        actual,
+        contributors.flatMap((entry) => readRules(entry[target])),
+        path,
+      );
     }
   });
 
@@ -227,19 +431,48 @@ for (const target of ['surge', 'mihomo']) {
 
 test('catalog separates Viu and ViuTV under PCCW and leaves multi-market services unpinned', () => {
   const { owners, services } = json(join(dist, 'catalog/services.json'));
-  assert.deepEqual(owners.find(({ id }) => id === 'pccw'), { id: 'pccw', name: 'PCCW', zh: '电讯盈科' });
-  assert.deepEqual(services.find(({ id }) => id === 'viu'), {
-    id: 'viu', name: 'Viu', icon: 'icons/viu.png', owner: 'pccw', category: 'video', domains: ['viu.com'],
-  });
-  assert.deepEqual(services.find(({ id }) => id === 'viutv'), {
-    id: 'viutv', name: 'ViuTV', owner: 'pccw', category: 'video', subcategory: 'streaming', region: 'hk', domains: ['viu.tv'],
-  });
-  assert.deepEqual(services.find(({ id }) => id === 'hbo-max'), {
-    id: 'hbo-max', name: 'HBO Max', icon: 'icons/hbo-max.png', category: 'video',
-    domains: ['hbo.com', 'hbogo.com', 'hbomax.com', 'hbonow.com', 'max.com', 'warnermediacdn.com'],
-  });
+  assert.deepEqual(
+    owners.find(({ id }) => id === 'pccw'),
+    { id: 'pccw', name: 'PCCW', zh: '电讯盈科' },
+  );
+  assert.deepEqual(
+    services.find(({ id }) => id === 'viu'),
+    {
+      id: 'viu',
+      name: 'Viu',
+      icon: 'icons/viu.png',
+      owner: 'pccw',
+      category: 'video',
+      domains: ['viu.com'],
+    },
+  );
+  assert.deepEqual(
+    services.find(({ id }) => id === 'viutv'),
+    {
+      id: 'viutv',
+      name: 'ViuTV',
+      owner: 'pccw',
+      category: 'video',
+      subcategory: 'streaming',
+      region: 'hk',
+      domains: ['viu.tv'],
+    },
+  );
+  assert.deepEqual(
+    services.find(({ id }) => id === 'hbo-max'),
+    {
+      id: 'hbo-max',
+      name: 'HBO Max',
+      icon: 'icons/hbo-max.png',
+      category: 'video',
+      domains: ['hbo.com', 'hbogo.com', 'hbomax.com', 'hbonow.com', 'max.com', 'warnermediacdn.com'],
+    },
+  );
   for (const [id, subcategory, region] of [
-    ['hulu', 'streaming', 'us'], ['bahamut', 'streaming', 'tw'], ['futu', 'broker', 'hk'], ['longbridge', 'broker', 'hk'],
+    ['hulu', 'streaming', 'us'],
+    ['bahamut', 'streaming', 'tw'],
+    ['futu', 'broker', 'hk'],
+    ['longbridge', 'broker', 'hk'],
   ]) {
     const service = services.find((service) => service.id === id);
     assert.equal(service.subcategory, subcategory, id);
@@ -248,7 +481,7 @@ test('catalog separates Viu and ViuTV under PCCW and leaves multi-market service
 });
 
 test('both targets select the source list for every protected host and catalog domain', () => {
-  const hosts = new Set(json(join(dist, 'protected.json')).map(({ host }) => host));
+  const hosts = new Set<string>(json(join(dist, 'protected.json')).map(({ host }) => host));
   for (const service of json(join(dist, 'catalog/services.json')).services) {
     for (const domain of service.domains) hosts.add(domain);
   }
@@ -269,41 +502,76 @@ test('reference matcher respects profile order, label boundaries and domain patt
     { path: 'suffix', rules: ['DOMAIN-SUFFIX,example.org'] },
     { path: 'keyword', rules: ['DOMAIN-KEYWORD,cdn'] },
   ]);
-  assert.equal(match('api.example.org').path, 'exact');
-  assert.equal(match('cdn-a1.example.org').path, 'wildcard');
-  assert.equal(match('cdn-.example.org').path, 'suffix');
-  assert.equal(match('example.org').path, 'suffix');
-  assert.equal(match('cdn.test').path, 'keyword');
+  assert.equal(match('api.example.org')?.path, 'exact');
+  assert.equal(match('cdn-a1.example.org')?.path, 'wildcard');
+  assert.equal(match('cdn-.example.org')?.path, 'suffix');
+  assert.equal(match('example.org')?.path, 'suffix');
+  assert.equal(match('cdn.test')?.path, 'keyword');
   assert.equal(match('myexample.org'), undefined);
 });
 
 test('an unsupported rule type or target has no silent fallback', () => {
   assert.throws(() => targetRule('mihomo', 'UNKNOWN,example.org'), /no mapping for UNKNOWN/);
-  assert.throws(() => targetRule('other', 'DOMAIN,example.org'), /no mapping for DOMAIN/);
+  assert.throws(() => targetRule('other' as 'surge', 'DOMAIN,example.org'), /no mapping for DOMAIN/);
 });
 
 function regionFixture() {
-  const lists = [
+  const lists: any[] = [
     { path: 'Shared.list', title: 'Shared', kind: 'service', policy: 'direct', header: [] },
     { path: 'Bank.list', title: 'Banks', kind: 'region', subcategory: 'bank', zh: '银行', header: ['Bank routing.'] },
-    { path: 'Last.list', title: 'Last', kind: 'policy', policy: 'proxy', header: [], blocks: [{ rules: ['DOMAIN,last.example'] }] },
+    {
+      path: 'Last.list',
+      title: 'Last',
+      kind: 'policy',
+      policy: 'proxy',
+      header: [],
+      blocks: [{ rules: ['DOMAIN,last.example'] }],
+    },
   ];
-  const services = [
-    { id: 'parent', name: 'Parent', category: 'finance', subcategory: 'bank', region: 'cn', routes: ['DOMAIN-SUFFIX,bank.example'],
-      lists: { 'Shared.list': ['DOMAIN,shared.example'] } },
-    { id: 'branch', name: 'Branch', category: 'finance', subcategory: 'bank', region: 'hk',
-      routes: [{ note: 'Branch login.', rules: ['DOMAIN,login.bank.example'] }] },
-    { id: 'local', name: 'Local', category: 'finance', subcategory: 'bank', region: 'hk', exit: 'direct', routes: ['DOMAIN,local.example'] },
+  const services: any[] = [
+    {
+      id: 'parent',
+      name: 'Parent',
+      category: 'finance',
+      subcategory: 'bank',
+      region: 'cn',
+      routes: ['DOMAIN-SUFFIX,bank.example'],
+      lists: { 'Shared.list': ['DOMAIN,shared.example'] },
+    },
+    {
+      id: 'branch',
+      name: 'Branch',
+      category: 'finance',
+      subcategory: 'bank',
+      region: 'hk',
+      routes: [{ note: 'Branch login.', rules: ['DOMAIN,login.bank.example'] }],
+    },
+    {
+      id: 'local',
+      name: 'Local',
+      category: 'finance',
+      subcategory: 'bank',
+      region: 'hk',
+      exit: 'direct',
+      routes: ['DOMAIN,local.example'],
+    },
   ];
   function build() {
     const files = { ...empty(), 'routing/lists.json': lists };
     for (const { id, name, category, names = [], ...service } of services) {
-      const rules = [service.routes ?? [], ...Object.values(service.lists ?? {})].flat().flatMap((block) => block.rules ?? block);
-      const domains = [...new Set([...names, ...rules.filter((rule) => /^DOMAIN(-SUFFIX)?,/.test(rule)).map((rule) => rule.split(',')[1])])];
+      const rules = [service.routes ?? [], ...Object.values(service.lists ?? {})]
+        .flat()
+        .flatMap((block) => block.rules ?? block);
+      const domains = [
+        ...new Set([
+          ...names,
+          ...rules.filter((rule) => /^DOMAIN(-SUFFIX)?,/.test(rule)).map((rule) => rule.split(',')[1]),
+        ]),
+      ];
       files[`brands/${id}.json`] = { name, zh: name, zhHant: name, category, ...(domains.length ? { domains } : {}) };
       files[`routing/services/${id}.json`] = service;
     }
-    return buildArtifacts(load(files));
+    return buildArtifacts(load(files)) as Map<string, any>;
   }
   return { lists, services, build };
 }
@@ -313,29 +581,79 @@ test('regional routes expand in place for both clients and publish service ident
   Object.assign(definitions[1], { intro: 'Choose a local exit.', sni: true });
   const files = build();
   const { lists } = JSON.parse(files.get('manifest.json'));
-  assert.deepEqual(lists.map(({ path }) => path), ['Shared.list', 'Bank/Direct.list', 'Bank/HK.list', 'Bank/CN.list', 'Last.list']);
+  assert.deepEqual(
+    lists.map(({ path }) => path),
+    ['Shared.list', 'Bank/Direct.list', 'Bank/HK.list', 'Bank/CN.list', 'Last.list'],
+  );
   assert.deepEqual(lists.slice(1, 4), [
-    { path: 'Bank/Direct.list', title: 'Banks, direct', policy: 'direct', sni: true, region: null, subcategory: 'bank',
-      surge: 'surge/Bank/Direct.list', mihomo: 'mihomo/Bank/Direct.yaml' },
-    { path: 'Bank/HK.list', title: 'Banks in Hong Kong', policy: 'region', sni: true, region: 'hk', subcategory: 'bank',
-      surge: 'surge/Bank/HK.list', mihomo: 'mihomo/Bank/HK.yaml' },
-    { path: 'Bank/CN.list', title: 'Banks in China', policy: 'region', sni: true, region: 'cn', subcategory: 'bank',
-      surge: 'surge/Bank/CN.list', mihomo: 'mihomo/Bank/CN.yaml' },
+    {
+      path: 'Bank/Direct.list',
+      title: 'Banks, direct',
+      policy: 'direct',
+      sni: true,
+      region: null,
+      subcategory: 'bank',
+      surge: 'surge/Bank/Direct.list',
+      mihomo: 'mihomo/Bank/Direct.yaml',
+    },
+    {
+      path: 'Bank/HK.list',
+      title: 'Banks in Hong Kong',
+      policy: 'region',
+      sni: true,
+      region: 'hk',
+      subcategory: 'bank',
+      surge: 'surge/Bank/HK.list',
+      mihomo: 'mihomo/Bank/HK.yaml',
+    },
+    {
+      path: 'Bank/CN.list',
+      title: 'Banks in China',
+      policy: 'region',
+      sni: true,
+      region: 'cn',
+      subcategory: 'bank',
+      surge: 'surge/Bank/CN.list',
+      mihomo: 'mihomo/Bank/CN.yaml',
+    },
   ]);
   for (const target of ['surge', 'mihomo']) {
     assert.match(files.get(lists[1][target]), /^# Expects DIRECT\. Choose a local exit\.$/m);
-    assert.match(files.get(lists[2][target]), /^# Expects a policy that exits in Hong Kong, or DIRECT where the gateway sits in Hong Kong\. Choose a local exit\.$/m);
+    assert.match(
+      files.get(lists[2][target]),
+      /^# Expects a policy that exits in Hong Kong, or DIRECT where the gateway sits in Hong Kong\. Choose a local exit\.$/m,
+    );
     for (const list of lists.slice(1, 4)) assert.match(files.get(list[target]), /^# Bank routing\.$/m);
     assert.match(files.get(lists[2][target]), /^# Branch login\.$/m);
     const rules = parseLists(target, (path) => files.get(path)).map((list) => list.rules);
-    assert.deepEqual(rules, [['DOMAIN,shared.example'], ['DOMAIN,local.example'], ['DOMAIN,login.bank.example'], ['DOMAIN-SUFFIX,bank.example'], ['DOMAIN,last.example']]);
+    assert.deepEqual(rules, [
+      ['DOMAIN,shared.example'],
+      ['DOMAIN,local.example'],
+      ['DOMAIN,login.bank.example'],
+      ['DOMAIN-SUFFIX,bank.example'],
+      ['DOMAIN,last.example'],
+    ]);
   }
   const catalog = JSON.parse(files.get('catalog/services.json'));
   assert.deepEqual(catalog.subcategories, [{ id: 'bank', name: 'Banks', zh: '银行' }]);
   assert.deepEqual(catalog.services, [
-    { id: 'branch', name: 'Branch', category: 'finance', subcategory: 'bank', region: 'hk', domains: ['login.bank.example'] },
+    {
+      id: 'branch',
+      name: 'Branch',
+      category: 'finance',
+      subcategory: 'bank',
+      region: 'hk',
+      domains: ['login.bank.example'],
+    },
     { id: 'local', name: 'Local', category: 'finance', subcategory: 'bank', region: 'hk', domains: ['local.example'] },
-    { id: 'parent', name: 'Parent', category: 'finance', subcategory: 'bank', region: 'cn', domains: ['bank.example', 'shared.example'] },
+    {
+      id: 'parent',
+      name: 'Parent',
+      category: 'finance',
+      subcategory: 'bank',
+      region: 'cn',
+      domains: ['bank.example', 'shared.example'],
+    },
   ]);
 });
 
@@ -347,9 +665,15 @@ test('independent regions use code order and a second subcategory expands from d
   services.reverse();
   const files = build();
   const manifest = JSON.parse(files.get('manifest.json')).lists;
-  assert.deepEqual(manifest.map(({ path }) => path), ['Shared.list', 'Bank/CN.list', 'Bank/HK.list', 'Last.list', 'Finance/Pay/FI.list']);
+  assert.deepEqual(
+    manifest.map(({ path }) => path),
+    ['Shared.list', 'Bank/CN.list', 'Bank/HK.list', 'Last.list', 'Finance/Pay/FI.list'],
+  );
   assert.equal(manifest.at(-1).title, 'Payments in FI');
-  assert.deepEqual(JSON.parse(files.get('catalog/services.json')).subcategories.at(-1), { id: 'card-payment', name: 'Payments' });
+  assert.deepEqual(JSON.parse(files.get('catalog/services.json')).subcategories.at(-1), {
+    id: 'card-payment',
+    name: 'Payments',
+  });
 });
 
 test('a service with a subcategory must supply routes', () => {
@@ -379,7 +703,7 @@ for (const [proxy, error] of [
   ['Archive/Direct.list', /conflicting legacy policies/],
   ['Last.list', /legacy path is already declared/],
   ['Bank/HK.list', /generated list Bank\/HK\.list is already declared/],
-]) {
+] as [string, RegExp][]) {
   test(`a legacy path rejects ${proxy}`, () => {
     const { lists, build } = regionFixture();
     lists[1].legacy = { proxy, direct: 'Archive/Direct.list' };
@@ -407,7 +731,10 @@ for (const [broader, narrower] of [
     services[0].routes = [broader];
     Object.assign(services[1], { routes: [narrower], names: ['branch.example'] });
     const { lists } = JSON.parse(build().get('manifest.json'));
-    assert.deepEqual(lists.slice(1, 4).map(({ path }) => path), ['Bank/Direct.list', 'Bank/HK.list', 'Bank/CN.list']);
+    assert.deepEqual(
+      lists.slice(1, 4).map(({ path }) => path),
+      ['Bank/Direct.list', 'Bank/HK.list', 'Bank/CN.list'],
+    );
   });
 }
 
@@ -416,10 +743,17 @@ test('partial wildcard and suffix overlap preserves region code order', () => {
   services[0].routes = ['DOMAIN-WILDCARD,api.*.example'];
   services[1].routes = ['DOMAIN-SUFFIX,bank.example'];
   const { lists } = JSON.parse(build().get('manifest.json'));
-  assert.deepEqual(lists.slice(1, 4).map(({ path }) => path), ['Bank/Direct.list', 'Bank/CN.list', 'Bank/HK.list']);
+  assert.deepEqual(
+    lists.slice(1, 4).map(({ path }) => path),
+    ['Bank/Direct.list', 'Bank/CN.list', 'Bank/HK.list'],
+  );
 });
 
-for (const rule of ['DOMAIN-SUFFIX,arm.bank.example', 'DOMAIN-WILDCARD,*arm.bank.example', 'IP-CIDR,192.0.2.0/24,no-resolve']) {
+for (const rule of [
+  'DOMAIN-SUFFIX,arm.bank.example',
+  'DOMAIN-WILDCARD,*arm.bank.example',
+  'IP-CIDR,192.0.2.0/24,no-resolve',
+]) {
   test(`a direct rule cannot shadow a regional route with ${rule}`, () => {
     const { services, build } = regionFixture();
     services[1].routes[0].rules = ['DOMAIN,login.arm.bank.example', 'IP-CIDR,192.0.2.128/25,no-resolve'];
@@ -451,7 +785,11 @@ for (const rule of [
   });
 }
 
-for (const [type, value] of [['DOMAIN-KEYWORD', 'bank'], ['PROCESS-NAME', 'bank'], ['UNKNOWN', 'bank']]) {
+for (const [type, value] of [
+  ['DOMAIN-KEYWORD', 'bank'],
+  ['PROCESS-NAME', 'bank'],
+  ['UNKNOWN', 'bank'],
+]) {
   test(`routes reject ${type}`, () => {
     const { services, build } = regionFixture();
     services[0].routes.push(`${type},${value}`);
@@ -459,7 +797,11 @@ for (const [type, value] of [['DOMAIN-KEYWORD', 'bank'], ['PROCESS-NAME', 'bank'
   });
 }
 
-for (const [field, value] of [['region', 'hk'], ['exit', 'direct'], ['routes', ['DOMAIN,branch.example']]]) {
+for (const [field, value] of [
+  ['region', 'hk'],
+  ['exit', 'direct'],
+  ['routes', ['DOMAIN,branch.example']],
+] as [string, unknown][]) {
   test(`a service cannot supply ${field} without a subcategory`, () => {
     const { services, build } = regionFixture();
     services[1] = { id: 'branch', name: 'Branch', category: 'finance', names: ['branch.example'], [field]: value };
@@ -474,7 +816,7 @@ for (const [field, value, error] of [
   ['region', 'HK', /region must be/],
   ['region', 'zz', /region must be/],
   ['exit', 'proxy', /exit must be direct/],
-]) {
+] as [string, string | undefined, RegExp][]) {
   test(`regional service validation rejects ${field} = ${value}`, () => {
     const { services, build } = regionFixture();
     services[1][field] = value;
@@ -482,7 +824,11 @@ for (const [field, value, error] of [
   });
 }
 
-for (const [field, value] of [['policy', 'region'], ['policySuffix', ' locally'], ['blocks', []]]) {
+for (const [field, value] of [
+  ['policy', 'region'],
+  ['policySuffix', ' locally'],
+  ['blocks', []],
+] as [string, unknown][]) {
   test(`a region declaration rejects ${field}`, () => {
     const { lists, build } = regionFixture();
     lists[1][field] = value;

@@ -21,13 +21,29 @@ export function Institution({ bic, onPick }: { bic: string; onPick: (route: Rout
   useEffect(() => {
     const leaving = new AbortController();
     setEntries(undefined);
-    fetch(`/latest/catalog/bics/${place}.json`, { signal: AbortSignal.any([leaving.signal, AbortSignal.timeout(10_000)]) })
+    fetch(`/latest/catalog/bics/${place}.json`, {
+      signal: AbortSignal.any([leaving.signal, AbortSignal.timeout(10_000)]),
+    })
       .then((response) => (response.ok ? response.json() : Promise.reject(response)))
-      .then(({ bics }) => setEntries(bics), () => leaving.signal.aborted || setEntries('failed'));
+      .then(
+        ({ bics }) => setEntries(bics),
+        () => leaving.signal.aborted || setEntries('failed'),
+      );
     return () => leaving.abort();
   }, [place, attempt]);
-  if (!entries) return <p className="none" role="status">{words.looking}</p>;
-  if (entries === 'failed') return <p className="none">{words.failed}<Button onClick={() => setAttempt(attempt + 1)}>{words.retry}</Button></p>;
+  if (!entries)
+    return (
+      <p className="none" role="status">
+        {words.looking}
+      </p>
+    );
+  if (entries === 'failed')
+    return (
+      <p className="none">
+        {words.failed}
+        <Button onClick={() => setAttempt(attempt + 1)}>{words.retry}</Button>
+      </p>
+    );
   const entry = entries.find((candidate) => candidate.bic === bic);
   return (
     <>
@@ -37,7 +53,14 @@ export function Institution({ bic, onPick }: { bic: string; onPick: (route: Rout
         <Fact label={words.swiftCode} values={entry ? [entry.bic] : []} />
         <Fact label="LEI" values={entry ? [entry.lei] : []} />
       </dl>
-      <ul className="rows"><li><Go to={{ place }} go={onPick}><b>{placeName(place, words)}</b><small>{words.region}</small></Go></li></ul>
+      <ul className="rows">
+        <li>
+          <Go to={{ place }} go={onPick}>
+            <b>{placeName(place, words)}</b>
+            <small>{words.region}</small>
+          </Go>
+        </li>
+      </ul>
     </>
   );
 }

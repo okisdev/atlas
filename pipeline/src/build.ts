@@ -9,9 +9,10 @@ import { buildPage } from './publish/page.ts';
 
 type Files = Map<string, string | Buffer>;
 
-const pathsIn = (directory: string) => (existsSync(directory) ? readdirSync(directory, { recursive: true, withFileTypes: true }) : [])
-  .filter((entry) => !entry.isDirectory())
-  .map((entry) => relative(directory, join(entry.parentPath, entry.name)).split(sep).join('/'));
+const pathsIn = (directory: string) =>
+  (existsSync(directory) ? readdirSync(directory, { recursive: true, withFileTypes: true }) : [])
+    .filter((entry) => !entry.isDirectory())
+    .map((entry) => relative(directory, join(entry.parentPath, entry.name)).split(sep).join('/'));
 
 /** Makes the directory hold exactly these files. */
 export function writeFiles(directory: string, files: Files) {
@@ -55,7 +56,9 @@ async function build(check: boolean) {
     for (const name of unclassified) console.log(`  ${name}`);
   }
   const { owners, brands } = source.directory;
-  console.log(`${lists.length} lists, ${brands.length} brands, ${owners.length} owners, ${brands.flatMap(({ domains }) => domains).length} domains, ${files.size} files.`);
+  console.log(
+    `${lists.length} lists, ${brands.length} brands, ${owners.length} owners, ${brands.flatMap(({ domains }) => domains).length} domains, ${files.size} files.`,
+  );
 }
 
 if (import.meta.main) {

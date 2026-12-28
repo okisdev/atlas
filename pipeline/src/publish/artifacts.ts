@@ -10,15 +10,22 @@ import { surge } from '../routing/surge.ts';
 import { mihomo } from '../routing/mihomo.ts';
 
 /** A list in the manifest, with the path of its file for each client. */
-interface ListEntry extends Pick<List, 'path' | 'title' | 'policy' | 'sni' | 'region' | 'subcategory'>, Record<Target, string> {}
+interface ListEntry
+  extends Pick<List, 'path' | 'title' | 'policy' | 'sni' | 'region' | 'subcategory'>, Record<Target, string> {}
 
 const targets = { surge, mihomo };
 const json = (value: unknown) => JSON.stringify(value, null, 2) + '\n';
 
 /** The catalog states a Chinese name only where it differs from the English one. */
-const catalogEntry = (icons: Map<string, Icon>) => ({ zh, zhHant, id, name, ...rest }: Owner) => ({
-  id, name, ...(zh !== name ? { zh } : {}), ...(icons.has(id) ? { icon: icons.get(id)!.path } : {}), ...rest,
-});
+const catalogEntry =
+  (icons: Map<string, Icon>) =>
+  ({ zh, zhHant, id, name, ...rest }: Owner) => ({
+    id,
+    name,
+    ...(zh !== name ? { zh } : {}),
+    ...(icons.has(id) ? { icon: icons.get(id)!.path } : {}),
+    ...rest,
+  });
 
 export function buildArtifacts({ directory, routing, subjects, bics, networks }: Source) {
   const files = new Map<string, string | Buffer>();
@@ -38,23 +45,40 @@ export function buildArtifacts({ directory, routing, subjects, bics, networks }:
     if (list.kind !== 'legacy') lists.push(entry);
   }
   const { types, owners, icons } = directory;
-  const services = directory.brands.map(({ id, name, zh, zhHant, owner, category, domains }): Service =>
-    ({ id, name, zh, zhHant, ...(owner ? { owner } : {}), category, ...routing.placements.get(id), domains }));
+  const services = directory.brands.map(({ id, name, zh, zhHant, owner, category, domains }): Service => ({
+    id,
+    name,
+    zh,
+    zhHant,
+    ...(owner ? { owner } : {}),
+    category,
+    ...routing.placements.get(id),
+    domains,
+  }));
   const describe = catalogEntry(icons);
-  files.set('catalog/services.json', json({
-    owners: owners.map(describe),
-    subcategories: routing.subcategories,
-    services: services.filter(({ domains }) => domains.length).map(describe),
-  }));
-  files.set('catalog/brands.json', json({
-    types,
-    owners: owners.map((owner) => (icons.has(owner.id) ? { ...owner, icon: icons.get(owner.id)!.path } : owner)),
-    brands: directory.brands.map(({ regions, ...brand }, index): Brand => ({ ...services[index], ...brand })),
-  }));
+  files.set(
+    'catalog/services.json',
+    json({
+      owners: owners.map(describe),
+      subcategories: routing.subcategories,
+      services: services.filter(({ domains }) => domains.length).map(describe),
+    }),
+  );
+  files.set(
+    'catalog/brands.json',
+    json({
+      types,
+      owners: owners.map((owner) => (icons.has(owner.id) ? { ...owner, icon: icons.get(owner.id)!.path } : owner)),
+      brands: directory.brands.map(({ regions, ...brand }, index): Brand => ({ ...services[index], ...brand })),
+    }),
+  );
   for (const [name, entries] of Object.entries(subjects)) files.set(`catalog/${name}.json`, json({ [name]: entries }));
   const { territories, notice } = bics;
   for (const [region, entries] of territories) {
-    files.set(`catalog/bics/${region}.json`, json({ notice, bics: [...entries].map(([bic, entry]) => ({ bic, ...entry })) }));
+    files.set(
+      `catalog/bics/${region}.json`,
+      json({ notice, bics: [...entries].map(([bic, entry]) => ({ bic, ...entry })) }),
+    );
   }
   files.set('catalog/calling-codes.json', json({ callingCodes: callingCodes() }));
   for (const { path, content } of icons.values()) files.set(path, content);

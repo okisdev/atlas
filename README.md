@@ -53,8 +53,10 @@ Check missing UTC dates before comparing windows. Service coverage uses the byte
 `data/` holds the facts, `pipeline/` checks them and writes the published files, and `web/` serves them. Edit `data/`, then run the build and tests from the repository root.
 
 ```sh
-pnpm build && pnpm test
+pnpm build && pnpm exec vp check && pnpm test
 ```
+
+`vp check` covers the format, the lint rules and the types of the code, which `vite.config.ts` sets for the whole repository. Add `--fix` to correct what it can. It leaves `data/` alone.
 
 The build writes everything under `/latest/` to `dist/latest/`, and removes what is no longer part of it. It takes the country and carrier networks from the address tables that `data/generated/networks/snapshot.json` pins, and downloads those once to `.cache/`. `web/public/latest` links to it, so the Worker serves it next to the page. Git ignores the generated files. Run `pnpm check` to verify an existing `dist/`. [Data format](data/README.md)
 

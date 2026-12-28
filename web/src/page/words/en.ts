@@ -3,7 +3,8 @@ import type { ComponentProps } from 'react';
 
 const number = new Intl.NumberFormat('en');
 const plural = new Intl.PluralRules('en');
-const count = (total: number, one: string, other: string) => `${number.format(total)} ${plural.select(total) === 'one' ? one : other}`;
+const count = (total: number, one: string, other: string) =>
+  `${number.format(total)} ${plural.select(total) === 'one' ? one : other}`;
 
 export const en = {
   /** Also the locale of dates, numbers and the names of territories. */
@@ -15,7 +16,8 @@ export const en = {
   /** Fonts of the script, when the Latin one does not cover it. */
   fonts: undefined as undefined | (() => Promise<unknown>),
   stack: ['Mokiea Sans', 'Helvetica Neue', 'Arial', 'sans-serif'] as string[],
-  description: 'A map of the brands, carriers, airlines and airports of every country. Look up who a domain, a phone number, a network code or an IP address belongs to.',
+  description:
+    'A map of the brands, carriers, airlines and airports of every country. Look up who a domain, a phone number, a network code or an IP address belongs to.',
 
   search: 'Search',
   hint: 'Country, brand, domain, phone or IP',
@@ -33,7 +35,8 @@ export const en = {
   kinds: 'Categories',
   types: 'Subcategories',
   empty: 'Nothing listed here yet.',
-  missing: 'No match. Try a country, a brand, a domain, a phone number, a calling code, a flight number, an airport, a SWIFT code, a network code, an AS number or an IP address.',
+  missing:
+    'No match. Try a country, a brand, a domain, a phone number, a calling code, a flight number, an airport, a SWIFT code, a network code, an AS number or an IP address.',
   region: 'Country or region',
   brands: (total: number) => count(total, 'brand', 'brands'),
   airports: (total: number) => count(total, 'airport', 'airports'),
@@ -79,13 +82,38 @@ export const en = {
   },
 
   kind: {
-    telecom: 'Telecom', travel: 'Travel', stay: 'Stays', money: 'Finance', food: 'Food and drink', shop: 'Shopping',
-    fun: 'Entertainment', software: 'Software', public: 'Public services', life: 'Daily life', other: 'Other',
+    telecom: 'Telecom',
+    travel: 'Travel',
+    stay: 'Stays',
+    money: 'Finance',
+    food: 'Food and drink',
+    shop: 'Shopping',
+    fun: 'Entertainment',
+    software: 'Software',
+    public: 'Public services',
+    life: 'Daily life',
+    other: 'Other',
   },
   /** Merchant types name what a payment was for. The map names who runs it. */
-  type: { telecom: 'Carriers', airline: 'Airlines', railway: 'Railways', streaming: 'Streaming', 'online-shopping': 'Online stores', parking: 'Parking and tolls' },
+  type: {
+    telecom: 'Carriers',
+    airline: 'Airlines',
+    railway: 'Railways',
+    streaming: 'Streaming',
+    'online-shopping': 'Online stores',
+    parking: 'Parking and tolls',
+  },
   /** Territories whose standard name is too long for a map. */
-  place: { hk: 'Hong Kong', mo: 'Macao', cn: 'Mainland China', cd: 'DR Congo', cg: 'Congo', mm: 'Myanmar', ps: 'Palestine', none: 'No region' },
+  place: {
+    hk: 'Hong Kong',
+    mo: 'Macao',
+    cn: 'Mainland China',
+    cd: 'DR Congo',
+    cg: 'Congo',
+    mm: 'Myanmar',
+    ps: 'Palestine',
+    none: 'No region',
+  },
 
   /** The text of the component library, which is English on its own. */
   kit: {} as NonNullable<ComponentProps<typeof KitProvider>['messages']>,

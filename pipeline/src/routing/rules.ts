@@ -19,7 +19,9 @@ export function validRule(rule: unknown) {
   if (typeof rule !== 'string' || /[\r\n]/.test(rule)) return false;
   const [type, value, option, ...extra] = rule.split(',');
   const spec = types.get(type);
-  return spec !== undefined && value !== undefined && spec.value.test(value) && option === spec.option && extra.length === 0;
+  return (
+    spec !== undefined && value !== undefined && spec.value.test(value) && option === spec.option && extra.length === 0
+  );
 }
 
 export function targetRule(target: Target, rule: string) {

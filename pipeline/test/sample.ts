@@ -20,10 +20,25 @@ export const empty = (): Files => ({
 export function load(files: Files) {
   const directory = mkdtempSync(join(tmpdir(), 'atlas-'));
   try {
-    for (const folder of ['brands', 'phones', 'carriers', 'airlines', 'airports', 'icons', 'generated/bics', 'generated/networks/countries', 'generated/networks/services', 'routing/services']) mkdirSync(join(directory, folder), { recursive: true });
+    for (const folder of [
+      'brands',
+      'phones',
+      'carriers',
+      'airlines',
+      'airports',
+      'icons',
+      'generated/bics',
+      'generated/networks/countries',
+      'generated/networks/services',
+      'routing/services',
+    ])
+      mkdirSync(join(directory, folder), { recursive: true });
     for (const [path, content] of Object.entries(files)) {
       mkdirSync(dirname(join(directory, path)), { recursive: true });
-      writeFileSync(join(directory, path), typeof content === 'string' || Buffer.isBuffer(content) ? content : JSON.stringify(content));
+      writeFileSync(
+        join(directory, path),
+        typeof content === 'string' || Buffer.isBuffer(content) ? content : JSON.stringify(content),
+      );
     }
     return loadSource(directory);
   } finally {
@@ -40,19 +55,41 @@ export function pngOf(side: number) {
 }
 
 const evidence = { sources: ['https://example.com/'], checked: '2026-12-27' };
-export const phone = (number: string, rest = {}) => ({ number, use: ['support'], source: 'https://example.com/', checked: '2026-12-22', ...rest });
+export const phone = (number: string, rest = {}) => ({
+  number,
+  use: ['support'],
+  source: 'https://example.com/',
+  checked: '2026-12-22',
+  ...rest,
+});
 export const airline = (rest = {}) => ({ iata: ['ZZ'], ...evidence, ...rest });
 export const carrier = (rest = {}) => ({ access: ['mobile'], ...evidence, ...rest });
 
-const brand = (type: string, name: string, zh = name, zhHant = zh) => ({ name, zh, zhHant, category: 'lifestyle', type });
+const brand = (type: string, name: string, zh = name, zhHant = zh) => ({
+  name,
+  zh,
+  zhHant,
+  category: 'lifestyle',
+  type,
+});
 
 /** A small data folder with something of every kind, which loads without an error. */
 export const sample = (): Files => ({
   ...empty(),
-  'types.json': ['shop', 'telecom', 'airline', 'airport', 'bank', 'app'].map((id) => ({ id, name: id, zh: id, zhHant: id })),
+  'types.json': ['shop', 'telecom', 'airline', 'airport', 'bank', 'app'].map((id) => ({
+    id,
+    name: id,
+    zh: id,
+    zhHant: id,
+  })),
   'owners.json': { uber: { name: 'Uber', zh: '优步', zhHant: '優步' } },
   'trades.json': { 家具: 'Furniture' },
-  'brands/ikea.json': { ...brand('shop', 'IKEA', '宜家'), about: '瑞典的家具', domains: ['ikea.example'], regions: ['se'] },
+  'brands/ikea.json': {
+    ...brand('shop', 'IKEA', '宜家'),
+    about: '瑞典的家具',
+    domains: ['ikea.example'],
+    regions: ['se'],
+  },
   'brands/muji.json': brand('shop', 'MUJI', '无印良品', '無印良品'),
   'brands/luckin.json': { ...brand('shop', 'Luckin Coffee', '瑞幸咖啡'), aliases: ['luckin'] },
   'brands/apple.json': { ...brand('shop', 'Apple', '苹果', '蘋果'), domains: ['apple.example'] },
@@ -71,9 +108,27 @@ export const sample = (): Files => ({
   'phones/cn.json': { icbc: [phone('95588')], apple: [phone('4006668800')] },
   'phones/hk.json': { 'hsbc-hk': [phone('22333000')] },
   'carriers/cn.json': { 'china-mobile': carrier({ plmns: ['46000'], asns: [9808] }) },
-  'carriers/hk.json': { smartone: carrier({ plmns: ['45406'] }), csl: carrier({ plmns: ['45400'] }), hkbn: carrier({ virtual: true, hosts: ['csl'] }) },
-  'airlines/hk.json': { 'cathay-pacific': airline({ iata: ['CX'], icao: ['CPA'] }), 'hk-express': airline({ iata: ['UO'], icao: ['HKE'] }) },
-  'airports/hk.json': { HKG: { icao: 'VHHH', type: 'hub', name: 'Hong Kong', zh: '香港', zhHant: '香港', city: { name: 'Hong Kong', zh: '香港', zhHant: '香港' }, position: [113.9145, 22.3089], brand: 'hkia' } },
+  'carriers/hk.json': {
+    smartone: carrier({ plmns: ['45406'] }),
+    csl: carrier({ plmns: ['45400'] }),
+    hkbn: carrier({ virtual: true, hosts: ['csl'] }),
+  },
+  'airlines/hk.json': {
+    'cathay-pacific': airline({ iata: ['CX'], icao: ['CPA'] }),
+    'hk-express': airline({ iata: ['UO'], icao: ['HKE'] }),
+  },
+  'airports/hk.json': {
+    HKG: {
+      icao: 'VHHH',
+      type: 'hub',
+      name: 'Hong Kong',
+      zh: '香港',
+      zhHant: '香港',
+      city: { name: 'Hong Kong', zh: '香港', zhHant: '香港' },
+      position: [113.9145, 22.3089],
+      brand: 'hkia',
+    },
+  },
   'generated/bics.json': { date: '2026-12-25' },
   'generated/bics/hk.json': { HSBCHKHH: { name: 'HSBC', lei: '2HI3YI5320L3RW6NJ957' } },
   'banks.json': { 'hsbc-hk': { bics: ['HSBCHKHH'] } },

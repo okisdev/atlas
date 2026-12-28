@@ -20,7 +20,9 @@ export function readTable(text: string): Row[] {
     if (end !== ',') rows.push([]);
   }
   const [names, ...cells] = rows;
-  return cells.filter((row) => row.length === names.length).map((row) => Object.fromEntries(names.map((name, index) => [name, row[index]])));
+  return cells
+    .filter((row) => row.length === names.length)
+    .map((row) => Object.fromEntries(names.map((name, index) => [name, row[index]])));
 }
 
 /** What the listing says about the airports of the directory, and the ones it has that the directory does not. */
@@ -32,17 +34,37 @@ export function compare(airports: Pick<Airport, 'iata' | 'icao' | 'region' | 'na
   const moved = [];
   for (const { iata, icao, region, name, position } of airports) {
     const row = byIata.get(iata) ?? byIcao.get(icao ?? '');
-    if (row?.scheduled_service !== 'yes' || row.type === 'closed') gone.push({ iata, region, name, now: row ? `${row.name}, ${row.type === 'closed' ? 'closed' : 'no scheduled flights'}` : null });
+    if (row?.scheduled_service !== 'yes' || row.type === 'closed')
+      gone.push({
+        iata,
+        region,
+        name,
+        now: row ? `${row.name}, ${row.type === 'closed' ? 'closed' : 'no scheduled flights'}` : null,
+      });
     if (!row) continue;
     const change: { icao?: [string | null, string]; region?: [string, string]; position?: [number[], number[]] } = {};
-    if ((row.icao_code || undefined) !== icao && /^[A-Z][A-Z0-9]{3}$/.test(row.icao_code)) change.icao = [icao ?? null, row.icao_code];
+    if ((row.icao_code || undefined) !== icao && /^[A-Z][A-Z0-9]{3}$/.test(row.icao_code))
+      change.icao = [icao ?? null, row.icao_code];
     if (row.iso_country.toLowerCase() !== region) change.region = [region, row.iso_country.toLowerCase()];
     const place = [Number(row.longitude_deg), Number(row.latitude_deg)];
     if (place.some((value, index) => Math.abs(value - position[index]) > near)) change.position = [position, place];
     if (Object.keys(change).length) moved.push({ iata, region, name, ...change });
   }
-  const missing = rows.filter((row) => row.iata_code && row.scheduled_service === 'yes' && row.type !== 'closed' && !listed.has(row.iata_code) && !listed.has(row.icao_code))
-    .map((row) => ({ iata: row.iata_code, icao: row.icao_code || null, region: row.iso_country.toLowerCase(), name: row.name }));
+  const missing = rows
+    .filter(
+      (row) =>
+        row.iata_code &&
+        row.scheduled_service === 'yes' &&
+        row.type !== 'closed' &&
+        !listed.has(row.iata_code) &&
+        !listed.has(row.icao_code),
+    )
+    .map((row) => ({
+      iata: row.iata_code,
+      icao: row.icao_code || null,
+      region: row.iso_country.toLowerCase(),
+      name: row.name,
+    }));
   return { gone, moved, missing };
 }
 
@@ -50,12 +72,16 @@ export function compare(airports: Pick<Airport, 'iata' | 'icao' | 'region' | 'na
 async function holders(codes: string[]) {
   const found = new Map<string, string | null>();
   const queue = [...codes];
-  await Promise.all(Array.from({ length: parallel }, async () => {
-    for (let code = queue.pop(); code; code = queue.pop()) {
-      const row = readRows(String(await download(codeSearch + code)), 3).find(([, name, iata]) => iata === code && name !== 'Metropolitan Area');
-      found.set(code, row ? `${row[0]}, ${row[1]}` : null);
-    }
-  }));
+  await Promise.all(
+    Array.from({ length: parallel }, async () => {
+      for (let code = queue.pop(); code; code = queue.pop()) {
+        const row = readRows(String(await download(codeSearch + code)), 3).find(
+          ([, name, iata]) => iata === code && name !== 'Metropolitan Area',
+        );
+        found.set(code, row ? `${row[0]}, ${row[1]}` : null);
+      }
+    }),
+  );
   return found;
 }
 
@@ -68,9 +94,18 @@ if (import.meta.main) {
   const added = await holders(missing.map(({ iata }) => iata));
   const chosen = airports.filter(({ region }) => regions.includes(region));
   const held = await holders(chosen.map(({ iata }) => iata));
-  console.log(JSON.stringify({
-    gone, moved,
-    missing: missing.filter(({ iata }) => added.get(iata)).map((airport) => ({ ...airport, holder: added.get(airport.iata) })),
-    holders: chosen.map(({ iata, name }) => ({ iata, name, holder: held.get(iata) })),
-  }, null, 2));
+  console.log(
+    JSON.stringify(
+      {
+        gone,
+        moved,
+        missing: missing
+          .filter(({ iata }) => added.get(iata))
+          .map((airport) => ({ ...airport, holder: added.get(airport.iata) })),
+        holders: chosen.map(({ iata, name }) => ({ iata, name, holder: held.get(iata) })),
+      },
+      null,
+      2,
+    ),
+  );
 }

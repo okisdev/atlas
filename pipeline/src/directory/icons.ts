@@ -8,7 +8,8 @@ export interface Icon {
 }
 
 const fileName = /^([a-z0-9]+(?:-[a-z0-9]+)*)(?:(?:\.mono)?\.(svg)|\.(png))$/;
-const active = /<(script|foreignObject|image|iframe|animate|set|a)\b|\son\w+\s*=|<!(DOCTYPE|ENTITY)|@import|url\(\s*['"]?(?!#)|href\s*=\s*['"](?!#)/i;
+const active =
+  /<(script|foreignObject|image|iframe|animate|set|a)\b|\son\w+\s*=|<!(DOCTYPE|ENTITY)|@import|url\(\s*['"]?(?!#)|href\s*=\s*['"](?!#)/i;
 const signature = Buffer.from('89504e470d0a1a0a', 'hex');
 const largest = 256;
 const settings = new Set(['shared.json', 'sources.json']);
@@ -20,7 +21,8 @@ function svgError(svg: string) {
 
 function pngError(png: Buffer) {
   if (png.length < 24 || !png.subarray(0, 8).equals(signature)) return 'must be a png';
-  if (Math.max(png.readUInt32BE(16), png.readUInt32BE(20)) > largest) return `must be at most ${largest} pixels on each side`;
+  if (Math.max(png.readUInt32BE(16), png.readUInt32BE(20)) > largest)
+    return `must be at most ${largest} pixels on each side`;
 }
 
 export function loadIcons(directory: string, { fail }: Checks) {
@@ -42,7 +44,8 @@ export function loadIcons(directory: string, { fail }: Checks) {
     icons.set(id, { path: `icons/${file}`, content });
   }
   const sources = read('sources.json');
-  for (const id of raster) if (!isOfficialSource(sources[id])) fail(`data/icons/sources.json: ${id} needs an https source`);
+  for (const id of raster)
+    if (!isOfficialSource(sources[id])) fail(`data/icons/sources.json: ${id} needs an https source`);
   for (const id of Object.keys(sources)) if (!raster.has(id)) fail(`data/icons/sources.json: ${id} has no png`);
   const own = new Set(icons.keys());
   for (const [id, from] of Object.entries(read('shared.json'))) {

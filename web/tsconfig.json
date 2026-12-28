@@ -4,7 +4,7 @@
     "module": "ESNext",
     "moduleResolution": "Bundler",
     "lib": ["ES2024", "DOM", "DOM.Iterable"],
-    "types": ["vite/client", "geojson"],
+    "types": ["vite-plus/client", "geojson"],
     "jsx": "react-jsx",
     "allowImportingTsExtensions": true,
     "noEmit": true,
@@ -12,5 +12,6 @@
     "resolveJsonModule": true,
     "strict": true
   },
-  "include": ["."]
+  "include": ["src"],
+  "exclude": ["src/worker"]
 }
