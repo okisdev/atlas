@@ -1,5 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
+import { loadSource } from '../src/load.ts';
+import { data } from '../src/paths.ts';
 import { load, sample } from './sample.ts';
 
 const hongKong = () => sample()['cities/hk.json']['hong-kong'];
@@ -45,3 +47,12 @@ for (const [name, change, message] of [
     assert.throws(() => load(files), message);
   });
 }
+
+test('a Traditional name keeps the characters that places are written with', () => {
+  const { cities } = loadSource(data).subjects;
+  const converted = cities.filter(({ zhHant }) => /[鬆裏裡佈巖羣峯]/.test(zhHant));
+  assert.deepEqual(
+    converted.map(({ id, zhHant }) => `${id} ${zhHant}`),
+    [],
+  );
+});

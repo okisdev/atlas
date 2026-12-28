@@ -22,7 +22,7 @@
   "bukittinggi": {"name":"Bukittinggi","zh":"武吉丁宜","zhHant":"武吉丁宜","subdivision":"SB","position":[100.3615,-0.3031],"wikidata":"Q7248"},
   "buol": {"name":"Buol","zh":"布奥尔","zhHant":"布奧爾","subdivision":"ST","position":[121.3543,1.0105],"wikidata":"Q15813"},
   "cilacap": {"name":"Cilacap","zh":"芝拉扎","zhHant":"芝拉扎","subdivision":"JT","position":[109.0154,-7.7188],"wikidata":"Q12478970"},
-  "cirebon": {"name":"Cirebon","zh":"井里汶","zhHant":"井裡汶","subdivision":"JB","position":[108.5666,-6.7333],"wikidata":"Q10395"},
+  "cirebon": {"name":"Cirebon","zh":"井里汶","zhHant":"井里汶","subdivision":"JB","position":[108.5666,-6.7333],"wikidata":"Q10395"},
   "denpasar": {"name":"Denpasar","zh":"登巴萨","zhHant":"丹帕沙","subdivision":"BA","position":[115.22,-8.65],"wikidata":"Q11506"},
   "dumai": {"name":"Dumai","zh":"杜迈","zhHant":"杜邁","subdivision":"RI","position":[101.45,1.6667],"wikidata":"Q7782"},
   "ende": {"name":"Ende","zh":"英德","zhHant":"英德","subdivision":"NT","position":[121.6489,-8.8623],"wikidata":"Q1340301"},
@@ -70,7 +70,7 @@
   "palu": {"name":"Palu","zh":"帕卢","zhHant":"帕盧","subdivision":"ST","position":[119.833,-0.907],"wikidata":"Q15826"},
   "pangkalpinang": {"name":"Pangkalpinang","zh":"邦加槟港","zhHant":"邦加檳港","subdivision":"BB","position":[106.15,-2.08],"wikidata":"Q8179"},
   "parepare": {"name":"Parepare","zh":"巴里巴里","zhHant":"巴里巴里","subdivision":"SN","position":[119.6333,-4.0167],"wikidata":"Q14636"},
-  "pasuruan": {"name":"Pasuruan","zh":"岩望","zhHant":"巖望","subdivision":"JI","position":[112.9,-7.6296],"wikidata":"Q11449"},
+  "pasuruan": {"name":"Pasuruan","zh":"岩望","zhHant":"岩望","subdivision":"JI","position":[112.9,-7.6296],"wikidata":"Q11449"},
   "pati": {"name":"Pati","zh":"巴蒂","zhHant":"帕蒂","subdivision":"JT","position":[111.0347,-6.7415],"wikidata":"Q4135102"},
   "pekanbaru": {"name":"Pekanbaru","zh":"北干巴鲁","zhHant":"北干巴魯","subdivision":"RI","position":[101.4231,0.5669],"wikidata":"Q7786"},
   "pematangsiantar": {"name":"Pematangsiantar","zh":"先达","zhHant":"先達","subdivision":"SU","position":[99.0615,2.9614],"wikidata":"Q5979"},
@@ -118,5 +118,5 @@
   "waingapu": {"name":"Waingapu","zh":"瓦英阿普","zhHant":"瓦英阿普","subdivision":"NT","position":[120.253,-9.6582],"wikidata":"Q781361"},
   "wamena": {"name":"Wamena","zh":"瓦梅纳","zhHant":"瓦梅納","subdivision":"PA","position":[138.9511,-4.0975],"wikidata":"Q2307531"},
   "watampone": {"name":"Watampone","zh":"瓦坦波尼","zhHant":"瓦坦波尼","subdivision":"SN","position":[120.3334,-4.5328],"wikidata":"Q984451"},
-  "yogyakarta": {"name":"Yogyakarta","zh":"新日惹","zhHant":"新日惹","subdivision":"YO","position":[110.375,-7.78],"wikidata":"Q7568"}
+  "yogyakarta": {"name":"Yogyakarta","zh":"日惹","zhHant":"日惹","subdivision":"YO","position":[110.375,-7.78],"wikidata":"Q7568"}
 }

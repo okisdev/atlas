@@ -45,7 +45,7 @@
   "kasaji": {"name":"Kasaji","zh":"卡萨吉","zhHant":"卡薩吉","subdivision":"KA","position":[23.45,-10.3662]},
   "kasangulu": {"name":"Kasangulu","zh":"卡桑古卢","zhHant":"卡桑古盧","subdivision":"BC","position":[15.18,-4.5796],"wikidata":"Q3193663"},
   "kasongo": {"name":"Kasongo","zh":"卡松戈","zhHant":"卡松戈","subdivision":"MA","position":[26.66,-4.45],"wikidata":"Q587152"},
-  "kasongo-lunda": {"name":"Kasongo-Lunda","zh":"卡松戈-隆达","zhHant":"卡鬆戈-隆達","subdivision":"BN","position":[16.83,-6.4796],"wikidata":"Q3193717"},
+  "kasongo-lunda": {"name":"Kasongo-Lunda","zh":"卡松戈-隆达","zhHant":"卡松戈-隆達","subdivision":"BN","position":[16.83,-6.4796],"wikidata":"Q3193717"},
   "kenge": {"name":"Kenge","zh":"根盖","zhHant":"根蓋","subdivision":"BN","position":[16.8999,-4.8296],"wikidata":"Q186056"},
   "kikwit": {"name":"Kikwit","zh":"基奎特","zhHant":"基奎特","subdivision":"BN","position":[18.85,-5.03],"wikidata":"Q261887"},
   "kimpese": {"name":"Kimpese","zh":"金佩塞","zhHant":"金佩塞","subdivision":"BC","position":[14.4333,-5.5496],"wikidata":"Q2589060"},

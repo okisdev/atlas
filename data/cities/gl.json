@@ -1,7 +1,7 @@
 {
   "aasiaat": {"name":"Aasiaat","zh":"阿西亚特","zhHant":"阿西亞特","position":[-52.8694,68.7097],"wikidata":"Q211218"},
   "ilulissat": {"name":"Ilulissat","zh":"伊卢利萨特","zhHant":"伊盧利薩特","subdivision":"QA","position":[-51.1,69.2167],"wikidata":"Q191047"},
-  "ittoqqortoormiit": {"name":"Ittoqqortoormiit","zh":"斯科斯比松","zhHant":"斯科斯比鬆","subdivision":"SM","position":[-21.9667,70.4834],"wikidata":"Q321279"},
+  "ittoqqortoormiit": {"name":"Ittoqqortoormiit","zh":"斯科斯比松","zhHant":"斯科斯比松","subdivision":"SM","position":[-21.9667,70.4834],"wikidata":"Q321279"},
   "kangerlussuaq": {"name":"Kangerlussuaq","zh":"康埃卢苏阿克","zhHant":"康埃盧蘇阿克","subdivision":"QE","position":[-50.7099,67.0141],"wikidata":"Q1007098"},
   "kangersuatsiaq": {"name":"Kangersuatsiaq","zh":"康尔苏亚克","zhHant":"康爾蘇亞克","position":[-55.5491,72.3796],"wikidata":"Q2086923"},
   "kullorsuaq": {"name":"Kullorsuaq","zh":"库洛苏克","zhHant":"庫洛索格","position":[-57.225,74.5781],"wikidata":"Q669016"},
