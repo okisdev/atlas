@@ -1,0 +1,15 @@
+{
+  "name": "Econo Lodge",
+  "zh": "Econo Lodge",
+  "zhHant": "Econo Lodge",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的经济酒店",
+  "domains": [
+    "econolodge.com"
+  ],
+  "statements": [
+    "^ECONO ?LODGE"
+  ]
+}

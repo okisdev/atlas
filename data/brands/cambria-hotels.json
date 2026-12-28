@@ -1,0 +1,15 @@
+{
+  "name": "Cambria Hotels",
+  "zh": "Cambria Hotels",
+  "zhHant": "Cambria Hotels",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的高端酒店",
+  "domains": [
+    "cambriahotels.com"
+  ],
+  "statements": [
+    "^CAMBRIA HOTEL"
+  ]
+}

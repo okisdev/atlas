@@ -1,0 +1,15 @@
+{
+  "name": "Sleep Inn",
+  "zh": "Sleep Inn",
+  "zhHant": "Sleep Inn",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的中端酒店",
+  "domains": [
+    "sleepinn.com"
+  ],
+  "statements": [
+    "^SLEEP INN"
+  ]
+}

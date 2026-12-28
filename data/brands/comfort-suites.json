@@ -1,0 +1,15 @@
+{
+  "name": "Comfort Suites",
+  "zh": "Comfort Suites",
+  "zhHant": "Comfort Suites",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的套房酒店",
+  "domains": [
+    "comfortsuites.com"
+  ],
+  "statements": [
+    "^COMFORT SUITES"
+  ]
+}

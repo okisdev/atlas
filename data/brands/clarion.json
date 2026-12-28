@@ -1,0 +1,15 @@
+{
+  "name": "Clarion",
+  "zh": "Clarion",
+  "zhHant": "Clarion",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的中端酒店",
+  "domains": [
+    "clarionhotel.com"
+  ],
+  "statements": [
+    "^CLARION (INN|HOTEL|SUITES|POINTE)"
+  ]
+}

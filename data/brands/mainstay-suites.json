@@ -1,0 +1,15 @@
+{
+  "name": "MainStay Suites",
+  "zh": "MainStay Suites",
+  "zhHant": "MainStay Suites",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的长住酒店",
+  "domains": [
+    "mainstaysuites.com"
+  ],
+  "statements": [
+    "^MAINSTAY SUITES"
+  ]
+}

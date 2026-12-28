@@ -1,0 +1,15 @@
+{
+  "name": "Rodeway Inn",
+  "zh": "Rodeway Inn",
+  "zhHant": "Rodeway Inn",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的经济酒店",
+  "domains": [
+    "rodewayinn.com"
+  ],
+  "statements": [
+    "^RODEWAY INN"
+  ]
+}

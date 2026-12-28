@@ -18,6 +18,8 @@ export interface Group {
   spider: string;
   /** A crawl with fewer hotels was cut short. */
   least: number;
+  /** Every crawl misses some hotels, so that all within reach count together. */
+  joined?: boolean;
   brands: Record<string, string>;
   /** What the crawl calls the brand of a hotel. */
   brandOf: (properties: Properties) => string | undefined;
@@ -29,6 +31,8 @@ export interface Group {
   sold?: string[];
   /** Tests and hotels of others, by their names. */
   left?: RegExp;
+  /** The crawl gives no page of the hotel itself. */
+  pageless?: boolean;
   /** The language in the address of a page, and what stands there for English. */
   local?: [language: RegExp, english: string];
   /** Hotels that the site puts in the wrong territory. */
@@ -312,6 +316,37 @@ export const groups: Group[] = [
       waterwalk: 'waterwalk',
     },
   },
+  {
+    spider: 'choice_hotels',
+    least: 6500,
+    joined: true,
+    pageless: true,
+    brandOf: brandField,
+    /* The crawl misses most of WoodSpring. */
+    sold: ['Circus Circus', 'El Cid', 'Home', 'Penn', 'SSAW', 'Stopover', 'Westgate', 'WoodSpring Suites'],
+    brands: {
+      'Ascend Hotel Collection': 'ascend-hotel-collection',
+      'Cambria Hotel': 'cambria-hotels',
+      Clarion: 'clarion',
+      'Comfort Inn': 'comfort-inn',
+      'Comfort Suites': 'comfort-suites',
+      Country: 'country-inn-suites',
+      'Econo Lodge': 'econo-lodge',
+      Everhome: 'everhome-suites',
+      'MainStay Suites': 'mainstay-suites',
+      'Park Inn': 'radisson-americas',
+      'Park Plaza': 'radisson-americas',
+      'Quality Inn': 'quality-inn',
+      Radisson: 'radisson-americas',
+      'Radisson Blu': 'radisson-americas',
+      'Radisson Individuals': 'radisson-americas',
+      'Radisson RED': 'radisson-americas',
+      RocketFuel: 'choice-hotels',
+      'Rodeway Inn': 'rodeway-inn',
+      'Sleep Inn': 'sleep-inn',
+      'Suburban Extended Stay Hotel': 'suburban-studios',
+    },
+  },
 ];
 
 const tidy = (text: string) =>
@@ -349,6 +384,7 @@ export function hotelsOf(
     sold = [],
     left,
     local,
+    pageless,
     moved = {},
     placed = {},
   }: Omit<Group, 'spider' | 'least'>,
@@ -368,10 +404,11 @@ export function hotelsOf(
       unknown.add(called ?? name);
       continue;
     }
-    const url = local ? properties.website!.replace(...local) : properties.website!;
+    const page = pageless ? undefined : properties.website;
+    const url = page && local ? page.replace(...local) : page;
     const region = moved[id] ?? regionOf(properties);
     if (!geometry || !region || !name || name.includes('${')) {
-      unread.push(url);
+      unread.push(url ?? id);
       continue;
     }
     const spelled = (text: string) => text.toLowerCase().replaceAll(/[^a-z]/g, '');
@@ -390,11 +427,15 @@ export function hotelsOf(
         city: tidy(properties['addr:city'] ?? cityIn(full)) || name,
         ...(address ? { address: tidy(address) } : {}),
         ...(phone ? { phone: tidy(phone) } : {}),
-        url,
+        ...(url ? { url } : {}),
         position: placed[id] ?? [round(longitude), round(latitude)],
       },
     });
   }
+  /* `Comfort Inn` alone does not tell one from another. */
+  const names = Map.groupBy(found.values(), ({ hotel }) => hotel.name);
+  for (const { hotel } of [...names.values()].filter(({ length }) => length > 1).flat())
+    if (!hotel.name.includes(hotel.city.split(',')[0])) hotel.name += ` ${hotel.city}`;
   const hotels: Hotels = new Map();
   for (const { brand, hotel } of [...found.values()].sort((a, b) => a.hotel.id.localeCompare(b.hotel.id, 'en')))
     hotels.set(brand, [...(hotels.get(brand) ?? []), hotel]);
@@ -406,7 +447,7 @@ export const fileText = (hotels: Hotel[]) =>
   `{\n${hotels.map(({ id, ...hotel }) => `  ${JSON.stringify(id)}: ${JSON.stringify(hotel)}`).join(',\n')}\n}\n`;
 
 /** The newest complete crawl, with what the shorter ones after it say about its hotels and new ones. */
-async function newest({ spider, least }: Group) {
+async function newest({ spider, least, joined }: Group) {
   const history: { run_id: string }[] = JSON.parse(String(await download(runs)));
   const recent = history.map(({ run_id }) => run_id).toSorted((a, b) => b.localeCompare(a));
   const known = new Set<string | undefined>();
@@ -420,8 +461,9 @@ async function newest({ spider, least }: Group) {
     const more = features.filter(({ properties }) => !known.has(idOf(properties)));
     found.push(...more);
     for (const { properties } of more) known.add(idOf(properties));
-    if (features.length >= least) return { run, features: found };
+    if (!joined && features.length >= least) return { run, features: found };
   }
+  if (joined && found.length >= least) return { run: recent[0], features: found };
   throw new Error(`${spider}: none of the last ${tries} crawls is complete`);
 }
 

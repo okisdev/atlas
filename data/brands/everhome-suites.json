@@ -1,0 +1,12 @@
+{
+  "name": "Everhome Suites",
+  "zh": "Everhome Suites",
+  "zhHant": "Everhome Suites",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的长住酒店",
+  "statements": [
+    "^EVERHOME SUITES"
+  ]
+}
