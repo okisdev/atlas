@@ -1,10 +1,10 @@
 import type {
   Airport,
   OrganizationKind,
+  Station,
   PageBrand as Brand,
   PageCity as City,
   PageDirectory as Directory,
-  PageStation as Station,
 } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
@@ -37,20 +37,20 @@ import {
   cityMark,
   emergencyOf,
   isAt,
-  isTerritoryItself,
   NOWHERE,
   operators,
   placeName,
   sizeOf,
-  stationsAt,
+  stationsIn,
   typeName,
 } from './directory.ts';
 import type { Asked } from './address.tsx';
+import { StationRow, StationRows } from './stations.tsx';
 import { OrganizationRows } from './organizations.tsx';
-import { type Shop, StoreList } from './stores.tsx';
+import { type Shop, StoreList, useMore } from './stores.tsx';
 import { GroupBrands, hotelCounts, HotelList, type Stay } from './hotels.tsx';
 import { AIRPORT, ALL_KINDS, kindOf, ORGANIZATIONS, PUBLIC, RAILWAY, TRAVEL, type Kind } from './kinds.ts';
-import { AirportIcon, Flag, KindIcon, StationIcon } from './icons.tsx';
+import { AirportIcon, Flag, KindIcon } from './icons.tsx';
 import { useWords } from './language.ts';
 import { Mark, Sign } from './mark.tsx';
 import { None } from './none.tsx';
@@ -249,7 +249,7 @@ export function Kinds({ directory, route, go }: Shared) {
     const runs = operators(directory);
     for (const brand of directory.brands) if (isAt(brand, place) && !runs.has(brand.id)) count(kindOf(brand), 1);
     for (const { kind } of ORGANIZATIONS) count(PUBLIC, organizationsIn(directory, kind, place));
-    count(TRAVEL, airportsAt(directory, place).length + stationsAt(directory, place).length);
+    count(TRAVEL, airportsAt(directory, place).length + stationsIn(directory, place));
     return totals;
   }, [directory, place]);
   return (
@@ -287,21 +287,6 @@ export function Kinds({ directory, route, go }: Shared) {
 
 const cityRoute = ({ id, region }: City): Route => ({ place: region, city: id });
 const airportRoute = ({ region, iata }: Airport): Route => ({ place: region, kind: TRAVEL.id, airport: iata });
-function StationRow({ station, go }: { station: Station; go: Shared['go'] }) {
-  const words = useWords();
-  return (
-    <li>
-      <Go to={{ place: station.region, station: station.id }} go={go}>
-        <i aria-hidden>
-          <StationIcon station={station} />
-        </i>
-        <b>{station[words.field]}</b>
-        <small>{station.code}</small>
-      </Go>
-    </li>
-  );
-}
-
 function AirportRow({ airport, go }: { airport: Airport; go: Shared['go'] }) {
   const words = useWords();
   return (
@@ -324,7 +309,7 @@ export const FEW = 8;
 const organizationsIn = ({ organizations }: Directory, kind: OrganizationKind, place: string | undefined) =>
   place ? (organizations[kind][place] ?? 0) : Object.values(organizations[kind]).reduce((sum, total) => sum + total, 0);
 
-export function Listing({ directory, route, go, kind }: Shared & { kind: Kind }) {
+export function Listing({ directory, route, go, kind, stops }: Shared & { kind: Kind; stops: Asked<Station[]> }) {
   const { place, type } = route;
   const words = useWords();
   const members = useMemo(() => {
@@ -340,15 +325,7 @@ export function Listing({ directory, route, go, kind }: Shared & { kind: Kind })
         : [],
     [directory, kind, place, type, words],
   );
-  /** Those of the largest cities come first. */
-  const stations = useMemo(() => {
-    if (kind !== TRAVEL || (type && type !== RAILWAY)) return [];
-    const people = new Map(directory.cities.map(({ id, population }) => [id, population ?? 0]));
-    const size = ({ city }: Station) => people.get(city ?? '') ?? 0;
-    return stationsAt(directory, place).toSorted(
-      (a, b) => size(b) - size(a) || a[words.field].localeCompare(b[words.field], words.tag),
-    );
-  }, [directory, kind, place, type, words]);
+  const stations = kind === TRAVEL && (!type || type === RAILWAY) ? stationsIn(directory, place) : 0;
   const sets = useMemo(
     () =>
       ORGANIZATIONS.filter((set) => kind === PUBLIC && (!type || type === set.type))
@@ -358,7 +335,7 @@ export function Listing({ directory, route, go, kind }: Shared & { kind: Kind })
   );
   const groups = useMemo(() => {
     const byType = new Map<string, Brand[]>();
-    if (stations.length) byType.set(RAILWAY, []);
+    if (stations) byType.set(RAILWAY, []);
     if (airports.length) byType.set(AIRPORT, []);
     for (const { set } of sets) byType.set(set.type, []);
     for (const brand of members) byType.set(brand.type ?? '', [...(byType.get(brand.type ?? '') ?? []), brand]);
@@ -380,7 +357,7 @@ export function Listing({ directory, route, go, kind }: Shared & { kind: Kind })
           note={[
             shown.length > 0 && words.brands(shown.length),
             airports.length > 0 && words.airports(airports.length),
-            stations.length > 0 && words.stations(stations.length),
+            stations > 0 && words.stations(stations),
             ...sets.map(({ set, total }) => words.organizations[set.kind](total)),
           ]
             .filter(Boolean)
@@ -467,20 +444,16 @@ export function Listing({ directory, route, go, kind }: Shared & { kind: Kind })
                   go={go}
                 />
               ))}
-            {id === RAILWAY &&
-              stations
-                .slice(0, type || stations.length <= FEW + 1 ? undefined : FEW)
-                .map((station) => <StationRow key={station.id} station={station} go={go} />)}
-            {id === RAILWAY && !type && stations.length > FEW + 1 && (
-              <li>
-                <Go to={{ place, kind: kind.id, type: RAILWAY }} go={go}>
-                  <i aria-hidden>
-                    <EllipsisIcon />
-                  </i>
-                  <b>{words.stations(stations.length)}</b>
-                  <ChevronRightIcon />
-                </Go>
-              </li>
+            {id === RAILWAY && stations > 0 && (
+              <StationRows
+                key={place}
+                asked={stops}
+                total={stations}
+                whole={Boolean(type)}
+                place={place}
+                directory={directory}
+                go={go}
+              />
             )}
           </ul>
         </section>
@@ -710,39 +683,6 @@ export function AirportCard({ directory, go, airport }: Pick<Shared, 'directory'
   );
 }
 
-export function StationCard({ directory, go, station }: Pick<Shared, 'directory' | 'go'> & { station: Station }) {
-  const words = useWords();
-  const { region, code, local, position } = station;
-  const title = station[words.field];
-  const city = directory.cities.find(({ id }) => id === station.city);
-  return (
-    <>
-      <Head
-        title={title}
-        mark={
-          <Sign>
-            <StationIcon station={station} />
-          </Sign>
-        }
-        note={[local, station.name, placeName(region, words)]
-          .filter((part, index, all) => part && part !== title && all.indexOf(part) === index)
-          .join(' · ')}
-        back={{ place: region, kind: TRAVEL.id, type: RAILWAY }}
-        go={go}
-      />
-      <dl className="facts">
-        <Fact sign={<BoardingPassIcon />} label={words.stationCode} values={code ? [code] : []} />
-        <Fact sign={<MapPinIcon />} label={words.position} values={[position.toReversed().join(', ')]} />
-      </dl>
-      {city && !isTerritoryItself(city) && (
-        <ul className="rows">
-          <CityRow city={city} go={go} />
-        </ul>
-      )}
-    </>
-  );
-}
-
 /** The time of day in a zone, which moves on with the clock. */
 function useClock(timezone: string | undefined, tag: string) {
   const [now, setNow] = useState(() => new Date());
@@ -758,7 +698,12 @@ function useClock(timezone: string | undefined, tag: string) {
     : undefined;
 }
 
-export function CityCard({ directory, go, city }: Pick<Shared, 'directory' | 'go'> & { city: City }) {
+export function CityCard({
+  directory,
+  go,
+  city,
+  stops,
+}: Pick<Shared, 'directory' | 'go'> & { city: City; stops: Asked<Station[]> }) {
   const words = useWords();
   const { region, position, timezone, population } = city;
   const time = useClock(timezone, words.tag);
@@ -766,7 +711,8 @@ export function CityCard({ directory, go, city }: Pick<Shared, 'directory' | 'go
   const airports = directory.airports
     .filter((airport) => airport.city.id === city.id)
     .sort((a, b) => sizeOf(a) - sizeOf(b));
-  const stations = directory.stations.filter((station) => station.city === city.id);
+  const stations = stops.value?.filter((station) => station.city === city.id) ?? [];
+  const { shown, more } = useMore(stations.length);
   return (
     <>
       <Head
@@ -792,9 +738,10 @@ export function CityCard({ directory, go, city }: Pick<Shared, 'directory' | 'go
           {airports.map((airport) => (
             <AirportRow key={airport.iata} airport={airport} go={go} />
           ))}
-          {stations.map((station) => (
+          {stations.slice(0, shown).map((station) => (
             <StationRow key={station.id} station={station} go={go} />
           ))}
+          {more && <li>{more}</li>}
         </ul>
       )}
     </>

@@ -3,6 +3,7 @@ import type {
   OrganizationNames,
   PageBrand as Brand,
   PageDirectory as Directory,
+  StationNames,
 } from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../lookup/address.ts';
 import { originOf, readNumbers } from '../lookup/numbers.ts';
@@ -13,6 +14,7 @@ import { type Hit, START, WHOLE, WORD } from './hit.ts';
 import { brandKey, brandRoute, placeKey } from './names.ts';
 import { isNamed, organizationHits } from './organizations.ts';
 import type { Entry } from './read.ts';
+import { stationHits } from './stations.ts';
 import { marked } from './text.ts';
 
 export interface Files {
@@ -20,6 +22,7 @@ export interface Files {
   readNumberTable: ReadTable;
   institutionsAt: (place: string) => Promise<Entry[]>;
   organizationNames: (kind: OrganizationKind) => Promise<OrganizationNames[]>;
+  stationNames: () => Promise<StationNames[]>;
 }
 /** What a file has to say about the text. A span over too many files is `wide`. */
 export type Live = Hit[] | 'wide';
@@ -54,7 +57,7 @@ export const isAddress = (text: string) => Boolean(readAddress(bare(text)) ?? re
 /** Answers that need a file: who has an address or a part of one, and who holds a SWIFT code that no brand has. */
 export function liveReader(
   directory: Directory,
-  { readTable, readNumberTable, institutionsAt, organizationNames }: Files,
+  { readTable, readNumberTable, institutionsAt, organizationNames, stationNames }: Files,
 ) {
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
   const behind = ({ service, carrier }: Holder) =>
@@ -152,11 +155,14 @@ export function liveReader(
         }
       : undefined;
     const named = isNamed(query)
-      ? ORGANIZATIONS.map(
-          ({ kind }) =>
-            async () =>
-              organizationHits(kind, await organizationNames(kind), query),
-        )
+      ? [
+          async () => stationHits(await stationNames(), query),
+          ...ORGANIZATIONS.map(
+            ({ kind }) =>
+              async () =>
+                organizationHits(kind, await organizationNames(kind), query),
+          ),
+        ]
       : [];
     const asked = [holders, ...named].filter((read) => read !== undefined);
     if (asked.length) return async () => (await Promise.all(asked.map((read) => read()))).flat();

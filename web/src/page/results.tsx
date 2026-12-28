@@ -47,7 +47,7 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
     const city = directory.cities.find(({ id }) => id === station.city);
     return {
       icon: <StationIcon station={station} />,
-      title: station[words.field],
+      title: writtenName(station, words),
       what: station.code ?? words.station,
       code: station.code ? true : undefined,
       where: city && !isTerritoryItself(city) ? city[words.field] : place(station.region),

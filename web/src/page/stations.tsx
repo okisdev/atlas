@@ -1,0 +1,116 @@
+import { BoardingPassIcon, ChevronRightIcon, EllipsisIcon, MapPinIcon } from '@mokiea/react/icon';
+import type { Station } from 'atlas-pipeline/formats';
+import { type Asked, Waiting } from './address.tsx';
+import { isTerritoryItself, placeName } from './directory.ts';
+import { StationIcon } from './icons.tsx';
+import { RAILWAY, TRAVEL } from './kinds.ts';
+import { useWords } from './language.ts';
+import { Sign } from './mark.tsx';
+import { None } from './none.tsx';
+import { CityRow, Fact, FEW, Go, Head, type Shared } from './panel.tsx';
+import { useMore } from './stores.tsx';
+
+export function StationRow({ station, city, go }: { station: Station; city?: string; go: Shared['go'] }) {
+  const words = useWords();
+  return (
+    <li>
+      <Go to={{ place: station.region, station: station.id }} go={go}>
+        <i aria-hidden>
+          <StationIcon station={station} />
+        </i>
+        <b>{station[words.field]}</b>
+        <small>{station.code ?? city}</small>
+      </Go>
+    </li>
+  );
+}
+
+/** The stations of a place, the best known first. A list among others shows a few and leads to the rest. */
+export function StationRows({
+  asked,
+  total,
+  whole,
+  place,
+  directory,
+  go,
+}: Pick<Shared, 'directory' | 'go'> & { asked: Asked<Station[]>; total: number; whole: boolean; place: string }) {
+  const words = useWords();
+  const { shown: most, more } = useMore(total);
+  if (!asked.value)
+    return (
+      <li>
+        <Waiting {...asked} />
+      </li>
+    );
+  const listed = asked.value;
+  const shown = listed.slice(0, whole ? most : total <= FEW + 1 ? undefined : FEW);
+  const cities = new Map(directory.cities.map((city) => [city.id, city]));
+  return (
+    <>
+      {shown.map((station) => {
+        const city = cities.get(station.city ?? '');
+        return (
+          <StationRow
+            key={station.id}
+            station={station}
+            city={city && !isTerritoryItself(city) ? city[words.field] : undefined}
+            go={go}
+          />
+        );
+      })}
+      {whole && more && <li>{more}</li>}
+      {!whole && shown.length < listed.length && (
+        <li>
+          <Go to={{ place, kind: TRAVEL.id, type: RAILWAY }} go={go}>
+            <i aria-hidden>
+              <EllipsisIcon />
+            </i>
+            <b>{words.stations(total)}</b>
+            <ChevronRightIcon />
+          </Go>
+        </li>
+      )}
+    </>
+  );
+}
+
+export function StationCard({
+  directory,
+  go,
+  id,
+  place,
+  asked,
+}: Pick<Shared, 'directory' | 'go'> & { id: string; place: string; asked: Asked<Station[]> }) {
+  const words = useWords();
+  const station = asked.value?.find((station) => station.id === id);
+  const title = station?.[words.field] ?? words.station;
+  const city = directory.cities.find((city) => city.id === station?.city);
+  return (
+    <>
+      <Head
+        title={title}
+        mark={<Sign>{station && <StationIcon station={station} />}</Sign>}
+        note={[station?.local, station?.name, placeName(place, words)]
+          .filter((part, index, all) => part && part !== title && all.indexOf(part) === index)
+          .join(' · ')}
+        back={{ place, kind: TRAVEL.id, type: RAILWAY }}
+        go={go}
+      />
+      {!asked.value ? (
+        <Waiting {...asked} />
+      ) : !station ? (
+        <None>{words.missing}</None>
+      ) : (
+        <dl className="facts">
+          <Fact sign={<BoardingPassIcon />} label={words.stationCode} values={station.code ? [station.code] : []} />
+          <Fact sign={<MapPinIcon />} label={words.position} values={[station.position.toReversed().join(', ')]} />
+        </dl>
+      )}
+      {city && !isTerritoryItself(city) && (
+        <ul className="rows">
+          <CityRow city={city} go={go} />
+        </ul>
+      )}
+    </>
+  );
+}

@@ -110,7 +110,7 @@
     "name": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
     "license": "CC0 1.0",
-    "use": "Chinese names and positions of universities and hospitals, Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/, catalog/stations.json, and the emergency numbers, sockets and side of the road in catalog/territories.json.",
+    "use": "Chinese names and positions of universities and hospitals, Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/, catalog/stations.json and catalog/stations/, and the emergency numbers, sockets and side of the road in catalog/territories.json.",
     "reads": ["https://query.wikidata.org/"]
   },
   {

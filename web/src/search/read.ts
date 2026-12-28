@@ -4,6 +4,8 @@ import type {
   Organization,
   OrganizationKind,
   OrganizationNames,
+  Station,
+  StationNames,
   Store,
 } from 'atlas-pipeline/formats';
 import type { ReadTable } from '../lookup/tables.ts';
@@ -59,6 +61,11 @@ export const organizationsAt = (kind: OrganizationKind, place: string) =>
   readFile<Record<string, Organization[]>>(`catalog/${kind}/${place}.json`).then((file) => file[kind]);
 export const organizationNames = (kind: OrganizationKind) =>
   readFile<Record<string, OrganizationNames[]>>(`catalog/${kind}/names.json`).then((file) => file[kind]);
+
+export const stationsAt = (place: string) =>
+  readFile<{ stations: Station[] }>(`catalog/stations/${place}.json`).then(({ stations }) => stations);
+export const stationNames = () =>
+  readFile<{ stations: StationNames[] }>('catalog/stations/names.json').then(({ stations }) => stations);
 
 export interface Entry extends Institution {
   bic: string;

@@ -5,6 +5,7 @@ import type { PageDirectory } from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../src/lookup/address.ts';
 import { holderAt } from '../src/lookup/tables.ts';
 import type { Hit } from '../src/search/hit.ts';
+import { ranked } from '../src/search/index.ts';
 import { organizationHits } from '../src/search/organizations.ts';
 import { type Live, liveReader } from '../src/search/live.ts';
 
@@ -14,6 +15,7 @@ const directory: PageDirectory = JSON.parse(readFileSync(new URL('../page.json',
 const asked: string[] = [];
 const { universities } = json('catalog/universities/names.json');
 const { hospitals } = json('catalog/hospitals/names.json');
+const { stations } = json('catalog/stations/names.json');
 const files = {
   readTable: async (name: string) => {
     asked.push(name);
@@ -24,11 +26,15 @@ const files = {
     asked.push(kind);
     return kind === 'hospitals' ? hospitals : universities;
   },
+  stationNames: async () => {
+    asked.push('stations');
+    return stations;
+  },
   institutionsAt: async (place: string) => json(`catalog/bics/${place}.json`).bics,
 };
 const live = liveReader(directory, files);
 const found = async (text: string): Promise<Live | undefined> => live(text)?.();
-const keys = async (text: string) => ((await found(text)) as Exclude<Live, 'wide'>).map(({ key }) => key);
+const keys = async (text: string) => ranked((await found(text)) as Hit[]).map(({ key }) => key);
 
 test('every letter of an address has an answer once it is one', async () => {
   for (const address of ['203.198.7.66', '8.8.8.8', '2001:db8:1:2:3:4:5:6', '2404:6800:4005::200e', '240e:1::1']) {
@@ -186,4 +192,22 @@ test('the names of every university are read within two frames', () => {
     ),
   );
   assert.ok(Math.max(...times) < 32, times.map((time) => time.toFixed(1)).join(' '));
+});
+
+test('a station is found by its name in every language, its code and its territory', async () => {
+  for (const [text, id] of [
+    ['北京南站', 'cn-vnp'],
+    ['vnp', 'cn-vnp'],
+    ['金鐘', 'hk-adm'],
+    ['admiralty station', 'hk-adm'],
+    ['서울역', 'kr-q20415'],
+    ['首尔站', 'kr-q20415'],
+    ['busan station korea', 'kr-q53118'],
+    ['台北車站', 'tw-q700588'],
+  ])
+    assert.ok((await keys(text)).slice(0, 3).includes(`station ${id}`), `${text}: ${(await keys(text)).join(', ')}`);
+  assert.deepEqual(
+    (await keys('station')).filter((key) => key.startsWith('station ')),
+    [],
+  );
 });

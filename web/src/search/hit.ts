@@ -2,9 +2,9 @@ import type {
   Airport,
   PageBrand as Brand,
   PageCity as City,
-  PageStation as Station,
   OrganizationKind,
   OrganizationNames,
+  StationNames,
 } from 'atlas-pipeline/formats';
 import type { Holder } from '../lookup/tables.ts';
 import type { Origin } from '../lookup/numbers.ts';
@@ -15,7 +15,7 @@ export type Subject =
   | { brand: Brand; place?: string }
   | { airport: Airport }
   | { city: City }
-  | { station: Station }
+  | { station: StationNames }
   | { place: string }
   | { kind: string; type?: string }
   /** An address, or the first of a network among those that an unfinished one can still become. */

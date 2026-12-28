@@ -109,6 +109,9 @@ export interface Station extends Names {
   position: [longitude: number, latitude: number];
   wikidata?: string;
 }
+/** What a search needs to know of a station. A Chinese name that repeats the English one is absent. */
+export type StationNames = Pick<Station, 'id' | 'region' | 'type' | 'code' | 'name' | 'local' | 'city'> &
+  Partial<Pick<Station, 'zh' | 'zhHant'>>;
 export interface Airport extends Names {
   iata: string;
   icao?: string;
@@ -283,15 +286,16 @@ export interface PageDirectory extends PageSubjects {
   stores: Record<string, Record<string, number>>;
   /** How many universities and hospitals each place has. */
   organizations: Record<OrganizationKind, Record<string, number>>;
+  /** How many stations each territory has. */
+  stations: Record<string, number>;
   /** The brands of a group with hotels, by the brand that stands for the group. */
   groups: Record<string, string[]>;
   books: Record<string, number>;
   /** How many address ranges each place has. */
   networks: Record<string, number>;
 }
-export type PageSubjects = { [Name in keyof Subjects]: WithoutEvidence<Subjects[Name][number]>[] };
+export type PageSubjects = { [Name in Exclude<keyof Subjects, 'stations'>]: WithoutEvidence<Subjects[Name][number]>[] };
 export type PageCity = PageSubjects['cities'][number];
-export type PageStation = PageSubjects['stations'][number];
 export interface PageBrand extends Pick<
   Brand,
   'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'

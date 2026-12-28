@@ -21,7 +21,7 @@ import {
 import * as Menu from '@mokiea/react/menu';
 import { Segmented } from '@mokiea/react/segmented';
 import { type ReactNode, useState } from 'react';
-import { BASE } from './directory.ts';
+import { BASE, stationsIn } from './directory.ts';
 import { useWords } from './language.ts';
 import { Sign } from './mark.tsx';
 import { Fact, Go, Head, type Shared } from './panel.tsx';
@@ -84,7 +84,7 @@ export function Files({ directory, go }: Shared) {
     ['carriers', RadioTowerIcon, directory.carriers.length, 'carriers.json'],
     ['airlines', PlaneIcon, directory.airlines.length, 'airlines.json'],
     ['airports', BuildingOfficeIcon, directory.airports.length, 'airports.json'],
-    ['stations', LocomotiveIcon, directory.stations.length, 'stations.json'],
+    ['stations', LocomotiveIcon, stationsIn(directory, undefined), 'stations/names.json'],
     ['cities', MapPinIcon, directory.cities.length, 'cities.json'],
     ['callingCodes', PhoneIcon, directory.callingCodes.length, 'calling-codes.json'],
     ['domains', GlobeIcon, directory.brands.reduce((total, { domains }) => total + domains.length, 0), 'services.json'],

@@ -101,16 +101,16 @@ The currencies come from the CLDR of Unicode, the numbers from Wikidata, checked
 
 ## Stations
 
-`catalog/stations.json` lists under `stations` railway stations of mainland China, the stations and light rail stops of the MTR, and the stations that the Shinkansen calls at.
+`catalog/stations/<region>.json` lists under `stations` the railway, metro and light rail stations of a territory, the best known first. `catalog/stations/names.json` holds the names of all of them for a search. `catalog/stations.json` holds only those with a code or a high speed train: railway stations of mainland China, the stations and light rail stops of the MTR, and the stations that the Shinkansen calls at.
 
-- `id` is unique in the file and permanent. It is the `region` and the code, `cn-vnp`, or the name where there is no code, `jp-tokyo`.
-- `code` is the telegraph code of China Railway, which its tickets are booked by, or the code of the MTR. Stations in Japan have none.
+- `id` is unique and permanent. It is the `region` and the code, `cn-vnp`, the name where there is no code, `jp-tokyo`, or the item in Wikidata, `kr-q20415`.
+- `code` is the telegraph code of China Railway, which its tickets are booked by, or the code of the MTR. Other stations have none.
 - `type` is `railway`, `metro` or `light-rail`.
-- `name`, `zh` and `zhHant` name the station and `local` is its Japanese name.
-- `city` is the `id` in `catalog/cities.json` of the city it is in, when that file lists it.
+- `name`, `zh` and `zhHant` name the station and `local` is its name where it stands, when that is neither English nor Chinese. A Chinese name that is not known repeats the English one.
+- `city` is the `id` in `catalog/cities.json` of the city it is in or next to, when that file lists it.
 - `position` is a longitude and a latitude, and `wikidata` its item in Wikidata.
 
-The stations come from Wikidata, which is free of copyright. A mainland station is listed when it sold tickets under the same name in December 2026. Wikidata has no code for about a third of those, so a station that is absent can still be open.
+The stations come from Wikidata, which is free of copyright. A railway station of mainland China is listed when it sold tickets under the same name in December 2026. Wikidata has no code for about a third of those, so a station that is absent can still be open. Elsewhere a station is listed when Wikidata says that it is in use, or gives it a code and no day on which it closed. Tram stops are left out. A station that several companies share is listed once.
 
 ## Cities
 

@@ -9,6 +9,7 @@ import { buildArtifacts } from './publish/artifacts.ts';
 import { buildNetworks } from './publish/networks.ts';
 import { buildNumbers } from './publish/numbers.ts';
 import { buildPage } from './publish/page.ts';
+import { stationFiles } from './stations.ts';
 import { readStores, storeFiles } from './stores.ts';
 
 type Files = Map<string, string | Buffer>;
@@ -57,6 +58,7 @@ async function build(check: boolean) {
     ...buildArtifacts(source),
     ...buildNumbers(source),
     ...Object.entries(source.organizations).flatMap(([name, entries]) => [...organizationFiles(name, entries)]),
+    ...stationFiles(source.stations),
     ...buildNetworks(source, { country, network, holder, place }),
   ]);
   const pageText = JSON.stringify(buildPage(source, stores, files));

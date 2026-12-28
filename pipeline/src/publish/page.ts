@@ -23,7 +23,7 @@ function withoutEvidence<Entry extends object>(entry: Entry) {
 
 /** What the map loads: the directory without its evidence, and how much each published file holds. */
 export function buildPage(
-  { directory, subjects, bics, hotels, organizations, routing }: Source,
+  { directory, subjects, bics, hotels, organizations, stations, routing }: Source,
   stores: Stores,
   files: Map<string, string | Buffer>,
 ): PageDirectory {
@@ -44,7 +44,8 @@ export function buildPage(
   const owned = [ranges('carriers'), ranges('services')];
   const { books }: Cards = JSON.parse(String(files.get('contacts/cards.json')));
   const carried = new Map<string, string[]>();
-  const { cities, stations, ...run } = subjects;
+  const { stations: _, ...shown } = subjects;
+  const { cities, ...run } = shown;
   for (const entry of Object.values(run).flat()) {
     if (!('id' in entry) || !entry.region) continue;
     const { id, region } = entry;
@@ -107,7 +108,7 @@ export function buildPage(
       };
     }),
     ...(Object.fromEntries(
-      Object.entries(subjects).map(([name, entries]) => [name, entries.map(withoutEvidence)]),
+      Object.entries(shown).map(([name, entries]) => [name, entries.map(withoutEvidence)]),
     ) as unknown as PageSubjects),
     bics: Object.fromEntries([...bics.territories].map(([region, { size }]) => [region, size])),
     callingCodes: callingCodes(),
@@ -119,6 +120,7 @@ export function buildPage(
         Object.fromEntries([...places].map(([region, { length }]) => [region, length])),
       ]),
     ) as PageDirectory['organizations'],
+    stations: Object.fromEntries([...stations.places].map(([region, { length }]) => [region, length])),
     groups,
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),
     networks: Object.fromEntries([...ranges('countries')].map(([code, { total }]) => [code, total])),
