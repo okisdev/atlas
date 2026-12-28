@@ -40,6 +40,7 @@ for (const [path, mime] of [
       assert.equal(response.headers.get('Cache-Control'), 'public, max-age=300');
       assert.equal(response.headers.get('Access-Control-Allow-Origin'), '*');
       assert.equal(response.headers.get('ETag'), etag);
+      assert.equal(response.headers.get('Link'), '</latest/NOTICE.txt>; rel="license"');
       assert.equal(await response.text(), method === 'GET' ? 'artifact' : '');
     }
     assert.deepEqual(

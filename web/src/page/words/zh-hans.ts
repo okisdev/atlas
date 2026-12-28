@@ -68,6 +68,7 @@ export const zhHans: Words = {
     view: '在新标签页打开',
     contacts: '通讯录',
     calls: '来电时显示名字和图标',
+    license: '许可',
     anyone: '用户名和密码随便填',
     signIn: '登录',
     file: '文件',

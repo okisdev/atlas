@@ -295,6 +295,22 @@ for (const [name, path, change, message] of [
     /is not a code of hk/,
   ],
   [
+    'a SWIFT table without its notice',
+    'generated/bics.json',
+    (value) => {
+      delete value.notice;
+    },
+    /needs the notice of its table/,
+  ],
+  [
+    'a source without a license',
+    'sources.json',
+    (value) => {
+      value.push({ name: 'Example', url: 'https://example.com/', use: 'Names.', reads: [] });
+    },
+    /name, license and use are each required/,
+  ],
+  [
     'a SWIFT code without an LEI',
     'generated/bics/hk.json',
     (value) => {

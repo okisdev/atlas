@@ -1,0 +1,33 @@
+name: Correct or remove an entry
+description: Report wrong data, or ask to have an icon or an entry removed
+body:
+  - type: dropdown
+    id: request
+    attributes:
+      label: Request
+      options:
+        - Correct an entry
+        - Add an entry
+        - Remove an icon or an entry
+    validations:
+      required: true
+  - type: input
+    id: entry
+    attributes:
+      label: Entry
+      description: The name, code, domain or address, or a link to it on the map.
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should change
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source
+      description: A public page of the brand, its regulator or the body that assigns the code. For a removal, how you are related to the brand.
+    validations:
+      required: true

@@ -1,4 +1,5 @@
 import { renderContacts } from './contacts.ts';
+import { renderNotice } from './notice.ts';
 import type { Icon } from '../directory/icons.ts';
 import { callingCodes } from '../directory/phones.ts';
 import type { Brand, Owner, Service } from '../formats.ts';
@@ -27,7 +28,7 @@ const catalogEntry =
     ...rest,
   });
 
-export function buildArtifacts({ directory, routing, subjects, bics, networks }: Source) {
+export function buildArtifacts({ upstreams, directory, routing, subjects, bics, networks }: Source) {
   const files = new Map<string, string | Buffer>();
   const lists: ListEntry[] = [];
   for (const list of routing.lists) {
@@ -72,8 +73,9 @@ export function buildArtifacts({ directory, routing, subjects, bics, networks }:
       brands: directory.brands.map(({ regions, ...brand }, index): Brand => ({ ...services[index], ...brand })),
     }),
   );
-  for (const [name, entries] of Object.entries(subjects)) files.set(`catalog/${name}.json`, json({ [name]: entries }));
   const { territories, notice } = bics;
+  for (const [name, entries] of Object.entries(subjects))
+    files.set(`catalog/${name}.json`, json({ ...(name === 'banks' ? { notice } : {}), [name]: entries }));
   for (const [region, entries] of territories) {
     files.set(
       `catalog/bics/${region}.json`,
@@ -86,6 +88,7 @@ export function buildArtifacts({ directory, routing, subjects, bics, networks }:
   for (const [path, values] of networks) files.set(`networks/${path}.txt`, networkFile(values));
   files.set('protected.json', routing.protectedText);
 
+  files.set('NOTICE.txt', renderNotice(upstreams));
   files.set('manifest.json', json({ lists }));
   return files;
 }

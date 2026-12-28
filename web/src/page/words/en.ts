@@ -77,6 +77,7 @@ export const en = {
     view: 'Open in new tab',
     contacts: 'Contacts',
     calls: 'Names and icons on incoming calls',
+    license: 'License',
     anyone: 'Any name and password',
     signIn: 'Sign in',
     file: 'File',
