@@ -21,6 +21,8 @@ export interface Known {
   gone?: boolean;
   /** An operator or a timetable has a code for it. */
   coded?: boolean;
+  /** It has a line or a next station. */
+  served?: boolean;
   opened?: string;
   position?: [number, number];
   labels: Record<string, string>;
@@ -40,10 +42,14 @@ const within: Record<string, string[]> = { cn: ['hk', 'mo'] };
 /** Where trains pass each other and nobody gets on, and two that stand for the stations of several companies. */
 const signal = /信号[場所]|신호[장소]$/;
 const doubled = new Set(['Q111597988', 'Q124316456']);
+/** Territories where Wikidata calls many a depot open that is a museum now. A line, a neighbor or a code tells the real ones. */
+const withDepots = new Set(['us', 'ca']);
 const batch = 250;
 const largestChange = 0.2;
 /** The part of the stations with an unknown state from which on a territory is too full of holes to list. */
 const mostUnsure = 0.25;
+/** One or two stations of a country with many tell nobody anything. */
+const fewest = 10;
 /** Kilometers within which two of one name are one station. */
 const apart = 0.5;
 /** What `data/stations/` lists in full, so that nothing is added to it. */
@@ -53,6 +59,7 @@ const tidy = (text: string) =>
   text
     .replaceAll(/\s*[(（][^)）]*[)）]/g, '')
     .replace(/;.*/, '')
+    .replace(/(?<=(station|halt|stop)), .*$/i, '')
     .replaceAll(/\s*\|\s*/g, ' / ')
     .replaceAll('_', ' ')
     .replace(/\s+/g, ' ')
@@ -66,7 +73,7 @@ const isUnsure = ({ states, gone, coded }: Known) => !states.length && !gone && 
 
 /** The entry of a station, or nothing when it is closed, not yet open or only a tram stop. */
 export function entryOf(known: Known, region: string, classes: Classes, today: string): RawStation | undefined {
-  const { states, gone, coded, opened, position, labels, links } = known;
+  const { states, gone, coded, served, opened, position, labels, links } = known;
   const is = (kind: keyof Classes) => known.classes.some((name) => classes[kind].has(name));
   if (
     !position ||
@@ -77,6 +84,7 @@ export function entryOf(known: Known, region: string, classes: Classes, today: s
   if (states.length ? !states.includes(open) : gone || !coded) return;
   if (opened && opened > today) return;
   if (!links && !coded) return;
+  if (withDepots.has(region) && !served && !coded) return;
   const language = spokenIn(region);
   const spoken = language === 'zh' ? undefined : labels[language];
   if (spoken && signal.test(tidy(spoken))) return;
@@ -167,11 +175,12 @@ async function stationsIn(country: string[], region: string, classes: Classes, b
   const languages = [...new Set(['en', 'mul', spokenIn(region), ...chinese])];
   const known = await inTurn(cut([...items], batch), async (group) =>
     (
-      await ask(`SELECT ?i (SAMPLE(?p) AS ?at) (SAMPLE(?e) AS ?end) (SAMPLE(?o) AS ?code) (SAMPLE(?s) AS ?links) (MIN(?d) AS ?opened)
+      await ask(`SELECT ?i (SAMPLE(?p) AS ?at) (SAMPLE(?e) AS ?end) (SAMPLE(?o) AS ?code) (SAMPLE(?v) AS ?served) (SAMPLE(?s) AS ?links) (MIN(?d) AS ?opened)
         (GROUP_CONCAT(DISTINCT ?c; separator=" ") AS ?classes) (GROUP_CONCAT(DISTINCT ?u; separator=" ") AS ?states)
         (GROUP_CONCAT(DISTINCT ?in; separator=" ") AS ?countries) (GROUP_CONCAT(DISTINCT ?l; separator="\\n") AS ?labels)
         WHERE { VALUES ?i { ${group.map((item) => `wd:${item}`).join(' ')} } ?i wdt:P31 ?c; wikibase:sitelinks ?s; wdt:P625 ?p; wdt:P17 ?in.
         OPTIONAL { ?i wdt:P3999|wdt:P576 ?e } OPTIONAL { ?i wdt:P296|wdt:P722|wdt:P954 ?o }
+        OPTIONAL { ?i wdt:P197|wdt:P81|wdt:P1192 ?v }
         OPTIONAL { ?i wdt:P5817 ?u } OPTIONAL { ?i wdt:P1619 ?d }
         OPTIONAL { ?i rdfs:label ?n FILTER(LANG(?n) IN (${languages.map((name) => `"${name}"`).join(', ')}))
           BIND(CONCAT(LANG(?n), " ", STR(?n)) AS ?l) }
@@ -187,6 +196,7 @@ async function stationsIn(country: string[], region: string, classes: Classes, b
           states: list('states'),
           ...(row.end ? { gone: true } : {}),
           ...(row.code ? { coded: true } : {}),
+          ...(row.served ? { served: true } : {}),
           ...(row.opened ? { opened: row.opened.value.slice(0, 10) } : {}),
           ...(at ? { position: [round(Number(at[1])), round(Number(at[2]))] } : {}),
           labels: Object.fromEntries(
@@ -249,26 +259,42 @@ if (import.meta.main) {
     );
     const others = new Set(listed.flatMap(({ entry }) => (entry.wikidata ? [entry.wikidata] : [])));
     const known = await stationsIn(country, region, classes, [...byHand], (within[region] ?? []).flatMap(itemsOf));
-    const found = merged(
+    const all = merged(
       known.flatMap(([item, about]): [string, RawStation][] => {
         const entry = others.has(item) || !isIn(region, about) ? undefined : entryOf(about, region, classes, today);
         return entry && !complete[region]?.includes(entry.type) && fits(region, entry.position) ? [[item, entry]] : [];
       }),
       listed.filter((own) => own.region === region).map(({ entry }) => entry),
     );
+    const unsure = known.flatMap(([, about]) =>
+      isUnsure(about) ? (entryOf({ ...about, coded: true }, region, classes, today) ?? []) : [],
+    );
+    const isWhole = (stations: RawStation[], open: RawStation[]) =>
+      open.length <= (stations.length + open.length) * mostUnsure &&
+      (stations.length >= fewest || stations.length * 2 >= known.length);
+    const isMetro = ({ type }: RawStation) => type === 'metro';
+    const whole =
+      accept ||
+      isWhole(
+        all.map(([, entry]) => entry),
+        unsure,
+      );
+    const found = whole ? all : all.filter(([, entry]) => isMetro(entry));
+    if (
+      !byHand.size &&
+      (whole
+        ? !all.length
+        : found.length < fewest ||
+          !isWhole(
+            found.map(([, entry]) => entry),
+            unsure.filter(isMetro),
+          ))
+    ) {
+      console.log(`${region}: left out, ${all.length} in use and ${unsure.length} without a state`);
+      continue;
+    }
     const file = join(root, `${region}.json`);
     const before = existsSync(file) ? Object.keys(JSON.parse(readFileSync(file, 'utf8'))).length : undefined;
-    const unsure = known.filter(
-      ([, about]) => isUnsure(about) && entryOf({ ...about, coded: true }, region, classes, today),
-    ).length;
-    if (!found.length && !byHand.size) {
-      console.log(`${region}: none`);
-      continue;
-    }
-    if (!accept && unsure > (found.length + unsure) * mostUnsure) {
-      console.log(`${region}: left out, ${unsure} of ${found.length + unsure} have no state`);
-      continue;
-    }
     const lines = [
       ...found,
       ...known.flatMap(([item, { links }]) => (byHand.has(item) ? [[item, { links }] as const] : [])),
@@ -278,6 +304,6 @@ if (import.meta.main) {
     if (!accept && before && Math.abs(lines.length - before) > before * largestChange)
       throw new Error(`${region}: ${before} became ${lines.length}. Pass --accept once that is confirmed.`);
     writeFileSync(file, `{\n${lines.join(',\n')}\n}\n`);
-    console.log(`${region}: ${found.length} of ${known.length}`);
+    console.log(`${region}: ${found.length} of ${known.length}${whole ? '' : ', metro only'}`);
   }
 }
