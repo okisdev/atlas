@@ -1,0 +1,15 @@
+{
+  "name": "Sarovar Hotels",
+  "zh": "Sarovar Hotels",
+  "zhHant": "Sarovar Hotels",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的酒店",
+  "domains": [
+    "sarovarhotels.com"
+  ],
+  "statements": [
+    "^SAROVAR (HOTEL|PORTICO|PREMIERE)"
+  ]
+}

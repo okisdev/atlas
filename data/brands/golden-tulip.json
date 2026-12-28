@@ -1,0 +1,16 @@
+{
+  "name": "Golden Tulip",
+  "zh": "郁锦香酒店",
+  "zhHant": "鬱錦香酒店",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的高端酒店",
+  "domains": [
+    "goldentulip.com"
+  ],
+  "statements": [
+    "^GOLDEN TULIP",
+    "^郁锦香酒店(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Prize by Radisson",
+  "zh": "Prize by Radisson",
+  "zhHant": "Prize by Radisson",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的经济酒店",
+  "domains": [
+    "prizeotel.com"
+  ],
+  "statements": [
+    "^PRIZE ?(OTEL|BY RADISSON)"
+  ]
+}

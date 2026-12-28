@@ -1,0 +1,15 @@
+{
+  "name": "Radisson Collection",
+  "zh": "丽笙精选",
+  "zhHant": "麗笙精選",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的奢华酒店",
+  "domains": [
+    "radissoncollection.com"
+  ],
+  "statements": [
+    "^RADISSON COLLECTION"
+  ]
+}

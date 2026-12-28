@@ -23,6 +23,10 @@ export interface Group {
   brands: Record<string, string>;
   /** What the crawl calls the brand of a hotel. */
   brandOf: (properties: Properties) => string | undefined;
+  /** Where the crawl gives only the brand as the name. */
+  nameOf?: (properties: Properties) => string | undefined;
+  /** The site writes names and cities in capitals. */
+  loud?: boolean;
   /** The brands of hotels that the crawl files under none or under another, by their names. */
   named?: [name: RegExp, brand: string][];
   /** Who has the hotels that no brand is known for. Without it they stay out. */
@@ -374,13 +378,58 @@ export const groups: Group[] = [
       WorldHotels: 'worldhotels',
     },
   },
+  {
+    spider: 'radisson_hotels',
+    least: 850,
+    brandOf: brandField,
+    named: [[/^Golden Tulip/, 'golden-tulip']],
+    rest: 'jinjiang',
+    moved: { gbjerwtr: 'je', nolyrpol: 'sj' },
+    brands: {
+      'Art’otel': 'art-otel',
+      'Country Inn & Suites by Radisson': 'radisson',
+      'Park Inn': 'park-inn',
+      'Park Inn & Suites by Radisson': 'park-inn',
+      'Park Plaza': 'park-plaza',
+      Prizeotel: 'prize-by-radisson',
+      Radisson: 'radisson',
+      'Radisson Blu': 'radisson-blu',
+      'Radisson Collection': 'radisson-collection',
+      'Radisson Individuals': 'radisson-individuals',
+      'Radisson RED': 'radisson-red',
+    },
+  },
+  {
+    spider: 'louvre_hotels',
+    least: 1000,
+    brandOf: brandField,
+    nameOf: ({ branch }) => branch,
+    loud: true,
+    rest: 'sarovar',
+    brands: {
+      Campanile: 'campanile',
+      'Golden Tulip': 'golden-tulip',
+      'Hôtel Première Classe': 'premiere-classe',
+      'Kyriad Hotels': 'kyriad',
+    },
+  },
 ];
 
 const tidy = (text: string) =>
   text
     .replace(/^Independent \(SPHC\) /, '')
+    .replace(/\s*\|\s*/g, ', ')
     .replace(/\s+/g, ' ')
     .trim();
+/** `CAMPANILE LYON SUD` as `Campanile Lyon Sud`. A word without a vowel, such as `KPG`, is an abbreviation. */
+const calm = (text: string) =>
+  tidy(text).replaceAll(/(?<![\p{L}\p{M}\d])\p{Lu}{2,}(?![\p{L}\p{M}\d])/gu, (word, at: number) =>
+    at && /^(SUR|DE|DU|DES|SOUS|ET|BY|OF|AND)$/.test(word)
+      ? word.toLowerCase()
+      : /[^BCDFGHJKLMNPQRSTVWXZ]/.test(word)
+        ? word[0] + word.slice(1).toLowerCase()
+        : word,
+  );
 const round = (degrees: number) => Math.round(degrees * 1e4) / 1e4;
 
 /** Some sites file these territories under China and the United States. Their phone numbers and postal codes tell. */
@@ -406,6 +455,8 @@ export function hotelsOf(
   {
     brands,
     brandOf,
+    nameOf = ({ name }) => name,
+    loud,
     named = [],
     rest,
     sold = [],
@@ -422,7 +473,8 @@ export function hotelsOf(
   for (const { properties, geometry } of features) {
     const id = idOf(properties);
     const called = brandOf(properties);
-    const name = tidy(properties.name ?? '');
+    const spoken = loud ? calm : tidy;
+    const name = spoken(nameOf(properties) ?? '');
     if (!id || left?.test(name) || properties.opening_date || planned.test(name)) continue;
     const own = named.find(([pattern]) => pattern.test(name))?.[1];
     if (!own && called && sold.includes(called)) continue;
@@ -444,15 +496,15 @@ export function hotelsOf(
     if (other && fits(other.brand) >= fits(brand)) continue;
     const [longitude, latitude] = geometry.coordinates;
     const { phone, 'addr:street_address': street, 'addr:postcode': postcode, 'addr:full': full } = properties;
-    const address = full ?? [street, postcode].filter(Boolean).join(', ');
+    const address = spoken(full ?? [street, postcode].filter(Boolean).join(', '));
     found.set(id, {
       brand,
       hotel: {
         id,
         region,
         name,
-        city: tidy(properties['addr:city'] ?? cityIn(full)) || name,
-        ...(address ? { address: tidy(address) } : {}),
+        city: spoken(properties['addr:city'] ?? cityIn(full)) || name,
+        ...(address ? { address } : {}),
         ...(phone ? { phone: tidy(phone) } : {}),
         ...(url ? { url } : {}),
         position: placed[id] ?? [round(longitude), round(latitude)],
@@ -504,7 +556,7 @@ if (import.meta.main) {
     if (unknown.length) throw new Error(`${group.spider}: no brand for ${unknown.join(', ')}`);
     for (const url of unread) console.log(`Not read, add it by hand: ${url}`);
     crawls[group.spider] = run;
-    for (const [brand, entries] of hotels) all.set(brand, entries);
+    for (const [brand, entries] of hotels) all.set(brand, [...(all.get(brand) ?? []), ...entries]);
   }
   const before = existsSync(root)
     ? new Map(

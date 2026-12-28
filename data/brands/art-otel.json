@@ -1,0 +1,15 @@
+{
+  "name": "art'otel",
+  "zh": "art'otel",
+  "zhHant": "art'otel",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的精品酒店",
+  "domains": [
+    "artotel.com"
+  ],
+  "statements": [
+    "^ART'?OTEL"
+  ]
+}
