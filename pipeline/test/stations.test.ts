@@ -70,6 +70,11 @@ test('a station counts when it is open', () => {
   assert.equal(read({ labels: { en: 'Example Signal', ko: '보기신호장' } }), undefined);
 });
 
+test('a depot of North America needs a line, and a name drops its state', () => {
+  assert.equal(read({}, 'us'), undefined);
+  assert.equal(read({ served: true, labels: { en: 'Example station, Ohio' } }, 'us')?.name, 'Example station');
+});
+
 test('a tram stop is a station only where light rail is meant', () => {
   assert.equal(read({ classes: ['Q3'] }), undefined);
   assert.equal(read({ classes: ['Q3'] }, 'tw')?.type, 'light-rail');
