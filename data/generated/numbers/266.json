@@ -1,0 +1,14 @@
+{
+  "places": [
+    {"name":"Maseru"}
+  ],
+  "carriers": [
+    {"name":"Vodacom Lesotho (Pty) Ltd"},
+    {"name":"Econet Ezi-Cel Lesotho"}
+  ],
+  "prefixes": {
+    "26622": [0,null],
+    "2665": [null,0],
+    "2666": [null,1]
+  }
+}

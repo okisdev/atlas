@@ -1,0 +1,18 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Gibfibre"},
+    {"name":"GibTel"},
+    {"name":"Melmasti"}
+  ],
+  "prefixes": {
+    "35051": [null,0],
+    "35052": [null,0],
+    "35054": [null,1],
+    "35056": [null,1],
+    "35057": [null,1],
+    "35058": [null,1],
+    "350601": [null,2],
+    "350606": [null,1]
+  }
+}

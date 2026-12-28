@@ -1,0 +1,21 @@
+{
+  "places": [
+    {"name":"Bangui"}
+  ],
+  "carriers": [
+    {"name":"A-Cell"},
+    {"name":"Orange"},
+    {"name":"Telecel"},
+    {"name":"Nationlink"}
+  ],
+  "prefixes": {
+    "2362": [0,null],
+    "23670": [null,0],
+    "23672": [null,1],
+    "23673": [null,1],
+    "23674": [null,1],
+    "23675": [null,2],
+    "23676": [null,2],
+    "23677": [null,3]
+  }
+}

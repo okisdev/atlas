@@ -1,0 +1,30 @@
+{
+  "places": [
+    {"name":"Ahal"},
+    {"name":"Balkan"},
+    {"name":"Daşoguz"},
+    {"name":"Lebap"},
+    {"name":"Mary"}
+  ],
+  "carriers": [
+    {"name":"TM-Cell"},
+    {"name":"MTS (BARASH Communication)"}
+  ],
+  "prefixes": {
+    "9931": [0,null],
+    "9932": [1,null],
+    "9933": [2,null],
+    "9934": [3,null],
+    "9935": [4,null],
+    "99361": [null,0],
+    "99362": [null,0],
+    "99363": [null,0],
+    "99364": [null,0],
+    "99365": [null,0],
+    "99366": [null,1],
+    "99367": [null,1],
+    "99368": [null,1],
+    "99369": [null,1],
+    "9937": [null,0]
+  }
+}

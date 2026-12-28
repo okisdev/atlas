@@ -1,0 +1,36 @@
+{
+  "places": [
+    {"name":"Suva City/Nausori/Korovou"},
+    {"name":"Coral Coast/Sigatoka"},
+    {"name":"Lautoka/Ba/Vatukoula/Tavua/Rakiraki"},
+    {"name":"Nadi"},
+    {"name":"Vanua Levu"}
+  ],
+  "carriers": [
+    {"name":"Vodafone"},
+    {"name":"Digicel"}
+  ],
+  "prefixes": {
+    "6792": [null,0],
+    "6793": [0,null],
+    "6794": [null,0],
+    "67950": [null,1],
+    "67951": [null,1],
+    "67955": [null,1],
+    "67956": [null,1],
+    "67958": [null,0],
+    "67965": [1,null],
+    "67966": [2,null],
+    "67967": [3,null],
+    "6797": [null,1],
+    "67980": [null,0],
+    "67983": [null,0],
+    "67984": [null,0],
+    "67985": [4,null],
+    "67986": [null,0],
+    "67987": [null,0],
+    "67988": [4,null],
+    "67989": [null,0],
+    "6799": [null,0]
+  }
+}

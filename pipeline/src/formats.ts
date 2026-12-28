@@ -192,6 +192,33 @@ export interface PlaceChunk {
   rows: PlaceRow[];
 }
 
+/** Where the numbers that start alike were given out. */
+export interface NumberPlace extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
+  /** Absent when the start fits several territories. */
+  region?: string;
+  /** The city of the directory. */
+  city?: string;
+}
+/** Who the numbers that start alike were given to. A number keeps its digits when it moves to another carrier. */
+export interface NumberCarrier extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
+  region?: string;
+  brand?: string;
+}
+/** The first digits of every file, with the calling code. The longest that a number starts with has its answer. */
+export interface NumberIndex {
+  version: string;
+  notice: string;
+  files: string[];
+}
+export interface NumberChunk {
+  version: string;
+  notice: string;
+  places: NumberPlace[];
+  carriers: NumberCarrier[];
+  /** A place and a carrier by the first digits of a number. The longest match counts. */
+  prefixes: Record<string, [place: number | null, carrier: number | null]>;
+}
+
 export interface Cards {
   books: Record<string, { ctag: string; ids: string[] }>;
   cards: Record<string, { etag: string; card: string }>;

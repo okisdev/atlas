@@ -1,0 +1,12 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"National Telecommunications Authority"}
+  ],
+  "prefixes": {
+    "69223": [null,0],
+    "6923": [null,0],
+    "6924": [null,0],
+    "69254": [null,0]
+  }
+}

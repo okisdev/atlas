@@ -1,0 +1,39 @@
+{
+  "places": [
+    {"name":"Ben Arous"},
+    {"name":"Ariana/Ben Arous/Carthage/Tunis"},
+    {"name":"Bizerte/Nabeul/Zaghouan"},
+    {"name":"Chebba/Hamman-Sousse/Khenis/Mahdia/Monastir/Sousse"},
+    {"name":"Agareb/Sfax"},
+    {"name":"Gabes/Kebili/Medenine/Tataouine"},
+    {"name":"Gafsa/Sidi Bouzid/Tozeur"},
+    {"name":"Haffouz/Kairouan/Kasserine"},
+    {"name":"Beja/Jendouba/Kef/La Kef/Siliana/Tabarka"},
+    {"name":"Ariana/Ben Arous/Manouba/Tunis"}
+  ],
+  "carriers": [
+    {"name":"Ooredoo"},
+    {"name":"Tunisie Telecom"},
+    {"name":"Watany Ettisalat"},
+    {"name":"Orange"}
+  ],
+  "prefixes": {
+    "2162": [null,0],
+    "2164": [null,1],
+    "21645": [null,2],
+    "21646": [null,0],
+    "21648": [null,0],
+    "2165": [null,3],
+    "21670": [0,null],
+    "21671": [1,null],
+    "21672": [2,null],
+    "21673": [3,null],
+    "21674": [4,null],
+    "21675": [5,null],
+    "21676": [6,null],
+    "21677": [7,null],
+    "21678": [8,null],
+    "21679": [9,null],
+    "2169": [null,1]
+  }
+}

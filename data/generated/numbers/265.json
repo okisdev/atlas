@@ -1,0 +1,18 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Malawi Telecom-munications Ltd (MTL)"},
+    {"name":"Zero2"},
+    {"name":"TNM"},
+    {"name":"Globally Advanced Integrated Networks Ltd"},
+    {"name":"Airtel"}
+  ],
+  "prefixes": {
+    "26511": [null,0],
+    "2652": [null,1],
+    "2653": [null,2],
+    "2657": [null,3],
+    "2658": [null,2],
+    "2659": [null,4]
+  }
+}

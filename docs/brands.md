@@ -30,6 +30,20 @@ Fetch the whole directory and match names locally. Requesting one brand at a tim
 
 Territories that share a code follow each other, with the one the code is named after first. To place a number, take the entries whose `code` and one of the `areas` start it, and otherwise those of its `code` without `areas`. More than one can remain, such as the United States and Canada. Codes without a territory, such as those of satellite networks, are left out.
 
+## Phone numbers
+
+`numbers/` tells where a phone number was issued and to which carrier. Write the number with its calling code and without signs, such as `8613016681234`. `files` in `numbers/index.json` lists the first digits that each file covers. Read the one that the number starts with, such as `numbers/861301.json`, and look for its longest start in `prefixes`.
+
+```json
+{"places": [{"region": "cn", "name": "Shantou, Guangdong", "zh": "广东省汕头市", "zhHant": "廣東省汕頭市", "city": "cn-shantou"}], "carriers": [{"region": "cn", "name": "China Unicom", "zh": "中国联通", "zhHant": "中國聯通", "brand": "china-unicom"}], "prefixes": {"861301668": [0, 0]}}
+```
+
+- Each start holds the position of its place in `places` and of its carrier in `carriers`, or `null` when that is unknown.
+- `region` is absent when several territories share the start. `city` is an ID in [`cities.json`](#cities), and `brand` one in `brands.json`. A name in Chinese is absent when none is known.
+- A number keeps its digits when it moves to another carrier, so `carriers` says who it was issued to and not who runs it now.
+- Every file has the `version` of the index that it belongs to. Read the index again when the two differ.
+- `notice` names the source and its license. Keep it with every copy.
+
 ## Carriers
 
 `catalog/carriers.json` lists telecom operators under `carriers`, with one entry per operator and territory. Its `id` is the brand's, so names, domains and icons come from the brand directory or the service catalog.

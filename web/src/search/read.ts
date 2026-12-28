@@ -20,7 +20,7 @@ function readFile<T>(path: string): Promise<T> {
  * drops the index that led to it.
  */
 const tableReader = (folder: string): ReadTable => {
-  const pathOf = (name: string) => `networks/${folder}/${name}.json`;
+  const pathOf = (name: string) => `${folder}/${name}.json`;
   const index = pathOf('index');
   return async <T>(name: string) => {
     if (name === 'index') return readFile<T>(index);
@@ -38,8 +38,9 @@ const tableReader = (folder: string): ReadTable => {
     }
   };
 };
-export const readTable = tableReader('lookup');
-export const readPlaces = tableReader('places');
+export const readTable = tableReader('networks/lookup');
+export const readPlaces = tableReader('networks/places');
+export const readNumberTable = tableReader('numbers');
 
 export const hotelsUnder = (brand: string) =>
   readFile<{ hotels: Hotel[] }>(`catalog/hotels/${brand}.json`).then(({ hotels }) => hotels);

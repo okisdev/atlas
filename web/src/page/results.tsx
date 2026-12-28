@@ -1,12 +1,13 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { LandmarkIcon, MapPinIcon, NetworkIcon } from '@mokiea/react/icon';
+import { LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { Hit, Subject } from '../search/hit.ts';
 import { isHan } from '../search/text.ts';
-import { type About, aboutOf, cityMark, isTerritoryItself, placeName, typeName } from './directory.ts';
+import { type About, aboutOf, cityMark, isTerritoryItself, numberText, placeName, typeName } from './directory.ts';
 import { AirportIcon, Flag, KindIcon, StationIcon } from './icons.tsx';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
+import { writtenName } from './number.tsx';
 import { Note } from './panel.tsx';
 import { hrefOf } from './route.ts';
 import type { Words } from './words/en.ts';
@@ -64,6 +65,18 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
       where: place(holder.country),
     };
   }
+  if ('number' in subject) {
+    const { number, region, origin } = subject;
+    const { place: from, carrier } = origin;
+    const brand = directory.brands.find(({ id }) => id === carrier?.brand);
+    const run = brand?.[words.field] ?? (carrier && writtenName(carrier, words));
+    return {
+      icon: brand ? <Mark brand={brand} size={24} /> : <PhoneIcon />,
+      title: numberText(number, directory),
+      what: from ? undefined : run,
+      where: from ? writtenName(from, words) : place(region),
+    };
+  }
   if ('bic' in subject)
     return {
       icon: <LandmarkIcon />,
@@ -85,6 +98,7 @@ export function placesOf({ subject }: Hit): string[] {
   if ('airport' in subject) return [subject.airport.region];
   if ('city' in subject) return [subject.city.region];
   if ('station' in subject) return [subject.station.region];
+  if ('number' in subject) return subject.region ? [subject.region] : [];
   if ('address' in subject) return subject.holder.country ? [subject.holder.country] : [];
   return 'place' in subject ? [subject.place] : [];
 }

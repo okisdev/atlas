@@ -1,0 +1,42 @@
+{
+  "places": [
+    {"name":"Maputo"},
+    {"name":"Beira"},
+    {"name":"Quelimane"},
+    {"name":"Manica"},
+    {"name":"Tete"},
+    {"name":"Nampula"},
+    {"name":"Lichinga"},
+    {"name":"Pemba"},
+    {"name":"Chokwe"},
+    {"name":"Xai-Xai"},
+    {"name":"Inhambane"}
+  ],
+  "carriers": [
+    {"name":"mcel"},
+    {"name":"Vodacom"},
+    {"name":"Movitel"},
+    {"name":"GMPCS"}
+  ],
+  "prefixes": {
+    "25821": [0,null],
+    "25823": [1,null],
+    "25824": [2,null],
+    "258251": [3,null],
+    "258252": [4,null],
+    "25826": [5,null],
+    "258271": [6,null],
+    "258272": [7,null],
+    "258281": [8,null],
+    "258282": [9,null],
+    "25829": [10,null],
+    "25882": [null,0],
+    "25883": [null,0],
+    "25884": [null,1],
+    "25885": [null,1],
+    "25886": [null,2],
+    "25887": [null,2],
+    "25888": [null,2],
+    "25889": [null,3]
+  }
+}

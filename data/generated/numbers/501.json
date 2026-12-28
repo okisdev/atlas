@@ -1,0 +1,36 @@
+{
+  "places": [
+    {"name":"Belize District"},
+    {"name":"Orange Walk District"},
+    {"name":"Corozal District"},
+    {"name":"Stann Creek District"},
+    {"name":"Toledo District"},
+    {"name":"Cayo District"}
+  ],
+  "carriers": [
+    {"name":"Belize Telemedia Ltd (Digi)"},
+    {"name":"Speednet (Smart)"}
+  ],
+  "prefixes": {
+    "5012": [0,null],
+    "5013": [1,null],
+    "5014": [2,null],
+    "5015": [3,null],
+    "50160": [null,0],
+    "50161": [null,0],
+    "50162": [null,0],
+    "50163": [null,0],
+    "501650": [null,1],
+    "501651": [null,1],
+    "501652": [null,1],
+    "501653": [null,1],
+    "501654": [null,1],
+    "501655": [null,1],
+    "501656": [null,0],
+    "50166": [null,1],
+    "50167": [null,1],
+    "501679": [null,0],
+    "5017": [4,null],
+    "5018": [5,null]
+  }
+}

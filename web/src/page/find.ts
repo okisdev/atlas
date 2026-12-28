@@ -3,7 +3,7 @@ import { useDeferredValue, useEffect, useMemo, useState } from 'react';
 import type { Hit } from '../search/hit.ts';
 import { createSearch, ranked } from '../search/index.ts';
 import { type Live, liveReader } from '../search/live.ts';
-import { institutionsAt, readTable } from '../search/read.ts';
+import { institutionsAt, readNumberTable, readTable } from '../search/read.ts';
 import { isQuery } from '../search/text.ts';
 
 export interface Found {
@@ -23,7 +23,10 @@ const NONE: Hit[] = [];
 export function useFound(directory: Directory | undefined, query: string): Found | undefined {
   const text = useDeferredValue(query);
   const search = useMemo(() => directory && createSearch(directory), [directory]);
-  const read = useMemo(() => directory && liveReader(directory, { readTable, institutionsAt }), [directory]);
+  const read = useMemo(
+    () => directory && liveReader(directory, { readTable, readNumberTable, institutionsAt }),
+    [directory],
+  );
   const known = useMemo(() => (search && isQuery(text) ? search(text) : NONE), [search, text]);
   const ask = useMemo(() => (isQuery(text) ? read?.(text) : undefined), [read, text]);
   const [attempt, setAttempt] = useState(0);

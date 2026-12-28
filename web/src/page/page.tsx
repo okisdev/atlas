@@ -9,10 +9,11 @@ import type { Hit } from '../search/hit.ts';
 import { isQuery } from '../search/text.ts';
 import { again } from './again.ts';
 import { Address, locate, readHolder, useAsked } from './address.tsx';
-import { operators } from './directory.ts';
+import { operators, territoryOf } from './directory.ts';
 import { Contacts, Files } from './files.tsx';
 import { useFound } from './find.ts';
 import { Fold } from './fold.tsx';
+import { originNow, PhoneNumber } from './number.tsx';
 import { Institution, readInstitution } from './institution.tsx';
 import { brandsOf, HotelCard, readHotels } from './hotels.tsx';
 import { useKeys } from './keys.ts';
@@ -90,18 +91,22 @@ export function Page() {
   const kind = ALL_KINDS.find(({ id }) => id === here.kind);
   const ip = here.ip && readAddress(here.ip)?.ip;
   const bic = here.bic && /^[A-Z\d]{4}[A-Z]{2}[A-Z\d]{2}$/.test(here.bic) ? here.bic : undefined;
+  const number = here.number && /^[1-9]\d{2,14}$/.test(here.number) ? here.number : undefined;
+  const origin = useAsked(number, originNow);
   const holder = useAsked(ip, readHolder);
   const institution = useAsked(bic, readInstitution);
   const hotels = useAsked((directory && brand && brandsOf(directory, brand.id).join(' ')) || undefined, readHotels);
   const hotel = here.hotel ? hotels.value?.find(({ id }) => id === here.hotel) : undefined;
   const located = ip ? holder.value : undefined;
   const spot = useMemo(() => {
+    const issued = number && origin.value?.place?.city;
+    if (issued) return directory?.cities.find(({ id }) => id === issued);
     if (!located || !directory) return hotel ?? airport ?? station ?? city;
     const { place, city: near } = locate(located, directory);
     if (!place) return;
     const { name, zh, zhHant } = near ?? { name: place.name, zh: place.name, zhHant: place.name };
     return { name, zh, zhHant, position: place.position };
-  }, [directory, hotel, airport, station, city, located]);
+  }, [directory, hotel, airport, station, city, located, number, origin.value]);
 
   useEffect(() => {
     again(() => import('virtual:directory')).then(
@@ -208,6 +213,8 @@ export function Page() {
     )
   ) : ip ? (
     <Address {...shared} ip={ip} asked={holder} />
+  ) : number ? (
+    <PhoneNumber {...shared} number={number} asked={origin} />
   ) : bic ? (
     <Institution {...shared} bic={bic} asked={institution} />
   ) : airport ? (
@@ -235,6 +242,7 @@ export function Page() {
     here.station,
     hotel?.id,
     ip,
+    number,
     bic,
     here.data,
     here.airport || here.city || here.station || here.data === 'contacts' ? 'deeper' : undefined,
@@ -249,9 +257,11 @@ export function Page() {
         ? holder.value?.country
           ? [holder.value.country]
           : []
-        : bic
-          ? [bic.slice(4, 6).toLowerCase()]
-          : (brand?.regions ?? []);
+        : number
+          ? [origin.value?.region ?? (directory && territoryOf(number, directory))].filter((code) => code !== undefined)
+          : bic
+            ? [bic.slice(4, 6).toLowerCase()]
+            : (brand?.regions ?? []);
   return (
     <main>
       {directory && (

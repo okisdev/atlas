@@ -5,6 +5,7 @@ import { openTable, type PlaceSnapshot, type Snapshot } from './networks/snapsho
 import { data, page, published } from './paths.ts';
 import { buildArtifacts } from './publish/artifacts.ts';
 import { buildNetworks } from './publish/networks.ts';
+import { buildNumbers } from './publish/numbers.ts';
 import { buildPage } from './publish/page.ts';
 
 type Files = Map<string, string | Buffer>;
@@ -47,6 +48,7 @@ async function build(check: boolean) {
   ]);
   const files: Files = new Map([
     ...buildArtifacts(source),
+    ...buildNumbers(source),
     ...buildNetworks(source, { country, network, holder, place }),
   ]);
   const pageText = JSON.stringify(buildPage(source, files));

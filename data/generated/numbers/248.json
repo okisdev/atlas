@@ -1,0 +1,16 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Intelvision"},
+    {"name":"CWS"},
+    {"name":"Airtel"}
+  ],
+  "prefixes": {
+    "24821": [null,0],
+    "24822": [null,0],
+    "24825": [null,1],
+    "24826": [null,1],
+    "24827": [null,2],
+    "24828": [null,2]
+  }
+}

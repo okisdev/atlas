@@ -1,0 +1,15 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Moov"},
+    {"name":"Airtel"},
+    {"name":"Sotel"}
+  ],
+  "prefixes": {
+    "2353": [null,0],
+    "2356": [null,1],
+    "2357": [null,2],
+    "2358": [null,1],
+    "2359": [null,0]
+  }
+}

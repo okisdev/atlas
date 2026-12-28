@@ -1,6 +1,8 @@
 import type { PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../lookup/address.ts';
+import { originOf, readNumbers } from '../lookup/numbers.ts';
 import { addressOf, type Holder, holderAt, holdersIn, type ReadTable, type Share } from '../lookup/tables.ts';
+import { territoryOf } from '../page/directory.ts';
 import { type Hit, START, WHOLE, WORD } from './hit.ts';
 import { brandKey, brandRoute, placeKey } from './names.ts';
 import type { Entry } from './read.ts';
@@ -8,6 +10,7 @@ import { marked } from './text.ts';
 
 export interface Files {
   readTable: ReadTable;
+  readNumberTable: ReadTable;
   institutionsAt: (place: string) => Promise<Entry[]>;
 }
 /** What a file has to say about the text. A span over too many files is `wide`. */
@@ -16,6 +19,8 @@ export type Live = Hit[] | 'wide';
 const NOBODY: Holder = { country: null, asn: null, network: null, kind: null, carrier: null, service: null };
 const NETWORKS = 20;
 const INSTITUTIONS = 10;
+/** From here on the digits stand for one number, and not for all that start like it. */
+const WRITTEN = 10;
 
 /** One share for each network, at the place where it has the most addresses there. */
 function byNetwork(shares: Share[]): Share[] {
@@ -36,7 +41,7 @@ export function bicIn(text: string, { bics }: Pick<Directory, 'bics'>) {
 export const bare = (text: string) => text.trim().replace(/^\[(.*)\]$/, '$1');
 
 /** Answers that need a file: who has an address or a part of one, and who holds a SWIFT code that no brand has. */
-export function liveReader(directory: Directory, { readTable, institutionsAt }: Files) {
+export function liveReader(directory: Directory, { readTable, readNumberTable, institutionsAt }: Files) {
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
   const behind = ({ service, carrier }: Holder) =>
     [...new Set([service, carrier])].flatMap((id): Brand[] => (id && brands.has(id) ? [brands.get(id)!] : []));
@@ -72,6 +77,23 @@ export function liveReader(directory: Directory, { readTable, institutionsAt }: 
             : []),
         ];
       };
+
+    const numbers = query.includes('.') ? [] : readNumbers(query);
+    if (numbers.length)
+      return async () =>
+        (
+          await Promise.all(
+            numbers.map(async (number) => ({ number, origin: await originOf(number, readNumberTable) })),
+          )
+        )
+          .filter(({ origin }) => origin.place || origin.carrier)
+          .map(({ number, origin }, index): Hit => ({
+            key: `number ${number}`,
+            to: { number },
+            subject: { number, region: origin.region ?? territoryOf(number, directory), origin },
+            fit: number.length < WRITTEN ? START : WHOLE,
+            weight: -index,
+          }));
 
     const spans = readSpans(query);
     if (spans.length)

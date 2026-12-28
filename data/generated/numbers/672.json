@@ -1,0 +1,21 @@
+{
+  "places": [
+    {"name":"Davis"},
+    {"name":"Mawson"},
+    {"name":"Casey"},
+    {"name":"Macquarie Island"}
+  ],
+  "carriers": [
+    {"name":"REACH"},
+    {"name":"Norfolk Telecom"}
+  ],
+  "prefixes": {
+    "67210": [0,null],
+    "67211": [1,null],
+    "67212": [2,null],
+    "67213": [3,null],
+    "67214": [null,0],
+    "67235": [null,1],
+    "67238": [null,1]
+  }
+}

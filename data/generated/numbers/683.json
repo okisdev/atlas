@@ -1,0 +1,11 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Telecom Niue"}
+  ],
+  "prefixes": {
+    "6835": [null,0],
+    "6836": [null,0],
+    "6838": [null,0]
+  }
+}

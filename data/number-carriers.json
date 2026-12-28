@@ -1,0 +1,20 @@
+{
+  "ae": {"Etisalat": "e-and-ae"},
+  "at": {"A1 TA": "a1-at", "T-Mobile AT": "magenta-at", "Three": "drei-at"},
+  "de": {"1&1 Mobilfunk": "1und1", "T-Mobile": "deutsche-telekom"},
+  "dk": {"3": "three-dk"},
+  "fr": {"La poste telecom": "la-poste-mobile", "Orange France": "orange-telecom"},
+  "hk": {"3": "three-hk", "China Telecom Global Limited": "ctexcel-hk", "China Unicom": "china-unicom-global", "Hong Kong Broadband Network": "hkbn", "Hutchison Telecom": "three-hk"},
+  "id": {"AXIS": "axis-id"},
+  "ie": {"3": "three-ie"},
+  "in": {"Idea": "vi-in", "Vodafone": "vi-in"},
+  "it": {"WIND": "windtre"},
+  "my": {"Celecom": "celcomdigi", "YTL": "yes-my"},
+  "nl": {"Vodafone Libertel B.V.": "vodafone-nl"},
+  "no": {"Lyse Tele": "lyse-no"},
+  "nz": {"Vodafone": "one-nz"},
+  "ru": {"Multiregional Transit Telecom (MTT)": "mtt-ru"},
+  "sa": {"Virgin": "virgin-mobile-sa"},
+  "se": {"TeliaSonera": "telia-se"},
+  "th": {"TOT Mobile": "nt-th"}
+}

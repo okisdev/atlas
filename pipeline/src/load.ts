@@ -3,6 +3,7 @@ import { loadDirectory } from './directory/brands.ts';
 import { isRegion } from './directory/territories.ts';
 import { validation } from './directory/validation.ts';
 import { loadNetworks } from './networks/published.ts';
+import { loadNumbers } from './numbers/load.ts';
 import { loadRouting } from './routing/load.ts';
 import { loadUpstreams } from './sources.ts';
 import { loadSubjects } from './subjects/index.ts';
@@ -15,6 +16,7 @@ export function loadSource(data: string) {
   const directory = loadDirectory(data, checks);
   const networks = loadNetworks(join(data, 'generated/networks'), checks);
   const { entries: subjects, bics, hotels } = loadSubjects(data, directory.brands, checks);
+  const numbers = loadNumbers(data, subjects.carriers, checks);
   const ids = new Set(directory.brands.map(({ id }) => id));
   for (const path of networks.keys()) {
     const [kind, id] = path.split('/');
@@ -24,5 +26,5 @@ export function loadSource(data: string) {
   const routing = loadRouting(join(data, 'routing'), directory.brands, networks, checks);
   const upstreams = loadUpstreams(data, checks);
   checks.finish();
-  return { upstreams, directory, subjects, bics, hotels, networks, routing };
+  return { upstreams, directory, subjects, bics, hotels, networks, numbers, routing };
 }

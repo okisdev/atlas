@@ -1,0 +1,22 @@
+{
+  "places": [
+    {"name":"US Base"},
+    {"name":"Travellers Hill & Airhead"},
+    {"name":"Two Boats"},
+    {"name":"Georgetown"}
+  ],
+  "carriers": [
+    {"name":"Sure South Atlantic"}
+  ],
+  "prefixes": {
+    "2472": [null,0],
+    "2473": [null,0],
+    "2474": [null,0],
+    "24762": [0,null],
+    "24763": [1,null],
+    "24764": [2,null],
+    "24766": [3,null],
+    "24767": [3,null],
+    "2477": [null,0]
+  }
+}

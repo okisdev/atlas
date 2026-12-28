@@ -15,6 +15,8 @@ export interface Route {
   /** A hotel of the open brand. */
   hotel?: string;
   ip?: string;
+  /** The digits of a phone number with its calling code. */
+  number?: string;
   /** The SWIFT code of an institution. */
   bic?: string;
   /** The files of the directory, or the contact cards among them. It stands alone. */
@@ -22,7 +24,21 @@ export interface Route {
   /** The text of a search. It stands alone. */
   q?: string;
 }
-const PARTS = ['place', 'kind', 'type', 'id', 'airport', 'city', 'station', 'hotel', 'ip', 'bic', 'data', 'q'] as const;
+const PARTS = [
+  'place',
+  'kind',
+  'type',
+  'id',
+  'airport',
+  'city',
+  'station',
+  'hotel',
+  'ip',
+  'number',
+  'bic',
+  'data',
+  'q',
+] as const;
 
 /** What an entry of the history knows about the ones around it. */
 interface Mark {

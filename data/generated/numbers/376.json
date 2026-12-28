@@ -1,0 +1,11 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"Andorra Telecom"}
+  ],
+  "prefixes": {
+    "3763": [null,0],
+    "3765": [null,0],
+    "3766": [null,0]
+  }
+}

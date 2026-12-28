@@ -1,0 +1,37 @@
+{
+  "places": [
+    {"name":"Danilovgad/Kolasin/Podgorica"},
+    {"name":"Bar/Ulcinj"},
+    {"name":"Herceg Novi"},
+    {"name":"Kotor/Tivat"},
+    {"name":"Budva"},
+    {"name":"Niksic/Pluzine/Savnik"},
+    {"name":"Cetinje"},
+    {"name":"Bijelo Polje/Mojkovac"},
+    {"name":"Andrijevica/Berane/Blue/Gusinje/Petnitsa/Rožaje"},
+    {"name":"Pljevlja/Zabljak"}
+  ],
+  "carriers": [
+    {"name":"m:tel"},
+    {"name":"Telenor"},
+    {"name":"Telekom"}
+  ],
+  "prefixes": {
+    "3822": [0,null],
+    "38230": [1,null],
+    "38231": [2,null],
+    "38232": [3,null],
+    "38233": [4,null],
+    "38240": [5,null],
+    "38241": [6,null],
+    "38250": [7,null],
+    "38251": [8,null],
+    "38252": [9,null],
+    "38260": [null,0],
+    "38263": [null,1],
+    "38266": [null,2],
+    "38267": [null,2],
+    "38268": [null,0],
+    "38269": [null,1]
+  }
+}

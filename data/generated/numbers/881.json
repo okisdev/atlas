@@ -1,0 +1,19 @@
+{
+  "places": [],
+  "carriers": [
+    {"name":"ico satellite"},
+    {"name":"ellipso satellite"},
+    {"name":"iridium satellite"},
+    {"name":"globalstar"}
+  ],
+  "prefixes": {
+    "8810": [null,0],
+    "8811": [null,0],
+    "8812": [null,1],
+    "8813": [null,1],
+    "8816": [null,2],
+    "8817": [null,2],
+    "8818": [null,3],
+    "8819": [null,3]
+  }
+}
