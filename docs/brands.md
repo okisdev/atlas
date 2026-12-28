@@ -154,7 +154,7 @@ The country and AS tables are in the public domain. The files follow them weekly
 
 ## Hotels
 
-`catalog/hotels/<id>.json` lists under `hotels` every known hotel of the brand with that `id`. The brands of a group name it as their `owner` in `catalog/brands.json`. The file of the group itself, such as `ihg`, holds the hotels that carry its own name or no brand. IHG, Marriott, Hilton, Hyatt, Accor, Wyndham, Choice, Best Western and Jin Jiang are covered. Route Inn and Super Hotel of Japan are covered too. Of Jin Jiang, only the hotels of Radisson and Louvre Hotels and a few of its own in China are listed.
+`catalog/hotels/<id>.json` lists under `hotels` every known hotel of the brand with that `id`. The brands of a group name it as their `owner` in `catalog/brands.json`. The file of the group itself, such as `ihg`, holds the hotels that carry its own name or no brand. IHG, Marriott, Hilton, Hyatt, Accor, Wyndham, Choice, Best Western and Jin Jiang are covered. Route Inn, Super Hotel, Four Seasons, Shangri-La with Kerry, JEN and Traders, Mandarin Oriental, The Peninsula, Aman, Rosewood and The Langham with Cordis are covered too. Of Jin Jiang, only the hotels of Radisson and Louvre Hotels and a few of its own in China are listed.
 
 - `id` is the code that the group gives the hotel, `tperg` for Regent Taipei, or its name when the code is not known. Two groups may use the same code.
 - `region` is the lowercase code of the territory it stands in, `city` the city as the hotel states it.
