@@ -1,6 +1,13 @@
-import type { Airport, PageBrand as Brand, PageCity as City, PageStation as Station } from 'atlas-pipeline/formats';
+import type {
+  Airport,
+  PageBrand as Brand,
+  PageCity as City,
+  PageStation as Station,
+  OrganizationNames,
+} from 'atlas-pipeline/formats';
 import type { Holder } from '../lookup/tables.ts';
 import type { Origin } from '../lookup/numbers.ts';
+import type { OrganizationKind } from './read.ts';
 import type { Route } from '../page/route.ts';
 
 /** What a hit is about. A row names it, and the route opens it. */
@@ -15,6 +22,7 @@ export type Subject =
   | { address: string; holder: Holder; part?: true }
   /** A phone number with its calling code, or the start of one. */
   | { number: string; region?: string; origin: Origin }
+  | { organization: OrganizationNames; kind: OrganizationKind }
   | { bic: string; name: string; local?: string; place: string };
 
 /** How well the text fits, from the whole of a name or code to a part somewhere inside. */

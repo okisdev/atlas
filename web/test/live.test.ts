@@ -5,18 +5,24 @@ import type { PageDirectory } from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../src/lookup/address.ts';
 import { holderAt } from '../src/lookup/tables.ts';
 import type { Hit } from '../src/search/hit.ts';
+import { organizationHits } from '../src/search/organizations.ts';
 import { type Live, liveReader } from '../src/search/live.ts';
 
 const published = new URL('../../dist/latest/', import.meta.url);
 const json = (path: string) => JSON.parse(readFileSync(new URL(path, published), 'utf8'));
 const directory: PageDirectory = JSON.parse(readFileSync(new URL('../page.json', published), 'utf8'));
 const asked: string[] = [];
+const { universities } = json('catalog/universities/names.json');
 const files = {
   readTable: async (name: string) => {
     asked.push(name);
     return json(`networks/lookup/${name}.json`);
   },
   readNumberTable: async (name: string) => json(`numbers/${name}.json`),
+  organizationNames: async (kind: string) => {
+    asked.push(kind);
+    return universities;
+  },
   institutionsAt: async (place: string) => json(`catalog/bics/${place}.json`).bics,
 };
 const live = liveReader(directory, files);
@@ -105,7 +111,10 @@ test('what is listed starts with what was typed', async () => {
 });
 
 test('a SWIFT code is looked up from its place on, without the ones of brands', async () => {
-  assert.equal(live('BKCH'), undefined);
+  assert.deepEqual(
+    (await keys('BKCH')).filter((key) => key.startsWith('bic')),
+    [],
+  );
   const hits = (await found('BKCHHK')) as Exclude<Live, 'wide'>;
   assert.ok(hits.every(({ to }) => to.bic?.startsWith('BKCHHK')));
   assert.ok(!(await keys('HSBCHKHH')).includes('bic HSBCHKHH'));
@@ -127,4 +136,45 @@ test('an unfinished number has an answer from its first digits on, and a short c
   for (let length = 7; length <= typed.length; length++)
     assert.equal((await keys(typed.slice(0, length))).length, 1, typed.slice(0, length));
   for (const text of ['95580', '10086', '46000', '454 00', '+86']) assert.equal(live(text), undefined, text);
+});
+
+test('a university is found by its name, its short name, its Chinese name and its domain', async () => {
+  for (const [text, id] of [
+    ['keio', '02kn6nx58'],
+    ['庆应义塾', '02kn6nx58'],
+    ['澳門大學', '01r4q9n85'],
+    ['ethz', '05a28rw58'],
+    ['university of macau', '01r4q9n85'],
+    ['um.edu.mo', '01r4q9n85'],
+    ['www.lib.um.edu.mo', '01r4q9n85'],
+    ['tokyo university', '057zh3y96'],
+  ])
+    assert.ok((await keys(text)).slice(0, 3).includes(`universities ${id}`), text);
+});
+
+test('a university that is a brand stands in the list once', async () => {
+  assert.ok(!(await keys('university of hong kong')).includes('universities 02zhqgq86'));
+});
+
+test('a letter or two do not load the names of every university, and an address never does', () => {
+  for (const text of ['ab', '清', '8.8.8.8', '10.', '2001:db8::1', '955']) {
+    asked.length = 0;
+    void live(text)?.();
+    assert.ok(!asked.includes('universities'), text);
+  }
+});
+
+test('the names of every university are read within two frames', () => {
+  organizationHits('universities', universities, 'warm');
+  /* The best of several runs, because other tests share the machine. */
+  const times = ['uni', 'university of', 'tokyo university', '大学', 'um.edu.mo'].map((text) =>
+    Math.min(
+      ...Array.from({ length: 5 }, () => {
+        const start = performance.now();
+        organizationHits('universities', universities, text);
+        return performance.now() - start;
+      }),
+    ),
+  );
+  assert.ok(Math.max(...times) < 32, times.map((time) => time.toFixed(1)).join(' '));
 });

@@ -4,6 +4,7 @@ import { isTerritory } from './directory/territories.ts';
 import { loadSource } from './load.ts';
 import { openTable, type PlaceSnapshot, type Snapshot, type StoreSnapshot } from './networks/snapshot.ts';
 import { data, page, published } from './paths.ts';
+import { organizationFiles } from './organizations.ts';
 import { buildArtifacts } from './publish/artifacts.ts';
 import { buildNetworks } from './publish/networks.ts';
 import { buildNumbers } from './publish/numbers.ts';
@@ -55,6 +56,7 @@ async function build(check: boolean) {
     ...storeFiles(stores),
     ...buildArtifacts(source),
     ...buildNumbers(source),
+    ...Object.entries(source.organizations).flatMap(([name, entries]) => [...organizationFiles(name, entries)]),
     ...buildNetworks(source, { country, network, holder, place }),
   ]);
   const pageText = JSON.stringify(buildPage(source, stores, files));

@@ -48,6 +48,9 @@ export const zhHant: Words = {
   hotels: (total) => `${number.format(total)} 家酒店`,
   stores: (total) => `${number.format(total)} 間分店`,
   more: '顯示更多',
+  university: '大學',
+  universities: (total) => `${number.format(total)} 所大學`,
+  founded: '創辦',
   regions: (total) => `${number.format(total)} 個地區`,
 
   website: '網站',

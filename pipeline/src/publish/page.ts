@@ -23,7 +23,7 @@ function withoutEvidence<Entry extends object>(entry: Entry) {
 
 /** What the map loads: the directory without its evidence, and how much each published file holds. */
 export function buildPage(
-  { directory, subjects, bics, hotels, routing }: Source,
+  { directory, subjects, bics, hotels, organizations, routing }: Source,
   stores: Stores,
   files: Map<string, string | Buffer>,
 ): PageDirectory {
@@ -113,6 +113,12 @@ export function buildPage(
     callingCodes: callingCodes(),
     hotels: stays,
     stores: shops,
+    organizations: Object.fromEntries(
+      Object.entries(organizations).map(([name, { places }]) => [
+        name,
+        Object.fromEntries([...places].map(([region, { length }]) => [region, length])),
+      ]),
+    ) as PageDirectory['organizations'],
     groups,
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),
     networks: Object.fromEntries([...ranges('countries')].map(([code, { total }]) => [code, total])),
