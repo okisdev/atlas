@@ -1,0 +1,12 @@
+{
+  "name": "Radisson Individuals",
+  "zh": "Radisson Individuals",
+  "zhHant": "Radisson Individuals",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的酒店",
+  "statements": [
+    "^RADISSON INDIVIDUALS"
+  ]
+}

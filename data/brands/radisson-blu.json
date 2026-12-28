@@ -1,0 +1,15 @@
+{
+  "name": "Radisson Blu",
+  "zh": "丽笙",
+  "zhHant": "麗笙",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的高端酒店",
+  "domains": [
+    "radissonblu.com"
+  ],
+  "statements": [
+    "^RADISSON BLU"
+  ]
+}

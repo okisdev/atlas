@@ -1,0 +1,16 @@
+{
+  "name": "Park Inn by Radisson",
+  "zh": "丽柏酒店",
+  "zhHant": "麗柏酒店",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的中端酒店",
+  "domains": [
+    "parkinn.com"
+  ],
+  "statements": [
+    "^PARK INN",
+    "^丽柏酒店(?!.*(停车|车场))"
+  ]
+}

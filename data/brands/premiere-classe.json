@@ -1,0 +1,15 @@
+{
+  "name": "Première Classe",
+  "zh": "Première Classe",
+  "zhHant": "Première Classe",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的经济酒店",
+  "domains": [
+    "premiereclasse.com"
+  ],
+  "statements": [
+    "^PREMI[EÈ]RE CLASSE"
+  ]
+}

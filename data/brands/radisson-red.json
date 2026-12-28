@@ -1,0 +1,15 @@
+{
+  "name": "Radisson RED",
+  "zh": "丽芮",
+  "zhHant": "麗芮",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的高端酒店",
+  "domains": [
+    "radissonred.com"
+  ],
+  "statements": [
+    "^RADISSON RED"
+  ]
+}

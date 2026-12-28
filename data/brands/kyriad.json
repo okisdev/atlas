@@ -1,0 +1,16 @@
+{
+  "name": "Kyriad",
+  "zh": "凯里亚德酒店",
+  "zhHant": "凱里亞德酒店",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的中端酒店",
+  "domains": [
+    "kyriad.com"
+  ],
+  "statements": [
+    "^KYRIAD",
+    "^凯里亚德酒店(?!.*(停车|车场))"
+  ]
+}

@@ -112,6 +112,16 @@ test('a hotel goes by its name before the brand in the crawl, and one of nobody 
     assert.deepEqual(listed(properties), []);
 });
 
+test('names in capitals are written as names, and a bar becomes a comma', () => {
+  const group = { ...example, nameOf: ({ branch }: { branch?: string }) => branch, loud: true };
+  const read = (branch: string, properties = {}) =>
+    hotelsOf([hotel('example', 'tpeaa', { branch, ...properties })], group).hotels.get('example')![0];
+  assert.equal(read('CAMPANILE EPINAY SUR ORGE').name, 'Campanile Epinay sur Orge');
+  assert.equal(read('KPG Example - LA DÉFENSE').name, 'KPG Example - La Défense');
+  assert.equal(read('Example', { 'addr:city': 'SAINT-OUEN' }).city, 'Saint-Ouen');
+  assert.equal(read('Example', { 'addr:street_address': 'Rua 86 | Praia' }).address, 'Rua 86, Praia');
+});
+
 test('the city comes from the end of an address, and a territory from the phone number or the postal code', () => {
   const first = (properties: object) =>
     hotelsOf([hotel('example', 'tpeaa', { 'addr:city': undefined, ...properties })], example).hotels.get('example')![0];
