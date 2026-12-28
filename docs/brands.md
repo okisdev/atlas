@@ -71,6 +71,19 @@ An airport that has closed for a while, such as those of Ukraine, stays in the f
 
 The positions and codes start from OurAirports and the Chinese names from Wikidata, both free of copyright. An IATA code is listed when tickets use it.
 
+## Stations
+
+`catalog/stations.json` lists under `stations` railway stations of mainland China, the stations and light rail stops of the MTR, and the stations that the Shinkansen calls at.
+
+- `id` is unique in the file and permanent. It is the `region` and the code, `cn-vnp`, or the name where there is no code, `jp-tokyo`.
+- `code` is the telegraph code of China Railway, which its tickets are booked by, or the code of the MTR. Stations in Japan have none.
+- `type` is `railway`, `metro` or `light-rail`.
+- `name`, `zh` and `zhHant` name the station and `local` is its Japanese name.
+- `city` is the `id` in `catalog/cities.json` of the city it is in, when that file lists it.
+- `position` is a longitude and a latitude, and `wikidata` its item in Wikidata.
+
+The stations come from Wikidata, which is free of copyright. A mainland station is listed when it sold tickets under the same name in December 2026. Wikidata has no code for about a third of those, so a station that is absent can still be open.
+
 ## Cities
 
 `catalog/cities.json` lists under `cities` the larger cities of every territory and those that an airport serves.

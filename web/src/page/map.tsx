@@ -8,7 +8,7 @@ import {
 } from 'maplibre-gl';
 import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useRef, useState } from 'react';
-import type { Airport, Names } from 'atlas-pipeline/formats';
+import type { Airport, Names, PageStation as Station } from 'atlas-pipeline/formats';
 import { placeName, sizeOf } from './directory.ts';
 import type { Stay } from './hotels.tsx';
 import type { Kind } from './kinds.ts';
@@ -50,6 +50,8 @@ interface WorldMapProps {
   /** The open point: an airport, a hotel, a city or where an address is. */
   spot: Spot | undefined;
   onAirport: (airport: Airport) => void;
+  stations: Station[];
+  onStation: (station: Station) => void;
   /** The hotels of the open brand, once they are here. */
   hotels: Stay[] | undefined;
   onHotel: (hotel: Stay) => void;
@@ -96,6 +98,15 @@ const airportsOf = (airports: Airport[]): GeoJSON.FeatureCollection => ({
   }),
 });
 
+const stationsOf = (stations: Station[]): GeoJSON.FeatureCollection => ({
+  type: 'FeatureCollection',
+  features: stations.map(({ id: code, name, zh, zhHant, position }) => ({
+    type: 'Feature',
+    properties: { code, name, zh, zhHant },
+    geometry: { type: 'Point', coordinates: position },
+  })),
+});
+
 const spotOf = (spot: Spot | undefined): GeoJSON.FeatureCollection => ({
   type: 'FeatureCollection',
   features: spot
@@ -125,6 +136,8 @@ export default function WorldMap({
   airports,
   spot,
   onAirport,
+  stations,
+  onStation,
   hotels,
   onHotel,
   chosen,
@@ -136,8 +149,8 @@ export default function WorldMap({
   const [map, setMap] = useState<MapLibre>();
   const [ready, setReady] = useState(0);
   const words = useWords();
-  const latest = useRef({ totals, counted, airports, hotels, words, onAirport, onHotel, onPlace });
-  latest.current = { totals, counted, airports, hotels, words, onAirport, onHotel, onPlace };
+  const latest = useRef({ totals, counted, airports, stations, hotels, words, onAirport, onStation, onHotel, onPlace });
+  latest.current = { totals, counted, airports, stations, hotels, words, onAirport, onStation, onHotel, onPlace };
 
   useEffect(() => {
     const draw = () =>
@@ -145,6 +158,7 @@ export default function WorldMap({
         dark.matches ? DARK : LIGHT,
         pointsOf(latest.current.totals, latest.current.counted, latest.current.words),
         airportsOf(latest.current.airports),
+        stationsOf(latest.current.stations),
         latest.current.words,
       );
     const created = new MapLibre({
@@ -193,13 +207,16 @@ export default function WorldMap({
       )[0]?.properties.code;
     /** What a press here opens instead of a place. */
     const pointUnder = (event: MapMouseEvent): (() => void) | undefined => {
-      const { airports, hotels, onAirport, onHotel } = latest.current;
+      const { airports, stations, hotels, onAirport, onStation, onHotel } = latest.current;
       const code = codeUnder(event, 'hotel');
       const hotel = code && hotels?.find(({ id }) => id === code);
       if (hotel) return () => onHotel(hotel);
       const iata = codeUnder(event, 'airport');
       const airport = iata && airports.find((airport) => airport.iata === iata);
-      return airport ? () => onAirport(airport) : undefined;
+      if (airport) return () => onAirport(airport);
+      const stop = codeUnder(event, 'station');
+      const station = stop && stations.find(({ id }) => id === stop);
+      return station ? () => onStation(station) : undefined;
     };
     created.on('mousemove', (event) => {
       const point = pointUnder(event);
@@ -252,9 +269,13 @@ export default function WorldMap({
   }, [map, ready, totals, counted]);
   useEffect(() => {
     if (!ready) return;
-    for (const layer of ['rail', 'airport'] as const)
+    for (const [layer, group] of [
+      ['rail', 'rail'],
+      ['station', 'rail'],
+      ['airport', 'airport'],
+    ] as const)
       if (map!.getLayer(layer))
-        map!.setLayoutProperty(layer, 'visibility', layers?.includes(layer) ? 'visible' : 'none');
+        map!.setLayoutProperty(layer, 'visibility', layers?.includes(group) ? 'visible' : 'none');
   }, [map, ready, layers]);
   useEffect(() => {
     if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(spotOf(spot));

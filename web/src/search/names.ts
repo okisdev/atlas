@@ -1,4 +1,10 @@
-import type { Airport, PageBrand as Brand, PageCity as City, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import type {
+  Airport,
+  PageBrand as Brand,
+  PageCity as City,
+  PageDirectory as Directory,
+  PageStation as Station,
+} from 'atlas-pipeline/formats';
 import { isTerritoryItself, NOWHERE, placeName, sizeOf, standardName } from '../page/directory.ts';
 import { AIRPORT, KINDS, kindOf, TRAVEL } from '../page/kinds.ts';
 import type { Route } from '../page/route.ts';
@@ -34,6 +40,8 @@ export const airportWeight = (airport: Airport) => WEIGHTS[sizeOf(airport)];
 export const brandWeight = (brand: Brand) => brand.regions.length + (brand.icon ? 1 : 0) + (brand.phones ? 1 : 0);
 export const brandKey = ({ id }: Pick<Brand, 'id'>) => `brand ${id}`;
 export const airportKey = ({ iata }: Airport) => `airport ${iata}`;
+export const stationRoute = ({ id, region }: Pick<Station, 'id' | 'region'>): Route => ({ place: region, station: id });
+export const stationKey = ({ id }: Pick<Station, 'id'>) => `station ${id}`;
 export const cityKey = ({ id }: Pick<City, 'id'>) => `city ${id}`;
 export const placeKey = (place: string) => `place ${place}`;
 
@@ -136,6 +144,18 @@ export function nameReader(directory: Directory) {
         weight > 1 ? 500 : 50,
       );
     }),
+    ...directory.stations.map((station) => ({
+      ...entry(
+        stationKey(station),
+        stationRoute(station),
+        { station },
+        unique([station.name, station.zh, station.zhHant, ...(station.local ? [station.local] : [])]),
+        [aroundPlace(station.region), aroundType('railway')],
+        station.type === 'railway' ? 0.5 : 0.8,
+        60,
+      ),
+      code: station.code?.toLowerCase(),
+    })),
     ...directory.airports.map((airport) => {
       const { name, zh, zhHant, city, region } = airport;
       return entry(

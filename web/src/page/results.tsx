@@ -3,8 +3,8 @@ import { LandmarkIcon, MapPinIcon, NetworkIcon } from '@mokiea/react/icon';
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { Hit, Subject } from '../search/hit.ts';
 import { isHan } from '../search/text.ts';
-import { type About, aboutOf, cityMark, placeName, typeName } from './directory.ts';
-import { AirportIcon, Flag, KindIcon } from './icons.tsx';
+import { type About, aboutOf, cityMark, isTerritoryItself, placeName, typeName } from './directory.ts';
+import { AirportIcon, Flag, KindIcon, StationIcon } from './icons.tsx';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
 import { Note } from './panel.tsx';
@@ -41,6 +41,17 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
       what: [words.city, cityMark(subject.city, directory, words)].filter(Boolean).join(' '),
       where: place(subject.city.region),
     };
+  if ('station' in subject) {
+    const { station } = subject;
+    const city = directory.cities.find(({ id }) => id === station.city);
+    return {
+      icon: <StationIcon station={station} />,
+      title: station[words.field],
+      what: station.code ?? words.station,
+      code: station.code ? true : undefined,
+      where: city && !isTerritoryItself(city) ? city[words.field] : place(station.region),
+    };
+  }
   if ('address' in subject) {
     const { address, holder, part } = subject;
     const network = holder.network ?? words.unlisted;
@@ -73,6 +84,7 @@ export function placesOf({ subject }: Hit): string[] {
   if ('brand' in subject) return subject.place ? [subject.place] : subject.brand.regions;
   if ('airport' in subject) return [subject.airport.region];
   if ('city' in subject) return [subject.city.region];
+  if ('station' in subject) return [subject.station.region];
   if ('address' in subject) return subject.holder.country ? [subject.holder.country] : [];
   return 'place' in subject ? [subject.place] : [];
 }

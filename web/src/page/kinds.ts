@@ -106,6 +106,8 @@ export const KINDS: Kind[] = [
 /** Holds the airports of the directory next to its brands. */
 export const TRAVEL = KINDS.find(({ id }) => id === 'travel')!;
 export const AIRPORT = 'airport';
+/** Lists the stations of the directory next to the companies that run trains. */
+export const RAILWAY = 'railway';
 /** Catches every type that has no kind yet, so nothing in the catalog goes missing. */
 const OTHER: Kind = { id: 'other', types: [] };
 export const ALL_KINDS = [...KINDS, OTHER];

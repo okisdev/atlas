@@ -15,9 +15,9 @@ import { Fold } from './fold.tsx';
 import { Institution, readInstitution } from './institution.tsx';
 import { brandsOf, HotelCard, readHotels } from './hotels.tsx';
 import { useKeys } from './keys.ts';
-import { AIRPORT, ALL_KINDS, kindOf, TRAVEL } from './kinds.ts';
+import { AIRPORT, ALL_KINDS, kindOf, RAILWAY, TRAVEL } from './kinds.ts';
 import { choose, useWords } from './language.ts';
-import { AirportCard, CityCard, Kinds, Listing, Profile } from './panel.tsx';
+import { AirportCard, CityCard, Kinds, Listing, Profile, StationCard } from './panel.tsx';
 import { Failed, Looking, None } from './none.tsx';
 import { useQuery } from './query.ts';
 import { LIST, placesOf, Results, rowId } from './results.tsx';
@@ -82,6 +82,10 @@ export function Page() {
     () => (here.city ? directory?.cities.find(({ id }) => id === here.city) : undefined),
     [directory, here.city],
   );
+  const station = useMemo(
+    () => (here.station ? directory?.stations.find(({ id }) => id === here.station) : undefined),
+    [directory, here.station],
+  );
   const kind = ALL_KINDS.find(({ id }) => id === here.kind);
   const ip = here.ip && readAddress(here.ip)?.ip;
   const bic = here.bic && /^[A-Z\d]{4}[A-Z]{2}[A-Z\d]{2}$/.test(here.bic) ? here.bic : undefined;
@@ -91,12 +95,12 @@ export function Page() {
   const hotel = here.hotel ? hotels.value?.find(({ id }) => id === here.hotel) : undefined;
   const located = ip ? holder.value : undefined;
   const spot = useMemo(() => {
-    if (!located || !directory) return hotel ?? airport ?? city;
+    if (!located || !directory) return hotel ?? airport ?? station ?? city;
     const { place, city: near } = locate(located, directory);
     if (!place) return;
     const { name, zh, zhHant } = near ?? { name: place.name, zh: place.name, zhHant: place.name };
     return { name, zh, zhHant, position: place.position };
-  }, [directory, hotel, airport, city, located]);
+  }, [directory, hotel, airport, station, city, located]);
 
   useEffect(() => {
     import('virtual:directory').then(
@@ -120,6 +124,8 @@ export function Page() {
     }
     if (kind === TRAVEL && (!here.type || here.type === AIRPORT))
       for (const { region } of directory.airports) count(region);
+    if (kind === TRAVEL && (!here.type || here.type === RAILWAY))
+      for (const { region } of directory.stations) count(region);
     return counts;
   }, [directory, kind, here.type]);
 
@@ -205,6 +211,8 @@ export function Page() {
     <Institution {...shared} bic={bic} asked={institution} />
   ) : airport ? (
     <AirportCard {...shared} airport={airport} />
+  ) : station ? (
+    <StationCard {...shared} station={station} />
   ) : city ? (
     <CityCard {...shared} city={city} />
   ) : brand && hotel ? (
@@ -223,11 +231,12 @@ export function Page() {
     here.id,
     here.airport,
     here.city,
+    here.station,
     hotel?.id,
     ip,
     bic,
     here.data,
-    here.airport || here.city || here.data === 'contacts' ? 'deeper' : undefined,
+    here.airport || here.city || here.station || here.data === 'contacts' ? 'deeper' : undefined,
   ];
   const searching = Boolean(directory ? found : query.trim());
   const view = !content ? undefined : searching ? 'search' : `at ${steps.join(' ')}`;
@@ -251,6 +260,8 @@ export function Page() {
             counted={Boolean(kind) && !brand && !here.place}
             airports={directory.airports}
             spot={spot}
+            stations={directory.stations}
+            onStation={({ region, id }) => visit({ place: region, station: id })}
             hotels={hotels.value}
             onHotel={({ region, brand: id, id: code }) => visit({ place: region, id, hotel: code })}
             onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}

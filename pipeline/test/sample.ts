@@ -29,6 +29,7 @@ export function load(files: Files) {
       'airlines',
       'airports',
       'cities',
+      'stations',
       'icons',
       'generated/bics',
       'generated/networks/countries',
@@ -122,6 +123,17 @@ export const sample = (): Files => ({
   },
   'cities/hk.json': {
     'hong-kong': { name: 'Hong Kong', zh: '香港', zhHant: '香港', position: [114.1831, 22.3069], wikidata: 'Q8646' },
+  },
+  'stations/hk.json': {
+    adm: {
+      code: 'ADM',
+      type: 'metro',
+      name: 'Admiralty Station',
+      zh: '金钟站',
+      zhHant: '金鐘站',
+      city: 'hk-hong-kong',
+      position: [114.1646, 22.2789],
+    },
   },
   'airports/hk.json': {
     HKG: {

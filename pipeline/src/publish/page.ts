@@ -42,7 +42,7 @@ export function buildPage(
   const owned = [ranges('carriers'), ranges('services')];
   const { books }: Cards = JSON.parse(String(files.get('contacts/cards.json')));
   const carried = new Map<string, string[]>();
-  const { cities, ...run } = subjects;
+  const { cities, stations, ...run } = subjects;
   for (const entry of Object.values(run).flat()) {
     if (!('id' in entry) || !entry.region) continue;
     const { id, region } = entry;
