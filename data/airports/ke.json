@@ -1,11 +1,11 @@
 {
   "ASV": {"icao":"HKAM","type":"medium","name":"Amboseli Airport","zh":"安博塞利机场","zhHant":"安博塞利機場","city":{"name":"Amboseli","zh":"安博塞利","zhHant":"安博塞利"},"position":[37.2529,-2.6448]},
   "EDL": {"icao":"HKEL","type":"large","name":"Eldoret International Airport","zh":"埃尔多雷特国际机场","zhHant":"埃爾多雷特國際機場","city":"ke-eldoret","position":[35.2389,0.4045]},
-  "JJM": {"icao":"HKMK","type":"small","name":"Mulika Lodge Airport","zh":"梅鲁机场","zhHant":"梅魯機場","city":{"name":"Meru-Kinna","zh":"梅鲁","zhHant":"梅魯"},"position":[38.1951,0.1651]},
+  "JJM": {"icao":"HKMK","type":"small","name":"Mulika Lodge Airport","zh":"梅鲁机场","zhHant":"梅魯機場","city":"ke-meru","position":[38.1951,0.1651]},
   "KIS": {"icao":"HKKI","type":"large","name":"Kisumu International Airport","zh":"基苏木国际机场","zhHant":"基蘇木國際機場","city":"ke-kisumu","position":[34.7289,-0.0861]},
   "LAU": {"icao":"HKLU","type":"medium","name":"Manda Airport","zh":"拉穆机场","zhHant":"拉穆機場","city":"ke-lamu","position":[40.9129,-2.2524]},
   "MBA": {"icao":"HKMO","type":"large","name":"Moi International Airport","zh":"莫伊国际机场","zhHant":"莫伊國際機場","city":"ke-mombasa","position":[39.5942,-4.0348]},
-  "MRE": {"icao":"HKMS","type":"medium","name":"Mara Serena Lodge Airstrip","zh":"马赛马拉机场","zhHant":"馬賽馬拉機場","city":{"name":"Maasai Mara","zh":"马赛马拉","zhHant":"馬賽馬拉"},"position":[35.0083,-1.4046]},
+  "MRE": {"icao":"HKMS","type":"medium","name":"Mara Serena Lodge Airstrip","zh":"马赛马拉机场","zhHant":"馬賽馬拉機場","city":"ke-maasai-mara","position":[35.0083,-1.4046]},
   "MYD": {"icao":"HKML","type":"medium","name":"Malindi International Airport","zh":"马林迪机场","zhHant":"馬林迪機場","city":"ke-malindi","position":[40.1017,-3.2293]},
   "NBO": {"icao":"HKJK","type":"large","name":"Jomo Kenyatta International Airport","zh":"乔莫·肯雅塔国际机场","zhHant":"喬莫·肯雅塔國際機場","city":"ke-nairobi","position":[36.9282,-1.3189]},
   "NYK": {"icao":"HKNL","type":"medium","name":"Nanyuki Civil Airport","zh":"Nanyuki Civil Airport","zhHant":"Nanyuki Civil Airport","city":"ke-nanyuki","position":[37.0413,-0.0624]},

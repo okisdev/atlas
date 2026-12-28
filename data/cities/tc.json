@@ -1,5 +1,7 @@
 {
-  "cockburn-town": {"name":"Cockburn Town","zh":"科伯恩城","zhHant":"科伯恩城","position":[-71.136,21.4664],"wikidata":"Q34205"},
-  "north-caicos": {"name":"North Caicos","zh":"北凯科斯岛","zhHant":"北凱科斯島","position":[-71.9461,21.8914],"wikidata":"Q174861"},
-  "providenciales": {"name":"Providenciales","zh":"普罗维登西亚莱斯岛","zhHant":"普羅維登西亞萊斯島","position":[-72.2622,21.7775],"wikidata":"Q1616654"}
+  "cockburn-town": {"name":"Cockburn Town","zh":"科伯恩城","zhHant":"科伯恩城","position":[-71.136,21.4664],"timezone":"America/Grand_Turk","population":5800,"wikidata":"Q34205"},
+  "north-caicos": {"name":"North Caicos","zh":"北凯科斯岛","zhHant":"北凱科斯島","position":[-71.9461,21.8914],"timezone":"America/Grand_Turk","wikidata":"Q174861"},
+  "providenciales": {"name":"Providenciales","zh":"普罗维登西亚莱斯岛","zhHant":"普羅維登西亞萊斯島","position":[-72.2622,21.7775],"timezone":"America/Grand_Turk","wikidata":"Q1616654"},
+  "salt-cay": {"name":"Salt Cay","zh":"索尔特岛","zhHant":"索爾特島","position":[-71.2083,21.325],"timezone":"America/Grand_Turk","wikidata":"Q426843"},
+  "south-caicos": {"name":"South Caicos","zh":"南凯科斯岛","zhHant":"南凱科斯島","position":[-71.5178,21.5094],"timezone":"America/Grand_Turk","wikidata":"Q1814473"}
 }

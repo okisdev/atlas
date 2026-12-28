@@ -73,7 +73,7 @@
     "name": "Natural Earth",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "license": "Public domain",
-    "use": "The base map of the page, most of catalog/cities.json and the states in networks/places/.",
+    "use": "The base map of the page, most of catalog/cities.json with its time zones and population and the states in networks/places/.",
     "reads": ["https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"]
   },
   {

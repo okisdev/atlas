@@ -1,6 +1,6 @@
 {
   "AGH": {"icao":"ESTA","type":"medium","name":"Ängelholm-Helsingborg Airport","zh":"恩厄尔霍尔姆-赫尔辛堡机场","zhHant":"恩厄爾霍爾姆-赫爾辛堡機場","city":"se-angelholm","position":[12.8471,56.2961]},
-  "AJR": {"icao":"ESNX","type":"medium","name":"Arvidsjaur Airport","zh":"阿尔维斯尧尔机场","zhHant":"阿爾維斯堯爾機場","city":{"name":"Arvidsjaur","zh":"阿尔维斯尧尔","zhHant":"阿爾維斯堯爾"},"position":[19.2819,65.5903]},
+  "AJR": {"icao":"ESNX","type":"medium","name":"Arvidsjaur Airport","zh":"阿尔维斯尧尔机场","zhHant":"阿爾維斯堯爾機場","city":"se-arvidsjaur","position":[19.2819,65.5903]},
   "ARN": {"icao":"ESSA","type":"hub","name":"Stockholm-Arlanda Airport","zh":"斯德哥尔摩阿兰达机场","zhHant":"斯德哥爾摩阿蘭達機場","city":"se-stockholm","position":[17.9288,59.6485]},
   "BLE": {"icao":"ESSD","type":"medium","name":"Dala Airport","zh":"达拉机场","zhHant":"達拉機場","city":"se-borlange","position":[15.5152,60.422]},
   "BMA": {"icao":"ESSB","type":"medium","name":"Stockholm-Bromma Airport","zh":"斯德哥尔摩布罗马机场","zhHant":"斯德哥爾摩布羅馬機場","city":"se-stockholm","position":[17.9417,59.3544]},
@@ -8,7 +8,7 @@
   "GEV": {"icao":"ESNG","type":"medium","name":"Gällivare Airport","zh":"耶利瓦勒机场","zhHant":"耶利瓦勒機場","city":"se-gallivare","position":[20.8146,67.1324]},
   "GOT": {"icao":"ESGG","type":"large","name":"Göteborg Landvetter Airport","zh":"哥德堡-兰德维特机场","zhHant":"哥德堡-蘭德維特機場","city":"se-gothenburg","position":[12.2798,57.6628]},
   "HAD": {"icao":"ESMT","type":"medium","name":"Halmstad Airport","zh":"哈尔姆斯塔德机场","zhHant":"哈爾姆斯塔德機場","city":"se-halmstad","position":[12.8202,56.6911]},
-  "HFS": {"icao":"ESOH","type":"small","name":"Hagfors Airport","zh":"哈格福什机场","zhHant":"哈格福什機場","city":{"name":"Hagfors","zh":"哈格福什","zhHant":"哈格福什"},"position":[13.5789,60.0201]},
+  "HFS": {"icao":"ESOH","type":"small","name":"Hagfors Airport","zh":"哈格福什机场","zhHant":"哈格福什機場","city":"se-hagfors","position":[13.5789,60.0201]},
   "HMV": {"icao":"ESUT","type":"small","name":"Hemavan Airport","zh":"赫马凡机场","zhHant":"赫馬凡機場","city":"se-hemavan","position":[15.0828,65.8061]},
   "JKG": {"icao":"ESGJ","type":"medium","name":"Jönköping Airport","zh":"延雪平机场","zhHant":"延雪平機場","city":"se-jonkoping","position":[14.0687,57.7576]},
   "KLR": {"icao":"ESMQ","type":"medium","name":"Kalmar Airport","zh":"卡尔马机场","zhHant":"卡爾馬機場","city":"se-kalmar","position":[16.2876,56.6855]},
@@ -17,7 +17,7 @@
   "KSD": {"icao":"ESOK","type":"medium","name":"Karlstad Airport","zh":"卡尔斯塔德机场","zhHant":"卡爾斯塔德機場","city":"se-karlstad","position":[13.3374,59.4447]},
   "LLA": {"icao":"ESPA","type":"large","name":"Luleå Airport","zh":"吕勒奥机场","zhHant":"呂勒奧機場","city":"se-lulea","position":[22.122,65.5438]},
   "LPI": {"icao":"ESSL","type":"large","name":"Linköping City Airport","zh":"林雪平机场","zhHant":"林雪平機場","city":"se-linkoping","position":[15.6845,58.4049]},
-  "LYC": {"icao":"ESNL","type":"medium","name":"Lycksele Airport","zh":"吕克瑟勒机场","zhHant":"呂克瑟勒機場","city":{"name":"Lycksele","zh":"吕克瑟勒","zhHant":"呂克瑟勒"},"position":[18.7162,64.5483]},
+  "LYC": {"icao":"ESNL","type":"medium","name":"Lycksele Airport","zh":"吕克瑟勒机场","zhHant":"呂克瑟勒機場","city":"se-lycksele","position":[18.7162,64.5483]},
   "MMX": {"icao":"ESMS","type":"large","name":"Malmö Sturup Airport","zh":"马尔默机场","zhHant":"馬爾默機場","city":"se-malmo","position":[13.3763,55.5356]},
   "MXX": {"icao":"ESKM","type":"medium","name":"Mora Airport","zh":"莫拉-锡利扬机场","zhHant":"莫拉-錫利揚機場","city":"se-mora","position":[14.5114,60.9579]},
   "NRK": {"icao":"ESSP","type":"medium","name":"Norrköping Airport","zh":"北雪平机场","zhHant":"北雪平國際機場","city":"se-norrkoping","position":[16.2506,58.5863]},
@@ -34,7 +34,7 @@
   "TYF": {"icao":"ESST","type":"medium","name":"Torsby Airport","zh":"图什比机场","zhHant":"圖什比機場","city":"se-torsby","position":[12.9913,60.1576]},
   "UME": {"icao":"ESNU","type":"large","name":"Umeå Airport","zh":"于默奥机场","zhHant":"于默奧機場","city":"se-umea","position":[20.2828,63.7918]},
   "VBY": {"icao":"ESSV","type":"large","name":"Visby Airport","zh":"维斯比机场","zhHant":"維斯比機場","city":"se-visby","position":[18.3462,57.6628]},
-  "VHM": {"icao":"ESNV","type":"medium","name":"Vilhelmina South Lapland Airport","zh":"威廉敏娜机场","zhHant":"威廉敏娜機場","city":{"name":"Vilhelmina","zh":"威廉敏娜","zhHant":"威廉敏娜"},"position":[16.8336,64.5791]},
+  "VHM": {"icao":"ESNV","type":"medium","name":"Vilhelmina South Lapland Airport","zh":"威廉敏娜机场","zhHant":"威廉敏娜機場","city":"se-vilhelmina","position":[16.8336,64.5791]},
   "VST": {"icao":"ESOW","type":"large","name":"Stockholm Västerås Airport","zh":"斯德哥尔摩-韦斯特罗斯机场","zhHant":"斯德哥爾摩-韋斯特羅斯機場","city":"se-stockholm","position":[16.6336,59.5894]},
   "VXO": {"icao":"ESMX","type":"medium","name":"Växjö Kronoberg Airport","zh":"韦克舍斯莫兰机场","zhHant":"韋克舍斯莫蘭機場","city":"se-vaxjo","position":[14.728,56.9291]}
 }

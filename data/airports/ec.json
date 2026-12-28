@@ -1,10 +1,10 @@
 {
   "CUE": {"icao":"SECU","type":"medium","name":"Mariscal Lamar Airport","zh":"拉马尔元帅国际机场","zhHant":"拉馬爾元帥國際機場","city":"ec-cuenca","position":[-78.9844,-2.8895]},
   "ESM": {"icao":"SETN","type":"large","name":"Carlos Concha Torres International Airport","zh":"埃斯梅拉达斯机场","zhHant":"埃斯梅拉達斯機場","city":"ec-esmeraldas","position":[-79.6266,0.9785]},
-  "ETR": {"icao":"SERO","type":"medium","name":"Santa Rosa - Artillery Colonel Victor Larrea International Airport","zh":"圣罗莎国际机场","zhHant":"聖羅莎國際機場","city":{"name":"Santa Rosa","zh":"圣罗莎","zhHant":"聖羅莎"},"position":[-79.997,-3.442]},
+  "ETR": {"icao":"SERO","type":"medium","name":"Santa Rosa - Artillery Colonel Victor Larrea International Airport","zh":"圣罗莎国际机场","zhHant":"聖羅莎國際機場","city":"ec-santa-rosa","position":[-79.997,-3.442]},
   "GPS": {"icao":"SEGS","type":"medium","name":"Seymour Galapagos Ecological Airport","zh":"西摩机场","zhHant":"西摩機場","city":"ec-baltra-island","position":[-90.2659,-0.4538]},
   "GYE": {"icao":"SEGU","type":"large","name":"José Joaquín de Olmedo International Airport","zh":"瓜亚基尔机场","zhHant":"瓜阿基爾機場","city":"ec-guayaquil","position":[-79.8836,-2.1574]},
-  "IBB": {"icao":"SEII","type":"small","name":"General Villamil Airport","zh":"伊莎贝拉岛机场","zhHant":"伊莎貝拉島機場","city":{"name":"Isabela Island","zh":"伊莎贝拉岛","zhHant":"伊莎貝拉島"},"position":[-90.953,-0.9426]},
+  "IBB": {"icao":"SEII","type":"small","name":"General Villamil Airport","zh":"伊莎贝拉岛机场","zhHant":"伊莎貝拉島機場","city":"ec-isabela-island","position":[-90.953,-0.9426]},
   "LOH": {"icao":"SECA","type":"small","name":"Ciudad de Catamayo Airport","zh":"洛哈机场","zhHant":"洛哈機場","city":"ec-loja","position":[-79.3719,-3.9956]},
   "LTX": {"icao":"SELT","type":"medium","name":"Cotopaxi International Airport","zh":"科托帕希国际机场","zhHant":"科托帕希國際機場","city":"ec-latacunga","position":[-78.6158,-0.9068]},
   "MEC": {"icao":"SEMT","type":"medium","name":"Eloy Alfaro International Airport","zh":"埃洛伊·艾法罗国际机场","zhHant":"埃洛伊·艾法羅國際機場","city":"ec-manta","position":[-80.6788,-0.9461]},

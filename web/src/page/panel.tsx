@@ -3,6 +3,7 @@ import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import {
   BoardingPassIcon,
+  ClockIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
   EllipsisIcon,
@@ -13,9 +14,10 @@ import {
   PhoneIcon,
   RouterIcon,
   SimCardIcon,
+  UsersIcon,
   XIcon,
 } from '@mokiea/react/icon';
-import { Fragment, useMemo, type CSSProperties, type ReactNode } from 'react';
+import { Fragment, useEffect, useMemo, useState, type CSSProperties, type ReactNode } from 'react';
 import {
   type About,
   aboutOf,
@@ -574,9 +576,25 @@ export function AirportCard({ directory, go, airport }: Pick<Shared, 'directory'
   );
 }
 
+/** The time of day in a zone, which moves on with the clock. */
+function useClock(timezone: string | undefined, tag: string) {
+  const [now, setNow] = useState(() => new Date());
+  useEffect(() => {
+    if (!timezone) return;
+    const timer = setTimeout(() => setNow(new Date()), 60_000 - (now.getTime() % 60_000));
+    return () => clearTimeout(timer);
+  }, [timezone, now]);
+  return timezone
+    ? new Intl.DateTimeFormat(tag, { timeZone: timezone, weekday: 'short', hour: 'numeric', minute: '2-digit' }).format(
+        now,
+      )
+    : undefined;
+}
+
 export function CityCard({ directory, go, city }: Pick<Shared, 'directory' | 'go'> & { city: City }) {
   const words = useWords();
-  const { region, position } = city;
+  const { region, position, timezone, population } = city;
+  const time = useClock(timezone, words.tag);
   const title = city[words.field];
   const airports = directory.airports
     .filter((airport) => airport.city.id === city.id)
@@ -597,6 +615,8 @@ export function CityCard({ directory, go, city }: Pick<Shared, 'directory' | 'go
         go={go}
       />
       <dl className="facts">
+        <Fact sign={<ClockIcon />} label={words.localTime} values={time ? [time] : []} />
+        <Fact sign={<UsersIcon />} label={words.population} values={population ? [words.about(population)] : []} />
         <Fact sign={<MapPinIcon />} label={words.position} values={[position.toReversed().join(', ')]} />
       </dl>
       {airports.length > 0 && (

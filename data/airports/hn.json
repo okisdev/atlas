@@ -1,5 +1,5 @@
 {
-  "GJA": {"icao":"MHNJ","type":"medium","name":"La Laguna Airport","zh":"瓜纳哈机场","zhHant":"瓜納哈機場","city":{"name":"Guanaja","zh":"Guanaja","zhHant":"Guanaja"},"position":[-85.9066,16.4454]},
+  "GJA": {"icao":"MHNJ","type":"medium","name":"La Laguna Airport","zh":"瓜纳哈机场","zhHant":"瓜納哈機場","city":"hn-guanaja","position":[-85.9066,16.4454]},
   "LCE": {"icao":"MHLC","type":"medium","name":"Golosón International Airport","zh":"拉塞瓦机场","zhHant":"拉塞瓦機場","city":"hn-la-ceiba","position":[-86.853,15.7425]},
   "PEU": {"icao":"MHPL","type":"small","name":"Puerto Lempira Airport","zh":"伦皮拉港机场","zhHant":"倫皮拉港機場","city":"hn-puerto-lempira","position":[-83.7812,15.2622]},
   "RTB": {"icao":"MHRO","type":"large","name":"Juan Manuel Gálvez International Airport","zh":"罗阿坦岛国际机场","zhHant":"羅阿坦島國際機場","city":"hn-roatan","position":[-86.523,16.3168]},

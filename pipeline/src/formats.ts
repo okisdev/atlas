@@ -76,6 +76,10 @@ export interface City extends Names {
   /** The part of its ISO 3166-2 code after the country. */
   subdivision?: string;
   position: [longitude: number, latitude: number];
+  /** A name of the IANA time zone database. */
+  timezone?: string;
+  /** The people in and around it, as a rough number to put cities in order. */
+  population?: number;
   wikidata?: string;
 }
 export interface Airport extends Names {

@@ -31,6 +31,11 @@ for (const [name, change, message] of [
     /subdivision is/,
   ],
   [
+    'a time zone that nobody keeps',
+    (files) => (files['cities/hk.json']['hong-kong'].timezone = 'Asia/Kowloon'),
+    /is not a time zone/,
+  ],
+  [
     'one item for two cities',
     (files) => (files['cities/hk.json'].kowloon = hongKong()),
     /Q8646 is already hk-hong-kong/,
@@ -50,7 +55,7 @@ for (const [name, change, message] of [
 
 test('a Traditional name keeps the characters that places are written with', () => {
   const { cities } = loadSource(data).subjects;
-  const converted = cities.filter(({ zhHant }) => /[鬆裏裡佈巖羣峯]/.test(zhHant));
+  const converted = cities.filter(({ zhHant }) => /[鬆裏裡佈巖羣峯佔]/.test(zhHant));
   assert.deepEqual(
     converted.map(({ id, zhHant }) => `${id} ${zhHant}`),
     [],

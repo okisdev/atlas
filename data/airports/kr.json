@@ -7,11 +7,11 @@
   "KPO": {"icao":"RKTH","type":"medium","name":"Pohang Airport","zh":"浦项庆州机场","zhHant":"浦項慶州機場","city":"kr-pohang","position":[129.4204,35.988]},
   "KUV": {"icao":"RKJK","type":"medium","name":"Gunsan Airport","zh":"群山机场","zhHant":"群山機場","city":"kr-gunsan","position":[126.616,35.9038]},
   "KWJ": {"icao":"RKJJ","type":"medium","name":"Gwangju Airport","zh":"光州机场","zhHant":"光州機場","city":"kr-gwangju","position":[126.8054,35.1232]},
-  "MWX": {"icao":"RKJB","type":"large","name":"Muan International Airport","zh":"务安国际机场","zhHant":"務安國際機場","city":{"name":"Muan","zh":"务安","zhHant":"務安"},"position":[126.3828,34.9914]},
+  "MWX": {"icao":"RKJB","type":"large","name":"Muan International Airport","zh":"务安国际机场","zhHant":"務安國際機場","city":"kr-muan","position":[126.3828,34.9914]},
   "PUS": {"icao":"RKPK","type":"hub","name":"Gimhae International Airport","zh":"金海国际机场","zhHant":"金海國際機場","city":"kr-busan","position":[128.938,35.1795]},
   "RSU": {"icao":"RKJY","type":"medium","name":"Yeosu Airport","zh":"丽水机场","zhHant":"麗水機場","city":"kr-yeosu","position":[127.617,34.8423]},
   "TAE": {"icao":"RKTN","type":"large","name":"Daegu International Airport","zh":"大邱国际机场","zhHant":"大邱國際機場","city":"kr-daegu","position":[128.657,35.8944]},
   "USN": {"icao":"RKPU","type":"medium","name":"Ulsan Airport","zh":"蔚山机场","zhHant":"蔚山機場","city":"kr-ulsan","position":[129.352,35.5935]},
   "WJU": {"icao":"RKNW","type":"medium","name":"Wonju Airport","zh":"原州机场","zhHant":"原州機場","city":"kr-wonju","position":[127.9601,37.4371]},
-  "YNY": {"icao":"RKNY","type":"large","name":"Yangyang International Airport","zh":"襄阳国际机场","zhHant":"襄陽國際機場","city":{"name":"Yangyang","zh":"襄阳","zhHant":"襄陽"},"position":[128.6698,38.0605]}
+  "YNY": {"icao":"RKNY","type":"large","name":"Yangyang International Airport","zh":"襄阳国际机场","zhHant":"襄陽國際機場","city":"kr-yangyang","position":[128.6698,38.0605]}
 }

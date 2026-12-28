@@ -2,7 +2,7 @@
   "AEP": {"icao":"SABE","type":"hub","name":"Aeroparque Jorge Newbery","zh":"豪尔赫·纽贝里机场","zhHant":"豪爾赫·紐貝里機場","city":"ar-buenos-aires","position":[-58.4155,-34.5594]},
   "AFA": {"icao":"SAMR","type":"medium","name":"Suboficial Ay Santiago Germano Airport","zh":"圣拉斐尔机场","zhHant":"聖拉斐爾機場","city":"ar-san-rafael","position":[-68.4039,-34.5883]},
   "BHI": {"icao":"SAZB","type":"medium","name":"Comandante Espora Airport","zh":"布兰卡港机场","zhHant":"布蘭卡港機場","city":"ar-bahia-blanca","position":[-62.1693,-38.725]},
-  "BRC": {"icao":"SAZS","type":"large","name":"Teniente Luis Candelaria International Airport","zh":"圣卡洛斯-德巴里洛切机场","zhHant":"聖卡洛斯-德巴里洛切機場","city":{"name":"San Carlos Bariloche","zh":"圣卡洛斯-德巴里洛切","zhHant":"聖卡洛斯-德巴里洛切"},"position":[-71.1575,-41.1512]},
+  "BRC": {"icao":"SAZS","type":"large","name":"Teniente Luis Candelaria International Airport","zh":"圣卡洛斯-德巴里洛切机场","zhHant":"聖卡洛斯-德巴里洛切機場","city":"ar-bariloche","position":[-71.1575,-41.1512]},
   "CNQ": {"icao":"SARC","type":"medium","name":"Corrientes Airport","zh":"科连特斯机场","zhHant":"科連特斯機場","city":"ar-corrientes","position":[-58.7619,-27.4455]},
   "COR": {"icao":"SACO","type":"large","name":"Ingeniero Aeronáutico Ambrosio L.V. Taravella International Airport","zh":"科尔多瓦机场","zhHant":"哥多華機場","city":"ar-cordoba","position":[-64.2083,-31.3123]},
   "CPC": {"icao":"SAZY","type":"medium","name":"Aviador C. Campos Airport","zh":"圣马丁-德洛斯安第斯机场","zhHant":"聖馬丁-德洛斯安第斯機場","city":"ar-san-martin-de-los-andes","position":[-71.1373,-40.0754]},

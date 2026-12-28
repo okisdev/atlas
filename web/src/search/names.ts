@@ -124,7 +124,8 @@ export function nameReader(directory: Directory) {
     ...directory.cities.flatMap((city) => {
       if (isTerritoryItself(city)) return [];
       const names = unique([city.name, city.zh, city.zhHant]);
-      const weight = busiest.get(city.id) ?? 0;
+      const size = city.population ?? 0;
+      const weight = Math.max(busiest.get(city.id) ?? 0, size >= 1e6 ? 40 : size >= 1e5 ? 10 : 0);
       return entry(
         cityKey(city),
         cityRoute(city),

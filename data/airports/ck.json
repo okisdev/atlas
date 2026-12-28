@@ -1,8 +1,8 @@
 {
   "AIT": {"icao":"NCAI","type":"small","name":"Aitutaki Airport","zh":"阿伊图塔基岛机场","zhHant":"阿伊圖塔基島機場","city":"ck-aitutaki","position":[-159.761,-18.8371]},
-  "AIU": {"icao":"NCAT","type":"small","name":"Enua Airport","zh":"Enua Airport","zhHant":"Enua Airport","city":{"name":"Atiu Island","zh":"Atiu Island","zhHant":"Atiu Island"},"position":[-158.119,-19.9678]},
+  "AIU": {"icao":"NCAT","type":"small","name":"Enua Airport","zh":"Enua Airport","zhHant":"Enua Airport","city":"ck-atiu-island","position":[-158.119,-19.9678]},
   "MHX": {"icao":"NCMH","type":"small","name":"Manihiki Island Airport","zh":"Manihiki Island Airport","zhHant":"Manihiki Island Airport","city":{"name":"Manihiki Atoll","zh":"Manihiki Atoll","zhHant":"Manihiki Atoll"},"position":[-160.9994,-10.3809]},
-  "MOI": {"icao":"NCMR","type":"small","name":"Mitiaro Island Airport","zh":"Mitiaro Island Airport","zhHant":"Mitiaro Island Airport","city":{"name":"Mitiaro Island","zh":"Mitiaro Island","zhHant":"Mitiaro Island"},"position":[-157.703,-19.8425]},
-  "MUK": {"icao":"NCMK","type":"small","name":"Mauke Airport","zh":"Mauke Airport","zhHant":"Mauke Airport","city":{"name":"Mauke Island","zh":"Mauke Island","zhHant":"Mauke Island"},"position":[-157.345,-20.1361]},
-  "RAR": {"icao":"NCRG","type":"large","name":"Rarotonga International Airport","zh":"拉罗汤加国际机场","zhHant":"拉羅湯加國際機場","city":{"name":"Rarotonga","zh":"拉罗汤加","zhHant":"拉羅湯加"},"position":[-159.806,-21.2027]}
+  "MOI": {"icao":"NCMR","type":"small","name":"Mitiaro Island Airport","zh":"Mitiaro Island Airport","zhHant":"Mitiaro Island Airport","city":"ck-mitiaro-island","position":[-157.703,-19.8425]},
+  "MUK": {"icao":"NCMK","type":"small","name":"Mauke Airport","zh":"Mauke Airport","zhHant":"Mauke Airport","city":"ck-mauke-island","position":[-157.345,-20.1361]},
+  "RAR": {"icao":"NCRG","type":"large","name":"Rarotonga International Airport","zh":"拉罗汤加国际机场","zhHant":"拉羅湯加國際機場","city":"ck-rarotonga","position":[-159.806,-21.2027]}
 }

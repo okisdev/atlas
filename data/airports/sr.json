@@ -1,6 +1,6 @@
 {
-  "AGI": {"icao":"SMWA","type":"small","name":"Wageningen Airstrip","zh":"瓦赫宁恩机场","zhHant":"瓦赫寧恩機場","city":{"name":"Wageningen","zh":"瓦赫宁恩","zhHant":"瓦赫寧恩"},"position":[-56.6732,5.8413]},
-  "DRJ": {"icao":"SMDA","type":"small","name":"Drietabbetje Airport","zh":"德里塔贝切机场","zhHant":"德里塔貝切機場","city":{"name":"Drietabbetje","zh":"德里塔贝切","zhHant":"德里塔貝切"},"position":[-54.6728,4.1114]},
+  "AGI": {"icao":"SMWA","type":"small","name":"Wageningen Airstrip","zh":"瓦赫宁恩机场","zhHant":"瓦赫寧恩機場","city":"sr-wageningen","position":[-56.6732,5.8413]},
+  "DRJ": {"icao":"SMDA","type":"small","name":"Drietabbetje Airport","zh":"德里塔贝切机场","zhHant":"德里塔貝切機場","city":"sr-drietabbetje","position":[-54.6728,4.1114]},
   "EAX": {"icao":"SMEG","type":"medium","name":"Eduard Alexander Gummels Airport","zh":"Eduard Alexander Gummels Airport","zhHant":"Eduard Alexander Gummels Airport","city":"sr-paramaribo","position":[-55.1895,5.8638]},
   "MOJ": {"icao":"SMMO","type":"small","name":"Moengo Airstrip","zh":"Moengo Airstrip","zhHant":"Moengo Airstrip","city":"sr-moengo","position":[-54.4003,5.6076]},
   "ORG": {"icao":"SMZO","type":"small","name":"Zorg en Hoop Airport","zh":"佐格恩胡普机场","zhHant":"關懷與希望機場","city":"sr-paramaribo","position":[-55.1923,5.8112]},

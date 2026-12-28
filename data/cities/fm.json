@@ -1,4 +1,7 @@
 {
-  "palikir": {"name":"Palikir","zh":"帕利基尔","zhHant":"帕利基爾","subdivision":"PNI","position":[158.15,6.9166],"wikidata":"Q42751"},
-  "pohnpei": {"name":"Pohnpei","zh":"波纳佩","zhHant":"波納佩","subdivision":"PNI","position":[158.225,6.9],"wikidata":"Q319836"}
+  "kosrae": {"name":"Kosrae","zh":"科斯雷","zhHant":"科斯雷","subdivision":"KSA","position":[162.9739,5.3133],"timezone":"Pacific/Kosrae","wikidata":"Q459848"},
+  "palikir": {"name":"Palikir","zh":"帕利基尔","zhHant":"帕利基爾","subdivision":"PNI","position":[158.15,6.9166],"timezone":"Pacific/Pohnpei","population":4600,"wikidata":"Q42751"},
+  "pohnpei": {"name":"Pohnpei","zh":"波纳佩","zhHant":"波納佩","subdivision":"PNI","position":[158.225,6.9],"timezone":"Pacific/Pohnpei","wikidata":"Q319836"},
+  "weno-island": {"name":"Weno Island","zh":"维诺","zhHant":"維諾","subdivision":"TRK","position":[151.882,7.44],"timezone":"Pacific/Chuuk","wikidata":"Q24571974"},
+  "yap": {"name":"Yap","zh":"雅蒲岛","zhHant":"雅蒲島","position":[138.097,9.537],"timezone":"Pacific/Chuuk","wikidata":"Q3571856"}
 }

@@ -1,8 +1,8 @@
 {
   "BGK": {"icao":"MZBG","type":"small","name":"Big Creek Airport","zh":"Big Creek Airport","zhHant":"Big Creek Airport","city":{"name":"Big Creek","zh":"Big Creek","zhHant":"Big Creek"},"position":[-88.4079,16.5194]},
   "BZE": {"icao":"MZBZ","type":"large","name":"Philip S. W. Goldson International Airport","zh":"伯利兹市机场","zhHant":"貝里斯機場","city":"bz-belize-city","position":[-88.3036,17.54]},
-  "CUK": {"icao":"MZCK","type":"medium","name":"Caye Caulker Airport","zh":"考克岛机场","zhHant":"考克島機場","city":{"name":"Caye Caulker","zh":"考克岛","zhHant":"考克島"},"position":[-88.0329,17.735]},
-  "CYC": {"icao":"MZCP","type":"medium","name":"Caye Chapel Airport","zh":"Caye Chapel Airport","zhHant":"Caye Chapel Airport","city":{"name":"Caye Chapel","zh":"Caye Chapel","zhHant":"Caye Chapel"},"position":[-88.045,17.6838]},
+  "CUK": {"icao":"MZCK","type":"medium","name":"Caye Caulker Airport","zh":"考克岛机场","zhHant":"考克島機場","city":"bz-caye-caulker","position":[-88.0329,17.735]},
+  "CYC": {"icao":"MZCP","type":"medium","name":"Caye Chapel Airport","zh":"Caye Chapel Airport","zhHant":"Caye Chapel Airport","city":"bz-caye-chapel","position":[-88.045,17.6838]},
   "CZH": {"icao":"MZCZ","type":"medium","name":"Corozal Airport","zh":"科罗萨尔机场","zhHant":"科羅薩爾機場","city":"bz-corozal","position":[-88.4119,18.3822]},
   "DGA": {"icao":"MZPB","type":"medium","name":"Dangriga Airport","zh":"丹格里加机场","zhHant":"丹格里加機場","city":"bz-dangriga","position":[-88.231,16.9825]},
   "INB": {"icao":"MZSV","type":"small","name":"Independence Airport","zh":"Independence Airport","zhHant":"Independence Airport","city":"bz-independence","position":[-88.4416,16.5346]},
