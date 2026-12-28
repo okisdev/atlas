@@ -25,7 +25,7 @@ test('a store keeps what tells it from the others', () => {
     store('1', [139.70001, 35.70004], {
       branch: '大山ＳＳ',
       'addr:city': 'TOKYO',
-      'addr:full': '東京都６－１ ｱｳﾄﾚｯﾄ, null',
+      'addr:full': '<b>東京都</b>６－１ ｱｳﾄﾚｯﾄ, null',
       phone: '+81 3-1234-5678;+81 3-0000-0000',
     }),
     store('2', [139.8, 35.8]),
@@ -35,7 +35,7 @@ test('a store keeps what tells it from the others', () => {
       id: '1',
       name: '大山SS',
       city: 'Tokyo',
-      address: '東京都6-1 アウトレット',
+      address: '東京都 6-1 アウトレット',
       phone: '+81 3-1234-5678',
       position: [139.7, 35.7],
     },
@@ -114,10 +114,11 @@ test('the mobile number of a person who runs a store stays out', () => {
   const { places } = listed([
     store('1', [139.7, 35.7], { phone: '+82 10-1234-5678' }),
     store('2', [139.8, 35.8], { phone: '+82 2-333-5588' }),
+    store('3', [139.9, 35.9], { phone: '+86 152 3624 2869' }),
   ]);
   assert.deepEqual(
     places.get('jp')!.map(({ phone }) => phone),
-    [undefined, '+82 2-333-5588'],
+    [undefined, '+82 2-333-5588', undefined],
   );
 });
 
