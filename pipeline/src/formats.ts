@@ -82,6 +82,19 @@ export interface City extends Names {
   population?: number;
   wikidata?: string;
 }
+export interface Station extends Names {
+  id: string;
+  region: string;
+  /** The telegraph code of China Railway, `VNP`, or the code of the MTR, `ADM`. */
+  code?: string;
+  type: 'railway' | 'metro' | 'light-rail';
+  /** Its name where it stands, when that is neither English nor Chinese. */
+  local?: string;
+  /** The ID of its city. */
+  city?: string;
+  position: [longitude: number, latitude: number];
+  wikidata?: string;
+}
 export interface Airport extends Names {
   iata: string;
   icao?: string;
@@ -101,6 +114,7 @@ export interface Bank {
 /** The entries of every subject, by the name of its published file. */
 export interface Subjects {
   cities: City[];
+  stations: Station[];
   carriers: Carrier[];
   airlines: Airline[];
   airports: Airport[];
@@ -189,6 +203,7 @@ export interface PageDirectory extends PageSubjects {
 }
 export type PageSubjects = { [Name in keyof Subjects]: WithoutEvidence<Subjects[Name][number]>[] };
 export type PageCity = PageSubjects['cities'][number];
+export type PageStation = PageSubjects['stations'][number];
 export interface PageBrand extends Pick<
   Brand,
   'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'

@@ -44,7 +44,7 @@
   "changchun": {"name":"Changchun","zh":"长春","zhHant":"長春","subdivision":"JL","position":[125.338,43.867],"timezone":"Asia/Shanghai","population":3200000,"wikidata":"Q92161"},
   "changde": {"name":"Changde","zh":"常德","zhHant":"常德","subdivision":"HN","position":[111.6781,29.0319],"timezone":"Asia/Shanghai","population":1500000,"wikidata":"Q416544"},
   "changling": {"name":"Changling","zh":"长岭县","zhHant":"長嶺縣","subdivision":"JL","position":[123.99,44.27],"timezone":"Asia/Shanghai","population":56000,"wikidata":"Q1062078"},
-  "changping": {"name":"Changping","zh":"常平镇","zhHant":"常平","subdivision":"BJ","position":[116.1944,40.2248],"timezone":"Asia/Shanghai"},
+  "changping": {"name":"Changping","zh":"昌平","zhHant":"昌平","subdivision":"BJ","position":[116.1944,40.2248],"timezone":"Asia/Shanghai"},
   "changsha": {"name":"Changsha","zh":"长沙","zhHant":"長沙","subdivision":"HN","position":[112.968,28.2019],"timezone":"Asia/Shanghai","population":2600000,"wikidata":"Q174091"},
   "changting": {"name":"Changting","zh":"长汀县","zhHant":"長汀","subdivision":"FJ","position":[116.3167,25.867],"timezone":"Asia/Shanghai"},
   "changzhi": {"name":"Changzhi","zh":"长治","zhHant":"長治","subdivision":"SX","position":[113.1053,36.1839],"timezone":"Asia/Shanghai","population":710000,"wikidata":"Q72945"},

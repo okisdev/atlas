@@ -110,7 +110,7 @@
     "name": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
     "license": "CC0 1.0",
-    "use": "Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/.",
+    "use": "Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/, and catalog/stations.json.",
     "reads": []
   }
 ]

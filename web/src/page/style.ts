@@ -64,6 +64,7 @@ export function styleOf(
   palette: Palette,
   places: GeoJSON.GeoJSON,
   airports: GeoJSON.GeoJSON,
+  stations: GeoJSON.FeatureCollection,
   words: Words,
 ): StyleSpecification {
   const label = (layer: string) =>
@@ -182,6 +183,19 @@ export function styleOf(
       paint: { 'text-color': palette.quiet, ...halo },
     },
     {
+      id: 'station',
+      type: 'circle',
+      source: 'stations',
+      minzoom: 4.5,
+      layout: { visibility: 'none' },
+      paint: {
+        'circle-color': palette.land,
+        'circle-radius': wide(4.5, 1.5, 9, 4),
+        'circle-stroke-color': palette.accent,
+        'circle-stroke-width': wide(4.5, 0.75, 9, 1.5),
+      },
+    },
+    {
       id: 'airport',
       type: 'symbol',
       source: 'airports',
@@ -282,6 +296,7 @@ export function styleOf(
       },
       places: { type: 'geojson', data: places, promoteId: 'code' },
       airports: { type: 'geojson', data: airports },
+      stations: { type: 'geojson', data: stations },
       hotels: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       open: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
     },

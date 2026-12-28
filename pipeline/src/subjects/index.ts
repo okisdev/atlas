@@ -7,10 +7,12 @@ import { loadBics } from './bics.ts';
 import { carriers } from './carriers.ts';
 import { cities } from './cities.ts';
 import { loadHotels } from './hotels.ts';
+import { stations } from './stations.ts';
 import type { Known, Subject } from './subject.ts';
 
 const subjects: { [Name in keyof Subjects]: Subject<Subjects[Name][number]> } = {
   cities,
+  stations,
   carriers,
   airlines,
   airports,

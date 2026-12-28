@@ -57,6 +57,8 @@ export const isAt = ({ regions }: Brand, place: string | undefined) =>
 const SIZES: Airport['type'][] = ['hub', 'large', 'medium', 'small', 'seaplane', 'heliport'];
 /** The place of an airport in a list, from the largest. */
 export const sizeOf = ({ type }: Airport) => SIZES.indexOf(type);
+export const stationsAt = ({ stations }: Directory, place: string | undefined) =>
+  place ? stations.filter(({ region }) => region === place) : stations;
 export const airportsAt = ({ airports }: Directory, place: string | undefined) =>
   place ? airports.filter(({ region }) => region === place) : airports;
 /** Brands that only stand for an airport of the directory, which is listed instead. */

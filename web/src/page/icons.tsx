@@ -1,5 +1,14 @@
-import { HelicopterIcon, MapPinIcon, PlaneIcon, ShapesIcon, ShipIcon } from '@mokiea/react/icon';
-import type { Airport } from 'atlas-pipeline/formats';
+import {
+  HelicopterIcon,
+  LocomotiveIcon,
+  MapPinIcon,
+  PlaneIcon,
+  ShapesIcon,
+  ShipIcon,
+  SubwayIcon,
+  TramIcon,
+} from '@mokiea/react/icon';
+import type { Airport, PageStation as Station } from 'atlas-pipeline/formats';
 import type { Kind } from './kinds.ts';
 import { FLAGLESS, KIND, TYPE } from './signs.ts';
 
@@ -12,6 +21,11 @@ export function KindIcon({ kind, type }: { kind: string; type?: string }) {
 export function AirportIcon({ airport: { type } }: { airport: Airport }) {
   if (type === 'heliport') return <HelicopterIcon />;
   return type === 'seaplane' ? <ShipIcon /> : <PlaneIcon />;
+}
+
+export function StationIcon({ station: { type } }: { station: Station }) {
+  if (type === 'metro') return <SubwayIcon />;
+  return type === 'light-rail' ? <TramIcon /> : <LocomotiveIcon />;
 }
 
 export function Flag({ place }: { place: string }) {
