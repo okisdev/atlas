@@ -29,8 +29,8 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm run build
+      - run: pnpm exec vp check
       - run: pnpm test
-      - run: pnpm run typecheck
       - run: pnpm --filter atlas-web build
       - name: Deploy the Worker and assets
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'

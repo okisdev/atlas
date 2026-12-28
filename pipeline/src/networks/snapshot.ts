@@ -27,7 +27,8 @@ export function readTable(text: string) {
     if (!line) continue;
     const [start, end, value] = line.split(',', 3);
     const [first, last] = [parseAddress(start), parseAddress(end)];
-    if (!first || first.family !== last?.family || first.value > last.value || !value) throw new Error(`Not a range: ${line}`);
+    if (!first || first.family !== last?.family || first.value > last.value || !value)
+      throw new Error(`Not a range: ${line}`);
     rows.push({ family: first.family, first: first.value, last: last.value, value });
   }
   return rows;

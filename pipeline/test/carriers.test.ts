@@ -19,23 +19,33 @@ List of ITU Carrier Codes
 `;
 
 test('a bulletin yields the codes it adds, withdraws and renames', () => {
-  assert.deepEqual(networkCodeChanges(bulletin(`Greece      SUP
+  assert.deepEqual(
+    networkCodeChanges(
+      bulletin(`Greece      SUP
                                   202 17         NOVA M.A.E.
 Greece      ADD
                                   202 18         HELLENIC NAVY
 Mexico LIR
-334 050         AT&T COMERCIALIZACION MOVIL`)), [
-    { action: 'SUP', territory: 'Greece', plmn: '20217', name: 'NOVA M.A.E.' },
-    { action: 'ADD', territory: 'Greece', plmn: '20218', name: 'HELLENIC NAVY' },
-    { action: 'LIR', territory: 'Mexico', plmn: '334050', name: 'AT&T COMERCIALIZACION MOVIL' },
-  ]);
+334 050         AT&T COMERCIALIZACION MOVIL`),
+    ),
+    [
+      { action: 'SUP', territory: 'Greece', plmn: '20217', name: 'NOVA M.A.E.' },
+      { action: 'ADD', territory: 'Greece', plmn: '20218', name: 'HELLENIC NAVY' },
+      { action: 'LIR', territory: 'Mexico', plmn: '334050', name: 'AT&T COMERCIALIZACION MOVIL' },
+    ],
+  );
 });
 
 test('a name that wraps around its code keeps the code', () => {
-  assert.deepEqual(networkCodeChanges(bulletin(`Germany ADD
+  assert.deepEqual(
+    networkCodeChanges(
+      bulletin(`Germany ADD
                                  Bundesamt für Ausrüstung
                       262 13
-                                 Bundeswehr`)).map(({ plmn }) => plmn), ['26213']);
+                                 Bundeswehr`),
+    ).map(({ plmn }) => plmn),
+    ['26213'],
+  );
 });
 
 test('a bulletin without an amendment to the list changes nothing', () => {
@@ -45,9 +55,12 @@ test('a bulletin without an amendment to the list changes nothing', () => {
 test('what is left out has a reason and is not published', () => {
   const { carriers } = loadSource(data).subjects;
   const unlisted = JSON.parse(readFileSync(join(data, 'review/unlisted.json'), 'utf8'));
-  const published = { plmns: new Set(carriers.flatMap(({ plmns }) => plmns)), asns: new Set(carriers.flatMap(({ asns }) => asns.map(String))) };
+  const published = {
+    plmns: new Set(carriers.flatMap(({ plmns }) => plmns)),
+    asns: new Set(carriers.flatMap(({ asns }) => asns.map(String))),
+  };
   assert.deepEqual(Object.keys(unlisted), ['plmns', 'asns']);
-  for (const [kind, entries] of Object.entries(unlisted)) {
+  for (const [kind, entries] of Object.entries<Record<string, string>>(unlisted)) {
     for (const [code, reason] of Object.entries(entries)) {
       assert.match(code, /^\d+$/);
       assert.ok(typeof reason === 'string' && reason.trim(), code);

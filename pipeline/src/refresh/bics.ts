@@ -25,8 +25,11 @@ const known = ['HSBCHKHH', 'BKCHCNBJ', 'DEUTDEFF', 'CHASUS33', 'BOTKJPJT'];
 
 /** The newest file that the page offers, with the month it is of. */
 export function newestFile(html: string) {
-  const files = [...html.matchAll(/href="(https:\/\/mapping\.gleif\.org\/[^"]+)"[^>]*>\s*LEI-BIC-(\d{4})(\d{2})(\d{2})\.zip/g)]
-    .map(([, url, year, month, day]) => ({ url, date: `${year}-${month}-${day}` })).sort((a, b) => b.date.localeCompare(a.date));
+  const files = [
+    ...html.matchAll(/href="(https:\/\/mapping\.gleif\.org\/[^"]+)"[^>]*>\s*LEI-BIC-(\d{4})(\d{2})(\d{2})\.zip/g),
+  ]
+    .map(([, url, year, month, day]) => ({ url, date: `${year}-${month}-${day}` }))
+    .sort((a, b) => b.date.localeCompare(a.date));
   if (!files.length) throw new Error(`${page}: no file found`);
   return files[0];
 }
@@ -34,10 +37,23 @@ export function newestFile(html: string) {
 const foreign = /[^\p{Script=Latin}\p{Script=Common}\p{Script=Inherited}]/u;
 const tidy = (name: string) => name.replace(/\s+/g, ' ').trim();
 /** Where to look for a name in Latin letters, from what the entity chose itself to what a machine made of it. */
-const latin = ['ALTERNATIVE_LANGUAGE_LEGAL_NAME', 'PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME', 'TRADING_OR_OPERATING_NAME', 'AUTO_ASCII_TRANSLITERATED_LEGAL_NAME'];
+const latin = [
+  'ALTERNATIVE_LANGUAGE_LEGAL_NAME',
+  'PREFERRED_ASCII_TRANSLITERATED_LEGAL_NAME',
+  'TRADING_OR_OPERATING_NAME',
+  'AUTO_ASCII_TRANSLITERATED_LEGAL_NAME',
+];
 
 /** The legal name, and one in Latin letters when the legal one is in another script. */
-export function namesOf({ legalName, otherNames = [], transliteratedOtherNames = [] }: { legalName: OtherName; otherNames?: OtherName[]; transliteratedOtherNames?: OtherName[] }): Name {
+export function namesOf({
+  legalName,
+  otherNames = [],
+  transliteratedOtherNames = [],
+}: {
+  legalName: OtherName;
+  otherNames?: OtherName[];
+  transliteratedOtherNames?: OtherName[];
+}): Name {
   const legal = tidy(legalName.name);
   if (!foreign.test(legal)) return { name: legal };
   const others = [...otherNames, ...transliteratedOtherNames].filter(({ name }) => !foreign.test(name));
@@ -56,8 +72,12 @@ export function tableOf(rows: { lei: string; bic: string }[], entities: Map<stri
   }
   const territories: Institutions = new Map();
   for (const code of [...holders.keys()].sort()) {
-    const candidates = [...holders.get(code)!].filter((lei) => entities.has(lei)).map((lei) => ({ lei, ...entities.get(lei)! }))
-      .sort((a, b) => uses.get(b.lei)! - uses.get(a.lei)! || a.name.length - b.name.length || a.lei.localeCompare(b.lei));
+    const candidates = [...holders.get(code)!]
+      .filter((lei) => entities.has(lei))
+      .map((lei) => ({ lei, ...entities.get(lei)! }))
+      .sort(
+        (a, b) => uses.get(b.lei)! - uses.get(a.lei)! || a.name.length - b.name.length || a.lei.localeCompare(b.lei),
+      );
     if (!candidates.length) continue;
     const { lei, name, local } = candidates[0];
     const region = code.slice(4, 6).toLowerCase();
@@ -67,7 +87,8 @@ export function tableOf(rows: { lei: string; bic: string }[], entities: Map<stri
   return territories;
 }
 
-export const fileOf = (entries: Iterable<[string, Institution]>) => `{\n${[...entries].map(([code, entry]) => `  "${code}": ${JSON.stringify(entry)}`).join(',\n')}\n}\n`;
+export const fileOf = (entries: Iterable<[string, Institution]>) =>
+  `{\n${[...entries].map(([code, entry]) => `  "${code}": ${JSON.stringify(entry)}`).join(',\n')}\n}\n`;
 
 function unzip(content: Buffer) {
   const directory = mkdtempSync(join(tmpdir(), 'bics-'));
@@ -93,19 +114,28 @@ async function readEntities(leis: string[]) {
 
 if (import.meta.main) {
   const { url, date } = newestFile(String(await download(page)));
-  const rows = unzip(await download(url)).split(/\r?\n/).slice(1).filter(Boolean).map((line) => {
-    const [lei, bic] = line.split(',');
-    if (!/^[A-Z0-9]{20}$/.test(lei) || !/^[A-Z0-9]{4}[A-Z]{2}[A-Z0-9]{5}$/.test(bic)) throw new Error(`${url}: ${line} is not a pair of codes`);
-    return { lei, bic };
-  });
+  const rows = unzip(await download(url))
+    .split(/\r?\n/)
+    .slice(1)
+    .filter(Boolean)
+    .map((line) => {
+      const [lei, bic] = line.split(',');
+      if (!/^[A-Z0-9]{20}$/.test(lei) || !/^[A-Z0-9]{4}[A-Z]{2}[A-Z0-9]{5}$/.test(bic))
+        throw new Error(`${url}: ${line} is not a pair of codes`);
+      return { lei, bic };
+    });
   const territories = tableOf(rows, await readEntities([...new Set(rows.map(({ lei }) => lei))]));
 
   const total = [...territories.values()].reduce((sum, { size }) => sum + size, 0);
   const files = existsSync(root) ? readdirSync(root) : [];
-  const before = files.reduce((sum, file) => sum + Object.keys(JSON.parse(readFileSync(join(root, file), 'utf8'))).length, 0);
+  const before = files.reduce(
+    (sum, file) => sum + Object.keys(JSON.parse(readFileSync(join(root, file), 'utf8'))).length,
+    0,
+  );
   const missing = known.filter((code) => !territories.get(code.slice(4, 6).toLowerCase())?.has(code));
   if (missing.length) throw new Error(`${date}: ${missing.join(', ')} is missing`);
-  if (before && Math.abs(total - before) > before * largestChange && !process.argv.includes('--accept')) throw new Error(`${date}: went from ${before} to ${total} codes`);
+  if (before && Math.abs(total - before) > before * largestChange && !process.argv.includes('--accept'))
+    throw new Error(`${date}: went from ${before} to ${total} codes`);
 
   mkdirSync(root, { recursive: true });
   for (const file of files) if (!territories.has(file.slice(0, 2))) rmSync(join(root, file));

@@ -7,7 +7,8 @@ const iataCode = /^[A-Z]{3}$/;
 const icaoCode = /^[A-Z][A-Z0-9]{3}$/;
 const types = ['hub', 'large', 'medium', 'small', 'heliport', 'seaplane'];
 
-const isDegree = (value: unknown, most: number) => typeof value === 'number' && Math.abs(value) <= most && Math.round(value * 1e4) / 1e4 === value;
+const isDegree = (value: unknown, most: number) =>
+  typeof value === 'number' && Math.abs(value) <= most && Math.round(value * 1e4) / 1e4 === value;
 
 export const airports: Subject<Airport> = {
   brand: { of: ({ brand }) => brand, types: ['airport'] },
@@ -15,7 +16,12 @@ export const airports: Subject<Airport> = {
     const { fail, keys } = checks;
     const airports: Airport[] = [];
     const claimed = new Map<string, string>();
-    for (const { region, key: iata, entry, where } of readTerritories<Omit<Airport, 'iata' | 'region'>>(directory, 'airports', checks, isTerritory)) {
+    for (const { region, key: iata, entry, where } of readTerritories<Omit<Airport, 'iata' | 'region'>>(
+      directory,
+      'airports',
+      checks,
+      isTerritory,
+    )) {
       if (!keys(entry, ['icao', 'type', 'name', 'zh', 'zhHant', 'city', 'position', 'brand'], where)) continue;
       const { icao, type, city, position, brand, ...names } = entry;
       if (!iataCode.test(iata)) fail(`${where}: an IATA code is three letters`);
@@ -31,10 +37,24 @@ export const airports: Subject<Airport> = {
         const cityError = nameError(city);
         if (cityError) fail(`${where} city: ${cityError}`);
       }
-      if (!Array.isArray(position) || position.length !== 2 || !isDegree(position[0], 180) || !isDegree(position[1], 90)) {
+      if (
+        !Array.isArray(position) ||
+        position.length !== 2 ||
+        !isDegree(position[0], 180) ||
+        !isDegree(position[1], 90)
+      ) {
         fail(`${where}: position is a longitude and a latitude with up to four decimals`);
       }
-      airports.push({ iata, ...(icao ? { icao } : {}), region, type, ...names, city, position, ...(brand ? { brand } : {}) });
+      airports.push({
+        iata,
+        ...(icao ? { icao } : {}),
+        region,
+        type,
+        ...names,
+        city,
+        position,
+        ...(brand ? { brand } : {}),
+      });
     }
     return airports;
   },

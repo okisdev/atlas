@@ -14,13 +14,20 @@ export const airlines: Subject<Airline> = {
     const { fail, keys } = checks;
     const airlines: Airline[] = [];
     const claimed = new Map<string, string>();
-    for (const { region, key: id, entry, where } of readTerritories<Entry>(directory, 'airlines', checks, isTerritory)) {
+    for (const { region, key: id, entry, where } of readTerritories<Entry>(
+      directory,
+      'airlines',
+      checks,
+      isTerritory,
+    )) {
       if (!keys(entry, ['cargo', 'iata', 'icao', 'sources', 'checked'], where)) continue;
       const { iata, icao, ...rest } = entry;
       if (rest.cargo !== undefined && rest.cargo !== true) fail(`${where}: cargo is true or absent`);
       if (iata === undefined && icao === undefined) fail(`${where}: needs a code`);
-      if (iata !== undefined && !isList(iata, (code) => iataCode.test(code))) fail(`${where}: iata must be distinct codes of two characters`);
-      if (icao !== undefined && !isList(icao, (code) => icaoCode.test(code))) fail(`${where}: icao must be distinct codes of three letters`);
+      if (iata !== undefined && !isList(iata, (code) => iataCode.test(code)))
+        fail(`${where}: iata must be distinct codes of two characters`);
+      if (icao !== undefined && !isList(icao, (code) => icaoCode.test(code)))
+        fail(`${where}: icao must be distinct codes of three letters`);
       for (const code of Array.isArray(icao) ? icao : []) {
         if (claimed.has(code)) fail(`${where}: ${code} already belongs to ${claimed.get(code)}`);
         claimed.set(code, id);

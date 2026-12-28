@@ -2,7 +2,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Checks } from './validation.ts';
 
-const codes = new Set(`
+const codes = new Set(
+  `
 ad ae af ag ai al am ao aq ar as at au aw ax az
 ba bb bd be bf bg bh bi bj bl bm bn bo bq br bs bt bv bw by bz
 ca cc cd cf cg ch ci ck cl cm cn co cr cu cv cw cx cy cz
@@ -15,19 +16,34 @@ na nc ne nf ng ni nl no np nr nu nz om pa pe pf pg ph pk pl pm pn pr ps pt pw py
 qa re ro rs ru rw sa sb sc sd se sg sh si sj sk sl sm sn so sr ss st sv sx sy sz
 tc td tf tg th tj tk tl tm tn to tr tt tv tw tz ua ug um us uy uz
 va vc ve vg vi vn vu wf ws ye yt za zm zw
-`.trim().split(/\s+/));
+`
+    .trim()
+    .split(/\s+/),
+);
 
-const names = new Map(Object.entries({
-  au: 'Australia', ca: 'Canada', cn: 'China', gb: 'United Kingdom', hk: 'Hong Kong',
-  jp: 'Japan', kr: 'South Korea', mo: 'Macao', sg: 'Singapore', tw: 'Taiwan', us: 'United States',
-}));
+const names = new Map(
+  Object.entries({
+    au: 'Australia',
+    ca: 'Canada',
+    cn: 'China',
+    gb: 'United Kingdom',
+    hk: 'Hong Kong',
+    jp: 'Japan',
+    kr: 'South Korea',
+    mo: 'Macao',
+    sg: 'Singapore',
+    tw: 'Taiwan',
+    us: 'United States',
+  }),
+);
 
 /** A code of ISO 3166-1. */
 export const isRegion = (code: string) => codes.has(code);
 export const regionName = (code: string) => names.get(code) ?? code.toUpperCase();
 
 /** The mobile country codes in use in each territory. Neighbors under one administration share codes. */
-export const countryCodes = new Map(`
+export const countryCodes = new Map(
+  `
   ad 213, ae 424, af 412, ag 344, ai 365, al 276, am 283, ao 631, ar 722, as 311 544, at 232, au 505, aw 363,
   ax 244, az 400, ba 218, bb 342, bd 470, be 206, bf 613, bg 284, bh 426, bi 642, bj 616, bl 340, bm 310 338 350,
   bn 528, bo 736, bq 362, br 724, bs 364, bt 402, bw 652, by 257, bz 702, ca 302, cc 505, cd 630, cf 623, cg 629,
@@ -47,7 +63,12 @@ export const countryCodes = new Map(`
   tl 514, tm 438, tn 605, to 539, tr 286, tt 374, tv 553, tw 466, tz 640, ua 255, ug 641,
   us 310 311 312 313 314 316, uy 748, uz 434, va 222, vc 360, ve 734, vg 348, vi 310 311 313, vn 452, vu 541,
   wf 543, ws 549, xk 221, ye 421, yt 647, za 655, zm 645, zw 648, global 901
-`.trim().split(/,\s+/).map((entry) => entry.split(' ')).map(([region, ...codes]) => [region, codes] as const));
+`
+    .trim()
+    .split(/,\s+/)
+    .map((entry) => entry.split(' '))
+    .map(([region, ...codes]) => [region, codes] as const),
+);
 
 /** A territory of the directory. Kosovo has networks and airports but no ISO code. */
 export const isTerritory = (region: string) => region !== 'global' && isNetworkRegion(region);
@@ -62,7 +83,12 @@ interface Found<Entry> {
 }
 
 /** Reads every entry of a folder that has a file for each territory. */
-export function* readTerritories<Entry>(directory: string, folder: string, { fail }: Checks, accepts: (region: string) => boolean): Generator<Found<Entry>> {
+export function* readTerritories<Entry>(
+  directory: string,
+  folder: string,
+  { fail }: Checks,
+  accepts: (region: string) => boolean,
+): Generator<Found<Entry>> {
   for (const file of readdirSync(join(directory, folder)).sort()) {
     const region = file.slice(0, -'.json'.length);
     if (!file.endsWith('.json') || !accepts(region)) {

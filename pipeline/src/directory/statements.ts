@@ -11,8 +11,13 @@ function patternError(pattern: unknown) {
 }
 
 /** A pattern of one brand must not match a name of another. */
-export function checkStatements(brands: Pick<Brand, 'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'statements'>[], { fail }: Checks) {
-  const written = brands.flatMap(({ id, name, zh, zhHant, aliases = [] }) => [...new Set([name, zh, zhHant, ...aliases])].map((value) => ({ id, value })));
+export function checkStatements(
+  brands: Pick<Brand, 'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'statements'>[],
+  { fail }: Checks,
+) {
+  const written = brands.flatMap(({ id, name, zh, zhHant, aliases = [] }) =>
+    [...new Set([name, zh, zhHant, ...aliases])].map((value) => ({ id, value })),
+  );
   for (const { id, statements } of brands) {
     if (statements === undefined) continue;
     if (!Array.isArray(statements) || !statements.length) {

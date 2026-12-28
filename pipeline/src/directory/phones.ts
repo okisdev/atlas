@@ -1,5 +1,11 @@
 import { Metadata } from 'libphonenumber-js/core';
-import { type CountryCode, getCountries, getCountryCallingCode, isSupportedCountry, parsePhoneNumberFromString } from 'libphonenumber-js/max';
+import {
+  type CountryCode,
+  getCountries,
+  getCountryCallingCode,
+  isSupportedCountry,
+  parsePhoneNumberFromString,
+} from 'libphonenumber-js/max';
 import metadata from 'libphonenumber-js/max/metadata';
 import type { CallingCode, Phone } from '../formats.ts';
 import { readTerritories } from './territories.ts';
@@ -18,7 +24,8 @@ const uses = ['support', 'outbound', 'card-loss'];
 const borrowed = { gs: '500', pn: '64' };
 
 /** The types of the package leave this method out. */
-const numberingPlans = () => new Metadata(metadata) as Metadata & { getCountryCodesForCallingCode(code: string): string[] };
+const numberingPlans = () =>
+  new Metadata(metadata) as Metadata & { getCountryCodesForCallingCode(code: string): string[] };
 
 /** The digits that set a territory apart from the others with its calling code, none for the one the code is named after. */
 function areasOf(region: CountryCode, code: string): string[] {
@@ -30,7 +37,9 @@ function areasOf(region: CountryCode, code: string): string[] {
   const pattern = new RegExp(`^(?:${leading})`);
   const areas: string[] = [];
   for (let prefixes = [''], length = 0; length < 5; length++) {
-    prefixes = prefixes.flatMap((prefix) => Array.from({ length: 10 }, (_, digit) => `${prefix}${digit}`)).filter((prefix) => !areas.some((area) => prefix.startsWith(area)));
+    prefixes = prefixes
+      .flatMap((prefix) => Array.from({ length: 10 }, (_, digit) => `${prefix}${digit}`))
+      .filter((prefix) => !areas.some((area) => prefix.startsWith(area)));
     areas.push(...prefixes.filter((prefix) => pattern.test(prefix)));
   }
   return code === '1' ? areas.filter((area) => area.length === 3) : areas;
@@ -38,7 +47,8 @@ function areasOf(region: CountryCode, code: string): string[] {
 
 /** Every territory with its calling code. The one a shared code is named after comes first. */
 export function callingCodes(): CallingCode[] {
-  const main = (region: string, code: string) => numberingPlans().getCountryCodesForCallingCode(code)[0] === region.toUpperCase();
+  const main = (region: string, code: string) =>
+    numberingPlans().getCountryCodesForCallingCode(code)[0] === region.toUpperCase();
   const entries = [
     ...getCountries().map((country) => {
       const code = getCountryCallingCode(country);
@@ -46,7 +56,12 @@ export function callingCodes(): CallingCode[] {
     }),
     ...Object.entries(borrowed).map(([region, code]) => ({ region, code, areas: [] })),
   ];
-  return entries.sort((a, b) => a.code.localeCompare(b.code) || Number(main(b.region, b.code)) - Number(main(a.region, a.code)) || a.region.localeCompare(b.region));
+  return entries.sort(
+    (a, b) =>
+      a.code.localeCompare(b.code) ||
+      Number(main(b.region, b.code)) - Number(main(a.region, a.code)) ||
+      a.region.localeCompare(b.region),
+  );
 }
 
 /** The international form of a national number, or undefined when it is not one as dialled inside the region. */
@@ -66,7 +81,8 @@ function isDialled(region: string, number: unknown) {
 const isNetworkCode = (region: string, number: string) => region !== 'cn' && shortCode.test(number);
 
 /** The number with its calling code, or undefined for one that works only inside the region. */
-const fullNumber = ({ region, number }: Dialled) => (region === 'cn' ? `+86${number.replace(/^0/, '')}` : international(region, number));
+const fullNumber = ({ region, number }: Dialled) =>
+  region === 'cn' ? `+86${number.replace(/^0/, '')}` : international(region, number);
 
 /** A full number in groups, as people write it. */
 export function spaced(full: string) {
@@ -87,7 +103,12 @@ export function loadPhones(directory: string, checks: Checks) {
   const { fail, keys } = checks;
   const phones = new Map<string, Phone[]>();
   const claimed = new Map<string, string>();
-  for (const { region, key: id, entry: entries, where } of readTerritories<Phone[]>(directory, 'phones', checks, isPlan)) {
+  for (const { region, key: id, entry: entries, where } of readTerritories<Phone[]>(
+    directory,
+    'phones',
+    checks,
+    isPlan,
+  )) {
     if (!Array.isArray(entries) || !entries.length) {
       fail(`${where}: must be a non empty array`);
       continue;
@@ -99,7 +120,12 @@ export function loadPhones(directory: string, checks: Checks) {
         fail(`${where}: ${number} is not a national number in ${region}`);
         continue;
       }
-      if (!Array.isArray(use) || !use.length || new Set(use).size !== use.length || !use.every((value) => uses.includes(value))) {
+      if (
+        !Array.isArray(use) ||
+        !use.length ||
+        new Set(use).size !== use.length ||
+        !use.every((value) => uses.includes(value))
+      ) {
         fail(`${where}: ${number} needs distinct uses from ${uses.join(', ')}`);
       }
       if (!isOfficialSource(source)) fail(`${where}: ${number} needs an https source`);

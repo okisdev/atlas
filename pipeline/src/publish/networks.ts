@@ -5,15 +5,26 @@ import { readNames, readTable } from '../networks/snapshot.ts';
 import { lookupFiles, networkFiles } from '../networks/tables.ts';
 
 /** The files of the address tables: the networks of each territory and carrier, and the chunks behind `/ip/`. */
-export function buildNetworks({ subjects: { carriers }, networks: published }: Source, tables: Record<'country' | 'network', string>) {
+export function buildNetworks(
+  { subjects: { carriers }, networks: published }: Source,
+  tables: Record<'country' | 'network', string>,
+) {
   const [countries, networks] = [tables.country, tables.network].map(readTable);
   const files = networkFiles(countries, networks, carriers, isTerritory);
   if (files.get('countries/cn.txt') !== networkFile(published.get('countries/cn')!)) {
-    throw new Error('data/generated/networks/countries/cn.txt does not come from the snapshot. Run pnpm refresh:networks.');
+    throw new Error(
+      'data/generated/networks/countries/cn.txt does not come from the snapshot. Run pnpm refresh:networks.',
+    );
   }
-  const services = [...published].filter(([path]) => path.startsWith('services/')).flatMap(([path, values]) =>
-    rangesOf(values, path).map((range) => ({ ...range, value: path.slice('services/'.length) })));
-  const territories = countries.map((range) => ({ ...range, value: range.value.toLowerCase() })).filter(({ value }) => isTerritory(value));
-  for (const [path, content] of lookupFiles([territories, networks, services], readNames(tables.network), carriers)) files.set(path, content);
+  const services = [...published]
+    .filter(([path]) => path.startsWith('services/'))
+    .flatMap(([path, values]) =>
+      rangesOf(values, path).map((range) => ({ ...range, value: path.slice('services/'.length) })),
+    );
+  const territories = countries
+    .map((range) => ({ ...range, value: range.value.toLowerCase() }))
+    .filter(({ value }) => isTerritory(value));
+  for (const [path, content] of lookupFiles([territories, networks, services], readNames(tables.network), carriers))
+    files.set(path, content);
   return new Map([...files].map(([path, content]) => [`networks/${path}`, content]));
 }

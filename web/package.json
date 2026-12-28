@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "vite",
+    "dev": "vp dev",
     "build": "cf build --mode production"
   },
   "devDependencies": {
@@ -16,6 +16,7 @@
     "@mokiea/inspect": "0.0.0-beta.43",
     "@mokiea/react": "0.0.0-beta.43",
     "@types/geojson": "7946.0.16",
+    "@types/node": "24.19.5",
     "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.4.0",
@@ -25,6 +26,7 @@
     "opencc-js": "1.4.2",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "vite": "8.4.6"
+    "vite": "catalog:",
+    "vite-plus": "catalog:"
   }
 }

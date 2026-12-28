@@ -128,7 +128,10 @@ export interface PageDirectory extends PageSubjects {
   networks: Record<string, number>;
 }
 export type PageSubjects = { [Name in keyof Subjects]: WithoutEvidence<Subjects[Name][number]>[] };
-export interface PageBrand extends Pick<Brand, 'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'> {
+export interface PageBrand extends Pick<
+  Brand,
+  'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'
+> {
   about?: Names;
   regions: string[];
   phones?: (Pick<Phone, 'region' | 'number' | 'international'> & { shown: string })[];

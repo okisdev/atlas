@@ -27,13 +27,24 @@ const cache = process.argv[2];
 async function read(name) {
   const file = `ne_10m_${name}.geojson`;
   const kept = cache && join(cache, file);
-  const text = kept && existsSync(kept) ? readFileSync(kept) : Buffer.from(await (await fetch(RELEASE + file)).arrayBuffer());
-  if (createHash('sha256').update(text).digest('hex') !== SOURCES[name]) throw new Error(`${file} is not the reviewed version`);
+  const text =
+    kept && existsSync(kept) ? readFileSync(kept) : Buffer.from(await (await fetch(RELEASE + file)).arrayBuffer());
+  if (createHash('sha256').update(text).digest('hex') !== SOURCES[name])
+    throw new Error(`${file} is not the reviewed version`);
   return JSON.parse(text).features;
 }
 
 /** Units without a code of their own that belong to a territory of the catalog. */
-const PART_OF = { Somaliland: 'so', 'N. Cyprus': 'cy', 'Cyprus U.N. Buffer Zone': 'cy', Dhekelia: 'cy', Akrotiri: 'cy', 'Korean DMZ (south)': 'kr', 'Korean DMZ (north)': 'kp', 'USNB Guantanamo Bay': 'cu' };
+const PART_OF = {
+  Somaliland: 'so',
+  'N. Cyprus': 'cy',
+  'Cyprus U.N. Buffer Zone': 'cy',
+  Dhekelia: 'cy',
+  Akrotiri: 'cy',
+  'Korean DMZ (south)': 'kr',
+  'Korean DMZ (north)': 'kp',
+  'USNB Guantanamo Bay': 'cu',
+};
 const codeOf = ({ ISO_A2_EH: code, NAME: name }) => (/^[A-Z]{2}$/.test(code) ? code.toLowerCase() : PART_OF[name]);
 
 function measure(ring) {
@@ -55,22 +66,29 @@ function placesOf(units) {
     const code = codeOf(properties);
     if (code && code !== 'aq') territories.set(code, [...(territories.get(code) ?? []), { properties, geometry }]);
   }
-  return [...territories].map(([code, members]) => {
-    const rings = members.flatMap(({ geometry }) => (geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates).map(([ring]) => ring));
-    const parts = rings.map((ring) => ({ ring, ...measure(ring) })).sort((a, b) => b.area - a.area);
-    const [{ middle, area }] = parts;
-    const main = parts.filter((part) => part.area >= area * (area > 50 ? 0.4 : 0.15)).flatMap(({ ring }) => ring);
-    /* The far side of the date line continues past 180 degrees, next to the rest of its country. */
-    const xs = main.map(([x]) => (middle[0] - x > 180 ? x + 360 : x - middle[0] > 180 ? x - 360 : x));
-    const ys = main.map(([, y]) => y);
-    const [{ properties }] = members;
-    return {
-      code,
-      center: (members.length === 1 ? [properties.LABEL_X, properties.LABEL_Y] : middle).map(round),
-      size: round(area),
-      frame: [xs, ys].map((all) => all.reduce((low, value) => Math.min(low, value))).concat([xs, ys].map((all) => all.reduce((high, value) => Math.max(high, value)))).map(round),
-    };
-  }).sort((a, b) => (a.code < b.code ? -1 : 1));
+  return [...territories]
+    .map(([code, members]) => {
+      const rings = members.flatMap(({ geometry }) =>
+        (geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates).map(([ring]) => ring),
+      );
+      const parts = rings.map((ring) => ({ ring, ...measure(ring) })).sort((a, b) => b.area - a.area);
+      const [{ middle, area }] = parts;
+      const main = parts.filter((part) => part.area >= area * (area > 50 ? 0.4 : 0.15)).flatMap(({ ring }) => ring);
+      /* The far side of the date line continues past 180 degrees, next to the rest of its country. */
+      const xs = main.map(([x]) => (middle[0] - x > 180 ? x + 360 : x - middle[0] > 180 ? x - 360 : x));
+      const ys = main.map(([, y]) => y);
+      const [{ properties }] = members;
+      return {
+        code,
+        center: (members.length === 1 ? [properties.LABEL_X, properties.LABEL_Y] : middle).map(round),
+        size: round(area),
+        frame: [xs, ys]
+          .map((all) => all.reduce((low, value) => Math.min(low, value)))
+          .concat([xs, ys].map((all) => all.reduce((high, value) => Math.max(high, value))))
+          .map(round),
+      };
+    })
+    .sort((a, b) => (a.code < b.code ? -1 : 1));
 }
 
 const simplified = Converter({ from: 'hk', to: 'cn' });
@@ -81,22 +99,54 @@ const named = (name, zh) => (zh ? { name, zh: simplified(zh), zhHant: traditiona
 const thin = (features, properties, from) =>
   features.flatMap((feature) => {
     const kept = properties(feature.properties);
-    return kept ? [{ type: 'Feature', properties: { ...kept, from: from(feature.properties) }, geometry: feature.geometry }] : [];
+    return kept
+      ? [{ type: 'Feature', properties: { ...kept, from: from(feature.properties) }, geometry: feature.geometry }]
+      : [];
   });
 
 const [units, borders, provinces, lakes, towns, rails] = await Promise.all(Object.keys(SOURCES).map(read));
 /** `from` is the first level of tiles that holds the feature. */
 const layers = {
-  territory: thin(units, (unit) => (codeOf(unit) ? { code: codeOf(unit) } : {}), () => 0),
-  lake: thin(lakes, () => ({}), ({ min_zoom: zoom }) => zoom - 1),
-  border: thin(borders, () => ({}), () => 0),
-  province: thin(provinces, () => ({}), ({ MIN_ZOOM: zoom }) => Math.max(3, zoom - 2.5)),
-  rail: thin(rails, ({ scalerank }) => (scalerank < 10 ? {} : undefined), ({ scalerank }) => Math.min(5, scalerank - 1)),
-  town: thin(towns, ({ NAME: name, NAME_EN: english, NAME_ZH: zh, MIN_ZOOM: rank }) => ({ ...named(english || name, zh), rank }), ({ MIN_ZOOM: zoom }) => zoom - 1.7),
+  territory: thin(
+    units,
+    (unit) => (codeOf(unit) ? { code: codeOf(unit) } : {}),
+    () => 0,
+  ),
+  lake: thin(
+    lakes,
+    () => ({}),
+    ({ min_zoom: zoom }) => zoom - 1,
+  ),
+  border: thin(
+    borders,
+    () => ({}),
+    () => 0,
+  ),
+  province: thin(
+    provinces,
+    () => ({}),
+    ({ MIN_ZOOM: zoom }) => Math.max(3, zoom - 2.5),
+  ),
+  rail: thin(
+    rails,
+    ({ scalerank }) => (scalerank < 10 ? {} : undefined),
+    ({ scalerank }) => Math.min(5, scalerank - 1),
+  ),
+  town: thin(
+    towns,
+    ({ NAME: name, NAME_EN: english, NAME_ZH: zh, MIN_ZOOM: rank }) => ({ ...named(english || name, zh), rank }),
+    ({ MIN_ZOOM: zoom }) => zoom - 1.7,
+  ),
 };
 
 rmSync(OUTPUT, { recursive: true, force: true });
-const indexes = Object.entries(layers).map(([name, features]) => [name, new GeoJSONVT({ type: 'FeatureCollection', features }, { maxZoom: DEEPEST, indexMaxZoom: DEEPEST, indexMaxPoints: 0, tolerance: 1, buffer: 64 })]);
+const indexes = Object.entries(layers).map(([name, features]) => [
+  name,
+  new GeoJSONVT(
+    { type: 'FeatureCollection', features },
+    { maxZoom: DEEPEST, indexMaxZoom: DEEPEST, indexMaxPoints: 0, tolerance: 1, buffer: 64 },
+  ),
+]);
 let bytes = 0;
 for (let z = 0; z <= DEEPEST; z++) {
   for (let x = 0; x < 2 ** z; x++) {
@@ -105,7 +155,10 @@ for (let z = 0; z <= DEEPEST; z++) {
       const tile = {};
       for (const [name, index] of indexes) {
         const cut = index.getTile(z, x, y);
-        const features = cut?.features.filter(({ tags }) => tags.from <= z).map(({ tags: { from, ...tags }, ...feature }) => ({ ...feature, tags })) ?? [];
+        const features =
+          cut?.features
+            .filter(({ tags }) => tags.from <= z)
+            .map(({ tags: { from, ...tags }, ...feature }) => ({ ...feature, tags })) ?? [];
         if (features.length) tile[name] = { ...cut, features };
       }
       const data = fromGeojsonVt(tile, { version: 2 });

@@ -8,7 +8,9 @@ import { data as source } from '../src/paths.ts';
 import { buildArtifacts } from '../src/publish/artifacts.ts';
 
 let files;
-before(() => { files = buildArtifacts(loadSource(source)); });
+before(() => {
+  files = buildArtifacts(loadSource(source));
+});
 
 test('the service catalog keeps its shape and lists only services with a domain', () => {
   const { owners, services } = JSON.parse(files.get('catalog/services.json'));
@@ -62,9 +64,10 @@ test('a png icon is published byte for byte', () => {
 
 test('a statement line leads to one brand', () => {
   const { brands } = JSON.parse(files.get('catalog/brands.json'));
-  const read = (line) => brands
-    .filter(({ statements = [] }) => statements.some((pattern) => new RegExp(pattern, 'iu').test(line)))
-    .map(({ id }) => id);
+  const read = (line) =>
+    brands
+      .filter(({ statements = [] }) => statements.some((pattern) => new RegExp(pattern, 'iu').test(line)))
+      .map(({ id }) => id);
   assert.deepEqual(read('Kangaroo Limited'), ['keeta']);
   assert.deepEqual(read('UBER *EATS'), ['uber-eats']);
   assert.deepEqual(read('uber *trip'), ['uber']);
@@ -89,7 +92,8 @@ test('a statement line leads to one brand', () => {
   assert.deepEqual(read('清华大学出版社'), []);
   assert.deepEqual(read('HENNESSY ROAD CAFE'), []);
   assert.deepEqual(read('上海半岛酒店'), ['peninsula']);
-  for (const line of ['阳光假日酒店', '丽笙美容美发', '奔驰加盟店', '茅台镇酒业']) assert.deepEqual(read(line), [], line);
+  for (const line of ['阳光假日酒店', '丽笙美容美发', '奔驰加盟店', '茅台镇酒业'])
+    assert.deepEqual(read(line), [], line);
 });
 
 test('mainland numbers are dialled both ways and Hong Kong numbers only in full', () => {
@@ -107,7 +111,7 @@ test('other numbers lose their trunk prefix abroad and short codes stay as they 
 test('a number is published with its calling code unless it only works at home', () => {
   const { brands } = JSON.parse(files.get('catalog/brands.json'));
   const { callingCodes } = JSON.parse(files.get('catalog/calling-codes.json'));
-  const codes = new Map(callingCodes.map(({ region, code }) => [region, code]));
+  const codes = new Map<string, string>(callingCodes.map(({ region, code }) => [region, code]));
   const phones = brands.flatMap(({ phones = [] }) => phones);
   for (const { region, number, international } of phones) {
     if (international) assert.ok(international.startsWith(`+${codes.get(region)}`), `${region} ${number}`);
@@ -123,19 +127,30 @@ test('every territory has one calling code and shared ones start with the territ
   const { callingCodes } = JSON.parse(files.get('catalog/calling-codes.json'));
   assert.equal(new Set(callingCodes.map(({ region }) => region)).size, callingCodes.length);
   assert.ok(callingCodes.length > 240);
-  for (const { region, code } of callingCodes) assert.ok(/^[a-z]{2}$/.test(region) && /^[1-9]\d{0,2}$/.test(code), region);
+  for (const { region, code } of callingCodes)
+    assert.ok(/^[a-z]{2}$/.test(region) && /^[1-9]\d{0,2}$/.test(code), region);
   const of = (region) => callingCodes.find((entry) => entry.region === region);
   assert.deepEqual([of('hk').code, of('mo').code, of('tw').code, of('pn').code], ['852', '853', '886', '64']);
   assert.deepEqual(of('jm').areas, ['658', '876']);
   assert.deepEqual(of('do').areas, ['809', '829', '849']);
-  for (const [code, region] of [['1', 'us'], ['7', 'ru'], ['44', 'gb'], ['39', 'it']]) {
-    assert.deepEqual(callingCodes.find((entry) => entry.code === code), { region, code, areas: [] });
+  for (const [code, region] of [
+    ['1', 'us'],
+    ['7', 'ru'],
+    ['44', 'gb'],
+    ['39', 'it'],
+  ]) {
+    assert.deepEqual(
+      callingCodes.find((entry) => entry.code === code),
+      { region, code, areas: [] },
+    );
   }
 });
 
 test('carriers of one region may share a short code', () => {
   const { brands } = JSON.parse(files.get('catalog/brands.json'));
-  const answering = brands.filter(({ phones = [] }) => phones.some(({ region, number }) => region === 'us' && number === '611'));
+  const answering = brands.filter(({ phones = [] }) =>
+    phones.some(({ region, number }) => region === 'us' && number === '611'),
+  );
   assert.ok(answering.length > 1);
 });
 
@@ -143,7 +158,11 @@ test('a brand with numbers only abroad has no contact card', () => {
   const { brands } = JSON.parse(files.get('catalog/brands.json'));
   const { cards } = JSON.parse(files.get('contacts/cards.json'));
   for (const { id, phones = [] } of brands) {
-    assert.equal(Object.hasOwn(cards, id), phones.some(({ region }) => ['cn', 'hk'].includes(region)), id);
+    assert.equal(
+      Object.hasOwn(cards, id),
+      phones.some(({ region }) => ['cn', 'hk'].includes(region)),
+      id,
+    );
   }
 });
 
@@ -151,8 +170,9 @@ test('contact cards are folded, unique and the same in every book', () => {
   const { books, cards } = JSON.parse(files.get('contacts/cards.json'));
   assert.deepEqual(Object.keys(books), ['all', 'cn', 'hk']);
   assert.deepEqual(books.all.ids, Object.keys(cards));
-  for (const [name, { ids }] of Object.entries(books)) assert.equal(files.get(`contacts/${name}.vcf`), ids.map((id) => cards[id].card).join(''));
-  for (const [id, { card }] of Object.entries(cards)) {
+  for (const [name, { ids }] of Object.entries<{ ids: string[] }>(books))
+    assert.equal(files.get(`contacts/${name}.vcf`), ids.map((id) => cards[id].card).join(''));
+  for (const [id, { card }] of Object.entries<{ card: string }>(cards)) {
     assert.ok(card.includes(`\r\nUID:ruleset-${id}\r\n`), id);
     for (const line of card.split('\r\n')) assert.ok(Buffer.byteLength(line) <= 75, id);
   }
@@ -165,7 +185,10 @@ test('a network code leads to one carrier and a virtual operator to its host', (
   const operator = (plmn) => carriers.filter(({ plmns }) => plmns.includes(plmn)).map(({ id }) => id);
   assert.deepEqual(operator('46000'), ['china-mobile']);
   assert.deepEqual(operator('45406'), ['smartone']);
-  assert.deepEqual(carriers.filter(({ asns }) => asns.includes(9808)).map(({ id }) => id), ['china-mobile']);
+  assert.deepEqual(
+    carriers.filter(({ asns }) => asns.includes(9808)).map(({ id }) => id),
+    ['china-mobile'],
+  );
   const known = new Set(brands.map(({ id }) => id));
   for (const { id, region, access, plmns, asns } of carriers) {
     assert.ok(known.has(id), id);
@@ -176,17 +199,22 @@ test('a network code leads to one carrier and a virtual operator to its host', (
 
 test('a flight code leads to the airline and its territory', () => {
   const { airlines } = JSON.parse(files.get('catalog/airlines.json'));
-  const holders = (kind, code) => airlines.filter((airline) => airline[kind].includes(code)).map(({ id, region }) => `${region} ${id}`);
+  const holders = (kind, code) =>
+    airlines.filter((airline) => airline[kind].includes(code)).map(({ id, region }) => `${region} ${id}`);
   assert.deepEqual(holders('iata', 'CX'), ['hk cathay-pacific']);
   assert.deepEqual(holders('icao', 'AIQ'), ['th airasia']);
-  for (const { id, region, iata, icao } of airlines) assert.ok(/^[a-z]{2}$/.test(region) && iata.length + icao.length > 0, id);
+  for (const { id, region, iata, icao } of airlines)
+    assert.ok(/^[a-z]{2}$/.test(region) && iata.length + icao.length > 0, id);
 });
 
 test('an airport code leads to one airport with a position', () => {
   const { airports } = JSON.parse(files.get('catalog/airports.json'));
   const { brands } = JSON.parse(files.get('catalog/brands.json'));
   const hongKong = airports.find(({ iata }) => iata === 'HKG');
-  assert.deepEqual([hongKong.icao, hongKong.region, hongKong.zh, hongKong.zhHant, hongKong.brand], ['VHHH', 'hk', '香港国际机场', '香港國際機場', 'hkia']);
+  assert.deepEqual(
+    [hongKong.icao, hongKong.region, hongKong.zh, hongKong.zhHant, hongKong.brand],
+    ['VHHH', 'hk', '香港国际机场', '香港國際機場', 'hkia'],
+  );
   assert.equal(new Set(airports.map(({ iata }) => iata)).size, airports.length);
   const linked = new Set(airports.map(({ brand }) => brand));
   for (const id of ['hkia', 'bcia', 'haneda']) assert.ok(linked.has(id) && brands.some((brand) => brand.id === id), id);
@@ -205,5 +233,8 @@ test('a bank has its SWIFT codes by territory', () => {
   const holders = (bic) => banks.filter(({ bics }) => bics.includes(bic)).map(({ id, region }) => `${region} ${id}`);
   assert.deepEqual(holders('HSBCHKHH'), ['hk hsbc-hk']);
   assert.deepEqual(holders('WFBIUS6S'), ['us wells-fargo']);
-  assert.deepEqual(banks.filter(({ id }) => id === 'ing').map(({ region }) => region), ['nl', 'de', 'be']);
+  assert.deepEqual(
+    banks.filter(({ id }) => id === 'ing').map(({ region }) => region),
+    ['nl', 'de', 'be'],
+  );
 });

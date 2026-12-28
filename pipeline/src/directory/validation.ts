@@ -1,18 +1,23 @@
 import type { Names } from '../formats.ts';
 
 export interface Checks {
-  fail(message: string): void;
-  keys(object: unknown, allowed: string[], where: string): boolean;
+  fail: (message: string) => void;
+  keys: (object: unknown, allowed: string[], where: string) => boolean;
   /** Throws every failure at once. */
-  finish(): void;
+  finish: () => void;
 }
 
 export const domain = /^[a-z0-9]([a-z0-9-]*[a-z0-9])?(\.[a-z0-9]([a-z0-9-]*[a-z0-9])?)*$/;
-export const isText = (value: unknown): value is string => typeof value === 'string' && value.trim() !== '' && !/[\r\n|]/.test(value);
-export const isId = (value: unknown): value is string => typeof value === 'string' && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(value);
+export const isText = (value: unknown): value is string =>
+  typeof value === 'string' && value.trim() !== '' && !/[\r\n|]/.test(value);
+export const isId = (value: unknown): value is string =>
+  typeof value === 'string' && /^[a-z0-9]+(-[a-z0-9]+)*$/.test(value);
 
 export const isList = (value: unknown, accepts: (item: any) => boolean) =>
-  Array.isArray(value) && value.length > 0 && new Set(value).size === value.length && value.every((item) => accepts(item));
+  Array.isArray(value) &&
+  value.length > 0 &&
+  new Set(value).size === value.length &&
+  value.every((item) => accepts(item));
 
 /** English, Simplified Chinese and Traditional Chinese each have a field. A brand without a Chinese name repeats the one it uses. */
 export function nameError({ name, zh, zhHant }: Partial<Names>) {
@@ -47,6 +52,10 @@ export function isOfficialSource(value: unknown) {
 }
 
 export function isDate(value: unknown) {
-  return typeof value === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(value)
-    && !Number.isNaN(Date.parse(value)) && new Date(value).toISOString().startsWith(value);
+  return (
+    typeof value === 'string' &&
+    /^\d{4}-\d{2}-\d{2}$/.test(value) &&
+    !Number.isNaN(Date.parse(value)) &&
+    new Date(value).toISOString().startsWith(value)
+  );
 }

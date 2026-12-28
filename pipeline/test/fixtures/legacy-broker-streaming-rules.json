@@ -16,17 +16,7 @@
     "DOMAIN-SUFFIX,max.com",
     "DOMAIN-SUFFIX,warnermediacdn.com"
   ],
-  "Library/Media/Hulu.list": [
-    "DOMAIN-SUFFIX,hulu.com",
-    "DOMAIN-SUFFIX,huluim.com",
-    "DOMAIN-SUFFIX,hulustream.com"
-  ],
-  "Library/Media/Bahamut.list": [
-    "DOMAIN-SUFFIX,bahamut.com.tw",
-    "DOMAIN-SUFFIX,gamer.com.tw"
-  ],
-  "Library/Media/Viu.list": [
-    "DOMAIN-SUFFIX,viu.com",
-    "DOMAIN-SUFFIX,viu.tv"
-  ]
+  "Library/Media/Hulu.list": ["DOMAIN-SUFFIX,hulu.com", "DOMAIN-SUFFIX,huluim.com", "DOMAIN-SUFFIX,hulustream.com"],
+  "Library/Media/Bahamut.list": ["DOMAIN-SUFFIX,bahamut.com.tw", "DOMAIN-SUFFIX,gamer.com.tw"],
+  "Library/Media/Viu.list": ["DOMAIN-SUFFIX,viu.com", "DOMAIN-SUFFIX,viu.tv"]
 }

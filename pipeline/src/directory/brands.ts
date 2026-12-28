@@ -15,15 +15,42 @@ export interface Listing extends Omit<Brand, 'subcategory' | 'region'> {
 }
 export type Directory = ReturnType<typeof loadDirectory>;
 
-const categories = ['ai', 'cloud', 'developer', 'finance', 'gaming', 'lifestyle', 'music', 'news', 'platform', 'productivity', 'shopping', 'social', 'storage', 'video'];
-const fields = ['name', 'zh', 'zhHant', 'owner', 'category', 'type', 'about', 'aliases', 'domains', 'regions', 'statements'];
+const categories = [
+  'ai',
+  'cloud',
+  'developer',
+  'finance',
+  'gaming',
+  'lifestyle',
+  'music',
+  'news',
+  'platform',
+  'productivity',
+  'shopping',
+  'social',
+  'storage',
+  'video',
+];
+const fields = [
+  'name',
+  'zh',
+  'zhHant',
+  'owner',
+  'category',
+  'type',
+  'about',
+  'aliases',
+  'domains',
+  'regions',
+  'statements',
+];
 
 function loadTypes(file: string, { fail, keys }: Checks) {
   const types: BrandType[] = JSON.parse(readFileSync(file, 'utf8'));
   const ids = new Set<string>();
   for (const type of types) {
     if (!keys(type, ['id', 'name', 'zh', 'zhHant'], `type ${type?.id}`)) continue;
-    if (!isId(type.id)) fail(`type ${type.id}: needs an id`);
+    if (!isId(type.id)) fail(`type ${String(type.id)}: needs an id`);
     if (nameError(type)) fail(`type ${type.id}: ${nameError(type)}`);
     if (ids.has(type.id)) fail(`type ${type.id}: listed twice`);
     ids.add(type.id);
@@ -35,7 +62,7 @@ function loadOwners(file: string, { fail, keys }: Checks) {
   const owners: Owner[] = [];
   for (const [id, names] of Object.entries<Names>(JSON.parse(readFileSync(file, 'utf8')))) {
     if (!keys(names, ['name', 'zh', 'zhHant'], `owner ${id}`)) continue;
-    if (!isId(id)) fail(`owner ${id}: needs an id`);
+    if (!isId(id)) fail(`owner ${String(id)}: needs an id`);
     if (nameError(names)) fail(`owner ${id}: ${nameError(names)}`);
     owners.push({ id, ...names });
   }
@@ -51,7 +78,8 @@ function checkTrades(brands: Listing[], trades: Record<string, string>, { fail }
     used.add(trade);
     if (!isText(trades[trade])) fail(`brand ${id}: data/trades.json has no English for ${trade}`);
   }
-  for (const trade of Object.keys(trades)) if (!used.has(trade)) fail(`data/trades.json: no brand is described as ${trade}`);
+  for (const trade of Object.keys(trades))
+    if (!used.has(trade)) fail(`data/trades.json: no brand is described as ${trade}`);
 }
 
 /** Reads the brands with their owners, types, phone numbers and icons. */
@@ -88,23 +116,39 @@ export function loadDirectory(directory: string, checks: Checks) {
     if (type !== undefined && !typeIds.has(type)) fail(`${where}: unknown type ${type}`);
     if (about !== undefined && !isText(about)) fail(`${where}: about is one line of text`);
     if (aliases !== undefined && !isList(aliases, isText)) fail(`${where}: aliases must be distinct names`);
-    else for (const alias of aliases ?? []) {
-      const key = alias.toLowerCase();
-      if ([name, zh, zhHant].some((value) => value.toLowerCase() === key)) fail(`${where}: ${alias} is already its name`);
-      if (aliasOwner.has(key)) fail(`${where}: ${alias} already belongs to ${aliasOwner.get(key)}`);
-      aliasOwner.set(key, id);
-    }
-    if (domains !== undefined && !isList(domains, (value) => typeof value === 'string' && domain.test(value))) fail(`${where}: domains must be distinct lowercase domains`);
-    else for (const value of domains ?? []) {
-      if (domainOwner.has(value)) fail(`${where}: ${value} already belongs to ${domainOwner.get(value)}`);
-      domainOwner.set(value, id);
-    }
-    if (regions !== undefined && !isList(regions, isTerritory)) fail(`${where}: regions must be distinct territory codes`);
+    else
+      for (const alias of aliases ?? []) {
+        const key = alias.toLowerCase();
+        if ([name, zh, zhHant].some((value) => value.toLowerCase() === key))
+          fail(`${where}: ${alias} is already its name`);
+        if (aliasOwner.has(key)) fail(`${where}: ${alias} already belongs to ${aliasOwner.get(key)}`);
+        aliasOwner.set(key, id);
+      }
+    if (domains !== undefined && !isList(domains, (value) => typeof value === 'string' && domain.test(value)))
+      fail(`${where}: domains must be distinct lowercase domains`);
+    else
+      for (const value of domains ?? []) {
+        if (domainOwner.has(value)) fail(`${where}: ${value} already belongs to ${domainOwner.get(value)}`);
+        domainOwner.set(value, id);
+      }
+    if (regions !== undefined && !isList(regions, isTerritory))
+      fail(`${where}: regions must be distinct territory codes`);
     if (!domains && !phones.has(id) && type === undefined) fail(`${where}: needs a domain, a phone number or a type`);
     brands.push({
-      id, name, zh, zhHant, ...(owner ? { owner } : {}), category, domains: (domains ?? []).toSorted(),
-      ...(type ? { type } : {}), ...(about ? { about } : {}), ...(aliases ? { aliases } : {}), ...(statements ? { statements } : {}),
-      ...(phones.has(id) ? { phones: phones.get(id) } : {}), ...(icons.has(id) ? { icon: icons.get(id)!.path } : {}), regions: regions ?? [],
+      id,
+      name,
+      zh,
+      zhHant,
+      ...(owner ? { owner } : {}),
+      category,
+      domains: (domains ?? []).toSorted(),
+      ...(type ? { type } : {}),
+      ...(about ? { about } : {}),
+      ...(aliases ? { aliases } : {}),
+      ...(statements ? { statements } : {}),
+      ...(phones.has(id) ? { phones: phones.get(id) } : {}),
+      ...(icons.has(id) ? { icon: icons.get(id)!.path } : {}),
+      regions: regions ?? [],
     });
   }
   brands.sort((a, b) => (a.id < b.id ? -1 : 1));

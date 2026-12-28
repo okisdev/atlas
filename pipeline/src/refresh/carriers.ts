@@ -62,15 +62,27 @@ async function review(since: number) {
     const found = await fetchBulletin(latest + 1, [year, year - 1]);
     if (!found) break;
     latest += 1;
-    const text = execFileSync('pdftotext', ['-layout', '-', '-'], { input: found.pdf, encoding: 'utf8', maxBuffer: 1 << 26 });
-    for (const change of networkCodeChanges(text)) codes.push({ ...change, carrier: byCode.get(change.plmn) ?? null, source: found.url });
+    const text = execFileSync('pdftotext', ['-layout', '-', '-'], {
+      input: found.pdf,
+      encoding: 'utf8',
+      maxBuffer: 1 << 26,
+    });
+    for (const change of networkCodeChanges(text))
+      codes.push({ ...change, carrier: byCode.get(change.plmn) ?? null, source: found.url });
   }
 
-  const { Data: estimates }: { Data: Estimate[] } = JSON.parse(String(await download('https://stats.labs.apnic.net/cgi-bin/aspop?f=j')));
+  const { Data: estimates }: { Data: Estimate[] } = JSON.parse(
+    String(await download('https://stats.labs.apnic.net/cgi-bin/aspop?f=j')),
+  );
   const networks = estimates
     .filter((network) => network['Percent of CC Pop'] >= shareWorthListing && network.Users >= 2000)
     .filter(({ AS }) => !byNetwork.has(AS) && !Object.hasOwn(unlisted.asns, AS))
-    .map((network) => ({ region: network.CC.toLowerCase(), asn: network.AS, name: network.Description, share: network['Percent of CC Pop'] }));
+    .map((network) => ({
+      region: network.CC.toLowerCase(),
+      asn: network.AS,
+      name: network.Description,
+      share: network['Percent of CC Pop'],
+    }));
   return { since, latest, codes, networks };
 }
 
@@ -79,6 +91,7 @@ if (import.meta.main) {
   const { carriers } = loadSource(data).subjects;
   const read = carriers.flatMap(({ sources }) => sources.map((source) => Number(bulletin.exec(source)?.[1] ?? 0)));
   const since = flag === '--since' ? Number(value) : Math.max(...read);
-  if (!Number.isInteger(since) || since < 1280) throw new Error('Pass the last bulletin already read, for example --since 1354');
+  if (!Number.isInteger(since) || since < 1280)
+    throw new Error('Pass the last bulletin already read, for example --since 1354');
   console.log(JSON.stringify(await review(since), null, 2));
 }

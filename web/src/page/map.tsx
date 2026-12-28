@@ -1,5 +1,11 @@
 import 'maplibre-gl/dist/maplibre-gl.css';
-import { Map as MapLibre, setWorkerUrl, type GeoJSONSource, type LngLatBoundsLike, type MapMouseEvent } from 'maplibre-gl';
+import {
+  Map as MapLibre,
+  setWorkerUrl,
+  type GeoJSONSource,
+  type LngLatBoundsLike,
+  type MapMouseEvent,
+} from 'maplibre-gl';
 import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useRef, useState } from 'react';
 import type { Airport } from 'atlas-pipeline/formats';
@@ -17,9 +23,15 @@ const still = matchMedia('(prefers-reduced-motion: reduce)');
 const narrow = matchMedia('(max-width: 759px)');
 const byCode = new Map(land.map((place) => [place.code, place]));
 /** The whole world where it fits, and a phone starts on one half of it. */
-const world = () => (narrow.matches ? { center: [70, 26] as [number, number], zoom: 0.9 } : { center: [11, 28] as [number, number], zoom: Math.log2(innerWidth / 512) });
+const world = () =>
+  narrow.matches
+    ? { center: [70, 26] as [number, number], zoom: 0.9 }
+    : { center: [11, 28] as [number, number], zoom: Math.log2(innerWidth / 512) };
 /** The bar and its card take the bottom of the map. */
-const room = () => (narrow.matches ? { top: 64, right: 24, bottom: innerHeight * 0.55, left: 24 } : { top: 72, right: 72, bottom: Math.min(400, innerHeight * 0.42), left: 72 });
+const room = () =>
+  narrow.matches
+    ? { top: 64, right: 24, bottom: innerHeight * 0.55, left: 24 }
+    : { top: 72, right: 72, bottom: Math.min(400, innerHeight * 0.42), left: 72 };
 
 interface WorldMapProps {
   /** What each place holds, drawn as a number when `counted`. */
@@ -41,14 +53,24 @@ function pointsOf(totals: Map<string, number>, counted: boolean, words: Words): 
   const most = Math.max(1, ...totals.values());
   return {
     type: 'FeatureCollection',
-    features: land.filter(({ code }) => totals.has(code)).map(({ code, center, size }) => {
-      const total = totals.get(code)!;
-      return {
-        type: 'Feature',
-        properties: { code, size, name: placeName(code, words), weight: counted ? total : size, count: counted ? total : 0, major: size > 2 || (counted ? shareOf(total, most) > 0.3 : total > 100), share: shareOf(total, most) },
-        geometry: { type: 'Point', coordinates: center },
-      };
-    }),
+    features: land
+      .filter(({ code }) => totals.has(code))
+      .map(({ code, center, size }) => {
+        const total = totals.get(code)!;
+        return {
+          type: 'Feature',
+          properties: {
+            code,
+            size,
+            name: placeName(code, words),
+            weight: counted ? total : size,
+            count: counted ? total : 0,
+            major: size > 2 || (counted ? shareOf(total, most) > 0.3 : total > 100),
+            share: shareOf(total, most),
+          },
+          geometry: { type: 'Point', coordinates: center },
+        };
+      }),
   };
 }
 
@@ -56,11 +78,24 @@ const airportsOf = (airports: Airport[]): GeoJSON.FeatureCollection => ({
   type: 'FeatureCollection',
   features: airports.map((airport) => {
     const { iata: code, name, zh, zhHant, position } = airport;
-    return { type: 'Feature', properties: { code, name, zh, zhHant, rank: sizeOf(airport) }, geometry: { type: 'Point', coordinates: position } };
+    return {
+      type: 'Feature',
+      properties: { code, name, zh, zhHant, rank: sizeOf(airport) },
+      geometry: { type: 'Point', coordinates: position },
+    };
   }),
 });
 
-export default function WorldMap({ totals, counted, airports, airport, onAirport, chosen, layers, onPlace }: WorldMapProps) {
+export default function WorldMap({
+  totals,
+  counted,
+  airports,
+  airport,
+  onAirport,
+  chosen,
+  layers,
+  onPlace,
+}: WorldMapProps) {
   const element = useRef<HTMLDivElement>(null);
   const [map, setMap] = useState<MapLibre>();
   const [ready, setReady] = useState(0);
@@ -69,10 +104,24 @@ export default function WorldMap({ totals, counted, airports, airport, onAirport
   latest.current = { totals, counted, airports, words, onAirport, onPlace };
 
   useEffect(() => {
-    const draw = () => styleOf(dark.matches ? DARK : LIGHT, pointsOf(latest.current.totals, latest.current.counted, latest.current.words), airportsOf(latest.current.airports), latest.current.words);
+    const draw = () =>
+      styleOf(
+        dark.matches ? DARK : LIGHT,
+        pointsOf(latest.current.totals, latest.current.counted, latest.current.words),
+        airportsOf(latest.current.airports),
+        latest.current.words,
+      );
     const created = new MapLibre({
-      container: element.current!, style: draw(), ...world(),
-      attributionControl: false, dragRotate: false, pitchWithRotate: false, maxPitch: 0, minZoom: 0.6, maxZoom: 9, fadeDuration: still.matches ? 0 : 260,
+      container: element.current!,
+      style: draw(),
+      ...world(),
+      attributionControl: false,
+      dragRotate: false,
+      pitchWithRotate: false,
+      maxPitch: 0,
+      minZoom: 0.6,
+      maxZoom: 9,
+      fadeDuration: still.matches ? 0 : 260,
       locale: { 'Map.Title': latest.current.words.map },
     });
     created.touchZoomRotate.disableRotation();
@@ -88,12 +137,24 @@ export default function WorldMap({ totals, counted, airports, airport, onAirport
     };
     const under = ({ point: { x, y } }: MapMouseEvent): string | undefined => {
       if (!created.getLayer('territory')) return;
-      const near = created.queryRenderedFeatures([[x - 7, y - 7], [x + 7, y + 7]], { layers: ['place-name', 'place-dot', 'place-spot'] })[0];
+      const near = created.queryRenderedFeatures(
+        [
+          [x - 7, y - 7],
+          [x + 7, y + 7],
+        ],
+        { layers: ['place-name', 'place-dot', 'place-spot'] },
+      )[0];
       return (near ?? created.queryRenderedFeatures([x, y], { layers: ['territory'] })[0])?.properties.code;
     };
     const airportUnder = ({ point: { x, y } }: MapMouseEvent): Airport | undefined => {
       if (!created.getLayer('airport')) return;
-      const code = created.queryRenderedFeatures([[x - 4, y - 4], [x + 4, y + 4]], { layers: ['airport'] })[0]?.properties.code;
+      const code = created.queryRenderedFeatures(
+        [
+          [x - 4, y - 4],
+          [x + 4, y + 4],
+        ],
+        { layers: ['airport'] },
+      )[0]?.properties.code;
       return code && latest.current.airports.find(({ iata }) => iata === code);
     };
     created.on('mousemove', (event) => {
@@ -121,7 +182,7 @@ export default function WorldMap({ totals, counted, airports, airport, onAirport
   }, []);
 
   useEffect(() => {
-    if (ready) map!.getSource<GeoJSONSource>('places')?.setData(pointsOf(totals, counted, words));
+    if (ready) void map!.getSource<GeoJSONSource>('places')?.setData(pointsOf(totals, counted, words));
   }, [map, ready, totals, counted, words]);
   useEffect(() => {
     if (!ready || !map!.getLayer('town')) return;
@@ -136,24 +197,31 @@ export default function WorldMap({ totals, counted, airports, airport, onAirport
     if (counted) {
       turn.current = before === 'a' ? 'b' : 'a';
       const most = Math.max(1, ...totals.values());
-      for (const { code } of land) map!.setFeatureState({ source: 'ground', sourceLayer: 'territory', id: code }, { [turn.current]: shareOf(totals.get(code) ?? 0, most) });
+      for (const { code } of land)
+        map!.setFeatureState(
+          { source: 'ground', sourceLayer: 'territory', id: code },
+          { [turn.current]: shareOf(totals.get(code) ?? 0, most) },
+        );
     }
     map!.setPaintProperty(`heat-${before}`, 'fill-opacity', 0);
     if (counted) map!.setPaintProperty(`heat-${turn.current}`, 'fill-opacity', 1);
   }, [map, ready, totals, counted]);
   useEffect(() => {
     if (!ready) return;
-    for (const layer of ['rail', 'airport'] as const) if (map!.getLayer(layer)) map!.setLayoutProperty(layer, 'visibility', layers?.includes(layer) ? 'visible' : 'none');
+    for (const layer of ['rail', 'airport'] as const)
+      if (map!.getLayer(layer))
+        map!.setLayoutProperty(layer, 'visibility', layers?.includes(layer) ? 'visible' : 'none');
   }, [map, ready, layers]);
   useEffect(() => {
-    if (ready) map!.getSource<GeoJSONSource>('open')?.setData(airportsOf(airport ? [airport] : []));
+    if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(airportsOf(airport ? [airport] : []));
   }, [map, ready, airport]);
 
   const key = chosen.join(' ');
   useEffect(() => {
     if (!ready || !map!.getSource('places')) return;
+    const places = key.split(' ');
     for (const { code } of land) {
-      const on = chosen.includes(code);
+      const on = places.includes(code);
       map!.setFeatureState({ source: 'ground', sourceLayer: 'territory', id: code }, { on });
       map!.setFeatureState({ source: 'places', id: code }, { on });
     }
@@ -161,9 +229,20 @@ export default function WorldMap({ totals, counted, airports, airport, onAirport
   useEffect(() => {
     if (!map) return;
     const motion = { duration: still.matches ? 0 : 900 };
-    const frames = airport ? [[...airport.position, ...airport.position]] : chosen.flatMap((code) => byCode.get(code) ?? []).map(({ frame }) => frame);
-    if (!frames.length) return void map.flyTo({ ...world(), ...motion, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
-    const bounds: LngLatBoundsLike = [Math.min(...frames.map(([west]) => west)), Math.min(...frames.map(([, south]) => south)), Math.max(...frames.map(([, , east]) => east)), Math.max(...frames.map(([, , , north]) => north))];
+    const frames = airport
+      ? [[...airport.position, ...airport.position]]
+      : key
+          .split(' ')
+          .flatMap((code) => byCode.get(code) ?? [])
+          .map(({ frame }) => frame);
+    if (!frames.length)
+      return void map.flyTo({ ...world(), ...motion, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
+    const bounds: LngLatBoundsLike = [
+      Math.min(...frames.map(([west]) => west)),
+      Math.min(...frames.map(([, south]) => south)),
+      Math.max(...frames.map(([, , east]) => east)),
+      Math.max(...frames.map(([, , , north]) => north)),
+    ];
     map.fitBounds(bounds, { padding: room(), maxZoom: 8, ...motion });
   }, [map, key, airport]);
 

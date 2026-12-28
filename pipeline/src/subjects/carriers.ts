@@ -17,14 +17,21 @@ export const carriers: Subject<Carrier> = {
       if (claimed.has(key) && claimed.get(key) !== id) fail(`${where}: ${key} already belongs to ${claimed.get(key)}`);
       claimed.set(key, id);
     }
-    for (const { region, key: id, entry, where } of readTerritories<Entry>(directory, 'carriers', checks, isNetworkRegion)) {
+    for (const { region, key: id, entry, where } of readTerritories<Entry>(
+      directory,
+      'carriers',
+      checks,
+      isNetworkRegion,
+    )) {
       if (!keys(entry, ['access', 'virtual', 'hosts', 'plmns', 'asns', 'sources', 'checked'], where)) continue;
       const { plmns = [], asns = [], ...rest } = entry;
       const { virtual, hosts, sources, checked } = rest;
-      if (!isList(entry.access, (value) => access.includes(value))) fail(`${where}: access needs distinct values from ${access.join(', ')}`);
+      if (!isList(entry.access, (value) => access.includes(value)))
+        fail(`${where}: access needs distinct values from ${access.join(', ')}`);
       if (virtual !== undefined && virtual !== true) fail(`${where}: virtual is true or absent`);
       if (hosts !== undefined && !virtual) fail(`${where}: only a virtual operator has hosts`);
-      if (hosts !== undefined && !isList(hosts, (host) => typeof host === 'string' && host !== id)) fail(`${where}: hosts must be a list of other carriers`);
+      if (hosts !== undefined && !isList(hosts, (host) => typeof host === 'string' && host !== id))
+        fail(`${where}: hosts must be a list of other carriers`);
       if (entry.plmns !== undefined && !isList(plmns, (plmn) => typeof plmn === 'string' && /^\d{5,6}$/.test(plmn))) {
         fail(`${where}: plmns must be distinct strings of five or six digits`);
         continue;
@@ -34,7 +41,8 @@ export const carriers: Subject<Carrier> = {
         continue;
       }
       for (const plmn of plmns) {
-        if (!countryCodes.get(region)?.includes(plmn.slice(0, 3))) fail(`${where}: ${plmn} has a country code of another territory`);
+        if (!countryCodes.get(region)?.includes(plmn.slice(0, 3)))
+          fail(`${where}: ${plmn} has a country code of another territory`);
         claim(`PLMN ${plmn}`, id, where);
       }
       for (const asn of asns) claim(`AS${asn}`, id, where);

@@ -4,7 +4,13 @@ import { useWords } from './language.ts';
 export function Mark({ brand, size }: { brand: Brand; size: number }) {
   const { field } = useWords();
   const box = { inlineSize: `${size}px`, blockSize: `${size}px` };
-  if (!brand.icon) return <span className="mark" style={box} aria-hidden>{[...brand[field]][0]}</span>;
-  if (brand.icon.endsWith('.mono.svg')) return <span className="mark-mono" style={{ ...box, maskImage: `url(/latest/${brand.icon})` }} aria-hidden />;
+  if (!brand.icon)
+    return (
+      <span className="mark" style={box} aria-hidden>
+        {Array.from(brand[field])[0]}
+      </span>
+    );
+  if (brand.icon.endsWith('.mono.svg'))
+    return <span className="mark-mono" style={{ ...box, maskImage: `url(/latest/${brand.icon})` }} aria-hidden />;
   return <img className="mark-image" style={box} src={`/latest/${brand.icon}`} alt="" loading="lazy" />;
 }

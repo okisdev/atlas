@@ -4,10 +4,14 @@ import { readNames, readTable } from 'atlas-pipeline/snapshot';
 import { lookupFiles } from 'atlas-pipeline/tables';
 import worker from '../src/worker/index.ts';
 
-const countries = readTable('10.0.0.0,10.0.0.255,hk\n10.0.1.0,10.0.1.255,sg\n2001:db8::,2001:db8:0:ffff:ffff:ffff:ffff:ffff,jp\nffff:ffff:ffff:ffff:ffff:ffff:ffff:0,ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff,us');
+const countries = readTable(
+  '10.0.0.0,10.0.0.255,hk\n10.0.1.0,10.0.1.255,sg\n2001:db8::,2001:db8:0:ffff:ffff:ffff:ffff:ffff,jp\nffff:ffff:ffff:ffff:ffff:ffff:ffff:0,ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff,us',
+);
 const table = '10.0.0.128,10.0.1.127,64500,"Example, Inc."\n255.255.255.0,255.255.255.255,64501,Edge';
 const services = readTable('10.0.1.0,10.0.1.0,example');
-const files = lookupFiles([countries, readTable(table), services], readNames(table), [{ id: 'example-mobile', asns: [64500] }]);
+const files = lookupFiles([countries, readTable(table), services], readNames(table), [
+  { id: 'example-mobile', asns: [64500] },
+]);
 
 const assets = (entries) => ({
   async fetch(request) {
@@ -20,20 +24,20 @@ const ask = (address, { entries = files, method = 'GET' } = {}) =>
 
 const nothing = { country: null, asn: null, network: null, carrier: null, service: null };
 const example = { asn: 64500, network: 'Example, Inc.', carrier: 'example-mobile' };
-for (const [address, answer] of [
-  ['0.0.0.0', nothing],
-  ['10.0.0.127', { ...nothing, country: 'hk' }],
-  ['10.0.0.128', { ...nothing, country: 'hk', ...example }],
-  ['10.0.1.0', { country: 'sg', ...example, service: 'example' }],
-  ['10.0.1.1', { ...nothing, country: 'sg', ...example }],
-  ['10.0.1.128', { ...nothing, country: 'sg' }],
-  ['10.0.2.0', nothing],
-  ['255.255.255.255', { ...nothing, asn: 64501, network: 'Edge' }],
-  ['::', nothing],
-  ['2001:db8::1', { ...nothing, country: 'jp' }],
-  ['2001:db8:1::', nothing],
-  ['ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff', { ...nothing, country: 'us' }],
-]) {
+for (const [address, answer] of Object.entries({
+  '0.0.0.0': nothing,
+  '10.0.0.127': { ...nothing, country: 'hk' },
+  '10.0.0.128': { ...nothing, country: 'hk', ...example },
+  '10.0.1.0': { country: 'sg', ...example, service: 'example' },
+  '10.0.1.1': { ...nothing, country: 'sg', ...example },
+  '10.0.1.128': { ...nothing, country: 'sg' },
+  '10.0.2.0': nothing,
+  '255.255.255.255': { ...nothing, asn: 64501, network: 'Edge' },
+  '::': nothing,
+  '2001:db8::1': { ...nothing, country: 'jp' },
+  '2001:db8:1::': nothing,
+  'ffff:ffff:ffff:ffff:ffff:ffff:ffff:ffff': { ...nothing, country: 'us' },
+})) {
   test(`looks up ${address}`, async () => {
     const response = await ask(address);
     assert.equal(response.status, 200);
@@ -43,7 +47,8 @@ for (const [address, answer] of [
 }
 
 test('an address may be encoded or written out in full', async () => {
-  for (const address of ['2001%3Adb8%3A%3A1', '2001:0DB8:0:0:0:0:0:1']) assert.equal((await (await ask(address)).json()).ip, '2001:db8::1');
+  for (const address of ['2001%3Adb8%3A%3A1', '2001:0DB8:0:0:0:0:0:1'])
+    assert.equal((await (await ask(address)).json()).ip, '2001:db8::1');
 });
 
 test('anything else is not an address', async () => {
@@ -56,7 +61,10 @@ test('anything else is not an address', async () => {
 
 test('missing tables are an error and not an unknown address', async () => {
   assert.equal((await ask('10.0.0.1', { entries: new Map() })).status, 503);
-  assert.equal((await ask('10.0.0.1', { entries: new Map([['lookup/index.json', files.get('lookup/index.json')]]) })).status, 503);
+  assert.equal(
+    (await ask('10.0.0.1', { entries: new Map([['lookup/index.json', files.get('lookup/index.json')]]) })).status,
+    503,
+  );
 });
 
 test('HEAD answers without a body and other methods are refused', async () => {
@@ -65,7 +73,12 @@ test('HEAD answers without a body and other methods are refused', async () => {
 });
 
 test('every chunk is reached at its edges', async () => {
-  const rows = Array.from({ length: 5000 }, (_, index) => ({ family: 4, first: BigInt(index * 2), last: BigInt(index * 2), value: String(index) }));
+  const rows = Array.from({ length: 5000 }, (_, index) => ({
+    family: 4,
+    first: BigInt(index * 2),
+    last: BigInt(index * 2),
+    value: String(index),
+  }));
   const entries = lookupFiles([[], rows, []], new Map(), []);
   assert.equal(JSON.parse(entries.get('lookup/index.json'))[4].length, 5);
   for (const index of [0, 999, 1000, 1001, 2000, 4999]) {

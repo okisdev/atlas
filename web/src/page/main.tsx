@@ -10,7 +10,12 @@ import { Page } from './page.tsx';
 
 function Root() {
   const { tag, kit } = useWords();
-  return <KitProvider locale={tag} messages={kit}><Page /><Toaster position="top-center" variant="pill" /></KitProvider>;
+  return (
+    <KitProvider locale={tag} messages={kit}>
+      <Page />
+      <Toaster position="top-center" variant="pill" />
+    </KitProvider>
+  );
 }
 
 createRoot(document.getElementById('root')!).render(<Root />);

@@ -1,11 +1,24 @@
 /** Short Chinese names that descriptions use instead of the official ones. */
-const short = { hk: '香港', mo: '澳门', tw: '台湾', xk: '科索沃', ae: '阿联酋', ba: '波黑', cd: '刚果金', cg: '刚果布', pg: '巴新', sa: '沙特' };
+const short = {
+  hk: '香港',
+  mo: '澳门',
+  tw: '台湾',
+  xk: '科索沃',
+  ae: '阿联酋',
+  ba: '波黑',
+  cd: '刚果金',
+  cg: '刚果布',
+  pg: '巴新',
+  sa: '沙特',
+};
 const names = new Intl.DisplayNames('zh-Hans', { type: 'region' });
 /** Codes that name a group or a test instead of a territory. */
 const groups = ['eu', 'un', 'ez', 'zz', 'xa', 'xb', 'qo'];
 
 const places = new Map<string, string>();
-for (const letters of Array.from({ length: 676 }, (_, i) => String.fromCharCode(97 + Math.floor(i / 26), 97 + (i % 26)))) {
+for (const letters of Array.from({ length: 676 }, (_, i) =>
+  String.fromCharCode(97 + Math.floor(i / 26), 97 + (i % 26)),
+)) {
   const code = letters.toUpperCase();
   const name = names.of(code)!;
   const current = new Intl.Locale(`und-${letters}`).region === code;
