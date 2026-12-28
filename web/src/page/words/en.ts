@@ -47,6 +47,8 @@ export const en = {
   station: 'Station',
   stations: (total: number) => count(total, 'station', 'stations'),
   hotels: (total: number) => count(total, 'hotel', 'hotels'),
+  stores: (total: number) => count(total, 'location', 'locations'),
+  more: 'Show more',
   regions: (total: number) => count(total, 'region', 'regions'),
 
   website: 'Website',

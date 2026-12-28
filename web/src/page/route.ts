@@ -14,6 +14,8 @@ export interface Route {
   station?: string;
   /** A hotel of the open brand. */
   hotel?: string;
+  /** A store of the open brand in the open place. */
+  store?: string;
   ip?: string;
   /** The digits of a phone number with its calling code. */
   number?: string;
@@ -33,6 +35,7 @@ const PARTS = [
   'city',
   'station',
   'hotel',
+  'store',
   'ip',
   'number',
   'bic',

@@ -3,6 +3,7 @@ import { tradeOf } from '../directory/descriptions.ts';
 import { callingCodes, spaced } from '../directory/phones.ts';
 import type { Cards, Evidence, Names, PageDirectory, PageSubjects } from '../formats.ts';
 import type { Source } from '../load.ts';
+import type { Stores } from '../stores.ts';
 import { needsPlate } from './plates.ts';
 
 const convert = Converter({ from: 'cn', to: 'hk' });
@@ -23,6 +24,7 @@ function withoutEvidence<Entry extends object>(entry: Entry) {
 /** What the map loads: the directory without its evidence, and how much each published file holds. */
 export function buildPage(
   { directory, subjects, bics, hotels, routing }: Source,
+  stores: Stores,
   files: Map<string, string | Buffer>,
 ): PageDirectory {
   const ranges = (kind: string) =>
@@ -59,6 +61,14 @@ export function buildPage(
       ),
     ]),
   );
+  const shops = Object.fromEntries(
+    [...stores].map(([id, places]) => [
+      id,
+      Object.fromEntries(
+        [...places].map(([region, { length }]): [string, number] => [region, length]).sort(([, a], [, b]) => b - a),
+      ),
+    ]),
+  );
   const groups: Record<string, string[]> = {};
   for (const { id, owner } of directory.brands) if (owner && hotels.has(id)) (groups[owner] ??= []).push(id);
 
@@ -81,6 +91,7 @@ export function buildPage(
           ...new Set([
             ...(carried.get(id) ?? []),
             ...(groups[id] ?? [id]).flatMap((member) => Object.keys(stays[member] ?? {})),
+            ...Object.keys(shops[id] ?? {}),
             ...(placed ? [placed] : []),
             ...(phones ?? []).map(({ region }) => region),
             ...regions,
@@ -101,6 +112,7 @@ export function buildPage(
     bics: Object.fromEntries([...bics.territories].map(([region, { size }]) => [region, size])),
     callingCodes: callingCodes(),
     hotels: stays,
+    stores: shops,
     groups,
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),
     networks: Object.fromEntries([...ranges('countries')].map(([code, { total }]) => [code, total])),

@@ -16,6 +16,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Service catalog | `catalog/services.json` | Identify a service by its longest matching domain |
 | Brand directory | `catalog/brands.json` | Look up a brand's type, aliases, icon and phone numbers by ID |
 | Calling codes | `catalog/calling-codes.json` | Find the calling code of a territory, or the territory of a number |
+| Stores | `catalog/stores/shell/hk.json` | Find the stores of a chain and their positions, one file per brand and territory |
 | Phone numbers | `numbers/index.json` | Find the city and the carrier that a phone number was issued in and to, one file per range |
 | Carriers | `catalog/carriers.json` | Find the operator behind a mobile network code or an AS number |
 | Service networks | `networks/services/telegram.txt` | Read the addresses that a service publishes, one CIDR per line |
@@ -64,7 +65,7 @@ pnpm build && pnpm exec vp check && pnpm test
 
 `vp check` covers the format, the lint rules and the types of the code, which `vite.config.ts` sets for the whole repository. Add `--fix` to correct what it can. It leaves `data/` alone.
 
-The build writes everything under `/latest/` to `dist/latest/`, and removes what is no longer part of it. It takes the country and carrier networks from the address tables that `snapshot.json` and `places.json` in `data/generated/networks/` pin, and downloads those once to `.cache/`. `web/public/latest` links to it, so the Worker serves it next to the page. Git ignores the generated files. Run `pnpm check` to verify an existing `dist/`. [Data format](data/README.md)
+The build writes everything under `/latest/` to `dist/latest/`, and removes what is no longer part of it. It takes the country and carrier networks from the address tables that `snapshot.json` and `places.json` in `data/generated/networks/` pin and the stores from the one that `data/generated/stores.json` pins, and downloads those once to `.cache/`. `web/public/latest` links to it, so the Worker serves it next to the page. Git ignores the generated files. Run `pnpm check` to verify an existing `dist/`. [Data format](data/README.md)
 
 ## Page and Worker
 

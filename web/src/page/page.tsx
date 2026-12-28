@@ -21,6 +21,7 @@ import { AIRPORT, ALL_KINDS, kindOf, RAILWAY, TRAVEL } from './kinds.ts';
 import { choose, useWords } from './language.ts';
 import { AirportCard, CityCard, Kinds, Listing, Profile, StationCard } from './panel.tsx';
 import { Failed, Looking, None } from './none.tsx';
+import { pointOf, readShops, StoreCard } from './stores.tsx';
 import { useQuery } from './query.ts';
 import { LIST, placesOf, Results, rowId } from './results.tsx';
 import { hrefOf, push, type Route, useRoute } from './route.ts';
@@ -97,16 +98,22 @@ export function Page() {
   const institution = useAsked(bic, readInstitution);
   const hotels = useAsked((directory && brand && brandsOf(directory, brand.id).join(' ')) || undefined, readHotels);
   const hotel = here.hotel ? hotels.value?.find(({ id }) => id === here.hotel) : undefined;
+  const shops = useAsked(
+    brand && here.place && directory?.stores[brand.id]?.[here.place] ? `${brand.id} ${here.place}` : undefined,
+    readShops,
+  );
+  const shop = here.store ? shops.value?.find(({ id }) => id === here.store) : undefined;
+  const shopPoints = useMemo(() => shops.value?.map(pointOf), [shops.value]);
   const located = ip ? holder.value : undefined;
   const spot = useMemo(() => {
     const issued = number && origin.value?.place?.city;
     if (issued) return directory?.cities.find(({ id }) => id === issued);
-    if (!located || !directory) return hotel ?? airport ?? station ?? city;
+    if (!located || !directory) return hotel ?? (shop && pointOf(shop)) ?? airport ?? station ?? city;
     const { place, city: near } = locate(located, directory);
     if (!place) return;
     const { name, zh, zhHant } = near ?? { name: place.name, zh: place.name, zhHant: place.name };
     return { name, zh, zhHant, position: place.position };
-  }, [directory, hotel, airport, station, city, located, number, origin.value]);
+  }, [directory, hotel, shop, airport, station, city, located, number, origin.value]);
 
   useEffect(() => {
     again(() => import('virtual:directory')).then(
@@ -225,8 +232,10 @@ export function Page() {
     <CityCard {...shared} city={city} />
   ) : brand && hotel ? (
     <HotelCard {...shared} brand={brand} hotel={hotel} />
+  ) : brand && shop ? (
+    <StoreCard {...shared} brand={brand} shop={shop} />
   ) : brand ? (
-    <Profile {...shared} brand={brand} hotels={hotels} />
+    <Profile {...shared} brand={brand} hotels={hotels} shops={shops} />
   ) : kind ? (
     <Listing {...shared} kind={kind} />
   ) : (
@@ -241,6 +250,7 @@ export function Page() {
     here.city,
     here.station,
     hotel?.id,
+    shop?.id,
     ip,
     number,
     bic,
@@ -272,8 +282,10 @@ export function Page() {
           spot={spot}
           stations={directory.stations}
           onStation={({ region, id }) => visit({ place: region, station: id })}
-          hotels={hotels.value}
-          onHotel={({ region, brand: id, id: code }) => visit({ place: region, id, hotel: code })}
+          hotels={shopPoints ?? hotels.value}
+          onHotel={({ region, brand: id, id: code }) =>
+            visit({ place: region, id, [shopPoints ? 'store' : 'hotel']: code })
+          }
           onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
           chosen={chosen}
           lit={hits.length ? placesOf(hits[current]) : chosen}

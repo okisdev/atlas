@@ -178,6 +178,17 @@ The country and AS tables are in the public domain. The files follow them weekly
 
 The lists come from weekly crawls and hold some hotels that take bookings before they open.
 
+## Stores
+
+`catalog/stores/<id>/<region>.json` lists under `stores` the stores, stations or restaurants that a chain has in a territory. `<id>` is the brand in `catalog/brands.json`, and a file exists only where the chain has a store.
+
+- `id` is the code that the chain gives the store, or its position when it gives none. It is unique in its file.
+- `name` is what tells the store from the others, in the language of the chain. It is absent when the store is called like its brand.
+- `city`, `address` and `phone` are as the chain states them, and absent when it does not.
+- `position` is its longitude and latitude.
+
+The lists come from weekly crawls of the sites of the chains. A store that opened or closed lately may be missing or still listed.
+
 ## Contacts
 
 The cards cover mainland China and Hong Kong, so that an address book is not filled with numbers from the rest of the world. Those are in the brand directory only. `contacts/all.vcf` holds one card per brand with a number in either region. `contacts/cn.vcf` and `contacts/hk.vcf` hold the brands with a number in that region. A card is the same in every file and carries the numbers of its brand in both regions. Import one file, because importing two repeats the brands they share.

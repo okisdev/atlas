@@ -23,7 +23,16 @@ export interface PlaceSnapshot {
   files: Record<'place', string>;
 }
 
-const extensions = { country: 'csv', network: 'csv', holder: 'csv', place: 'jsonl' };
+/** Names the release that holds the table of stores, and the crawls that they come from. */
+export interface StoreSnapshot {
+  release: string;
+  crawls: Record<string, string>;
+  /** How many stores each brand has, to notice one that lost a part. */
+  totals: Record<string, number>;
+  files: Record<'store', string>;
+}
+
+const extensions = { country: 'csv', network: 'csv', holder: 'csv', place: 'jsonl', store: 'jsonl' };
 type Table = keyof typeof extensions;
 
 const release = 'https://github.com/okisdev/atlas/releases/download';
