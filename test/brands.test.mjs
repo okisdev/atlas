@@ -227,6 +227,14 @@ test('an airport code leads to one airport with a position', () => {
   for (const id of ['hkia', 'bcia', 'haneda']) assert.ok(linked.has(id) && brands.some((brand) => brand.id === id), id);
 });
 
+test('a SWIFT code leads to one institution and keeps the notice of its table', () => {
+  const { notice, bics } = JSON.parse(files.get('catalog/bics/hk.json'));
+  assert.match(notice, /^SWIFT © and database rights [A-Z][a-z]+ 20\d\d\. All rights reserved\./);
+  assert.equal(new Set(bics.map(({ bic }) => bic)).size, bics.length);
+  const hangSeng = bics.find(({ bic }) => bic === 'HASEHKHH');
+  assert.deepEqual([hangSeng.name, hangSeng.local], ['HANG SENG BANK LIMITED', '恒生銀行有限公司']);
+});
+
 const airline = (rest) => ({ iata: ['ZZ'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
 const carrier = (rest) => ({ access: ['mobile'], sources: ['https://example.com/'], checked: '2026-12-27', ...rest });
 
@@ -269,6 +277,8 @@ for (const [name, path, change, message] of [
   ['an airport code of two territories', 'airports/hk.json', (value) => { value.PEK = value.HKG; }, /already belongs to/],
   ['an airport at an impossible place', 'airports/hk.json', (value) => { value.HKG.position = [22.3, 113.9]; }, /position is a longitude and a latitude/],
   ['an airport without a city', 'airports/hk.json', (value) => { delete value.HKG.city; }, /city: must be an object/],
+  ['a SWIFT code of another territory', 'bics/hk.json', (value) => { value.BKCHCNBJ = value.HSBCHKHH; }, /is not a code of hk/],
+  ['a SWIFT code without an LEI', 'bics/hk.json', (value) => { delete value.HSBCHKHH.lei; }, /is not an LEI/],
   ['a service nothing identifies', 'services/lifestyle.json', (value) => { value.services.push({ id: 'nobody', name: 'Nobody', zh: 'Nobody', zhHant: 'Nobody', category: 'lifestyle' }); }, /nobody: needs a domain/],
 ]) {
   test(`rejects ${name}`, () => assert.throws(broken(path, change), message));

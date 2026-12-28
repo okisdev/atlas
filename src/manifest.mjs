@@ -39,6 +39,10 @@ export function buildArtifacts(source) {
   files.set('catalog/carriers.json', json({ carriers: source.brands.carriers }));
   files.set('catalog/airlines.json', json({ airlines: source.brands.airlines }));
   files.set('catalog/airports.json', json({ airports: source.brands.airports }));
+  const { territories, notice } = source.brands.bics;
+  for (const [region, entries] of territories) {
+    files.set(`catalog/bics/${region}.json`, json({ notice, bics: [...entries].map(([bic, entry]) => ({ bic, ...entry })) }));
+  }
   files.set('catalog/calling-codes.json', json({ callingCodes: callingCodes() }));
   for (const { path, content } of source.brands.icons.values()) files.set(path, content);
   for (const [path, content] of renderContacts(source.brands)) files.set(path, content);

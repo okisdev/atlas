@@ -1,0 +1,21 @@
+{
+  "BAGAGE22": {"name":"JSC BANK OF GEORGIA","local":"სს საქართველოს ბანკი","lei":"549300RPLD8RXL49Z691"},
+  "BNLNGE22": {"name":"Sakartvelos erovnuli banki","local":"საქართველოს ეროვნული ბანკი","lei":"254900MHQHBC58M2GR84"},
+  "CBASGE22": {"name":"Basisbank JSC","local":"სააქციო საზოგადოება ბაზის ბანკი","lei":"254900KYQOTAY8H4C456"},
+  "CRTUGE22": {"name":"JSC CARTU BANK","local":"სს ბანკი ქართუ","lei":"2549004OXVRVI1I3IS40"},
+  "DISNGE22": {"name":"JSC Silk Bank","local":"სს სილქ ბანკი","lei":"8945007SUA14J4SOEJ66"},
+  "GTJSGE21": {"name":"JSC GALT & TAGGART","local":"სს გალტ ენდ თაგარტი","lei":"549300E02HG6KQ2N5U96"},
+  "HAJSGE22": {"name":"Hash Bank JSC","local":"სს ჰეშ ბანკი","lei":"254900QIMN0EM2V6RU69"},
+  "ISBKGE22": {"name":"JSC Isbank Georgia","local":"\"ისბანკი\" საქართველო","lei":"8945009713PUPLFIPH58"},
+  "ITFVGE21": {"name":"International Financial Services LTD","lei":"254900QQ4E2OPR07GL90"},
+  "JMOCGE22": {"name":"JSC Microbank Crystal","local":"სს მიკრობანკი კრისტალი","lei":"254900GTL0I7FMHOJQ68"},
+  "JSCRGE22": {"name":"JSC Credo Bank","local":"სს კრედო ბანკი","lei":"254900E3Y3MFP4BPHA38"},
+  "MOMBGE22": {"name":"JSC Micro bank MBC","local":"სს მიკრობანკი ემბისი","lei":"254900K8AIJ2S49N8633"},
+  "PAHAGE22": {"name":"PASHA Bank Georgia JSC","local":"სს პაშა ბანკი საქართველო","lei":"254900FSWEZAD86R1W41"},
+  "PAVEGE22": {"name":"JSC Pave Bank Georgia","local":"სს პავე ბანკი საქართველო","lei":"2549000VML9M911IZ912"},
+  "PSRAGE22": {"name":"Paysera Bank Georgia JSC","local":"სს პეისერა ბანკი საქართველო","lei":"254900G7WZNIC2R3XW18"},
+  "RELPGE22": {"name":"MICROFINANCE ORGANIZATION RICO EXPRESS LLC","local":"შპს მიკროსაფინანსო ორგანიზაცია რიკო ექსპრესი","lei":"549300XCX1UZOAV4CU77"},
+  "TBCBGE22": {"name":"JOINT STOCK COMPANY TBC BANK","local":"სს თიბისი ბანკი","lei":"2138001MSA39Q44QTA18"},
+  "TCZBGE22": {"name":"JSC ZIRAAT BANK GEORGIA","local":"სს ზირაათ ბანკი საქართველო","lei":"2549002N70AEM17DV123"},
+  "TEBAGE22": {"name":"JSC Terabank","local":"ტერაბანკი","lei":"254900MNOWGS322UN487"}
+}
