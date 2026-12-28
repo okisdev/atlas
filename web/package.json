@@ -1,12 +1,14 @@
 {
-  "name": "atlas-site",
+  "name": "atlas-web",
   "private": true,
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "vite build"
+    "build": "cf build --mode production"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "2.0.0-rc.2",
+    "@cloudflare/workers-types": "5.20261125.1",
     "@maplibre/geojson-vt": "7.1.1",
     "@maplibre/vt-pbf": "4.3.5",
     "@mokiea/fonts": "0.0.0-beta.41",
@@ -18,6 +20,7 @@
     "@types/react-dom": "19.3.0",
     "@vitejs/plugin-react": "6.4.0",
     "atlas-pipeline": "workspace:*",
+    "cf": "1.0.0-rc.4",
     "maplibre-gl": "6.23.1",
     "opencc-js": "1.4.2",
     "react": "19.3.1",

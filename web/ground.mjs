@@ -1,6 +1,6 @@
 /**
  * Cuts the base map into vector tiles from Natural Earth, which is in the public domain. Run it by hand after changing a layer:
- * node site/ground.mjs [download cache directory]
+ * node web/ground.mjs [download cache directory]
  */
 import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
@@ -21,7 +21,7 @@ const SOURCES = {
 };
 const DEEPEST = 5;
 const OUTPUT = fileURLToPath(new URL('./public/ground/', import.meta.url));
-const PLACES = fileURLToPath(new URL('./src/places.json', import.meta.url));
+const PLACES = fileURLToPath(new URL('./src/page/places.json', import.meta.url));
 const cache = process.argv[2];
 
 async function read(name) {

@@ -50,23 +50,23 @@ Check missing UTC dates before comparing windows. Service coverage uses the byte
 
 ## Build
 
-`data/` holds the facts, `pipeline/` checks them and writes the published files, and `site/` and `worker/` serve them. Edit `data/`, then run the build and tests from the repository root.
+`data/` holds the facts, `pipeline/` checks them and writes the published files, and `web/` serves them. Edit `data/`, then run the build and tests from the repository root.
 
 ```sh
 pnpm build && pnpm test
 ```
 
-The build writes everything under `/latest/` to `dist/`, and removes what is no longer part of it. It takes the country and carrier networks from the address tables that `data/networks/snapshot.json` pins, and downloads those once to `.cache/`. The site build copies `dist/` next to the page under `out/`, which the Worker serves as static assets. Git ignores the generated files. Run `pnpm check` to verify an existing `dist/`. [Data format](data/README.md)
+The build writes everything under `/latest/` to `dist/`, and removes what is no longer part of it. It takes the country and carrier networks from the address tables that `data/networks/snapshot.json` pins, and downloads those once to `.cache/`. `web/public/latest` links to `dist/`, so the Worker serves it next to the page. Git ignores the generated files. Run `pnpm check` to verify an existing `dist/`. [Data format](data/README.md)
 
-## Site
+## Page and Worker
 
-`site/` holds the map. It reads `dist/`, so build that first.
+`web/` is one app: the map in `src/page/`, and the Worker in `src/worker/` that serves the published files, `/ip/` and the contacts. Both read `dist/`, so build that first.
 
 ```sh
-pnpm build && pnpm --filter atlas-site dev
+pnpm build && pnpm --filter atlas-web dev
 ```
 
-- A new subject is one more entry in `src/kinds.ts`, with map layers of its own when it has lines or points.
-- A new language is one more file in `src/words/` and one more entry in `src/language.ts`.
+- A new subject is one more entry in `src/page/kinds.ts`, with map layers of its own when it has lines or points.
+- A new language is one more file in `src/page/words/` and one more entry in `src/page/language.ts`.
 - `trades.json` holds the English of every brand description. A test fails when one is missing.
 - `ground.mjs` cuts the base map in `public/ground/` from Natural Earth, which is in the public domain. Run it by hand after changing a layer.

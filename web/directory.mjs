@@ -1,14 +1,12 @@
-import { cpSync, createReadStream, existsSync, readFileSync, readdirSync, statSync } from 'node:fs';
-import { extname, join, normalize, resolve } from 'node:path';
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { Converter } from 'opencc-js/cn2t';
 import { spaced } from 'atlas-pipeline/phones';
-import { handleLookup, isLookupPath } from '../worker/src/lookup.ts';
 import trades from './trades.json' with { type: 'json' };
 import { partsOf, regionsOf } from './regions.mjs';
 
 const dist = fileURLToPath(new URL('../dist/', import.meta.url));
-const mime = { '.png': 'image/png', '.svg': 'image/svg+xml', '.json': 'application/json', '.vcf': 'text/vcard; charset=utf-8', '.txt': 'text/plain; charset=utf-8' };
 
 const convert = Converter({ from: 'cn', to: 'hk' });
 /** Hong Kong orders the word for a carrier the other way round. */
@@ -64,41 +62,11 @@ function directory() {
   };
 }
 
-const parsed = (value) => `export default JSON.parse(${JSON.stringify(JSON.stringify(value))})`;
-const modules = { 'virtual:directory': () => parsed(directory()) };
+const id = 'virtual:directory';
 
-/** The published files as modules for the page and under `/latest/`, both while developing and in the build. */
-export function data() {
-  let output;
-  return {
-    name: 'atlas-data',
-    configResolved({ root, build }) {
-      output = resolve(root, build.outDir, 'latest');
-    },
-    resolveId: (id) => (Object.hasOwn(modules, id) ? `\0${id}` : undefined),
-    load: (id) => (id.startsWith('\0') && Object.hasOwn(modules, id.slice(1)) ? modules[id.slice(1)]() : undefined),
-    writeBundle() {
-      cpSync(dist, output, { recursive: true });
-    },
-    configureServer(server) {
-      const assets = {
-        async fetch({ url }) {
-          const file = join(dist, new URL(url).pathname.replace('/latest/', ''));
-          return existsSync(file) ? new Response(readFileSync(file)) : new Response(null, { status: 404 });
-        },
-      };
-      server.middlewares.use(async (request, response, next) => {
-        if (!isLookupPath(request.url)) return next();
-        const answer = await handleLookup(new Request(new URL(request.url, 'http://localhost')), assets);
-        response.writeHead(answer.status, Object.fromEntries(answer.headers)).end(await answer.text());
-      });
-      server.middlewares.use('/latest/', (request, response, next) => {
-        const path = normalize(decodeURIComponent(new URL(request.url, 'http://localhost').pathname));
-        const file = join(dist, path);
-        if (path.includes('..') || !existsSync(file) || !statSync(file).isFile()) return next();
-        response.setHeader('Content-Type', mime[extname(file)] ?? 'application/octet-stream');
-        createReadStream(file).pipe(response);
-      });
-    },
-  };
-}
+/** The published files as one module for the page. */
+export const directoryModule = () => ({
+  name: 'atlas-directory',
+  resolveId: (source) => (source === id ? `\0${id}` : undefined),
+  load: (source) => (source === `\0${id}` ? `export default JSON.parse(${JSON.stringify(JSON.stringify(directory()))})` : undefined),
+});

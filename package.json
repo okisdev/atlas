@@ -6,7 +6,7 @@
     "build": "node pipeline/src/build.ts",
     "check": "node pipeline/src/build.ts --check",
     "test": "node --test",
-    "typecheck": "tsc -p pipeline --noEmit && tsc -p worker --noEmit && tsc -p site --noEmit",
+    "typecheck": "tsc -p pipeline --noEmit && tsc -p web/src/worker --noEmit && tsc -p web/src/page --noEmit",
     "refresh:networks": "node pipeline/src/refresh/networks.ts",
     "refresh:bics": "node pipeline/src/refresh/bics.ts",
     "review:carriers": "node pipeline/src/refresh/carriers.ts",
@@ -15,8 +15,6 @@
     "traffic": "node pipeline/src/routing/audit.ts"
   },
   "devDependencies": {
-    "@cloudflare/workers-types": "5.20261125.1",
-    "cf": "1.0.0-rc.4",
     "typescript": "7.0.2"
   }
 }
