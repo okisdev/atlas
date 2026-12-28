@@ -1,0 +1,13 @@
+{
+  "name": "Wingate by Wyndham",
+  "zh": "蔚景温德姆酒店",
+  "zhHant": "蔚景溫德姆酒店",
+  "owner": "wyndham",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "温德姆旗下的中端酒店",
+  "statements": [
+    "^WINGATE BY\\b",
+    "^蔚景温德姆"
+  ]
+}

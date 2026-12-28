@@ -116,8 +116,8 @@ test('the city comes from the end of an address, and a territory from the phone 
 });
 
 /**
- * What the groups state for their brands: IHG, Marriott, Hilton and Hyatt as at 30 September 2026, Accor as at the end
- * of 2025. The second number is how many are known where that is less, because no open list of the brand is complete or
+ * What the groups state for their brands: IHG, Marriott, Hilton and Hyatt as at 30 September 2026, Accor and
+ * Wyndham as at the end of 2025. The second number is how many are known where that is less, because no open list of the brand is complete or
  * the group counts hotels that do not carry the brand yet.
  */
 const stated: Record<string, [total: number, known?: number]> = {
@@ -275,6 +275,30 @@ const stated: Record<string, [total: number, known?: number]> = {
   hotelf1: [115, 109],
   breakfree: [22, 19],
   greet: [46],
+  'super-8': [1471],
+  'days-inn': [1521],
+  'travelodge-by-wyndham': [414, 404],
+  microtel: [360, 350],
+  'howard-johnson': [304],
+  'la-quinta': [893, 881],
+  ramada: [941, 925],
+  baymont: [558, 553],
+  americinn: [230, 221],
+  wingate: [221, 220],
+  'wyndham-alltra': [3],
+  'wyndham-garden': [218],
+  'trademark-collection': [342, 329],
+  tryp: [58],
+  wyndham: [234],
+  'wyndham-grand': [94],
+  dazzler: [19],
+  esplendor: [11],
+  dolce: [20],
+  'vienna-house': [47, 31],
+  'registry-collection': [36],
+  'echo-suites': [18],
+  'hawthorn-suites': [107],
+  waterwalk: [11],
 };
 
 test('every brand of a group is listed with about as many hotels as the group states', () => {
@@ -283,4 +307,21 @@ test('every brand of a group is listed with about as many hotels as the group st
     const listed = hotels.get(brand)?.length ?? 0;
     assert.ok(listed >= known, `${brand}: ${listed} of ${total}`);
   }
+});
+
+test('every hotel is near a city of its territory', () => {
+  const { hotels, subjects } = loadSource(data);
+  const cities = Map.groupBy(subjects.cities, ({ region }) => region);
+  const radians = (degrees: number) => (degrees * Math.PI) / 180;
+  const far = [...hotels].flatMap(([brand, entries]) =>
+    entries
+      .filter(({ region, position: [longitude, latitude] }) =>
+        cities.get(region)?.every(({ position: [east, north] }) => {
+          const across = radians(east - longitude) * Math.cos(radians((north + latitude) / 2));
+          return Math.hypot(across, radians(north - latitude)) * 6371 > 330;
+        }),
+      )
+      .map(({ id, name, region }) => `${brand} ${id}: ${name} in ${region}`),
+  );
+  assert.deepEqual(far, []);
 });

@@ -1,0 +1,13 @@
+{
+  "name": "TRYP by Wyndham",
+  "zh": "爵怡温德姆酒店",
+  "zhHant": "爵怡溫德姆酒店",
+  "owner": "wyndham",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "温德姆旗下的酒店",
+  "statements": [
+    "^TRYP BY\\b",
+    "^爵怡温德姆"
+  ]
+}

@@ -33,6 +33,8 @@ export interface Group {
   local?: [language: RegExp, english: string];
   /** Hotels that the site puts in the wrong territory. */
   moved?: Record<string, string>;
+  /** Hotels that the site puts far away, with a sign missing or the two degrees swapped. */
+  placed?: Record<string, Hotel['position']>;
 }
 
 const root = join(data, 'generated/hotels');
@@ -49,8 +51,8 @@ const ihgPage = ({ website = '' }: Properties) =>
 /** The code of a hotel, which some crawls give as the address of its page. */
 const idOf = (properties: Properties) =>
   properties.ref?.includes('/') === false ? properties.ref.toLowerCase() : ihgPage(properties)[2];
-/** `Hotel Toulon Centre (Opening January 2027)`. */
-const planned = /\((opening|coming soon|[a-z]+ 20\d\d\))/i;
+/** `Hotel Toulon Centre (Opening January 2027)` and `ECHO Suites Nokomis - Opening Early 2027`. */
+const planned = /\((opening|coming soon|[a-z]+ 20\d\d\))|- opening .*20\d\d$/i;
 const brandField = ({ brand }: Properties) => brand;
 
 export const groups: Group[] = [
@@ -264,6 +266,52 @@ export const groups: Group[] = [
       hotelF1: 'hotelf1',
     },
   },
+  {
+    spider: 'wyndham',
+    least: 8200,
+    brandOf: brandField,
+    placed: {
+      56060: [-77.3596, 43.0637],
+      56706: [-115.0609, 36.2379],
+      57406: [6.6448, 49.7448],
+      57876: [-119.4778, 49.8821],
+      58882: [29.1024, 37.9529],
+      59071: [69.3293, 41.2413],
+      59370: [-86.8206, 33.5133],
+      60432: [-115.388, 35.6123],
+      60606: [104.92, 25.11],
+      61220: [-81.7149, 12.5138],
+      61298: [112.9155, 27.8656],
+      64315: [14.4237, 35.9532],
+    },
+    sold: ['Caesars Rewards', 'Wyndham Vacation Clubs', 'sports-illustrated'],
+    brands: {
+      AmericInn: 'americinn',
+      Baymont: 'baymont',
+      'Days Inn': 'days-inn',
+      Dazzler: 'dazzler',
+      'Dolce Hotels and Resorts': 'dolce',
+      'ECHO Suites': 'echo-suites',
+      'Esplendor by Wyndham': 'esplendor',
+      'Hawthorn Suites': 'hawthorn-suites',
+      'Howard Johnson': 'howard-johnson',
+      'La Quinta Inn': 'la-quinta',
+      'Microtel Inn & Suites': 'microtel',
+      Ramada: 'ramada',
+      'Registry Collection': 'registry-collection',
+      'Super 8': 'super-8',
+      TRYP: 'tryp',
+      'Trademark Collection': 'trademark-collection',
+      Travelodge: 'travelodge-by-wyndham',
+      'Vienna House': 'vienna-house',
+      Wingate: 'wingate',
+      Wyndham: 'wyndham',
+      'Wyndham Alltra': 'wyndham-alltra',
+      'Wyndham Garden': 'wyndham-garden',
+      'Wyndham Grand': 'wyndham-grand',
+      waterwalk: 'waterwalk',
+    },
+  },
 ];
 
 const tidy = (text: string) =>
@@ -293,7 +341,17 @@ function cityIn(address = '') {
 /** The hotels of a crawl by brand. One that is listed under two brands belongs to the one its name starts with. */
 export function hotelsOf(
   features: Feature[],
-  { brands, brandOf, named = [], rest, sold = [], left, local, moved = {} }: Omit<Group, 'spider' | 'least'>,
+  {
+    brands,
+    brandOf,
+    named = [],
+    rest,
+    sold = [],
+    left,
+    local,
+    moved = {},
+    placed = {},
+  }: Omit<Group, 'spider' | 'least'>,
 ) {
   const found = new Map<string, { brand: string; hotel: Hotel }>();
   const unknown = new Set<string>();
@@ -333,7 +391,7 @@ export function hotelsOf(
         ...(address ? { address: tidy(address) } : {}),
         ...(phone ? { phone: tidy(phone) } : {}),
         url,
-        position: [round(longitude), round(latitude)],
+        position: placed[id] ?? [round(longitude), round(latitude)],
       },
     });
   }

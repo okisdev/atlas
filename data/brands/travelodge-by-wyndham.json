@@ -1,0 +1,15 @@
+{
+  "name": "Travelodge by Wyndham",
+  "zh": "Travelodge by Wyndham",
+  "zhHant": "Travelodge by Wyndham",
+  "owner": "wyndham",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "温德姆旗下的经济酒店",
+  "domains": [
+    "travelodge.com"
+  ],
+  "statements": [
+    "^TRAVELODGE BY WYNDHAM"
+  ]
+}
