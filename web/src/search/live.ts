@@ -14,7 +14,7 @@ import { type Hit, START, WHOLE, WORD } from './hit.ts';
 import { brandKey, brandRoute, placeKey } from './names.ts';
 import { isNamed, organizationHits } from './organizations.ts';
 import type { Entry } from './read.ts';
-import { stationHits } from './stations.ts';
+import { shardsIn, stationHits } from './stations.ts';
 import { marked } from './text.ts';
 
 export interface Files {
@@ -22,7 +22,7 @@ export interface Files {
   readNumberTable: ReadTable;
   institutionsAt: (place: string) => Promise<Entry[]>;
   organizationNames: (kind: OrganizationKind) => Promise<OrganizationNames[]>;
-  stationNames: () => Promise<StationNames[]>;
+  stationNames: (shard: string) => Promise<StationNames[]>;
 }
 /** What a file has to say about the text. A span over too many files is `wide`. */
 export type Live = Hit[] | 'wide';
@@ -156,7 +156,7 @@ export function liveReader(
       : undefined;
     const named = isNamed(query)
       ? [
-          async () => stationHits(await stationNames(), query),
+          ...shardsIn(query).map((shard) => async () => stationHits(await stationNames(shard), query)),
           ...ORGANIZATIONS.map(
             ({ kind }) =>
               async () =>

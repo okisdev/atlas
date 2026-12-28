@@ -1,7 +1,5 @@
-/** Letters without case and accents, so that `Mexico` finds `México`. */
-export const plain = (text: string) => text.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '').normalize('NFC');
-export const wordsOf = (text: string) => text.split(/[^\p{L}\p{N}]+/u).filter(Boolean);
-export const isHan = (text: string) => /^\p{Script=Han}/u.test(text);
+export { isHan, plain, wordsOf } from 'atlas-pipeline/names';
+
 /** Parts a word where Han meets another script, as in `Nain机场`. */
 export const byScript = (word: string) => word.match(/\p{Script=Han}+|\P{Script=Han}+/gu) ?? [];
 /** Whether there is anything to look for yet. */

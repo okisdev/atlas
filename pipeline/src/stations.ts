@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { isTerritory, readTerritories } from './directory/territories.ts';
 import { type Checks, isText } from './directory/validation.ts';
 import type { City, Station, StationNames } from './formats.ts';
+import { shards, shardsOf } from './names.ts';
 import { kilometers } from './networks/places.ts';
 import { stationTypes } from './subjects/stations.ts';
 import { positionError } from './subjects/subject.ts';
@@ -82,27 +83,32 @@ export function loadStations(directory: string, listed: Station[], cities: City[
   return { places: Map.groupBy(all, ({ region }) => region), all };
 }
 
-/** One file for each territory, and one with every name for a search. */
+/** One file for each territory, an index of them, and the names cut into files that a search picks by the words it looks for. */
 export function stationFiles({ places, all }: Stations) {
   const files = new Map<string, string>();
+  if (!all.length) return files;
+  const totals = Object.fromEntries([...places].map(([region, { length }]) => [region, length]));
+  files.set('catalog/stations/index.json', `${JSON.stringify({ total: all.length, territories: totals }, null, 2)}\n`);
   for (const [region, stations] of places)
     files.set(`catalog/stations/${region}.json`, `${JSON.stringify({ stations }, null, 2)}\n`);
-  if (all.length)
-    files.set(
-      'catalog/stations/names.json',
-      JSON.stringify({
-        stations: all.map(({ id, region, type, code, name, zh, zhHant, local, city }): StationNames => ({
-          id,
-          region,
-          type,
-          code,
-          name,
-          zh: zh === name ? undefined : zh,
-          zhHant: zhHant === name ? undefined : zhHant,
-          local,
-          city,
-        })),
-      }),
-    );
+  /* Every file exists, so that a search never asks for one that is missing. */
+  const cut = new Map(shards.map((shard): [string, StationNames[]] => [shard, []]));
+  for (const [rank, { id, region, type, code, name, zh, zhHant, local, city }] of all.entries()) {
+    const entry: StationNames = {
+      id,
+      region,
+      type,
+      code,
+      name,
+      zh: zh === name ? undefined : zh,
+      zhHant: zhHant === name ? undefined : zhHant,
+      local,
+      city,
+      rank,
+    };
+    const texts = [name, zh, zhHant, local, code].filter((text) => text !== undefined);
+    for (const shard of new Set(texts.flatMap(shardsOf))) cut.get(shard)!.push(entry);
+  }
+  for (const [shard, stations] of cut) files.set(`catalog/stations/names/${shard}.json`, JSON.stringify({ stations }));
   return files;
 }

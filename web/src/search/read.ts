@@ -64,8 +64,8 @@ export const organizationNames = (kind: OrganizationKind) =>
 
 export const stationsAt = (place: string) =>
   readFile<{ stations: Station[] }>(`catalog/stations/${place}.json`).then(({ stations }) => stations);
-export const stationNames = () =>
-  readFile<{ stations: StationNames[] }>('catalog/stations/names.json').then(({ stations }) => stations);
+export const stationNames = (shard: string) =>
+  readFile<{ stations: StationNames[] }>(`catalog/stations/names/${shard}.json`).then(({ stations }) => stations);
 
 export interface Entry extends Institution {
   bic: string;

@@ -14,6 +14,8 @@ import { ask, last } from './wikidata.ts';
 /** What Wikidata says about a station. */
 export interface Known {
   classes: string[];
+  /** The countries that it is said to be in, which are two on disputed ground. */
+  countries: string[];
   states: string[];
   /** It has a day on which it closed. */
   gone?: boolean;
@@ -40,6 +42,8 @@ const signal = /信号[場所]|신호[장소]$/;
 const doubled = new Set(['Q111597988', 'Q124316456']);
 const batch = 250;
 const largestChange = 0.2;
+/** The part of the stations with an unknown state from which on a territory is too full of holes to list. */
+const mostUnsure = 0.25;
 /** Kilometers within which two of one name are one station. */
 const apart = 0.5;
 /** What `data/stations/` lists in full, so that nothing is added to it. */
@@ -49,11 +53,16 @@ const tidy = (text: string) =>
   text
     .replaceAll(/\s*[(（][^)）]*[)）]/g, '')
     .replace(/;.*/, '')
+    .replaceAll(/\s*\|\s*/g, ' / ')
+    .replaceAll('_', ' ')
     .replace(/\s+/g, ' ')
     .trim();
 
 /** The language of a territory, which names its stations. */
 export const spokenIn = (region: string) => new Intl.Locale(`und-${region}`).maximize().language;
+
+/** Whether nobody says if it is open. */
+const isUnsure = ({ states, gone, coded }: Known) => !states.length && !gone && !coded;
 
 /** The entry of a station, or nothing when it is closed, not yet open or only a tram stop. */
 export function entryOf(known: Known, region: string, classes: Classes, today: string): RawStation | undefined {
@@ -73,6 +82,8 @@ export function entryOf(known: Known, region: string, classes: Classes, today: s
   if (spoken && signal.test(tidy(spoken))) return;
   const name = [labels.en, labels.mul, spoken, labels.zh].find(Boolean);
   if (!name) return;
+  /* A platform by a kilometer stone, which only a list of codes knows. */
+  if (!links && !/\p{Script=Latin}/u.test(name)) return;
   const names = chineseOf({ names: [] }, labels, region);
   const local = spoken && ![tidy(name), names?.zh, names?.zhHant].includes(tidy(spoken)) ? tidy(spoken) : undefined;
   return {
@@ -158,8 +169,8 @@ async function stationsIn(country: string[], region: string, classes: Classes, b
     (
       await ask(`SELECT ?i (SAMPLE(?p) AS ?at) (SAMPLE(?e) AS ?end) (SAMPLE(?o) AS ?code) (SAMPLE(?s) AS ?links) (MIN(?d) AS ?opened)
         (GROUP_CONCAT(DISTINCT ?c; separator=" ") AS ?classes) (GROUP_CONCAT(DISTINCT ?u; separator=" ") AS ?states)
-        (GROUP_CONCAT(DISTINCT ?l; separator="\\n") AS ?labels)
-        WHERE { VALUES ?i { ${group.map((item) => `wd:${item}`).join(' ')} } ?i wdt:P31 ?c; wikibase:sitelinks ?s; wdt:P625 ?p.
+        (GROUP_CONCAT(DISTINCT ?in; separator=" ") AS ?countries) (GROUP_CONCAT(DISTINCT ?l; separator="\\n") AS ?labels)
+        WHERE { VALUES ?i { ${group.map((item) => `wd:${item}`).join(' ')} } ?i wdt:P31 ?c; wikibase:sitelinks ?s; wdt:P625 ?p; wdt:P17 ?in.
         OPTIONAL { ?i wdt:P3999|wdt:P576 ?e } OPTIONAL { ?i wdt:P296|wdt:P722|wdt:P954 ?o }
         OPTIONAL { ?i wdt:P5817 ?u } OPTIONAL { ?i wdt:P1619 ?d }
         OPTIONAL { ?i rdfs:label ?n FILTER(LANG(?n) IN (${languages.map((name) => `"${name}"`).join(', ')}))
@@ -172,6 +183,7 @@ async function stationsIn(country: string[], region: string, classes: Classes, b
         last(row.i!.value),
         {
           classes: list('classes'),
+          countries: list('countries'),
           states: list('states'),
           ...(row.end ? { gone: true } : {}),
           ...(row.code ? { coded: true } : {}),
@@ -215,6 +227,17 @@ if (import.meta.main) {
     ...(countries.get(region) ?? []).map(({ item }) => item),
     ...(region === 'nl' ? ['Q55'] : []),
   ];
+  const territoryOf = new Map([...countries].flatMap(([code, named]) => named.map(({ item }) => [item, code])));
+  /* One in two countries goes with the nearest city, so that it is listed once and where `cities/` has its surroundings. */
+  const isIn = (region: string, { countries: said, position }: Known) => {
+    const claimed = new Set(said.flatMap((item) => territoryOf.get(item) ?? []));
+    if (claimed.size < 2 || !claimed.has(region) || !position) return true;
+    const near = cities
+      .filter((city) => claimed.has(city.region))
+      .map((city) => ({ region: city.region, away: kilometers(city.position, position) }))
+      .reduce((best, city) => (city.away < best.away ? city : best));
+    return near.region === region;
+  };
   const root = join(data, 'generated/stations');
   mkdirSync(root, { recursive: true });
   const today = new Date().toISOString().slice(0, 10);
@@ -228,13 +251,24 @@ if (import.meta.main) {
     const known = await stationsIn(country, region, classes, [...byHand], (within[region] ?? []).flatMap(itemsOf));
     const found = merged(
       known.flatMap(([item, about]): [string, RawStation][] => {
-        const entry = others.has(item) ? undefined : entryOf(about, region, classes, today);
+        const entry = others.has(item) || !isIn(region, about) ? undefined : entryOf(about, region, classes, today);
         return entry && !complete[region]?.includes(entry.type) && fits(region, entry.position) ? [[item, entry]] : [];
       }),
       listed.filter((own) => own.region === region).map(({ entry }) => entry),
     );
     const file = join(root, `${region}.json`);
     const before = existsSync(file) ? Object.keys(JSON.parse(readFileSync(file, 'utf8'))).length : undefined;
+    const unsure = known.filter(
+      ([, about]) => isUnsure(about) && entryOf({ ...about, coded: true }, region, classes, today),
+    ).length;
+    if (!found.length && !byHand.size) {
+      console.log(`${region}: none`);
+      continue;
+    }
+    if (!accept && unsure > (found.length + unsure) * mostUnsure) {
+      console.log(`${region}: left out, ${unsure} of ${found.length + unsure} have no state`);
+      continue;
+    }
     const lines = [
       ...found,
       ...known.flatMap(([item, { links }]) => (byHand.has(item) ? [[item, { links }] as const] : [])),

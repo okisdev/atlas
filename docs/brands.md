@@ -101,7 +101,7 @@ The currencies come from the CLDR of Unicode, the numbers from Wikidata and the 
 
 ## Stations
 
-`catalog/stations/<region>.json` lists under `stations` the railway, metro and light rail stations of a territory, the best known first. `catalog/stations/names.json` holds the names of all of them for a search. `catalog/stations.json` holds only those with a code or a high speed train: railway stations of mainland China, the stations and light rail stops of the MTR, and the stations that the Shinkansen calls at.
+`catalog/stations/<region>.json` lists under `stations` the railway, metro and light rail stations of a territory, the best known first. `catalog/stations/index.json` tells how many each territory has. The files in `catalog/stations/names/` cut the names of all of them for the search of the page and can change at any time. `catalog/stations.json` holds only those with a code or a high speed train: railway stations of mainland China, the stations and light rail stops of the MTR, and the stations that the Shinkansen calls at.
 
 - `id` is unique and permanent. It is the `region` and the code, `cn-vnp`, the name where there is no code, `jp-tokyo`, or the item in Wikidata, `kr-q20415`.
 - `code` is the telegraph code of China Railway, which its tickets are booked by, or the code of the MTR. Other stations have none.
