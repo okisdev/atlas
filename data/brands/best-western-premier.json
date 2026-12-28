@@ -1,0 +1,12 @@
+{
+  "name": "Best Western Premier",
+  "zh": "Best Western Premier",
+  "zhHant": "Best Western Premier",
+  "owner": "best-western",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "最佳西方旗下的高端酒店",
+  "statements": [
+    "^BEST WESTERN PREMIER"
+  ]
+}

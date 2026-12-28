@@ -1,0 +1,15 @@
+{
+  "name": "WoodSpring Suites",
+  "zh": "WoodSpring Suites",
+  "zhHant": "WoodSpring Suites",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精选国际旗下的长住酒店",
+  "domains": [
+    "woodspring.com"
+  ],
+  "statements": [
+    "^WOODSPRING"
+  ]
+}

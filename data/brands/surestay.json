@@ -1,0 +1,12 @@
+{
+  "name": "SureStay",
+  "zh": "SureStay",
+  "zhHant": "SureStay",
+  "owner": "best-western",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "最佳西方旗下的经济酒店",
+  "statements": [
+    "^SURESTAY"
+  ]
+}

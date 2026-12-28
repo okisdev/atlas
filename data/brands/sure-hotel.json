@@ -1,0 +1,12 @@
+{
+  "name": "Sure Hotel",
+  "zh": "Sure Hotel",
+  "zhHant": "Sure Hotel",
+  "owner": "best-western",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "最佳西方旗下的经济酒店",
+  "statements": [
+    "^SURE HOTEL"
+  ]
+}
