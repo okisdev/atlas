@@ -1,0 +1,14 @@
+{
+  "name": "Getaround",
+  "zh": "Getaround",
+  "zhHant": "Getaround",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "共享租车",
+  "domains": [
+    "getaround.com"
+  ],
+  "statements": [
+    "^GETAROUND"
+  ]
+}

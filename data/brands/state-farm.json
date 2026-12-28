@@ -1,0 +1,17 @@
+{
+  "name": "State Farm",
+  "zh": "State Farm",
+  "zhHant": "State Farm",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的车险和房屋险",
+  "domains": [
+    "statefarm.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^STATE FARM"
+  ]
+}

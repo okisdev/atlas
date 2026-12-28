@@ -1,0 +1,16 @@
+{
+  "name": "Epic Cyprus",
+  "zh": "Epic 塞浦路斯",
+  "zhHant": "Epic 塞浦路斯",
+  "owner": "monaco-telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "塞浦路斯的运营商",
+  "aliases": [
+    "MTN Cyprus",
+    "Areeba"
+  ],
+  "domains": [
+    "epic.com.cy"
+  ]
+}

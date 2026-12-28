@@ -1,0 +1,18 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,douyincdn.com",
+      "DOMAIN-SUFFIX,douyinvod.com"
+    ],
+    "Library/Platforms/ByteDance.list": [
+      "DOMAIN-SUFFIX,amemv.com",
+      "DOMAIN-SUFFIX,douyin.com",
+      "DOMAIN-SUFFIX,douyinpic.com",
+      "DOMAIN-SUFFIX,douyinstatic.com",
+      "DOMAIN-SUFFIX,idouyinvod.com",
+      "DOMAIN-SUFFIX,iesdouyin.com",
+      "DOMAIN-SUFFIX,douyinliving.com",
+      "DOMAIN-SUFFIX,doupay.com"
+    ]
+  }
+}

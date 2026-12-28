@@ -1,0 +1,14 @@
+{
+  "name": "Puma",
+  "zh": "彪马",
+  "zhHant": "彪馬",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋服",
+  "domains": [
+    "puma.com"
+  ],
+  "statements": [
+    "^PUMA\\b"
+  ]
+}

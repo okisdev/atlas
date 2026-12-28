@@ -84,6 +84,13 @@ export interface Bank {
   region: string;
   bics: string[];
 }
+/** The entries of every subject, by the name of its published file. */
+export interface Subjects {
+  carriers: Carrier[];
+  airlines: Airline[];
+  airports: Airport[];
+  banks: Bank[];
+}
 export interface Institution {
   name: string;
   /** The legal name when it is not in Latin letters. */
@@ -103,4 +110,28 @@ export type LookupIndex = Record<4 | 6, string[]>;
 export interface Cards {
   books: Record<string, { ctag: string; ids: string[] }>;
   cards: Record<string, { etag: string; card: string }>;
+}
+
+/** Where an entry was checked, which the page leaves out. */
+export type Evidence = 'sources' | 'checked';
+type WithoutEvidence<Entry> = Entry extends unknown ? Omit<Entry, Evidence> : never;
+
+/** What the page loads. It is not published. */
+export interface PageDirectory extends PageSubjects {
+  types: Record<string, Names>;
+  brands: PageBrand[];
+  /** How many SWIFT codes each place has. */
+  bics: Record<string, number>;
+  callingCodes: CallingCode[];
+  books: Record<string, number>;
+  /** How many address ranges each place has. */
+  networks: Record<string, number>;
+}
+export type PageSubjects = { [Name in keyof Subjects]: WithoutEvidence<Subjects[Name][number]>[] };
+export interface PageBrand extends Pick<Brand, 'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'> {
+  about?: Names;
+  regions: string[];
+  phones?: (Pick<Phone, 'region' | 'number' | 'international'> & { shown: string })[];
+  /** The files of its address ranges, with how many each holds. */
+  networks?: { file: string; total: number }[];
 }

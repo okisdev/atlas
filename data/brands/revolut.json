@@ -1,0 +1,14 @@
+{
+  "name": "Revolut",
+  "zh": "Revolut",
+  "zhHant": "Revolut",
+  "category": "finance",
+  "type": "payment",
+  "about": "欧洲的外币账户",
+  "domains": [
+    "revolut.com"
+  ],
+  "statements": [
+    "^REVOLUT(?! MOBILE)"
+  ]
+}

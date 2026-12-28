@@ -1,0 +1,15 @@
+{
+  "name": "DST Brunei",
+  "zh": "DST 文莱",
+  "zhHant": "DST 汶萊",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "文莱的虚拟运营商",
+  "aliases": [
+    "Datastream Digital",
+    "Data Stream Technology"
+  ],
+  "domains": [
+    "dst.com.bn"
+  ]
+}

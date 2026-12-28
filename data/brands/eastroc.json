@@ -1,0 +1,15 @@
+{
+  "name": "Eastroc",
+  "zh": "东鹏饮料",
+  "zhHant": "東鵬飲料",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "能量饮料",
+  "domains": [
+    "szeastroc.com"
+  ],
+  "statements": [
+    "^EASTROC\\b",
+    "^东鹏饮料"
+  ]
+}

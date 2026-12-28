@@ -1,0 +1,18 @@
+{
+  "name": "DR",
+  "zh": "DR 钻戒",
+  "zhHant": "DR 鑽戒",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "钻戒",
+  "aliases": [
+    "Darry Ring"
+  ],
+  "domains": [
+    "darryring.com"
+  ],
+  "statements": [
+    "^DARRY RING",
+    "^DR钻戒"
+  ]
+}

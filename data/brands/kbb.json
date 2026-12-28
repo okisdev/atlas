@@ -1,0 +1,14 @@
+{
+  "name": "Kelley Blue Book",
+  "zh": "Kelley Blue Book",
+  "zhHant": "Kelley Blue Book",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "车价查询",
+  "domains": [
+    "kbb.com"
+  ],
+  "statements": [
+    "^KELLEY ?BLUE ?BOOK\\b"
+  ]
+}

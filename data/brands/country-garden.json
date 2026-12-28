@@ -1,0 +1,17 @@
+{
+  "name": "Country Garden",
+  "zh": "碧桂园",
+  "zhHant": "碧桂園",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "开发商",
+  "domains": [
+    "bgy.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^碧桂园(控股|地产|集团)"
+  ]
+}

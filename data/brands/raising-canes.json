@@ -1,0 +1,17 @@
+{
+  "name": "Raising Cane's",
+  "zh": "Raising Cane's",
+  "zhHant": "Raising Cane's",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的炸鸡",
+  "domains": [
+    "raisingcanes.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^RAISING CANE"
+  ]
+}

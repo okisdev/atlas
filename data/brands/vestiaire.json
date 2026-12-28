@@ -1,0 +1,14 @@
+{
+  "name": "Vestiaire Collective",
+  "zh": "Vestiaire Collective",
+  "zhHant": "Vestiaire Collective",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手奢侈品",
+  "domains": [
+    "vestiairecollective.com"
+  ],
+  "statements": [
+    "^VESTIAIRE ?COLLECTIVE\\b"
+  ]
+}

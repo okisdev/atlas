@@ -1,0 +1,17 @@
+{
+  "name": "Kintetsu",
+  "zh": "近铁",
+  "zhHant": "近鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "kintetsu.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^KINTETSU\\b(?! CABLE)"
+  ]
+}

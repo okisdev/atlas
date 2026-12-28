@@ -1,0 +1,14 @@
+{
+  "name": "Concept2",
+  "zh": "Concept2",
+  "zhHant": "Concept2",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "划船机",
+  "domains": [
+    "concept2.com"
+  ],
+  "statements": [
+    "^CONCEPT2\\b"
+  ]
+}

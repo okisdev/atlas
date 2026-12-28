@@ -1,0 +1,11 @@
+{
+  "name": "Owala",
+  "zh": "Owala",
+  "zhHant": "Owala",
+  "category": "shopping",
+  "type": "household",
+  "about": "水杯",
+  "domains": [
+    "owalalife.com"
+  ]
+}

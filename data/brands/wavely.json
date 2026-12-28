@@ -1,0 +1,14 @@
+{
+  "name": "Wavely",
+  "zh": "Wavely",
+  "zhHant": "Wavely",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "丹麦的虚拟运营商",
+  "aliases": [
+    "Greenwave Mobile IoT"
+  ],
+  "domains": [
+    "wavely.io"
+  ]
+}

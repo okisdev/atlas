@@ -1,0 +1,17 @@
+{
+  "name": "ARCO",
+  "zh": "ARCO",
+  "zhHant": "ARCO",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "美国西岸的加油站",
+  "domains": [
+    "arco.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ARCO ?(#|\\d|AMPM)"
+  ]
+}

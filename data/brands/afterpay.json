@@ -1,0 +1,15 @@
+{
+  "name": "Afterpay",
+  "zh": "Afterpay",
+  "zhHant": "Afterpay",
+  "owner": "block",
+  "category": "finance",
+  "type": "payment",
+  "about": "分期付款",
+  "domains": [
+    "afterpay.com"
+  ],
+  "statements": [
+    "^AFTERPAY"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Greenpeace",
+  "zh": "绿色和平",
+  "zhHant": "綠色和平",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "环保",
+  "domains": [
+    "greenpeace.org"
+  ],
+  "statements": [
+    "^GREENPEACE\\b",
+    "^绿色和平"
+  ]
+}

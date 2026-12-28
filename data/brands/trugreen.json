@@ -1,0 +1,17 @@
+{
+  "name": "TruGreen",
+  "zh": "TruGreen",
+  "zhHant": "TruGreen",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "美国的草坪养护",
+  "domains": [
+    "trugreen.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TRUGREEN"
+  ]
+}

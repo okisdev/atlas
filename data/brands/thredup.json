@@ -1,0 +1,14 @@
+{
+  "name": "ThredUp",
+  "zh": "ThredUp",
+  "zhHant": "ThredUp",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手服装",
+  "domains": [
+    "thredup.com"
+  ],
+  "statements": [
+    "^THREDUP"
+  ]
+}

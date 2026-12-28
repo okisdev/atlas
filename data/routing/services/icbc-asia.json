@@ -1,0 +1,13 @@
+{
+  "subcategory": "bank",
+  "region": "hk",
+  "exit": "direct",
+  "routes": [
+    {
+      "note": "Its app and website run on its parent’s mainland infrastructure.",
+      "rules": [
+        "DOMAIN-SUFFIX,icbcasia.com"
+      ]
+    }
+  ]
+}

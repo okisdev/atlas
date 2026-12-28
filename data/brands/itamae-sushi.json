@@ -1,0 +1,15 @@
+{
+  "name": "Itamae Sushi",
+  "zh": "板前寿司",
+  "zhHant": "板前壽司",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "香港的寿司",
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^ITAMAE ?SUSHI\\b",
+    "^板前寿司"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Tommee Tippee",
+  "zh": "汤美星",
+  "zhHant": "湯美星",
+  "category": "shopping",
+  "type": "baby",
+  "about": "奶瓶",
+  "domains": [
+    "tommeetippee.com"
+  ],
+  "statements": [
+    "^TOMMEE ?TIPPEE\\b",
+    "^汤美星"
+  ]
+}

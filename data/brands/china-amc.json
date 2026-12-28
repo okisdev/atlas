@@ -1,0 +1,15 @@
+{
+  "name": "ChinaAMC",
+  "zh": "华夏基金",
+  "zhHant": "華夏基金",
+  "category": "finance",
+  "type": "fund",
+  "about": "基金公司",
+  "domains": [
+    "chinaamc.com"
+  ],
+  "statements": [
+    "^CHINAAMC\\b",
+    "^华夏基金"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Deliveroo",
+  "zh": "户户送",
+  "zhHant": "户户送",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "外卖",
+  "domains": [
+    "deliveroo.co.uk",
+    "deliveroo.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^DELIVEROO\\b",
+    "^户户送"
+  ]
+}

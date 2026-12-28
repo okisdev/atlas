@@ -1,0 +1,14 @@
+{
+  "name": "Hasselblad",
+  "zh": "哈苏",
+  "zhHant": "哈蘇",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "相机",
+  "domains": [
+    "hasselblad.com"
+  ],
+  "statements": [
+    "^HASSELBLAD\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "UBS",
+  "zh": "瑞银",
+  "zhHant": "瑞銀",
+  "category": "finance",
+  "type": "bank",
+  "about": "瑞士的银行",
+  "domains": [
+    "ubs.com"
+  ],
+  "statements": [
+    "^UBS\\b"
+  ]
+}

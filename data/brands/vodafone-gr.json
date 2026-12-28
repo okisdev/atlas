@@ -1,0 +1,17 @@
+{
+  "name": "Vodafone Greece",
+  "zh": "Vodafone 希腊",
+  "zhHant": "Vodafone 希臘",
+  "owner": "vodafone-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "希腊的运营商",
+  "aliases": [
+    "Panafon",
+    "Hellas Online",
+    "Cyta Hellas"
+  ],
+  "domains": [
+    "vodafone.gr"
+  ]
+}

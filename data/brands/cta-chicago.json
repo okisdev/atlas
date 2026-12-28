@@ -1,0 +1,21 @@
+{
+  "name": "CTA",
+  "zh": "CTA",
+  "zhHant": "CTA",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "芝加哥的公交地铁",
+  "aliases": [
+    "Ventra"
+  ],
+  "domains": [
+    "transitchicago.com",
+    "ventrachicago.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(CTA|VENTRA)\\b"
+  ]
+}

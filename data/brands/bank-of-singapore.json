@@ -1,0 +1,15 @@
+{
+  "name": "Bank of Singapore",
+  "zh": "新加坡银行",
+  "zhHant": "新加坡銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "私人银行",
+  "domains": [
+    "bankofsingapore.com"
+  ],
+  "statements": [
+    "^BANK ?OF ?SINGAPORE\\b",
+    "^新加坡银行"
+  ]
+}

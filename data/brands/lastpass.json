@@ -1,0 +1,14 @@
+{
+  "name": "LastPass",
+  "zh": "LastPass",
+  "zhHant": "LastPass",
+  "category": "productivity",
+  "type": "software",
+  "about": "密码管理",
+  "domains": [
+    "lastpass.com"
+  ],
+  "statements": [
+    "^LASTPASS"
+  ]
+}

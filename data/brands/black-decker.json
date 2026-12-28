@@ -1,0 +1,14 @@
+{
+  "name": "Black+Decker",
+  "zh": "百得",
+  "zhHant": "百得",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "电动工具",
+  "domains": [
+    "blackanddecker.com"
+  ],
+  "statements": [
+    "^BLACK\\+DECKER\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Momo",
+  "zh": "陌陌",
+  "zhHant": "陌陌",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "immomo.com"
+  ],
+  "statements": [
+    "^陌陌"
+  ]
+}

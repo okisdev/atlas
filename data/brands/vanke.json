@@ -1,0 +1,15 @@
+{
+  "name": "Vanke",
+  "zh": "万科",
+  "zhHant": "萬科",
+  "owner": "vanke",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "开发商",
+  "domains": [
+    "vanke.com"
+  ],
+  "statements": [
+    "^万科(企业|地产|置业)"
+  ]
+}

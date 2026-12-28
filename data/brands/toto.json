@@ -1,0 +1,20 @@
+{
+  "name": "TOTO",
+  "zh": "东陶",
+  "zhHant": "東陶",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "卫浴",
+  "domains": [
+    "toto.com",
+    "toto.com.cn",
+    "totousa.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^TOTO (LTD|USA|CHINA|官方)",
+    "^东陶"
+  ]
+}

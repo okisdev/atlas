@@ -1,0 +1,16 @@
+{
+  "name": "BlackRock",
+  "zh": "贝莱德",
+  "zhHant": "貝萊德",
+  "category": "finance",
+  "type": "fund",
+  "about": "基金公司",
+  "domains": [
+    "blackrock.com",
+    "ishares.com"
+  ],
+  "statements": [
+    "^BLACKROCK\\b",
+    "^贝莱德"
+  ]
+}

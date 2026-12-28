@@ -1,0 +1,17 @@
+{
+  "name": "Boqii",
+  "zh": "波奇宠物",
+  "zhHant": "波奇寵物",
+  "category": "shopping",
+  "type": "pet",
+  "about": "宠物用品",
+  "aliases": [
+    "波奇网"
+  ],
+  "domains": [
+    "boqii.com"
+  ],
+  "statements": [
+    "^波奇"
+  ]
+}

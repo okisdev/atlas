@@ -1,0 +1,19 @@
+{
+  "name": "Swatch",
+  "zh": "斯沃琪",
+  "zhHant": "斯沃琪",
+  "owner": "swatch-group",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "瑞士腕表",
+  "domains": [
+    "swatch.cn",
+    "swatch.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SWATCH\\b"
+  ]
+}

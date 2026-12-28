@@ -1,0 +1,18 @@
+{
+  "name": "MSIG",
+  "zh": "三井住友保险",
+  "zhHant": "三井住友保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "旅行险与汽车险",
+  "domains": [
+    "msig.com",
+    "msig.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MSIG\\b"
+  ]
+}

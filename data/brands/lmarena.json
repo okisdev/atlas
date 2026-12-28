@@ -1,0 +1,11 @@
+{
+  "name": "LMArena",
+  "zh": "LMArena",
+  "zhHant": "LMArena",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "arena.ai",
+    "lmarena.ai"
+  ]
+}

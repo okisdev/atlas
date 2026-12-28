@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "AI/AIChina.list": [
+      "DOMAIN-SUFFIX,bigmodel.cn",
+      "DOMAIN-SUFFIX,z.ai"
+    ]
+  }
+}

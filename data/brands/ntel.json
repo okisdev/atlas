@@ -1,0 +1,16 @@
+{
+  "name": "ntel",
+  "zh": "ntel",
+  "zhHant": "ntel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "尼日利亚的运营商",
+  "aliases": [
+    "NatCom",
+    "NITEL",
+    "M-Tel"
+  ],
+  "domains": [
+    "ntel.com.ng"
+  ]
+}

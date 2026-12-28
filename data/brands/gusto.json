@@ -1,0 +1,11 @@
+{
+  "name": "Gusto",
+  "zh": "Gusto",
+  "zhHant": "Gusto",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "发薪",
+  "domains": [
+    "gusto.com"
+  ]
+}

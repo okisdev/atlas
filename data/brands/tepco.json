@@ -1,0 +1,17 @@
+{
+  "name": "TEPCO",
+  "zh": "东京电力",
+  "zhHant": "東京電力",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "日本的电力",
+  "domains": [
+    "tepco.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^东京电力"
+  ]
+}

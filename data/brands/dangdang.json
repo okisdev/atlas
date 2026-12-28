@@ -1,0 +1,17 @@
+{
+  "name": "Dangdang",
+  "zh": "当当",
+  "zhHant": "當當",
+  "category": "shopping",
+  "type": "books",
+  "about": "图书电商",
+  "aliases": [
+    "当当网"
+  ],
+  "domains": [
+    "dangdang.com"
+  ],
+  "statements": [
+    "^当当"
+  ]
+}

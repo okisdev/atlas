@@ -1,0 +1,17 @@
+{
+  "name": "SpotHero",
+  "zh": "SpotHero",
+  "zhHant": "SpotHero",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "美国的停车预订",
+  "domains": [
+    "spothero.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SPOTHERO"
+  ]
+}

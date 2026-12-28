@@ -1,0 +1,12 @@
+{
+  "name": "HanTing Hotel",
+  "zh": "汉庭酒店",
+  "zhHant": "漢庭酒店",
+  "owner": "huazhu",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "华住旗下的经济酒店",
+  "statements": [
+    "^汉庭(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Taskrabbit",
+  "zh": "Taskrabbit",
+  "zhHant": "Taskrabbit",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "家政和跑腿",
+  "domains": [
+    "taskrabbit.com"
+  ],
+  "statements": [
+    "^TASKRABBIT"
+  ]
+}

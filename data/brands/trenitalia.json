@@ -1,0 +1,17 @@
+{
+  "name": "Trenitalia",
+  "zh": "意大利国铁",
+  "zhHant": "意大利國鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "意大利的铁路",
+  "domains": [
+    "trenitalia.com"
+  ],
+  "regions": [
+    "it"
+  ],
+  "statements": [
+    "^TRENITALIA"
+  ]
+}

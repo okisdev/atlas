@@ -1,0 +1,11 @@
+{
+  "name": "Agricultural Bank of China",
+  "zh": "农业银行",
+  "zhHant": "農業銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "abchina.com",
+    "abchina.com.cn"
+  ]
+}

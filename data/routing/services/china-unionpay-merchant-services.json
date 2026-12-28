@@ -1,0 +1,7 @@
+{
+  "subcategory": "payment",
+  "region": "cn",
+  "routes": [
+    "DOMAIN-SUFFIX,chinaums.com"
+  ]
+}

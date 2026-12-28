@@ -1,0 +1,14 @@
+{
+  "name": "Hydro Flask",
+  "zh": "Hydro Flask",
+  "zhHant": "Hydro Flask",
+  "category": "shopping",
+  "type": "household",
+  "about": "保温杯",
+  "domains": [
+    "hydroflask.com"
+  ],
+  "statements": [
+    "^HYDRO ?FLASK\\b"
+  ]
+}

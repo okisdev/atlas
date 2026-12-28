@@ -1,0 +1,17 @@
+{
+  "name": "Brightline",
+  "zh": "Brightline",
+  "zhHant": "Brightline",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "佛罗里达的火车",
+  "domains": [
+    "gobrightline.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BRIGHTLINE"
+  ]
+}

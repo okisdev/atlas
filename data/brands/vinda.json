@@ -1,0 +1,14 @@
+{
+  "name": "Vinda",
+  "zh": "维达",
+  "zhHant": "維達",
+  "category": "shopping",
+  "type": "household",
+  "about": "纸巾",
+  "domains": [
+    "vinda.com"
+  ],
+  "statements": [
+    "^维达(纸业|官方|国际)"
+  ]
+}

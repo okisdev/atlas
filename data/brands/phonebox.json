@@ -1,0 +1,11 @@
+{
+  "name": "PhoneBox",
+  "zh": "PhoneBox",
+  "zhHant": "PhoneBox",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大、美国的虚拟运营商",
+  "domains": [
+    "gophonebox.com"
+  ]
+}

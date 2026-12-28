@@ -1,0 +1,17 @@
+{
+  "name": "National Immigration Administration",
+  "zh": "国家移民管理局",
+  "zhHant": "國家移民管理局",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "护照和通行证",
+  "domains": [
+    "nia.gov.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "出入境管理局$"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Harson",
+  "zh": "好快省",
+  "zhHant": "好快省",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "养车",
+  "statements": [
+    "^好快省"
+  ]
+}

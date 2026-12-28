@@ -1,0 +1,15 @@
+{
+  "name": "Choice Hotels",
+  "zh": "精选国际酒店",
+  "zhHant": "精選國際酒店",
+  "owner": "choice-hotels",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "domains": [
+    "choicehotels.com"
+  ],
+  "statements": [
+    "^CHOICE HOTELS"
+  ]
+}

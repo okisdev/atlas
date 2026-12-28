@@ -1,0 +1,14 @@
+{
+  "name": "Blue Bottle Coffee",
+  "zh": "蓝瓶咖啡",
+  "zhHant": "藍瓶咖啡",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "精品咖啡",
+  "domains": [
+    "bluebottlecoffee.com"
+  ],
+  "statements": [
+    "^BLUE BOTTLE"
+  ]
+}

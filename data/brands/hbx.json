@@ -1,0 +1,17 @@
+{
+  "name": "HBX",
+  "zh": "HBX",
+  "zhHant": "HBX",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "香港的潮流服饰电商",
+  "domains": [
+    "hbx.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(GALLERY )?HBX\\b"
+  ]
+}

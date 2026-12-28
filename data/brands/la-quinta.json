@@ -1,0 +1,12 @@
+{
+  "name": "La Quinta",
+  "zh": "拉昆塔酒店",
+  "zhHant": "拉昆塔酒店",
+  "owner": "wyndham",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "温德姆旗下的酒店",
+  "statements": [
+    "^LA QUINTA (INN|\\d|HOTEL)"
+  ]
+}

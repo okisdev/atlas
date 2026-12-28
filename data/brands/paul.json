@@ -1,0 +1,15 @@
+{
+  "name": "PAUL",
+  "zh": "PAUL",
+  "zhHant": "PAUL",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "法国的面包",
+  "domains": [
+    "paul-bakeries.com",
+    "paul.fr"
+  ],
+  "regions": [
+    "fr"
+  ]
+}

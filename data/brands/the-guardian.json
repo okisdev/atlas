@@ -1,0 +1,15 @@
+{
+  "name": "The Guardian",
+  "zh": "卫报",
+  "zhHant": "衞報",
+  "category": "news",
+  "type": "news",
+  "about": "报纸",
+  "domains": [
+    "guardian.co.uk",
+    "theguardian.com"
+  ],
+  "statements": [
+    "^(THE )?GUARDIAN (NEWS|SUB|MEDIA)"
+  ]
+}

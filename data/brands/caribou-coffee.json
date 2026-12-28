@@ -1,0 +1,15 @@
+{
+  "name": "Caribou Coffee",
+  "zh": "驯鹿咖啡",
+  "zhHant": "馴鹿咖啡",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "cariboucoffee.com"
+  ],
+  "statements": [
+    "^CARIBOU ?COFFEE\\b",
+    "^驯鹿咖啡"
+  ]
+}

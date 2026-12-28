@@ -1,0 +1,14 @@
+{
+  "name": "Beryl",
+  "zh": "Beryl",
+  "zhHant": "Beryl",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "英国的共享单车",
+  "domains": [
+    "beryl.cc"
+  ],
+  "regions": [
+    "gb"
+  ]
+}

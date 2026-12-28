@@ -1,0 +1,15 @@
+{
+  "name": "Hasbro",
+  "zh": "孩之宝",
+  "zhHant": "孩之寶",
+  "owner": "hasbro",
+  "category": "shopping",
+  "type": "toys",
+  "about": "玩具",
+  "domains": [
+    "hasbro.com"
+  ],
+  "statements": [
+    "^孩之宝"
+  ]
+}

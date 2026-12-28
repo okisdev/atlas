@@ -1,0 +1,15 @@
+{
+  "name": "Cathay United Bank",
+  "zh": "国泰世华银行",
+  "zhHant": "國泰世華銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "台湾的银行",
+  "domains": [
+    "cathaybk.com.tw"
+  ],
+  "statements": [
+    "^CATHAY ?UNITED ?BANK\\b",
+    "^国泰世华银行"
+  ]
+}

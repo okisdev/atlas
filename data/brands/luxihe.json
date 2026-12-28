@@ -1,0 +1,11 @@
+{
+  "name": "Luxihe",
+  "zh": "泸溪河",
+  "zhHant": "瀘溪河",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "中式糕点",
+  "statements": [
+    "^泸溪河"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "VinaPhone",
+  "zh": "VinaPhone",
+  "zhHant": "VinaPhone",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "越南的运营商",
+  "aliases": [
+    "VNPT VinaPhone",
+    "Vietnam Telecom Services"
+  ],
+  "domains": [
+    "vinaphone.com.vn"
+  ]
+}

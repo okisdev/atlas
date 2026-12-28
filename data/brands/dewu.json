@@ -1,0 +1,20 @@
+{
+  "name": "Dewu",
+  "zh": "得物",
+  "zhHant": "得物",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "潮流鞋服和鉴定",
+  "aliases": [
+    "POIZON"
+  ],
+  "domains": [
+    "dewu.com",
+    "dewucdn.com",
+    "poizon.com"
+  ],
+  "statements": [
+    "^(上海)?得物",
+    "^DE ?WU ?\\(HK\\)"
+  ]
+}

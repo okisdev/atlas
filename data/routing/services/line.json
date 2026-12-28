@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "Library/Social/Line.list": [
+      "DOMAIN-SUFFIX,line-apps.com",
+      "DOMAIN-SUFFIX,line-scdn.net",
+      "DOMAIN-SUFFIX,line.me",
+      "DOMAIN-SUFFIX,line.naver.jp"
+    ]
+  }
+}

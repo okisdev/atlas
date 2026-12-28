@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Gaming/miHoYo.list": [
+      "DOMAIN-SUFFIX,bh3.com",
+      "DOMAIN-SUFFIX,mihoyo.com",
+      "DOMAIN-SUFFIX,yuanshen.com"
+    ]
+  }
+}

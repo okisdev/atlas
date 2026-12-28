@@ -1,0 +1,11 @@
+{
+  "name": "GetJet Airlines",
+  "zh": "GetJet Airlines",
+  "zhHant": "GetJet Airlines",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "立陶宛的航空公司",
+  "domains": [
+    "getjet.aero"
+  ]
+}

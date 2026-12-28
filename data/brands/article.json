@@ -1,0 +1,11 @@
+{
+  "name": "Article",
+  "zh": "Article",
+  "zhHant": "Article",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "网售家具",
+  "domains": [
+    "article.com"
+  ]
+}

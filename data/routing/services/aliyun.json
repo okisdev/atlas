@@ -1,0 +1,13 @@
+{
+  "lists": {
+    "Library/Platforms/Alibaba.list": [
+      "DOMAIN-SUFFIX,aliyun.com",
+      "DOMAIN-SUFFIX,aliyuncs.com",
+      "DOMAIN-SUFFIX,hichina.com",
+      "DOMAIN-SUFFIX,mxhichina.com",
+      "DOMAIN-SUFFIX,alcasset.com",
+      "DOMAIN-SUFFIX,alyasset.com",
+      "DOMAIN-SUFFIX,alibabacloud.com"
+    ]
+  }
+}

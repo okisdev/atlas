@@ -1,0 +1,20 @@
+{
+  "name": "SimplyGo",
+  "zh": "SimplyGo",
+  "zhHant": "SimplyGo",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "新加坡的公交卡",
+  "aliases": [
+    "EZ-Link"
+  ],
+  "domains": [
+    "simplygo.com.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^(SIMPLYGO|EZ-?LINK|BUS/MRT)"
+  ]
+}

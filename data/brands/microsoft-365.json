@@ -1,0 +1,28 @@
+{
+  "name": "Microsoft 365",
+  "zh": "Microsoft 365",
+  "zhHant": "Microsoft 365",
+  "owner": "microsoft",
+  "category": "productivity",
+  "type": "software",
+  "domains": [
+    "cdn.office.net",
+    "dynamics.com",
+    "hotmail.com",
+    "lync.com",
+    "microsoft365.com",
+    "microsoftstream.com",
+    "office.com",
+    "office.net",
+    "office365.com",
+    "onenote.com",
+    "onenote.net",
+    "outlook.com",
+    "outlookmobile.com",
+    "powerbi.com",
+    "sharepoint.com",
+    "sharepointonline.com",
+    "skypeassets.com",
+    "sway.com"
+  ]
+}

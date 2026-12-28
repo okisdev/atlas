@@ -1,0 +1,17 @@
+{
+  "name": "Fotomax",
+  "zh": "快图美",
+  "zhHant": "快圖美",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "香港的冲印",
+  "domains": [
+    "fotomax.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^FOTOMAX"
+  ]
+}

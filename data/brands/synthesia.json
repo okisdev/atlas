@@ -1,0 +1,14 @@
+{
+  "name": "Synthesia",
+  "zh": "Synthesia",
+  "zhHant": "Synthesia",
+  "category": "ai",
+  "type": "ai",
+  "about": "数字人",
+  "domains": [
+    "synthesia.io"
+  ],
+  "statements": [
+    "^SYNTHESIA\\b"
+  ]
+}

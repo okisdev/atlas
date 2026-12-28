@@ -1,0 +1,22 @@
+{
+  "name": "PetroChina",
+  "zh": "中国石油",
+  "zhHant": "中國石油",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "aliases": [
+    "中石油",
+    "昆仑好客"
+  ],
+  "domains": [
+    "cnpc.com.cn",
+    "petrochina.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^中国石油(?!化工)"
+  ]
+}

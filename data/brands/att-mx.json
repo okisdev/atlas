@@ -1,0 +1,16 @@
+{
+  "name": "AT&T Mexico",
+  "zh": "AT&T 墨西哥",
+  "zhHant": "AT&T 墨西哥",
+  "owner": "att",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "墨西哥的运营商",
+  "aliases": [
+    "Iusacell",
+    "Nextel México"
+  ],
+  "domains": [
+    "att.com.mx"
+  ]
+}

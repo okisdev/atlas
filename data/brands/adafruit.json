@@ -1,0 +1,14 @@
+{
+  "name": "Adafruit",
+  "zh": "Adafruit",
+  "zhHant": "Adafruit",
+  "category": "developer",
+  "type": "software",
+  "about": "电子模块",
+  "domains": [
+    "adafruit.com"
+  ],
+  "statements": [
+    "^ADAFRUIT"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Maxim's MX",
+  "zh": "美心MX",
+  "zhHant": "美心MX",
+  "owner": "maxims",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "香港的快餐",
+  "domains": [
+    "maximsmx.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MAXIM'?S MX"
+  ]
+}

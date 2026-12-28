@@ -1,0 +1,14 @@
+{
+  "name": "Laiyifen",
+  "zh": "来伊份",
+  "zhHant": "來伊份",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "零食",
+  "domains": [
+    "laiyifen.com"
+  ],
+  "statements": [
+    "^来伊份"
+  ]
+}

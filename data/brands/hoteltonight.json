@@ -1,0 +1,14 @@
+{
+  "name": "HotelTonight",
+  "zh": "HotelTonight",
+  "zhHant": "HotelTonight",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "当晚酒店",
+  "domains": [
+    "hoteltonight.com"
+  ],
+  "statements": [
+    "^HOTELTONIGHT\\b"
+  ]
+}

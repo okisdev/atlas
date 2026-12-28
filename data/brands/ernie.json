@@ -1,0 +1,19 @@
+{
+  "name": "ERNIE Bot",
+  "zh": "文心一言",
+  "zhHant": "文心一言",
+  "owner": "baidu",
+  "category": "ai",
+  "type": "ai",
+  "about": "对话",
+  "aliases": [
+    "文小言"
+  ],
+  "domains": [
+    "yiyan.baidu.com"
+  ],
+  "statements": [
+    "^ERNIE ?BOT\\b",
+    "^文心一言"
+  ]
+}

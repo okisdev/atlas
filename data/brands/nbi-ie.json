@@ -1,0 +1,14 @@
+{
+  "name": "National Broadband Ireland",
+  "zh": "National Broadband 爱尔兰",
+  "zhHant": "National Broadband 愛爾蘭",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "爱尔兰的宽带",
+  "aliases": [
+    "NBI"
+  ],
+  "domains": [
+    "nbi.ie"
+  ]
+}

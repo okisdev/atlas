@@ -1,0 +1,22 @@
+{
+  "name": "ExxonMobil",
+  "zh": "埃克森美孚",
+  "zhHant": "埃克森美孚",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "美国的加油站",
+  "aliases": [
+    "Exxon",
+    "Mobil"
+  ],
+  "domains": [
+    "exxon.com",
+    "exxonmobil.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EXXON"
+  ]
+}

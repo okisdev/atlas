@@ -1,0 +1,17 @@
+{
+  "name": "Take 5 Oil Change",
+  "zh": "Take 5 Oil Change",
+  "zhHant": "Take 5 Oil Change",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "美国的换油",
+  "domains": [
+    "take5.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TAKE 5"
+  ]
+}

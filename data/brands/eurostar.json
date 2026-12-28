@@ -1,0 +1,14 @@
+{
+  "name": "Eurostar",
+  "zh": "欧洲之星",
+  "zhHant": "歐洲之星",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "欧洲的高铁",
+  "domains": [
+    "eurostar.com"
+  ],
+  "statements": [
+    "^EUROSTAR"
+  ]
+}

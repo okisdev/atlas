@@ -1,0 +1,15 @@
+{
+  "name": "Atlassian",
+  "zh": "Atlassian",
+  "zhHant": "Atlassian",
+  "category": "developer",
+  "type": "software",
+  "domains": [
+    "atlassian.com",
+    "atlassian.net",
+    "bitbucket.org",
+    "jira.com",
+    "statuspage.io",
+    "trello.com"
+  ]
+}

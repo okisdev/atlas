@@ -1,0 +1,14 @@
+{
+  "name": "XW Bank",
+  "zh": "新网银行",
+  "zhHant": "新網銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "xwbank.com"
+  ],
+  "statements": [
+    "^XW ?BANK\\b",
+    "^新网银行"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Allianz",
+  "zh": "安联",
+  "zhHant": "安聯",
+  "category": "finance",
+  "type": "insurance",
+  "about": "保险与旅行险",
+  "domains": [
+    "allianz-partners.com",
+    "allianz.com"
+  ],
+  "statements": [
+    "^ALLIANZ",
+    "^安联(保险|财产|全球)"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Sushi Zanmai",
+  "zh": "寿司三昧",
+  "zhHant": "壽司三昧",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "寿司",
+  "domains": [
+    "kiyomura.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^SUSHI ?ZANMAI\\b",
+    "^寿司三昧"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Japan Home Centre",
+  "zh": "日本城",
+  "zhHant": "日本城",
+  "category": "shopping",
+  "type": "household",
+  "about": "香港的家居用品",
+  "domains": [
+    "japanhome.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^JAPAN HOME"
+  ]
+}

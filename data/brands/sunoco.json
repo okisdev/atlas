@@ -1,0 +1,14 @@
+{
+  "name": "Sunoco",
+  "zh": "Sunoco",
+  "zhHant": "Sunoco",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "domains": [
+    "sunoco.com"
+  ],
+  "statements": [
+    "^SUNOCO"
+  ]
+}

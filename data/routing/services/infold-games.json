@@ -1,0 +1,7 @@
+{
+  "lists": {
+    "Library/Direct/Download.list": [
+      "DOMAIN-WILDCARD,x3en-client-*.infoldgames.com"
+    ]
+  }
+}

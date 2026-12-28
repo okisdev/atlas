@@ -1,0 +1,17 @@
+{
+  "name": "Little Caesars",
+  "zh": "小凯撒",
+  "zhHant": "小凱撒",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的比萨",
+  "domains": [
+    "littlecaesars.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LITTLE CAESAR"
+  ]
+}

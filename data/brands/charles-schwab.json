@@ -1,0 +1,16 @@
+{
+  "name": "Charles Schwab",
+  "zh": "嘉信理财",
+  "zhHant": "嘉信理財",
+  "category": "finance",
+  "type": "broker",
+  "aliases": [
+    "Schwab"
+  ],
+  "domains": [
+    "schwab.com"
+  ],
+  "statements": [
+    "^(CHARLES )?SCHWAB"
+  ]
+}

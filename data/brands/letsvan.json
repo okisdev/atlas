@@ -1,0 +1,15 @@
+{
+  "name": "LETSVAN",
+  "zh": "奇梦岛",
+  "zhHant": "奇夢島",
+  "category": "shopping",
+  "type": "toys",
+  "about": "潮玩",
+  "domains": [
+    "letsvan.com"
+  ],
+  "statements": [
+    "^LETSVAN\\b",
+    "^奇梦岛"
+  ]
+}

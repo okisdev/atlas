@@ -1,3 +1,4 @@
+import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { Button, IconButton } from '@mokiea/react/button';
 import { SearchIcon, XIcon } from '@mokiea/react/icon';
 import { Kbd, useShortcut } from '@mokiea/react/kbd';
@@ -5,7 +6,7 @@ import * as Menu from '@mokiea/react/menu';
 import { lazy, Suspense, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
 import { Address, addressIn } from './address.tsx';
 import { Contacts, Files } from './files.tsx';
-import { bicIn, operators, search, type Directory } from './directory.ts';
+import { bicIn, operators, search } from './directory.ts';
 import { Fold } from './fold.tsx';
 import { AIRPORT, ALL_KINDS, kindOf, TRAVEL } from './kinds.ts';
 import { choose, LANGUAGES, useWords } from './language.ts';

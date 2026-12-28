@@ -1,0 +1,17 @@
+{
+  "name": "China Unicom",
+  "zh": "中国联通",
+  "zhHant": "中國聯通",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "电讯商",
+  "domains": [
+    "10010.com",
+    "chinaunicom.com.cn"
+  ],
+  "statements": [
+    "^中国联通(?!香港|国际|新加坡|日本)",
+    "^中国联合网络通信",
+    "^CHINA UNICOM\\b(?! (HONG KONG|HK|GLOBAL|SINGAPORE|JAPAN))"
+  ]
+}

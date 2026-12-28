@@ -1,0 +1,16 @@
+{
+  "name": "Cogeco",
+  "zh": "Cogeco",
+  "zhHant": "Cogeco",
+  "owner": "cogeco",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的虚拟运营商",
+  "aliases": [
+    "Cogeco Connexion",
+    "Cogeco Mobile"
+  ],
+  "domains": [
+    "cogeco.ca"
+  ]
+}

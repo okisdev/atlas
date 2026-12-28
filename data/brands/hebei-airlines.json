@@ -1,0 +1,15 @@
+{
+  "name": "Hebei Airlines",
+  "zh": "河北航空",
+  "zhHant": "河北航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "hbhk.com.cn"
+  ],
+  "statements": [
+    "^HEBEI ?AIRLINES\\b",
+    "^河北航空"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Red Cross",
+  "zh": "红十字会",
+  "zhHant": "紅十字會",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "救灾",
+  "domains": [
+    "ifrc.org",
+    "redcross.org"
+  ],
+  "statements": [
+    "^(AMERICAN )?RED ?CROSS(?! SOCIETY OF CHINA)"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "New York University",
+  "zh": "纽约大学",
+  "zhHant": "紐約大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "nyu.edu"
+  ],
+  "statements": [
+    "^NEW ?YORK ?UNIVERSITY\\b",
+    "^纽约大学(?!.*(出版|医院|附属))"
+  ]
+}

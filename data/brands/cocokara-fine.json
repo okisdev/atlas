@@ -1,0 +1,14 @@
+{
+  "name": "Cocokara Fine",
+  "zh": "Cocokara Fine",
+  "zhHant": "Cocokara Fine",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "日本的药妆",
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^COCOKARA ?FINE\\b"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "FamilyMart",
+  "zh": "全家",
+  "zhHant": "全家",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "日系连锁便利店",
+  "domains": [
+    "family.co.jp",
+    "familymart.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^全家FamilyMart",
+    "FAMILY ?MART"
+  ]
+}

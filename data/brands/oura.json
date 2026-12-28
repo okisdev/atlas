@@ -1,0 +1,15 @@
+{
+  "name": "Oura",
+  "zh": "Oura",
+  "zhHant": "Oura",
+  "category": "lifestyle",
+  "type": "electronics",
+  "about": "智能戒指",
+  "domains": [
+    "ouraring.com"
+  ],
+  "statements": [
+    "^OURARING",
+    "^Oura$"
+  ]
+}

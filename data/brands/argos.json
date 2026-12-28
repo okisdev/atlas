@@ -1,0 +1,17 @@
+{
+  "name": "Argos",
+  "zh": "Argos",
+  "zhHant": "Argos",
+  "category": "shopping",
+  "type": "household",
+  "about": "英国的零售",
+  "domains": [
+    "argos.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^ARGOS\\b"
+  ]
+}

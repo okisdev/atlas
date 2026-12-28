@@ -1,0 +1,14 @@
+{
+  "name": "Deel",
+  "zh": "Deel",
+  "zhHant": "Deel",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "跨国雇佣",
+  "domains": [
+    "deel.com"
+  ],
+  "statements": [
+    "^DEEL\\b"
+  ]
+}

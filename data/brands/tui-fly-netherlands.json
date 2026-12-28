@@ -1,0 +1,11 @@
+{
+  "name": "TUI fly Netherlands",
+  "zh": "TUI fly 荷兰",
+  "zhHant": "TUI fly 荷蘭",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "荷兰的航空公司",
+  "domains": [
+    "tui.nl"
+  ]
+}

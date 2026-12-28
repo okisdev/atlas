@@ -1,0 +1,19 @@
+{
+  "name": "Splendid China Folk Village",
+  "zh": "锦绣中华民俗村",
+  "zhHant": "錦繡中華民俗村",
+  "owner": "oct",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "深圳的景点",
+  "domains": [
+    "cn5000.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SPLENDID ?CHINA ?FOLK ?VILLAGE\\b",
+    "^锦绣中华民俗村(?!.*(停车|车场))"
+  ]
+}

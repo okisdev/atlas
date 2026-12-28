@@ -1,0 +1,17 @@
+{
+  "name": "buybuy BABY",
+  "zh": "buybuy BABY",
+  "zhHant": "buybuy BABY",
+  "category": "shopping",
+  "type": "baby",
+  "about": "美国的母婴店",
+  "domains": [
+    "buybuybaby.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BUYBUY ?BABY\\b"
+  ]
+}

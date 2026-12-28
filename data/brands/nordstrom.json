@@ -1,0 +1,17 @@
+{
+  "name": "Nordstrom",
+  "zh": "Nordstrom",
+  "zhHant": "Nordstrom",
+  "category": "shopping",
+  "type": "mall",
+  "about": "美国的百货公司",
+  "domains": [
+    "nordstrom.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^NORDSTROM"
+  ]
+}

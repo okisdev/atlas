@@ -1,0 +1,14 @@
+{
+  "name": "Vast.ai",
+  "zh": "Vast.ai",
+  "zhHant": "Vast.ai",
+  "category": "cloud",
+  "type": "software",
+  "about": "显卡租用",
+  "domains": [
+    "vast.ai"
+  ],
+  "statements": [
+    "^VAST\\.AI"
+  ]
+}

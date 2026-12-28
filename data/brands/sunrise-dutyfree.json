@@ -1,0 +1,14 @@
+{
+  "name": "Sunrise Duty Free",
+  "zh": "日上免税行",
+  "zhHant": "日上免税行",
+  "category": "shopping",
+  "type": "duty-free",
+  "about": "机场免税店",
+  "aliases": [
+    "日上免税"
+  ],
+  "statements": [
+    "^日上(免税|上海)"
+  ]
+}

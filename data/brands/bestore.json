@@ -1,0 +1,14 @@
+{
+  "name": "Bestore",
+  "zh": "良品铺子",
+  "zhHant": "良品鋪子",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "零食",
+  "domains": [
+    "lppz.com"
+  ],
+  "statements": [
+    "^良品铺子"
+  ]
+}

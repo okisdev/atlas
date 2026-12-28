@@ -1,0 +1,17 @@
+{
+  "name": "California Franchise Tax Board",
+  "zh": "加州税务局",
+  "zhHant": "加州税務局",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "美国加州的税务",
+  "domains": [
+    "ftb.ca.gov"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(CA )?FRANCHISE TAX B"
+  ]
+}

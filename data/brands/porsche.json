@@ -1,0 +1,20 @@
+{
+  "name": "Porsche",
+  "zh": "保时捷",
+  "zhHant": "保時捷",
+  "owner": "volkswagen-group",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "porsche.cn",
+    "porsche.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^PORSCHE",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*保时捷中心"
+  ]
+}

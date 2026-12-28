@@ -1,0 +1,15 @@
+{
+  "name": "Mint Mobile",
+  "zh": "Mint Mobile",
+  "zhHant": "Mint Mobile",
+  "owner": "t-mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的手机卡",
+  "domains": [
+    "mintmobile.com"
+  ],
+  "statements": [
+    "^MINT ?MOBILE"
+  ]
+}

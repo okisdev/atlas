@@ -1,0 +1,17 @@
+{
+  "name": "Yonghe King",
+  "zh": "永和大王",
+  "zhHant": "永和大王",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "中式快餐",
+  "domains": [
+    "yonghe.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^永和大王"
+  ]
+}

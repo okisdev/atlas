@@ -1,0 +1,11 @@
+{
+  "name": "PP Parking",
+  "zh": "PP停车",
+  "zhHant": "PP停車",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "停车缴费",
+  "statements": [
+    "^PP停车"
+  ]
+}

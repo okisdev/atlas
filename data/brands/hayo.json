@@ -1,0 +1,15 @@
+{
+  "name": "Hayo",
+  "zh": "Hayo",
+  "zhHant": "Hayo",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "塞内加尔的运营商",
+  "aliases": [
+    "CSU",
+    "Consortium du Service Universel"
+  ],
+  "domains": [
+    "hayo.sn"
+  ]
+}

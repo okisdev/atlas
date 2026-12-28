@@ -1,0 +1,12 @@
+{
+  "name": "GoMo Switzerland",
+  "zh": "GoMo 瑞士",
+  "zhHant": "GoMo 瑞士",
+  "owner": "salt-mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "瑞士的虚拟运营商",
+  "domains": [
+    "go-mo.ch"
+  ]
+}

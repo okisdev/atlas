@@ -1,0 +1,18 @@
+{
+  "name": "Seijo Ishii",
+  "zh": "成城石井",
+  "zhHant": "成城石井",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "日本的精品超市",
+  "domains": [
+    "seijoishii.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^SEIJO ?ISHII\\b",
+    "^成城石井"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "The Langham",
+  "zh": "朗廷酒店",
+  "zhHant": "朗廷酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "香港的酒店集团",
+  "aliases": [
+    "Langham Hotels"
+  ],
+  "domains": [
+    "langhamhotels.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(THE )?LANGHAM (HOTEL|HONG|SHANG|LONDON|SHEN)",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*朗廷酒店"
+  ]
+}

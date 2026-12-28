@@ -1,0 +1,20 @@
+{
+  "name": "Nippon Paint",
+  "zh": "立邦",
+  "zhHant": "立邦",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "涂料",
+  "domains": [
+    "nipponpaint.com.cn",
+    "nipponpaint.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^NIPPON PAINT",
+    "^立邦(涂料|官方|刷新|漆)"
+  ]
+}

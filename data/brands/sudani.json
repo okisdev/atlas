@@ -1,0 +1,17 @@
+{
+  "name": "Sudani",
+  "zh": "Sudani",
+  "zhHant": "Sudani",
+  "owner": "sudatel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "苏丹的运营商",
+  "aliases": [
+    "Sudani One",
+    "Sudatel"
+  ],
+  "domains": [
+    "sudani.sd",
+    "sudatel.sd"
+  ]
+}

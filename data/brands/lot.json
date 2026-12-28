@@ -1,0 +1,14 @@
+{
+  "name": "LOT Polish Airlines",
+  "zh": "波兰航空",
+  "zhHant": "波蘭航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "lot.com"
+  ],
+  "statements": [
+    "^LOT POLISH"
+  ]
+}

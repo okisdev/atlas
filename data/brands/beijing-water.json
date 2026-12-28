@@ -1,0 +1,21 @@
+{
+  "name": "Beijing Waterworks",
+  "zh": "北京市自来水集团",
+  "zhHant": "北京市自來水集團",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "北京的水务",
+  "aliases": [
+    "北京自来水"
+  ],
+  "domains": [
+    "bjwatergroup.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^BEIJING ?WATERWORKS\\b",
+    "^北京市自来水集团"
+  ]
+}

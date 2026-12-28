@@ -1,0 +1,14 @@
+{
+  "name": "Zazzle",
+  "zh": "Zazzle",
+  "zhHant": "Zazzle",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "定制周边",
+  "domains": [
+    "zazzle.com"
+  ],
+  "statements": [
+    "^ZAZZLE"
+  ]
+}

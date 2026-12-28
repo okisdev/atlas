@@ -1,0 +1,15 @@
+{
+  "name": "Khan Academy",
+  "zh": "可汗学院",
+  "zhHant": "可汗學院",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "在线课程",
+  "domains": [
+    "khanacademy.org"
+  ],
+  "statements": [
+    "^KHAN ?ACADEMY\\b",
+    "^可汗学院(?!.*(出版|医院|附属))"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Frost Air",
+  "zh": "Frost Air",
+  "zhHant": "Frost Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "丹麦的航空公司",
+  "domains": [
+    "frost.aero"
+  ]
+}

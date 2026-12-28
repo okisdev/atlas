@@ -1,0 +1,14 @@
+{
+  "name": "Venchi",
+  "zh": "闻绮",
+  "zhHant": "聞綺",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "冰淇淋与巧克力",
+  "domains": [
+    "venchi.com"
+  ],
+  "statements": [
+    "^VENCHI"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Ralph Lauren",
+  "zh": "拉夫劳伦",
+  "zhHant": "拉夫勞倫",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的服饰",
+  "domains": [
+    "ralphlauren.cn",
+    "ralphlauren.com"
+  ],
+  "regions": [
+    "us",
+    "cn"
+  ],
+  "statements": [
+    "^(POLO )?RALPH LAUREN"
+  ]
+}

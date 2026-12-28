@@ -1,0 +1,15 @@
+{
+  "name": "Lyft",
+  "zh": "Lyft",
+  "zhHant": "Lyft",
+  "owner": "lyft",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "美国网约车",
+  "domains": [
+    "lyft.com"
+  ],
+  "statements": [
+    "^LYFT\\b"
+  ]
+}

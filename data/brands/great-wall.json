@@ -1,0 +1,19 @@
+{
+  "name": "Great Wall Motor",
+  "zh": "长城汽车",
+  "zhHant": "長城汽車",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "aliases": [
+    "哈弗"
+  ],
+  "domains": [
+    "gwm-global.com",
+    "gwm.com.cn"
+  ],
+  "statements": [
+    "^GREAT ?WALL ?MOTOR\\b",
+    "^长城汽车"
+  ]
+}

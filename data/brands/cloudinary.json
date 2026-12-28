@@ -1,0 +1,14 @@
+{
+  "name": "Cloudinary",
+  "zh": "Cloudinary",
+  "zhHant": "Cloudinary",
+  "category": "cloud",
+  "type": "software",
+  "about": "图片处理",
+  "domains": [
+    "cloudinary.com"
+  ],
+  "statements": [
+    "^CLOUDINARY\\b"
+  ]
+}

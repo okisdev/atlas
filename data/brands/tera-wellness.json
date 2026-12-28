@@ -1,0 +1,15 @@
+{
+  "name": "Tera Wellness",
+  "zh": "一兆韦德",
+  "zhHant": "一兆韋德",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "健身房",
+  "domains": [
+    "teraw.com"
+  ],
+  "statements": [
+    "^TERA ?WELLNESS\\b",
+    "^一兆韦德"
+  ]
+}

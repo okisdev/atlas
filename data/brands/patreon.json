@@ -1,0 +1,14 @@
+{
+  "name": "Patreon",
+  "zh": "Patreon",
+  "zhHant": "Patreon",
+  "category": "productivity",
+  "type": "software",
+  "about": "创作者赞助",
+  "domains": [
+    "patreon.com"
+  ],
+  "statements": [
+    "^PATREON"
+  ]
+}

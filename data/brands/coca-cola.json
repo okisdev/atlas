@@ -1,0 +1,16 @@
+{
+  "name": "Coca-Cola",
+  "zh": "可口可乐",
+  "zhHant": "可口可樂",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "饮料",
+  "domains": [
+    "coca-cola.com",
+    "coca-colacompany.com"
+  ],
+  "statements": [
+    "^COCA-COLA\\b",
+    "^可口可乐"
+  ]
+}

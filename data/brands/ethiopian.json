@@ -1,0 +1,15 @@
+{
+  "name": "Ethiopian Airlines",
+  "zh": "埃塞俄比亚航空",
+  "zhHant": "埃塞俄比亞航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "ethiopianairlines.com"
+  ],
+  "statements": [
+    "^ETHIOPIAN ?AIRLINES\\b",
+    "^埃塞俄比亚航空"
+  ]
+}

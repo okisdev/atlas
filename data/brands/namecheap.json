@@ -1,0 +1,14 @@
+{
+  "name": "Namecheap",
+  "zh": "Namecheap",
+  "zhHant": "Namecheap",
+  "category": "cloud",
+  "type": "software",
+  "about": "域名",
+  "domains": [
+    "namecheap.com"
+  ],
+  "statements": [
+    "^NAME-?CHEAP"
+  ]
+}

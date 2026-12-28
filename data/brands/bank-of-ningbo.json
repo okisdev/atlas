@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Ningbo",
+  "zh": "宁波银行",
+  "zhHant": "寧波銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "nbcb.com.cn"
+  ],
+  "statements": [
+    "^BANK ?OF ?NINGBO\\b",
+    "^宁波银行"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Haier",
+  "zh": "海尔",
+  "zhHant": "海爾",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "家电",
+  "domains": [
+    "haier.com"
+  ],
+  "statements": [
+    "^海尔(官方|智家|旗舰)"
+  ]
+}

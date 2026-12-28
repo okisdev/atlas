@@ -1,0 +1,16 @@
+{
+  "name": "POST Luxembourg",
+  "zh": "POST 卢森堡",
+  "zhHant": "POST 盧森堡",
+  "owner": "post-lu",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "卢森堡的运营商",
+  "aliases": [
+    "P&T Luxembourg",
+    "JOIN Experience"
+  ],
+  "domains": [
+    "post.lu"
+  ]
+}

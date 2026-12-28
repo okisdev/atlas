@@ -1,0 +1,14 @@
+{
+  "name": "Van Leeuwen",
+  "zh": "Van Leeuwen",
+  "zhHant": "Van Leeuwen",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "冰淇淋",
+  "domains": [
+    "vanleeuwenicecream.com"
+  ],
+  "statements": [
+    "^VAN ?LEEUWEN\\b"
+  ]
+}

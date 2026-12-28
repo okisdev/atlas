@@ -1,0 +1,16 @@
+{
+  "name": "Aptamil",
+  "zh": "爱他美",
+  "zhHant": "愛他美",
+  "category": "shopping",
+  "type": "baby",
+  "about": "奶粉",
+  "domains": [
+    "aptaclub.co.uk",
+    "aptamil.com"
+  ],
+  "statements": [
+    "^APTAMIL\\b",
+    "^爱他美"
+  ]
+}

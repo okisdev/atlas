@@ -1,0 +1,12 @@
+{
+  "name": "Jiebei",
+  "zh": "借呗",
+  "zhHant": "借唄",
+  "owner": "ant-group",
+  "category": "finance",
+  "type": "credit",
+  "about": "支付宝的贷款",
+  "statements": [
+    "^借呗"
+  ]
+}

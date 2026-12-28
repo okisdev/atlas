@@ -1,0 +1,14 @@
+{
+  "name": "Ableton",
+  "zh": "Ableton",
+  "zhHant": "Ableton",
+  "category": "shopping",
+  "type": "instruments",
+  "about": "音乐制作软件",
+  "domains": [
+    "ableton.com"
+  ],
+  "statements": [
+    "^ABLETON\\b"
+  ]
+}

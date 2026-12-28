@@ -1,0 +1,12 @@
+{
+  "name": "Xin Rong Ji",
+  "zh": "新荣记",
+  "zhHant": "新榮記",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "台州菜",
+  "statements": [
+    "^XIN ?RONG ?JI\\b",
+    "^新荣记"
+  ]
+}

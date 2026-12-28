@@ -1,0 +1,14 @@
+{
+  "name": "BetterHelp",
+  "zh": "BetterHelp",
+  "zhHant": "BetterHelp",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "网上心理咨询",
+  "domains": [
+    "betterhelp.com"
+  ],
+  "statements": [
+    "^BETTERHELP\\b"
+  ]
+}

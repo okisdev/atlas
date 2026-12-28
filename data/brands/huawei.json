@@ -1,0 +1,17 @@
+{
+  "name": "Huawei",
+  "zh": "华为",
+  "zhHant": "華為",
+  "owner": "huawei",
+  "category": "platform",
+  "type": "electronics",
+  "domains": [
+    "dbankcdn.cn",
+    "dbankcdn.com",
+    "dbankcloud.cn",
+    "dbankcloud.com",
+    "hicloud.com",
+    "huawei.com",
+    "vmall.com"
+  ]
+}

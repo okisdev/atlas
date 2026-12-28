@@ -1,0 +1,14 @@
+{
+  "name": "Replika",
+  "zh": "Replika",
+  "zhHant": "Replika",
+  "category": "ai",
+  "type": "ai",
+  "about": "聊天伴侣",
+  "domains": [
+    "replika.com"
+  ],
+  "statements": [
+    "^REPLIKA"
+  ]
+}

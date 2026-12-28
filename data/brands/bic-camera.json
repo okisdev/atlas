@@ -1,0 +1,20 @@
+{
+  "name": "Bic Camera",
+  "zh": "必酷",
+  "zhHant": "必酷",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "日本的电器连锁",
+  "aliases": [
+    "ビックカメラ"
+  ],
+  "domains": [
+    "biccamera.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^BIC ?CAMERA"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bayer",
+  "zh": "拜耳",
+  "zhHant": "拜耳",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "医药",
+  "domains": [
+    "bayer.com"
+  ],
+  "statements": [
+    "^BAYER (AG|HEALTH)",
+    "^拜耳"
+  ]
+}

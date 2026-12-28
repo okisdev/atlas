@@ -1,0 +1,13 @@
+{
+  "name": "Midjourney",
+  "zh": "Midjourney",
+  "zhHant": "Midjourney",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "midjourney.com"
+  ],
+  "statements": [
+    "^MIDJOURNEY"
+  ]
+}

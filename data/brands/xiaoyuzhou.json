@@ -1,0 +1,14 @@
+{
+  "name": "Xiaoyuzhou",
+  "zh": "小宇宙",
+  "zhHant": "小宇宙",
+  "category": "music",
+  "type": "streaming",
+  "about": "播客",
+  "domains": [
+    "xiaoyuzhoufm.com"
+  ],
+  "statements": [
+    "^小宇宙(FM|播客)"
+  ]
+}

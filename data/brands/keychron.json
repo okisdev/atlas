@@ -1,0 +1,14 @@
+{
+  "name": "Keychron",
+  "zh": "Keychron",
+  "zhHant": "Keychron",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "键盘",
+  "domains": [
+    "keychron.com"
+  ],
+  "statements": [
+    "^KEYCHRON\\b"
+  ]
+}

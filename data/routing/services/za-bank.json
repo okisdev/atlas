@@ -1,0 +1,10 @@
+{
+  "subcategory": "bank",
+  "region": "hk",
+  "routes": [
+    "DOMAIN-SUFFIX,za.group",
+    "DOMAIN-SUFFIX,zainvest.group",
+    "DOMAIN-SUFFIX,zajourney.com",
+    "DOMAIN-SUFFIX,zaticdn.com"
+  ]
+}

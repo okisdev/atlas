@@ -1,0 +1,11 @@
+{
+  "name": "Bona Cinemas",
+  "zh": "博纳国际影城",
+  "zhHant": "博納國際影城",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影院",
+  "statements": [
+    "^博纳(国际)?影城"
+  ]
+}

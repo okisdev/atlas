@@ -1,0 +1,14 @@
+{
+  "name": "SKP",
+  "zh": "SKP",
+  "zhHant": "SKP",
+  "category": "shopping",
+  "type": "mall",
+  "about": "高端百货",
+  "domains": [
+    "skp-beijing.com"
+  ],
+  "statements": [
+    "(?:^(北京|西安|成都|武汉)?SKP)(?!.*(停车|车场))"
+  ]
+}

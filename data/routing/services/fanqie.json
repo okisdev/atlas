@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/ByteDance.list": [
+      "DOMAIN-SUFFIX,fqnovel.com",
+      "DOMAIN-SUFFIX,fqnovelpic.com",
+      "DOMAIN-SUFFIX,qznovelvod.com"
+    ]
+  }
+}

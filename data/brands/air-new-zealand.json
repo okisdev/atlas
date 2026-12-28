@@ -1,0 +1,16 @@
+{
+  "name": "Air New Zealand",
+  "zh": "新西兰航空",
+  "zhHant": "新西蘭航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "airnewzealand.co.nz",
+    "airnewzealand.com"
+  ],
+  "statements": [
+    "^AIR ?NEW ?ZEALAND\\b(?! MOBILE)",
+    "^新西兰航空"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "China Post",
+  "zh": "中国邮政",
+  "zhHant": "中國郵政",
+  "owner": "china-post",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "邮政快递",
+  "domains": [
+    "chinapost.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^中国邮政(?!储蓄|速递|航空)"
+  ]
+}

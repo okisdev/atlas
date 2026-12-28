@@ -1,0 +1,13 @@
+{
+  "name": "Vanguard",
+  "zh": "先锋领航",
+  "zhHant": "先鋒領航",
+  "category": "finance",
+  "type": "broker",
+  "domains": [
+    "vanguard.com"
+  ],
+  "statements": [
+    "^VANGUARD (BUY|GROUP|INV)"
+  ]
+}

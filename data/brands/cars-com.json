@@ -1,0 +1,14 @@
+{
+  "name": "Cars.com",
+  "zh": "Cars.com",
+  "zhHant": "Cars.com",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "美国的二手车",
+  "domains": [
+    "cars.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

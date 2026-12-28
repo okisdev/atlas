@@ -1,0 +1,16 @@
+{
+  "name": "Head & Shoulders",
+  "zh": "海飞丝",
+  "zhHant": "海飛絲",
+  "owner": "procter-gamble",
+  "category": "shopping",
+  "type": "household",
+  "about": "洗发水",
+  "domains": [
+    "headandshoulders.com"
+  ],
+  "statements": [
+    "^HEAD ?& ?SHOULDERS\\b",
+    "^海飞丝"
+  ]
+}

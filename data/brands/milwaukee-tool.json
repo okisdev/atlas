@@ -1,0 +1,15 @@
+{
+  "name": "Milwaukee Tool",
+  "zh": "美沃奇",
+  "zhHant": "美沃奇",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "电动工具",
+  "domains": [
+    "milwaukeetool.com"
+  ],
+  "statements": [
+    "^MILWAUKEE ?TOOL\\b",
+    "^美沃奇"
+  ]
+}

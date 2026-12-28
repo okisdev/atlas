@@ -1,0 +1,17 @@
+{
+  "name": "Curb",
+  "zh": "Curb",
+  "zhHant": "Curb",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "美国的出租车",
+  "domains": [
+    "gocurb.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CURB (MOB|TAXI|SVC)"
+  ]
+}

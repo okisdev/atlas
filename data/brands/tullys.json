@@ -1,0 +1,17 @@
+{
+  "name": "Tully's Coffee",
+  "zh": "塔利咖啡",
+  "zhHant": "塔利咖啡",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "日本的咖啡",
+  "domains": [
+    "tullys.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^TULLY'?S"
+  ]
+}

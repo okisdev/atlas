@@ -1,0 +1,14 @@
+{
+  "name": "Resy",
+  "zh": "Resy",
+  "zhHant": "Resy",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "餐厅订位",
+  "domains": [
+    "resy.com"
+  ],
+  "statements": [
+    "^RESY\\b"
+  ]
+}

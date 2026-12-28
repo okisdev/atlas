@@ -1,0 +1,15 @@
+{
+  "name": "Matrix Mobile Russia",
+  "zh": "Matrix Mobile 俄罗斯",
+  "zhHant": "Matrix Mobile 俄羅斯",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的虚拟运营商",
+  "aliases": [
+    "Matrix Telecom",
+    "Матрикс Мобайл"
+  ],
+  "domains": [
+    "matrixmobile.ru"
+  ]
+}

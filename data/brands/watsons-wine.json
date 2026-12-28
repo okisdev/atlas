@@ -1,0 +1,16 @@
+{
+  "name": "Watson's Wine",
+  "zh": "屈臣氏酒窖",
+  "zhHant": "屈臣氏酒窖",
+  "owner": "as-watson",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "酒类连锁",
+  "domains": [
+    "watsonswine.com"
+  ],
+  "statements": [
+    "^WATSON'?S WINE",
+    "^屈臣氏酒窖"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Flightradar24",
+  "zh": "Flightradar24",
+  "zhHant": "Flightradar24",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "航班追踪",
+  "domains": [
+    "flightradar24.com"
+  ],
+  "statements": [
+    "^FLIGHTRADAR"
+  ]
+}

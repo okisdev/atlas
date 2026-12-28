@@ -1,0 +1,15 @@
+{
+  "name": "Hong Kong Disneyland",
+  "zh": "香港迪士尼乐园",
+  "zhHant": "香港迪士尼樂園",
+  "owner": "disney",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "主题乐园",
+  "domains": [
+    "hongkongdisneyland.com"
+  ],
+  "statements": [
+    "^(HONG KONG|HK) DISNEYLAND"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Dulux",
+  "zh": "多乐士",
+  "zhHant": "多樂士",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "涂料",
+  "domains": [
+    "dulux.co.uk",
+    "dulux.com.cn"
+  ],
+  "regions": [
+    "gb",
+    "cn"
+  ],
+  "statements": [
+    "^多乐士"
+  ]
+}

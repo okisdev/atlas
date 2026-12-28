@@ -1,0 +1,14 @@
+{
+  "name": "Picsart",
+  "zh": "美易",
+  "zhHant": "美易",
+  "category": "productivity",
+  "type": "software",
+  "about": "修图",
+  "domains": [
+    "picsart.com"
+  ],
+  "statements": [
+    "^PICSART"
+  ]
+}

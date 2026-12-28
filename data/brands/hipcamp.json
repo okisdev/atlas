@@ -1,0 +1,14 @@
+{
+  "name": "Hipcamp",
+  "zh": "Hipcamp",
+  "zhHant": "Hipcamp",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "露营地预订",
+  "domains": [
+    "hipcamp.com"
+  ],
+  "statements": [
+    "^HIPCAMP\\b"
+  ]
+}

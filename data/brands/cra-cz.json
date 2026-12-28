@@ -1,0 +1,15 @@
+{
+  "name": "České Radiokomunikace",
+  "zh": "České Radiokomunikace",
+  "zhHant": "České Radiokomunikace",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "捷克的宽带",
+  "aliases": [
+    "CRA",
+    "Bluetone"
+  ],
+  "domains": [
+    "cra.cz"
+  ]
+}

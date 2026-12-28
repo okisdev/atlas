@@ -1,0 +1,10 @@
+{
+  "name": "China Zheshang Bank",
+  "zh": "浙商银行",
+  "zhHant": "浙商銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "czbank.com"
+  ]
+}

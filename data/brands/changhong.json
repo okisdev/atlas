@@ -1,0 +1,14 @@
+{
+  "name": "Changhong",
+  "zh": "长虹",
+  "zhHant": "長虹",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "电视与家电",
+  "domains": [
+    "changhong.com"
+  ],
+  "statements": [
+    "^长虹(官方|电器|美菱)"
+  ]
+}

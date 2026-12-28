@@ -1,0 +1,14 @@
+{
+  "name": "TripIt",
+  "zh": "TripIt",
+  "zhHant": "TripIt",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "行程整理",
+  "domains": [
+    "tripit.com"
+  ],
+  "statements": [
+    "^TRIPIT"
+  ]
+}

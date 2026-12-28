@@ -1,0 +1,12 @@
+{
+  "name": "Zettle",
+  "zh": "Zettle",
+  "zhHant": "Zettle",
+  "owner": "paypal-holdings",
+  "category": "finance",
+  "type": "payment",
+  "about": "商户收单",
+  "domains": [
+    "zettle.com"
+  ]
+}

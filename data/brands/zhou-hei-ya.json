@@ -1,0 +1,17 @@
+{
+  "name": "Zhou Hei Ya",
+  "zh": "周黑鸭",
+  "zhHant": "周黑鴨",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "卤味",
+  "domains": [
+    "zhouheiya.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^周黑鸭"
+  ]
+}

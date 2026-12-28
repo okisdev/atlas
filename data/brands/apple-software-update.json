@@ -1,0 +1,15 @@
+{
+  "name": "Apple Software Update",
+  "zh": "Apple 软件更新",
+  "zhHant": "Apple 軟件更新",
+  "owner": "apple",
+  "category": "platform",
+  "domains": [
+    "mesu.apple.com",
+    "swcdn.apple.com",
+    "swdist.apple.com",
+    "swdownload.apple.com",
+    "swscan.apple.com",
+    "updates.cdn-apple.com"
+  ]
+}

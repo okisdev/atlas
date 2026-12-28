@@ -1,0 +1,14 @@
+{
+  "name": "Midas",
+  "zh": "Midas",
+  "zhHant": "Midas",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "美国的修车",
+  "domains": [
+    "midas.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

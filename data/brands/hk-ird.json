@@ -1,0 +1,17 @@
+{
+  "name": "Inland Revenue Department",
+  "zh": "香港税务局",
+  "zhHant": "香港税務局",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "香港的税务",
+  "domains": [
+    "ird.gov.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^INLAND REVENUE D"
+  ]
+}

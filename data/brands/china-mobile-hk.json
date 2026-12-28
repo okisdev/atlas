@@ -1,0 +1,18 @@
+{
+  "name": "China Mobile Hong Kong",
+  "zh": "中国移动香港",
+  "zhHant": "中國移動香港",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港电讯商",
+  "aliases": [
+    "CMHK"
+  ],
+  "domains": [
+    "hk.chinamobile.com"
+  ],
+  "statements": [
+    "^CHINA MOBILE (HK|HONG KONG)",
+    "^CMHK"
+  ]
+}

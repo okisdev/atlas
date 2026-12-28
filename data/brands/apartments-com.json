@@ -1,0 +1,17 @@
+{
+  "name": "Apartments.com",
+  "zh": "Apartments.com",
+  "zhHant": "Apartments.com",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "美国的租房",
+  "domains": [
+    "apartments.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^APARTMENTS\\.COM"
+  ]
+}

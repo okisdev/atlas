@@ -1,0 +1,18 @@
+{
+  "name": "Duke Energy",
+  "zh": "杜克能源",
+  "zhHant": "杜克能源",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "美国的电力",
+  "domains": [
+    "duke-energy.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DUKE ?ENERGY\\b",
+    "^杜克能源"
+  ]
+}

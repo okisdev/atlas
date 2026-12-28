@@ -1,0 +1,17 @@
+{
+  "name": "Octopus Energy",
+  "zh": "Octopus Energy",
+  "zhHant": "Octopus Energy",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "英国的能源",
+  "domains": [
+    "octopus.energy"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^OCTOPUS ?ENERGY\\b"
+  ]
+}

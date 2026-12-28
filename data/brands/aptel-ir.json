@@ -1,0 +1,15 @@
+{
+  "name": "ApTel",
+  "zh": "ApTel",
+  "zhHant": "ApTel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "伊朗的虚拟运营商",
+  "aliases": [
+    "Negin Ertebatat Ava",
+    "AzarTel"
+  ],
+  "domains": [
+    "aptel.ir"
+  ]
+}

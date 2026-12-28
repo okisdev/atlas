@@ -1,0 +1,14 @@
+{
+  "name": "AnyDesk",
+  "zh": "AnyDesk",
+  "zhHant": "AnyDesk",
+  "category": "productivity",
+  "type": "software",
+  "about": "远程控制",
+  "domains": [
+    "anydesk.com"
+  ],
+  "statements": [
+    "^ANYDESK"
+  ]
+}

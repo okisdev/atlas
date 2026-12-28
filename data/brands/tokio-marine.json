@@ -1,0 +1,16 @@
+{
+  "name": "Tokio Marine",
+  "zh": "东京海上",
+  "zhHant": "東京海上",
+  "category": "finance",
+  "type": "insurance",
+  "about": "财产保险",
+  "domains": [
+    "tokiomarine.com",
+    "tokiomarinehd.com"
+  ],
+  "statements": [
+    "^TOKIO ?MARINE\\b",
+    "^东京海上"
+  ]
+}

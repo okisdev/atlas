@@ -1,0 +1,21 @@
+{
+  "name": "GAC",
+  "zh": "广汽集团",
+  "zhHant": "廣汽集團",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "aliases": [
+    "传祺"
+  ],
+  "domains": [
+    "gac.com.cn",
+    "gacgroup.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^广汽(集团|传祺)"
+  ]
+}

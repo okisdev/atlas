@@ -1,0 +1,17 @@
+{
+  "name": "Delta Dental",
+  "zh": "Delta Dental",
+  "zhHant": "Delta Dental",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的牙科保险",
+  "domains": [
+    "deltadental.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DELTA ?DENTAL\\b"
+  ]
+}

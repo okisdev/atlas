@@ -1,0 +1,12 @@
+{
+  "name": "Rakuten Mobile",
+  "zh": "乐天移动",
+  "zhHant": "樂天行動",
+  "owner": "rakuten",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的运营商",
+  "domains": [
+    "network.mobile.rakuten.co.jp"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "State Street",
+  "zh": "道富",
+  "zhHant": "道富",
+  "category": "finance",
+  "type": "fund",
+  "about": "基金公司",
+  "domains": [
+    "ssga.com",
+    "statestreet.com"
+  ],
+  "statements": [
+    "^STATE ?STREET\\b"
+  ]
+}

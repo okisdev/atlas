@@ -1,0 +1,17 @@
+{
+  "name": "Everland",
+  "zh": "爱宝乐园",
+  "zhHant": "愛寶樂園",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "韩国的乐园",
+  "domains": [
+    "everland.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^EVERLAND"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "FILA",
+  "zh": "斐乐",
+  "zhHant": "斐樂",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动服",
+  "domains": [
+    "fila.cn",
+    "fila.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^FILA\\b",
+    "^斐乐"
+  ]
+}

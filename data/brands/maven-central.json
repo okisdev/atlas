@@ -1,0 +1,10 @@
+{
+  "name": "Maven Central",
+  "zh": "Maven Central",
+  "zhHant": "Maven Central",
+  "category": "developer",
+  "domains": [
+    "repo.maven.apache.org",
+    "repo1.maven.org"
+  ]
+}

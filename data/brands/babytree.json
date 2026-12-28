@@ -1,0 +1,15 @@
+{
+  "name": "Babytree",
+  "zh": "宝宝树",
+  "zhHant": "寶寶樹",
+  "category": "shopping",
+  "type": "baby",
+  "about": "母婴社区",
+  "domains": [
+    "babytree.com"
+  ],
+  "statements": [
+    "^BABYTREE\\b",
+    "^宝宝树"
+  ]
+}

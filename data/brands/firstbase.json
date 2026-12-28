@@ -1,0 +1,14 @@
+{
+  "name": "Firstbase",
+  "zh": "Firstbase",
+  "zhHant": "Firstbase",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "公司注册",
+  "domains": [
+    "firstbase.io"
+  ],
+  "statements": [
+    "^FIRSTBASE\\b"
+  ]
+}

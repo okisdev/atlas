@@ -1,0 +1,15 @@
+{
+  "name": "Issey Miyake",
+  "zh": "三宅一生",
+  "zhHant": "三宅一生",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "isseymiyake.com"
+  ],
+  "statements": [
+    "^ISSEY ?MIYAKE\\b",
+    "^三宅一生"
+  ]
+}

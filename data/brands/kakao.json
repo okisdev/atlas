@@ -1,0 +1,16 @@
+{
+  "name": "KakaoTalk",
+  "zh": "KakaoTalk",
+  "zhHant": "KakaoTalk",
+  "owner": "kakao",
+  "category": "social",
+  "type": "social",
+  "about": "即时通讯",
+  "domains": [
+    "kakao.com",
+    "kakaocorp.com"
+  ],
+  "statements": [
+    "^KAKAOTALK\\b"
+  ]
+}

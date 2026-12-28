@@ -1,0 +1,16 @@
+{
+  "name": "Balenciaga",
+  "zh": "巴黎世家",
+  "zhHant": "巴黎世家",
+  "owner": "kering",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "balenciaga.com"
+  ],
+  "statements": [
+    "^BALENCIAGA\\b",
+    "^巴黎世家"
+  ]
+}

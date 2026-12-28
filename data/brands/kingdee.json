@@ -1,0 +1,14 @@
+{
+  "name": "Kingdee",
+  "zh": "金蝶",
+  "zhHant": "金蝶",
+  "category": "productivity",
+  "type": "software",
+  "about": "财务软件",
+  "domains": [
+    "kingdee.com"
+  ],
+  "statements": [
+    "^金蝶"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Standard Broadband",
+  "zh": "Standard Broadband",
+  "zhHant": "Standard Broadband",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的宽带",
+  "domains": [
+    "standardbroadband.ca"
+  ]
+}

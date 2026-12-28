@@ -1,0 +1,17 @@
+{
+  "name": "Great Clips",
+  "zh": "Great Clips",
+  "zhHant": "Great Clips",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "美国的理发",
+  "domains": [
+    "greatclips.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GREAT ?CLIPS\\b"
+  ]
+}

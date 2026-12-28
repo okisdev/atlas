@@ -1,0 +1,14 @@
+{
+  "name": "DAZN",
+  "zh": "DAZN",
+  "zhHant": "DAZN",
+  "category": "video",
+  "type": "streaming",
+  "about": "体育直播",
+  "domains": [
+    "dazn.com"
+  ],
+  "statements": [
+    "^DAZN\\b"
+  ]
+}

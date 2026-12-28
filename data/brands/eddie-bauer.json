@@ -1,0 +1,18 @@
+{
+  "name": "Eddie Bauer",
+  "zh": "艾迪堡",
+  "zhHant": "艾迪堡",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的户外服装",
+  "domains": [
+    "eddiebauer.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EDDIE ?BAUER\\b",
+    "^艾迪堡"
+  ]
+}

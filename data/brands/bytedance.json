@@ -1,0 +1,43 @@
+{
+  "name": "ByteDance",
+  "zh": "字节跳动",
+  "zhHant": "字節跳動",
+  "owner": "bytedance",
+  "category": "platform",
+  "domains": [
+    "baike.com",
+    "bdcgslb.com",
+    "bytecdn.cn",
+    "bytecdn.com",
+    "byted.org",
+    "bytedance.com",
+    "bytedance.net",
+    "bytedancevod.com",
+    "bytednsdoc.com",
+    "byteeffecttos.com",
+    "bytefae.com",
+    "bytegecko.com",
+    "bytehwm.com",
+    "byteimg.com",
+    "bytemaimg.com",
+    "bytemastatic.com",
+    "bytescm.com",
+    "bytetos.com",
+    "byteurl.cn",
+    "ctobsnssdk.com",
+    "dailygn.com",
+    "doubaocdn.com",
+    "feishucdn.com",
+    "ibytedapm.com",
+    "pstatp.com",
+    "searchpstatp.com",
+    "snssdk.com",
+    "vegslb.com",
+    "vlabstatic.com",
+    "zijieapi.com",
+    "zjcdn.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Amakusa Airlines",
+  "zh": "天草航空",
+  "zhHant": "天草航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "日本的航空公司",
+  "domains": [
+    "amx.co.jp"
+  ]
+}

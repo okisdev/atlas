@@ -1,0 +1,15 @@
+{
+  "name": "HKBN",
+  "zh": "香港宽频",
+  "zhHant": "香港寬頻",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港的宽带",
+  "domains": [
+    "hkbn.net"
+  ],
+  "statements": [
+    "^HKBN",
+    "^HONG KONG BROADBAND"
+  ]
+}

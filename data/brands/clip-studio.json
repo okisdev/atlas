@@ -1,0 +1,16 @@
+{
+  "name": "Clip Studio Paint",
+  "zh": "优动漫",
+  "zhHant": "優動漫",
+  "category": "productivity",
+  "type": "software",
+  "about": "绘画",
+  "domains": [
+    "clip-studio.com",
+    "clipstudio.net"
+  ],
+  "statements": [
+    "^CLIP ?STUDIO ?PAINT\\b",
+    "^优动漫"
+  ]
+}

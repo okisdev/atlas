@@ -1,0 +1,16 @@
+{
+  "name": "Johnson & Johnson",
+  "zh": "强生",
+  "zhHant": "強生",
+  "owner": "johnson-johnson",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "医药",
+  "domains": [
+    "jnj.com"
+  ],
+  "statements": [
+    "^JOHNSON & JOHNSON",
+    "^强生"
+  ]
+}

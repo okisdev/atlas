@@ -1,0 +1,17 @@
+{
+  "name": "OurCoop",
+  "zh": "OurCoop",
+  "zhHant": "OurCoop",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "英国的虚拟运营商",
+  "aliases": [
+    "Your Co-op",
+    "The Phone Co-op",
+    "MobileCoop",
+    "BroadbandCoop"
+  ],
+  "domains": [
+    "broadband.yourcoop.coop"
+  ]
+}

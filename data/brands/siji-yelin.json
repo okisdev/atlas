@@ -1,0 +1,12 @@
+{
+  "name": "Four Seasons Coconut",
+  "zh": "四季椰林",
+  "zhHant": "四季椰林",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "椰子鸡",
+  "statements": [
+    "^FOUR ?SEASONS ?COCONUT\\b",
+    "^四季椰林"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Gumroad",
+  "zh": "Gumroad",
+  "zhHant": "Gumroad",
+  "category": "social",
+  "type": "social",
+  "about": "数字商品",
+  "domains": [
+    "gumroad.com"
+  ],
+  "statements": [
+    "^GUMROAD"
+  ]
+}

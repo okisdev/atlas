@@ -1,0 +1,20 @@
+{
+  "name": "759 STORE",
+  "zh": "759阿信屋",
+  "zhHant": "759阿信屋",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "香港的零食和杂货店",
+  "aliases": [
+    "阿信屋"
+  ],
+  "domains": [
+    "759store.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^759 ?STORE"
+  ]
+}

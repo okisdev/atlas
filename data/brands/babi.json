@@ -1,0 +1,15 @@
+{
+  "name": "Babi Mantou",
+  "zh": "巴比馒头",
+  "zhHant": "巴比饅頭",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "包子",
+  "domains": [
+    "babifood.com"
+  ],
+  "statements": [
+    "^BABI ?MANTOU\\b",
+    "^巴比馒头"
+  ]
+}

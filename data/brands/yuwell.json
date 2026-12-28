@@ -1,0 +1,14 @@
+{
+  "name": "Yuwell",
+  "zh": "鱼跃医疗",
+  "zhHant": "魚躍醫療",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "医疗器械",
+  "domains": [
+    "yuwell.com"
+  ],
+  "statements": [
+    "^鱼跃医疗"
+  ]
+}

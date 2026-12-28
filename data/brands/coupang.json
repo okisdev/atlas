@@ -1,0 +1,17 @@
+{
+  "name": "Coupang",
+  "zh": "酷澎",
+  "zhHant": "酷澎",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "韩国的网购",
+  "domains": [
+    "coupang.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^COUPANG"
+  ]
+}

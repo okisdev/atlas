@@ -1,0 +1,14 @@
+{
+  "name": "St. Paul's Hospital",
+  "zh": "圣保禄医院",
+  "zhHant": "聖保祿醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "香港的私立医院",
+  "domains": [
+    "stpaul.org.hk"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

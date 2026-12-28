@@ -1,0 +1,14 @@
+{
+  "name": "Sling TV",
+  "zh": "Sling TV",
+  "zhHant": "Sling TV",
+  "category": "video",
+  "type": "streaming",
+  "about": "网络电视",
+  "domains": [
+    "sling.com"
+  ],
+  "statements": [
+    "^SLING\\b"
+  ]
+}

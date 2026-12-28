@@ -1,0 +1,17 @@
+{
+  "name": "Del Taco",
+  "zh": "Del Taco",
+  "zhHant": "Del Taco",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的墨西哥菜",
+  "domains": [
+    "deltaco.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DEL ?TACO\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Smzdm",
+  "zh": "什么值得买",
+  "zhHant": "什麼值得買",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "导购",
+  "domains": [
+    "smzdm.com"
+  ],
+  "statements": [
+    "^什么值得买"
+  ]
+}

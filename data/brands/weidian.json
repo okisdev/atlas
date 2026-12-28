@@ -1,0 +1,14 @@
+{
+  "name": "Weidian",
+  "zh": "微店",
+  "zhHant": "微店",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "社交电商",
+  "domains": [
+    "weidian.com"
+  ],
+  "statements": [
+    "^微店"
+  ]
+}

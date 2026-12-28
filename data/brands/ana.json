@@ -1,0 +1,17 @@
+{
+  "name": "ANA",
+  "zh": "全日空",
+  "zhHant": "全日空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "日本的航空公司",
+  "aliases": [
+    "全日本空输"
+  ],
+  "domains": [
+    "ana.co.jp"
+  ],
+  "statements": [
+    "^ALL NIPPON"
+  ]
+}

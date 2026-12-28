@@ -1,0 +1,15 @@
+{
+  "name": "Bama Tea",
+  "zh": "八马茶业",
+  "zhHant": "八馬茶業",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "茶叶",
+  "domains": [
+    "bamatea.com"
+  ],
+  "statements": [
+    "^BAMA ?TEA\\b",
+    "^八马茶业"
+  ]
+}

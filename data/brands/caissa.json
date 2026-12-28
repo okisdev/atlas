@@ -1,0 +1,17 @@
+{
+  "name": "Caissa",
+  "zh": "凯撒旅游",
+  "zhHant": "凱撒旅遊",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "旅行社",
+  "domains": [
+    "caissa.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^凯撒旅游"
+  ]
+}

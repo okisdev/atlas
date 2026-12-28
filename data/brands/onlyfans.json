@@ -1,0 +1,14 @@
+{
+  "name": "OnlyFans",
+  "zh": "OnlyFans",
+  "zhHant": "OnlyFans",
+  "category": "social",
+  "type": "social",
+  "about": "创作者订阅",
+  "domains": [
+    "onlyfans.com"
+  ],
+  "statements": [
+    "^ONLYFANS"
+  ]
+}

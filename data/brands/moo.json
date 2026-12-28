@@ -1,0 +1,14 @@
+{
+  "name": "MOO",
+  "zh": "MOO",
+  "zhHant": "MOO",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "名片印刷",
+  "domains": [
+    "moo.com"
+  ],
+  "statements": [
+    "^MOO (PRINT|INC)"
+  ]
+}

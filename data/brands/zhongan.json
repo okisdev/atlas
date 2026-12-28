@@ -1,0 +1,17 @@
+{
+  "name": "ZhongAn Insurance",
+  "zh": "众安保险",
+  "zhHant": "眾安保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "互联网保险",
+  "aliases": [
+    "众安"
+  ],
+  "domains": [
+    "zhongan.com"
+  ],
+  "statements": [
+    "^众安(?!银行)"
+  ]
+}

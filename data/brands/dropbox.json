@@ -1,0 +1,14 @@
+{
+  "name": "Dropbox",
+  "zh": "Dropbox",
+  "zhHant": "Dropbox",
+  "category": "storage",
+  "type": "software",
+  "about": "网盘",
+  "domains": [
+    "dropbox.com"
+  ],
+  "statements": [
+    "^DROPBOX"
+  ]
+}

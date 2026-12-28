@@ -1,0 +1,15 @@
+{
+  "name": "Mercado Libre",
+  "zh": "美客多",
+  "zhHant": "美客多",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "拉美的网购",
+  "domains": [
+    "mercadolibre.com",
+    "mercadopago.com"
+  ],
+  "statements": [
+    "^MERCADO ?(LIBRE|PAGO)"
+  ]
+}

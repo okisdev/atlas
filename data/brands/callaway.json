@@ -1,0 +1,15 @@
+{
+  "name": "Callaway",
+  "zh": "卡拉威",
+  "zhHant": "卡拉威",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "高尔夫",
+  "domains": [
+    "callawaygolf.com"
+  ],
+  "statements": [
+    "^CALLAWAY\\b",
+    "^卡拉威"
+  ]
+}

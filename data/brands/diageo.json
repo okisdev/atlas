@@ -1,0 +1,15 @@
+{
+  "name": "Diageo",
+  "zh": "帝亚吉欧",
+  "zhHant": "帝亞吉歐",
+  "owner": "diageo",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "洋酒",
+  "domains": [
+    "diageo.com"
+  ],
+  "statements": [
+    "^帝亚吉欧"
+  ]
+}

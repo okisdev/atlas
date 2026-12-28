@@ -1,0 +1,14 @@
+{
+  "name": "JetBlue",
+  "zh": "捷蓝航空",
+  "zhHant": "捷藍航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的航空公司",
+  "domains": [
+    "jetblue.com"
+  ],
+  "statements": [
+    "^JETBLUE"
+  ]
+}

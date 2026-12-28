@@ -1,0 +1,11 @@
+{
+  "name": "sim",
+  "zh": "sim",
+  "zhHant": "sim",
+  "category": "finance",
+  "type": "credit",
+  "about": "香港信用卡",
+  "domains": [
+    "thesim.com"
+  ]
+}

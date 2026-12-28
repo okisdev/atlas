@@ -1,0 +1,17 @@
+{
+  "name": "BrewDog",
+  "zh": "酿酒狗",
+  "zhHant": "釀酒狗",
+  "category": "lifestyle",
+  "type": "bar",
+  "about": "英国的精酿啤酒",
+  "domains": [
+    "brewdog.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^BREWDOG"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Taco Bell",
+  "zh": "塔可贝尔",
+  "zhHant": "塔可鐘",
+  "owner": "yum",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的墨西哥快餐",
+  "domains": [
+    "tacobell.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TACO BELL"
+  ]
+}

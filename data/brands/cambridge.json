@@ -1,0 +1,18 @@
+{
+  "name": "University of Cambridge",
+  "zh": "剑桥大学",
+  "zhHant": "劍橋大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "cam.ac.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^UNIVERSITY ?OF ?CAMBRIDGE\\b",
+    "^剑桥大学(?!.*(出版|医院|附属))"
+  ]
+}

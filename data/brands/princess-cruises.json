@@ -1,0 +1,15 @@
+{
+  "name": "Princess Cruises",
+  "zh": "公主邮轮",
+  "zhHant": "公主郵輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "princess.com"
+  ],
+  "statements": [
+    "^PRINCESS ?CRUISES\\b",
+    "^公主邮轮"
+  ]
+}

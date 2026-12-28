@@ -1,0 +1,18 @@
+{
+  "name": "Optum",
+  "zh": "Optum",
+  "zhHant": "Optum",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "美国的邮寄药房",
+  "domains": [
+    "optum.com",
+    "optumrx.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^OPTUM"
+  ]
+}

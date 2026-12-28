@@ -1,0 +1,15 @@
+{
+  "name": "Uni Air",
+  "zh": "立荣航空",
+  "zhHant": "立榮航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "uniair.com.tw"
+  ],
+  "statements": [
+    "^UNI ?AIR\\b",
+    "^立荣航空"
+  ]
+}

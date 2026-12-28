@@ -1,0 +1,15 @@
+{
+  "name": "NYX",
+  "zh": "NYX",
+  "zhHant": "NYX",
+  "owner": "loreal",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "nyxcosmetics.com"
+  ],
+  "statements": [
+    "^NYX (PRO|COS)"
+  ]
+}

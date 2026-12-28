@@ -1,0 +1,14 @@
+{
+  "name": "Red Bull",
+  "zh": "红牛",
+  "zhHant": "紅牛",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "能量饮料",
+  "domains": [
+    "redbull.com"
+  ],
+  "statements": [
+    "^RED ?BULL(?! ?MOBILE)"
+  ]
+}

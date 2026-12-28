@@ -1,0 +1,14 @@
+{
+  "name": "Country Garden Services",
+  "zh": "碧桂园服务",
+  "zhHant": "碧桂園服務",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业",
+  "domains": [
+    "bgyfw.com"
+  ],
+  "statements": [
+    "^碧桂园(生活)?服务"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Lowe's",
+  "zh": "劳氏",
+  "zhHant": "勞氏",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "美国的家装建材",
+  "domains": [
+    "lowes.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LOWE'?S\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Saucony",
+  "zh": "索康尼",
+  "zhHant": "索康尼",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "跑鞋",
+  "domains": [
+    "saucony.com"
+  ],
+  "statements": [
+    "^SAUCONY\\b",
+    "^索康尼"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "subcategory": "bank",
+  "region": "hk",
+  "routes": [
+    "DOMAIN-SUFFIX,livibank.com"
+  ]
+}

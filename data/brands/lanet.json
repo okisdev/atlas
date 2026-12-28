@@ -1,0 +1,14 @@
+{
+  "name": "Lanet",
+  "zh": "Lanet",
+  "zhHant": "Lanet",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌克兰的宽带",
+  "aliases": [
+    "Мережа Ланет"
+  ],
+  "domains": [
+    "lanet.ua"
+  ]
+}

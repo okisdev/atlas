@@ -1,0 +1,14 @@
+{
+  "name": "Airbnb",
+  "zh": "爱彼迎",
+  "zhHant": "愛彼迎",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "民宿预订",
+  "domains": [
+    "airbnb.com"
+  ],
+  "statements": [
+    "^AIRBNB"
+  ]
+}

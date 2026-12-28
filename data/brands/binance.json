@@ -1,0 +1,14 @@
+{
+  "name": "Binance",
+  "zh": "币安",
+  "zhHant": "幣安",
+  "category": "finance",
+  "type": "crypto",
+  "domains": [
+    "binance.com",
+    "binance.me",
+    "binance.org",
+    "bnbstatic.com",
+    "bntrace.com"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Alldays",
+  "zh": "好德便利店",
+  "zhHant": "好德便利店",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "上海的便利店",
+  "aliases": [
+    "好德"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ALLDAYS\\b",
+    "^好德便利店"
+  ]
+}

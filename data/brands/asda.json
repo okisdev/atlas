@@ -1,0 +1,17 @@
+{
+  "name": "Asda",
+  "zh": "阿斯达",
+  "zhHant": "阿斯達",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "英国的超市",
+  "domains": [
+    "asda.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^ASDA\\b(?! MOBILE)"
+  ]
+}

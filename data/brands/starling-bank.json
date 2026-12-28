@@ -1,0 +1,14 @@
+{
+  "name": "Starling Bank",
+  "zh": "Starling Bank",
+  "zhHant": "Starling Bank",
+  "category": "finance",
+  "type": "bank",
+  "about": "英国的数字银行",
+  "domains": [
+    "starlingbank.com"
+  ],
+  "statements": [
+    "^STARLING ?BANK\\b"
+  ]
+}

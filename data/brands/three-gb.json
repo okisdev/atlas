@@ -1,0 +1,17 @@
+{
+  "name": "Three UK",
+  "zh": "Three 英国",
+  "zhHant": "Three 英國",
+  "owner": "vodafone-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "英国的运营商",
+  "aliases": [
+    "3 UK",
+    "Hutchison 3G UK",
+    "Relish"
+  ],
+  "domains": [
+    "three.co.uk"
+  ]
+}

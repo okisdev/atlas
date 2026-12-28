@@ -1,0 +1,14 @@
+{
+  "name": "Fastenal",
+  "zh": "快扣",
+  "zhHant": "快扣",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "工业品",
+  "domains": [
+    "fastenal.com"
+  ],
+  "statements": [
+    "^FASTENAL\\b"
+  ]
+}

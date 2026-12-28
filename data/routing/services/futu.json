@@ -1,0 +1,12 @@
+{
+  "subcategory": "broker",
+  "region": "hk",
+  "routes": [
+    "DOMAIN-SUFFIX,futunn.com"
+  ],
+  "lists": {
+    "Library/Finance/Brokers.list": [
+      "DOMAIN-SUFFIX,futunn.com"
+    ]
+  }
+}

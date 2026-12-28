@@ -1,0 +1,21 @@
+{
+  "name": "Meituan",
+  "zh": "美团",
+  "zhHant": "美團",
+  "owner": "meituan",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "外卖、团购和本地生活",
+  "domains": [
+    "meituan.com",
+    "meituan.net",
+    "sankuai.com"
+  ],
+  "statements": [
+    "^数字人民币随用随充 美团",
+    "^美团(?!单车|充电宝)",
+    "三快在线",
+    "钱袋宝",
+    "^MEI ?TUAN(?! (BIKE|POWER))"
+  ]
+}

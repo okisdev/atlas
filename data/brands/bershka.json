@@ -1,0 +1,16 @@
+{
+  "name": "Bershka",
+  "zh": "巴适卡",
+  "zhHant": "巴適卡",
+  "owner": "inditex",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "bershka.com"
+  ],
+  "statements": [
+    "^BERSHKA\\b",
+    "^巴适卡"
+  ]
+}

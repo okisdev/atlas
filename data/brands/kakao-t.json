@@ -1,0 +1,18 @@
+{
+  "name": "Kakao T",
+  "zh": "Kakao T",
+  "zhHant": "Kakao T",
+  "owner": "kakao",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "韩国的打车",
+  "domains": [
+    "kakaomobility.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^KAKAO ?T\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Whataburger",
+  "zh": "Whataburger",
+  "zhHant": "Whataburger",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的汉堡",
+  "domains": [
+    "whataburger.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^WHATABURGER\\b"
+  ]
+}

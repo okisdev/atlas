@@ -1,0 +1,14 @@
+{
+  "name": "Depop",
+  "zh": "Depop",
+  "zhHant": "Depop",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手服装",
+  "domains": [
+    "depop.com"
+  ],
+  "statements": [
+    "^DEPOP"
+  ]
+}

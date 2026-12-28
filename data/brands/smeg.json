@@ -1,0 +1,17 @@
+{
+  "name": "Smeg",
+  "zh": "斯麦格",
+  "zhHant": "斯麥格",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "意大利的厨电",
+  "domains": [
+    "smeg.com"
+  ],
+  "regions": [
+    "it"
+  ],
+  "statements": [
+    "^斯麦格"
+  ]
+}

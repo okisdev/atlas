@@ -1,0 +1,14 @@
+{
+  "name": "Vinted",
+  "zh": "Vinted",
+  "zhHant": "Vinted",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手服装",
+  "domains": [
+    "vinted.com"
+  ],
+  "statements": [
+    "^VINTED"
+  ]
+}

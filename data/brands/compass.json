@@ -1,0 +1,14 @@
+{
+  "name": "Compass",
+  "zh": "Compass",
+  "zhHant": "Compass",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "美国的地产代理",
+  "domains": [
+    "compass.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

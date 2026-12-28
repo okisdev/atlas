@@ -1,0 +1,19 @@
+{
+  "name": "Hermès",
+  "zh": "爱马仕",
+  "zhHant": "愛馬仕",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "hermes.cn",
+    "hermes.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HERMES\\b",
+    "^爱马仕"
+  ]
+}

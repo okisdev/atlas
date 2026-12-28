@@ -1,0 +1,15 @@
+{
+  "name": "Budget",
+  "zh": "Budget",
+  "zhHant": "Budget",
+  "owner": "avis-budget",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "自驾租车",
+  "domains": [
+    "budget.com"
+  ],
+  "statements": [
+    "^BUDGET (RENT|\\.COM)"
+  ]
+}

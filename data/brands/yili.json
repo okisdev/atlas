@@ -1,0 +1,14 @@
+{
+  "name": "Yili",
+  "zh": "伊利",
+  "zhHant": "伊利",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "乳品",
+  "domains": [
+    "yili.com"
+  ],
+  "statements": [
+    "^伊利(集团|官方|牛奶|实业)"
+  ]
+}

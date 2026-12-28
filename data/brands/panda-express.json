@@ -1,0 +1,17 @@
+{
+  "name": "Panda Express",
+  "zh": "熊猫快餐",
+  "zhHant": "熊貓快餐",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的中式快餐",
+  "domains": [
+    "pandaexpress.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PANDA EXPRESS"
+  ]
+}

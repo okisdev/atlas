@@ -1,0 +1,15 @@
+{
+  "name": "Kaplan",
+  "zh": "Kaplan",
+  "zhHant": "Kaplan",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "考试培训",
+  "domains": [
+    "kaplan.com",
+    "kaptest.com"
+  ],
+  "statements": [
+    "^KAPLAN TEST"
+  ]
+}

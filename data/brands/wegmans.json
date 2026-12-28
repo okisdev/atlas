@@ -1,0 +1,17 @@
+{
+  "name": "Wegmans",
+  "zh": "Wegmans",
+  "zhHant": "Wegmans",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国东部的超市",
+  "domains": [
+    "wegmans.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^WEGMANS"
+  ]
+}

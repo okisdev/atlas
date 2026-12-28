@@ -1,0 +1,14 @@
+{
+  "name": "Last.fm",
+  "zh": "Last.fm",
+  "zhHant": "Last.fm",
+  "category": "music",
+  "type": "streaming",
+  "about": "听歌记录",
+  "domains": [
+    "last.fm"
+  ],
+  "statements": [
+    "^LAST\\.FM\\b"
+  ]
+}

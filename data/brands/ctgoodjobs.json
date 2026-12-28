@@ -1,0 +1,17 @@
+{
+  "name": "CTgoodjobs",
+  "zh": "CTgoodjobs",
+  "zhHant": "CTgoodjobs",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "香港的招聘",
+  "domains": [
+    "ctgoodjobs.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^CTGOODJOBS\\b"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "name": "Zara",
+  "zh": "Zara",
+  "zhHant": "Zara",
+  "owner": "inditex",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "西班牙的快时尚",
+  "aliases": [
+    "飒拉"
+  ],
+  "domains": [
+    "zara.cn",
+    "zara.com"
+  ],
+  "regions": [
+    "es",
+    "cn"
+  ],
+  "statements": [
+    "^ZARA\\b"
+  ]
+}

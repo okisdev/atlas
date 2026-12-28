@@ -1,0 +1,11 @@
+{
+  "name": "Enter Air",
+  "zh": "Enter Air",
+  "zhHant": "Enter Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "波兰的航空公司",
+  "domains": [
+    "enterair.pl"
+  ]
+}

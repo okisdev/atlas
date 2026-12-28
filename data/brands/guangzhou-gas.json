@@ -1,0 +1,15 @@
+{
+  "name": "Guangzhou Gas",
+  "zh": "广州燃气",
+  "zhHant": "廣州燃氣",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "广州的燃气",
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^GUANGZHOU ?GAS\\b",
+    "^广州燃气"
+  ]
+}

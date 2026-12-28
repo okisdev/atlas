@@ -1,0 +1,11 @@
+{
+  "name": "fal",
+  "zh": "fal",
+  "zhHant": "fal",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "fal.ai",
+    "fal.run"
+  ]
+}

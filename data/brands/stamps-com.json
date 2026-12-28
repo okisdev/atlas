@@ -1,0 +1,14 @@
+{
+  "name": "Stamps.com",
+  "zh": "Stamps.com",
+  "zhHant": "Stamps.com",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "网上邮票",
+  "domains": [
+    "stamps.com"
+  ],
+  "statements": [
+    "^STAMPS\\.COM"
+  ]
+}

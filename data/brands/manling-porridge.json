@@ -1,0 +1,12 @@
+{
+  "name": "Manling Porridge",
+  "zh": "曼玲粥店",
+  "zhHant": "曼玲粥店",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "粥",
+  "statements": [
+    "^MANLING ?PORRIDGE\\b",
+    "^曼玲粥店"
+  ]
+}

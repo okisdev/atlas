@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Proxy/AppServices.list": [
+      "DOMAIN-SUFFIX,nothing.tech",
+      "DOMAIN-SUFFIX,nothingtech.link"
+    ]
+  }
+}

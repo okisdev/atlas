@@ -1,0 +1,14 @@
+{
+  "name": "Revolve",
+  "zh": "Revolve",
+  "zhHant": "Revolve",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "网售服装",
+  "domains": [
+    "revolve.com"
+  ],
+  "statements": [
+    "^REVOLVE (CLOTH|COM)"
+  ]
+}

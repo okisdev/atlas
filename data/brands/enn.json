@@ -1,0 +1,21 @@
+{
+  "name": "ENN",
+  "zh": "新奥燃气",
+  "zhHant": "新奧燃氣",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "燃气",
+  "aliases": [
+    "新奥能源"
+  ],
+  "domains": [
+    "enn.cn",
+    "ennenergy.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^新奥燃气"
+  ]
+}

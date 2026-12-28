@@ -1,0 +1,11 @@
+{
+  "name": "ALROSA Airlines",
+  "zh": "阿尔罗莎米尔内航空",
+  "zhHant": "阿爾羅莎米爾內航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "俄罗斯的航空公司",
+  "domains": [
+    "alrosa.ru"
+  ]
+}

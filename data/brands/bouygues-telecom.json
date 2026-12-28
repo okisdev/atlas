@@ -1,0 +1,17 @@
+{
+  "name": "Bouygues Telecom",
+  "zh": "布依格电信",
+  "zhHant": "布依格電信",
+  "owner": "bouygues",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "法国的运营商",
+  "aliases": [
+    "Bouygues Télécom",
+    "B&YOU",
+    "Bbox"
+  ],
+  "domains": [
+    "bouyguestelecom.fr"
+  ]
+}

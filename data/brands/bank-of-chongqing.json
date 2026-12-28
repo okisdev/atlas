@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Chongqing",
+  "zh": "重庆银行",
+  "zhHant": "重慶銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "cqcbank.com"
+  ],
+  "statements": [
+    "^BANK ?OF ?CHONGQING\\b",
+    "^重庆银行"
+  ]
+}

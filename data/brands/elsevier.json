@@ -1,0 +1,16 @@
+{
+  "name": "Elsevier",
+  "zh": "爱思唯尔",
+  "zhHant": "愛思唯爾",
+  "category": "shopping",
+  "type": "books",
+  "about": "学术出版",
+  "domains": [
+    "elsevier.com",
+    "sciencedirect.com"
+  ],
+  "statements": [
+    "^ELSEVIER\\b",
+    "^爱思唯尔"
+  ]
+}

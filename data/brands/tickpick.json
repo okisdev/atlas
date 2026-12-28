@@ -1,0 +1,14 @@
+{
+  "name": "TickPick",
+  "zh": "TickPick",
+  "zhHant": "TickPick",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "二手票",
+  "domains": [
+    "tickpick.com"
+  ],
+  "statements": [
+    "^TICKPICK"
+  ]
+}

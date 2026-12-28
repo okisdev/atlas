@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Library/Platforms/Tencent.list": [
+      "DOMAIN-SUFFIX,wegame.com",
+      "DOMAIN-SUFFIX,anticheatexpert.com",
+      "DOMAIN-SUFFIX,gcloudcs.com",
+      "DOMAIN-SUFFIX,gcloudsdk.com",
+      "DOMAIN-SUFFIX,gcloudsvcs.com",
+      "DOMAIN-SUFFIX,gcloudgbs.com"
+    ]
+  }
+}

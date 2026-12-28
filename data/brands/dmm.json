@@ -1,0 +1,17 @@
+{
+  "name": "DMM",
+  "zh": "DMM",
+  "zhHant": "DMM",
+  "category": "video",
+  "type": "streaming",
+  "about": "日本的数字内容",
+  "domains": [
+    "dmm.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^DMM\\b"
+  ]
+}

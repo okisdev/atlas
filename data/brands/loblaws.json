@@ -1,0 +1,17 @@
+{
+  "name": "Loblaws",
+  "zh": "Loblaws",
+  "zhHant": "Loblaws",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "加拿大的超市",
+  "domains": [
+    "loblaws.ca"
+  ],
+  "regions": [
+    "ca"
+  ],
+  "statements": [
+    "^LOBLAWS\\b"
+  ]
+}

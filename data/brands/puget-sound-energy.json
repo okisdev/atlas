@@ -1,0 +1,17 @@
+{
+  "name": "Puget Sound Energy",
+  "zh": "Puget Sound Energy",
+  "zhHant": "Puget Sound Energy",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "美国西雅图的电力",
+  "domains": [
+    "pse.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PUGET ?SOUND ?ENERGY\\b"
+  ]
+}

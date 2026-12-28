@@ -1,0 +1,17 @@
+{
+  "name": "ESPN",
+  "zh": "ESPN",
+  "zhHant": "ESPN",
+  "category": "video",
+  "type": "streaming",
+  "about": "美国的体育频道",
+  "domains": [
+    "espn.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ESPN\\b"
+  ]
+}

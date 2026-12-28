@@ -1,0 +1,19 @@
+{
+  "name": "Olay",
+  "zh": "玉兰油",
+  "zhHant": "玉蘭油",
+  "owner": "procter-gamble",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "olay.com",
+    "olay.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^OLAY\\b"
+  ]
+}

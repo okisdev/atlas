@@ -1,0 +1,18 @@
+{
+  "name": "Nayuki",
+  "zh": "奈雪的茶",
+  "zhHant": "奈雪的茶",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "新式茶饮",
+  "aliases": [
+    "奈雪"
+  ],
+  "domains": [
+    "naixuecha.com"
+  ],
+  "statements": [
+    "^奈雪",
+    "^NAYUKI"
+  ]
+}

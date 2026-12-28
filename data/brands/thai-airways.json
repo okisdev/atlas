@@ -1,0 +1,14 @@
+{
+  "name": "Thai Airways",
+  "zh": "泰国航空",
+  "zhHant": "泰國航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "泰航",
+  "domains": [
+    "thaiairways.com"
+  ],
+  "statements": [
+    "^THAI AIRWAYS"
+  ]
+}

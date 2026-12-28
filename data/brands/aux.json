@@ -1,0 +1,14 @@
+{
+  "name": "AUX",
+  "zh": "奥克斯",
+  "zhHant": "奧克斯",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "空调",
+  "domains": [
+    "auxgroup.com"
+  ],
+  "statements": [
+    "^奥克斯"
+  ]
+}

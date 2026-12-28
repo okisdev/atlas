@@ -1,0 +1,11 @@
+{
+  "name": "InCity",
+  "zh": "印象城",
+  "zhHant": "印象城",
+  "category": "shopping",
+  "type": "mall",
+  "about": "商场",
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*印象城$"
+  ]
+}

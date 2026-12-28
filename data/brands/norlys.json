@@ -1,0 +1,16 @@
+{
+  "name": "Norlys",
+  "zh": "Norlys",
+  "zhHant": "Norlys",
+  "owner": "norlys",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "丹麦的运营商",
+  "aliases": [
+    "Telia Denmark",
+    "Stofa"
+  ],
+  "domains": [
+    "norlys.dk"
+  ]
+}

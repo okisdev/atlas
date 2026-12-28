@@ -1,0 +1,15 @@
+{
+  "name": "MEGA",
+  "zh": "MEGA",
+  "zhHant": "MEGA",
+  "category": "storage",
+  "type": "software",
+  "about": "网盘",
+  "domains": [
+    "mega.io",
+    "mega.nz"
+  ],
+  "regions": [
+    "nz"
+  ]
+}

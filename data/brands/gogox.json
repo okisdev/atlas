@@ -1,0 +1,17 @@
+{
+  "name": "GOGOX",
+  "zh": "GOGOX",
+  "zhHant": "GOGOX",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "货运",
+  "aliases": [
+    "GOGOVAN"
+  ],
+  "domains": [
+    "gogox.com"
+  ],
+  "statements": [
+    "^GOGO(X|VAN)"
+  ]
+}

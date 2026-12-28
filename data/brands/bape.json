@@ -1,0 +1,17 @@
+{
+  "name": "BAPE",
+  "zh": "安逸猿",
+  "zhHant": "安逸猿",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "潮流服装",
+  "aliases": [
+    "A Bathing Ape"
+  ],
+  "domains": [
+    "bape.com"
+  ],
+  "statements": [
+    "^(BAPE|A BATHING APE)"
+  ]
+}

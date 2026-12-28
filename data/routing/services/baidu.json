@@ -1,0 +1,16 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,bdstatic.com"
+    ],
+    "Library/Platforms/Baidu.list": [
+      "DOMAIN-SUFFIX,baidu.com",
+      "DOMAIN-SUFFIX,baidustatic.com",
+      "DOMAIN-SUFFIX,bdimg.com",
+      "DOMAIN-SUFFIX,bdstatic.com",
+      "DOMAIN-SUFFIX,bdurl.net",
+      "DOMAIN-SUFFIX,bdydns.com",
+      "DOMAIN-SUFFIX,hao123.com"
+    ]
+  }
+}

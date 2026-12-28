@@ -1,0 +1,15 @@
+{
+  "name": "Randstad",
+  "zh": "任仕达",
+  "zhHant": "任仕達",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "猎头",
+  "domains": [
+    "randstad.com"
+  ],
+  "statements": [
+    "^RANDSTAD\\b",
+    "^任仕达"
+  ]
+}

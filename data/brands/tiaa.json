@@ -1,0 +1,14 @@
+{
+  "name": "TIAA",
+  "zh": "TIAA",
+  "zhHant": "TIAA",
+  "category": "finance",
+  "type": "fund",
+  "about": "美国的退休金",
+  "domains": [
+    "tiaa.org"
+  ],
+  "regions": [
+    "us"
+  ]
+}

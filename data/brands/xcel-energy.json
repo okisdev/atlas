@@ -1,0 +1,17 @@
+{
+  "name": "Xcel Energy",
+  "zh": "Xcel Energy",
+  "zhHant": "Xcel Energy",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "美国的电力",
+  "domains": [
+    "xcelenergy.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^XCEL ?ENERGY\\b"
+  ]
+}

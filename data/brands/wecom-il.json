@@ -1,0 +1,15 @@
+{
+  "name": "wecom",
+  "zh": "wecom",
+  "zhHant": "wecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "以色列的运营商",
+  "aliases": [
+    "We4G",
+    "Wecom Mobile"
+  ],
+  "domains": [
+    "we-com.co.il"
+  ]
+}

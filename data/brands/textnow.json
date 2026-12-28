@@ -1,0 +1,14 @@
+{
+  "name": "TextNow",
+  "zh": "TextNow",
+  "zhHant": "TextNow",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "网络电话",
+  "domains": [
+    "textnow.com"
+  ],
+  "statements": [
+    "^TEXTNOW\\b"
+  ]
+}

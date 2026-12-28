@@ -1,0 +1,20 @@
+{
+  "name": "Tissot",
+  "zh": "天梭",
+  "zhHant": "天梭",
+  "owner": "swatch-group",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "tissotwatches.cn",
+    "tissotwatches.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^TISSOT",
+    "^天梭"
+  ]
+}

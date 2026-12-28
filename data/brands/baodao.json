@@ -1,0 +1,18 @@
+{
+  "name": "Baodao Optical",
+  "zh": "宝岛眼镜",
+  "zhHant": "寶島眼鏡",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "眼镜连锁",
+  "domains": [
+    "baodao.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^BAODAO ?OPTICAL\\b",
+    "^宝岛眼镜"
+  ]
+}

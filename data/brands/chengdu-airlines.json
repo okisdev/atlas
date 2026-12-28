@@ -1,0 +1,15 @@
+{
+  "name": "Chengdu Airlines",
+  "zh": "成都航空",
+  "zhHant": "成都航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "cdal.com.cn"
+  ],
+  "statements": [
+    "^CHENGDU ?AIRLINES\\b",
+    "^成都航空"
+  ]
+}

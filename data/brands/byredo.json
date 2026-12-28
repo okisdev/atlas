@@ -1,0 +1,14 @@
+{
+  "name": "Byredo",
+  "zh": "柏芮朵",
+  "zhHant": "柏芮朵",
+  "category": "shopping",
+  "type": "household",
+  "about": "香氛",
+  "domains": [
+    "byredo.com"
+  ],
+  "statements": [
+    "^柏芮朵"
+  ]
+}

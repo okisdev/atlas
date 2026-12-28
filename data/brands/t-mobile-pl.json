@@ -1,0 +1,17 @@
+{
+  "name": "T-Mobile Poland",
+  "zh": "T-Mobile 波兰",
+  "zhHant": "T-Mobile 波蘭",
+  "owner": "telekom-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "波兰的运营商",
+  "aliases": [
+    "T-Mobile Polska",
+    "Era",
+    "Polska Telefonia Cyfrowa"
+  ],
+  "domains": [
+    "t-mobile.pl"
+  ]
+}

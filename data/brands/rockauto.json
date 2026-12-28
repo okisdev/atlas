@@ -1,0 +1,14 @@
+{
+  "name": "RockAuto",
+  "zh": "RockAuto",
+  "zhHant": "RockAuto",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "网售汽配",
+  "domains": [
+    "rockauto.com"
+  ],
+  "statements": [
+    "^ROCK ?AUTO"
+  ]
+}

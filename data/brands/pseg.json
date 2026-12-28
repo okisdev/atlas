@@ -1,0 +1,17 @@
+{
+  "name": "PSEG",
+  "zh": "PSEG",
+  "zhHant": "PSEG",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "美国新泽西的电力",
+  "domains": [
+    "pseg.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PSE&?G"
+  ]
+}

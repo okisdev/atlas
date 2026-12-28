@@ -1,0 +1,17 @@
+{
+  "name": "AvalonBay",
+  "zh": "AvalonBay",
+  "zhHant": "AvalonBay",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "美国的公寓",
+  "domains": [
+    "avaloncommunities.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^AVALONBAY\\b"
+  ]
+}

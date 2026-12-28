@@ -1,0 +1,15 @@
+{
+  "name": "Norwegian Air",
+  "zh": "挪威航空",
+  "zhHant": "挪威航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "norwegian.com"
+  ],
+  "statements": [
+    "^NORWEGIAN ?AIR\\b",
+    "^挪威航空"
+  ]
+}

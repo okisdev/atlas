@@ -1,0 +1,18 @@
+{
+  "name": "Beauty Farm",
+  "zh": "美丽田园",
+  "zhHant": "美麗田園",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "美容连锁",
+  "domains": [
+    "beautyfarm.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^BEAUTY ?FARM\\b",
+    "^美丽田园"
+  ]
+}

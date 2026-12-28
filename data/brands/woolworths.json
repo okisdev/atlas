@@ -1,0 +1,18 @@
+{
+  "name": "Woolworths",
+  "zh": "沃尔沃斯",
+  "zhHant": "沃爾沃斯",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "澳大利亚的超市",
+  "domains": [
+    "woolworths.com.au"
+  ],
+  "regions": [
+    "au"
+  ],
+  "statements": [
+    "^WOOLWORTHS\\b(?! MOBILE)",
+    "^沃尔沃斯"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      {
+        "note": "kimi.ai is Moonshot's overseas product; the mainland kimi.com lives in AI/AIChina.list.",
+        "rules": [
+          "DOMAIN-SUFFIX,kimi.ai"
+        ]
+      }
+    ],
+    "AI/AIChina.list": [
+      "DOMAIN-SUFFIX,kimi.com",
+      "DOMAIN-SUFFIX,moonshot.cn"
+    ]
+  }
+}

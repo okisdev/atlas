@@ -1,0 +1,15 @@
+{
+  "name": "Bethesda",
+  "zh": "Bethesda",
+  "zhHant": "Bethesda",
+  "owner": "microsoft",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "上古卷轴与辐射",
+  "domains": [
+    "bethesda.net"
+  ],
+  "statements": [
+    "^BETHESDA"
+  ]
+}

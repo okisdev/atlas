@@ -1,0 +1,14 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      {
+        "note": "Exact hosts only: DOMAIN-SUFFIX golang.org would steal pkg.go.dev from the global classification.",
+        "rules": [
+          "DOMAIN,proxy.golang.org",
+          "DOMAIN,sum.golang.org",
+          "DOMAIN,index.golang.org"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Unity",
+  "zh": "Unity",
+  "zhHant": "Unity",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏引擎",
+  "domains": [
+    "unity.com",
+    "unity3d.com"
+  ],
+  "statements": [
+    "^UNITY (TECH|SOFT)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "VCA Animal Hospitals",
+  "zh": "VCA Animal Hospitals",
+  "zhHant": "VCA Animal Hospitals",
+  "category": "shopping",
+  "type": "pet",
+  "about": "美国的宠物医院",
+  "domains": [
+    "vcahospitals.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^VCA\\b"
+  ]
+}

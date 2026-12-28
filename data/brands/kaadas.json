@@ -1,0 +1,14 @@
+{
+  "name": "Kaadas",
+  "zh": "凯迪仕",
+  "zhHant": "凱迪仕",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "智能门锁",
+  "domains": [
+    "kaadas.com"
+  ],
+  "statements": [
+    "^凯迪仕"
+  ]
+}

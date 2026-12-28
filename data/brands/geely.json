@@ -1,0 +1,15 @@
+{
+  "name": "Geely",
+  "zh": "吉利汽车",
+  "zhHant": "吉利汽車",
+  "owner": "geely",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "geely.com"
+  ],
+  "statements": [
+    "^吉利(汽车|控股)"
+  ]
+}

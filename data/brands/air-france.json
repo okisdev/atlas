@@ -1,0 +1,17 @@
+{
+  "name": "Air France",
+  "zh": "法国航空",
+  "zhHant": "法國航空",
+  "owner": "air-france-klm",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "airfrance.com",
+    "airfrance.fr",
+    "hop.fr"
+  ],
+  "statements": [
+    "^AIR FRANCE"
+  ]
+}

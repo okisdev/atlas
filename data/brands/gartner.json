@@ -1,0 +1,14 @@
+{
+  "name": "Gartner",
+  "zh": "高德纳",
+  "zhHant": "高德納",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "市场研究",
+  "domains": [
+    "gartner.com"
+  ],
+  "statements": [
+    "^GARTNER (INC|GROUP)"
+  ]
+}

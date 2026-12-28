@@ -1,0 +1,11 @@
+{
+  "name": "Busy Ming",
+  "zh": "零食很忙",
+  "zhHant": "零食很忙",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "量贩零食",
+  "statements": [
+    "^零食很忙"
+  ]
+}

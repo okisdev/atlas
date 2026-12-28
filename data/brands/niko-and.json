@@ -1,0 +1,17 @@
+{
+  "name": "niko and ...",
+  "zh": "niko and ...",
+  "zhHant": "niko and ...",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日本的服装",
+  "domains": [
+    "nikoand.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^NIKO AND"
+  ]
+}

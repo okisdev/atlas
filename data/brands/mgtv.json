@@ -1,0 +1,14 @@
+{
+  "name": "Mango TV",
+  "zh": "芒果 TV",
+  "zhHant": "芒果 TV",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "hunantv.com",
+    "mgtv.com"
+  ],
+  "statements": [
+    "^芒果 ?TV"
+  ]
+}

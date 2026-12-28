@@ -1,0 +1,11 @@
+{
+  "name": "Roland",
+  "zh": "罗兰",
+  "zhHant": "羅蘭",
+  "category": "shopping",
+  "type": "instruments",
+  "about": "电子乐器",
+  "domains": [
+    "roland.com"
+  ]
+}

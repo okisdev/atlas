@@ -1,0 +1,18 @@
+{
+  "name": "Mitsui Garden Hotels",
+  "zh": "三井花园酒店",
+  "zhHant": "三井花園酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "日本的酒店",
+  "domains": [
+    "gardenhotels.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^MITSUI ?GARDEN ?HOTELS\\b",
+    "^三井花园酒店(?!.*(停车|车场))"
+  ]
+}

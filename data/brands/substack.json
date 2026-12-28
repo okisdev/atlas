@@ -1,0 +1,14 @@
+{
+  "name": "Substack",
+  "zh": "Substack",
+  "zhHant": "Substack",
+  "category": "news",
+  "type": "software",
+  "about": "付费邮件订阅",
+  "domains": [
+    "substack.com"
+  ],
+  "statements": [
+    "^SUBSTACK"
+  ]
+}

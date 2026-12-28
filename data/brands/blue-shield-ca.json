@@ -1,0 +1,17 @@
+{
+  "name": "Blue Shield of California",
+  "zh": "Blue Shield of California",
+  "zhHant": "Blue Shield of California",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的医疗保险",
+  "domains": [
+    "blueshieldca.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BLUE SHIELD"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Ikon Pass",
+  "zh": "Ikon Pass",
+  "zhHant": "Ikon Pass",
+  "owner": "alterra",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "滑雪季票",
+  "domains": [
+    "ikonpass.com"
+  ],
+  "statements": [
+    "^IKON PASS"
+  ]
+}

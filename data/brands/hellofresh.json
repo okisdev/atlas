@@ -1,0 +1,14 @@
+{
+  "name": "HelloFresh",
+  "zh": "HelloFresh",
+  "zhHant": "HelloFresh",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "净菜配送",
+  "domains": [
+    "hellofresh.com"
+  ],
+  "statements": [
+    "^HELLOFRESH\\b"
+  ]
+}

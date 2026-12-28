@@ -1,0 +1,15 @@
+{
+  "name": "Glo Nigeria",
+  "zh": "Glo 尼日利亚",
+  "zhHant": "Glo 尼日利亞",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "尼日利亚的运营商",
+  "aliases": [
+    "Globacom",
+    "Glo Mobile"
+  ],
+  "domains": [
+    "gloworld.com"
+  ]
+}

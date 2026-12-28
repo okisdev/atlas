@@ -1,0 +1,15 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,71edge.com",
+      "DOMAIN-SUFFIX,iqiyipic.com"
+    ],
+    "Library/Media/iQiyi.list": [
+      "DOMAIN-SUFFIX,iq.com",
+      "DOMAIN-SUFFIX,iqiyi.com",
+      "DOMAIN-SUFFIX,iqiyipic.com",
+      "DOMAIN-SUFFIX,qy.net",
+      "DOMAIN-SUFFIX,gitv.tv"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "subcategory": "bank",
+  "region": "hk",
+  "exit": "direct",
+  "routes": [
+    {
+      "note": "The proxy provider refuses bochk.com by name.",
+      "rules": [
+        "DOMAIN-SUFFIX,bochk.com",
+        "DOMAIN-SUFFIX,bocgroup.com",
+        "IP-CIDR,202.127.168.0/21,no-resolve"
+      ]
+    }
+  ]
+}

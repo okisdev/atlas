@@ -1,0 +1,16 @@
+{
+  "name": "Airtel Rwanda",
+  "zh": "Airtel 卢旺达",
+  "zhHant": "Airtel 盧旺達",
+  "owner": "airtel-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "卢旺达的运营商",
+  "aliases": [
+    "Tigo Rwanda",
+    "AirtelTigo Rwanda"
+  ],
+  "domains": [
+    "airtel.co.rw"
+  ]
+}

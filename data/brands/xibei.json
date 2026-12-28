@@ -1,0 +1,20 @@
+{
+  "name": "Xibei",
+  "zh": "西贝莜面村",
+  "zhHant": "西貝莜麵村",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "西北菜",
+  "aliases": [
+    "西贝"
+  ],
+  "domains": [
+    "xibei.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^西贝"
+  ]
+}

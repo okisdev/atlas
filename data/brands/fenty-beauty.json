@@ -1,0 +1,15 @@
+{
+  "name": "Fenty Beauty",
+  "zh": "Fenty Beauty",
+  "zhHant": "Fenty Beauty",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "fentybeauty.com"
+  ],
+  "statements": [
+    "^FENTY ?BEAUTY\\b"
+  ]
+}

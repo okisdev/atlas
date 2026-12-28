@@ -1,0 +1,11 @@
+{
+  "name": "Xindiantu",
+  "zh": "新电途",
+  "zhHant": "新電途",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "聚合充电",
+  "statements": [
+    "^新电途"
+  ]
+}

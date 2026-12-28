@@ -1,0 +1,16 @@
+{
+  "name": "Aeroflot",
+  "zh": "俄罗斯航空",
+  "zhHant": "俄羅斯航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "aeroflot.com",
+    "aeroflot.ru"
+  ],
+  "statements": [
+    "^AEROFLOT\\b",
+    "^俄罗斯航空"
+  ]
+}

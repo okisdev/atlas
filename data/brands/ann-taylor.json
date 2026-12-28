@@ -1,0 +1,17 @@
+{
+  "name": "Ann Taylor",
+  "zh": "Ann Taylor",
+  "zhHant": "Ann Taylor",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的服装",
+  "domains": [
+    "anntaylor.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ANN ?TAYLOR\\b"
+  ]
+}

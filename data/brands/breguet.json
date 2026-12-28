@@ -1,0 +1,15 @@
+{
+  "name": "Breguet",
+  "zh": "宝玑",
+  "zhHant": "寶璣",
+  "owner": "swatch-group",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "breguet.com"
+  ],
+  "statements": [
+    "^BREGUET\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "tplus Korea",
+  "zh": "tplus Korea",
+  "zhHant": "tplus Korea",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "韩国的虚拟运营商",
+  "aliases": [
+    "Korea Cable Telecom",
+    "KCT"
+  ],
+  "domains": [
+    "tplusmobile.com"
+  ]
+}

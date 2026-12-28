@@ -1,0 +1,14 @@
+{
+  "name": "Cal.com",
+  "zh": "Cal.com",
+  "zhHant": "Cal.com",
+  "category": "productivity",
+  "type": "software",
+  "about": "日程预约",
+  "domains": [
+    "cal.com"
+  ],
+  "statements": [
+    "^CAL\\.COM"
+  ]
+}

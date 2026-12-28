@@ -1,0 +1,15 @@
+{
+  "name": "Hawaiian Airlines",
+  "zh": "夏威夷航空",
+  "zhHant": "夏威夷航空",
+  "owner": "alaska-air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的航空公司",
+  "domains": [
+    "hawaiianairlines.com"
+  ],
+  "statements": [
+    "^HAWAIIAN AIR"
+  ]
+}

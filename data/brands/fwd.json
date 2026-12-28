@@ -1,0 +1,22 @@
+{
+  "name": "FWD Insurance",
+  "zh": "富卫保险",
+  "zhHant": "富衞保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "人寿保险",
+  "aliases": [
+    "富卫"
+  ],
+  "domains": [
+    "fwd.com",
+    "fwd.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^FWD\\b",
+    "^富卫"
+  ]
+}

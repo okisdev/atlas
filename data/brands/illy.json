@@ -1,0 +1,14 @@
+{
+  "name": "illy",
+  "zh": "意利",
+  "zhHant": "意利",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "咖啡豆",
+  "domains": [
+    "illy.com"
+  ],
+  "statements": [
+    "^ILLY ?(CAFF|SHOP)"
+  ]
+}

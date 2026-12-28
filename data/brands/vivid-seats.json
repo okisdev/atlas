@@ -1,0 +1,14 @@
+{
+  "name": "Vivid Seats",
+  "zh": "Vivid Seats",
+  "zhHant": "Vivid Seats",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "二手票",
+  "domains": [
+    "vividseats.com"
+  ],
+  "statements": [
+    "^VIVID ?SEATS"
+  ]
+}

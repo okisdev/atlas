@@ -1,0 +1,14 @@
+{
+  "name": "LongHorn Steakhouse",
+  "zh": "LongHorn Steakhouse",
+  "zhHant": "LongHorn Steakhouse",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "牛排",
+  "domains": [
+    "longhornsteakhouse.com"
+  ],
+  "statements": [
+    "^LONGHORN ?STEAKHOUSE\\b"
+  ]
+}

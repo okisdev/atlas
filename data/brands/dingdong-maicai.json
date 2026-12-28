@@ -1,0 +1,14 @@
+{
+  "name": "Dingdong",
+  "zh": "叮咚买菜",
+  "zhHant": "叮咚買菜",
+  "category": "shopping",
+  "type": "fresh-food",
+  "about": "生鲜配送",
+  "domains": [
+    "100.me"
+  ],
+  "statements": [
+    "^叮咚买菜"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Jabra",
+  "zh": "捷波朗",
+  "zhHant": "捷波朗",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "耳机",
+  "domains": [
+    "jabra.com"
+  ],
+  "statements": [
+    "^捷波朗"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Gleneagles Hong Kong",
+  "zh": "港怡医院",
+  "zhHant": "港怡醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "香港的私立医院",
+  "domains": [
+    "gleneagles.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^GLENEAGLES"
+  ]
+}

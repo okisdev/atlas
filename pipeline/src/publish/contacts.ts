@@ -1,11 +1,11 @@
 import { createHash } from 'node:crypto';
 import { Resvg } from '@resvg/resvg-js';
-import type { Brands } from '../directory/brands.ts';
+import type { Directory, Listing } from '../directory/brands.ts';
 import type { Icon } from '../directory/icons.ts';
 import { callerNumbers } from '../directory/phones.ts';
-import type { Brand, Cards } from '../formats.ts';
+import type { Cards } from '../formats.ts';
 
-type WithPhones = Brand & Required<Pick<Brand, 'phones'>>;
+type WithPhones = Listing & Required<Pick<Listing, 'phones'>>;
 
 const labels = { support: '客服', outbound: '外呼', 'card-loss': '挂失' };
 /** The regions whose numbers become contact cards. Numbers of other regions are published in the brand directory only. */
@@ -76,9 +76,9 @@ function card(brand: WithPhones, image?: string) {
   ].map(fold).join('\r\n');
 }
 
-export function renderContacts({ directory, icons }: Pick<Brands, 'directory' | 'icons'>) {
+export function renderContacts({ brands, icons }: Pick<Directory, 'brands' | 'icons'>) {
   const images = new Map<Icon, string>();
-  const cards = directory.brands.filter((brand): brand is WithPhones => brand.phones?.some(({ region }) => regions.includes(region)) ?? false).map((brand) => {
+  const cards = brands.filter((brand): brand is WithPhones => brand.phones?.some(({ region }) => regions.includes(region)) ?? false).map((brand) => {
     const icon = icons.get(brand.id);
     if (icon && !images.has(icon)) images.set(icon, photo(icon.content));
     const text = card(brand, icon && images.get(icon));

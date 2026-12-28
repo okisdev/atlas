@@ -1,0 +1,18 @@
+{
+  "name": "Magyar Telekom",
+  "zh": "Magyar Telekom",
+  "zhHant": "Magyar Telekom",
+  "owner": "telekom-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "匈牙利的运营商",
+  "aliases": [
+    "T-Mobile Hungary",
+    "Westel",
+    "Matáv",
+    "T-Home Hungary"
+  ],
+  "domains": [
+    "telekom.hu"
+  ]
+}

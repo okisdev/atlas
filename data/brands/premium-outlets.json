@@ -1,0 +1,18 @@
+{
+  "name": "Premium Outlets",
+  "zh": "Premium Outlets",
+  "zhHant": "Premium Outlets",
+  "category": "shopping",
+  "type": "mall",
+  "about": "奥特莱斯",
+  "domains": [
+    "premiumoutlets.co.jp",
+    "premiumoutlets.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "PREMIUM OUTLET"
+  ]
+}

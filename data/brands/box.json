@@ -1,0 +1,11 @@
+{
+  "name": "Box",
+  "zh": "Box",
+  "zhHant": "Box",
+  "category": "storage",
+  "type": "software",
+  "about": "网盘",
+  "domains": [
+    "box.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Sticker Mule",
+  "zh": "Sticker Mule",
+  "zhHant": "Sticker Mule",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "贴纸印刷",
+  "domains": [
+    "stickermule.com"
+  ],
+  "statements": [
+    "^STICKER ?MULE\\b"
+  ]
+}

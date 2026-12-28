@@ -1,0 +1,14 @@
+{
+  "name": "Milksha",
+  "zh": "迷客夏",
+  "zhHant": "迷客夏",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "奶茶",
+  "domains": [
+    "milksha.com"
+  ],
+  "statements": [
+    "^MILKSHA"
+  ]
+}

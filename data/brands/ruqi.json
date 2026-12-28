@@ -1,0 +1,14 @@
+{
+  "name": "Ruqi",
+  "zh": "如祺出行",
+  "zhHant": "如祺出行",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "网约车",
+  "domains": [
+    "ruqimobility.com"
+  ],
+  "statements": [
+    "^如祺"
+  ]
+}

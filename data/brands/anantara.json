@@ -1,0 +1,15 @@
+{
+  "name": "Anantara",
+  "zh": "安纳塔拉酒店",
+  "zhHant": "安納塔拉酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "度假酒店",
+  "domains": [
+    "anantara.com"
+  ],
+  "statements": [
+    "^ANANTARA\\b",
+    "^安纳塔拉酒店(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "United Arrows",
+  "zh": "United Arrows",
+  "zhHant": "United Arrows",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日本的服装",
+  "domains": [
+    "united-arrows.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^UNITED ?ARROWS\\b"
+  ]
+}

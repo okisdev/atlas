@@ -1,0 +1,16 @@
+{
+  "name": "Chu Kong Passenger",
+  "zh": "珠江客运",
+  "zhHant": "珠江客運",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "粤港澳的船票",
+  "domains": [
+    "cksp.com.hk",
+    "cotaijet.com"
+  ],
+  "statements": [
+    "^CHU ?KONG ?PASSENGER\\b",
+    "^珠江客运"
+  ]
+}

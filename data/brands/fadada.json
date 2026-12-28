@@ -1,0 +1,14 @@
+{
+  "name": "Fadada",
+  "zh": "法大大",
+  "zhHant": "法大大",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "电子签名",
+  "domains": [
+    "fadada.com"
+  ],
+  "statements": [
+    "^法大大"
+  ]
+}

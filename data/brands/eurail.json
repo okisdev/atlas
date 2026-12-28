@@ -1,0 +1,15 @@
+{
+  "name": "Eurail",
+  "zh": "Eurail",
+  "zhHant": "Eurail",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "欧洲的火车通票",
+  "aliases": [
+    "Interrail"
+  ],
+  "domains": [
+    "eurail.com",
+    "interrail.eu"
+  ]
+}

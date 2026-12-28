@@ -1,0 +1,14 @@
+{
+  "name": "GoFundMe",
+  "zh": "GoFundMe",
+  "zhHant": "GoFundMe",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "众筹捐款",
+  "domains": [
+    "gofundme.com"
+  ],
+  "statements": [
+    "^GOFUNDME"
+  ]
+}

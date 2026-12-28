@@ -1,0 +1,11 @@
+{
+  "name": "Yongqi",
+  "zh": "永琪",
+  "zhHant": "永琪",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "美容美发",
+  "statements": [
+    "^永琪美容"
+  ]
+}

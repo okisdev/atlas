@@ -1,0 +1,14 @@
+{
+  "name": "Manolo Blahnik",
+  "zh": "莫罗·伯拉尼克",
+  "zhHant": "莫羅·伯拉尼克",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "鞋履",
+  "domains": [
+    "manoloblahnik.com"
+  ],
+  "statements": [
+    "^MANOLO ?BLAHNIK\\b"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "AGL",
+  "zh": "AGL",
+  "zhHant": "AGL",
+  "owner": "agl-energy",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "澳大利亚的能源公司，兼营手机和宽带",
+  "aliases": [
+    "AGL Mobile",
+    "AGL Internet"
+  ],
+  "domains": [
+    "agl.com.au"
+  ]
+}

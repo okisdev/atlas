@@ -1,0 +1,14 @@
+{
+  "name": "Red Pocket",
+  "zh": "Red Pocket",
+  "zhHant": "Red Pocket",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的虚拟运营商",
+  "domains": [
+    "redpocket.com"
+  ],
+  "statements": [
+    "^RED ?POCKET\\b"
+  ]
+}

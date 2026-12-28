@@ -1,0 +1,14 @@
+{
+  "name": "Grailed",
+  "zh": "Grailed",
+  "zhHant": "Grailed",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手男装",
+  "domains": [
+    "grailed.com"
+  ],
+  "statements": [
+    "^GRAILED\\b"
+  ]
+}

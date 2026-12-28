@@ -1,0 +1,17 @@
+{
+  "name": "Chick-fil-A",
+  "zh": "福来鸡",
+  "zhHant": "福來雞",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的炸鸡汉堡",
+  "domains": [
+    "chick-fil-a.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CHICK-?FIL-?A"
+  ]
+}

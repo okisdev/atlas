@@ -1,0 +1,18 @@
+{
+  "name": "Nowwa Coffee",
+  "zh": "挪瓦咖啡",
+  "zhHant": "挪瓦咖啡",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "nowwa.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^NOWWA ?COFFEE\\b",
+    "^挪瓦咖啡"
+  ]
+}

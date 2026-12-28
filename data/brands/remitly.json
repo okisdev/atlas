@@ -1,0 +1,14 @@
+{
+  "name": "Remitly",
+  "zh": "Remitly",
+  "zhHant": "Remitly",
+  "category": "finance",
+  "type": "payment",
+  "about": "跨境汇款",
+  "domains": [
+    "remitly.com"
+  ],
+  "statements": [
+    "^REMITLY\\b"
+  ]
+}

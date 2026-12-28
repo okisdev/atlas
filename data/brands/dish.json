@@ -1,0 +1,14 @@
+{
+  "name": "DISH",
+  "zh": "DISH",
+  "zhHant": "DISH",
+  "category": "video",
+  "type": "streaming",
+  "about": "卫星电视",
+  "domains": [
+    "dish.com"
+  ],
+  "statements": [
+    "^DISH NET"
+  ]
+}

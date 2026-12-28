@@ -1,0 +1,15 @@
+{
+  "name": "Huggies",
+  "zh": "好奇",
+  "zhHant": "好奇",
+  "owner": "kimberly-clark",
+  "category": "shopping",
+  "type": "baby",
+  "about": "纸尿裤",
+  "domains": [
+    "huggies.com"
+  ],
+  "statements": [
+    "^HUGGIES"
+  ]
+}

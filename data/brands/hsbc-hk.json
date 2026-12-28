@@ -1,0 +1,13 @@
+{
+  "name": "HSBC Hong Kong",
+  "zh": "汇丰香港",
+  "zhHant": "滙豐香港",
+  "owner": "hsbc",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "hsbc",
+    "hsbc.com",
+    "hsbc.com.hk"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Red Star Macalline",
+  "zh": "红星美凯龙",
+  "zhHant": "紅星美凱龍",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "家居卖场",
+  "domains": [
+    "chinaredstar.com"
+  ],
+  "statements": [
+    "^RED ?STAR ?MACALLINE\\b",
+    "^红星美凯龙"
+  ]
+}

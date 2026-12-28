@@ -1,0 +1,17 @@
+{
+  "name": "Caltrain",
+  "zh": "Caltrain",
+  "zhHant": "Caltrain",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "旧金山湾区的火车",
+  "domains": [
+    "caltrain.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CALTRAIN"
+  ]
+}

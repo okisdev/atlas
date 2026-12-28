@@ -1,0 +1,14 @@
+{
+  "name": "GCash",
+  "zh": "GCash",
+  "zhHant": "GCash",
+  "category": "finance",
+  "type": "payment",
+  "about": "菲律宾的支付",
+  "domains": [
+    "gcash.com"
+  ],
+  "regions": [
+    "ph"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Railway",
+  "zh": "Railway",
+  "zhHant": "Railway",
+  "category": "cloud",
+  "type": "software",
+  "about": "应用托管",
+  "domains": [
+    "railway.app",
+    "railway.com"
+  ],
+  "statements": [
+    "^RAILWAY\\.APP"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Donglaishun",
+  "zh": "东来顺",
+  "zhHant": "東來順",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "涮羊肉",
+  "domains": [
+    "donglaishun.com"
+  ],
+  "statements": [
+    "^DONGLAISHUN\\b",
+    "^东来顺"
+  ]
+}

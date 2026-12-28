@@ -1,0 +1,14 @@
+{
+  "name": "Pechoin",
+  "zh": "百雀羚",
+  "zhHant": "百雀羚",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "pechoin.com"
+  ],
+  "statements": [
+    "^百雀羚"
+  ]
+}

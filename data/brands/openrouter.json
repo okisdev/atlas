@@ -1,0 +1,13 @@
+{
+  "name": "OpenRouter",
+  "zh": "OpenRouter",
+  "zhHant": "OpenRouter",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "openrouter.ai"
+  ],
+  "statements": [
+    "^OPENROUTER"
+  ]
+}

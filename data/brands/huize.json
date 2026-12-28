@@ -1,0 +1,14 @@
+{
+  "name": "Huize",
+  "zh": "慧择保险",
+  "zhHant": "慧擇保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "保险平台",
+  "domains": [
+    "huize.com"
+  ],
+  "statements": [
+    "^慧择保险"
+  ]
+}

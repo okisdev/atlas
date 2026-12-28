@@ -1,0 +1,18 @@
+{
+  "name": "Electrolux",
+  "zh": "伊莱克斯",
+  "zhHant": "伊萊克斯",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "瑞典的家电",
+  "domains": [
+    "electrolux.com"
+  ],
+  "regions": [
+    "se"
+  ],
+  "statements": [
+    "^ELECTROLUX\\b",
+    "^伊莱克斯"
+  ]
+}

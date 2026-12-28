@@ -1,0 +1,15 @@
+{
+  "name": "TelEm",
+  "zh": "TelEm",
+  "zhHant": "TelEm",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "荷属圣马丁的运营商",
+  "aliases": [
+    "TelCell",
+    "SMITCOMS"
+  ],
+  "domains": [
+    "telem.sx"
+  ]
+}

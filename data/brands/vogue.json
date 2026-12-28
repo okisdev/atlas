@@ -1,0 +1,19 @@
+{
+  "name": "Vogue",
+  "zh": "Vogue",
+  "zhHant": "Vogue",
+  "owner": "conde-nast",
+  "category": "news",
+  "type": "news",
+  "about": "时尚杂志",
+  "domains": [
+    "vogue.com",
+    "vogue.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^VOGUE (MAG|SUB)"
+  ]
+}

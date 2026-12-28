@@ -1,0 +1,17 @@
+{
+  "name": "Teleflora",
+  "zh": "Teleflora",
+  "zhHant": "Teleflora",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "美国的鲜花",
+  "domains": [
+    "teleflora.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TELEFLORA\\b"
+  ]
+}

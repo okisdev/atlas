@@ -1,0 +1,18 @@
+{
+  "name": "Xueqiu",
+  "zh": "雪球",
+  "zhHant": "雪球",
+  "category": "finance",
+  "type": "broker",
+  "about": "投资社区",
+  "aliases": [
+    "蛋卷基金"
+  ],
+  "domains": [
+    "danjuanfunds.com",
+    "xueqiu.com"
+  ],
+  "statements": [
+    "^雪球(基金|财经)"
+  ]
+}

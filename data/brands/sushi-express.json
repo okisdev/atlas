@@ -1,0 +1,23 @@
+{
+  "name": "Sushi Express",
+  "zh": "争鲜",
+  "zhHant": "爭鮮",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "回转寿司",
+  "aliases": [
+    "争鲜回转寿司"
+  ],
+  "domains": [
+    "sushiexpress.com.hk",
+    "sushiexpress.com.tw"
+  ],
+  "regions": [
+    "hk",
+    "tw"
+  ],
+  "statements": [
+    "^SUSHI EXPRESS",
+    "^争鲜"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "The Shilla",
+  "zh": "新罗酒店",
+  "zhHant": "新羅酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "韩国的酒店",
+  "domains": [
+    "shilla.net"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^(THE )?SHILLA (HOTEL|SEOUL|JEJU)"
+  ]
+}

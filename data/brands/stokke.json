@@ -1,0 +1,14 @@
+{
+  "name": "Stokke",
+  "zh": "思多嘉儿",
+  "zhHant": "思多嘉兒",
+  "category": "shopping",
+  "type": "baby",
+  "about": "婴儿车与餐椅",
+  "domains": [
+    "stokke.com"
+  ],
+  "statements": [
+    "^思多嘉儿"
+  ]
+}

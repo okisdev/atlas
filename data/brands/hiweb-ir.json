@@ -1,0 +1,15 @@
+{
+  "name": "HiWEB",
+  "zh": "HiWEB",
+  "zhHant": "HiWEB",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "伊朗的运营商",
+  "aliases": [
+    "Avacell",
+    "Dadeh Gostar Asr Novin"
+  ],
+  "domains": [
+    "hiweb.ir"
+  ]
+}

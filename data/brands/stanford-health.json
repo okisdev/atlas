@@ -1,0 +1,18 @@
+{
+  "name": "Stanford Health Care",
+  "zh": "斯坦福医疗",
+  "zhHant": "史丹福醫療",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "美国的医院",
+  "domains": [
+    "stanfordhealthcare.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^STANFORD ?HEALTH ?CARE\\b",
+    "^斯坦福医疗"
+  ]
+}

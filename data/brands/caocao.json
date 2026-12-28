@@ -1,0 +1,17 @@
+{
+  "name": "Caocao",
+  "zh": "曹操出行",
+  "zhHant": "曹操出行",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "网约车",
+  "domains": [
+    "caocaokeji.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^曹操(出行|专车)"
+  ]
+}

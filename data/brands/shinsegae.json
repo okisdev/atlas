@@ -1,0 +1,18 @@
+{
+  "name": "Shinsegae",
+  "zh": "韩国新世界百货",
+  "zhHant": "韓國新世界百貨",
+  "category": "shopping",
+  "type": "mall",
+  "about": "韩国的百货",
+  "domains": [
+    "shinsegae.com",
+    "ssg.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^SHINSEGAE(?! DUTY)"
+  ]
+}

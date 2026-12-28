@@ -1,0 +1,17 @@
+{
+  "name": "SingPost",
+  "zh": "新加坡邮政",
+  "zhHant": "新加坡郵政",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "新加坡的邮政",
+  "domains": [
+    "singpost.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^SINGPOST"
+  ]
+}

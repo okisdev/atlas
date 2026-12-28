@@ -1,0 +1,11 @@
+{
+  "name": "Green Tea Restaurant",
+  "zh": "绿茶餐厅",
+  "zhHant": "綠茶餐廳",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "江浙菜",
+  "statements": [
+    "^绿茶餐厅"
+  ]
+}

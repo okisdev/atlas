@@ -1,0 +1,16 @@
+{
+  "name": "Airtel Malawi",
+  "zh": "Airtel 马拉维",
+  "zhHant": "Airtel 馬拉維",
+  "owner": "airtel-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "马拉维的运营商",
+  "aliases": [
+    "Zain Malawi",
+    "Celtel Malawi"
+  ],
+  "domains": [
+    "airtel.mw"
+  ]
+}

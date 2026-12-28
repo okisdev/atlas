@@ -1,0 +1,20 @@
+{
+  "name": "Wangfujing",
+  "zh": "王府井集团",
+  "zhHant": "王府井集團",
+  "category": "shopping",
+  "type": "mall",
+  "about": "百货",
+  "aliases": [
+    "王府井百货"
+  ],
+  "domains": [
+    "wfj.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "(?:^王府井(百货|集团))(?!.*(停车|车场))"
+  ]
+}

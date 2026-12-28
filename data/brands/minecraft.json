@@ -1,0 +1,13 @@
+{
+  "name": "Minecraft",
+  "zh": "我的世界",
+  "zhHant": "我的世界",
+  "owner": "microsoft",
+  "category": "gaming",
+  "type": "gaming",
+  "domains": [
+    "minecraft.net",
+    "minecraftservices.com",
+    "mojang.com"
+  ]
+}

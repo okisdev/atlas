@@ -1,0 +1,14 @@
+{
+  "name": "Culligan",
+  "zh": "Culligan",
+  "zhHant": "Culligan",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "净水",
+  "domains": [
+    "culligan.com"
+  ],
+  "statements": [
+    "^CULLIGAN\\b"
+  ]
+}

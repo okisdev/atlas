@@ -1,0 +1,15 @@
+{
+  "name": "Bausch + Lomb",
+  "zh": "博士伦",
+  "zhHant": "博士倫",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "隐形眼镜",
+  "domains": [
+    "bausch.com"
+  ],
+  "statements": [
+    "^BAUSCH ?\\+ ?LOMB\\b",
+    "^博士伦"
+  ]
+}

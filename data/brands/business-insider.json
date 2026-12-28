@@ -1,0 +1,15 @@
+{
+  "name": "Business Insider",
+  "zh": "商业内幕",
+  "zhHant": "商業內幕",
+  "category": "news",
+  "type": "news",
+  "about": "商业新闻",
+  "domains": [
+    "businessinsider.com"
+  ],
+  "statements": [
+    "^BUSINESS ?INSIDER\\b",
+    "^商业内幕"
+  ]
+}

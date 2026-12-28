@@ -1,0 +1,16 @@
+{
+  "name": "Springer Nature",
+  "zh": "施普林格·自然",
+  "zhHant": "施普林格·自然",
+  "category": "shopping",
+  "type": "books",
+  "about": "学术出版",
+  "domains": [
+    "nature.com",
+    "springer.com",
+    "springernature.com"
+  ],
+  "statements": [
+    "^(SPRINGER|NATURE PUB)"
+  ]
+}

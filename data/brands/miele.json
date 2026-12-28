@@ -1,0 +1,16 @@
+{
+  "name": "Miele",
+  "zh": "美诺",
+  "zhHant": "美諾",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "德国的家电",
+  "domains": [
+    "miele.cn",
+    "miele.com"
+  ],
+  "regions": [
+    "de",
+    "cn"
+  ]
+}

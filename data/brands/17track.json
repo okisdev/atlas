@@ -1,0 +1,14 @@
+{
+  "name": "17TRACK",
+  "zh": "17TRACK",
+  "zhHant": "17TRACK",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递查询",
+  "domains": [
+    "17track.net"
+  ],
+  "statements": [
+    "^17TRACK\\b"
+  ]
+}

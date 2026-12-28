@@ -1,0 +1,15 @@
+{
+  "name": "Vodafone French Polynesia",
+  "zh": "Vodafone 法属波利尼西亚",
+  "zhHant": "Vodafone 法屬波利尼西亞",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "法属波利尼西亚的运营商",
+  "aliases": [
+    "Pacific Mobile Telecom",
+    "Vodafone Polynésie"
+  ],
+  "domains": [
+    "vodafone.pf"
+  ]
+}

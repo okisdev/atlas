@@ -1,0 +1,15 @@
+{
+  "name": "Jellycat",
+  "zh": "吉利猫",
+  "zhHant": "吉利貓",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "毛绒玩具",
+  "domains": [
+    "jellycat.com"
+  ],
+  "statements": [
+    "^JELLYCAT\\b",
+    "^吉利猫"
+  ]
+}

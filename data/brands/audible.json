@@ -1,0 +1,15 @@
+{
+  "name": "Audible",
+  "zh": "Audible",
+  "zhHant": "Audible",
+  "owner": "amazon",
+  "category": "video",
+  "type": "streaming",
+  "about": "亚马逊的有声书",
+  "domains": [
+    "audible.com"
+  ],
+  "statements": [
+    "^AUDIBLE"
+  ]
+}

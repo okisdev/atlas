@@ -1,0 +1,14 @@
+{
+  "name": "Tiger Sugar",
+  "zh": "老虎堂",
+  "zhHant": "老虎堂",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "奶茶",
+  "domains": [
+    "tigersugar.com"
+  ],
+  "statements": [
+    "^TIGER SUGAR"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Indiegogo",
+  "zh": "Indiegogo",
+  "zhHant": "Indiegogo",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "众筹",
+  "domains": [
+    "indiegogo.com"
+  ],
+  "statements": [
+    "^INDIEGOGO"
+  ]
+}

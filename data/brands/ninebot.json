@@ -1,0 +1,20 @@
+{
+  "name": "Segway-Ninebot",
+  "zh": "九号",
+  "zhHant": "九號",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "电动车与滑板车",
+  "aliases": [
+    "九号电动车",
+    "Segway"
+  ],
+  "domains": [
+    "ninebot.com",
+    "segway.com"
+  ],
+  "statements": [
+    "^(SEGWAY|NINEBOT)",
+    "^九号(电动|公司|科技|机器人)"
+  ]
+}

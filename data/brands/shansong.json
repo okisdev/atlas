@@ -1,0 +1,14 @@
+{
+  "name": "FlashEx",
+  "zh": "闪送",
+  "zhHant": "閃送",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "同城急送",
+  "domains": [
+    "ishansong.com"
+  ],
+  "statements": [
+    "^闪送"
+  ]
+}

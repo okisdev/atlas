@@ -1,0 +1,15 @@
+{
+  "name": "Bright Dairy",
+  "zh": "光明乳业",
+  "zhHant": "光明乳業",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "乳品",
+  "domains": [
+    "brightdairy.com"
+  ],
+  "statements": [
+    "^BRIGHT ?DAIRY\\b",
+    "^光明乳业"
+  ]
+}

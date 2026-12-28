@@ -1,0 +1,14 @@
+{
+  "name": "ISTV Uzbekistan",
+  "zh": "ISTV 乌兹别克斯坦",
+  "zhHant": "ISTV 烏茲別克",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌兹别克斯坦的宽带",
+  "aliases": [
+    "Inform-Service TV"
+  ],
+  "domains": [
+    "istv.uz"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Marisfrolg",
+  "zh": "玛丝菲尔",
+  "zhHant": "瑪絲菲爾",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "女装",
+  "domains": [
+    "marisfrolg.com"
+  ],
+  "statements": [
+    "^MARISFROLG\\b",
+    "^玛丝菲尔"
+  ]
+}

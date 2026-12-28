@@ -1,0 +1,16 @@
+{
+  "name": "Bulgari",
+  "zh": "宝格丽",
+  "zhHant": "寶格麗",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝",
+  "domains": [
+    "bulgari.com"
+  ],
+  "statements": [
+    "^BU?V?LGARI (?!HOTEL)",
+    "^宝格丽(?!酒店)"
+  ]
+}

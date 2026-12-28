@@ -1,0 +1,15 @@
+{
+  "name": "Holland America Line",
+  "zh": "荷美邮轮",
+  "zhHant": "荷美郵輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "hollandamerica.com"
+  ],
+  "statements": [
+    "^HOLLAND ?AMERICA ?LINE\\b",
+    "^荷美邮轮"
+  ]
+}

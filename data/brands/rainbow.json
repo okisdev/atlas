@@ -1,0 +1,21 @@
+{
+  "name": "Rainbow",
+  "zh": "天虹",
+  "zhHant": "天虹",
+  "category": "shopping",
+  "type": "mall",
+  "about": "百货商场",
+  "aliases": [
+    "天虹商场",
+    "TIANHONG"
+  ],
+  "domains": [
+    "rainbow.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "TIANHONG SHOPPING"
+  ]
+}

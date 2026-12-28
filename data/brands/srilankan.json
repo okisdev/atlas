@@ -1,0 +1,15 @@
+{
+  "name": "SriLankan Airlines",
+  "zh": "斯里兰卡航空",
+  "zhHant": "斯里蘭卡航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "srilankan.com"
+  ],
+  "statements": [
+    "^SRILANKAN ?AIRLINES\\b",
+    "^斯里兰卡航空"
+  ]
+}

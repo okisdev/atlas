@@ -1,0 +1,14 @@
+{
+  "name": "Nationwide",
+  "zh": "Nationwide",
+  "zhHant": "Nationwide",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的车险",
+  "domains": [
+    "nationwide.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

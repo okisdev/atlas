@@ -1,0 +1,23 @@
+{
+  "name": "Marriott",
+  "zh": "万豪",
+  "zhHant": "萬豪",
+  "owner": "marriott",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "aliases": [
+    "万豪国际"
+  ],
+  "domains": [
+    "marriott.com",
+    "marriott.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^MARRIOTT",
+    "^万豪"
+  ]
+}

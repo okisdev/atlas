@@ -1,0 +1,15 @@
+{
+  "name": "JD Health",
+  "zh": "京东健康",
+  "zhHant": "京東健康",
+  "owner": "jd",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "网上药房与问诊",
+  "domains": [
+    "jdhealth.com"
+  ],
+  "statements": [
+    "^京东(健康|大药房)"
+  ]
+}

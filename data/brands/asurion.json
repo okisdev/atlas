@@ -1,0 +1,14 @@
+{
+  "name": "Asurion",
+  "zh": "Asurion",
+  "zhHant": "Asurion",
+  "category": "finance",
+  "type": "insurance",
+  "about": "手机保险",
+  "domains": [
+    "asurion.com"
+  ],
+  "statements": [
+    "^ASURION"
+  ]
+}

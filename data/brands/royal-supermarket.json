@@ -1,0 +1,14 @@
+{
+  "name": "Royal Supermarket",
+  "zh": "来来超市",
+  "zhHant": "來來超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "澳门的超市",
+  "domains": [
+    "royalsupermarket.com.mo"
+  ],
+  "regions": [
+    "mo"
+  ]
+}

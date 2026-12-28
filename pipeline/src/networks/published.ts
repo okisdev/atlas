@@ -8,7 +8,7 @@ export function loadNetworks(directory: string, { fail }: Checks) {
   const networks = new Map<string, string[]>();
   if (!existsSync(directory)) return networks;
   for (const file of ['countries', 'services'].flatMap((kind) => readdirSync(join(directory, kind)).sort().map((name) => `${kind}/${name}`))) {
-    const where = `data/networks/${file}`;
+    const where = `data/generated/networks/${file}`;
     if (!file.endsWith('.txt')) {
       fail(`${where}: only .txt files belong here`);
       continue;

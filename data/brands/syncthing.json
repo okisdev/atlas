@@ -1,0 +1,9 @@
+{
+  "name": "Syncthing",
+  "zh": "Syncthing",
+  "zhHant": "Syncthing",
+  "category": "storage",
+  "domains": [
+    "syncthing.net"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Longfor Goyoo",
+  "zh": "冠寓",
+  "zhHant": "冠寓",
+  "owner": "longfor",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "龙湖的长租公寓",
+  "statements": [
+    "^(龙湖)?冠寓"
+  ]
+}

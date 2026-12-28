@@ -1,0 +1,15 @@
+{
+  "name": "Hilton Grand Vacations",
+  "zh": "希尔顿分时度假",
+  "zhHant": "希爾頓分時度假",
+  "owner": "hilton",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "分时度假",
+  "domains": [
+    "hiltongrandvacations.com"
+  ],
+  "statements": [
+    "^HILTON GRAND VAC"
+  ]
+}

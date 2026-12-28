@@ -1,0 +1,17 @@
+{
+  "name": "Orange Jordan",
+  "zh": "Orange 约旦",
+  "zhHant": "Orange 約旦",
+  "owner": "orange-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "约旦的运营商",
+  "aliases": [
+    "Jordan Telecom",
+    "MobileCom",
+    "Wanadoo Jordan"
+  ],
+  "domains": [
+    "orange.jo"
+  ]
+}

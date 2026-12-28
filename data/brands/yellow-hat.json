@@ -1,0 +1,17 @@
+{
+  "name": "Yellow Hat",
+  "zh": "Yellow Hat",
+  "zhHant": "Yellow Hat",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "日本的汽配",
+  "domains": [
+    "yellowhat.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^YELLOW ?HAT\\b"
+  ]
+}

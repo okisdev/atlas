@@ -1,0 +1,17 @@
+{
+  "name": "Shake Shack",
+  "zh": "昔客堡",
+  "zhHant": "昔客堡",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的汉堡",
+  "domains": [
+    "shakeshack.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SHAKE SHACK"
+  ]
+}

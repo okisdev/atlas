@@ -1,0 +1,15 @@
+{
+  "name": "TELBO",
+  "zh": "TELBO",
+  "zhHant": "TELBO",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "荷属加勒比区的运营商",
+  "aliases": [
+    "Telefonia Bonairiano",
+    "Kla Mobile"
+  ],
+  "domains": [
+    "telbo.net"
+  ]
+}

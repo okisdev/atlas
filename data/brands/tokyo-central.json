@@ -1,0 +1,17 @@
+{
+  "name": "Tokyo Central",
+  "zh": "Tokyo Central",
+  "zhHant": "Tokyo Central",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的日本超市",
+  "domains": [
+    "tokyocentral.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TOKYO ?CENTRAL\\b"
+  ]
+}

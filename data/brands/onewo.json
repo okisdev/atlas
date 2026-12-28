@@ -1,0 +1,18 @@
+{
+  "name": "Onewo",
+  "zh": "万物云",
+  "zhHant": "萬物雲",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "万科的物业",
+  "aliases": [
+    "万科物业"
+  ],
+  "domains": [
+    "onewo.com"
+  ],
+  "statements": [
+    "^万物云",
+    "^万科物业"
+  ]
+}

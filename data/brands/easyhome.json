@@ -1,0 +1,17 @@
+{
+  "name": "Easyhome",
+  "zh": "居然之家",
+  "zhHant": "居然之家",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "家居卖场",
+  "domains": [
+    "juran.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^居然之家"
+  ]
+}

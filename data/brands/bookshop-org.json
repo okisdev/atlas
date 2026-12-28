@@ -1,0 +1,14 @@
+{
+  "name": "Bookshop.org",
+  "zh": "Bookshop.org",
+  "zhHant": "Bookshop.org",
+  "category": "shopping",
+  "type": "books",
+  "about": "支持独立书店的电商",
+  "domains": [
+    "bookshop.org"
+  ],
+  "statements": [
+    "^BOOKSHOP\\.ORG\\b"
+  ]
+}

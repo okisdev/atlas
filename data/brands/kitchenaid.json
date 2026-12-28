@@ -1,0 +1,15 @@
+{
+  "name": "KitchenAid",
+  "zh": "凯膳怡",
+  "zhHant": "凱膳怡",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "厨房电器",
+  "domains": [
+    "kitchenaid.com"
+  ],
+  "statements": [
+    "^KITCHENAID\\b",
+    "^凯膳怡"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Lotte Hotels",
+  "zh": "乐天酒店",
+  "zhHant": "樂天酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "韩国的酒店",
+  "domains": [
+    "lottehotel.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^LOTTE HOTEL"
+  ]
+}

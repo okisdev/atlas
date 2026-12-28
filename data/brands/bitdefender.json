@@ -1,0 +1,14 @@
+{
+  "name": "Bitdefender",
+  "zh": "Bitdefender",
+  "zhHant": "Bitdefender",
+  "category": "productivity",
+  "type": "software",
+  "about": "杀毒",
+  "domains": [
+    "bitdefender.com"
+  ],
+  "statements": [
+    "^BITDEFENDER\\b"
+  ]
+}

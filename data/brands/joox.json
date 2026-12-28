@@ -1,0 +1,15 @@
+{
+  "name": "JOOX",
+  "zh": "JOOX",
+  "zhHant": "JOOX",
+  "owner": "tencent",
+  "category": "music",
+  "type": "streaming",
+  "about": "音乐",
+  "domains": [
+    "joox.com"
+  ],
+  "statements": [
+    "^JOOX\\b"
+  ]
+}

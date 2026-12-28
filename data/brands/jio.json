@@ -1,0 +1,18 @@
+{
+  "name": "Jio",
+  "zh": "Jio",
+  "zhHant": "Jio",
+  "owner": "reliance-industries",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "印度的运营商",
+  "aliases": [
+    "Reliance Jio",
+    "Reliance Jio Infocomm",
+    "JioFiber",
+    "JioAirFiber"
+  ],
+  "domains": [
+    "jio.com"
+  ]
+}

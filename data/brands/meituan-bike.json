@@ -1,0 +1,15 @@
+{
+  "name": "Meituan Bike",
+  "zh": "美团单车",
+  "zhHant": "美團單車",
+  "owner": "meituan",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "共享单车",
+  "aliases": [
+    "摩拜单车"
+  ],
+  "statements": [
+    "^(美团|摩拜)单车"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Massage Envy",
+  "zh": "Massage Envy",
+  "zhHant": "Massage Envy",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "美国的按摩",
+  "domains": [
+    "massageenvy.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^MASSAGE ?ENVY\\b"
+  ]
+}

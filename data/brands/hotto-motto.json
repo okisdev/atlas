@@ -1,0 +1,17 @@
+{
+  "name": "Hotto Motto",
+  "zh": "Hotto Motto",
+  "zhHant": "Hotto Motto",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "日本的便当",
+  "domains": [
+    "hottomotto.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^HOTTO ?MOTTO\\b"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Guangzhou Water",
+  "zh": "广州自来水",
+  "zhHant": "廣州自來水",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "广州的水务",
+  "domains": [
+    "gzwatersupply.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^GUANGZHOU ?WATER\\b",
+    "^广州自来水"
+  ]
+}

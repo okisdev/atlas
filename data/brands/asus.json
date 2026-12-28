@@ -1,0 +1,19 @@
+{
+  "name": "ASUS",
+  "zh": "华硕",
+  "zhHant": "華碩",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "电脑",
+  "domains": [
+    "asus.com",
+    "asus.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ASUS\\b",
+    "^华硕"
+  ]
+}

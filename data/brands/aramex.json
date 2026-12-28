@@ -1,0 +1,11 @@
+{
+  "name": "Aramex",
+  "zh": "Aramex",
+  "zhHant": "Aramex",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递",
+  "domains": [
+    "aramex.com"
+  ]
+}

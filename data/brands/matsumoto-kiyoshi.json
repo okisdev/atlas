@@ -1,0 +1,21 @@
+{
+  "name": "Matsumoto Kiyoshi",
+  "zh": "松本清",
+  "zhHant": "松本清",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "日本的药妆连锁",
+  "aliases": [
+    "マツモトキヨシ"
+  ],
+  "domains": [
+    "matsukiyo.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^MATSUMOTO ?KIYOSHI",
+    "マツモトキヨシ"
+  ]
+}

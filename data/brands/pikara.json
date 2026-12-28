@@ -1,0 +1,15 @@
+{
+  "name": "Pikara",
+  "zh": "Pikara",
+  "zhHant": "Pikara",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的虚拟运营商",
+  "aliases": [
+    "STNet",
+    "Pikara Mobile"
+  ],
+  "domains": [
+    "pikara.jp"
+  ]
+}

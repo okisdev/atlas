@@ -1,0 +1,14 @@
+{
+  "name": "Gandi",
+  "zh": "Gandi",
+  "zhHant": "Gandi",
+  "category": "cloud",
+  "type": "software",
+  "about": "域名",
+  "domains": [
+    "gandi.net"
+  ],
+  "statements": [
+    "^GANDI"
+  ]
+}

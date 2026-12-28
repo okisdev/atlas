@@ -1,0 +1,15 @@
+{
+  "name": "POLA",
+  "zh": "宝丽",
+  "zhHant": "寶麗",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "pola.co.jp",
+    "pola.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

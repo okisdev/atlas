@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Platforms/China.list": [
+      "DOMAIN-SUFFIX,zhipin.com",
+      "DOMAIN-SUFFIX,bosszhipin.com"
+    ]
+  }
+}

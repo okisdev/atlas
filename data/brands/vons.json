@@ -1,0 +1,18 @@
+{
+  "name": "Vons",
+  "zh": "Vons",
+  "zhHant": "Vons",
+  "owner": "albertsons",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国南加州的超市",
+  "domains": [
+    "vons.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^VONS\\b"
+  ]
+}

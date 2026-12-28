@@ -1,0 +1,15 @@
+{
+  "name": "Harley-Davidson",
+  "zh": "哈雷戴维森",
+  "zhHant": "哈雷戴維森",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "摩托车",
+  "domains": [
+    "harley-davidson.com"
+  ],
+  "statements": [
+    "^HARLEY-?DAV",
+    "^哈雷"
+  ]
+}

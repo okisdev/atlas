@@ -1,0 +1,17 @@
+{
+  "name": "CarGurus",
+  "zh": "CarGurus",
+  "zhHant": "CarGurus",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "美国的二手车",
+  "domains": [
+    "cargurus.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CARGURUS\\b"
+  ]
+}

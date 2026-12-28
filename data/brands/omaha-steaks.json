@@ -1,0 +1,14 @@
+{
+  "name": "Omaha Steaks",
+  "zh": "Omaha Steaks",
+  "zhHant": "Omaha Steaks",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "牛排",
+  "domains": [
+    "omahasteaks.com"
+  ],
+  "statements": [
+    "^OMAHA ?STEAKS\\b"
+  ]
+}

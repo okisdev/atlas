@@ -1,0 +1,16 @@
+{
+  "name": "Cellcom Israel",
+  "zh": "Cellcom 以色列",
+  "zhHant": "Cellcom 以色列",
+  "owner": "cellcom-il",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "以色列的运营商",
+  "aliases": [
+    "Netvision",
+    "013 Netvision"
+  ],
+  "domains": [
+    "cellcom.co.il"
+  ]
+}

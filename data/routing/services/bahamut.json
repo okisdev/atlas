@@ -1,0 +1,14 @@
+{
+  "subcategory": "streaming",
+  "region": "tw",
+  "routes": [
+    "DOMAIN-SUFFIX,bahamut.com.tw",
+    "DOMAIN-SUFFIX,gamer.com.tw"
+  ],
+  "lists": {
+    "Library/Media/Bahamut.list": [
+      "DOMAIN-SUFFIX,bahamut.com.tw",
+      "DOMAIN-SUFFIX,gamer.com.tw"
+    ]
+  }
+}

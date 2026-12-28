@@ -1,0 +1,12 @@
+{
+  "name": "Sunshine Chuxing",
+  "zh": "阳光出行",
+  "zhHant": "陽光出行",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "网约车",
+  "statements": [
+    "^SUNSHINE ?CHUXING\\b",
+    "^阳光出行"
+  ]
+}

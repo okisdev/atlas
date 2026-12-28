@@ -1,0 +1,15 @@
+{
+  "name": "58.com",
+  "zh": "58同城",
+  "zhHant": "58同城",
+  "owner": "58-group",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "分类信息",
+  "domains": [
+    "58.com"
+  ],
+  "statements": [
+    "^58同城"
+  ]
+}

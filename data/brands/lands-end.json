@@ -1,0 +1,17 @@
+{
+  "name": "Lands' End",
+  "zh": "Lands' End",
+  "zhHant": "Lands' End",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的服装",
+  "domains": [
+    "landsend.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LANDS'? END"
+  ]
+}

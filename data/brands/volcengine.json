@@ -1,0 +1,15 @@
+{
+  "name": "Volcano Engine",
+  "zh": "火山引擎",
+  "zhHant": "火山引擎",
+  "owner": "bytedance",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "vedcdnlb.com",
+    "volccdn.com",
+    "volcengine.com",
+    "volces.com",
+    "volcgslb.com"
+  ]
+}

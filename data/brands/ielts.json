@@ -1,0 +1,14 @@
+{
+  "name": "IELTS",
+  "zh": "雅思",
+  "zhHant": "雅思",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "英语考试",
+  "domains": [
+    "ielts.org"
+  ],
+  "statements": [
+    "^IELTS\\b"
+  ]
+}

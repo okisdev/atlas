@@ -1,0 +1,17 @@
+{
+  "name": "Buc-ee's",
+  "zh": "Buc-ee's",
+  "zhHant": "Buc-ee's",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "美国的便利店",
+  "domains": [
+    "buc-ees.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BUC-?EE"
+  ]
+}

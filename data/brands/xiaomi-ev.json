@@ -1,0 +1,11 @@
+{
+  "name": "Xiaomi EV",
+  "zh": "小米汽车",
+  "zhHant": "小米汽車",
+  "owner": "xiaomi",
+  "category": "lifestyle",
+  "type": "automaker",
+  "domains": [
+    "xiaomiev.com"
+  ]
+}

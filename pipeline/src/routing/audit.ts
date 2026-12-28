@@ -39,7 +39,7 @@ const candidates: [kind: string, pattern: RegExp][] = [
   ['telemetry', /^(telemetry|metrics|analytics|stats|track|tracker|tracking|collect|collector|beacon|crashlytics|report|log|logs|logging|pingback)$/],
 ];
 
-export function audit({ from, to, days, hosts }: Traffic, source: Source) {
+export function audit({ from, to, days, hosts }: Traffic, { directory, routing }: Pick<Source, 'directory' | 'routing'>) {
   if (!Number.isSafeInteger(from) || !Number.isSafeInteger(to) || from < 0 || to < from || to > 8.64e15 || to - from > 366 * day) {
     throw new Error('Invalid traffic window');
   }
@@ -49,11 +49,11 @@ export function audit({ from, to, days, hosts }: Traffic, source: Source) {
     throw new Error('Expected sample dates and host aggregates');
   }
 
-  const lists = source.lists.filter((list) => list.kind !== 'legacy');
+  const lists = routing.lists.filter((list) => list.kind !== 'legacy');
   const match = createHostMatcher(lists);
   const reject = new Set(lists.filter((list) => list.policy === 'reject').map((list) => list.path));
-  const protectedNames = new Set<string>(JSON.parse(source.protectedText).map(({ host }: { host: string }) => host));
-  const owners = new Map(source.catalog.services.flatMap(({ id, domains }) => domains.map((name) => [name, id])));
+  const protectedNames = new Set<string>(JSON.parse(routing.protectedText).map(({ host }: { host: string }) => host));
+  const owners = new Map(directory.brands.flatMap(({ id, domains }) => domains.map((name) => [name, id])));
   const rows = new Map<string, Row>();
   for (const entry of hosts) {
     const { host, rule, blocked, flows, bytes } = entry ?? {} as Partial<Traffic['hosts'][number]>;

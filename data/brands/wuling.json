@@ -1,0 +1,15 @@
+{
+  "name": "Wuling",
+  "zh": "五菱",
+  "zhHant": "五菱",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "sgmw.com.cn",
+    "wuling.com"
+  ],
+  "statements": [
+    "^(上汽通用)?五菱"
+  ]
+}

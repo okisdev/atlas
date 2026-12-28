@@ -1,0 +1,19 @@
+{
+  "name": "Calbee",
+  "zh": "卡乐比",
+  "zhHant": "卡樂比",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "薯片",
+  "domains": [
+    "calbee.co.jp",
+    "calbee.com.cn"
+  ],
+  "regions": [
+    "jp",
+    "cn"
+  ],
+  "statements": [
+    "^卡乐比"
+  ]
+}

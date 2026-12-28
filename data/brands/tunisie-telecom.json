@@ -1,0 +1,16 @@
+{
+  "name": "Tunisie Telecom",
+  "zh": "突尼斯电信",
+  "zhHant": "突尼西亞電信",
+  "owner": "tunisie-telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "突尼斯的运营商",
+  "aliases": [
+    "Tunicell",
+    "Société Nationale des Télécommunications"
+  ],
+  "domains": [
+    "tunisietelecom.tn"
+  ]
+}

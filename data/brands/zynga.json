@@ -1,0 +1,15 @@
+{
+  "name": "Zynga",
+  "zh": "Zynga",
+  "zhHant": "Zynga",
+  "owner": "take-two",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "手机游戏",
+  "domains": [
+    "zynga.com"
+  ],
+  "statements": [
+    "^ZYNGA"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "OpenRice",
+  "zh": "开饭喇",
+  "zhHant": "開飯喇",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "香港的餐厅点评",
+  "domains": [
+    "openrice.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^OPENRICE\\b",
+    "^开饭喇"
+  ]
+}

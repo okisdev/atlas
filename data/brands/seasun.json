@@ -1,0 +1,14 @@
+{
+  "name": "Seasun",
+  "zh": "西山居",
+  "zhHant": "西山居",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "剑网 3",
+  "domains": [
+    "xoyo.com"
+  ],
+  "statements": [
+    "^(珠海)?西山居"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Zuoyou Sofa",
+  "zh": "左右沙发",
+  "zhHant": "左右沙發",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "沙发",
+  "statements": [
+    "^ZUOYOU ?SOFA\\b",
+    "^左右沙发"
+  ]
+}

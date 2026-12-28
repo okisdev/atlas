@@ -1,0 +1,17 @@
+{
+  "name": "ORIX Rent a Car",
+  "zh": "欧力士租车",
+  "zhHant": "歐力士租車",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "日本的租车",
+  "domains": [
+    "car.orix.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ORIX (RENT|AUTO)"
+  ]
+}

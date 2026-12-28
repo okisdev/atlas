@@ -1,0 +1,14 @@
+{
+  "name": "Tempur-Pedic",
+  "zh": "泰普尔",
+  "zhHant": "泰普爾",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "床垫",
+  "domains": [
+    "tempurpedic.com"
+  ],
+  "statements": [
+    "^TEMPUR"
+  ]
+}

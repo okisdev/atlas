@@ -1,0 +1,14 @@
+{
+  "name": "36Kr",
+  "zh": "36 氪",
+  "zhHant": "36 氪",
+  "category": "news",
+  "type": "news",
+  "about": "科技新闻",
+  "aliases": [
+    "36氪"
+  ],
+  "domains": [
+    "36kr.com"
+  ]
+}

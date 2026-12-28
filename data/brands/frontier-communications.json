@@ -1,0 +1,14 @@
+{
+  "name": "Frontier Communications",
+  "zh": "Frontier Communications",
+  "zhHant": "Frontier Communications",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的宽带",
+  "domains": [
+    "frontier.com"
+  ],
+  "statements": [
+    "^FRONTIER COMM"
+  ]
+}

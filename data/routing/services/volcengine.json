@@ -1,0 +1,13 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,vedcdnlb.com",
+      "DOMAIN-SUFFIX,volcgslb.com"
+    ],
+    "Library/Platforms/ByteDance.list": [
+      "DOMAIN-SUFFIX,volccdn.com",
+      "DOMAIN-SUFFIX,volcengine.com",
+      "DOMAIN-SUFFIX,volces.com"
+    ]
+  }
+}

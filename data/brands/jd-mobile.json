@@ -1,0 +1,12 @@
+{
+  "name": "JD Mobile",
+  "zh": "京东通信",
+  "zhHant": "京東通信",
+  "owner": "jd",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "内地的虚拟运营商",
+  "domains": [
+    "mobile.jd.com"
+  ]
+}

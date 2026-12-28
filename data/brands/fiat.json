@@ -1,0 +1,12 @@
+{
+  "name": "Fiat",
+  "zh": "菲亚特",
+  "zhHant": "菲亞特",
+  "owner": "stellantis",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "fiat.com"
+  ]
+}

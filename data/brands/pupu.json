@@ -1,0 +1,17 @@
+{
+  "name": "Pupu",
+  "zh": "朴朴超市",
+  "zhHant": "樸樸超市",
+  "category": "shopping",
+  "type": "fresh-food",
+  "about": "即时生鲜",
+  "aliases": [
+    "朴朴"
+  ],
+  "domains": [
+    "pupumall.com"
+  ],
+  "statements": [
+    "^朴朴"
+  ]
+}

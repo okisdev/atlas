@@ -1,0 +1,23 @@
+{
+  "name": "State Grid",
+  "zh": "国家电网",
+  "zhHant": "國家電網",
+  "owner": "state-grid",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "中国大部分地区的电网",
+  "aliases": [
+    "网上国网"
+  ],
+  "domains": [
+    "95598.cn",
+    "sgcc.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^国家电网",
+    "^国网(?!智慧车)"
+  ]
+}

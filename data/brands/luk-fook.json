@@ -1,0 +1,15 @@
+{
+  "name": "Luk Fook",
+  "zh": "六福珠宝",
+  "zhHant": "六福珠寶",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝和黄金",
+  "domains": [
+    "lukfook.com"
+  ],
+  "statements": [
+    "^六福珠宝",
+    "^LUK ?FOOK"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Samyang",
+  "zh": "三养",
+  "zhHant": "三養",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "方便面",
+  "domains": [
+    "samyangfoods.com"
+  ],
+  "statements": [
+    "^SAMYANG\\b"
+  ]
+}

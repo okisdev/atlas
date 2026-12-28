@@ -1,0 +1,19 @@
+{
+  "name": "IKEA",
+  "zh": "宜家",
+  "zhHant": "宜家",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "家具和家居用品",
+  "aliases": [
+    "宜家家居"
+  ],
+  "domains": [
+    "ikea.cn",
+    "ikea.com"
+  ],
+  "statements": [
+    "宜家(家居|电子商务|$)",
+    "^IKEA"
+  ]
+}

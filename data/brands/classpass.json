@@ -1,0 +1,14 @@
+{
+  "name": "ClassPass",
+  "zh": "ClassPass",
+  "zhHant": "ClassPass",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "健身课通票",
+  "domains": [
+    "classpass.com"
+  ],
+  "statements": [
+    "^CLASSPASS"
+  ]
+}

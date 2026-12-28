@@ -1,0 +1,17 @@
+{
+  "name": "Nice Group",
+  "zh": "纳爱斯",
+  "zhHant": "納愛斯",
+  "category": "shopping",
+  "type": "household",
+  "about": "雕牌等日化",
+  "aliases": [
+    "雕牌"
+  ],
+  "domains": [
+    "cnnice.com"
+  ],
+  "statements": [
+    "^纳爱斯"
+  ]
+}

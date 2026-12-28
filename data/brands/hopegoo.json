@@ -1,0 +1,15 @@
+{
+  "name": "HopeGoo",
+  "zh": "HopeGoo",
+  "zhHant": "HopeGoo",
+  "owner": "tongcheng",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "同程在香港的预订平台",
+  "domains": [
+    "hopegoo.com"
+  ],
+  "statements": [
+    "^HOPEGOO"
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Amazon",
+  "zh": "亚马逊",
+  "zhHant": "亞馬遜",
+  "owner": "amazon",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "综合电商",
+  "domains": [
+    "amazon.co.jp",
+    "amazon.co.uk",
+    "amazon.com",
+    "amazon.dev",
+    "media-amazon.com",
+    "ssl-images-amazon.com"
+  ],
+  "regions": [
+    "jp",
+    "gb"
+  ],
+  "statements": [
+    "^AMAZON\\b(?! PHARM)"
+  ]
+}

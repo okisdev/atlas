@@ -1,0 +1,17 @@
+{
+  "name": "DOCOMO PACIFIC",
+  "zh": "DOCOMO PACIFIC",
+  "zhHant": "DOCOMO PACIFIC",
+  "owner": "ntt",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "关岛、北马里亚纳群岛的运营商",
+  "aliases": [
+    "Guamcell",
+    "MCV Broadband",
+    "Guam Cablevision"
+  ],
+  "domains": [
+    "docomopacific.com"
+  ]
+}

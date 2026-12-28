@@ -1,0 +1,15 @@
+{
+  "name": "LA Metro",
+  "zh": "洛杉矶地铁",
+  "zhHant": "洛杉磯地鐵",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "洛杉矶地铁和巴士",
+  "domains": [
+    "metro.net",
+    "taptogo.net"
+  ],
+  "statements": [
+    "^TAP ?(LA|TO GO)"
+  ]
+}

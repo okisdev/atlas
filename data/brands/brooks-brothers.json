@@ -1,0 +1,15 @@
+{
+  "name": "Brooks Brothers",
+  "zh": "布克兄弟",
+  "zhHant": "布克兄弟",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "brooksbrothers.com"
+  ],
+  "statements": [
+    "^BROOKS ?BROTHERS\\b",
+    "^布克兄弟"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Mega MGC Coffee",
+  "zh": "Mega MGC Coffee",
+  "zhHant": "Mega MGC Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "韩国的咖啡",
+  "domains": [
+    "mega-mgccoffee.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^MEGA ?MGC ?COFFEE\\b"
+  ]
+}

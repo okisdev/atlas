@@ -1,0 +1,14 @@
+{
+  "name": "99Bill",
+  "zh": "快钱",
+  "zhHant": "快錢",
+  "category": "finance",
+  "type": "payment",
+  "about": "收单",
+  "domains": [
+    "99bill.com"
+  ],
+  "statements": [
+    "^快钱支付"
+  ]
+}

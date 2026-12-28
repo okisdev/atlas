@@ -1,0 +1,15 @@
+{
+  "name": "csl",
+  "zh": "csl",
+  "zhHant": "csl",
+  "owner": "pccw",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港电讯的手机服务",
+  "domains": [
+    "hkcsl.com"
+  ],
+  "statements": [
+    "^CSL (MOBILE|HK|HONG)"
+  ]
+}

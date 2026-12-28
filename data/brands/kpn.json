@@ -1,0 +1,17 @@
+{
+  "name": "KPN",
+  "zh": "KPN",
+  "zhHant": "KPN",
+  "owner": "kpn",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "荷兰的运营商",
+  "aliases": [
+    "KPN Mobile",
+    "Telfort",
+    "XS4ALL"
+  ],
+  "domains": [
+    "kpn.com"
+  ]
+}

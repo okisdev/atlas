@@ -1,0 +1,15 @@
+{
+  "name": "SenseTime",
+  "zh": "商汤",
+  "zhHant": "商湯",
+  "category": "ai",
+  "type": "ai",
+  "about": "大模型",
+  "domains": [
+    "sensenova.cn",
+    "sensetime.com"
+  ],
+  "statements": [
+    "^商汤"
+  ]
+}

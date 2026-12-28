@@ -1,0 +1,14 @@
+{
+  "name": "HubSpot",
+  "zh": "HubSpot",
+  "zhHant": "HubSpot",
+  "category": "productivity",
+  "type": "software",
+  "about": "客户管理",
+  "domains": [
+    "hubspot.com"
+  ],
+  "statements": [
+    "^HUBSPOT"
+  ]
+}

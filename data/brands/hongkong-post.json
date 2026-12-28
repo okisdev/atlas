@@ -1,0 +1,17 @@
+{
+  "name": "Hongkong Post",
+  "zh": "香港邮政",
+  "zhHant": "香港郵政",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "邮政",
+  "domains": [
+    "hongkongpost.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HONG ?KONG POST"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Tigo Guatemala",
+  "zh": "Tigo 危地马拉",
+  "zhHant": "Tigo 危地馬拉",
+  "owner": "millicom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "危地马拉的运营商",
+  "aliases": [
+    "Comcel",
+    "Navega"
+  ],
+  "domains": [
+    "tigo.com.gt"
+  ]
+}

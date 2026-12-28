@@ -1,0 +1,11 @@
+{
+  "name": "Houzz",
+  "zh": "Houzz",
+  "zhHant": "Houzz",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "装修设计平台",
+  "domains": [
+    "houzz.com"
+  ]
+}

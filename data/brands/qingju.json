@@ -1,0 +1,14 @@
+{
+  "name": "Qingju",
+  "zh": "青桔",
+  "zhHant": "青桔",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "滴滴的共享单车",
+  "aliases": [
+    "青桔单车"
+  ],
+  "statements": [
+    "^青桔"
+  ]
+}

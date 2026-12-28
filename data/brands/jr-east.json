@@ -1,0 +1,18 @@
+{
+  "name": "JR East",
+  "zh": "JR东日本",
+  "zhHant": "JR東日本",
+  "owner": "jr-east",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本铁路和西瓜卡",
+  "domains": [
+    "jreast.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^MOBILE ?SUICA"
+  ]
+}

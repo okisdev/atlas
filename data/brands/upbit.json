@@ -1,0 +1,14 @@
+{
+  "name": "Upbit",
+  "zh": "Upbit",
+  "zhHant": "Upbit",
+  "category": "finance",
+  "type": "crypto",
+  "about": "韩国的交易所",
+  "domains": [
+    "upbit.com"
+  ],
+  "regions": [
+    "kr"
+  ]
+}

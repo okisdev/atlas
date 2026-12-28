@@ -1,0 +1,14 @@
+{
+  "name": "Tumi",
+  "zh": "途明",
+  "zhHant": "途明",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "行李箱",
+  "domains": [
+    "tumi.com"
+  ],
+  "statements": [
+    "^TUMI\\b"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Xigua Video",
+  "zh": "西瓜视频",
+  "zhHant": "西瓜視頻",
+  "owner": "bytedance",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "bdxiguastatic.com",
+    "bdxiguavod.com",
+    "ixigua.com"
+  ]
+}

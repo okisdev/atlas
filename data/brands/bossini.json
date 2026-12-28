@@ -1,0 +1,17 @@
+{
+  "name": "bossini",
+  "zh": "堡狮龙",
+  "zhHant": "堡獅龍",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "香港的服装",
+  "domains": [
+    "bossini.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^BOSSINI"
+  ]
+}

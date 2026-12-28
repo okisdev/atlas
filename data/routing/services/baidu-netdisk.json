@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "Library/Direct/Download.list": [
+      "DOMAIN-SUFFIX,baidupcs.com",
+      "DOMAIN-SUFFIX,pan.baidu.com"
+    ],
+    "Library/Platforms/Baidu.list": [
+      "DOMAIN-SUFFIX,baidupcs.com"
+    ]
+  }
+}

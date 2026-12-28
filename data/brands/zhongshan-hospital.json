@@ -1,0 +1,18 @@
+{
+  "name": "Zhongshan Hospital",
+  "zh": "复旦大学附属中山医院",
+  "zhHant": "復旦大學附屬中山醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "公立医院",
+  "domains": [
+    "zs-hospital.sh.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ZHONGSHAN ?HOSPITAL\\b",
+    "^复旦大学附属中山医院"
+  ]
+}

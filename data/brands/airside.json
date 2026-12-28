@@ -1,0 +1,14 @@
+{
+  "name": "AIRSIDE",
+  "zh": "AIRSIDE",
+  "zhHant": "AIRSIDE",
+  "category": "shopping",
+  "type": "mall",
+  "about": "香港的商场",
+  "domains": [
+    "airside.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

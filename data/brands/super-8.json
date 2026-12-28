@@ -1,0 +1,13 @@
+{
+  "name": "Super 8",
+  "zh": "速 8 酒店",
+  "zhHant": "速 8 酒店",
+  "owner": "wyndham",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "温德姆旗下的经济酒店",
+  "statements": [
+    "^SUPER 8\\b",
+    "^速8(?!.*(停车|车场))"
+  ]
+}

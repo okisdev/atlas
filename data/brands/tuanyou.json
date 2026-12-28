@@ -1,0 +1,11 @@
+{
+  "name": "Tuanyou",
+  "zh": "团油",
+  "zhHant": "團油",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "聚合加油",
+  "statements": [
+    "^团油"
+  ]
+}

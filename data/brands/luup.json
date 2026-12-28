@@ -1,0 +1,17 @@
+{
+  "name": "LUUP",
+  "zh": "LUUP",
+  "zhHant": "LUUP",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "日本的滑板车",
+  "domains": [
+    "luup.sc"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^LUUP\\b"
+  ]
+}

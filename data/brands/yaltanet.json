@@ -1,0 +1,17 @@
+{
+  "name": "YaltaNet",
+  "zh": "YaltaNet",
+  "zhHant": "YaltaNet",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌克兰的宽带",
+  "aliases": [
+    "ЯлтаНет"
+  ],
+  "domains": [
+    "yaltanet.ru"
+  ],
+  "regions": [
+    "ru"
+  ]
+}

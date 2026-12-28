@@ -1,0 +1,15 @@
+{
+  "name": "Hotwire",
+  "zh": "Hotwire",
+  "zhHant": "Hotwire",
+  "owner": "expedia-group",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "机酒预订",
+  "domains": [
+    "hotwire.com"
+  ],
+  "statements": [
+    "^HOTWIRE(?! COMMUNICATIONS)"
+  ]
+}

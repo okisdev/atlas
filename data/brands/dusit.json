@@ -1,0 +1,18 @@
+{
+  "name": "Dusit Hotels",
+  "zh": "都喜酒店",
+  "zhHant": "都喜酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "泰国的酒店",
+  "domains": [
+    "dusit.com"
+  ],
+  "regions": [
+    "th"
+  ],
+  "statements": [
+    "^DUSIT ?HOTELS\\b",
+    "^都喜酒店(?!.*(停车|车场))"
+  ]
+}

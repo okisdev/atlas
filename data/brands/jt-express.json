@@ -1,0 +1,21 @@
+{
+  "name": "J&T Express",
+  "zh": "极兔速递",
+  "zhHant": "極兔速遞",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递",
+  "aliases": [
+    "极兔"
+  ],
+  "domains": [
+    "jtexpress.com",
+    "jtexpress.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^极兔"
+  ]
+}

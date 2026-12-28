@@ -1,0 +1,17 @@
+{
+  "name": "Halfords",
+  "zh": "Halfords",
+  "zhHant": "Halfords",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "英国的汽配",
+  "domains": [
+    "halfords.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^HALFORDS\\b"
+  ]
+}

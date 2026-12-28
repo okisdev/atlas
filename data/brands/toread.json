@@ -1,0 +1,17 @@
+{
+  "name": "Toread",
+  "zh": "探路者",
+  "zhHant": "探路者",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "户外装备",
+  "domains": [
+    "toread.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^探路者(官方|控股)"
+  ]
+}

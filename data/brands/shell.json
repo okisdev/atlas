@@ -1,0 +1,21 @@
+{
+  "name": "Shell",
+  "zh": "壳牌",
+  "zhHant": "殼牌",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油和充电",
+  "domains": [
+    "shell.com",
+    "shell.com.cn",
+    "shell.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^SHELL\\b",
+    "壳牌"
+  ]
+}

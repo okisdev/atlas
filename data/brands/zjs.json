@@ -1,0 +1,18 @@
+{
+  "name": "ZJS Express",
+  "zh": "宅急送",
+  "zhHant": "宅急送",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递",
+  "domains": [
+    "zjs.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ZJS ?EXPRESS\\b",
+    "^宅急送"
+  ]
+}

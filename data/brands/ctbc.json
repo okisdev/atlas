@@ -1,0 +1,15 @@
+{
+  "name": "CTBC Bank",
+  "zh": "中国信托银行",
+  "zhHant": "中國信託銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "台湾的银行",
+  "domains": [
+    "ctbcbank.com"
+  ],
+  "statements": [
+    "^CTBC ?BANK\\b",
+    "^中国信托银行"
+  ]
+}

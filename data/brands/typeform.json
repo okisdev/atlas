@@ -1,0 +1,14 @@
+{
+  "name": "Typeform",
+  "zh": "Typeform",
+  "zhHant": "Typeform",
+  "category": "productivity",
+  "type": "software",
+  "about": "表单",
+  "domains": [
+    "typeform.com"
+  ],
+  "statements": [
+    "^TYPEFORM"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Aegean Airlines",
+  "zh": "爱琴海航空",
+  "zhHant": "愛琴海航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "希腊的航空公司",
+  "domains": [
+    "aegeanair.com"
+  ]
+}

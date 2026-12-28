@@ -1,0 +1,21 @@
+{
+  "name": "National Healthcare Security Administration",
+  "zh": "国家医保局",
+  "zhHant": "國家醫保局",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "医保",
+  "aliases": [
+    "国家医保服务平台"
+  ],
+  "domains": [
+    "nhsa.gov.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^NATIONAL ?HEALTHCARE ?SECURITY ?ADMINISTRATION\\b",
+    "^国家医保局"
+  ]
+}

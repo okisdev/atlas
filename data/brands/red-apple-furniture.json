@@ -1,0 +1,18 @@
+{
+  "name": "Red Apple Furniture",
+  "zh": "红苹果家具",
+  "zhHant": "紅蘋果傢俱",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "家具",
+  "domains": [
+    "redapple.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^RED ?APPLE ?FURNITURE\\b",
+    "^红苹果家具"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Pure K",
+  "zh": "纯 K",
+  "zhHant": "純 K",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "KTV",
+  "aliases": [
+    "纯K"
+  ],
+  "statements": [
+    "^纯K"
+  ]
+}

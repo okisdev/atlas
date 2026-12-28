@@ -1,0 +1,15 @@
+{
+  "name": "Star Charge",
+  "zh": "星星充电",
+  "zhHant": "星星充電",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "充电网络",
+  "domains": [
+    "starcharge.com"
+  ],
+  "statements": [
+    "^星星充电",
+    "^万帮"
+  ]
+}

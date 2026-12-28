@@ -1,0 +1,15 @@
+{
+  "name": "Telia Sweden",
+  "zh": "Telia 瑞典",
+  "zhHant": "Telia 瑞典",
+  "owner": "telia-company",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "瑞典的运营商",
+  "aliases": [
+    "Telia Sverige"
+  ],
+  "domains": [
+    "telia.se"
+  ]
+}

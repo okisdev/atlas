@@ -1,0 +1,15 @@
+{
+  "name": "Zhengxin Chicken",
+  "zh": "正新鸡排",
+  "zhHant": "正新雞排",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "鸡排",
+  "domains": [
+    "zhengxinfood.com"
+  ],
+  "statements": [
+    "^ZHENGXIN ?CHICKEN\\b",
+    "^正新鸡排"
+  ]
+}

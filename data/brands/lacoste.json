@@ -1,0 +1,19 @@
+{
+  "name": "Lacoste",
+  "zh": "法国鳄鱼",
+  "zhHant": "法國鱷魚",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "lacoste.com",
+    "lacoste.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LACOSTE\\b",
+    "^法国鳄鱼"
+  ]
+}

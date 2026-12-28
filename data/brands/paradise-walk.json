@@ -1,0 +1,12 @@
+{
+  "name": "Paradise Walk",
+  "zh": "龙湖天街",
+  "zhHant": "龍湖天街",
+  "owner": "longfor",
+  "category": "shopping",
+  "type": "mall",
+  "about": "龙湖的商场",
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*天街$"
+  ]
+}

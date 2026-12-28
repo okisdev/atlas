@@ -1,0 +1,11 @@
+{
+  "name": "NVIDIA NIM",
+  "zh": "NVIDIA NIM",
+  "zhHant": "NVIDIA NIM",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "build.nvidia.com",
+    "integrate.api.nvidia.com"
+  ]
+}

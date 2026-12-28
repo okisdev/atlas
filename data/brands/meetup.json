@@ -1,0 +1,14 @@
+{
+  "name": "Meetup",
+  "zh": "Meetup",
+  "zhHant": "Meetup",
+  "category": "social",
+  "type": "social",
+  "about": "线下活动",
+  "domains": [
+    "meetup.com"
+  ],
+  "statements": [
+    "^MEETUP"
+  ]
+}

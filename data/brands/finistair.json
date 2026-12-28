@@ -1,0 +1,11 @@
+{
+  "name": "Finist'air",
+  "zh": "Finist'air",
+  "zhHant": "Finist'air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "法国的航空公司",
+  "domains": [
+    "finistair.fr"
+  ]
+}

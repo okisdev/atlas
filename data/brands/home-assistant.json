@@ -1,0 +1,9 @@
+{
+  "name": "Home Assistant",
+  "zh": "Home Assistant",
+  "zhHant": "Home Assistant",
+  "category": "platform",
+  "domains": [
+    "home-assistant.io"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Fireflies.ai",
+  "zh": "Fireflies.ai",
+  "zhHant": "Fireflies.ai",
+  "category": "productivity",
+  "type": "software",
+  "about": "会议记录",
+  "domains": [
+    "fireflies.ai"
+  ],
+  "statements": [
+    "^FIREFLIES\\.AI\\b"
+  ]
+}

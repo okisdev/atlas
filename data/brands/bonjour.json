@@ -1,0 +1,17 @@
+{
+  "name": "Bonjour",
+  "zh": "卓悦",
+  "zhHant": "卓悅",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "香港的化妆品连锁",
+  "domains": [
+    "bonjourhk.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^BONJOUR (COS|HK|HONG)"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Avène",
+  "zh": "雅漾",
+  "zhHant": "雅漾",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "avene.com",
+    "aveneusa.com"
+  ],
+  "statements": [
+    "^AV[EÈ]NE",
+    "^雅漾"
+  ]
+}

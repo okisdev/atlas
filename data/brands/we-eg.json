@@ -1,0 +1,15 @@
+{
+  "name": "WE Egypt",
+  "zh": "埃及电信",
+  "zhHant": "埃及電信",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "埃及的运营商",
+  "aliases": [
+    "Telecom Egypt",
+    "TE Data"
+  ],
+  "domains": [
+    "te.eg"
+  ]
+}

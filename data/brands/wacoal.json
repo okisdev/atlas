@@ -1,0 +1,18 @@
+{
+  "name": "Wacoal",
+  "zh": "华歌尔",
+  "zhHant": "華歌爾",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣",
+  "domains": [
+    "wacoal.com",
+    "wacoal.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^华歌尔"
+  ]
+}

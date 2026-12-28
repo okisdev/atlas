@@ -1,0 +1,17 @@
+{
+  "name": "Yonghui",
+  "zh": "永辉超市",
+  "zhHant": "永輝超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "连锁超市",
+  "domains": [
+    "yonghui.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^永辉超市"
+  ]
+}

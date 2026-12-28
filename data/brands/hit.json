@@ -1,0 +1,18 @@
+{
+  "name": "Harbin Institute of Technology",
+  "zh": "哈尔滨工业大学",
+  "zhHant": "哈爾濱工業大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "hit.edu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HARBIN ?INSTITUTE ?OF ?TECHNOLOGY\\b",
+    "^哈尔滨工业大学(?!.*(出版|医院|附属))"
+  ]
+}

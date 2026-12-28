@@ -1,0 +1,11 @@
+{
+  "name": "Surf Air",
+  "zh": "Surf Air",
+  "zhHant": "Surf Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的航空公司",
+  "domains": [
+    "surfair.com"
+  ]
+}

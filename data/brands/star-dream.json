@@ -1,0 +1,15 @@
+{
+  "name": "StarDream Cruises",
+  "zh": "星梦邮轮",
+  "zhHant": "星夢郵輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "stardreamcruises.com"
+  ],
+  "statements": [
+    "^STARDREAM ?CRUISES\\b",
+    "^星梦邮轮"
+  ]
+}

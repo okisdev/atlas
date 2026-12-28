@@ -1,0 +1,22 @@
+{
+  "name": "Kweichow Moutai",
+  "zh": "贵州茅台",
+  "zhHant": "貴州茅台",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "白酒",
+  "aliases": [
+    "茅台"
+  ],
+  "domains": [
+    "moutai.com.cn",
+    "moutaichina.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^(贵州)?茅台(?!镇)",
+    "^i茅台"
+  ]
+}

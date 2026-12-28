@@ -1,0 +1,17 @@
+{
+  "name": "RTHK",
+  "zh": "香港电台",
+  "zhHant": "香港電台",
+  "category": "news",
+  "type": "news",
+  "about": "香港的公共广播",
+  "domains": [
+    "rthk.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^香港电台"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "PizzaExpress",
+  "zh": "PizzaExpress",
+  "zhHant": "PizzaExpress",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "披萨",
+  "domains": [
+    "pizzaexpress.com",
+    "pizzaexpress.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^PIZZA ?EXPRESS"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Zhubajie",
+  "zh": "猪八戒网",
+  "zhHant": "豬八戒網",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "外包平台",
+  "domains": [
+    "zbj.com"
+  ],
+  "statements": [
+    "^ZHUBAJIE\\b",
+    "^猪八戒网"
+  ]
+}

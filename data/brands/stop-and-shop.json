@@ -1,0 +1,18 @@
+{
+  "name": "Stop & Shop",
+  "zh": "Stop & Shop",
+  "zhHant": "Stop & Shop",
+  "owner": "ahold-delhaize",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的超市",
+  "domains": [
+    "stopandshop.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^STOP (&|AND) SHOP"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "Postal Savings Bank of China",
+  "zh": "邮储银行",
+  "zhHant": "郵儲銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "psbc.com"
+  ]
+}

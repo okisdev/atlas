@@ -1,0 +1,18 @@
+{
+  "name": "Charles & Keith",
+  "zh": "小 CK",
+  "zhHant": "小 CK",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "鞋包",
+  "domains": [
+    "charleskeith.cn",
+    "charleskeith.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CHARLES ?(&|AND) ?KEITH"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "HLA",
+  "zh": "海澜之家",
+  "zhHant": "海瀾之家",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "男装",
+  "domains": [
+    "hla.com"
+  ],
+  "statements": [
+    "^海澜之家"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Air India",
+  "zh": "印度航空",
+  "zhHant": "印度航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "airindia.com"
+  ],
+  "statements": [
+    "^AIR ?INDIA\\b(?! ?EXPRESS)",
+    "^印度航空"
+  ]
+}

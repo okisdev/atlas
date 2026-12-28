@@ -1,0 +1,14 @@
+{
+  "name": "Codecademy",
+  "zh": "Codecademy",
+  "zhHant": "Codecademy",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "编程课程",
+  "domains": [
+    "codecademy.com"
+  ],
+  "statements": [
+    "^CODECADEMY\\b"
+  ]
+}

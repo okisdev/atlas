@@ -1,0 +1,8 @@
+{
+  "subcategory": "bank",
+  "region": "cn",
+  "routes": [
+    "DOMAIN-SUFFIX,cgbchina.com.cn",
+    "DOMAIN-SUFFIX,95508.com"
+  ]
+}

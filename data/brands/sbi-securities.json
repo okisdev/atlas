@@ -1,0 +1,17 @@
+{
+  "name": "SBI Securities",
+  "zh": "SBI 证券",
+  "zhHant": "SBI 證券",
+  "category": "finance",
+  "type": "broker",
+  "about": "日本的券商",
+  "domains": [
+    "sbisec.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^SBI ?SECURITIES\\b"
+  ]
+}

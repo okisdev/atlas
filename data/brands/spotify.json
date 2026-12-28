@@ -1,0 +1,17 @@
+{
+  "name": "Spotify",
+  "zh": "Spotify",
+  "zhHant": "Spotify",
+  "category": "music",
+  "type": "streaming",
+  "domains": [
+    "pscdn.co",
+    "scdn.co",
+    "spotify.com",
+    "spotifycdn.com",
+    "spotilocal.com"
+  ],
+  "statements": [
+    "^SPOTIFY"
+  ]
+}

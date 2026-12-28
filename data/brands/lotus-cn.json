@@ -1,0 +1,12 @@
+{
+  "name": "Lotus Supercenter",
+  "zh": "卜蜂莲花",
+  "zhHant": "卜蜂蓮花",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "大卖场",
+  "statements": [
+    "^LOTUS ?SUPERCENTER\\b",
+    "^卜蜂莲花"
+  ]
+}

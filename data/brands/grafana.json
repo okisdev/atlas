@@ -1,0 +1,15 @@
+{
+  "name": "Grafana",
+  "zh": "Grafana",
+  "zhHant": "Grafana",
+  "category": "developer",
+  "type": "software",
+  "about": "监控",
+  "domains": [
+    "grafana.com",
+    "grafana.net"
+  ],
+  "statements": [
+    "^GRAFANA"
+  ]
+}

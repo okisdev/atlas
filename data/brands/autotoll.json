@@ -1,0 +1,17 @@
+{
+  "name": "Autotoll",
+  "zh": "快易通",
+  "zhHant": "快易通",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "香港的隧道费",
+  "domains": [
+    "autotoll.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^AUTOTOLL"
+  ]
+}

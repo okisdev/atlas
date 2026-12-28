@@ -1,0 +1,14 @@
+{
+  "name": "Ducati",
+  "zh": "杜卡迪",
+  "zhHant": "杜卡迪",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "摩托车",
+  "domains": [
+    "ducati.com"
+  ],
+  "statements": [
+    "^DUCATI"
+  ]
+}

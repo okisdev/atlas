@@ -1,0 +1,15 @@
+{
+  "name": "Mytheresa",
+  "zh": "美衣锦",
+  "zhHant": "美衣錦",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品电商",
+  "domains": [
+    "mytheresa.com"
+  ],
+  "statements": [
+    "^MYTHERESA\\b",
+    "^美衣锦"
+  ]
+}

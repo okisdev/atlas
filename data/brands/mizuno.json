@@ -1,0 +1,14 @@
+{
+  "name": "Mizuno",
+  "zh": "美津浓",
+  "zhHant": "美津濃",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋",
+  "domains": [
+    "mizuno.com"
+  ],
+  "statements": [
+    "^美津浓"
+  ]
+}

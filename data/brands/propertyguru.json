@@ -1,0 +1,18 @@
+{
+  "name": "PropertyGuru",
+  "zh": "PropertyGuru",
+  "zhHant": "PropertyGuru",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "新加坡的房产平台",
+  "domains": [
+    "propertyguru.com",
+    "propertyguru.com.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^PROPERTYGURU\\b"
+  ]
+}

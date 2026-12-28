@@ -1,0 +1,11 @@
+{
+  "name": "Plaid",
+  "zh": "Plaid",
+  "zhHant": "Plaid",
+  "category": "finance",
+  "type": "payment",
+  "about": "账户连接",
+  "domains": [
+    "plaid.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Vespa",
+  "zh": "韦士柏",
+  "zhHant": "韋士柏",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "踏板车",
+  "domains": [
+    "vespa.com"
+  ],
+  "statements": [
+    "^VESPA\\b"
+  ]
+}

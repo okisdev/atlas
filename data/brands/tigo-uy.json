@@ -1,0 +1,16 @@
+{
+  "name": "Tigo Uruguay",
+  "zh": "Tigo 乌拉圭",
+  "zhHant": "Tigo 烏拉圭",
+  "owner": "millicom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌拉圭的运营商",
+  "aliases": [
+    "Movistar Uruguay",
+    "Telefónica Móviles del Uruguay"
+  ],
+  "domains": [
+    "tigo.com.uy"
+  ]
+}

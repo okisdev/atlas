@@ -1,0 +1,14 @@
+{
+  "name": "The Washington Post",
+  "zh": "华盛顿邮报",
+  "zhHant": "華盛頓郵報",
+  "category": "news",
+  "type": "news",
+  "about": "报纸",
+  "domains": [
+    "washingtonpost.com"
+  ],
+  "statements": [
+    "^(THE )?WASHINGTON ?POST"
+  ]
+}

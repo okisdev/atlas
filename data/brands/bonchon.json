@@ -1,0 +1,14 @@
+{
+  "name": "Bonchon",
+  "zh": "Bonchon",
+  "zhHant": "Bonchon",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "韩式炸鸡",
+  "domains": [
+    "bonchon.com"
+  ],
+  "statements": [
+    "^BONCHON\\b"
+  ]
+}

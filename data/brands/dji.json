@@ -1,0 +1,19 @@
+{
+  "name": "DJI",
+  "zh": "大疆",
+  "zhHant": "大疆",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "无人机和相机",
+  "aliases": [
+    "大疆创新"
+  ],
+  "domains": [
+    "dji.com"
+  ],
+  "statements": [
+    "^DJI\\b",
+    "^大疆",
+    "DJI授权"
+  ]
+}

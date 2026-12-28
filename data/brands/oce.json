@@ -1,0 +1,11 @@
+{
+  "name": "OCE",
+  "zh": "OCE",
+  "zhHant": "OCE",
+  "category": "shopping",
+  "type": "household",
+  "about": "生活用品集合店",
+  "statements": [
+    "^OCE(?! ?AN)"
+  ]
+}

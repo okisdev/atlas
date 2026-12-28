@@ -1,0 +1,23 @@
+{
+  "name": "lululemon",
+  "zh": "lululemon",
+  "zhHant": "lululemon",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "瑜伽和运动服饰",
+  "aliases": [
+    "露露乐蒙"
+  ],
+  "domains": [
+    "lululemon.cn",
+    "lululemon.com",
+    "lululemon.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^LULULEMON"
+  ]
+}

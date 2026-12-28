@@ -1,0 +1,17 @@
+{
+  "name": "Chili's",
+  "zh": "Chili's",
+  "zhHant": "Chili's",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的餐厅",
+  "domains": [
+    "chilis.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CHILI'?S\\b"
+  ]
+}

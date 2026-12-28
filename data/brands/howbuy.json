@@ -1,0 +1,14 @@
+{
+  "name": "Howbuy",
+  "zh": "好买基金",
+  "zhHant": "好買基金",
+  "category": "finance",
+  "type": "fund",
+  "about": "基金平台",
+  "domains": [
+    "howbuy.com"
+  ],
+  "statements": [
+    "^好买基金"
+  ]
+}

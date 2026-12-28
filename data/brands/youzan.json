@@ -1,0 +1,14 @@
+{
+  "name": "Youzan",
+  "zh": "有赞",
+  "zhHant": "有贊",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "商家开店工具",
+  "domains": [
+    "youzan.com"
+  ],
+  "statements": [
+    "^有赞"
+  ]
+}

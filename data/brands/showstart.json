@@ -1,0 +1,14 @@
+{
+  "name": "Showstart",
+  "zh": "秀动",
+  "zhHant": "秀動",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "演出票务",
+  "domains": [
+    "showstart.com"
+  ],
+  "statements": [
+    "^秀动"
+  ]
+}

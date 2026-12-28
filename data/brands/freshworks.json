@@ -1,0 +1,15 @@
+{
+  "name": "Freshworks",
+  "zh": "Freshworks",
+  "zhHant": "Freshworks",
+  "category": "productivity",
+  "type": "software",
+  "about": "客服",
+  "domains": [
+    "freshdesk.com",
+    "freshworks.com"
+  ],
+  "statements": [
+    "^FRESHWORKS\\b"
+  ]
+}

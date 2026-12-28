@@ -1,0 +1,15 @@
+{
+  "name": "Epic Malta",
+  "zh": "Epic 马耳他",
+  "zhHant": "Epic 馬耳他",
+  "owner": "monaco-telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "马耳他的运营商",
+  "aliases": [
+    "Vodafone Malta"
+  ],
+  "domains": [
+    "epic.com.mt"
+  ]
+}

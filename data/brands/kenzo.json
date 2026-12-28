@@ -1,0 +1,15 @@
+{
+  "name": "Kenzo",
+  "zh": "凯卓",
+  "zhHant": "凱卓",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "kenzo.com"
+  ],
+  "statements": [
+    "^KENZO\\b"
+  ]
+}

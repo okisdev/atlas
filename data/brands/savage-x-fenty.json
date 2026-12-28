@@ -1,0 +1,14 @@
+{
+  "name": "Savage X Fenty",
+  "zh": "Savage X Fenty",
+  "zhHant": "Savage X Fenty",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣",
+  "domains": [
+    "savagex.com"
+  ],
+  "statements": [
+    "^SAVAGE ?X"
+  ]
+}

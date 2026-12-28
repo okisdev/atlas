@@ -1,0 +1,20 @@
+{
+  "name": "Cadillac",
+  "zh": "凯迪拉克",
+  "zhHant": "凱迪拉克",
+  "owner": "general-motors",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "cadillac.com",
+    "cadillac.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CADILLAC (OF|FIN)",
+    "^凯迪拉克"
+  ]
+}

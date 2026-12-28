@@ -1,0 +1,19 @@
+{
+  "name": "Le Bon Marché",
+  "zh": "乐蓬马歇",
+  "zhHant": "樂蓬馬歇",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "mall",
+  "about": "法国的百货",
+  "domains": [
+    "24s.com",
+    "lebonmarche.com"
+  ],
+  "regions": [
+    "fr"
+  ],
+  "statements": [
+    "^乐蓬马歇(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Sunshine Insurance",
+  "zh": "阳光保险",
+  "zhHant": "陽光保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "保险",
+  "domains": [
+    "sinosig.com"
+  ],
+  "statements": [
+    "^SUNSHINE ?INSURANCE\\b",
+    "^阳光保险"
+  ]
+}

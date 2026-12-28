@@ -1,0 +1,14 @@
+{
+  "name": "Zhongyuan Bank",
+  "zh": "中原银行",
+  "zhHant": "中原銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "zybank.com.cn"
+  ],
+  "statements": [
+    "^ZHONGYUAN ?BANK\\b",
+    "^中原银行"
+  ]
+}

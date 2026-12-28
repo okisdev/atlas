@@ -1,0 +1,14 @@
+{
+  "name": "Away",
+  "zh": "Away",
+  "zhHant": "Away",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "行李箱",
+  "domains": [
+    "awaytravel.com"
+  ],
+  "statements": [
+    "^AWAY TRAVEL"
+  ]
+}

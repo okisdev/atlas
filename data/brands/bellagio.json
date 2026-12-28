@@ -1,0 +1,12 @@
+{
+  "name": "Bellagio Cafe",
+  "zh": "鹿港小镇",
+  "zhHant": "鹿港小鎮",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "台湾菜",
+  "statements": [
+    "^BELLAGIO ?CAFE\\b",
+    "^鹿港小镇"
+  ]
+}

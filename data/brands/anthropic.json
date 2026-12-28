@@ -1,0 +1,21 @@
+{
+  "name": "Anthropic",
+  "zh": "Anthropic",
+  "zhHant": "Anthropic",
+  "category": "ai",
+  "type": "ai",
+  "about": "Claude",
+  "domains": [
+    "anthropic.com",
+    "claude.ai",
+    "claude.com",
+    "claude.dev",
+    "claudemcpclient.com",
+    "claudemcpcontent.com",
+    "claudeusercontent.com"
+  ],
+  "statements": [
+    "^ANTHROPIC",
+    "^CLAUDE\\.AI"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Tencent Docs",
+  "zh": "腾讯文档",
+  "zhHant": "騰訊文檔",
+  "owner": "tencent",
+  "category": "productivity",
+  "type": "software",
+  "about": "在线文档",
+  "domains": [
+    "docs.qq.com"
+  ],
+  "statements": [
+    "^TENCENT ?DOCS\\b",
+    "^腾讯文档"
+  ]
+}

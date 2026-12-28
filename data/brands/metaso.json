@@ -1,0 +1,20 @@
+{
+  "name": "Metaso",
+  "zh": "秘塔",
+  "zhHant": "秘塔",
+  "category": "ai",
+  "type": "ai",
+  "about": "搜索",
+  "aliases": [
+    "秘塔AI搜索"
+  ],
+  "domains": [
+    "metaso.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^秘塔"
+  ]
+}

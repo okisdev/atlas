@@ -1,0 +1,15 @@
+{
+  "name": "Laopu Gold",
+  "zh": "老铺黄金",
+  "zhHant": "老鋪黃金",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "金饰",
+  "domains": [
+    "lphj.com"
+  ],
+  "statements": [
+    "^LAOPU ?GOLD\\b",
+    "^老铺黄金"
+  ]
+}

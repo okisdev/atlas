@@ -1,0 +1,11 @@
+{
+  "name": "SpiceJet",
+  "zh": "香料航空",
+  "zhHant": "香料航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "印度的航空公司",
+  "domains": [
+    "spicejet.com"
+  ]
+}

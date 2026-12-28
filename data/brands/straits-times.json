@@ -1,0 +1,18 @@
+{
+  "name": "The Straits Times",
+  "zh": "海峡时报",
+  "zhHant": "海峽時報",
+  "category": "news",
+  "type": "news",
+  "about": "新加坡的报纸",
+  "domains": [
+    "straitstimes.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^THE ?STRAITS ?TIMES\\b",
+    "^海峡时报"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Fiverr",
+  "zh": "Fiverr",
+  "zhHant": "Fiverr",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "自由职业",
+  "domains": [
+    "fiverr.com"
+  ],
+  "statements": [
+    "^FIVERR"
+  ]
+}

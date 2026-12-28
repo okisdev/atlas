@@ -1,0 +1,12 @@
+{
+  "name": "Hughesnet US",
+  "zh": "Hughesnet 美国",
+  "zhHant": "Hughesnet 美國",
+  "owner": "echostar",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的卫星宽带",
+  "domains": [
+    "hughesnet.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Rhode",
+  "zh": "Rhode",
+  "zhHant": "Rhode",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "rhodeskin.com"
+  ],
+  "statements": [
+    "^RHODE ?SKIN"
+  ]
+}

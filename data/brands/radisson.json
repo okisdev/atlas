@@ -1,0 +1,16 @@
+{
+  "name": "Radisson Hotels",
+  "zh": "丽笙酒店",
+  "zhHant": "麗笙酒店",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的酒店集团",
+  "domains": [
+    "radissonhotels.com"
+  ],
+  "statements": [
+    "^RADISSON",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*(?:丽笙|丽筠|丽柏)(精选|度假)?酒店"
+  ]
+}

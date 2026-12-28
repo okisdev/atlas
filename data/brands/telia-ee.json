@@ -1,0 +1,17 @@
+{
+  "name": "Telia Estonia",
+  "zh": "Telia 爱沙尼亚",
+  "zhHant": "Telia 愛沙尼亞",
+  "owner": "telia-company",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "爱沙尼亚的运营商",
+  "aliases": [
+    "Telia Eesti",
+    "EMT",
+    "Elion"
+  ],
+  "domains": [
+    "telia.ee"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Vodafone Netherlands",
+  "zh": "Vodafone 荷兰",
+  "zhHant": "Vodafone 荷蘭",
+  "owner": "vodafoneziggo",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "荷兰的运营商",
+  "aliases": [
+    "Vodafone Libertel"
+  ],
+  "domains": [
+    "vodafone.nl"
+  ]
+}

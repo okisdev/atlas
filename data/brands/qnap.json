@@ -1,0 +1,14 @@
+{
+  "name": "QNAP",
+  "zh": "威联通",
+  "zhHant": "威聯通",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "网络存储",
+  "domains": [
+    "qnap.com"
+  ],
+  "statements": [
+    "^威联通"
+  ]
+}

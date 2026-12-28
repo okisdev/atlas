@@ -1,0 +1,14 @@
+{
+  "name": "Lotte Duty Free",
+  "zh": "乐天免税店",
+  "zhHant": "樂天免稅店",
+  "category": "shopping",
+  "type": "duty-free",
+  "about": "韩国乐天免税店",
+  "domains": [
+    "lottedfs.com"
+  ],
+  "statements": [
+    "^LOTTE DUTY FREE"
+  ]
+}

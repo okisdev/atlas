@@ -1,0 +1,14 @@
+{
+  "name": "MSI",
+  "zh": "微星",
+  "zhHant": "微星",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "电脑与显卡",
+  "domains": [
+    "msi.com"
+  ],
+  "statements": [
+    "^微星(科技|官方)"
+  ]
+}

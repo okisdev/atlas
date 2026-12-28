@@ -1,0 +1,18 @@
+{
+  "name": "Hong Kong Tramways",
+  "zh": "香港电车",
+  "zhHant": "香港電車",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "香港的电车",
+  "domains": [
+    "hktramways.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HONG ?KONG ?TRAMWAYS\\b",
+    "^香港电车"
+  ]
+}

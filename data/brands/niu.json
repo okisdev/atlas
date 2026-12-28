@@ -1,0 +1,14 @@
+{
+  "name": "NIU",
+  "zh": "小牛电动",
+  "zhHant": "小牛電動",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "电动车",
+  "domains": [
+    "niu.com"
+  ],
+  "statements": [
+    "^小牛电动"
+  ]
+}

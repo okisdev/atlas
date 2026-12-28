@@ -1,0 +1,17 @@
+{
+  "name": "Cineworld",
+  "zh": "Cineworld",
+  "zhHant": "Cineworld",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "英国的影院",
+  "domains": [
+    "cineworld.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^CINEWORLD\\b"
+  ]
+}

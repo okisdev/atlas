@@ -1,0 +1,17 @@
+{
+  "name": "Türksat",
+  "zh": "Türksat",
+  "zhHant": "Türksat",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "土耳其的卫星宽带",
+  "aliases": [
+    "Türksat Kablo",
+    "Kablonet",
+    "Uydunet"
+  ],
+  "domains": [
+    "turksat.com.tr",
+    "turksatkablo.com.tr"
+  ]
+}

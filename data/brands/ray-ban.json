@@ -1,0 +1,15 @@
+{
+  "name": "Ray-Ban",
+  "zh": "雷朋",
+  "zhHant": "雷朋",
+  "owner": "luxottica",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "太阳镜",
+  "domains": [
+    "ray-ban.com"
+  ],
+  "statements": [
+    "^RAY-?BAN"
+  ]
+}

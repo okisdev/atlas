@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,cctvpic.com"
+    ],
+    "Library/Media/China.list": [
+      "DOMAIN-SUFFIX,cctv.com",
+      "DOMAIN-SUFFIX,cntv.cn"
+    ]
+  }
+}

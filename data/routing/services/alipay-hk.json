@@ -1,0 +1,7 @@
+{
+  "subcategory": "payment",
+  "region": "hk",
+  "routes": [
+    "DOMAIN-SUFFIX,alipay.hk"
+  ]
+}

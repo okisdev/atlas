@@ -1,0 +1,17 @@
+{
+  "name": "Migu",
+  "zh": "咪咕",
+  "zhHant": "咪咕",
+  "category": "video",
+  "type": "streaming",
+  "about": "中国移动的影音",
+  "domains": [
+    "miguvideo.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^咪咕"
+  ]
+}

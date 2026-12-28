@@ -1,0 +1,18 @@
+{
+  "name": "Swisse",
+  "zh": "斯维诗",
+  "zhHant": "斯維詩",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "保健品",
+  "domains": [
+    "swisse.com",
+    "swisse.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SWISSE\\b"
+  ]
+}

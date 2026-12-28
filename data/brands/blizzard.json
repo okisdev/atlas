@@ -1,0 +1,12 @@
+{
+  "name": "Blizzard",
+  "zh": "暴雪",
+  "zhHant": "暴雪",
+  "owner": "microsoft",
+  "category": "gaming",
+  "type": "gaming",
+  "domains": [
+    "battle.net",
+    "blizzard.com"
+  ]
+}

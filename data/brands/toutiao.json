@@ -1,0 +1,14 @@
+{
+  "name": "Toutiao",
+  "zh": "今日头条",
+  "zhHant": "今日頭條",
+  "owner": "bytedance",
+  "category": "news",
+  "type": "news",
+  "domains": [
+    "365yg.com",
+    "toutiao.com",
+    "toutiaoapi.com",
+    "toutiaocloud.com"
+  ]
+}

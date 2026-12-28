@@ -1,0 +1,16 @@
+{
+  "name": "Dianping",
+  "zh": "大众点评",
+  "zhHant": "大眾點評",
+  "owner": "meituan",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "点评和团购",
+  "domains": [
+    "dianping.com",
+    "dpfile.com"
+  ],
+  "statements": [
+    "^大众点评"
+  ]
+}

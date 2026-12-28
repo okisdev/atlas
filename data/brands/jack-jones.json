@@ -1,0 +1,15 @@
+{
+  "name": "Jack & Jones",
+  "zh": "杰克琼斯",
+  "zhHant": "傑克瓊斯",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "男装",
+  "domains": [
+    "jackjones.com"
+  ],
+  "statements": [
+    "^JACK ?& ?JONES\\b",
+    "^杰克琼斯"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "PetSmart",
+  "zh": "PetSmart",
+  "zhHant": "PetSmart",
+  "category": "shopping",
+  "type": "pet",
+  "about": "美国的宠物用品",
+  "domains": [
+    "petsmart.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PETSMART"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "lists": {
+    "Library/Platforms/Microsoft.list": [
+      "DOMAIN-SUFFIX,hotmail.com",
+      "DOMAIN-SUFFIX,office.com",
+      "DOMAIN-SUFFIX,office.net",
+      "DOMAIN-SUFFIX,office365.com",
+      "DOMAIN-SUFFIX,onenote.com",
+      "DOMAIN-SUFFIX,onenote.net",
+      "DOMAIN-SUFFIX,outlook.com",
+      "DOMAIN-SUFFIX,sharepoint.com",
+      "DOMAIN-SUFFIX,sharepointonline.com",
+      "DOMAIN-SUFFIX,lync.com",
+      "DOMAIN-SUFFIX,microsoft365.com",
+      "DOMAIN-SUFFIX,microsoftstream.com",
+      "DOMAIN-SUFFIX,outlookmobile.com",
+      "DOMAIN-SUFFIX,powerbi.com",
+      "DOMAIN-SUFFIX,skypeassets.com",
+      "DOMAIN-SUFFIX,sway.com",
+      "DOMAIN-SUFFIX,dynamics.com"
+    ],
+    "Library/Platforms/MicrosoftCDN.list": [
+      "DOMAIN-SUFFIX,cdn.office.net"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Whirlpool",
+  "zh": "惠而浦",
+  "zhHant": "惠而浦",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "家电",
+  "domains": [
+    "whirlpool.com"
+  ],
+  "statements": [
+    "^惠而浦"
+  ]
+}

@@ -12,7 +12,7 @@ interface Publisher {
   read(text: string): string[];
 }
 
-const root = join(data, 'networks');
+const root = join(data, 'generated/networks');
 const largestChange = 20n;
 
 const lines = (text: string) => text.split('\n').map((line) => line.trim()).filter(Boolean);

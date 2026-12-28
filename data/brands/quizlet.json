@@ -1,0 +1,14 @@
+{
+  "name": "Quizlet",
+  "zh": "Quizlet",
+  "zhHant": "Quizlet",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "单词卡",
+  "domains": [
+    "quizlet.com"
+  ],
+  "statements": [
+    "^QUIZLET\\b"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Naver Pay",
+  "zh": "Naver Pay",
+  "zhHant": "Naver Pay",
+  "owner": "naver",
+  "category": "finance",
+  "type": "payment",
+  "about": "韩国的支付",
+  "domains": [
+    "pay.naver.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^NAVER ?PAY\\b"
+  ]
+}

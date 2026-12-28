@@ -1,0 +1,16 @@
+{
+  "name": "Pampers",
+  "zh": "帮宝适",
+  "zhHant": "幫寶適",
+  "owner": "procter-gamble",
+  "category": "shopping",
+  "type": "baby",
+  "about": "纸尿裤",
+  "domains": [
+    "pampers.com"
+  ],
+  "statements": [
+    "^PAMPERS\\b",
+    "^帮宝适"
+  ]
+}

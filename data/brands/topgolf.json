@@ -1,0 +1,14 @@
+{
+  "name": "Topgolf",
+  "zh": "Topgolf",
+  "zhHant": "Topgolf",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "高尔夫娱乐",
+  "domains": [
+    "topgolf.com"
+  ],
+  "statements": [
+    "^TOPGOLF"
+  ]
+}

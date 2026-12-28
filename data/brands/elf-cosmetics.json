@@ -1,0 +1,14 @@
+{
+  "name": "e.l.f. Cosmetics",
+  "zh": "e.l.f. Cosmetics",
+  "zhHant": "e.l.f. Cosmetics",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "elfcosmetics.com"
+  ],
+  "statements": [
+    "^E\\.?L\\.?F\\.? COSM"
+  ]
+}

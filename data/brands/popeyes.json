@@ -1,0 +1,14 @@
+{
+  "name": "Popeyes",
+  "zh": "派派思",
+  "zhHant": "派派思",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "炸鸡",
+  "domains": [
+    "popeyes.com"
+  ],
+  "statements": [
+    "^POPEYES"
+  ]
+}

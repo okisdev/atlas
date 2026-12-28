@@ -1,0 +1,14 @@
+{
+  "name": "Overstock",
+  "zh": "Overstock",
+  "zhHant": "Overstock",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "美国的家居电商",
+  "domains": [
+    "overstock.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

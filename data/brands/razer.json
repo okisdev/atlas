@@ -1,0 +1,15 @@
+{
+  "name": "Razer",
+  "zh": "雷蛇",
+  "zhHant": "雷蛇",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "游戏外设",
+  "domains": [
+    "razer.com"
+  ],
+  "statements": [
+    "^RAZER\\b",
+    "^雷蛇"
+  ]
+}

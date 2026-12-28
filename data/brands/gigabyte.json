@@ -1,0 +1,14 @@
+{
+  "name": "Gigabyte",
+  "zh": "技嘉",
+  "zhHant": "技嘉",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "主板与显卡",
+  "domains": [
+    "gigabyte.com"
+  ],
+  "statements": [
+    "^GIGABYTE TECH"
+  ]
+}

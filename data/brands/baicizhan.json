@@ -1,0 +1,15 @@
+{
+  "name": "Baicizhan",
+  "zh": "百词斩",
+  "zhHant": "百詞斬",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "背单词",
+  "domains": [
+    "baicizhan.com"
+  ],
+  "statements": [
+    "^BAICIZHAN\\b",
+    "^百词斩"
+  ]
+}

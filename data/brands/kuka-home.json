@@ -1,0 +1,15 @@
+{
+  "name": "KUKA Home",
+  "zh": "顾家家居",
+  "zhHant": "顧家家居",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "沙发",
+  "domains": [
+    "kukahome.com"
+  ],
+  "statements": [
+    "^KUKA ?HOME\\b",
+    "^顾家家居"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Navy Federal Credit Union",
+  "zh": "Navy Federal Credit Union",
+  "zhHant": "Navy Federal Credit Union",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的信用合作社",
+  "domains": [
+    "navyfederal.org"
+  ],
+  "statements": [
+    "^NAVY FED"
+  ]
+}

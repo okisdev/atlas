@@ -1,0 +1,17 @@
+{
+  "name": "Party City",
+  "zh": "Party City",
+  "zhHant": "Party City",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "美国的派对用品",
+  "domains": [
+    "partycity.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PARTY CITY"
+  ]
+}

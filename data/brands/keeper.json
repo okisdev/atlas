@@ -1,0 +1,14 @@
+{
+  "name": "Keeper",
+  "zh": "Keeper",
+  "zhHant": "Keeper",
+  "category": "productivity",
+  "type": "software",
+  "about": "密码管理",
+  "domains": [
+    "keepersecurity.com"
+  ],
+  "statements": [
+    "^KEEPER SEC"
+  ]
+}

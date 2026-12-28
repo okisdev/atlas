@@ -1,0 +1,14 @@
+{
+  "name": "The RealReal",
+  "zh": "The RealReal",
+  "zhHant": "The RealReal",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手奢侈品",
+  "domains": [
+    "therealreal.com"
+  ],
+  "statements": [
+    "^(THE )?REAL ?REAL"
+  ]
+}

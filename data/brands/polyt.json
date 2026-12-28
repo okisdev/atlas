@@ -1,0 +1,21 @@
+{
+  "name": "Poly Theatre",
+  "zh": "保利票务",
+  "zhHant": "保利票務",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "剧院票",
+  "aliases": [
+    "保利剧院"
+  ],
+  "domains": [
+    "polyt.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^POLY ?THEATRE\\b",
+    "^保利票务"
+  ]
+}

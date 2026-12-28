@@ -1,0 +1,15 @@
+{
+  "name": "Telemor",
+  "zh": "Telemor",
+  "zhHant": "Telemor",
+  "owner": "viettel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "东帝汶的运营商",
+  "aliases": [
+    "Viettel Timor-Leste"
+  ],
+  "domains": [
+    "telemor.tl"
+  ]
+}

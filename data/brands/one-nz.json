@@ -1,0 +1,17 @@
+{
+  "name": "One NZ",
+  "zh": "One NZ",
+  "zhHant": "One NZ",
+  "owner": "one-nz",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "新西兰的运营商",
+  "aliases": [
+    "One New Zealand",
+    "Vodafone New Zealand",
+    "TelstraClear"
+  ],
+  "domains": [
+    "one.nz"
+  ]
+}

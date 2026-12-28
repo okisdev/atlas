@@ -1,0 +1,14 @@
+{
+  "name": "Christian Louboutin",
+  "zh": "克里斯提·鲁布托",
+  "zhHant": "克里斯提·魯布托",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "鞋履",
+  "domains": [
+    "christianlouboutin.com"
+  ],
+  "statements": [
+    "^CHRISTIAN ?LOUBOUTIN\\b"
+  ]
+}

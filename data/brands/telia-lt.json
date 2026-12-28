@@ -1,0 +1,16 @@
+{
+  "name": "Telia Lithuania",
+  "zh": "Telia 立陶宛",
+  "zhHant": "Telia 立陶宛",
+  "owner": "telia-company",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "立陶宛的运营商",
+  "aliases": [
+    "Telia Lietuva",
+    "TEO LT"
+  ],
+  "domains": [
+    "telia.lt"
+  ]
+}

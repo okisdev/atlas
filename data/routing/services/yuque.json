@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Platforms/Alibaba.list": [
+      "DOMAIN-SUFFIX,nlark.com",
+      "DOMAIN-SUFFIX,yuque.com"
+    ]
+  }
+}

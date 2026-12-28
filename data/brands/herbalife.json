@@ -1,0 +1,15 @@
+{
+  "name": "Herbalife",
+  "zh": "康宝莱",
+  "zhHant": "康寶萊",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "直销",
+  "domains": [
+    "herbalife.com"
+  ],
+  "statements": [
+    "^HERBALIFE\\b",
+    "^康宝莱"
+  ]
+}

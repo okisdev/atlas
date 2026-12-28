@@ -1,0 +1,14 @@
+{
+  "name": "Dashlane",
+  "zh": "Dashlane",
+  "zhHant": "Dashlane",
+  "category": "productivity",
+  "type": "software",
+  "about": "密码管理",
+  "domains": [
+    "dashlane.com"
+  ],
+  "statements": [
+    "^DASHLANE"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "T-Mobile Czech Republic",
+  "zh": "T-Mobile 捷克",
+  "zhHant": "T-Mobile 捷克",
+  "owner": "telekom-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "捷克的运营商",
+  "aliases": [
+    "Paegas",
+    "RadioMobil"
+  ],
+  "domains": [
+    "t-mobile.cz"
+  ]
+}

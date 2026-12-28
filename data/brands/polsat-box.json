@@ -1,0 +1,15 @@
+{
+  "name": "Polsat Box",
+  "zh": "Polsat Box",
+  "zhHant": "Polsat Box",
+  "owner": "polsat-plus",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "波兰的虚拟运营商",
+  "aliases": [
+    "Cyfrowy Polsat"
+  ],
+  "domains": [
+    "polsatbox.pl"
+  ]
+}

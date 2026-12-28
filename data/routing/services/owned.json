@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "Library/Developer/Owned.list": [
+      "DOMAIN-SUFFIX,harisfox.com",
+      "DOMAIN-SUFFIX,okis.dev",
+      "DOMAIN-SUFFIX,okis.me",
+      "DOMAIN-SUFFIX,okisdev.com",
+      "DOMAIN-SUFFIX,okisdev.workers.dev"
+    ]
+  }
+}

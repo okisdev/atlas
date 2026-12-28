@@ -1,0 +1,14 @@
+{
+  "name": "Stanley 1913",
+  "zh": "Stanley 1913",
+  "zhHant": "Stanley 1913",
+  "category": "shopping",
+  "type": "household",
+  "about": "保温杯",
+  "domains": [
+    "stanley1913.com"
+  ],
+  "statements": [
+    "^STANLEY 1913"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Narwal",
+  "zh": "云鲸",
+  "zhHant": "雲鯨",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "扫地机器人",
+  "domains": [
+    "narwal.com"
+  ],
+  "statements": [
+    "^云鲸(智能|官方)"
+  ]
+}

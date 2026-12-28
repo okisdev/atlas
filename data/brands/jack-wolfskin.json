@@ -1,0 +1,18 @@
+{
+  "name": "Jack Wolfskin",
+  "zh": "狼爪",
+  "zhHant": "狼爪",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "户外服装",
+  "domains": [
+    "jack-wolfskin.com",
+    "jackwolfskin.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^JACK ?WOLFSKIN\\b"
+  ]
+}

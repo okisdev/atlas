@@ -1,0 +1,14 @@
+{
+  "name": "kikki.K",
+  "zh": "kikki.K",
+  "zhHant": "kikki.K",
+  "category": "shopping",
+  "type": "books",
+  "about": "文具",
+  "domains": [
+    "kikki-k.com"
+  ],
+  "statements": [
+    "^KIKKI\\.K\\b"
+  ]
+}

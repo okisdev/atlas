@@ -1,0 +1,17 @@
+{
+  "name": "Ollie's Bargain Outlet",
+  "zh": "Ollie's Bargain Outlet",
+  "zhHant": "Ollie's Bargain Outlet",
+  "category": "shopping",
+  "type": "household",
+  "about": "美国的折扣店",
+  "domains": [
+    "ollies.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^OLLIE'?S BARG"
+  ]
+}

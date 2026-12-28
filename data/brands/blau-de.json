@@ -1,0 +1,15 @@
+{
+  "name": "Blau",
+  "zh": "Blau",
+  "zhHant": "Blau",
+  "owner": "telefonica",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "德国的虚拟运营商",
+  "aliases": [
+    "Blau Mobilfunk"
+  ],
+  "domains": [
+    "blau.de"
+  ]
+}

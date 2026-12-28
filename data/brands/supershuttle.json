@@ -1,0 +1,14 @@
+{
+  "name": "SuperShuttle",
+  "zh": "SuperShuttle",
+  "zhHant": "SuperShuttle",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "机场接送",
+  "domains": [
+    "supershuttle.com"
+  ],
+  "statements": [
+    "^SUPERSHUTTLE\\b"
+  ]
+}

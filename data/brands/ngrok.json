@@ -1,0 +1,14 @@
+{
+  "name": "ngrok",
+  "zh": "ngrok",
+  "zhHant": "ngrok",
+  "category": "developer",
+  "type": "software",
+  "about": "内网穿透",
+  "domains": [
+    "ngrok.com"
+  ],
+  "statements": [
+    "^NGROK"
+  ]
+}

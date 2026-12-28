@@ -1,0 +1,17 @@
+{
+  "name": "FTD",
+  "zh": "FTD",
+  "zhHant": "FTD",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "美国的鲜花",
+  "domains": [
+    "ftd.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FTD\\b"
+  ]
+}

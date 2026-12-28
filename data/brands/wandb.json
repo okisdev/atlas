@@ -1,0 +1,15 @@
+{
+  "name": "Weights & Biases",
+  "zh": "Weights & Biases",
+  "zhHant": "Weights & Biases",
+  "category": "developer",
+  "type": "software",
+  "about": "实验记录",
+  "domains": [
+    "wandb.ai",
+    "wandb.com"
+  ],
+  "statements": [
+    "^WEIGHTS (&|AND) BIAS"
+  ]
+}

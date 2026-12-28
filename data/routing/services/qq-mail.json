@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Platforms/Tencent.list": [
+      "DOMAIN-SUFFIX,foxmail.com",
+      "DOMAIN-SUFFIX,qqmail.com"
+    ]
+  }
+}

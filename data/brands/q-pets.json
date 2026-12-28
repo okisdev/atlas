@@ -1,0 +1,14 @@
+{
+  "name": "Q-Pets",
+  "zh": "Q-Pets",
+  "zhHant": "Q-Pets",
+  "category": "shopping",
+  "type": "pet",
+  "about": "香港的宠物店",
+  "domains": [
+    "q-pets.com"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

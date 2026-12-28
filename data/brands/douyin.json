@@ -1,0 +1,21 @@
+{
+  "name": "Douyin",
+  "zh": "抖音",
+  "zhHant": "抖音",
+  "owner": "bytedance",
+  "category": "video",
+  "type": "streaming",
+  "about": "短视频和直播",
+  "domains": [
+    "amemv.com",
+    "doupay.com",
+    "douyin.com",
+    "douyincdn.com",
+    "douyinliving.com",
+    "douyinpic.com",
+    "douyinstatic.com",
+    "douyinvod.com",
+    "idouyinvod.com",
+    "iesdouyin.com"
+  ]
+}

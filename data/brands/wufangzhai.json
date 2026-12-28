@@ -1,0 +1,15 @@
+{
+  "name": "Wufangzhai",
+  "zh": "五芳斋",
+  "zhHant": "五芳齋",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "粽子",
+  "domains": [
+    "wufangzhai.com"
+  ],
+  "statements": [
+    "^WUFANGZHAI\\b",
+    "^五芳斋"
+  ]
+}

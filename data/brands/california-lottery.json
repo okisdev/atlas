@@ -1,0 +1,17 @@
+{
+  "name": "California Lottery",
+  "zh": "California Lottery",
+  "zhHant": "California Lottery",
+  "category": "lifestyle",
+  "type": "lottery",
+  "about": "加州的彩票",
+  "domains": [
+    "calottery.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CALIFORNIA ?LOTTERY\\b"
+  ]
+}

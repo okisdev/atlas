@@ -1,0 +1,17 @@
+{
+  "name": "J:COM",
+  "zh": "J:COM",
+  "zhHant": "J:COM",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的虚拟运营商",
+  "aliases": [
+    "JCOM",
+    "J:COM MOBILE",
+    "ZAQ",
+    "JCN"
+  ],
+  "domains": [
+    "jcom.co.jp"
+  ]
+}

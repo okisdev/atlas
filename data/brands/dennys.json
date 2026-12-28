@@ -1,0 +1,17 @@
+{
+  "name": "Denny's",
+  "zh": "Denny's",
+  "zhHant": "Denny's",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的早餐和西餐",
+  "domains": [
+    "dennys.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DENNY'?S\\b"
+  ]
+}

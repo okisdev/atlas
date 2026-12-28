@@ -1,0 +1,17 @@
+{
+  "name": "Ito-Yokado",
+  "zh": "伊藤洋华堂",
+  "zhHant": "伊藤洋華堂",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "日本的大卖场",
+  "domains": [
+    "itoyokado.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*伊藤洋华堂"
+  ]
+}

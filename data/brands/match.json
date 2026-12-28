@@ -1,0 +1,15 @@
+{
+  "name": "Match.com",
+  "zh": "Match.com",
+  "zhHant": "Match.com",
+  "owner": "match-group",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "match.com"
+  ],
+  "statements": [
+    "^MATCH\\.COM\\b"
+  ]
+}

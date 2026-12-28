@@ -1,0 +1,15 @@
+{
+  "name": "Fizz",
+  "zh": "Fizz",
+  "zhHant": "Fizz",
+  "owner": "quebecor",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的虚拟运营商",
+  "aliases": [
+    "Fizz Mobile"
+  ],
+  "domains": [
+    "fizz.ca"
+  ]
+}

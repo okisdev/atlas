@@ -1,0 +1,15 @@
+{
+  "name": "VanGO",
+  "zh": "VanGO",
+  "zhHant": "VanGO",
+  "owner": "china-resources",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "便利店",
+  "aliases": [
+    "华润的便利店"
+  ],
+  "statements": [
+    "^VANGO\\b"
+  ]
+}

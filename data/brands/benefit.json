@@ -1,0 +1,16 @@
+{
+  "name": "Benefit Cosmetics",
+  "zh": "贝玲妃",
+  "zhHant": "貝玲妃",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "benefitcosmetics.com"
+  ],
+  "statements": [
+    "^BENEFIT COS",
+    "^贝玲妃"
+  ]
+}

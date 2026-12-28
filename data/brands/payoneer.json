@@ -1,0 +1,19 @@
+{
+  "name": "Payoneer",
+  "zh": "派安盈",
+  "zhHant": "派安盈",
+  "category": "finance",
+  "type": "payment",
+  "about": "跨境收付",
+  "domains": [
+    "payoneer.com",
+    "payoneer.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^PAYONEER\\b",
+    "^派安盈"
+  ]
+}

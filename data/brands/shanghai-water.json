@@ -1,0 +1,18 @@
+{
+  "name": "Shanghai Chengtou Water",
+  "zh": "上海城投水务",
+  "zhHant": "上海城投水務",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "上海的水务",
+  "domains": [
+    "shanghaiwater.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SHANGHAI ?CHENGTOU ?WATER\\b",
+    "^上海城投水务"
+  ]
+}

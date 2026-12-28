@@ -1,0 +1,14 @@
+{
+  "name": "KATV1",
+  "zh": "KATV1",
+  "zhHant": "KATV1",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿塞拜疆的宽带",
+  "aliases": [
+    "AG Telekom"
+  ],
+  "domains": [
+    "katv1.az"
+  ]
+}

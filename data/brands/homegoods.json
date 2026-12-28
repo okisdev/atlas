@@ -1,0 +1,18 @@
+{
+  "name": "HomeGoods",
+  "zh": "HomeGoods",
+  "zhHant": "HomeGoods",
+  "owner": "tjx",
+  "category": "shopping",
+  "type": "household",
+  "about": "美国的家居折扣店",
+  "domains": [
+    "homegoods.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^HOME ?GOODS"
+  ]
+}

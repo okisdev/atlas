@@ -1,0 +1,15 @@
+{
+  "name": "NTTPC Communications",
+  "zh": "NTTPC Communications",
+  "zhHant": "NTTPC Communications",
+  "owner": "ntt",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的宽带",
+  "aliases": [
+    "InfoSphere"
+  ],
+  "domains": [
+    "nttpc.co.jp"
+  ]
+}

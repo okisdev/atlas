@@ -1,0 +1,15 @@
+{
+  "name": "New Oriental",
+  "zh": "新东方",
+  "zhHant": "新東方",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "培训",
+  "domains": [
+    "neworiental.org",
+    "xdf.cn"
+  ],
+  "statements": [
+    "^新东方(?!烹饪)"
+  ]
+}

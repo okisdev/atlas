@@ -1,0 +1,15 @@
+{
+  "name": "Scotiabank",
+  "zh": "丰业银行",
+  "zhHant": "豐業銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "加拿大的银行",
+  "domains": [
+    "scotiabank.com"
+  ],
+  "statements": [
+    "^SCOTIABANK\\b",
+    "^丰业银行"
+  ]
+}

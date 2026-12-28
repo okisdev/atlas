@@ -1,0 +1,14 @@
+{
+  "name": "Shanghai Rural Commercial Bank",
+  "zh": "上海农商银行",
+  "zhHant": "上海農商銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "shrcb.com"
+  ],
+  "statements": [
+    "^SHANGHAI ?RURAL ?COMMERCIAL ?BANK\\b",
+    "^上海农商银行"
+  ]
+}

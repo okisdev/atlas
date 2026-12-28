@@ -1,0 +1,15 @@
+{
+  "name": "Kyochon",
+  "zh": "校村炸鸡",
+  "zhHant": "校村炸雞",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "韩式炸鸡",
+  "domains": [
+    "kyochon.com"
+  ],
+  "statements": [
+    "^KYOCHON\\b",
+    "^校村炸鸡"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Babylist",
+  "zh": "Babylist",
+  "zhHant": "Babylist",
+  "category": "shopping",
+  "type": "baby",
+  "about": "美国的母婴清单",
+  "domains": [
+    "babylist.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BABYLIST\\b"
+  ]
+}

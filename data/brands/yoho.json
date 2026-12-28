@@ -1,0 +1,17 @@
+{
+  "name": "YOHO",
+  "zh": "友和",
+  "zhHant": "友和",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "香港的数码电商",
+  "domains": [
+    "yohohongkong.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^YOHO HONG"
+  ]
+}

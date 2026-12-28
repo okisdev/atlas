@@ -1,0 +1,14 @@
+{
+  "name": "Poshmark",
+  "zh": "Poshmark",
+  "zhHant": "Poshmark",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手服装",
+  "domains": [
+    "poshmark.com"
+  ],
+  "statements": [
+    "^POSHMARK"
+  ]
+}

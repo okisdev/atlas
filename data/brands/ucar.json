@@ -1,0 +1,14 @@
+{
+  "name": "UCAR",
+  "zh": "神州专车",
+  "zhHant": "神州專車",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "网约车",
+  "domains": [
+    "10101111.com"
+  ],
+  "statements": [
+    "^神州专车"
+  ]
+}

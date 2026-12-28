@@ -1,0 +1,14 @@
+{
+  "name": "SRT",
+  "zh": "SRT",
+  "zhHant": "SRT",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "韩国的高铁",
+  "domains": [
+    "srail.or.kr"
+  ],
+  "regions": [
+    "kr"
+  ]
+}

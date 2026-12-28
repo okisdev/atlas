@@ -1,0 +1,15 @@
+{
+  "name": "Versace",
+  "zh": "范思哲",
+  "zhHant": "范思哲",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "versace.com"
+  ],
+  "statements": [
+    "^VERSACE",
+    "^范思哲"
+  ]
+}

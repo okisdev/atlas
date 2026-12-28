@@ -1,0 +1,18 @@
+{
+  "name": "Crocs",
+  "zh": "卡骆驰",
+  "zhHant": "卡駱馳",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "洞洞鞋",
+  "domains": [
+    "crocs.com",
+    "crocs.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CROCS\\b"
+  ]
+}

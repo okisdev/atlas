@@ -1,0 +1,14 @@
+{
+  "name": "Powerlong",
+  "zh": "宝龙广场",
+  "zhHant": "寶龍廣場",
+  "category": "shopping",
+  "type": "mall",
+  "about": "商场",
+  "domains": [
+    "powerlong.com"
+  ],
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*(?:宝龙(广场|城)$)"
+  ]
+}

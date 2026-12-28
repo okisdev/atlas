@@ -1,0 +1,14 @@
+{
+  "name": "USAA",
+  "zh": "USAA",
+  "zhHant": "USAA",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国军人金融",
+  "domains": [
+    "usaa.com"
+  ],
+  "statements": [
+    "^USAA\\b"
+  ]
+}

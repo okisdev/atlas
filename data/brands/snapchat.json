@@ -1,0 +1,12 @@
+{
+  "name": "Snapchat",
+  "zh": "Snapchat",
+  "zhHant": "Snapchat",
+  "category": "social",
+  "type": "social",
+  "domains": [
+    "sc-cdn.net",
+    "snapchat.com",
+    "snapkit.com"
+  ]
+}

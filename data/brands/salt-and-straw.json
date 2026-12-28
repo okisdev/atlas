@@ -1,0 +1,14 @@
+{
+  "name": "Salt & Straw",
+  "zh": "Salt & Straw",
+  "zhHant": "Salt & Straw",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "冰淇淋",
+  "domains": [
+    "saltandstraw.com"
+  ],
+  "statements": [
+    "^SALT ?& ?STRAW\\b"
+  ]
+}

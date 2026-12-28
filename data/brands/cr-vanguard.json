@@ -1,0 +1,19 @@
+{
+  "name": "CR Vanguard",
+  "zh": "华润万家",
+  "zhHant": "華潤萬家",
+  "owner": "china-resources",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "连锁超市",
+  "domains": [
+    "crv.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "华润万家",
+    "^CR VANGUARD"
+  ]
+}

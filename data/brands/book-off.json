@@ -1,0 +1,18 @@
+{
+  "name": "BOOKOFF",
+  "zh": "BOOKOFF",
+  "zhHant": "BOOKOFF",
+  "category": "shopping",
+  "type": "books",
+  "about": "日本的二手书",
+  "domains": [
+    "bookoff.co.jp",
+    "bookoffusa.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^BOOK ?OFF"
+  ]
+}

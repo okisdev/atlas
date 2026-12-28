@@ -1,0 +1,15 @@
+{
+  "name": "Etihad Airways",
+  "zh": "阿提哈德航空",
+  "zhHant": "阿提哈德航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "etihad.com"
+  ],
+  "statements": [
+    "^ETIHAD ?AIRWAYS\\b",
+    "^阿提哈德航空"
+  ]
+}

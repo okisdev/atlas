@@ -1,0 +1,15 @@
+{
+  "name": "Algar Telecom",
+  "zh": "Algar Telecom",
+  "zhHant": "Algar Telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "巴西的运营商",
+  "aliases": [
+    "CTBC"
+  ],
+  "domains": [
+    "algar.com.br",
+    "algartelecom.com.br"
+  ]
+}

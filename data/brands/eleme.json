@@ -1,0 +1,21 @@
+{
+  "name": "Ele.me",
+  "zh": "饿了么",
+  "zhHant": "餓了麼",
+  "owner": "alibaba",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "外卖和即时配送，原饿了么",
+  "aliases": [
+    "淘宝闪购"
+  ],
+  "domains": [
+    "ele.me",
+    "elemecdn.com"
+  ],
+  "statements": [
+    "^淘宝闪购",
+    "^饿了么",
+    "拉扎斯"
+  ]
+}

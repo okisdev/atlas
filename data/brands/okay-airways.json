@@ -1,0 +1,15 @@
+{
+  "name": "Okay Airways",
+  "zh": "奥凯航空",
+  "zhHant": "奧凱航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "okair.net"
+  ],
+  "statements": [
+    "^OKAY ?AIRWAYS\\b",
+    "^奥凯航空"
+  ]
+}

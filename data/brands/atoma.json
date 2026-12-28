@@ -1,0 +1,15 @@
+{
+  "name": "ATOMA",
+  "zh": "ATOMA",
+  "zhHant": "ATOMA",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿富汗的运营商",
+  "aliases": [
+    "MTN Afghanistan",
+    "Areeba Afghanistan"
+  ],
+  "domains": [
+    "atoma.com.af"
+  ]
+}

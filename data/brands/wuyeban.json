@@ -1,0 +1,12 @@
+{
+  "name": "Wu Ye Ban",
+  "zh": "五爷拌面",
+  "zhHant": "五爺拌麪",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "拌面",
+  "statements": [
+    "^WU ?YE ?BAN\\b",
+    "^五爷拌面"
+  ]
+}

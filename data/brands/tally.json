@@ -1,0 +1,11 @@
+{
+  "name": "Tally",
+  "zh": "Tally",
+  "zhHant": "Tally",
+  "category": "productivity",
+  "type": "software",
+  "about": "表单",
+  "domains": [
+    "tally.so"
+  ]
+}

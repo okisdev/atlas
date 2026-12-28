@@ -1,0 +1,20 @@
+{
+  "name": "Unicharm",
+  "zh": "尤妮佳",
+  "zhHant": "尤妮佳",
+  "category": "shopping",
+  "type": "household",
+  "about": "卫生用品",
+  "domains": [
+    "unicharm.co.jp",
+    "unicharm.com.cn"
+  ],
+  "regions": [
+    "jp",
+    "cn"
+  ],
+  "statements": [
+    "^UNICHARM\\b",
+    "^尤妮佳"
+  ]
+}

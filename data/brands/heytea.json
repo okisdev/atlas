@@ -1,0 +1,15 @@
+{
+  "name": "HEYTEA",
+  "zh": "喜茶",
+  "zhHant": "喜茶",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "新式茶饮",
+  "domains": [
+    "heytea.com"
+  ],
+  "statements": [
+    "^(App|香港)?喜茶",
+    "^HEYTEA"
+  ]
+}

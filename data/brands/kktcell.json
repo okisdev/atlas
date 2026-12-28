@@ -1,0 +1,16 @@
+{
+  "name": "Kuzey Kıbrıs Turkcell",
+  "zh": "Kuzey Kıbrıs Turkcell",
+  "zhHant": "Kuzey Kıbrıs Turkcell",
+  "owner": "turkcell",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "塞浦路斯的运营商",
+  "aliases": [
+    "KKTCELL",
+    "Kıbrıs Mobile Telekomünikasyon"
+  ],
+  "domains": [
+    "kktcell.com"
+  ]
+}

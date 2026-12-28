@@ -1,0 +1,17 @@
+{
+  "name": "Airtel Kenya",
+  "zh": "Airtel 肯尼亚",
+  "zhHant": "Airtel 肯尼亞",
+  "owner": "airtel-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "肯尼亚的运营商",
+  "aliases": [
+    "Kencell",
+    "Celtel Kenya",
+    "Zain Kenya"
+  ],
+  "domains": [
+    "airtelkenya.com"
+  ]
+}

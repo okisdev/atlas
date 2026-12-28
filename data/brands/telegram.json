@@ -1,0 +1,22 @@
+{
+  "name": "Telegram",
+  "zh": "Telegram",
+  "zhHant": "Telegram",
+  "category": "social",
+  "type": "software",
+  "about": "即时通讯会员",
+  "domains": [
+    "cdn-telegram.org",
+    "graph.org",
+    "t.me",
+    "tdesktop.com",
+    "telegra.ph",
+    "telegram-cdn.org",
+    "telegram.me",
+    "telegram.org",
+    "telesco.pe"
+  ],
+  "statements": [
+    "^TELEGRAM"
+  ]
+}

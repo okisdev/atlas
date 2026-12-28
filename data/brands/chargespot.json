@@ -1,0 +1,18 @@
+{
+  "name": "ChargeSPOT",
+  "zh": "ChargeSPOT",
+  "zhHant": "ChargeSPOT",
+  "category": "lifestyle",
+  "type": "power-bank",
+  "about": "日本和香港的共享充电宝",
+  "domains": [
+    "chargespot.jp"
+  ],
+  "regions": [
+    "jp",
+    "hk"
+  ],
+  "statements": [
+    "^CHARGE ?SPOT"
+  ]
+}

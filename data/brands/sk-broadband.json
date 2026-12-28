@@ -1,0 +1,17 @@
+{
+  "name": "SK Broadband",
+  "zh": "SK Broadband",
+  "zhHant": "SK Broadband",
+  "owner": "sk-telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "韩国的宽带",
+  "aliases": [
+    "SKB",
+    "B tv",
+    "T-broad"
+  ],
+  "domains": [
+    "skbroadband.com"
+  ]
+}

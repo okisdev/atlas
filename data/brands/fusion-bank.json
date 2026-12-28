@@ -1,0 +1,10 @@
+{
+  "name": "Fusion Bank",
+  "zh": "富融银行",
+  "zhHant": "富融銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "fusionbank.com"
+  ]
+}

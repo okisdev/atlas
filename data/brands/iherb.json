@@ -1,0 +1,17 @@
+{
+  "name": "iHerb",
+  "zh": "iHerb",
+  "zhHant": "iHerb",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "美国的保健品电商",
+  "domains": [
+    "iherb.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^IHERB"
+  ]
+}

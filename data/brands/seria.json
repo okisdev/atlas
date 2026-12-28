@@ -1,0 +1,14 @@
+{
+  "name": "Seria",
+  "zh": "Seria",
+  "zhHant": "Seria",
+  "category": "shopping",
+  "type": "household",
+  "about": "日本的百元店",
+  "domains": [
+    "seria-group.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

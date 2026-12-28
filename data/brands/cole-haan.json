@@ -1,0 +1,14 @@
+{
+  "name": "Cole Haan",
+  "zh": "Cole Haan",
+  "zhHant": "Cole Haan",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "皮鞋",
+  "domains": [
+    "colehaan.com"
+  ],
+  "statements": [
+    "^COLE ?HAAN\\b"
+  ]
+}

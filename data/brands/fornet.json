@@ -1,0 +1,17 @@
+{
+  "name": "Fornet",
+  "zh": "福奈特",
+  "zhHant": "福奈特",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "洗衣",
+  "domains": [
+    "fornet.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^福奈特"
+  ]
+}

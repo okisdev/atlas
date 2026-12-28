@@ -1,0 +1,20 @@
+{
+  "name": "Lexus",
+  "zh": "雷克萨斯",
+  "zhHant": "凌志",
+  "owner": "toyota",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "lexus.com",
+    "lexus.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LEXUS\\b",
+    "^雷克萨斯"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Moov Africa Mauritel",
+  "zh": "Moov Africa Mauritel",
+  "zhHant": "Moov Africa Mauritel",
+  "owner": "maroc-telecom-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "毛里塔尼亚的运营商",
+  "aliases": [
+    "Mauritel",
+    "Mauritel Mobiles"
+  ],
+  "domains": [
+    "moov-mauritel.mr"
+  ]
+}

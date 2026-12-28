@@ -1,0 +1,15 @@
+{
+  "name": "Xiaoguan Tea",
+  "zh": "小罐茶",
+  "zhHant": "小罐茶",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "茶叶",
+  "domains": [
+    "xiaoguantea.com"
+  ],
+  "statements": [
+    "^XIAOGUAN ?TEA\\b",
+    "^小罐茶"
+  ]
+}

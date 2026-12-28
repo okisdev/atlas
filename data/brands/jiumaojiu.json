@@ -1,0 +1,15 @@
+{
+  "name": "Jiumaojiu",
+  "zh": "九毛九",
+  "zhHant": "九毛九",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "西北菜",
+  "domains": [
+    "jiumaojiu.com"
+  ],
+  "statements": [
+    "^JIUMAOJIU\\b",
+    "^九毛九"
+  ]
+}

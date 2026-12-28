@@ -1,0 +1,34 @@
+{
+  "name": "Nintendo",
+  "zh": "任天堂",
+  "zhHant": "任天堂",
+  "category": "gaming",
+  "type": "gaming",
+  "domains": [
+    "cdn.nintendo.net",
+    "nintendo-europe.com",
+    "nintendo.co.jp",
+    "nintendo.co.kr",
+    "nintendo.co.uk",
+    "nintendo.com",
+    "nintendo.com.au",
+    "nintendo.com.hk",
+    "nintendo.eu",
+    "nintendo.jp",
+    "nintendo.net",
+    "nintendo.tw",
+    "nintendoswitch.com",
+    "nintendowifi.net"
+  ],
+  "regions": [
+    "jp",
+    "kr",
+    "gb",
+    "au",
+    "hk",
+    "tw"
+  ],
+  "statements": [
+    "^NINTENDO"
+  ]
+}

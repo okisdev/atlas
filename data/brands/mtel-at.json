@@ -1,0 +1,15 @@
+{
+  "name": "MTEL Austria",
+  "zh": "MTEL 奥地利",
+  "zhHant": "MTEL 奧地利",
+  "owner": "telekom-srbija",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "奥地利的虚拟运营商",
+  "aliases": [
+    "m:tel Austria"
+  ],
+  "domains": [
+    "mtel.at"
+  ]
+}

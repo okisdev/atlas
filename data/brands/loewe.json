@@ -1,0 +1,16 @@
+{
+  "name": "Loewe",
+  "zh": "罗意威",
+  "zhHant": "羅意威",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "loewe.com"
+  ],
+  "statements": [
+    "^LOEWE\\b",
+    "^罗意威"
+  ]
+}

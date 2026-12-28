@@ -1,0 +1,18 @@
+{
+  "name": "Amazfit",
+  "zh": "跃我",
+  "zhHant": "躍我",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "手表",
+  "aliases": [
+    "华米"
+  ],
+  "domains": [
+    "amazfit.com",
+    "zepp.com"
+  ],
+  "statements": [
+    "^AMAZFIT\\b"
+  ]
+}

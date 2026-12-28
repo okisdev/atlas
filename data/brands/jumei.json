@@ -1,0 +1,14 @@
+{
+  "name": "Jumei",
+  "zh": "聚美优品",
+  "zhHant": "聚美優品",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "美妆电商",
+  "domains": [
+    "jumei.com"
+  ],
+  "statements": [
+    "^聚美优品"
+  ]
+}

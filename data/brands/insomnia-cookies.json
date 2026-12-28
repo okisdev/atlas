@@ -1,0 +1,14 @@
+{
+  "name": "Insomnia Cookies",
+  "zh": "Insomnia Cookies",
+  "zhHant": "Insomnia Cookies",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "饼干",
+  "domains": [
+    "insomniacookies.com"
+  ],
+  "statements": [
+    "^INSOMNIA ?COOKIES\\b"
+  ]
+}

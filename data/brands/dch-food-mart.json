@@ -1,0 +1,14 @@
+{
+  "name": "DCH Food Mart",
+  "zh": "大昌食品市场",
+  "zhHant": "大昌食品市場",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "香港的食品店",
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^DCH FOOD"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Rossmann",
+  "zh": "罗斯曼",
+  "zhHant": "羅斯曼",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "德国的药妆",
+  "domains": [
+    "rossmann.de"
+  ],
+  "regions": [
+    "de"
+  ],
+  "statements": [
+    "^ROSSMANN\\b",
+    "^罗斯曼"
+  ]
+}

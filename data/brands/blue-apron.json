@@ -1,0 +1,14 @@
+{
+  "name": "Blue Apron",
+  "zh": "Blue Apron",
+  "zhHant": "Blue Apron",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "净菜配送",
+  "domains": [
+    "blueapron.com"
+  ],
+  "statements": [
+    "^BLUE ?APRON\\b"
+  ]
+}

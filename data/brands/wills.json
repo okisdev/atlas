@@ -1,0 +1,17 @@
+{
+  "name": "Will's",
+  "zh": "威尔仕",
+  "zhHant": "威爾仕",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "健身房",
+  "domains": [
+    "wills.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^威尔仕"
+  ]
+}

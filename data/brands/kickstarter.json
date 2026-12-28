@@ -1,0 +1,14 @@
+{
+  "name": "Kickstarter",
+  "zh": "Kickstarter",
+  "zhHant": "Kickstarter",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "众筹",
+  "domains": [
+    "kickstarter.com"
+  ],
+  "statements": [
+    "^KICKSTARTER"
+  ]
+}

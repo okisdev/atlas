@@ -1,0 +1,14 @@
+{
+  "name": "Belkin",
+  "zh": "贝尔金",
+  "zhHant": "貝爾金",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "充电和连接配件",
+  "domains": [
+    "belkin.com"
+  ],
+  "statements": [
+    "^BELKIN"
+  ]
+}

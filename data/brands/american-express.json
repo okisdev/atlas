@@ -1,0 +1,11 @@
+{
+  "name": "American Express",
+  "zh": "美国运通",
+  "zhHant": "美國運通",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "aexp-static.com",
+    "americanexpress.com"
+  ]
+}

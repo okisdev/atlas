@@ -1,0 +1,15 @@
+{
+  "name": "On",
+  "zh": "昂跑",
+  "zhHant": "昂跑",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "跑鞋",
+  "domains": [
+    "on.com"
+  ],
+  "statements": [
+    "^ON ?RUNNING",
+    "^昂跑"
+  ]
+}

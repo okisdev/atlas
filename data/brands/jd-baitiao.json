@@ -1,0 +1,12 @@
+{
+  "name": "JD Baitiao",
+  "zh": "京东白条",
+  "zhHant": "京東白條",
+  "owner": "jd",
+  "category": "finance",
+  "type": "credit",
+  "about": "京东的消费信贷",
+  "statements": [
+    "^京东白条"
+  ]
+}

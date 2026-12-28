@@ -1,0 +1,21 @@
+{
+  "name": "Lancôme",
+  "zh": "兰蔻",
+  "zhHant": "蘭蔻",
+  "owner": "loreal",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美妆",
+  "domains": [
+    "lancome-usa.com",
+    "lancome.com",
+    "lancome.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LANC[OÔ]ME",
+    "^兰蔻"
+  ]
+}

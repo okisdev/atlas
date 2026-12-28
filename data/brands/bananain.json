@@ -1,0 +1,14 @@
+{
+  "name": "Bananain",
+  "zh": "蕉内",
+  "zhHant": "蕉內",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣和家居服",
+  "domains": [
+    "bananain.com"
+  ],
+  "statements": [
+    "^蕉内"
+  ]
+}

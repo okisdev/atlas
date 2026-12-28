@@ -1,0 +1,15 @@
+{
+  "name": "Mitsubishi Electric",
+  "zh": "三菱电机",
+  "zhHant": "三菱電機",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "空调与电梯",
+  "domains": [
+    "mitsubishielectric.com"
+  ],
+  "statements": [
+    "^MITSUBISHI ?ELECTRIC\\b",
+    "^三菱电机"
+  ]
+}

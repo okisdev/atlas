@@ -1,0 +1,12 @@
+{
+  "name": "Swisscom",
+  "zh": "瑞士电信",
+  "zhHant": "瑞士電信",
+  "owner": "swisscom-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "瑞士、列支敦士登的运营商",
+  "domains": [
+    "swisscom.ch"
+  ]
+}

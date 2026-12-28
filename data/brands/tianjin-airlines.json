@@ -1,0 +1,15 @@
+{
+  "name": "Tianjin Airlines",
+  "zh": "天津航空",
+  "zhHant": "天津航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "tianjin-air.com"
+  ],
+  "statements": [
+    "^TIANJIN ?AIRLINES\\b",
+    "^天津航空"
+  ]
+}

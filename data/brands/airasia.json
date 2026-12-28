@@ -1,0 +1,17 @@
+{
+  "name": "AirAsia",
+  "zh": "亚洲航空",
+  "zhHant": "亞洲航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "亚航，廉价航空",
+  "aliases": [
+    "亚航"
+  ],
+  "domains": [
+    "airasia.com"
+  ],
+  "statements": [
+    "^AIR ?ASIA"
+  ]
+}

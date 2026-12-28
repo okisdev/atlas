@@ -1,0 +1,17 @@
+{
+  "name": "Telecel Guinea-Bissau",
+  "zh": "Telecel 几内亚比绍",
+  "zhHant": "Telecel 幾內亞比紹",
+  "owner": "telecel-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "几内亚比绍的运营商",
+  "aliases": [
+    "MTN Guinea-Bissau",
+    "MTN Areeba",
+    "Spacetel Guiné-Bissau"
+  ],
+  "domains": [
+    "telecel.gw"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "AMD",
+  "zh": "超威半导体",
+  "zhHant": "超威半導體",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "处理器",
+  "domains": [
+    "amd.com"
+  ],
+  "statements": [
+    "^AMD (STORE|\\*|COM)"
+  ]
+}

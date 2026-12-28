@@ -1,0 +1,15 @@
+{
+  "name": "SSAW Hotels",
+  "zh": "君亭酒店",
+  "zhHant": "君亭酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "中高端酒店",
+  "domains": [
+    "ssawhotels.com"
+  ],
+  "statements": [
+    "^SSAW ?HOTELS\\b",
+    "^君亭酒店(?!.*(停车|车场))"
+  ]
+}

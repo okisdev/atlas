@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Platforms/Google.list": [
+      "DOMAIN-SUFFIX,gmail.com",
+      "DOMAIN-SUFFIX,googlemail.com"
+    ]
+  }
+}

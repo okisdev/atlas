@@ -1,0 +1,15 @@
+{
+  "name": "Hong Kong International Airport",
+  "zh": "香港国际机场",
+  "zhHant": "香港國際機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场",
+  "domains": [
+    "hongkongairport.com"
+  ],
+  "statements": [
+    "^(HK INTL|HONG KONG INT.*) AIRPORT",
+    "^香港国际机场(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "AstraZeneca",
+  "zh": "阿斯利康",
+  "zhHant": "阿斯利康",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "医药",
+  "domains": [
+    "astrazeneca.com"
+  ],
+  "statements": [
+    "^ASTRAZENECA\\b",
+    "^阿斯利康"
+  ]
+}

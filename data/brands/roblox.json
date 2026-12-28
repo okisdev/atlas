@@ -1,0 +1,14 @@
+{
+  "name": "Roblox",
+  "zh": "罗布乐思",
+  "zhHant": "羅布樂思",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏平台",
+  "domains": [
+    "roblox.com"
+  ],
+  "statements": [
+    "^ROBLOX"
+  ]
+}

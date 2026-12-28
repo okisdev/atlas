@@ -1,0 +1,14 @@
+{
+  "name": "Maytag",
+  "zh": "美泰克",
+  "zhHant": "美泰克",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "惠而浦旗下的家电",
+  "domains": [
+    "maytag.com"
+  ],
+  "statements": [
+    "^美泰克"
+  ]
+}

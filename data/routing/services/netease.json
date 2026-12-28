@@ -1,0 +1,13 @@
+{
+  "lists": {
+    "Library/Platforms/NetEase.list": [
+      "DOMAIN-SUFFIX,126.net",
+      "DOMAIN-SUFFIX,127.net",
+      "DOMAIN-SUFFIX,163.com",
+      "DOMAIN-SUFFIX,163jiasu.com",
+      "DOMAIN-SUFFIX,163yun.com",
+      "DOMAIN-SUFFIX,netease.com",
+      "DOMAIN-SUFFIX,netease.im"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "National Grid",
+  "zh": "英国国家电网",
+  "zhHant": "英國國家電網",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "英美的电网",
+  "domains": [
+    "nationalgrid.com",
+    "nationalgridus.com"
+  ],
+  "statements": [
+    "^NATIONAL ?GRID"
+  ]
+}

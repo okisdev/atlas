@@ -1,0 +1,14 @@
+{
+  "name": "Green Man Gaming",
+  "zh": "Green Man Gaming",
+  "zhHant": "Green Man Gaming",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏激活码",
+  "domains": [
+    "greenmangaming.com"
+  ],
+  "statements": [
+    "^GREEN ?MAN"
+  ]
+}

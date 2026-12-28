@@ -1,0 +1,15 @@
+{
+  "name": "Cetaphil",
+  "zh": "丝塔芙",
+  "zhHant": "絲塔芙",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "cetaphil.com"
+  ],
+  "statements": [
+    "^CETAPHIL\\b",
+    "^丝塔芙"
+  ]
+}

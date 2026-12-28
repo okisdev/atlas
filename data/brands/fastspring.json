@@ -1,0 +1,14 @@
+{
+  "name": "FastSpring",
+  "zh": "FastSpring",
+  "zhHant": "FastSpring",
+  "category": "productivity",
+  "type": "software",
+  "about": "软件收款",
+  "domains": [
+    "fastspring.com"
+  ],
+  "statements": [
+    "^(FASTSPRING|FS ?\\*)"
+  ]
+}

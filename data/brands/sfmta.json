@@ -1,0 +1,17 @@
+{
+  "name": "SFMTA",
+  "zh": "SFMTA",
+  "zhHant": "SFMTA",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "旧金山的公交与停车",
+  "domains": [
+    "sfmta.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SFMTA"
+  ]
+}

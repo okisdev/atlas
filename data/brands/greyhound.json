@@ -1,0 +1,17 @@
+{
+  "name": "Greyhound",
+  "zh": "灰狗巴士",
+  "zhHant": "灰狗巴士",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "美国的长途巴士",
+  "domains": [
+    "greyhound.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GREYHOUND"
+  ]
+}

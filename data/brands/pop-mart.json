@@ -1,0 +1,19 @@
+{
+  "name": "POP MART",
+  "zh": "泡泡玛特",
+  "zhHant": "泡泡瑪特",
+  "category": "shopping",
+  "type": "toys",
+  "about": "潮流玩具",
+  "domains": [
+    "popmart.com",
+    "popmart.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^POP ?MART",
+    "^泡泡玛特"
+  ]
+}

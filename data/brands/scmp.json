@@ -1,0 +1,20 @@
+{
+  "name": "South China Morning Post",
+  "zh": "南华早报",
+  "zhHant": "南華早報",
+  "category": "news",
+  "type": "news",
+  "about": "香港的报纸",
+  "aliases": [
+    "SCMP"
+  ],
+  "domains": [
+    "scmp.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(SCMP|SOUTH CHINA MORNING)"
+  ]
+}

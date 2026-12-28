@@ -1,0 +1,20 @@
+{
+  "name": "China Welfare Lottery",
+  "zh": "中国福利彩票",
+  "zhHant": "中國福利彩票",
+  "category": "lifestyle",
+  "type": "lottery",
+  "about": "福彩",
+  "aliases": [
+    "福彩"
+  ],
+  "domains": [
+    "cwl.gov.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^中国福利彩票"
+  ]
+}

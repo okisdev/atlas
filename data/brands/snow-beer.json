@@ -1,0 +1,21 @@
+{
+  "name": "Snow Beer",
+  "zh": "雪花啤酒",
+  "zhHant": "雪花啤酒",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "啤酒",
+  "aliases": [
+    "华润啤酒"
+  ],
+  "domains": [
+    "snowbeer.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SNOW ?BEER\\b",
+    "^雪花啤酒"
+  ]
+}

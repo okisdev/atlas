@@ -1,0 +1,12 @@
+{
+  "name": "Youdao",
+  "zh": "有道",
+  "zhHant": "有道",
+  "owner": "netease",
+  "category": "productivity",
+  "type": "education",
+  "domains": [
+    "ydstatic.com",
+    "youdao.com"
+  ]
+}

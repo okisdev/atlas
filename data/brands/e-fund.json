@@ -1,0 +1,18 @@
+{
+  "name": "E Fund",
+  "zh": "易方达基金",
+  "zhHant": "易方達基金",
+  "category": "finance",
+  "type": "fund",
+  "about": "基金公司",
+  "domains": [
+    "efunds.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^E ?FUND\\b",
+    "^易方达基金"
+  ]
+}

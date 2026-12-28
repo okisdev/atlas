@@ -1,0 +1,15 @@
+{
+  "name": "Hui Lau Shan",
+  "zh": "许留山",
+  "zhHant": "許留山",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "芒果甜品",
+  "domains": [
+    "hkhls.com"
+  ],
+  "statements": [
+    "^HUI ?LAU ?SHAN\\b",
+    "^许留山"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Osram",
+  "zh": "欧司朗",
+  "zhHant": "歐司朗",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "照明",
+  "domains": [
+    "osram.com"
+  ],
+  "statements": [
+    "^欧司朗"
+  ]
+}

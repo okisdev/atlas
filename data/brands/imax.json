@@ -1,0 +1,15 @@
+{
+  "name": "IMAX",
+  "zh": "IMAX",
+  "zhHant": "IMAX",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "巨幕",
+  "domains": [
+    "imax.cn",
+    "imax.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

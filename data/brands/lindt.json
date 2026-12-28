@@ -1,0 +1,15 @@
+{
+  "name": "Lindt",
+  "zh": "瑞士莲",
+  "zhHant": "瑞士蓮",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "巧克力",
+  "domains": [
+    "lindt.com",
+    "lindtusa.com"
+  ],
+  "statements": [
+    "^LINDT\\b"
+  ]
+}

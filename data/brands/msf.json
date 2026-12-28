@@ -1,0 +1,21 @@
+{
+  "name": "Médecins Sans Frontières",
+  "zh": "无国界医生",
+  "zhHant": "無國界醫生",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "医疗援助",
+  "domains": [
+    "msf.hk",
+    "msf.org",
+    "msf.org.cn"
+  ],
+  "regions": [
+    "hk",
+    "cn"
+  ],
+  "statements": [
+    "^MEDECINS SANS",
+    "^无国界医生"
+  ]
+}

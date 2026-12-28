@@ -1,0 +1,15 @@
+{
+  "name": "Hublot",
+  "zh": "宇舶",
+  "zhHant": "宇舶",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "hublot.com"
+  ],
+  "statements": [
+    "^HUBLOT"
+  ]
+}

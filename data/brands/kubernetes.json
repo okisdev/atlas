@@ -1,0 +1,10 @@
+{
+  "name": "Kubernetes",
+  "zh": "Kubernetes",
+  "zhHant": "Kubernetes",
+  "category": "developer",
+  "domains": [
+    "dl.k8s.io",
+    "k8s.io"
+  ]
+}

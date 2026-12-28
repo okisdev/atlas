@@ -1,0 +1,17 @@
+{
+  "name": "Zion Market",
+  "zh": "Zion Market",
+  "zhHant": "Zion Market",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的韩国超市",
+  "domains": [
+    "zionmarket.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ZION ?MARKET\\b"
+  ]
+}

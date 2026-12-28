@@ -1,0 +1,17 @@
+{
+  "name": "Voyah",
+  "zh": "岚图",
+  "zhHant": "嵐圖",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "voyah.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^岚图"
+  ]
+}

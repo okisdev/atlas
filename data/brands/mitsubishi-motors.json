@@ -1,0 +1,16 @@
+{
+  "name": "Mitsubishi Motors",
+  "zh": "三菱汽车",
+  "zhHant": "三菱汽車",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "mitsubishi-motors.com",
+    "mitsubishicars.com"
+  ],
+  "statements": [
+    "^MITSUBISHI ?MOTORS\\b",
+    "^三菱汽车"
+  ]
+}

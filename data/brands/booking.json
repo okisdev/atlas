@@ -1,0 +1,16 @@
+{
+  "name": "Booking.com",
+  "zh": "缤客",
+  "zhHant": "繽客",
+  "owner": "booking-holdings",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "酒店预订",
+  "domains": [
+    "booking.com"
+  ],
+  "statements": [
+    "^BOOKING\\.COM",
+    "^HOTEL AT BOOKING"
+  ]
+}

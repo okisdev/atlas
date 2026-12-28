@@ -1,0 +1,11 @@
+{
+  "name": "Neos",
+  "zh": "尼奥斯航空",
+  "zhHant": "尼奧斯航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "意大利的航空公司",
+  "domains": [
+    "neosair.com"
+  ]
+}

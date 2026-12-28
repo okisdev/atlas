@@ -1,0 +1,16 @@
+{
+  "name": "Disneyland Paris",
+  "zh": "巴黎迪士尼",
+  "zhHant": "巴黎迪士尼",
+  "owner": "disney",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "主题乐园",
+  "domains": [
+    "disneylandparis.com"
+  ],
+  "statements": [
+    "^DISNEYLAND ?PARIS\\b",
+    "^巴黎迪士尼(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Transport for London",
+  "zh": "伦敦交通局",
+  "zhHant": "倫敦交通局",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "伦敦的公交地铁",
+  "domains": [
+    "tfl.gov.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^TFL\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Kindle",
+  "zh": "Kindle",
+  "zhHant": "Kindle",
+  "owner": "amazon",
+  "category": "shopping",
+  "type": "books",
+  "about": "电子书",
+  "domains": [
+    "kindle.com"
+  ],
+  "statements": [
+    "^KINDLE"
+  ]
+}

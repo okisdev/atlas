@@ -1,0 +1,14 @@
+{
+  "name": "flomo",
+  "zh": "浮墨",
+  "zhHant": "浮墨",
+  "category": "productivity",
+  "type": "software",
+  "about": "笔记",
+  "domains": [
+    "flomoapp.com"
+  ],
+  "statements": [
+    "^FLOMO"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "11st",
+  "zh": "11st",
+  "zhHant": "11st",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "韩国的网购",
+  "domains": [
+    "11st.co.kr"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^11ST\\b"
+  ]
+}

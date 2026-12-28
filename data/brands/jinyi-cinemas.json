@@ -1,0 +1,14 @@
+{
+  "name": "Jinyi Cinemas",
+  "zh": "金逸影城",
+  "zhHant": "金逸影城",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影院",
+  "domains": [
+    "jycinema.com"
+  ],
+  "statements": [
+    "^(广州)?金逸"
+  ]
+}

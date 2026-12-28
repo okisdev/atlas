@@ -1,0 +1,16 @@
+{
+  "name": "Kérastase",
+  "zh": "卡诗",
+  "zhHant": "卡詩",
+  "owner": "loreal",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护发",
+  "domains": [
+    "kerastase-usa.com",
+    "kerastase.com"
+  ],
+  "statements": [
+    "^卡诗(官方|沙龙)"
+  ]
+}

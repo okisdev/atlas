@@ -1,0 +1,10 @@
+{
+  "name": "PyPI",
+  "zh": "PyPI",
+  "zhHant": "PyPI",
+  "category": "developer",
+  "domains": [
+    "pypi.org",
+    "pythonhosted.org"
+  ]
+}

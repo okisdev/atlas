@@ -1,0 +1,18 @@
+{
+  "name": "VFS Global",
+  "zh": "威孚仕",
+  "zhHant": "威孚仕",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "签证申请中心",
+  "domains": [
+    "vfsglobal.cn",
+    "vfsglobal.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^VF(S)? (GLOBAL|SERVICES)"
+  ]
+}

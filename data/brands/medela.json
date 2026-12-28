@@ -1,0 +1,14 @@
+{
+  "name": "Medela",
+  "zh": "美德乐",
+  "zhHant": "美德樂",
+  "category": "shopping",
+  "type": "baby",
+  "about": "吸奶器",
+  "domains": [
+    "medela.com"
+  ],
+  "statements": [
+    "^美德乐"
+  ]
+}

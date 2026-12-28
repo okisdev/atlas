@@ -1,0 +1,15 @@
+{
+  "name": "citizenM",
+  "zh": "世民酒店",
+  "zhHant": "世民酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "精品酒店",
+  "domains": [
+    "citizenm.com"
+  ],
+  "statements": [
+    "^CITIZENM\\b",
+    "^世民酒店(?!.*(停车|车场))"
+  ]
+}

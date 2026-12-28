@@ -1,0 +1,20 @@
+{
+  "name": "Suguo",
+  "zh": "苏果超市",
+  "zhHant": "蘇果超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "江苏的超市",
+  "aliases": [
+    "苏果"
+  ],
+  "domains": [
+    "suguo.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^苏果"
+  ]
+}

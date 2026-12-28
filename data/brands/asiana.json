@@ -1,0 +1,17 @@
+{
+  "name": "Asiana Airlines",
+  "zh": "韩亚航空",
+  "zhHant": "韓亞航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "韩国的航空公司",
+  "domains": [
+    "flyasiana.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^ASIANA"
+  ]
+}

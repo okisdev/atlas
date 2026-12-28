@@ -1,0 +1,17 @@
+{
+  "name": "Waffle House",
+  "zh": "Waffle House",
+  "zhHant": "Waffle House",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的早餐",
+  "domains": [
+    "wafflehouse.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^WAFFLE ?HOUSE\\b"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Clinique",
+  "zh": "倩碧",
+  "zhHant": "倩碧",
+  "owner": "estee-lauder-companies",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "clinique.com",
+    "clinique.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CLINIQUE",
+    "^倩碧"
+  ]
+}

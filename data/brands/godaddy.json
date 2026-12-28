@@ -1,0 +1,14 @@
+{
+  "name": "GoDaddy",
+  "zh": "GoDaddy",
+  "zhHant": "GoDaddy",
+  "category": "cloud",
+  "type": "software",
+  "about": "域名",
+  "domains": [
+    "godaddy.com"
+  ],
+  "statements": [
+    "^(DNH\\*)?GODADDY"
+  ]
+}

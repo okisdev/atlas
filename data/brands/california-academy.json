@@ -1,0 +1,18 @@
+{
+  "name": "California Academy of Sciences",
+  "zh": "加州科学院",
+  "zhHant": "加州科學院",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "旧金山的科学馆",
+  "domains": [
+    "calacademy.org"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CALIFORNIA ?ACADEMY ?OF ?SCIENCES\\b",
+    "^加州科学院(?!.*(停车|车场))"
+  ]
+}

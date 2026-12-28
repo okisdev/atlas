@@ -1,0 +1,19 @@
+{
+  "name": "MUJI",
+  "zh": "无印良品",
+  "zhHant": "無印良品",
+  "category": "shopping",
+  "type": "household",
+  "about": "日系生活用品",
+  "domains": [
+    "muji.com",
+    "muji.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^无印良品",
+    "^MUJI"
+  ]
+}

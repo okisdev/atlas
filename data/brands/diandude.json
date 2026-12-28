@@ -1,0 +1,12 @@
+{
+  "name": "Dian Dou De",
+  "zh": "点都德",
+  "zhHant": "點都德",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "早茶",
+  "statements": [
+    "^DIAN ?DOU ?DE\\b",
+    "^点都德"
+  ]
+}

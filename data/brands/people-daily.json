@@ -1,0 +1,19 @@
+{
+  "name": "People's Daily",
+  "zh": "人民日报",
+  "zhHant": "人民日報",
+  "category": "news",
+  "type": "news",
+  "about": "报纸",
+  "aliases": [
+    "人民网"
+  ],
+  "domains": [
+    "people.cn",
+    "people.com.cn"
+  ],
+  "statements": [
+    "^PEOPLE'?S ?DAILY\\b",
+    "^人民日报"
+  ]
+}

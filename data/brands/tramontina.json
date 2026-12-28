@@ -1,0 +1,14 @@
+{
+  "name": "Tramontina",
+  "zh": "Tramontina",
+  "zhHant": "Tramontina",
+  "category": "shopping",
+  "type": "household",
+  "about": "锅具",
+  "domains": [
+    "tramontina.com"
+  ],
+  "statements": [
+    "^TRAMONTINA\\b"
+  ]
+}

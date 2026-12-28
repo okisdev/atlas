@@ -1,0 +1,15 @@
+{
+  "name": "Kate Spade",
+  "zh": "凯特·丝蓓",
+  "zhHant": "凱特·絲蓓",
+  "owner": "tapestry",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "箱包",
+  "domains": [
+    "katespade.com"
+  ],
+  "statements": [
+    "^KATE ?SPADE\\b"
+  ]
+}

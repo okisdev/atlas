@@ -1,0 +1,18 @@
+{
+  "name": "Carsome",
+  "zh": "Carsome",
+  "zhHant": "Carsome",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "东南亚的二手车",
+  "domains": [
+    "carsome.com",
+    "carsome.my"
+  ],
+  "regions": [
+    "my"
+  ],
+  "statements": [
+    "^CARSOME\\b"
+  ]
+}

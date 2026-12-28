@@ -1,0 +1,14 @@
+{
+  "name": "WeTransfer",
+  "zh": "WeTransfer",
+  "zhHant": "WeTransfer",
+  "category": "storage",
+  "type": "software",
+  "about": "文件传输",
+  "domains": [
+    "wetransfer.com"
+  ],
+  "statements": [
+    "^WETRANSFER"
+  ]
+}

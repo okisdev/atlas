@@ -1,0 +1,14 @@
+{
+  "name": "StubHub",
+  "zh": "StubHub",
+  "zhHant": "StubHub",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "演出赛事票转让",
+  "domains": [
+    "stubhub.com"
+  ],
+  "statements": [
+    "^STUBHUB"
+  ]
+}

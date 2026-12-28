@@ -1,0 +1,15 @@
+{
+  "name": "JNBY",
+  "zh": "江南布衣",
+  "zhHant": "江南布衣",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "jnby.com",
+    "jnbygroup.com"
+  ],
+  "statements": [
+    "^JNBY\\b"
+  ]
+}

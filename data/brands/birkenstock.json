@@ -1,0 +1,14 @@
+{
+  "name": "Birkenstock",
+  "zh": "勃肯",
+  "zhHant": "勃肯",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "凉鞋",
+  "domains": [
+    "birkenstock.com"
+  ],
+  "statements": [
+    "^BIRKENSTOCK\\b"
+  ]
+}

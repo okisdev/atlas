@@ -1,0 +1,17 @@
+{
+  "name": "Home Original Chicken",
+  "zh": "老乡鸡",
+  "zhHant": "老鄉雞",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "中式快餐",
+  "domains": [
+    "lxjchina.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^老乡鸡"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Peloton",
+  "zh": "Peloton",
+  "zhHant": "Peloton",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "美国的家用健身器材和课程",
+  "domains": [
+    "onepeloton.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PELOTON"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "China Broadnet",
+  "zh": "中国广电",
+  "zhHant": "中國廣電",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "电讯商",
+  "domains": [
+    "10099.com.cn"
+  ],
+  "statements": [
+    "^中国广电"
+  ]
+}

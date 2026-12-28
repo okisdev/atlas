@@ -1,0 +1,10 @@
+{
+  "name": "Runway",
+  "zh": "Runway",
+  "zhHant": "Runway",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "runwayml.com"
+  ]
+}

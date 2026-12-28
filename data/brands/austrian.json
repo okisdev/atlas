@@ -1,0 +1,16 @@
+{
+  "name": "Austrian Airlines",
+  "zh": "奥地利航空",
+  "zhHant": "奧地利航空",
+  "owner": "lufthansa-group",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "austrian.com"
+  ],
+  "statements": [
+    "^AUSTRIAN ?AIRLINES\\b",
+    "^奥地利航空"
+  ]
+}

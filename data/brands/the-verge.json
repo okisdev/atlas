@@ -1,0 +1,14 @@
+{
+  "name": "The Verge",
+  "zh": "The Verge",
+  "zhHant": "The Verge",
+  "category": "news",
+  "type": "news",
+  "about": "科技新闻",
+  "domains": [
+    "theverge.com"
+  ],
+  "statements": [
+    "^THE ?VERGE\\b"
+  ]
+}

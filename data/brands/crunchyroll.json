@@ -1,0 +1,14 @@
+{
+  "name": "Crunchyroll",
+  "zh": "Crunchyroll",
+  "zhHant": "Crunchyroll",
+  "category": "video",
+  "type": "streaming",
+  "about": "动画会员",
+  "domains": [
+    "crunchyroll.com"
+  ],
+  "statements": [
+    "^CRUNCHYROLL"
+  ]
+}

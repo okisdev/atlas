@@ -1,0 +1,16 @@
+{
+  "name": "Fairmont",
+  "zh": "费尔蒙酒店",
+  "zhHant": "費爾蒙酒店",
+  "owner": "accor",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "雅高旗下的奢华酒店",
+  "domains": [
+    "fairmont.com"
+  ],
+  "statements": [
+    "^FAIRMONT (HOTEL|PEACE|BEI|SAN)",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*费尔蒙"
+  ]
+}

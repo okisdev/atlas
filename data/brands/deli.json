@@ -1,0 +1,15 @@
+{
+  "name": "Deli",
+  "zh": "得力",
+  "zhHant": "得力",
+  "category": "shopping",
+  "type": "books",
+  "about": "文具",
+  "domains": [
+    "deliworld.com",
+    "nbdeli.com"
+  ],
+  "statements": [
+    "^得力(集团|官方|办公|文具)"
+  ]
+}

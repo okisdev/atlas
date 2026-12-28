@@ -1,0 +1,11 @@
+{
+  "name": "Indeed",
+  "zh": "Indeed",
+  "zhHant": "Indeed",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "招聘",
+  "domains": [
+    "indeed.com"
+  ]
+}

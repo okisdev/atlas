@@ -1,0 +1,15 @@
+{
+  "name": "Pearl River Piano",
+  "zh": "珠江钢琴",
+  "zhHant": "珠江鋼琴",
+  "category": "shopping",
+  "type": "instruments",
+  "about": "钢琴",
+  "domains": [
+    "pearlriverpiano.com"
+  ],
+  "statements": [
+    "^PEARL ?RIVER ?PIANO\\b",
+    "^珠江钢琴"
+  ]
+}

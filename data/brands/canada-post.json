@@ -1,0 +1,18 @@
+{
+  "name": "Canada Post",
+  "zh": "加拿大邮政",
+  "zhHant": "加拿大郵政",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "加拿大的邮政",
+  "domains": [
+    "canadapost-postescanada.ca",
+    "canadapost.ca"
+  ],
+  "regions": [
+    "ca"
+  ],
+  "statements": [
+    "^CANADA POST"
+  ]
+}

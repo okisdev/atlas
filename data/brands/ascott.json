@@ -1,0 +1,16 @@
+{
+  "name": "Ascott",
+  "zh": "雅诗阁",
+  "zhHant": "雅詩閣",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "服务公寓，旗下有盛捷",
+  "domains": [
+    "discoverasr.com",
+    "the-ascott.com"
+  ],
+  "statements": [
+    "^雅诗阁",
+    "盛捷.*服务公寓"
+  ]
+}

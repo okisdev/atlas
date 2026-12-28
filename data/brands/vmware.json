@@ -1,0 +1,14 @@
+{
+  "name": "VMware",
+  "zh": "威睿",
+  "zhHant": "威睿",
+  "category": "productivity",
+  "type": "software",
+  "about": "虚拟机",
+  "domains": [
+    "vmware.com"
+  ],
+  "statements": [
+    "^VMWARE"
+  ]
+}

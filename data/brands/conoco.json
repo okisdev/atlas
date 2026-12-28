@@ -1,0 +1,15 @@
+{
+  "name": "Conoco",
+  "zh": "Conoco",
+  "zhHant": "Conoco",
+  "owner": "phillips-66",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "domains": [
+    "conoco.com"
+  ],
+  "statements": [
+    "^CONOCO"
+  ]
+}

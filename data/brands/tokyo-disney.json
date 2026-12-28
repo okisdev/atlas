@@ -1,0 +1,17 @@
+{
+  "name": "Tokyo Disney Resort",
+  "zh": "东京迪士尼",
+  "zhHant": "東京迪士尼",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "主题乐园",
+  "domains": [
+    "tokyodisneyresort.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "(?:^(TOKYO DISNEY|東京ディズニー))(?!.*(停车|车场))"
+  ]
+}

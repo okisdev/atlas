@@ -1,0 +1,17 @@
+{
+  "name": "Neiman Marcus",
+  "zh": "Neiman Marcus",
+  "zhHant": "Neiman Marcus",
+  "category": "shopping",
+  "type": "mall",
+  "about": "美国的高级百货",
+  "domains": [
+    "neimanmarcus.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^NEIMAN MARCUS"
+  ]
+}

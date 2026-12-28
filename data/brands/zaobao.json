@@ -1,0 +1,19 @@
+{
+  "name": "Lianhe Zaobao",
+  "zh": "联合早报",
+  "zhHant": "聯合早報",
+  "category": "news",
+  "type": "news",
+  "about": "新加坡的报纸",
+  "domains": [
+    "zaobao.com",
+    "zaobao.com.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^LIANHE ?ZAOBAO\\b",
+    "^联合早报"
+  ]
+}

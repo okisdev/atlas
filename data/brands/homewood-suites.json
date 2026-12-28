@@ -1,0 +1,16 @@
+{
+  "name": "Homewood Suites",
+  "zh": "欣庭酒店",
+  "zhHant": "欣庭酒店",
+  "owner": "hilton",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "希尔顿旗下的长住酒店",
+  "domains": [
+    "homewoodsuites.com"
+  ],
+  "statements": [
+    "^HOMEWOOD ?SUITES\\b",
+    "^欣庭酒店(?!.*(停车|车场))"
+  ]
+}

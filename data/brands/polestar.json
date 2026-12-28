@@ -1,0 +1,19 @@
+{
+  "name": "Polestar",
+  "zh": "极星",
+  "zhHant": "極星",
+  "owner": "geely",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "polestar.cn",
+    "polestar.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^POLESTAR"
+  ]
+}

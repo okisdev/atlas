@@ -1,0 +1,17 @@
+{
+  "name": "The Habit Burger Grill",
+  "zh": "The Habit Burger Grill",
+  "zhHant": "The Habit Burger Grill",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国西岸的汉堡",
+  "domains": [
+    "habitburger.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(THE )?HABIT\\b"
+  ]
+}

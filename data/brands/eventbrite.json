@@ -1,0 +1,14 @@
+{
+  "name": "Eventbrite",
+  "zh": "Eventbrite",
+  "zhHant": "Eventbrite",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "活动报名",
+  "domains": [
+    "eventbrite.com"
+  ],
+  "statements": [
+    "^(EB ?\\*|EVENTBRITE)"
+  ]
+}

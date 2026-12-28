@@ -1,0 +1,18 @@
+{
+  "name": "FasTrak",
+  "zh": "FasTrak",
+  "zhHant": "FasTrak",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "加州的公路通行费",
+  "domains": [
+    "bayareafastrak.org",
+    "thetollroads.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FASTRAK"
+  ]
+}

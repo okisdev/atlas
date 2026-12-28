@@ -1,0 +1,14 @@
+{
+  "name": "Jiedian",
+  "zh": "街电",
+  "zhHant": "街電",
+  "category": "lifestyle",
+  "type": "power-bank",
+  "about": "共享充电宝",
+  "domains": [
+    "jiediankeji.com"
+  ],
+  "statements": [
+    "^街电"
+  ]
+}

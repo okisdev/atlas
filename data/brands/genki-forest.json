@@ -1,0 +1,15 @@
+{
+  "name": "Genki Forest",
+  "zh": "元气森林",
+  "zhHant": "元氣森林",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "气泡水",
+  "domains": [
+    "yuanqisenlin.com"
+  ],
+  "statements": [
+    "^GENKI ?FOREST\\b",
+    "^元气森林"
+  ]
+}

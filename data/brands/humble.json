@@ -1,0 +1,14 @@
+{
+  "name": "Humble Bundle",
+  "zh": "Humble Bundle",
+  "zhHant": "Humble Bundle",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏包",
+  "domains": [
+    "humblebundle.com"
+  ],
+  "statements": [
+    "^HUMBLE ?BUN"
+  ]
+}

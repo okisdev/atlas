@@ -1,0 +1,17 @@
+{
+  "name": "Gaotu",
+  "zh": "高途",
+  "zhHant": "高途",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "在线课程",
+  "domains": [
+    "gaotu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^高途"
+  ]
+}

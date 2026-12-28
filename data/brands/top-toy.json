@@ -1,0 +1,15 @@
+{
+  "name": "TOP TOY",
+  "zh": "TOP TOY",
+  "zhHant": "TOP TOY",
+  "owner": "miniso",
+  "category": "shopping",
+  "type": "toys",
+  "about": "名创优品的潮流玩具",
+  "domains": [
+    "toptoy.com"
+  ],
+  "statements": [
+    "^TOP ?TOY"
+  ]
+}

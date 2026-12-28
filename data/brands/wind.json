@@ -1,0 +1,14 @@
+{
+  "name": "Wind",
+  "zh": "万得",
+  "zhHant": "萬得",
+  "category": "finance",
+  "type": "broker",
+  "about": "金融终端",
+  "domains": [
+    "wind.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

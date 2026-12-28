@@ -1,0 +1,10 @@
+{
+  "name": "Bank of Dongguan",
+  "zh": "东莞银行",
+  "zhHant": "東莞銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "dongguanbank.cn"
+  ]
+}

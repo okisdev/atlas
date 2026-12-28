@@ -1,0 +1,14 @@
+{
+  "name": "Headspace",
+  "zh": "Headspace",
+  "zhHant": "Headspace",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "冥想",
+  "domains": [
+    "headspace.com"
+  ],
+  "statements": [
+    "^HEADSPACE\\b"
+  ]
+}

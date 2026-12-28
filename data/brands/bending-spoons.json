@@ -1,0 +1,14 @@
+{
+  "name": "Bending Spoons",
+  "zh": "Bending Spoons",
+  "zhHant": "Bending Spoons",
+  "category": "productivity",
+  "type": "software",
+  "about": "Remini 等应用",
+  "domains": [
+    "bendingspoons.com"
+  ],
+  "statements": [
+    "^BENDING ?SPOONS\\b"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Ford",
+  "zh": "福特",
+  "zhHant": "福特",
+  "owner": "ford-motor",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "ford.com",
+    "ford.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^FORD MOTOR"
+  ]
+}

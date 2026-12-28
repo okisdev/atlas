@@ -1,0 +1,20 @@
+{
+  "name": "Hong Kong Companies Registry",
+  "zh": "香港公司注册处",
+  "zhHant": "香港公司註冊處",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "公司注册",
+  "aliases": [
+    "公司注册处"
+  ],
+  "domains": [
+    "cr.gov.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^COMPANIES REGISTRY"
+  ]
+}

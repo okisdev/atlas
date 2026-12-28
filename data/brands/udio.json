@@ -1,0 +1,14 @@
+{
+  "name": "Udio",
+  "zh": "Udio",
+  "zhHant": "Udio",
+  "category": "ai",
+  "type": "ai",
+  "about": "音乐生成",
+  "domains": [
+    "udio.com"
+  ],
+  "statements": [
+    "^UDIO\\b"
+  ]
+}

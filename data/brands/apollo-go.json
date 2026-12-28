@@ -1,0 +1,15 @@
+{
+  "name": "Apollo Go",
+  "zh": "萝卜快跑",
+  "zhHant": "蘿蔔快跑",
+  "owner": "baidu",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "自动驾驶出租车",
+  "domains": [
+    "apollo.auto"
+  ],
+  "statements": [
+    "^萝卜快跑"
+  ]
+}

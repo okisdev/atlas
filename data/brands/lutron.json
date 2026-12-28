@@ -1,0 +1,11 @@
+{
+  "name": "Lutron",
+  "zh": "路创",
+  "zhHant": "路創",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "调光与窗帘",
+  "domains": [
+    "lutron.com"
+  ]
+}

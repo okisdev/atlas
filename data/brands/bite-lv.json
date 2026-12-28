@@ -1,0 +1,16 @@
+{
+  "name": "Bite Latvia",
+  "zh": "Bite 拉脱维亚",
+  "zhHant": "Bite 拉脫維亞",
+  "owner": "bite-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "拉脱维亚的运营商",
+  "aliases": [
+    "Bite Latvija",
+    "Baltkom"
+  ],
+  "domains": [
+    "bite.lv"
+  ]
+}

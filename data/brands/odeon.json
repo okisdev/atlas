@@ -1,0 +1,17 @@
+{
+  "name": "ODEON",
+  "zh": "ODEON",
+  "zhHant": "ODEON",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "英国的影院",
+  "domains": [
+    "odeon.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^ODEON\\b"
+  ]
+}

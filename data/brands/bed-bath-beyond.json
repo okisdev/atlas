@@ -1,0 +1,17 @@
+{
+  "name": "Bed Bath & Beyond",
+  "zh": "Bed Bath & Beyond",
+  "zhHant": "Bed Bath & Beyond",
+  "category": "shopping",
+  "type": "household",
+  "about": "美国的家居用品",
+  "domains": [
+    "bedbathandbeyond.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BED BATH"
+  ]
+}

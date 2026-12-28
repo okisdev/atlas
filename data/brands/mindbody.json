@@ -1,0 +1,14 @@
+{
+  "name": "Mindbody",
+  "zh": "Mindbody",
+  "zhHant": "Mindbody",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "健身美容预约",
+  "domains": [
+    "mindbodyonline.com"
+  ],
+  "statements": [
+    "^MINDBODY\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Four Seasons",
+  "zh": "四季酒店",
+  "zhHant": "四季酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "奢华酒店集团",
+  "domains": [
+    "fourseasons.com"
+  ],
+  "statements": [
+    "^FOUR SEASONS (HOTEL|RESORT|HONG)",
+    "^(香港|北京|上海|广州|深圳|成都|重庆|杭州|三亚|澳门|台北)?四季(度假)?酒店(?!.*(停车|车场))"
+  ]
+}

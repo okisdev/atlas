@@ -1,0 +1,13 @@
+{
+  "name": "Perplexity",
+  "zh": "Perplexity",
+  "zhHant": "Perplexity",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "perplexity.ai"
+  ],
+  "statements": [
+    "^PERPLEXITY"
+  ]
+}

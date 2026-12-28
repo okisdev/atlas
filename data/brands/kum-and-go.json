@@ -1,0 +1,17 @@
+{
+  "name": "Kum & Go",
+  "zh": "Kum & Go",
+  "zhHant": "Kum & Go",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "美国的便利店",
+  "domains": [
+    "kumandgo.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^KUM ?& ?GO\\b"
+  ]
+}

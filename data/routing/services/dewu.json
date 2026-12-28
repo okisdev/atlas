@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/China.list": [
+      "DOMAIN-SUFFIX,dewu.com",
+      "DOMAIN-SUFFIX,dewucdn.com",
+      "DOMAIN-SUFFIX,poizon.com"
+    ]
+  }
+}

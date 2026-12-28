@@ -1,0 +1,16 @@
+{
+  "name": "UGREEN",
+  "zh": "绿联",
+  "zhHant": "綠聯",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "充电和连接配件",
+  "domains": [
+    "lulian.cn",
+    "ugreen.com"
+  ],
+  "statements": [
+    "^UGREEN",
+    "^绿联"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "EDF",
+  "zh": "法国电力",
+  "zhHant": "法國電力",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "法国的电力",
+  "domains": [
+    "edf.fr",
+    "edfenergy.com"
+  ],
+  "regions": [
+    "fr"
+  ]
+}

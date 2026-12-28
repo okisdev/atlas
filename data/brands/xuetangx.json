@@ -1,0 +1,15 @@
+{
+  "name": "XuetangX",
+  "zh": "学堂在线",
+  "zhHant": "學堂在線",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "在线课程",
+  "domains": [
+    "xuetangx.com"
+  ],
+  "statements": [
+    "^XUETANGX\\b",
+    "^学堂在线"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Meizu",
+  "zh": "魅族",
+  "zhHant": "魅族",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "手机",
+  "domains": [
+    "meizu.com"
+  ],
+  "statements": [
+    "^魅族(科技|官方)"
+  ]
+}

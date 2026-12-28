@@ -1,0 +1,18 @@
+{
+  "name": "Social Security Administration",
+  "zh": "美国社会保障局",
+  "zhHant": "美國社會保障局",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "美国的社保",
+  "domains": [
+    "ssa.gov"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SOCIAL ?SECURITY ?ADMINISTRATION\\b",
+    "^美国社会保障局"
+  ]
+}

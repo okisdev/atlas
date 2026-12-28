@@ -1,0 +1,16 @@
+{
+  "name": "Dreame",
+  "zh": "追觅",
+  "zhHant": "追覓",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "扫地机器人",
+  "domains": [
+    "dreame.tech",
+    "dreametech.com"
+  ],
+  "statements": [
+    "^DREAME ?TECH",
+    "^追觅(科技|官方)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "BLS International",
+  "zh": "BLS International",
+  "zhHant": "BLS International",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "签证中心",
+  "domains": [
+    "blsinternational.com"
+  ],
+  "statements": [
+    "^BLS ?INTERNATIONAL\\b"
+  ]
+}

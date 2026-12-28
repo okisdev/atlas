@@ -1,0 +1,39 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,bytecdn.cn",
+      "DOMAIN-SUFFIX,byteimg.com",
+      "DOMAIN-SUFFIX,pstatp.com",
+      "DOMAIN-SUFFIX,bytecdn.com"
+    ],
+    "Library/Platforms/ByteDance.list": [
+      "DOMAIN-SUFFIX,baike.com",
+      "DOMAIN-SUFFIX,byted.org",
+      "DOMAIN-SUFFIX,bytedance.com",
+      "DOMAIN-SUFFIX,bytedance.net",
+      "DOMAIN-SUFFIX,bytedancevod.com",
+      "DOMAIN-SUFFIX,bytednsdoc.com",
+      "DOMAIN-SUFFIX,byteeffecttos.com",
+      "DOMAIN-SUFFIX,bytegecko.com",
+      "DOMAIN-SUFFIX,bytehwm.com",
+      "DOMAIN-SUFFIX,bytemaimg.com",
+      "DOMAIN-SUFFIX,bytemastatic.com",
+      "DOMAIN-SUFFIX,bytescm.com",
+      "DOMAIN-SUFFIX,bytetos.com",
+      "DOMAIN-SUFFIX,byteurl.cn",
+      "DOMAIN-SUFFIX,ctobsnssdk.com",
+      "DOMAIN-SUFFIX,dailygn.com",
+      "DOMAIN-SUFFIX,doubaocdn.com",
+      "DOMAIN-SUFFIX,feishucdn.com",
+      "DOMAIN-SUFFIX,ibytedapm.com",
+      "DOMAIN-SUFFIX,searchpstatp.com",
+      "DOMAIN-SUFFIX,snssdk.com",
+      "DOMAIN-SUFFIX,zijieapi.com",
+      "DOMAIN-SUFFIX,zjcdn.com",
+      "DOMAIN-SUFFIX,bdcgslb.com",
+      "DOMAIN-SUFFIX,bytefae.com",
+      "DOMAIN-SUFFIX,vegslb.com",
+      "DOMAIN-SUFFIX,vlabstatic.com"
+    ]
+  }
+}

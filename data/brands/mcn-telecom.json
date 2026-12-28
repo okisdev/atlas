@@ -1,0 +1,15 @@
+{
+  "name": "MCN Telecom",
+  "zh": "MCN Telecom",
+  "zhHant": "MCN Telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的虚拟运营商",
+  "aliases": [
+    "MCN Mobile",
+    "МСН Телеком"
+  ],
+  "domains": [
+    "mcn.ru"
+  ]
+}

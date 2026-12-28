@@ -1,0 +1,20 @@
+{
+  "name": "Peet's Coffee",
+  "zh": "皮爷咖啡",
+  "zhHant": "皮爺咖啡",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "美国的精品咖啡",
+  "domains": [
+    "peets.cn",
+    "peets.com"
+  ],
+  "regions": [
+    "us",
+    "cn"
+  ],
+  "statements": [
+    "^PEET'?S",
+    "^皮爷"
+  ]
+}

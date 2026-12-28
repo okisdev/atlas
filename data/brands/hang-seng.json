@@ -1,0 +1,11 @@
+{
+  "name": "Hang Seng Bank",
+  "zh": "恒生银行",
+  "zhHant": "恒生銀行",
+  "owner": "hsbc",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "hangseng.com"
+  ]
+}

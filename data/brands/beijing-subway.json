@@ -1,0 +1,14 @@
+{
+  "name": "Beijing Subway",
+  "zh": "北京地铁",
+  "zhHant": "北京地鐵",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "地铁",
+  "domains": [
+    "bjsubway.com"
+  ],
+  "statements": [
+    "^北京(市)?地铁"
+  ]
+}

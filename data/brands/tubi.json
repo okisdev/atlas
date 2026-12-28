@@ -1,0 +1,11 @@
+{
+  "name": "Tubi",
+  "zh": "Tubi",
+  "zhHant": "Tubi",
+  "category": "video",
+  "type": "streaming",
+  "about": "免费影视",
+  "domains": [
+    "tubitv.com"
+  ]
+}

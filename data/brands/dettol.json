@@ -1,0 +1,19 @@
+{
+  "name": "Dettol",
+  "zh": "滴露",
+  "zhHant": "滴露",
+  "owner": "reckitt",
+  "category": "shopping",
+  "type": "household",
+  "about": "消毒",
+  "domains": [
+    "dettol.com",
+    "dettol.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^DETTOL"
+  ]
+}

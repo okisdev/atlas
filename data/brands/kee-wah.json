@@ -1,0 +1,18 @@
+{
+  "name": "Kee Wah Bakery",
+  "zh": "奇华饼家",
+  "zhHant": "奇華餅家",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "香港的饼家",
+  "domains": [
+    "keewah.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^KEE ?WAH ?BAKERY\\b",
+    "^奇华饼家"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Brandy Melville",
+  "zh": "Brandy Melville",
+  "zhHant": "Brandy Melville",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "少女服饰",
+  "domains": [
+    "brandymelville.com"
+  ],
+  "statements": [
+    "^BRANDY MELVILLE"
+  ]
+}

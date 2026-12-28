@@ -1,0 +1,15 @@
+{
+  "name": "KPMG",
+  "zh": "毕马威",
+  "zhHant": "畢馬威",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "会计与咨询",
+  "domains": [
+    "kpmg.com"
+  ],
+  "statements": [
+    "^KPMG\\b",
+    "^毕马威"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Micro Center",
+  "zh": "Micro Center",
+  "zhHant": "Micro Center",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "美国的电脑配件店",
+  "domains": [
+    "microcenter.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^MICRO ?CENTER"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Jumeirah",
+  "zh": "卓美亚酒店",
+  "zhHant": "卓美亞酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "迪拜的奢华酒店",
+  "domains": [
+    "jumeirah.com"
+  ],
+  "regions": [
+    "ae"
+  ],
+  "statements": [
+    "^JUMEIRAH\\b",
+    "^卓美亚酒店(?!.*(停车|车场))"
+  ]
+}

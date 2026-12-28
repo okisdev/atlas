@@ -1,0 +1,14 @@
+{
+  "name": "COMAC",
+  "zh": "中国商飞",
+  "zhHant": "中國商飛",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "飞机",
+  "domains": [
+    "comac.cc"
+  ],
+  "statements": [
+    "^中国商飞"
+  ]
+}

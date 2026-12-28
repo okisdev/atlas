@@ -1,0 +1,17 @@
+{
+  "name": "Lord Stow's Bakery",
+  "zh": "安德鲁饼店",
+  "zhHant": "安德魯餅店",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "澳门的葡式蛋挞",
+  "domains": [
+    "lordstow.com"
+  ],
+  "regions": [
+    "mo"
+  ],
+  "statements": [
+    "^LORD STOW"
+  ]
+}

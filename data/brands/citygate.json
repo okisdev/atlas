@@ -1,0 +1,18 @@
+{
+  "name": "Citygate Outlets",
+  "zh": "东荟城",
+  "zhHant": "東薈城",
+  "category": "shopping",
+  "type": "mall",
+  "about": "香港的奥特莱斯",
+  "domains": [
+    "citygateoutlets.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^CITYGATE ?OUTLETS\\b",
+    "^东荟城(?!.*(停车|车场))"
+  ]
+}

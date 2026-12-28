@@ -1,0 +1,14 @@
+{
+  "name": "Fuqiao",
+  "zh": "重庆富侨",
+  "zhHant": "重慶富僑",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "足疗",
+  "domains": [
+    "fuqiao.com"
+  ],
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*(?:富侨(足|保健|养生))"
+  ]
+}

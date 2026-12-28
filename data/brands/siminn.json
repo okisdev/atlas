@@ -1,0 +1,14 @@
+{
+  "name": "Síminn",
+  "zh": "Síminn",
+  "zhHant": "Síminn",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "冰岛的运营商",
+  "aliases": [
+    "Iceland Telecom"
+  ],
+  "domains": [
+    "siminn.is"
+  ]
+}

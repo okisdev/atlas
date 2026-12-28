@@ -1,0 +1,15 @@
+{
+  "name": "Gillette",
+  "zh": "吉列",
+  "zhHant": "吉列",
+  "owner": "procter-gamble",
+  "category": "shopping",
+  "type": "household",
+  "about": "剃须刀",
+  "domains": [
+    "gillette.com"
+  ],
+  "statements": [
+    "^GILLETTE (STORE|COM)"
+  ]
+}

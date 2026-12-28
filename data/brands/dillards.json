@@ -1,0 +1,17 @@
+{
+  "name": "Dillard's",
+  "zh": "Dillard's",
+  "zhHant": "Dillard's",
+  "category": "shopping",
+  "type": "mall",
+  "about": "美国的百货",
+  "domains": [
+    "dillards.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DILLARD'?S\\b"
+  ]
+}

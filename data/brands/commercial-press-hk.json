@@ -1,0 +1,17 @@
+{
+  "name": "The Commercial Press",
+  "zh": "商务印书馆（香港）",
+  "zhHant": "商務印書館（香港）",
+  "category": "shopping",
+  "type": "books",
+  "about": "香港的书店",
+  "domains": [
+    "commercialpress.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(THE )?COMMERCIAL PRESS"
+  ]
+}

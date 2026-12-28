@@ -1,0 +1,16 @@
+{
+  "name": "Massimo Dutti",
+  "zh": "麦丝玛拉迪",
+  "zhHant": "麥絲瑪拉迪",
+  "owner": "inditex",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "massimodutti.com"
+  ],
+  "statements": [
+    "^MASSIMO ?DUTTI\\b",
+    "^麦丝玛拉迪"
+  ]
+}

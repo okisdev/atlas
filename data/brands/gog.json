@@ -1,0 +1,15 @@
+{
+  "name": "GOG",
+  "zh": "GOG",
+  "zhHant": "GOG",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏平台",
+  "domains": [
+    "gog.com"
+  ],
+  "statements": [
+    "^GOG\\.COM",
+    "^GOG SP"
+  ]
+}

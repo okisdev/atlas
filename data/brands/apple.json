@@ -1,0 +1,37 @@
+{
+  "name": "Apple",
+  "zh": "苹果",
+  "zhHant": "蘋果",
+  "owner": "apple",
+  "category": "platform",
+  "type": "electronics",
+  "about": "苹果官方零售",
+  "domains": [
+    "aaplimg.com",
+    "api.smoot.apple.cn",
+    "apple",
+    "apple-cloudkit.com",
+    "apple-dns.net",
+    "apple-livephotoskit.com",
+    "apple-mapkit.com",
+    "apple.cn",
+    "apple.com",
+    "apple.com.cn",
+    "apzones.com",
+    "cdn-apple.com",
+    "cl2-cn.apple.com",
+    "cl4-cn.apple.com",
+    "doh.dns.apple.com",
+    "gs-loc-cn.apple.com",
+    "gspe1-ssl.ls.apple.com",
+    "mzstatic.com",
+    "push-apple.com.akadns.net",
+    "push.apple.com",
+    "safebrowsing.apple"
+  ],
+  "statements": [
+    "苹果电子产品",
+    "^APPLE( STORE|\\.COM/(?!BILL)|$)",
+    "^Apple Store官方"
+  ]
+}

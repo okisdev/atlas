@@ -1,0 +1,16 @@
+{
+  "name": "TIM Brazil",
+  "zh": "TIM 巴西",
+  "zhHant": "TIM 巴西",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "巴西的运营商",
+  "aliases": [
+    "TIM Brasil",
+    "TIM Live",
+    "TIM Ultrafibra"
+  ],
+  "domains": [
+    "tim.com.br"
+  ]
+}

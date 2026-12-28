@@ -1,0 +1,14 @@
+{
+  "name": "Currys",
+  "zh": "Currys",
+  "zhHant": "Currys",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "英国的家电连锁",
+  "domains": [
+    "currys.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Express Scripts",
+  "zh": "Express Scripts",
+  "zhHant": "Express Scripts",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "美国的邮寄药房",
+  "domains": [
+    "express-scripts.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EXPRESS SCRIPTS"
+  ]
+}

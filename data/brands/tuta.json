@@ -1,0 +1,12 @@
+{
+  "name": "Tuta",
+  "zh": "Tuta",
+  "zhHant": "Tuta",
+  "category": "productivity",
+  "type": "software",
+  "about": "加密邮箱",
+  "domains": [
+    "tuta.com",
+    "tutanota.com"
+  ]
+}

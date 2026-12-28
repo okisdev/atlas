@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "Library/Gaming/PlayStation.list": [
+      "DOMAIN-SUFFIX,playstation.com",
+      "DOMAIN-SUFFIX,playstation.net",
+      "DOMAIN-SUFFIX,playstationnetwork.com",
+      "DOMAIN-SUFFIX,sie.com",
+      "DOMAIN-SUFFIX,sonyentertainmentnetwork.com"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Desigual",
+  "zh": "Desigual",
+  "zhHant": "Desigual",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "desigual.com"
+  ],
+  "statements": [
+    "^DESIGUAL\\b"
+  ]
+}

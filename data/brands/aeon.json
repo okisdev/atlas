@@ -1,0 +1,17 @@
+{
+  "name": "AEON",
+  "zh": "永旺",
+  "zhHant": "永旺",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "日系综合超市",
+  "domains": [
+    "aeon.info",
+    "aeonchina.com.cn",
+    "aeonstores.com.hk"
+  ],
+  "statements": [
+    "^AEON (STORES|CITY|POS|STYLE|SUPER)",
+    "^永旺(?!信)"
+  ]
+}

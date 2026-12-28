@@ -1,0 +1,14 @@
+{
+  "name": "Travelodge UK",
+  "zh": "Travelodge UK",
+  "zhHant": "Travelodge UK",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "英国的经济酒店",
+  "domains": [
+    "travelodge.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ]
+}

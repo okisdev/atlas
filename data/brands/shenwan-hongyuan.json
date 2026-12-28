@@ -1,0 +1,15 @@
+{
+  "name": "Shenwan Hongyuan",
+  "zh": "申万宏源证券",
+  "zhHant": "申萬宏源證券",
+  "category": "finance",
+  "type": "broker",
+  "about": "券商",
+  "domains": [
+    "swhysc.com"
+  ],
+  "statements": [
+    "^SHENWAN ?HONGYUAN\\b",
+    "^申万宏源证券"
+  ]
+}

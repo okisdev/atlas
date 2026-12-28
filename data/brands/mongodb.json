@@ -1,0 +1,14 @@
+{
+  "name": "MongoDB",
+  "zh": "MongoDB",
+  "zhHant": "MongoDB",
+  "category": "developer",
+  "type": "software",
+  "about": "数据库",
+  "domains": [
+    "mongodb.com"
+  ],
+  "statements": [
+    "^MONGODB"
+  ]
+}

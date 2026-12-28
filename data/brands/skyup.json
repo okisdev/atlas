@@ -1,0 +1,11 @@
+{
+  "name": "SkyUp",
+  "zh": "SkyUp",
+  "zhHant": "SkyUp",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "乌克兰的航空公司",
+  "domains": [
+    "skyup.aero"
+  ]
+}

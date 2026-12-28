@@ -1,0 +1,21 @@
+{
+  "name": "Volkswagen",
+  "zh": "大众汽车",
+  "zhHant": "福士汽車",
+  "owner": "volkswagen-group",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "volkswagen.com",
+    "vw.com",
+    "vw.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^VOLKSWAGEN",
+    "^(一汽|上汽)?大众汽车"
+  ]
+}

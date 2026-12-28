@@ -1,0 +1,19 @@
+{
+  "name": "MSC Cruises",
+  "zh": "地中海邮轮",
+  "zhHant": "地中海郵輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "msccruises.com",
+    "msccruises.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^MSC ?CRUISES\\b",
+    "^地中海邮轮"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "BMW",
+  "zh": "宝马",
+  "zhHant": "寶馬",
+  "owner": "bmw-group",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "bmw.com",
+    "bmw.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^BMW\\b"
+  ]
+}

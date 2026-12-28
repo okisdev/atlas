@@ -1,0 +1,17 @@
+{
+  "name": "LocoBike",
+  "zh": "LocoBike",
+  "zhHant": "LocoBike",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "香港的共享单车",
+  "domains": [
+    "loco.bike"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^LOCOBIKE"
+  ]
+}

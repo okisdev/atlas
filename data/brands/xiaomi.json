@@ -1,0 +1,21 @@
+{
+  "name": "Xiaomi",
+  "zh": "小米",
+  "zhHant": "小米",
+  "owner": "xiaomi",
+  "category": "platform",
+  "type": "electronics",
+  "domains": [
+    "mi-fds.com",
+    "mi-img.com",
+    "mi.com",
+    "mifile.cn",
+    "miinsurtech.com",
+    "mijia.tech",
+    "miot-spec.org",
+    "miui.com",
+    "miwifi.com",
+    "xiaomi.com",
+    "xiaomi.net"
+  ]
+}

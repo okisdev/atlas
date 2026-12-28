@@ -1,0 +1,14 @@
+{
+  "name": "Goldman Sachs",
+  "zh": "高盛",
+  "zhHant": "高盛",
+  "category": "finance",
+  "type": "bank",
+  "about": "投资银行",
+  "domains": [
+    "goldmansachs.com"
+  ],
+  "statements": [
+    "^GOLDMAN ?SACHS\\b"
+  ]
+}

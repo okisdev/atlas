@@ -1,0 +1,14 @@
+{
+  "name": "G2A",
+  "zh": "G2A",
+  "zhHant": "G2A",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏激活码",
+  "domains": [
+    "g2a.com"
+  ],
+  "statements": [
+    "^G2A\\b"
+  ]
+}

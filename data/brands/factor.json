@@ -1,0 +1,14 @@
+{
+  "name": "Factor",
+  "zh": "Factor",
+  "zhHant": "Factor",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "健身餐配送",
+  "domains": [
+    "factor75.com"
+  ],
+  "statements": [
+    "^FACTOR ?75"
+  ]
+}

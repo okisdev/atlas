@@ -1,0 +1,16 @@
+{
+  "name": "Wizards of the Coast",
+  "zh": "威世智",
+  "zhHant": "威世智",
+  "owner": "hasbro",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "万智牌与龙与地下城",
+  "domains": [
+    "dndbeyond.com",
+    "wizards.com"
+  ],
+  "statements": [
+    "^(WIZARDS OF|D&D BEYOND)"
+  ]
+}

@@ -1,0 +1,26 @@
+{
+  "name": "Cloudflare",
+  "zh": "Cloudflare",
+  "zhHant": "Cloudflare",
+  "category": "cloud",
+  "type": "software",
+  "about": "域名、网络和托管",
+  "domains": [
+    "argotunnel.com",
+    "cfargotunnel.com",
+    "cloudflare-dns.com",
+    "cloudflare.com",
+    "cloudflare.net",
+    "cloudflareinsights.com",
+    "cloudflarestorage.com",
+    "cloudflareworkers.com",
+    "gateway.ai.cloudflare.com",
+    "pages.dev",
+    "r2.dev",
+    "trycloudflare.com",
+    "workers.dev"
+  ],
+  "statements": [
+    "^CLOUDFLARE(?! (MIRRORS|镜像|鏡像))"
+  ]
+}

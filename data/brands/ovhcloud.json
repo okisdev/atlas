@@ -1,0 +1,15 @@
+{
+  "name": "OVHcloud",
+  "zh": "OVHcloud",
+  "zhHant": "OVHcloud",
+  "category": "cloud",
+  "type": "software",
+  "about": "云主机",
+  "domains": [
+    "ovh.com",
+    "ovhcloud.com"
+  ],
+  "statements": [
+    "^OVH"
+  ]
+}

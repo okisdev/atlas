@@ -1,0 +1,14 @@
+{
+  "name": "Zkungfu",
+  "zh": "真功夫",
+  "zhHant": "真功夫",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "中式快餐",
+  "domains": [
+    "zkungfu.com"
+  ],
+  "statements": [
+    "^真功夫"
+  ]
+}

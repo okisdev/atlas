@@ -1,0 +1,19 @@
+{
+  "name": "EMS",
+  "zh": "邮政速递",
+  "zhHant": "郵政速遞",
+  "owner": "china-post",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "邮政特快专递",
+  "domains": [
+    "ems.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^中国邮政速递",
+    "^EMS\\b"
+  ]
+}

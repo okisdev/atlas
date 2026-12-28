@@ -1,0 +1,14 @@
+{
+  "name": "5i5j",
+  "zh": "我爱我家",
+  "zhHant": "我愛我家",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "地产代理",
+  "domains": [
+    "5i5j.com"
+  ],
+  "statements": [
+    "^我爱我家"
+  ]
+}

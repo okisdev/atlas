@@ -1,0 +1,14 @@
+{
+  "name": "Boosteroid",
+  "zh": "Boosteroid",
+  "zhHant": "Boosteroid",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "云游戏",
+  "domains": [
+    "boosteroid.com"
+  ],
+  "statements": [
+    "^BOOSTEROID\\b"
+  ]
+}

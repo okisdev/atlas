@@ -1,0 +1,14 @@
+{
+  "name": "Terminix",
+  "zh": "Terminix",
+  "zhHant": "Terminix",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "除虫",
+  "domains": [
+    "terminix.com"
+  ],
+  "statements": [
+    "^TERMINIX"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Uber",
+  "zh": "优步",
+  "zhHant": "優步",
+  "owner": "uber",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "网约车",
+  "domains": [
+    "uber.com"
+  ],
+  "statements": [
+    "^UBER\\b(?! ?\\*? ?EATS)"
+  ]
+}

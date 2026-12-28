@@ -1,0 +1,11 @@
+{
+  "name": "Hokkaido Air System",
+  "zh": "北海道空中系统",
+  "zhHant": "北海道空中系統",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "日本的航空公司",
+  "domains": [
+    "hac-air.co.jp"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "roseonly",
+  "zh": "诺誓",
+  "zhHant": "諾誓",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "鲜花",
+  "domains": [
+    "roseonly.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ROSEONLY"
+  ]
+}

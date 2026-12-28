@@ -1,0 +1,14 @@
+{
+  "name": "T. Rowe Price",
+  "zh": "普信",
+  "zhHant": "普信",
+  "category": "finance",
+  "type": "fund",
+  "about": "基金公司",
+  "domains": [
+    "troweprice.com"
+  ],
+  "statements": [
+    "^T\\. ?ROWE ?PRICE\\b"
+  ]
+}

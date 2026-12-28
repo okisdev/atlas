@@ -1,0 +1,16 @@
+{
+  "name": "Yuanbao",
+  "zh": "腾讯元宝",
+  "zhHant": "騰訊元寶",
+  "owner": "tencent",
+  "category": "ai",
+  "type": "ai",
+  "about": "对话",
+  "domains": [
+    "yuanbao.tencent.com"
+  ],
+  "statements": [
+    "^YUANBAO\\b",
+    "^腾讯元宝"
+  ]
+}

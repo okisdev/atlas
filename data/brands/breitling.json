@@ -1,0 +1,15 @@
+{
+  "name": "Breitling",
+  "zh": "百年灵",
+  "zhHant": "百年靈",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "breitling.com"
+  ],
+  "statements": [
+    "^BREITLING\\b",
+    "^百年灵"
+  ]
+}

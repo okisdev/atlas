@@ -1,0 +1,14 @@
+{
+  "name": "Sleep Number",
+  "zh": "Sleep Number",
+  "zhHant": "Sleep Number",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "床垫",
+  "domains": [
+    "sleepnumber.com"
+  ],
+  "statements": [
+    "^SLEEP ?NUMBER\\b"
+  ]
+}

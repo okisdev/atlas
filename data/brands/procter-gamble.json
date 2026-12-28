@@ -1,0 +1,20 @@
+{
+  "name": "Procter & Gamble",
+  "zh": "宝洁",
+  "zhHant": "寶潔",
+  "owner": "procter-gamble",
+  "category": "shopping",
+  "type": "household",
+  "about": "日化",
+  "domains": [
+    "pg.com",
+    "pg.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^PROCTER",
+    "^(广州)?宝洁"
+  ]
+}

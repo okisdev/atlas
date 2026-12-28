@@ -1,0 +1,14 @@
+{
+  "name": "KeyBank",
+  "zh": "KeyBank",
+  "zhHant": "KeyBank",
+  "category": "finance",
+  "type": "bank",
+  "about": "美国的银行",
+  "domains": [
+    "key.com"
+  ],
+  "statements": [
+    "^KEYBANK\\b"
+  ]
+}

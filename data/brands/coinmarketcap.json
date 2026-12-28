@@ -1,0 +1,14 @@
+{
+  "name": "CoinMarketCap",
+  "zh": "CoinMarketCap",
+  "zhHant": "CoinMarketCap",
+  "category": "finance",
+  "type": "crypto",
+  "about": "币价行情",
+  "domains": [
+    "coinmarketcap.com"
+  ],
+  "statements": [
+    "^COINMARKETCAP\\b"
+  ]
+}

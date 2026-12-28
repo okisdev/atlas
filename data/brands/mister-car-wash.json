@@ -1,0 +1,17 @@
+{
+  "name": "Mister Car Wash",
+  "zh": "Mister Car Wash",
+  "zhHant": "Mister Car Wash",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "美国的洗车",
+  "domains": [
+    "mistercarwash.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^MISTER CAR"
+  ]
+}

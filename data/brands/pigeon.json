@@ -1,0 +1,15 @@
+{
+  "name": "Pigeon",
+  "zh": "贝亲",
+  "zhHant": "貝親",
+  "category": "shopping",
+  "type": "baby",
+  "about": "奶瓶",
+  "domains": [
+    "pigeon.cn",
+    "pigeon.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

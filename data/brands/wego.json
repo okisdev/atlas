@@ -1,0 +1,14 @@
+{
+  "name": "WEGO",
+  "zh": "WEGO",
+  "zhHant": "WEGO",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日本的服装",
+  "domains": [
+    "wego.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Tamron",
+  "zh": "腾龙",
+  "zhHant": "騰龍",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "镜头",
+  "domains": [
+    "tamron.com"
+  ],
+  "statements": [
+    "^TAMRON"
+  ]
+}

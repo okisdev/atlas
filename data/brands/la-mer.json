@@ -1,0 +1,21 @@
+{
+  "name": "La Mer",
+  "zh": "海蓝之谜",
+  "zhHant": "海藍之謎",
+  "owner": "estee-lauder-companies",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "cremedelamer.com",
+    "lamer.com",
+    "lamer.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LA MER\\b",
+    "^海蓝之谜"
+  ]
+}

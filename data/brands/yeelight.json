@@ -1,0 +1,14 @@
+{
+  "name": "Yeelight",
+  "zh": "易来",
+  "zhHant": "易來",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "智能灯",
+  "domains": [
+    "yeelight.com"
+  ],
+  "statements": [
+    "^YEELIGHT\\b"
+  ]
+}

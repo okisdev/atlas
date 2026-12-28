@@ -1,0 +1,19 @@
+{
+  "name": "SF Express",
+  "zh": "顺丰速运",
+  "zhHant": "順豐速運",
+  "owner": "sf-holding",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递",
+  "aliases": [
+    "顺丰"
+  ],
+  "domains": [
+    "sf-express.com"
+  ],
+  "statements": [
+    "^顺丰(?!优选|航空)",
+    "深圳市顺丰"
+  ]
+}

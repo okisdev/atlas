@@ -1,0 +1,15 @@
+{
+  "name": "Eastlink",
+  "zh": "Eastlink",
+  "zhHant": "Eastlink",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的运营商",
+  "aliases": [
+    "Eastlink Wireless",
+    "Bragg Communications"
+  ],
+  "domains": [
+    "eastlink.ca"
+  ]
+}

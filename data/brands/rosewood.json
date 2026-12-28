@@ -1,0 +1,15 @@
+{
+  "name": "Rosewood Hotels",
+  "zh": "瑰丽酒店",
+  "zhHant": "瑰麗酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "奢华酒店集团",
+  "domains": [
+    "rosewoodhotels.com"
+  ],
+  "statements": [
+    "^ROSEWOOD (HOTEL|HONG|BEI|GUANG|LONDON)",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*瑰丽酒店"
+  ]
+}

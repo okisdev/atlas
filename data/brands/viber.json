@@ -1,0 +1,11 @@
+{
+  "name": "Viber",
+  "zh": "Viber",
+  "zhHant": "Viber",
+  "category": "social",
+  "type": "social",
+  "about": "即时通讯",
+  "domains": [
+    "viber.com"
+  ]
+}

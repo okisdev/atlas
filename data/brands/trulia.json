@@ -1,0 +1,15 @@
+{
+  "name": "Trulia",
+  "zh": "Trulia",
+  "zhHant": "Trulia",
+  "owner": "zillow-group",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "美国的房产平台",
+  "domains": [
+    "trulia.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

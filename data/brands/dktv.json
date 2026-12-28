@@ -1,0 +1,14 @@
+{
+  "name": "DKTV",
+  "zh": "DKTV",
+  "zhHant": "DKTV",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "丹麦的宽带",
+  "aliases": [
+    "Dansk Kabel TV"
+  ],
+  "domains": [
+    "dktv.dk"
+  ]
+}

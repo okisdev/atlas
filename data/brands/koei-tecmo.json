@@ -1,0 +1,19 @@
+{
+  "name": "Koei Tecmo",
+  "zh": "光荣特库摩",
+  "zhHant": "光榮特庫摩",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏",
+  "domains": [
+    "koeitecmo.co.jp",
+    "koeitecmoamerica.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^KOEI ?TECMO\\b",
+    "^光荣特库摩"
+  ]
+}

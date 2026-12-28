@@ -1,0 +1,14 @@
+{
+  "name": "Vue",
+  "zh": "Vue",
+  "zhHant": "Vue",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "英国的影院",
+  "domains": [
+    "myvue.com"
+  ],
+  "regions": [
+    "gb"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "SF Best",
+  "zh": "顺丰优选",
+  "zhHant": "順豐優選",
+  "owner": "sf-holding",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "食品电商",
+  "statements": [
+    "^SF ?BEST\\b",
+    "^顺丰优选"
+  ]
+}

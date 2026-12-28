@@ -1,0 +1,19 @@
+{
+  "name": "85°C Bakery Cafe",
+  "zh": "85 度 C",
+  "zhHant": "85 度 C",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "面包",
+  "aliases": [
+    "85度C"
+  ],
+  "domains": [
+    "85cafe.com",
+    "85cbakerycafe.com"
+  ],
+  "statements": [
+    "^85 ?(°|DEGREES)? ?C\\b",
+    "^85度C"
+  ]
+}

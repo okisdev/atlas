@@ -1,0 +1,14 @@
+{
+  "name": "ABB",
+  "zh": "ABB",
+  "zhHant": "ABB",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "电气与机器人",
+  "domains": [
+    "abb.com"
+  ],
+  "statements": [
+    "^ABB\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Japan Post",
+  "zh": "日本邮政",
+  "zhHant": "日本郵政",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "日本的邮政",
+  "domains": [
+    "post.japanpost.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^JAPAN POST(?! BANK)"
+  ]
+}

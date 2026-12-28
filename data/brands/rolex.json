@@ -1,0 +1,19 @@
+{
+  "name": "Rolex",
+  "zh": "劳力士",
+  "zhHant": "勞力士",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "rolex.cn",
+    "rolex.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ROLEX\\b",
+    "^劳力士"
+  ]
+}

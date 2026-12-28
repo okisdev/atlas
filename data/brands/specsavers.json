@@ -1,0 +1,18 @@
+{
+  "name": "Specsavers",
+  "zh": "Specsavers",
+  "zhHant": "Specsavers",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "眼镜连锁",
+  "domains": [
+    "specsavers.co.uk",
+    "specsavers.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^SPECSAVERS\\b"
+  ]
+}

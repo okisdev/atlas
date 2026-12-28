@@ -1,0 +1,15 @@
+{
+  "name": "Hengdian Cinema",
+  "zh": "横店影视",
+  "zhHant": "橫店影視",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影院",
+  "aliases": [
+    "横店电影城"
+  ],
+  "statements": [
+    "^横店(电影|影视)",
+    "横店电影有限公司"
+  ]
+}

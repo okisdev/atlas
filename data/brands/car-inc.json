@@ -1,0 +1,14 @@
+{
+  "name": "CAR Inc.",
+  "zh": "神州租车",
+  "zhHant": "神州租車",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "自驾租车",
+  "domains": [
+    "zuche.com"
+  ],
+  "statements": [
+    "^神州租车"
+  ]
+}

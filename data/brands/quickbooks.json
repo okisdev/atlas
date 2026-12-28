@@ -1,0 +1,15 @@
+{
+  "name": "QuickBooks",
+  "zh": "QuickBooks",
+  "zhHant": "QuickBooks",
+  "owner": "intuit",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "记账",
+  "domains": [
+    "quickbooks.intuit.com"
+  ],
+  "statements": [
+    "QUICKBOOKS"
+  ]
+}

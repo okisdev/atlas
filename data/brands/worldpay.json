@@ -1,0 +1,14 @@
+{
+  "name": "Worldpay",
+  "zh": "Worldpay",
+  "zhHant": "Worldpay",
+  "category": "finance",
+  "type": "payment",
+  "about": "收单",
+  "domains": [
+    "worldpay.com"
+  ],
+  "statements": [
+    "^WORLDPAY\\b"
+  ]
+}

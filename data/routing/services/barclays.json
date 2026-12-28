@@ -1,0 +1,8 @@
+{
+  "subcategory": "bank",
+  "region": "gb",
+  "routes": [
+    "DOMAIN-SUFFIX,barclays.co.uk",
+    "DOMAIN-SUFFIX,barclays.com"
+  ]
+}

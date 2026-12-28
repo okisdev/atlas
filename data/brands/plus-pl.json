@@ -1,0 +1,17 @@
+{
+  "name": "Plus Poland",
+  "zh": "Plus 波兰",
+  "zhHant": "Plus 波蘭",
+  "owner": "polsat-plus",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "波兰的运营商",
+  "aliases": [
+    "Polkomtel",
+    "Plus GSM",
+    "Aero2"
+  ],
+  "domains": [
+    "plus.pl"
+  ]
+}

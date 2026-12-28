@@ -1,0 +1,14 @@
+{
+  "name": "Ryder",
+  "zh": "Ryder",
+  "zhHant": "Ryder",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "美国的卡车租赁",
+  "domains": [
+    "ryder.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

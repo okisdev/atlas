@@ -1,0 +1,15 @@
+{
+  "name": "RS Components",
+  "zh": "欧时电子",
+  "zhHant": "歐時電子",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "电子元件",
+  "domains": [
+    "rs-online.com"
+  ],
+  "statements": [
+    "^RS ?COMPONENTS\\b",
+    "^欧时电子"
+  ]
+}

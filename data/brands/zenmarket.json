@@ -1,0 +1,17 @@
+{
+  "name": "ZenMarket",
+  "zh": "ZenMarket",
+  "zhHant": "ZenMarket",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "日本的代购",
+  "domains": [
+    "zenmarket.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ZENMARKET"
+  ]
+}

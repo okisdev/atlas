@@ -1,0 +1,17 @@
+{
+  "name": "Ediya Coffee",
+  "zh": "Ediya Coffee",
+  "zhHant": "Ediya Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "韩国的咖啡",
+  "domains": [
+    "ediya.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^EDIYA ?COFFEE\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Lianjia",
+  "zh": "链家",
+  "zhHant": "鏈家",
+  "owner": "ke-holdings",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "房产中介",
+  "domains": [
+    "lianjia.com"
+  ],
+  "statements": [
+    "^链家"
+  ]
+}

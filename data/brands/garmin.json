@@ -1,0 +1,18 @@
+{
+  "name": "Garmin",
+  "zh": "佳明",
+  "zhHant": "佳明",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "运动手表",
+  "domains": [
+    "garmin.com",
+    "garmin.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^GARMIN"
+  ]
+}

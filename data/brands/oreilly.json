@@ -1,0 +1,14 @@
+{
+  "name": "O'Reilly",
+  "zh": "奥莱利",
+  "zhHant": "奧萊利",
+  "category": "shopping",
+  "type": "books",
+  "about": "技术书",
+  "domains": [
+    "oreilly.com"
+  ],
+  "statements": [
+    "^O'?REILLY MEDIA"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Capcom",
+  "zh": "卡普空",
+  "zhHant": "卡普空",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "怪物猎人",
+  "domains": [
+    "capcom.co.jp",
+    "capcom.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^CAPCOM"
+  ]
+}

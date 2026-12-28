@@ -1,0 +1,17 @@
+{
+  "name": "Hang Lung Properties",
+  "zh": "恒隆地产",
+  "zhHant": "恆隆地產",
+  "category": "shopping",
+  "type": "mall",
+  "about": "恒隆广场的业主",
+  "aliases": [
+    "恒隆"
+  ],
+  "domains": [
+    "hanglung.com"
+  ],
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*恒隆广场$"
+  ]
+}

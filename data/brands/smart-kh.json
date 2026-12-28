@@ -1,0 +1,16 @@
+{
+  "name": "Smart Cambodia",
+  "zh": "Smart 柬埔寨",
+  "zhHant": "Smart 柬埔寨",
+  "owner": "axiata",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "柬埔寨的运营商",
+  "aliases": [
+    "Smart Axiata",
+    "Hello Axiata"
+  ],
+  "domains": [
+    "smart.com.kh"
+  ]
+}

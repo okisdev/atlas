@@ -1,0 +1,21 @@
+{
+  "name": "DiDi",
+  "zh": "滴滴出行",
+  "zhHant": "滴滴出行",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "网约车",
+  "aliases": [
+    "滴滴"
+  ],
+  "domains": [
+    "didistatic.com",
+    "xiaojukeji.com"
+  ],
+  "statements": [
+    "^滴滴(?!加油|代驾)",
+    "^DiDi \\(HK\\)",
+    "^DI ?DI (CHU ?XING|TAXI)",
+    "天津快智科技"
+  ]
+}

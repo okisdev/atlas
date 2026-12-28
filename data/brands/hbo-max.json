@@ -1,0 +1,18 @@
+{
+  "name": "HBO Max",
+  "zh": "HBO Max",
+  "zhHant": "HBO Max",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "hbo.com",
+    "hbogo.com",
+    "hbomax.com",
+    "hbonow.com",
+    "max.com",
+    "warnermediacdn.com"
+  ],
+  "statements": [
+    "^HBO ?MAX"
+  ]
+}

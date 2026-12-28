@@ -1,0 +1,15 @@
+{
+  "name": "7 Days Inn",
+  "zh": "7 天酒店",
+  "zhHant": "7 天酒店",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的经济酒店",
+  "aliases": [
+    "7天连锁酒店"
+  ],
+  "statements": [
+    "(?:^7天(连锁|优品)?酒店)(?!.*(停车|车场))"
+  ]
+}

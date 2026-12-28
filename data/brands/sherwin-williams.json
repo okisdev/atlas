@@ -1,0 +1,14 @@
+{
+  "name": "Sherwin-Williams",
+  "zh": "宣伟",
+  "zhHant": "宣偉",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "涂料",
+  "domains": [
+    "sherwin-williams.com"
+  ],
+  "statements": [
+    "^SHERWIN-WILLIAMS\\b"
+  ]
+}

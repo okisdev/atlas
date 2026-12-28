@@ -1,0 +1,20 @@
+{
+  "name": "Honda",
+  "zh": "本田",
+  "zhHant": "本田",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "global.honda",
+    "honda.com",
+    "honda.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HONDA (OF|FIN|MOTOR|CARS)",
+    "^(广汽|东风)本田"
+  ]
+}

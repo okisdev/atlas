@@ -1,0 +1,15 @@
+{
+  "name": "AiHuiShou",
+  "zh": "爱回收",
+  "zhHant": "愛回收",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "手机回收",
+  "domains": [
+    "aihuishou.com"
+  ],
+  "statements": [
+    "^AIHUISHOU\\b",
+    "^爱回收"
+  ]
+}

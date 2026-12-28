@@ -1,0 +1,15 @@
+{
+  "name": "Macau International Airport",
+  "zh": "澳门国际机场",
+  "zhHant": "澳門國際機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "机场",
+  "domains": [
+    "macau-airport.com"
+  ],
+  "statements": [
+    "^MACAU ?INTERNATIONAL ?AIRPORT\\b",
+    "^澳门国际机场(?!.*(停车|车场))"
+  ]
+}

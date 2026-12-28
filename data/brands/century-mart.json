@@ -1,0 +1,12 @@
+{
+  "name": "Century Mart",
+  "zh": "世纪联华",
+  "zhHant": "世紀聯華",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "大卖场",
+  "statements": [
+    "^CENTURY ?MART\\b",
+    "^世纪联华"
+  ]
+}

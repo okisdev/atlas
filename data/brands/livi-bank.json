@@ -1,0 +1,10 @@
+{
+  "name": "livi bank",
+  "zh": "理慧银行",
+  "zhHant": "理慧銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "livibank.com"
+  ]
+}

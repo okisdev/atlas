@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "Library/Direct/Download.list": [
+      "DOMAIN,store.setapp.com"
+    ],
+    "Library/Proxy/AppServices.list": [
+      "DOMAIN-SUFFIX,setapp.com"
+    ]
+  }
+}

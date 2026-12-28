@@ -1,0 +1,17 @@
+{
+  "name": "Momax",
+  "zh": "摩米士",
+  "zhHant": "摩米士",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "香港的充电配件",
+  "domains": [
+    "momax.net"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MOMAX"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "ParkMobile",
+  "zh": "ParkMobile",
+  "zhHant": "ParkMobile",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "美国的停车缴费",
+  "domains": [
+    "parkmobile.io"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PARKMOBILE"
+  ]
+}

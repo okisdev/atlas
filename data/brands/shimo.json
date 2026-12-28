@@ -1,0 +1,14 @@
+{
+  "name": "Shimo",
+  "zh": "石墨文档",
+  "zhHant": "石墨文檔",
+  "category": "productivity",
+  "type": "software",
+  "about": "在线文档",
+  "domains": [
+    "shimo.im"
+  ],
+  "statements": [
+    "^石墨文档"
+  ]
+}

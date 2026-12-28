@@ -1,0 +1,17 @@
+{
+  "name": "hutchgo.com",
+  "zh": "hutchgo.com",
+  "zhHant": "hutchgo.com",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "香港的机酒预订",
+  "domains": [
+    "hutchgo.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HUTCHGO"
+  ]
+}

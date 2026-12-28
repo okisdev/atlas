@@ -1,0 +1,17 @@
+{
+  "name": "iKang",
+  "zh": "爱康国宾",
+  "zhHant": "愛康國賓",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "体检",
+  "aliases": [
+    "爱康"
+  ],
+  "domains": [
+    "ikang.com"
+  ],
+  "statements": [
+    "^爱康"
+  ]
+}

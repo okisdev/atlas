@@ -1,0 +1,9 @@
+{
+  "name": "OpenWrt",
+  "zh": "OpenWrt",
+  "zhHant": "OpenWrt",
+  "category": "developer",
+  "domains": [
+    "openwrt.org"
+  ]
+}

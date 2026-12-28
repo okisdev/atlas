@@ -1,0 +1,14 @@
+{
+  "name": "Li-Ning",
+  "zh": "李宁",
+  "zhHant": "李寧",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋服",
+  "domains": [
+    "lining.com"
+  ],
+  "statements": [
+    "^李宁(官方|旗舰|体育|运动|YOUNG|\\()"
+  ]
+}

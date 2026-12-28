@@ -1,0 +1,14 @@
+{
+  "name": "Menchie's",
+  "zh": "Menchie's",
+  "zhHant": "Menchie's",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "冻酸奶",
+  "domains": [
+    "menchies.com"
+  ],
+  "statements": [
+    "^MENCHIE'?S\\b"
+  ]
+}

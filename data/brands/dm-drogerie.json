@@ -1,0 +1,14 @@
+{
+  "name": "dm-drogerie markt",
+  "zh": "dm 药妆",
+  "zhHant": "dm 藥妝",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "德国的药妆",
+  "domains": [
+    "dm.de"
+  ],
+  "regions": [
+    "de"
+  ]
+}

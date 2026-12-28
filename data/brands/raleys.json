@@ -1,0 +1,17 @@
+{
+  "name": "Raley's",
+  "zh": "Raley's",
+  "zhHant": "Raley's",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国加州的超市",
+  "domains": [
+    "raleys.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^RALEY'?S\\b"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Mitsukoshi",
+  "zh": "三越",
+  "zhHant": "三越",
+  "category": "shopping",
+  "type": "mall",
+  "about": "日本的百货",
+  "aliases": [
+    "三越伊势丹"
+  ],
+  "domains": [
+    "mitsukoshi.mistore.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^MITSUKOSHI"
+  ]
+}

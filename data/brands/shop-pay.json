@@ -1,0 +1,11 @@
+{
+  "name": "Shop Pay",
+  "zh": "Shop Pay",
+  "zhHant": "Shop Pay",
+  "category": "finance",
+  "type": "payment",
+  "about": "Shopify 的支付",
+  "domains": [
+    "shop.app"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "NewDays",
+  "zh": "NewDays",
+  "zhHant": "NewDays",
+  "owner": "jr-east",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "便利店",
+  "aliases": [
+    "日本车站的便利店"
+  ],
+  "statements": [
+    "^NEWDAYS"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Melissa & Doug",
+  "zh": "Melissa & Doug",
+  "zhHant": "Melissa & Doug",
+  "category": "shopping",
+  "type": "toys",
+  "about": "木制玩具",
+  "domains": [
+    "melissaanddoug.com"
+  ],
+  "statements": [
+    "^MELISSA ?& ?DOUG\\b"
+  ]
+}

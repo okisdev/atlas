@@ -1,0 +1,14 @@
+{
+  "name": "Lucky Cup",
+  "zh": "幸运咖",
+  "zhHant": "幸運咖",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "xingyunka.com"
+  ],
+  "statements": [
+    "^幸运咖"
+  ]
+}

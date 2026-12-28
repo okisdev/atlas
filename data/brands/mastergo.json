@@ -1,0 +1,14 @@
+{
+  "name": "MasterGo",
+  "zh": "MasterGo",
+  "zhHant": "MasterGo",
+  "category": "productivity",
+  "type": "software",
+  "about": "设计",
+  "domains": [
+    "mastergo.com"
+  ],
+  "statements": [
+    "^MASTERGO\\b"
+  ]
+}

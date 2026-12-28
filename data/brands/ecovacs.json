@@ -1,0 +1,19 @@
+{
+  "name": "Ecovacs",
+  "zh": "科沃斯",
+  "zhHant": "科沃斯",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "扫地机器人",
+  "domains": [
+    "ecovacs.cn",
+    "ecovacs.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ECOVACS\\b",
+    "^科沃斯"
+  ]
+}

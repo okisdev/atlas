@@ -1,0 +1,21 @@
+{
+  "name": "Hong Kong Immigration Department",
+  "zh": "香港入境事务处",
+  "zhHant": "香港入境事務處",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "签证与身份证",
+  "aliases": [
+    "入境事务处"
+  ],
+  "domains": [
+    "immd.gov.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^IMMIGRATION D(EPT|EPARTMENT)",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*入境事务处"
+  ]
+}

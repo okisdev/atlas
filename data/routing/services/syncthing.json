@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Direct/Syncthing.list": [
+      "DOMAIN-SUFFIX,syncthing.net",
+      "PROCESS-NAME,syncthing"
+    ]
+  }
+}

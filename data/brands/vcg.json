@@ -1,0 +1,15 @@
+{
+  "name": "Visual China Group",
+  "zh": "视觉中国",
+  "zhHant": "視覺中國",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "图片素材",
+  "domains": [
+    "vcg.com"
+  ],
+  "statements": [
+    "^VISUAL ?CHINA ?GROUP\\b",
+    "^视觉中国"
+  ]
+}

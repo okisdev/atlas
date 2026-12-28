@@ -1,0 +1,14 @@
+{
+  "name": "DMIT",
+  "zh": "DMIT",
+  "zhHant": "DMIT",
+  "category": "cloud",
+  "type": "software",
+  "about": "云服务器",
+  "domains": [
+    "dmit.io"
+  ],
+  "statements": [
+    "^DMIT\\b"
+  ]
+}

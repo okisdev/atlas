@@ -1,0 +1,15 @@
+{
+  "name": "Johnson Controls",
+  "zh": "江森自控",
+  "zhHant": "江森自控",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "楼宇自控",
+  "domains": [
+    "johnsoncontrols.com"
+  ],
+  "statements": [
+    "^JOHNSON ?CONTROLS\\b",
+    "^江森自控"
+  ]
+}

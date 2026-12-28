@@ -1,0 +1,22 @@
+{
+  "name": "Olive Young",
+  "zh": "Olive Young",
+  "zhHant": "Olive Young",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "韩国的药妆连锁",
+  "aliases": [
+    "올리브영"
+  ],
+  "domains": [
+    "oliveyoung.co.kr",
+    "oliveyoung.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^(CJ )?OLIVE ?YOUNG",
+    "올리브영"
+  ]
+}

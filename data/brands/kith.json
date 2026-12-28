@@ -1,0 +1,14 @@
+{
+  "name": "Kith",
+  "zh": "Kith",
+  "zhHant": "Kith",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "潮流服装",
+  "domains": [
+    "kith.com"
+  ],
+  "statements": [
+    "^KITH (NYC|RETAIL|NEW)"
+  ]
+}

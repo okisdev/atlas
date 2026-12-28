@@ -1,0 +1,16 @@
+{
+  "name": "Dialog Sri Lanka",
+  "zh": "Dialog 斯里兰卡",
+  "zhHant": "Dialog 斯里蘭卡",
+  "owner": "axiata",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "斯里兰卡的运营商",
+  "aliases": [
+    "Dialog Axiata",
+    "Dialog Telekom"
+  ],
+  "domains": [
+    "dialog.lk"
+  ]
+}

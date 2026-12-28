@@ -1,0 +1,17 @@
+{
+  "name": "Chipotle",
+  "zh": "Chipotle",
+  "zhHant": "Chipotle",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的墨西哥卷饼",
+  "domains": [
+    "chipotle.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CHIPOTLE"
+  ]
+}

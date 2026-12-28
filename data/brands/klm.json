@@ -1,0 +1,16 @@
+{
+  "name": "KLM",
+  "zh": "荷兰皇家航空",
+  "zhHant": "荷蘭皇家航空",
+  "owner": "air-france-klm",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "klm.com",
+    "klmcityhopper.nl"
+  ],
+  "statements": [
+    "^KLM\\b"
+  ]
+}

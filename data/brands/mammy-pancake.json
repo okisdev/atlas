@@ -1,0 +1,15 @@
+{
+  "name": "Mammy Pancake",
+  "zh": "妈咪鸡蛋仔",
+  "zhHant": "媽咪雞蛋仔",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "香港的鸡蛋仔",
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MAMMY ?PANCAKE\\b",
+    "^妈咪鸡蛋仔"
+  ]
+}

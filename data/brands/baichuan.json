@@ -1,0 +1,15 @@
+{
+  "name": "Baichuan",
+  "zh": "百川智能",
+  "zhHant": "百川智能",
+  "category": "ai",
+  "type": "ai",
+  "about": "大模型",
+  "domains": [
+    "baichuan-ai.com"
+  ],
+  "statements": [
+    "^BAICHUAN\\b",
+    "^百川智能"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Molly Tea",
+  "zh": "茉莉奶白",
+  "zhHant": "茉莉奶白",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "茶饮",
+  "statements": [
+    "^茉莉奶白"
+  ]
+}

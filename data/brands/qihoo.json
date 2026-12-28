@@ -1,0 +1,15 @@
+{
+  "name": "Qihoo 360",
+  "zh": "360",
+  "zhHant": "360",
+  "category": "platform",
+  "type": "software",
+  "domains": [
+    "360.cn",
+    "360.com",
+    "qhimg.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SoundCloud",
+  "zh": "SoundCloud",
+  "zhHant": "SoundCloud",
+  "category": "music",
+  "type": "streaming",
+  "about": "音乐社区",
+  "domains": [
+    "soundcloud.com"
+  ],
+  "statements": [
+    "^SOUNDCLOUD"
+  ]
+}

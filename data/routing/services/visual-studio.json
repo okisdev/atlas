@@ -1,0 +1,15 @@
+{
+  "lists": {
+    "Library/Platforms/Microsoft.list": [
+      "DOMAIN-SUFFIX,visualstudio.com",
+      "DOMAIN-SUFFIX,vsassets.io",
+      "DOMAIN-SUFFIX,vscode-cdn.net",
+      "DOMAIN-SUFFIX,vscode-unpkg.net",
+      "DOMAIN-SUFFIX,nuget.org",
+      "DOMAIN-SUFFIX,typescriptlang.org"
+    ],
+    "Library/Platforms/MicrosoftCDN.list": [
+      "DOMAIN,update.code.visualstudio.com"
+    ]
+  }
+}

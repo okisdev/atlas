@@ -1,0 +1,15 @@
+{
+  "name": "Ziggo",
+  "zh": "Ziggo",
+  "zhHant": "Ziggo",
+  "owner": "vodafoneziggo",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "荷兰的宽带",
+  "aliases": [
+    "UPC Nederland"
+  ],
+  "domains": [
+    "ziggo.nl"
+  ]
+}

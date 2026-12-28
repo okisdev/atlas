@@ -1,0 +1,15 @@
+{
+  "name": "Telcel",
+  "zh": "Telcel",
+  "zhHant": "Telcel",
+  "owner": "america-movil",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "墨西哥的运营商",
+  "aliases": [
+    "Radiomóvil Dipsa"
+  ],
+  "domains": [
+    "telcel.com"
+  ]
+}

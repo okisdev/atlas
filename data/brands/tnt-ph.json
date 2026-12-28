@@ -1,0 +1,16 @@
+{
+  "name": "TNT Philippines",
+  "zh": "TNT 菲律宾",
+  "zhHant": "TNT 菲律賓",
+  "owner": "pldt",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "菲律宾的虚拟运营商",
+  "aliases": [
+    "Talk 'N Text",
+    "Talk N Text"
+  ],
+  "domains": [
+    "tntph.com"
+  ]
+}

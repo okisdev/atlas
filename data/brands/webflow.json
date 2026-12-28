@@ -1,0 +1,14 @@
+{
+  "name": "Webflow",
+  "zh": "Webflow",
+  "zhHant": "Webflow",
+  "category": "productivity",
+  "type": "software",
+  "about": "建站",
+  "domains": [
+    "webflow.com"
+  ],
+  "statements": [
+    "^WEBFLOW"
+  ]
+}

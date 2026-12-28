@@ -1,0 +1,16 @@
+{
+  "name": "MTN South Africa",
+  "zh": "MTN 南非",
+  "zhHant": "MTN 南非",
+  "owner": "mtn-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "南非的运营商",
+  "aliases": [
+    "MTN SA",
+    "Mobile Telephone Networks"
+  ],
+  "domains": [
+    "mtn.co.za"
+  ]
+}

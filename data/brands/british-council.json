@@ -1,0 +1,19 @@
+{
+  "name": "British Council",
+  "zh": "英国文化教育协会",
+  "zhHant": "英國文化教育協會",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "雅思考试与课程",
+  "domains": [
+    "britishcouncil.hk",
+    "britishcouncil.org"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^BRITISH ?COUNCIL\\b",
+    "^英国文化教育协会"
+  ]
+}

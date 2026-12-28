@@ -1,0 +1,15 @@
+{
+  "name": "Lufthansa",
+  "zh": "汉莎航空",
+  "zhHant": "漢莎航空",
+  "owner": "lufthansa-group",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "lufthansa.com"
+  ],
+  "statements": [
+    "^LUFTHANSA(?! ?(CARGO|CITY))"
+  ]
+}

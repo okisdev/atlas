@@ -1,0 +1,11 @@
+{
+  "name": "Xerox",
+  "zh": "施乐",
+  "zhHant": "施樂",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "打印机",
+  "domains": [
+    "xerox.com"
+  ]
+}

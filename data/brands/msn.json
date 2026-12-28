@@ -1,0 +1,10 @@
+{
+  "name": "MSN",
+  "zh": "MSN",
+  "zhHant": "MSN",
+  "owner": "microsoft",
+  "category": "news",
+  "domains": [
+    "msn.com"
+  ]
+}

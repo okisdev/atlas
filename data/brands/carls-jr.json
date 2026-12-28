@@ -1,0 +1,22 @@
+{
+  "name": "Carl's Jr.",
+  "zh": "卡乐星",
+  "zhHant": "卡樂星",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的汉堡",
+  "aliases": [
+    "Hardee's"
+  ],
+  "domains": [
+    "carlsjr.com",
+    "hardees.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CARL'?S JR",
+    "^HARDEE'?S"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Financial Times",
+  "zh": "金融时报",
+  "zhHant": "金融時報",
+  "category": "news",
+  "type": "news",
+  "about": "报纸",
+  "aliases": [
+    "FT 中文网"
+  ],
+  "domains": [
+    "ft.com",
+    "ftchinese.com"
+  ],
+  "statements": [
+    "^FINANCIAL TIMES"
+  ]
+}

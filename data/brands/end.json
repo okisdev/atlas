@@ -1,0 +1,14 @@
+{
+  "name": "END.",
+  "zh": "END.",
+  "zhHant": "END.",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "潮流服装",
+  "domains": [
+    "endclothing.com"
+  ],
+  "statements": [
+    "^END ?CLOTHING"
+  ]
+}

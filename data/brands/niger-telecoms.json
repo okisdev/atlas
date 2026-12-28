@@ -1,0 +1,15 @@
+{
+  "name": "Niger Telecoms",
+  "zh": "Niger Telecoms",
+  "zhHant": "Niger Telecoms",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "尼日尔的运营商",
+  "aliases": [
+    "SahelCom",
+    "SONITEL"
+  ],
+  "domains": [
+    "nigertelecoms.ne"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Zocdoc",
+  "zh": "Zocdoc",
+  "zhHant": "Zocdoc",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "美国的医生预约",
+  "domains": [
+    "zocdoc.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ZOCDOC"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Straight Talk",
+  "zh": "Straight Talk",
+  "zhHant": "Straight Talk",
+  "owner": "verizon",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的预付费",
+  "domains": [
+    "straighttalk.com"
+  ],
+  "statements": [
+    "^STRAIGHT ?TALK\\b"
+  ]
+}

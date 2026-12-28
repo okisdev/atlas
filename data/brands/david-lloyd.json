@@ -1,0 +1,17 @@
+{
+  "name": "David Lloyd Clubs",
+  "zh": "David Lloyd Clubs",
+  "zhHant": "David Lloyd Clubs",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "英国的健身房",
+  "domains": [
+    "davidlloyd.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^DAVID ?LLOYD ?CLUBS\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Sweetgreen",
+  "zh": "Sweetgreen",
+  "zhHant": "Sweetgreen",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的沙拉",
+  "domains": [
+    "sweetgreen.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SWEETGREEN"
+  ]
+}

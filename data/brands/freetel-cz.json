@@ -1,0 +1,15 @@
+{
+  "name": "FreeTel Czech Republic",
+  "zh": "FreeTel 捷克",
+  "zhHant": "FreeTel 捷克",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "捷克的宽带",
+  "aliases": [
+    "NFX",
+    "Neutral czFree eXchange"
+  ],
+  "domains": [
+    "freetel.cz"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Palisades Tahoe",
+  "zh": "Palisades Tahoe",
+  "zhHant": "Palisades Tahoe",
+  "owner": "alterra",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "美国的滑雪场",
+  "domains": [
+    "palisadestahoe.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PALISADES ?TAHOE\\b"
+  ]
+}

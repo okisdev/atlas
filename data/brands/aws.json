@@ -1,0 +1,18 @@
+{
+  "name": "AWS",
+  "zh": "亚马逊云科技",
+  "zhHant": "亞馬遜雲科技",
+  "owner": "amazon",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "amazonaws.com",
+    "amazontrust.com",
+    "aws.dev",
+    "awsstatic.com"
+  ],
+  "statements": [
+    "^AWS\\b",
+    "^AMAZON WEB SERVICES"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "MLB",
+  "zh": "美国职业棒球大联盟",
+  "zhHant": "美國職業棒球大聯盟",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "棒球",
+  "domains": [
+    "mlb.com"
+  ],
+  "statements": [
+    "^MLB\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Root Insurance",
+  "zh": "Root Insurance",
+  "zhHant": "Root Insurance",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的车险",
+  "domains": [
+    "joinroot.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ROOT ?INSURANCE\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Meijer",
+  "zh": "Meijer",
+  "zhHant": "Meijer",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国中西部的大卖场",
+  "domains": [
+    "meijer.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^MEIJER"
+  ]
+}

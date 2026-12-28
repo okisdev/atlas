@@ -1,0 +1,14 @@
+{
+  "name": "Zeekr",
+  "zh": "极氪",
+  "zhHant": "極氪",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "电动车",
+  "domains": [
+    "zeekrlife.com"
+  ],
+  "statements": [
+    "^极氪"
+  ]
+}

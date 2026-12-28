@@ -1,0 +1,21 @@
+{
+  "name": "Taobao",
+  "zh": "淘宝",
+  "zhHant": "淘寶",
+  "owner": "alibaba",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "综合电商",
+  "domains": [
+    "taobao.com",
+    "taobaocdn.com",
+    "tbcache.com",
+    "tbcdn.cn",
+    "tmall.com"
+  ],
+  "statements": [
+    "^淘宝平台",
+    "^淘宝$",
+    "^TAOBAO"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Faber-Castell",
+  "zh": "辉柏嘉",
+  "zhHant": "輝柏嘉",
+  "category": "shopping",
+  "type": "books",
+  "about": "画材",
+  "domains": [
+    "faber-castell.com"
+  ],
+  "statements": [
+    "^FABER-CASTELL\\b",
+    "^辉柏嘉"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Doutor",
+  "zh": "罗多伦",
+  "zhHant": "羅多倫",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "日本的咖啡",
+  "domains": [
+    "doutor.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^DOUTOR"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "JLL",
+  "zh": "仲量联行",
+  "zhHant": "仲量聯行",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "商业地产",
+  "domains": [
+    "jll.com",
+    "joneslanglasalle.com.cn"
+  ],
+  "statements": [
+    "^JLL\\b"
+  ]
+}

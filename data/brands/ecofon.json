@@ -1,0 +1,11 @@
+{
+  "name": "Ecofon",
+  "zh": "Ecofon",
+  "zhHant": "Ecofon",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "立陶宛的宽带",
+  "domains": [
+    "ecofon.lt"
+  ]
+}

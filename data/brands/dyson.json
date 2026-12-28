@@ -1,0 +1,21 @@
+{
+  "name": "Dyson",
+  "zh": "戴森",
+  "zhHant": "戴森",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "吸尘器和吹风机",
+  "domains": [
+    "dyson.cn",
+    "dyson.com",
+    "dyson.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^DYSON\\b",
+    "^戴森"
+  ]
+}

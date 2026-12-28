@@ -1,0 +1,18 @@
+{
+  "name": "Tsinghua University",
+  "zh": "清华大学",
+  "zhHant": "清華大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "tsinghua.edu.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^TSINGHUA ?UNIVERSITY\\b",
+    "^清华大学(?!.*(出版|医院|附属))"
+  ]
+}

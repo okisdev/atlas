@@ -1,0 +1,15 @@
+{
+  "name": "Tory Burch",
+  "zh": "汤丽柏琦",
+  "zhHant": "湯麗柏琦",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "箱包",
+  "domains": [
+    "toryburch.com"
+  ],
+  "statements": [
+    "^TORY ?BURCH\\b",
+    "^汤丽柏琦"
+  ]
+}

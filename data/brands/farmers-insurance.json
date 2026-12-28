@@ -1,0 +1,17 @@
+{
+  "name": "Farmers Insurance",
+  "zh": "Farmers Insurance",
+  "zhHant": "Farmers Insurance",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的车险",
+  "domains": [
+    "farmers.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FARMERS ?INSURANCE\\b"
+  ]
+}

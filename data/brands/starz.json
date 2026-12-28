@@ -1,0 +1,14 @@
+{
+  "name": "STARZ",
+  "zh": "STARZ",
+  "zhHant": "STARZ",
+  "category": "video",
+  "type": "streaming",
+  "about": "影视会员",
+  "domains": [
+    "starz.com"
+  ],
+  "statements": [
+    "^STARZ\\b"
+  ]
+}

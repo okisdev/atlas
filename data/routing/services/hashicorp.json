@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      {
+        "note": "releases.hashicorp.com serves the official product binaries and their checksums.",
+        "rules": [
+          "DOMAIN,releases.hashicorp.com"
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Bandai Namco Entertainment",
+  "zh": "万代南梦宫娱乐",
+  "zhHant": "萬代南夢宮娛樂",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏",
+  "domains": [
+    "bandainamcoent.com"
+  ],
+  "statements": [
+    "^BANDAI NAMCO (ENT|EUR)"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Xiaohongshu",
+  "zh": "小红书",
+  "zhHant": "小紅書",
+  "owner": "xiaohongshu",
+  "category": "social",
+  "type": "online-shopping",
+  "about": "内容社区和电商",
+  "aliases": [
+    "RedNote"
+  ],
+  "domains": [
+    "xhscdn.com",
+    "xhscdn.net",
+    "xiaohongshu.com"
+  ],
+  "statements": [
+    "^小红书",
+    "^行吟信息"
+  ]
+}

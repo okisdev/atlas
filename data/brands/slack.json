@@ -1,0 +1,13 @@
+{
+  "name": "Slack",
+  "zh": "Slack",
+  "zhHant": "Slack",
+  "category": "productivity",
+  "type": "software",
+  "domains": [
+    "slack-edge.com",
+    "slack-msgs.com",
+    "slack.com",
+    "slackb.com"
+  ]
+}

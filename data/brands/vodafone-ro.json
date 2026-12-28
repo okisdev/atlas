@@ -1,0 +1,19 @@
+{
+  "name": "Vodafone Romania",
+  "zh": "Vodafone 罗马尼亚",
+  "zhHant": "Vodafone 羅馬尼亞",
+  "owner": "vodafone-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "罗马尼亚的运营商",
+  "aliases": [
+    "Vodafone România",
+    "Connex",
+    "UPC Romania",
+    "Telekom Romania Mobile",
+    "Cosmote Romania"
+  ],
+  "domains": [
+    "vodafone.ro"
+  ]
+}

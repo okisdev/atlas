@@ -1,0 +1,14 @@
+{
+  "name": "Eli Lilly",
+  "zh": "礼来",
+  "zhHant": "禮來",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "医药",
+  "domains": [
+    "lilly.com"
+  ],
+  "statements": [
+    "^(ELI )?LILLY(DIRECT| USA)"
+  ]
+}

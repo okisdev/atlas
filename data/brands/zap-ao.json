@@ -1,0 +1,15 @@
+{
+  "name": "ZAP Angola",
+  "zh": "ZAP 安哥拉",
+  "zhHant": "ZAP 安哥拉",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "安哥拉的宽带",
+  "aliases": [
+    "ZAP Fibra",
+    "Finstar"
+  ],
+  "domains": [
+    "zap.co.ao"
+  ]
+}

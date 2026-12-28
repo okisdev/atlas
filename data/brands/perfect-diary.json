@@ -1,0 +1,14 @@
+{
+  "name": "Perfect Diary",
+  "zh": "完美日记",
+  "zhHant": "完美日記",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "perfectdiary.com"
+  ],
+  "statements": [
+    "^完美日记"
+  ]
+}

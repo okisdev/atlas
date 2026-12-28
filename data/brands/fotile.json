@@ -1,0 +1,15 @@
+{
+  "name": "Fotile",
+  "zh": "方太",
+  "zhHant": "方太",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "厨房电器",
+  "domains": [
+    "fotile.com"
+  ],
+  "statements": [
+    "^FOTILE",
+    "^方太(官方|厨)"
+  ]
+}

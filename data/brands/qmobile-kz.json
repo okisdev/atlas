@@ -1,0 +1,15 @@
+{
+  "name": "QMobile Kazakhstan",
+  "zh": "QMobile 哈萨克斯坦",
+  "zhHant": "QMobile 哈薩克",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "哈萨克斯坦的宽带",
+  "aliases": [
+    "Jusan Mobile",
+    "KazTransCom"
+  ],
+  "domains": [
+    "qmobile.kz"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "SIXT",
+  "zh": "SIXT",
+  "zhHant": "SIXT",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "自驾租车",
+  "domains": [
+    "sixt.com"
+  ],
+  "statements": [
+    "^SIXT\\b"
+  ]
+}

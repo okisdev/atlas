@@ -1,0 +1,13 @@
+{
+  "name": "Ramada",
+  "zh": "华美达酒店",
+  "zhHant": "華美達酒店",
+  "owner": "wyndham",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "温德姆旗下的酒店",
+  "statements": [
+    "^RAMADA\\b",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*华美达"
+  ]
+}

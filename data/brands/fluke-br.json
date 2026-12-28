@@ -1,0 +1,14 @@
+{
+  "name": "Fluke",
+  "zh": "Fluke",
+  "zhHant": "Fluke",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "巴西的虚拟运营商",
+  "domains": [
+    "flu.ke"
+  ],
+  "regions": [
+    "ke"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "HP",
+  "zh": "惠普",
+  "zhHant": "惠普",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "电脑与打印机",
+  "domains": [
+    "hp.com",
+    "hp.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HP (INC|STORE|INSTANT|\\*)",
+    "^惠普"
+  ]
+}

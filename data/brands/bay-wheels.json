@@ -1,0 +1,15 @@
+{
+  "name": "Bay Wheels",
+  "zh": "Bay Wheels",
+  "zhHant": "Bay Wheels",
+  "owner": "lyft",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "共享单车",
+  "aliases": [
+    "旧金山的共享单车"
+  ],
+  "statements": [
+    "^BAY WHEELS"
+  ]
+}

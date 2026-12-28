@@ -1,0 +1,15 @@
+{
+  "name": "Danfoss",
+  "zh": "丹佛斯",
+  "zhHant": "丹佛斯",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "供暖与制冷",
+  "domains": [
+    "danfoss.com"
+  ],
+  "statements": [
+    "^DANFOSS\\b",
+    "^丹佛斯"
+  ]
+}

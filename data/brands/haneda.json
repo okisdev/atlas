@@ -1,0 +1,18 @@
+{
+  "name": "Haneda Airport",
+  "zh": "羽田机场",
+  "zhHant": "羽田機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "日本的机场",
+  "domains": [
+    "tokyo-haneda.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^HANEDA ?AIRPORT\\b",
+    "^羽田机场(?!.*(停车|车场))"
+  ]
+}

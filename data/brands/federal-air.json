@@ -1,0 +1,11 @@
+{
+  "name": "Federal Air",
+  "zh": "Federal Air",
+  "zhHant": "Federal Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "南非的航空公司",
+  "domains": [
+    "fedair.com"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Emirates",
+  "zh": "阿联酋航空",
+  "zhHant": "阿聯酋航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "迪拜的航空公司",
+  "domains": [
+    "emirates.com"
+  ],
+  "statements": [
+    "^EMIRATES (AIR|\\d)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Delta Faucet",
+  "zh": "Delta Faucet",
+  "zhHant": "Delta Faucet",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "水龙头",
+  "domains": [
+    "deltafaucet.com"
+  ],
+  "statements": [
+    "^DELTA ?FAUCET\\b"
+  ]
+}

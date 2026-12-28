@@ -1,0 +1,14 @@
+{
+  "name": "Corsair",
+  "zh": "海盗船",
+  "zhHant": "海盜船",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "电脑配件",
+  "domains": [
+    "corsair.com"
+  ],
+  "statements": [
+    "^CORSAIR (GAM|MEM)"
+  ]
+}

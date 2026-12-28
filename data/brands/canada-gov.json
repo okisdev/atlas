@@ -1,0 +1,15 @@
+{
+  "name": "Government of Canada",
+  "zh": "加拿大政府",
+  "zhHant": "加拿大政府",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "签证与税务",
+  "domains": [
+    "canada.ca",
+    "cic.gc.ca"
+  ],
+  "statements": [
+    "^(IRCC|CIC CANADA|CRA )\\b"
+  ]
+}

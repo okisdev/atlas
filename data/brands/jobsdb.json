@@ -1,0 +1,14 @@
+{
+  "name": "JobsDB",
+  "zh": "JobsDB",
+  "zhHant": "JobsDB",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "香港的招聘",
+  "domains": [
+    "jobsdb.com"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

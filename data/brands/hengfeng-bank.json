@@ -1,0 +1,10 @@
+{
+  "name": "Hengfeng Bank",
+  "zh": "恒丰银行",
+  "zhHant": "恒豐銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "hfbank.com.cn"
+  ]
+}

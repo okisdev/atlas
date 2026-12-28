@@ -1,0 +1,17 @@
+{
+  "name": "Applebee's",
+  "zh": "Applebee's",
+  "zhHant": "Applebee's",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的餐厅",
+  "domains": [
+    "applebees.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^APPLEBEE'?S\\b"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Nivea",
+  "zh": "妮维雅",
+  "zhHant": "妮維雅",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "nivea.com",
+    "nivea.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^NIVEA"
+  ]
+}

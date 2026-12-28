@@ -1,0 +1,15 @@
+{
+  "name": "Vienna Hotels",
+  "zh": "维也纳酒店",
+  "zhHant": "維也納酒店",
+  "owner": "jinjiang",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "锦江旗下的中端酒店",
+  "domains": [
+    "wyn88.com"
+  ],
+  "statements": [
+    "(?:^维也纳(国际|智好|好眠)?酒店)(?!.*(停车|车场))"
+  ]
+}

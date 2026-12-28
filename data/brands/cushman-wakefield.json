@@ -1,0 +1,15 @@
+{
+  "name": "Cushman & Wakefield",
+  "zh": "戴德梁行",
+  "zhHant": "戴德梁行",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业与地产代理",
+  "domains": [
+    "cushmanwakefield.com"
+  ],
+  "statements": [
+    "^CUSHMAN ?& ?WAKEFIELD\\b",
+    "^戴德梁行"
+  ]
+}

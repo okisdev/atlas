@@ -1,0 +1,15 @@
+{
+  "name": "Lloyds Bank",
+  "zh": "劳埃德银行",
+  "zhHant": "勞埃德銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "英国的银行",
+  "domains": [
+    "lloydsbank.com"
+  ],
+  "statements": [
+    "^LLOYDS ?BANK\\b",
+    "^劳埃德银行"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Carta",
+  "zh": "Carta",
+  "zhHant": "Carta",
+  "category": "finance",
+  "type": "fund",
+  "about": "股权管理",
+  "domains": [
+    "carta.com"
+  ]
+}

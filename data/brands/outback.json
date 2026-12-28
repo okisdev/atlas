@@ -1,0 +1,14 @@
+{
+  "name": "Outback Steakhouse",
+  "zh": "澳拜客",
+  "zhHant": "澳拜客",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "牛排",
+  "domains": [
+    "outback.com"
+  ],
+  "statements": [
+    "^OUTBACK (STEAK|\\d|#)"
+  ]
+}

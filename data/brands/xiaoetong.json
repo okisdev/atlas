@@ -1,0 +1,16 @@
+{
+  "name": "Xiaoetong",
+  "zh": "小鹅通",
+  "zhHant": "小鵝通",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "知识付费",
+  "domains": [
+    "xiaoe-tech.com",
+    "xiaoeknow.com"
+  ],
+  "statements": [
+    "^XIAOETONG\\b",
+    "^小鹅通"
+  ]
+}

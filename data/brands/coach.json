@@ -1,0 +1,16 @@
+{
+  "name": "Coach",
+  "zh": "蔻驰",
+  "zhHant": "蔻馳",
+  "owner": "tapestry",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "箱包",
+  "domains": [
+    "coach.com"
+  ],
+  "statements": [
+    "^蔻驰",
+    "^COACH (HK|HONG|STORE|OUTLET)"
+  ]
+}

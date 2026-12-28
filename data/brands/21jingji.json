@@ -1,0 +1,14 @@
+{
+  "name": "21st Century Business Herald",
+  "zh": "21 世纪经济报道",
+  "zhHant": "21 世紀經濟報道",
+  "category": "news",
+  "type": "news",
+  "about": "财经报纸",
+  "domains": [
+    "21jingji.com"
+  ],
+  "statements": [
+    "^21ST ?CENTURY ?BUSINESS ?HERALD\\b"
+  ]
+}

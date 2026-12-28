@@ -1,0 +1,14 @@
+{
+  "name": "ampm",
+  "zh": "ampm",
+  "zhHant": "ampm",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "美国的便利店",
+  "domains": [
+    "ampm.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

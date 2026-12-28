@@ -1,0 +1,14 @@
+{
+  "name": "Sky Shuttle",
+  "zh": "空中快线直升机",
+  "zhHant": "空中快線直升機",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "香港的航空公司",
+  "domains": [
+    "skyshuttlehk.com"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

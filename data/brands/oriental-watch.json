@@ -1,0 +1,17 @@
+{
+  "name": "Oriental Watch",
+  "zh": "东方表行",
+  "zhHant": "東方錶行",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "香港的钟表店",
+  "domains": [
+    "orientalwatch.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^ORIENTAL WATCH"
+  ]
+}

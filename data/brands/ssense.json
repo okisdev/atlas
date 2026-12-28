@@ -1,0 +1,14 @@
+{
+  "name": "SSENSE",
+  "zh": "SSENSE",
+  "zhHant": "SSENSE",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品电商",
+  "domains": [
+    "ssense.com"
+  ],
+  "statements": [
+    "^SSENSE"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "imToken",
+  "zh": "imToken",
+  "zhHant": "imToken",
+  "category": "finance",
+  "type": "crypto",
+  "about": "钱包",
+  "domains": [
+    "token.im"
+  ],
+  "statements": [
+    "^IMTOKEN\\b"
+  ]
+}

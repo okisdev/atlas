@@ -1,0 +1,19 @@
+{
+  "name": "Uni-President",
+  "zh": "统一企业",
+  "zhHant": "統一企業",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "方便面与饮料",
+  "domains": [
+    "uni-president.com.cn",
+    "uni-president.com.tw"
+  ],
+  "regions": [
+    "cn",
+    "tw"
+  ],
+  "statements": [
+    "^统一企业"
+  ]
+}

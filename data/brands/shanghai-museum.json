@@ -1,0 +1,18 @@
+{
+  "name": "Shanghai Museum",
+  "zh": "上海博物馆",
+  "zhHant": "上海博物館",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "上海的博物馆",
+  "domains": [
+    "shanghaimuseum.net"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SHANGHAI ?MUSEUM\\b",
+    "^上海博物馆(?!.*(停车|车场))"
+  ]
+}

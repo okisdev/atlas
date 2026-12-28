@@ -1,0 +1,16 @@
+{
+  "name": "JLCPCB",
+  "zh": "嘉立创",
+  "zhHant": "嘉立創",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "电路板打样",
+  "domains": [
+    "jlc.com",
+    "jlcpcb.com"
+  ],
+  "statements": [
+    "^JLCPCB",
+    "^(深圳)?嘉立创"
+  ]
+}

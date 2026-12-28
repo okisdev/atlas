@@ -1,0 +1,14 @@
+{
+  "name": "Tigerair Taiwan",
+  "zh": "台湾虎航",
+  "zhHant": "台灣虎航",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "tigerairtw.com"
+  ],
+  "statements": [
+    "^TIGER ?AIR T"
+  ]
+}

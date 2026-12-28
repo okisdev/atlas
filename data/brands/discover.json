@@ -1,0 +1,13 @@
+{
+  "name": "Discover",
+  "zh": "发现卡",
+  "zhHant": "發現卡",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "discover.com"
+  ],
+  "statements": [
+    "^DISCOVER (E-PAY|BANK|CARD)"
+  ]
+}

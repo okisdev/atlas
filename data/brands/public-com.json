@@ -1,0 +1,14 @@
+{
+  "name": "Public",
+  "zh": "Public",
+  "zhHant": "Public",
+  "category": "finance",
+  "type": "broker",
+  "about": "美国的券商",
+  "domains": [
+    "public.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

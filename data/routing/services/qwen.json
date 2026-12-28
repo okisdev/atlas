@@ -1,0 +1,11 @@
+{
+  "lists": {
+    "AI/AIChina.list": [
+      "DOMAIN-SUFFIX,qianwen.com",
+      "DOMAIN-SUFFIX,qwen.ai",
+      "DOMAIN-SUFFIX,qwenwork.cn",
+      "DOMAIN-SUFFIX,tongyi.com",
+      "DOMAIN-SUFFIX,qianwenai.com"
+    ]
+  }
+}

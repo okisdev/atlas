@@ -1,0 +1,19 @@
+{
+  "name": "Logitech",
+  "zh": "罗技",
+  "zhHant": "羅技",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "键鼠和外设",
+  "domains": [
+    "logitech.com",
+    "logitech.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LOGITECH",
+    "^罗技"
+  ]
+}

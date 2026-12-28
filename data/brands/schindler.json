@@ -1,0 +1,15 @@
+{
+  "name": "Schindler",
+  "zh": "迅达电梯",
+  "zhHant": "迅達電梯",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "电梯",
+  "domains": [
+    "schindler.com"
+  ],
+  "statements": [
+    "^SCHINDLER (LIFT|ELEV)",
+    "^迅达电梯"
+  ]
+}

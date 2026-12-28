@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Platforms/Baidu.list": [
+      "DOMAIN-SUFFIX,baidubce.com",
+      "DOMAIN-SUFFIX,bcebos.com"
+    ]
+  }
+}

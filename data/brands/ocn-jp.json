@@ -1,0 +1,15 @@
+{
+  "name": "OCN",
+  "zh": "OCN",
+  "zhHant": "OCN",
+  "owner": "ntt-docomo",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的宽带",
+  "aliases": [
+    "Open Computer Network"
+  ],
+  "domains": [
+    "ocn.ne.jp"
+  ]
+}

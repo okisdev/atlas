@@ -1,0 +1,17 @@
+{
+  "name": "KALDI Coffee Farm",
+  "zh": "咖乐迪",
+  "zhHant": "咖樂迪",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "日本的进口食品店",
+  "domains": [
+    "kaldi.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^カルディ"
+  ]
+}

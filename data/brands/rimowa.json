@@ -1,0 +1,15 @@
+{
+  "name": "Rimowa",
+  "zh": "日默瓦",
+  "zhHant": "日默瓦",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "行李箱",
+  "domains": [
+    "rimowa.com"
+  ],
+  "statements": [
+    "^RIMOWA"
+  ]
+}

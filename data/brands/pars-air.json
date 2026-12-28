@@ -1,0 +1,11 @@
+{
+  "name": "Pars Air",
+  "zh": "Pars Air",
+  "zhHant": "Pars Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "伊朗的航空公司",
+  "domains": [
+    "parsair.ir"
+  ]
+}

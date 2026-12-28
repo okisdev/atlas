@@ -1,0 +1,15 @@
+{
+  "name": "New York Life",
+  "zh": "纽约人寿",
+  "zhHant": "紐約人壽",
+  "category": "finance",
+  "type": "insurance",
+  "about": "人寿保险",
+  "domains": [
+    "newyorklife.com"
+  ],
+  "statements": [
+    "^NEW ?YORK ?LIFE\\b",
+    "^纽约人寿"
+  ]
+}

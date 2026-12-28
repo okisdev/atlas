@@ -1,0 +1,14 @@
+{
+  "name": "IFTTT",
+  "zh": "IFTTT",
+  "zhHant": "IFTTT",
+  "category": "productivity",
+  "type": "software",
+  "about": "自动化",
+  "domains": [
+    "ifttt.com"
+  ],
+  "statements": [
+    "^IFTTT"
+  ]
+}

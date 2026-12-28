@@ -1,0 +1,18 @@
+{
+  "name": "Great Food Hall",
+  "zh": "Great Food Hall",
+  "zhHant": "Great Food Hall",
+  "owner": "as-watson",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "香港的精品超市",
+  "domains": [
+    "greatfoodhall.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^GREAT FOOD HALL"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Autotrader",
+  "zh": "Autotrader",
+  "zhHant": "Autotrader",
+  "category": "lifestyle",
+  "type": "car-dealer",
+  "about": "美国的二手车",
+  "domains": [
+    "autotrader.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^AUTOTRADER\\b"
+  ]
+}

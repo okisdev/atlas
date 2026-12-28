@@ -1,0 +1,15 @@
+{
+  "name": "The Coffee Bean & Tea Leaf",
+  "zh": "香啡缤",
+  "zhHant": "香啡繽",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "咖啡",
+  "domains": [
+    "coffeebean.com"
+  ],
+  "statements": [
+    "^(THE )?COFFEE BEAN",
+    "^香啡缤"
+  ]
+}

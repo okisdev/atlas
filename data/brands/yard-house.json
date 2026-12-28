@@ -1,0 +1,17 @@
+{
+  "name": "Yard House",
+  "zh": "Yard House",
+  "zhHant": "Yard House",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的餐厅",
+  "domains": [
+    "yardhouse.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^YARD ?HOUSE\\b"
+  ]
+}

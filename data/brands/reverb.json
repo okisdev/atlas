@@ -1,0 +1,14 @@
+{
+  "name": "Reverb",
+  "zh": "Reverb",
+  "zhHant": "Reverb",
+  "category": "shopping",
+  "type": "instruments",
+  "about": "二手乐器",
+  "domains": [
+    "reverb.com"
+  ],
+  "statements": [
+    "^REVERB\\.?COM"
+  ]
+}

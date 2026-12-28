@@ -1,0 +1,21 @@
+{
+  "name": "DXY",
+  "zh": "丁香园",
+  "zhHant": "丁香園",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "医学内容",
+  "aliases": [
+    "丁香医生"
+  ],
+  "domains": [
+    "dxy.cn",
+    "dxy.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^丁香(园|医生)"
+  ]
+}

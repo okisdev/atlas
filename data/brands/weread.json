@@ -1,0 +1,15 @@
+{
+  "name": "WeRead",
+  "zh": "微信读书",
+  "zhHant": "微信讀書",
+  "owner": "tencent",
+  "category": "shopping",
+  "type": "books",
+  "about": "电子书会员",
+  "domains": [
+    "weread.qq.com"
+  ],
+  "statements": [
+    "^微信读书"
+  ]
+}

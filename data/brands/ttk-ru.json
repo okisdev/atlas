@@ -1,0 +1,16 @@
+{
+  "name": "TransTeleCom",
+  "zh": "TransTeleCom",
+  "zhHant": "TransTeleCom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的宽带",
+  "aliases": [
+    "TTK",
+    "ТТК",
+    "ТрансТелеКом"
+  ],
+  "domains": [
+    "ttk.ru"
+  ]
+}

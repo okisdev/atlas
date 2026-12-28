@@ -1,0 +1,15 @@
+{
+  "name": "Blued",
+  "zh": "Blued",
+  "zhHant": "Blued",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "blued.cn",
+    "blued.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

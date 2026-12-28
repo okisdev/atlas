@@ -1,0 +1,14 @@
+{
+  "name": "Zhuanzhuan",
+  "zh": "转转",
+  "zhHant": "轉轉",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "二手交易平台",
+  "domains": [
+    "zhuanzhuan.com"
+  ],
+  "statements": [
+    "^转转"
+  ]
+}

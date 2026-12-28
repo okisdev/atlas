@@ -1,0 +1,11 @@
+{
+  "name": "PlanetScale",
+  "zh": "PlanetScale",
+  "zhHant": "PlanetScale",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "planetscale.com",
+    "psdb.cloud"
+  ]
+}

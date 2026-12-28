@@ -1,0 +1,18 @@
+{
+  "name": "Basecamp",
+  "zh": "Basecamp",
+  "zhHant": "Basecamp",
+  "category": "productivity",
+  "type": "software",
+  "about": "项目管理",
+  "aliases": [
+    "37signals"
+  ],
+  "domains": [
+    "basecamp.com",
+    "hey.com"
+  ],
+  "statements": [
+    "^(BASECAMP|37SIGNALS)"
+  ]
+}

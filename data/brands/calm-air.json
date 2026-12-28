@@ -1,0 +1,11 @@
+{
+  "name": "Calm Air",
+  "zh": "Calm Air",
+  "zhHant": "Calm Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "加拿大的航空公司",
+  "domains": [
+    "calmair.com"
+  ]
+}

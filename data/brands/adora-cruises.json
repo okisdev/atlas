@@ -1,0 +1,15 @@
+{
+  "name": "Adora Cruises",
+  "zh": "爱达邮轮",
+  "zhHant": "愛達郵輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "adoracruises.com"
+  ],
+  "statements": [
+    "^ADORA ?CRUISES\\b",
+    "^爱达邮轮"
+  ]
+}

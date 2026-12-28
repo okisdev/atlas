@@ -1,0 +1,17 @@
+{
+  "name": "Sheng Siong",
+  "zh": "昇菘超市",
+  "zhHant": "昇菘超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "新加坡的超市",
+  "domains": [
+    "shengsiong.com.sg"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^SHENG ?SIONG"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "BSNL",
+  "zh": "BSNL",
+  "zhHant": "BSNL",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "印度的运营商",
+  "aliases": [
+    "Bharat Sanchar Nigam Limited",
+    "BSNL Mobile",
+    "CellOne",
+    "Bharat Fiber"
+  ],
+  "domains": [
+    "bsnl.co.in"
+  ]
+}

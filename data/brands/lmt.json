@@ -1,0 +1,17 @@
+{
+  "name": "LMT",
+  "zh": "LMT",
+  "zhHant": "LMT",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "拉脱维亚的运营商",
+  "aliases": [
+    "Latvijas Mobilais Telefons",
+    "Latvian Mobile Telephone",
+    "LMT Karte",
+    "Okarte"
+  ],
+  "domains": [
+    "lmt.lv"
+  ]
+}

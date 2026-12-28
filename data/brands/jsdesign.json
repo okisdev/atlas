@@ -1,0 +1,15 @@
+{
+  "name": "JsDesign",
+  "zh": "即时设计",
+  "zhHant": "即時設計",
+  "category": "productivity",
+  "type": "software",
+  "about": "设计",
+  "domains": [
+    "js.design"
+  ],
+  "statements": [
+    "^JSDESIGN\\b",
+    "^即时设计"
+  ]
+}

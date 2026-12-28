@@ -1,0 +1,17 @@
+{
+  "name": "Life Time",
+  "zh": "Life Time",
+  "zhHant": "Life Time",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "美国的健身房",
+  "domains": [
+    "lifetime.life"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LIFE ?TIME FIT"
+  ]
+}

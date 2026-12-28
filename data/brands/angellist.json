@@ -1,0 +1,15 @@
+{
+  "name": "AngelList",
+  "zh": "AngelList",
+  "zhHant": "AngelList",
+  "category": "finance",
+  "type": "fund",
+  "about": "创业投资",
+  "domains": [
+    "angellist.com",
+    "wellfound.com"
+  ],
+  "statements": [
+    "^ANGELLIST\\b"
+  ]
+}

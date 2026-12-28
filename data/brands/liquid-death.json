@@ -1,0 +1,14 @@
+{
+  "name": "Liquid Death",
+  "zh": "Liquid Death",
+  "zhHant": "Liquid Death",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "罐装水",
+  "domains": [
+    "liquiddeath.com"
+  ],
+  "statements": [
+    "^LIQUID ?DEATH\\b"
+  ]
+}

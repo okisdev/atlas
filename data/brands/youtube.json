@@ -1,0 +1,23 @@
+{
+  "name": "YouTube",
+  "zh": "YouTube",
+  "zhHant": "YouTube",
+  "owner": "google",
+  "category": "video",
+  "type": "streaming",
+  "about": "视频和流媒体会员",
+  "domains": [
+    "ggpht.com",
+    "googlevideo.com",
+    "youtu.be",
+    "youtube-nocookie.com",
+    "youtube.com",
+    "youtubei.googleapis.com",
+    "youtubekids.com",
+    "yt.be",
+    "ytimg.com"
+  ],
+  "statements": [
+    "^GOOGLE \\*YOUTUBE"
+  ]
+}

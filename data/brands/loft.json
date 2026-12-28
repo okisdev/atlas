@@ -1,0 +1,14 @@
+{
+  "name": "LOFT",
+  "zh": "LOFT",
+  "zhHant": "LOFT",
+  "category": "shopping",
+  "type": "household",
+  "about": "日本的杂货",
+  "domains": [
+    "loft.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

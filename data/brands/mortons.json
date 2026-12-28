@@ -1,0 +1,15 @@
+{
+  "name": "Morton's The Steakhouse",
+  "zh": "莫尔顿牛排坊",
+  "zhHant": "莫爾頓牛排坊",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "牛排",
+  "domains": [
+    "mortons.com"
+  ],
+  "statements": [
+    "^MORTON'?S ?THE ?STEAKHOUSE\\b",
+    "^莫尔顿牛排坊"
+  ]
+}

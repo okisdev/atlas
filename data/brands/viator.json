@@ -1,0 +1,14 @@
+{
+  "name": "Viator",
+  "zh": "Viator",
+  "zhHant": "Viator",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "当地游玩",
+  "domains": [
+    "viator.com"
+  ],
+  "statements": [
+    "^VIATOR"
+  ]
+}

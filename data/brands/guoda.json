@@ -1,0 +1,11 @@
+{
+  "name": "Sinopharm Guoda",
+  "zh": "国大药房",
+  "zhHant": "國大藥房",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "药店",
+  "statements": [
+    "^国大药房"
+  ]
+}

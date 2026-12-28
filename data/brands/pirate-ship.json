@@ -1,0 +1,17 @@
+{
+  "name": "Pirate Ship",
+  "zh": "Pirate Ship",
+  "zhHant": "Pirate Ship",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "美国的运单打折",
+  "domains": [
+    "pirateship.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PIRATE ?SHIP"
+  ]
+}

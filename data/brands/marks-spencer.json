@@ -1,0 +1,17 @@
+{
+  "name": "Marks & Spencer",
+  "zh": "玛莎百货",
+  "zhHant": "瑪莎百貨",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "英国的百货与食品",
+  "domains": [
+    "marksandspencer.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^(MARKS ?(&|AND) ?SPENCER|M&S)\\b"
+  ]
+}

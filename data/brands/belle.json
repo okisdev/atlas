@@ -1,0 +1,14 @@
+{
+  "name": "Belle",
+  "zh": "百丽",
+  "zhHant": "百麗",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "女鞋",
+  "domains": [
+    "belle.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

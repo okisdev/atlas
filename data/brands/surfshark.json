@@ -1,0 +1,14 @@
+{
+  "name": "Surfshark",
+  "zh": "Surfshark",
+  "zhHant": "Surfshark",
+  "category": "productivity",
+  "type": "software",
+  "about": "网络加密",
+  "domains": [
+    "surfshark.com"
+  ],
+  "statements": [
+    "^SURFSHARK"
+  ]
+}

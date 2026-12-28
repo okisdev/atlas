@@ -1,0 +1,11 @@
+{
+  "name": "HiSky",
+  "zh": "HiSky",
+  "zhHant": "HiSky",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "摩尔多瓦的航空公司",
+  "domains": [
+    "hisky.aero"
+  ]
+}

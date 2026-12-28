@@ -1,0 +1,17 @@
+{
+  "name": "Mitsuwa",
+  "zh": "三和超市",
+  "zhHant": "三和超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国的日本超市",
+  "domains": [
+    "mitsuwa.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^MITSUWA"
+  ]
+}

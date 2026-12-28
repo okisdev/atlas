@@ -1,0 +1,16 @@
+{
+  "name": "MTEL North Macedonia",
+  "zh": "MTEL 北马其顿",
+  "zhHant": "MTEL 北馬其頓",
+  "owner": "telekom-srbija",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "北马其顿的虚拟运营商",
+  "aliases": [
+    "MTEL MK",
+    "Lycamobile North Macedonia"
+  ],
+  "domains": [
+    "mtel.mk"
+  ]
+}

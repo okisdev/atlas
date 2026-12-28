@@ -1,0 +1,17 @@
+{
+  "name": "Flipkart",
+  "zh": "Flipkart",
+  "zhHant": "Flipkart",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "印度的网购",
+  "domains": [
+    "flipkart.com"
+  ],
+  "regions": [
+    "in"
+  ],
+  "statements": [
+    "^FLIPKART"
+  ]
+}

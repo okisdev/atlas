@@ -1,0 +1,15 @@
+{
+  "name": "Junlebao",
+  "zh": "君乐宝",
+  "zhHant": "君樂寶",
+  "category": "shopping",
+  "type": "baby",
+  "about": "奶粉",
+  "domains": [
+    "junlebao.com"
+  ],
+  "statements": [
+    "^JUNLEBAO\\b",
+    "^君乐宝"
+  ]
+}

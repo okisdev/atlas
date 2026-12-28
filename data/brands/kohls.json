@@ -1,0 +1,17 @@
+{
+  "name": "Kohl's",
+  "zh": "Kohl's",
+  "zhHant": "Kohl's",
+  "category": "shopping",
+  "type": "mall",
+  "about": "美国的百货公司",
+  "domains": [
+    "kohls.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^KOHL'?S\\b"
+  ]
+}

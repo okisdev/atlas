@@ -1,0 +1,17 @@
+{
+  "name": "FreshDirect",
+  "zh": "FreshDirect",
+  "zhHant": "FreshDirect",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "纽约的生鲜电商",
+  "domains": [
+    "freshdirect.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FRESH ?DIRECT"
+  ]
+}

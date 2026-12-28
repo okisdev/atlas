@@ -1,0 +1,14 @@
+{
+  "name": "Scaleway",
+  "zh": "Scaleway",
+  "zhHant": "Scaleway",
+  "category": "cloud",
+  "type": "software",
+  "about": "云主机",
+  "domains": [
+    "scaleway.com"
+  ],
+  "statements": [
+    "^SCALEWAY"
+  ]
+}

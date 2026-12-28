@@ -1,0 +1,15 @@
+{
+  "name": "Xiao Nan Guo",
+  "zh": "小南国",
+  "zhHant": "小南國",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "上海菜",
+  "domains": [
+    "xiaonanguo.com"
+  ],
+  "statements": [
+    "^XIAO ?NAN ?GUO\\b",
+    "^小南国"
+  ]
+}

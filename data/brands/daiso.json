@@ -1,0 +1,16 @@
+{
+  "name": "Daiso",
+  "zh": "大创",
+  "zhHant": "大創",
+  "category": "shopping",
+  "type": "household",
+  "about": "日系百元店",
+  "domains": [
+    "daiso-sangyo.co.jp",
+    "daisoglobal.com"
+  ],
+  "statements": [
+    "^DAISO",
+    "^大创生活"
+  ]
+}

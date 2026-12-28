@@ -1,0 +1,22 @@
+{
+  "name": "GitHub",
+  "zh": "GitHub",
+  "zhHant": "GitHub",
+  "owner": "microsoft",
+  "category": "developer",
+  "type": "software",
+  "domains": [
+    "copilotprodattachments.blob.core.windows.net",
+    "ghcr.io",
+    "github-cloud.s3.amazonaws.com",
+    "github.com",
+    "githubapp.com",
+    "githubassets.com",
+    "githubcopilot.com",
+    "githubnext.com",
+    "githubusercontent.com"
+  ],
+  "statements": [
+    "^GITHUB"
+  ]
+}

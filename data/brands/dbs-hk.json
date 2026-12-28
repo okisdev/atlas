@@ -1,0 +1,11 @@
+{
+  "name": "DBS Hong Kong",
+  "zh": "星展银行（香港）",
+  "zhHant": "星展銀行（香港）",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "dbs.com",
+    "dbs.com.hk"
+  ]
+}

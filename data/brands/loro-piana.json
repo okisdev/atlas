@@ -1,0 +1,16 @@
+{
+  "name": "Loro Piana",
+  "zh": "诺悠翩雅",
+  "zhHant": "諾悠翩雅",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "loropiana.com"
+  ],
+  "statements": [
+    "^LORO ?PIANA\\b",
+    "^诺悠翩雅"
+  ]
+}

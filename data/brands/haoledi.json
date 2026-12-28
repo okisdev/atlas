@@ -1,0 +1,14 @@
+{
+  "name": "Haoledi",
+  "zh": "好乐迪",
+  "zhHant": "好樂迪",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "KTV",
+  "domains": [
+    "haoledi.com"
+  ],
+  "statements": [
+    "^好乐迪"
+  ]
+}

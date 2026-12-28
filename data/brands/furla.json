@@ -1,0 +1,14 @@
+{
+  "name": "Furla",
+  "zh": "芙拉",
+  "zhHant": "芙拉",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "箱包",
+  "domains": [
+    "furla.com"
+  ],
+  "statements": [
+    "^FURLA\\b"
+  ]
+}

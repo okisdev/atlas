@@ -1,0 +1,7 @@
+{
+  "subcategory": "bank",
+  "region": "us",
+  "routes": [
+    "DOMAIN-SUFFIX,chase.com"
+  ]
+}

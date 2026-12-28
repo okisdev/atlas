@@ -1,0 +1,15 @@
+{
+  "name": "Taiwan Mobile",
+  "zh": "台湾大哥大",
+  "zhHant": "台灣大哥大",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "台湾的运营商",
+  "domains": [
+    "taiwanmobile.com"
+  ],
+  "statements": [
+    "^TAIWAN ?MOBILE\\b(?! BROADBAND)",
+    "^台湾大哥大"
+  ]
+}

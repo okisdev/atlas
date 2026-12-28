@@ -1,0 +1,15 @@
+{
+  "name": "Celebrity Cruises",
+  "zh": "精致邮轮",
+  "zhHant": "精緻郵輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "celebritycruises.com"
+  ],
+  "statements": [
+    "^CELEBRITY ?CRUISES\\b",
+    "^精致邮轮"
+  ]
+}

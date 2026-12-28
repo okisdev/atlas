@@ -1,0 +1,14 @@
+{
+  "name": "Asana",
+  "zh": "Asana",
+  "zhHant": "Asana",
+  "category": "productivity",
+  "type": "software",
+  "about": "项目管理",
+  "domains": [
+    "asana.com"
+  ],
+  "statements": [
+    "^ASANA"
+  ]
+}

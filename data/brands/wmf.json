@@ -1,0 +1,14 @@
+{
+  "name": "WMF",
+  "zh": "福腾宝",
+  "zhHant": "福騰寶",
+  "category": "shopping",
+  "type": "household",
+  "about": "厨具",
+  "domains": [
+    "wmf.com"
+  ],
+  "statements": [
+    "^WMF\\b"
+  ]
+}

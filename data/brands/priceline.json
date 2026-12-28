@@ -1,0 +1,15 @@
+{
+  "name": "Priceline",
+  "zh": "Priceline",
+  "zhHant": "Priceline",
+  "owner": "booking-holdings",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "机酒预订",
+  "domains": [
+    "priceline.com"
+  ],
+  "statements": [
+    "^PRICELINE(?! PHARM)"
+  ]
+}

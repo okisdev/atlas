@@ -1,0 +1,17 @@
+{
+  "name": "Qiaodan",
+  "zh": "中国乔丹",
+  "zhHant": "中國喬丹",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋",
+  "aliases": [
+    "乔丹体育"
+  ],
+  "domains": [
+    "qiaodan.com"
+  ],
+  "statements": [
+    "^中国乔丹"
+  ]
+}

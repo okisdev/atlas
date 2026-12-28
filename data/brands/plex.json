@@ -1,0 +1,14 @@
+{
+  "name": "Plex",
+  "zh": "Plex",
+  "zhHant": "Plex",
+  "category": "video",
+  "type": "streaming",
+  "about": "媒体服务器",
+  "domains": [
+    "plex.tv"
+  ],
+  "statements": [
+    "^PLEX\\b"
+  ]
+}

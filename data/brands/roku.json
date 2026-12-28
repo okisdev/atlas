@@ -1,0 +1,14 @@
+{
+  "name": "Roku",
+  "zh": "Roku",
+  "zhHant": "Roku",
+  "category": "video",
+  "type": "streaming",
+  "about": "电视盒与频道",
+  "domains": [
+    "roku.com"
+  ],
+  "statements": [
+    "^ROKU\\b"
+  ]
+}

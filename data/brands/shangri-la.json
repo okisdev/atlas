@@ -1,0 +1,15 @@
+{
+  "name": "Shangri-La",
+  "zh": "香格里拉",
+  "zhHant": "香格里拉",
+  "owner": "shangri-la",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "domains": [
+    "shangri-la.com"
+  ],
+  "statements": [
+    "^SHANGRI-?LA\\b"
+  ]
+}

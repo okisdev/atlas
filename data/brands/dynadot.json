@@ -1,0 +1,14 @@
+{
+  "name": "Dynadot",
+  "zh": "Dynadot",
+  "zhHant": "Dynadot",
+  "category": "cloud",
+  "type": "software",
+  "about": "域名",
+  "domains": [
+    "dynadot.com"
+  ],
+  "statements": [
+    "^DYNADOT"
+  ]
+}

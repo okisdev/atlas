@@ -1,0 +1,15 @@
+{
+  "name": "CeraVe",
+  "zh": "适乐肤",
+  "zhHant": "適樂膚",
+  "owner": "loreal",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "cerave.com"
+  ],
+  "statements": [
+    "^适乐肤"
+  ]
+}

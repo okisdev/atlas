@@ -1,0 +1,15 @@
+{
+  "name": "China Mobile International",
+  "zh": "中国移动国际",
+  "zhHant": "中國移動國際",
+  "owner": "china-mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "香港的宽带",
+  "aliases": [
+    "CMI"
+  ],
+  "domains": [
+    "cmi.chinamobile.com"
+  ]
+}

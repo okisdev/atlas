@@ -1,0 +1,14 @@
+{
+  "name": "Trade Republic",
+  "zh": "Trade Republic",
+  "zhHant": "Trade Republic",
+  "category": "finance",
+  "type": "broker",
+  "about": "德国的券商",
+  "domains": [
+    "traderepublic.com"
+  ],
+  "statements": [
+    "^TRADE ?REPUBLIC\\b"
+  ]
+}

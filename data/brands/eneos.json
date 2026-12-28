@@ -1,0 +1,17 @@
+{
+  "name": "ENEOS",
+  "zh": "引能仕",
+  "zhHant": "引能仕",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "日本的加油站",
+  "domains": [
+    "eneos.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ENEOS"
+  ]
+}

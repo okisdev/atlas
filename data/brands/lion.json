@@ -1,0 +1,14 @@
+{
+  "name": "Lion",
+  "zh": "狮王",
+  "zhHant": "獅王",
+  "category": "shopping",
+  "type": "household",
+  "about": "日化",
+  "domains": [
+    "lion.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

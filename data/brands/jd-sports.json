@@ -1,0 +1,19 @@
+{
+  "name": "JD Sports",
+  "zh": "JD Sports",
+  "zhHant": "JD Sports",
+  "owner": "jd-sports",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋连锁",
+  "domains": [
+    "jdsports.co.uk",
+    "jdsports.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^JD ?SPORTS\\b"
+  ]
+}

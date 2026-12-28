@@ -1,0 +1,14 @@
+{
+  "name": "Ideogram",
+  "zh": "Ideogram",
+  "zhHant": "Ideogram",
+  "category": "ai",
+  "type": "ai",
+  "about": "图像生成",
+  "domains": [
+    "ideogram.ai"
+  ],
+  "statements": [
+    "^IDEOGRAM"
+  ]
+}

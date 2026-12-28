@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Platforms/Meituan.list": [
+      "DOMAIN-SUFFIX,dianping.com",
+      "DOMAIN-SUFFIX,dpfile.com"
+    ]
+  }
+}

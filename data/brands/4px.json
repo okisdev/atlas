@@ -1,0 +1,14 @@
+{
+  "name": "4PX",
+  "zh": "递四方",
+  "zhHant": "遞四方",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "跨境物流",
+  "domains": [
+    "4px.com"
+  ],
+  "statements": [
+    "^递四方"
+  ]
+}

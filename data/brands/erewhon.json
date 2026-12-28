@@ -1,0 +1,17 @@
+{
+  "name": "Erewhon",
+  "zh": "Erewhon",
+  "zhHant": "Erewhon",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "洛杉矶的有机超市",
+  "domains": [
+    "erewhon.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EREWHON"
+  ]
+}

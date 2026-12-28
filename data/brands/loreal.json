@@ -1,0 +1,21 @@
+{
+  "name": "L'Oréal",
+  "zh": "欧莱雅",
+  "zhHant": "歐萊雅",
+  "owner": "loreal",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美妆",
+  "aliases": [
+    "欧莱雅集团"
+  ],
+  "domains": [
+    "loreal.com",
+    "lorealparis.com.cn",
+    "lorealparisusa.com"
+  ],
+  "statements": [
+    "^L'?OR[EÉ]AL",
+    "^(巴黎)?欧莱雅"
+  ]
+}

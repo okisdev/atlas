@@ -1,0 +1,13 @@
+{
+  "name": "Hex",
+  "zh": "Hex",
+  "zhHant": "Hex",
+  "category": "developer",
+  "domains": [
+    "hex.pm",
+    "repo.hex.pm"
+  ],
+  "regions": [
+    "pm"
+  ]
+}

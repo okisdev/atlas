@@ -1,0 +1,16 @@
+{
+  "name": "Fido",
+  "zh": "Fido",
+  "zhHant": "Fido",
+  "owner": "rogers",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的虚拟运营商",
+  "aliases": [
+    "Fido Mobile",
+    "Fido Solutions"
+  ],
+  "domains": [
+    "fido.ca"
+  ]
+}

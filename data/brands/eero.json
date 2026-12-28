@@ -1,0 +1,12 @@
+{
+  "name": "eero",
+  "zh": "eero",
+  "zhHant": "eero",
+  "owner": "amazon",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "路由器",
+  "domains": [
+    "eero.com"
+  ]
+}

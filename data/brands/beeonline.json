@@ -1,0 +1,14 @@
+{
+  "name": "BeeOnline",
+  "zh": "BeeOnline",
+  "zhHant": "BeeOnline",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "阿塞拜疆的宽带",
+  "aliases": [
+    "AzLink"
+  ],
+  "domains": [
+    "beeonline.az"
+  ]
+}

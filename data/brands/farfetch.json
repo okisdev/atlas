@@ -1,0 +1,19 @@
+{
+  "name": "Farfetch",
+  "zh": "发发奇",
+  "zhHant": "發發奇",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品电商",
+  "domains": [
+    "farfetch.cn",
+    "farfetch.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^FARFETCH\\b",
+    "^发发奇"
+  ]
+}

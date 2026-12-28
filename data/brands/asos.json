@@ -1,0 +1,14 @@
+{
+  "name": "ASOS",
+  "zh": "ASOS",
+  "zhHant": "ASOS",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "网售服装",
+  "domains": [
+    "asos.com"
+  ],
+  "statements": [
+    "^ASOS\\b"
+  ]
+}

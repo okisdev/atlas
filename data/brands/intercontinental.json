@@ -1,0 +1,16 @@
+{
+  "name": "InterContinental",
+  "zh": "洲际酒店",
+  "zhHant": "洲際酒店",
+  "owner": "ihg",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "洲际旗下的高端酒店",
+  "domains": [
+    "intercontinental.com"
+  ],
+  "statements": [
+    "^INTER-?CONTINENTAL (HOTEL|HONG|GRAND)",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*洲际(大)?酒店$"
+  ]
+}

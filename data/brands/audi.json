@@ -1,0 +1,21 @@
+{
+  "name": "Audi",
+  "zh": "奥迪",
+  "zhHant": "奧迪",
+  "owner": "volkswagen-group",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "audi.cn",
+    "audi.com",
+    "audiusa.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^AUDI (OF|CLUB|AG|USA|FIN)",
+    "^奥迪"
+  ]
+}

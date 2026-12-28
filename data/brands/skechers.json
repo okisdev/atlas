@@ -1,0 +1,19 @@
+{
+  "name": "Skechers",
+  "zh": "斯凯奇",
+  "zhHant": "斯凱奇",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "鞋履",
+  "domains": [
+    "skechers.cn",
+    "skechers.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SKECHERS",
+    "^斯凯奇"
+  ]
+}

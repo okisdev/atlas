@@ -1,0 +1,17 @@
+{
+  "name": "KOA",
+  "zh": "KOA",
+  "zhHant": "KOA",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "美国的露营地",
+  "domains": [
+    "koa.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^KOA (CAMP|KAMP)"
+  ]
+}

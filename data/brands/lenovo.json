@@ -1,0 +1,19 @@
+{
+  "name": "Lenovo",
+  "zh": "联想",
+  "zhHant": "聯想",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "电脑",
+  "domains": [
+    "lenovo.com",
+    "lenovo.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LENOVO",
+    "^联想(官方|旗舰)"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Octopus",
+  "zh": "八达通",
+  "zhHant": "八達通",
+  "category": "finance",
+  "type": "payment",
+  "about": "香港储值卡，用于交通和小额消费",
+  "domains": [
+    "octopus.com.hk"
+  ],
+  "statements": [
+    "^OCTOPUS(?! ENERGY)",
+    "^OCL\\* OCTOPUS",
+    "^FPS QR OCTOPUS",
+    "Octopus Cards Limited"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Dr. Martens",
+  "zh": "马丁靴",
+  "zhHant": "馬丁靴",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "鞋靴",
+  "domains": [
+    "drmartens.com"
+  ],
+  "statements": [
+    "^DR\\.? ?MARTENS"
+  ]
+}

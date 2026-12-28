@@ -1,0 +1,20 @@
+{
+  "name": "Amap",
+  "zh": "高德地图",
+  "zhHant": "高德地圖",
+  "owner": "alibaba",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "地图、导航和聚合打车",
+  "domains": [
+    "amap-cdn.com",
+    "amap.com",
+    "autonavi.com"
+  ],
+  "statements": [
+    "高德打车",
+    "^高德信息技术",
+    "高德云信",
+    "^AMAP(?!OLA)"
+  ]
+}

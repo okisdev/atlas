@@ -1,0 +1,14 @@
+{
+  "name": "Letterboxd",
+  "zh": "Letterboxd",
+  "zhHant": "Letterboxd",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "影评社区",
+  "domains": [
+    "letterboxd.com"
+  ],
+  "statements": [
+    "^LETTERBOXD"
+  ]
+}

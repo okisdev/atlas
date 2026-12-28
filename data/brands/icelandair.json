@@ -1,0 +1,11 @@
+{
+  "name": "Icelandair",
+  "zh": "冰岛航空",
+  "zhHant": "冰島航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "冰岛的航空公司",
+  "domains": [
+    "icelandair.com"
+  ]
+}

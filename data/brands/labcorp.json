@@ -1,0 +1,17 @@
+{
+  "name": "Labcorp",
+  "zh": "Labcorp",
+  "zhHant": "Labcorp",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "美国的医学检验",
+  "domains": [
+    "labcorp.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LABCORP"
+  ]
+}

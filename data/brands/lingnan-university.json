@@ -1,0 +1,18 @@
+{
+  "name": "Lingnan University",
+  "zh": "岭南大学",
+  "zhHant": "嶺南大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "ln.edu.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^LINGNAN ?UNIVERSITY\\b",
+    "^岭南大学(?!.*(出版|医院|附属))"
+  ]
+}

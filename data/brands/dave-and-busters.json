@@ -1,0 +1,17 @@
+{
+  "name": "Dave & Buster's",
+  "zh": "Dave & Buster's",
+  "zhHant": "Dave & Buster's",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "美国的街机餐厅",
+  "domains": [
+    "daveandbusters.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DAVE (&|AND) BUSTER"
+  ]
+}

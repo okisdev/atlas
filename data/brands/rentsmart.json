@@ -1,0 +1,18 @@
+{
+  "name": "RentSmart",
+  "zh": "RentSmart",
+  "zhHant": "RentSmart",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "用信用卡交租的平台",
+  "domains": [
+    "rentsmart.asia",
+    "rentsmart.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "RENTSMART"
+  ]
+}

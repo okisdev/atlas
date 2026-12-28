@@ -1,0 +1,15 @@
+{
+  "name": "Shouqianba",
+  "zh": "收钱吧",
+  "zhHant": "收錢吧",
+  "category": "finance",
+  "type": "payment",
+  "about": "商户收单",
+  "domains": [
+    "shouqianba.com"
+  ],
+  "statements": [
+    "^SHOUQIANBA\\b",
+    "^收钱吧"
+  ]
+}

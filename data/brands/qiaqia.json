@@ -1,0 +1,14 @@
+{
+  "name": "ChaCha",
+  "zh": "洽洽食品",
+  "zhHant": "洽洽食品",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "瓜子",
+  "domains": [
+    "qiaqiafood.com"
+  ],
+  "statements": [
+    "^洽洽食品"
+  ]
+}

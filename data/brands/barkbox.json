@@ -1,0 +1,14 @@
+{
+  "name": "BarkBox",
+  "zh": "BarkBox",
+  "zhHant": "BarkBox",
+  "category": "shopping",
+  "type": "pet",
+  "about": "宠物订阅盒",
+  "domains": [
+    "barkbox.com"
+  ],
+  "statements": [
+    "^BARKBOX\\b"
+  ]
+}

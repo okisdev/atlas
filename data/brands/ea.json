@@ -1,0 +1,14 @@
+{
+  "name": "EA",
+  "zh": "艺电",
+  "zhHant": "藝電",
+  "category": "gaming",
+  "type": "gaming",
+  "domains": [
+    "ea.com",
+    "eaaccounts.akamaized.net",
+    "eaassets-a.akamaihd.net",
+    "origin.com",
+    "origin.ea.com"
+  ]
+}

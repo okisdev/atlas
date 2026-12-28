@@ -1,0 +1,15 @@
+{
+  "name": "RedteaGO",
+  "zh": "红茶移动",
+  "zhHant": "紅茶移動",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "旅行 eSIM",
+  "domains": [
+    "redteago.com"
+  ],
+  "statements": [
+    "^REDTEAGO\\b",
+    "^红茶移动"
+  ]
+}

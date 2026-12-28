@@ -1,0 +1,11 @@
+{
+  "name": "Sun-Air",
+  "zh": "Sun-Air",
+  "zhHant": "Sun-Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "丹麦的航空公司",
+  "domains": [
+    "sun-air.dk"
+  ]
+}

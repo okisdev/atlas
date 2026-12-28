@@ -1,0 +1,14 @@
+{
+  "name": "Audemars Piguet",
+  "zh": "爱彼",
+  "zhHant": "愛彼",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "audemarspiguet.com"
+  ],
+  "statements": [
+    "^AUDEMARS ?PIGUET\\b"
+  ]
+}

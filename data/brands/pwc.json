@@ -1,0 +1,16 @@
+{
+  "name": "PwC",
+  "zh": "普华永道",
+  "zhHant": "羅兵咸永道",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "会计与咨询",
+  "domains": [
+    "pwc.com",
+    "pwccn.com"
+  ],
+  "statements": [
+    "^PWC\\b",
+    "^普华永道"
+  ]
+}

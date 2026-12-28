@@ -1,0 +1,27 @@
+{
+  "name": "Azure",
+  "zh": "Azure",
+  "zhHant": "Azure",
+  "owner": "microsoft",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "azure-api.net",
+    "azure-dns.com",
+    "azure-dns.info",
+    "azure-dns.net",
+    "azure-dns.org",
+    "azure.com",
+    "azure.net",
+    "azurecr.io",
+    "azureedge.net",
+    "azurefd.net",
+    "azurestaticapps.net",
+    "azurewebsites.net",
+    "cloudapp.net",
+    "msappproxy.net",
+    "trafficmanager.net",
+    "vscode-sync.trafficmanager.net",
+    "windowsazure.com"
+  ]
+}

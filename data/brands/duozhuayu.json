@@ -1,0 +1,15 @@
+{
+  "name": "Duozhuayu",
+  "zh": "多抓鱼",
+  "zhHant": "多抓魚",
+  "category": "shopping",
+  "type": "books",
+  "about": "二手书",
+  "domains": [
+    "duozhuayu.com"
+  ],
+  "statements": [
+    "^DUOZHUAYU\\b",
+    "^多抓鱼"
+  ]
+}

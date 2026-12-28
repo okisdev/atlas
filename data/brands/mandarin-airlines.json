@@ -1,0 +1,11 @@
+{
+  "name": "Mandarin Airlines",
+  "zh": "华信航空",
+  "zhHant": "華信航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "台湾的航空公司",
+  "domains": [
+    "mandarin-airlines.com"
+  ]
+}

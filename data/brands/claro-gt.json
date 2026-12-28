@@ -1,0 +1,16 @@
+{
+  "name": "Claro Guatemala",
+  "zh": "Claro 危地马拉",
+  "zhHant": "Claro 危地馬拉",
+  "owner": "america-movil",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "危地马拉的运营商",
+  "aliases": [
+    "Telgua",
+    "Movistar Guatemala"
+  ],
+  "domains": [
+    "claro.com.gt"
+  ]
+}

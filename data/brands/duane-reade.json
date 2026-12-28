@@ -1,0 +1,17 @@
+{
+  "name": "Duane Reade",
+  "zh": "Duane Reade",
+  "zhHant": "Duane Reade",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "纽约的药店",
+  "domains": [
+    "duanereade.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DUANE READE"
+  ]
+}

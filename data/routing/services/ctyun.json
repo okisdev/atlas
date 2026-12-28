@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,ctadns.cn",
+      "DOMAIN-SUFFIX,ctlcdn.cn"
+    ]
+  }
+}

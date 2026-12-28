@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Library/Platforms/Trip.list": [
+      "DOMAIN-SUFFIX,c-ctrip.com",
+      "DOMAIN-SUFFIX,ctrip.com",
+      "DOMAIN-SUFFIX,trip.com",
+      "DOMAIN-SUFFIX,tripcdn.cn",
+      "DOMAIN-SUFFIX,tripcdn.com",
+      "DOMAIN-SUFFIX,ctripins.com"
+    ]
+  }
+}

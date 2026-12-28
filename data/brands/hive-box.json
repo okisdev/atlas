@@ -1,0 +1,15 @@
+{
+  "name": "Hive Box",
+  "zh": "丰巢",
+  "zhHant": "豐巢",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "快递柜",
+  "domains": [
+    "fcbox.com"
+  ],
+  "statements": [
+    "^丰巢",
+    "深圳市丰巢"
+  ]
+}

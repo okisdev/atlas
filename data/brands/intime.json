@@ -1,0 +1,20 @@
+{
+  "name": "Intime",
+  "zh": "银泰百货",
+  "zhHant": "銀泰百貨",
+  "category": "shopping",
+  "type": "mall",
+  "about": "百货",
+  "aliases": [
+    "银泰"
+  ],
+  "domains": [
+    "intime.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "(?:^银泰(百货|商业))(?!.*(停车|车场))"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Blacklane",
+  "zh": "Blacklane",
+  "zhHant": "Blacklane",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "专车接送",
+  "domains": [
+    "blacklane.com"
+  ],
+  "statements": [
+    "^BLACKLANE"
+  ]
+}

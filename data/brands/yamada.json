@@ -1,0 +1,17 @@
+{
+  "name": "Yamada Denki",
+  "zh": "山田电机",
+  "zhHant": "山田電機",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "日本的家电连锁",
+  "domains": [
+    "yamada-denki.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^YAMADA ?DENKI"
+  ]
+}

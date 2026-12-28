@@ -1,0 +1,15 @@
+{
+  "name": "Lilith Games",
+  "zh": "莉莉丝",
+  "zhHant": "莉莉絲",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏",
+  "domains": [
+    "lilith.com",
+    "lilithgames.com"
+  ],
+  "statements": [
+    "^(上海)?莉莉丝"
+  ]
+}

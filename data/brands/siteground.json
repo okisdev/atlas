@@ -1,0 +1,14 @@
+{
+  "name": "SiteGround",
+  "zh": "SiteGround",
+  "zhHant": "SiteGround",
+  "category": "cloud",
+  "type": "software",
+  "about": "虚拟主机",
+  "domains": [
+    "siteground.com"
+  ],
+  "statements": [
+    "^SITEGROUND"
+  ]
+}

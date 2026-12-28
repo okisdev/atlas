@@ -1,0 +1,17 @@
+{
+  "name": "city'super",
+  "zh": "city'super",
+  "zhHant": "city'super",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "香港的精品超市",
+  "domains": [
+    "citysuper.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^CITY ?'? ?SUPER\\b"
+  ]
+}

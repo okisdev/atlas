@@ -1,0 +1,18 @@
+{
+  "name": "agnès b.",
+  "zh": "agnès b.",
+  "zhHant": "agnès b.",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "agnesb.com",
+    "agnesb.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^AGN[EÈ]S ?B"
+  ]
+}

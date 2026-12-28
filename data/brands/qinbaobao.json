@@ -1,0 +1,15 @@
+{
+  "name": "Qinbaobao",
+  "zh": "亲宝宝",
+  "zhHant": "親寶寶",
+  "category": "shopping",
+  "type": "baby",
+  "about": "育儿记录",
+  "domains": [
+    "qbb6.com"
+  ],
+  "statements": [
+    "^QINBAOBAO\\b",
+    "^亲宝宝"
+  ]
+}

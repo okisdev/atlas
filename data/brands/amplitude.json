@@ -1,0 +1,14 @@
+{
+  "name": "Amplitude",
+  "zh": "Amplitude",
+  "zhHant": "Amplitude",
+  "category": "developer",
+  "type": "software",
+  "about": "产品分析",
+  "domains": [
+    "amplitude.com"
+  ],
+  "statements": [
+    "^AMPLITUDE"
+  ]
+}

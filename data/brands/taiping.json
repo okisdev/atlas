@@ -1,0 +1,14 @@
+{
+  "name": "China Taiping",
+  "zh": "中国太平",
+  "zhHant": "中國太平",
+  "category": "finance",
+  "type": "insurance",
+  "about": "保险",
+  "domains": [
+    "cntaiping.com"
+  ],
+  "statements": [
+    "^中国太平(?!洋)"
+  ]
+}

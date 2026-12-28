@@ -1,0 +1,16 @@
+{
+  "name": "Momo Dim Sum Bureau",
+  "zh": "墨茉点心局",
+  "zhHant": "墨茉點心局",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "烘焙甜品",
+  "aliases": [
+    "中式糕点",
+    "墨茉"
+  ],
+  "statements": [
+    "^MOMO ?DIM ?SUM ?BUREAU\\b",
+    "^墨茉点心局"
+  ]
+}

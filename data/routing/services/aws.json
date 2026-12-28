@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/Amazon.list": [
+      "DOMAIN-SUFFIX,amazonaws.com",
+      "DOMAIN-SUFFIX,aws.dev",
+      "DOMAIN-SUFFIX,awsstatic.com"
+    ]
+  }
+}

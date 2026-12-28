@@ -1,0 +1,15 @@
+{
+  "name": "Hertz",
+  "zh": "赫兹",
+  "zhHant": "赫茲",
+  "owner": "hertz-global",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "自驾租车",
+  "domains": [
+    "hertz.com"
+  ],
+  "statements": [
+    "^HERTZ\\b"
+  ]
+}

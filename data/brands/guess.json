@@ -1,0 +1,14 @@
+{
+  "name": "Guess",
+  "zh": "Guess",
+  "zhHant": "Guess",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "guess.com"
+  ],
+  "statements": [
+    "^GUESS (FACT|STORE|HK|#)"
+  ]
+}

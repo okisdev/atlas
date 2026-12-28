@@ -1,0 +1,17 @@
+{
+  "name": "See's Candies",
+  "zh": "时思糖果",
+  "zhHant": "時思糖果",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "美国的糖果",
+  "domains": [
+    "sees.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SEE'?S CAND"
+  ]
+}

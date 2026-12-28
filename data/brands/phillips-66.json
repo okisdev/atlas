@@ -1,0 +1,15 @@
+{
+  "name": "Phillips 66",
+  "zh": "Phillips 66",
+  "zhHant": "Phillips 66",
+  "owner": "phillips-66",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "domains": [
+    "phillips66.com"
+  ],
+  "statements": [
+    "^PHILLIPS 66"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Rolls-Royce Motor Cars",
+  "zh": "劳斯莱斯",
+  "zhHant": "勞斯萊斯",
+  "owner": "bmw-group",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "rolls-roycemotorcars.com"
+  ],
+  "statements": [
+    "^ROLLS-ROYCE ?MOTOR ?CARS\\b",
+    "^劳斯莱斯"
+  ]
+}

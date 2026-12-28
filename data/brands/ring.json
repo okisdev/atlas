@@ -1,0 +1,15 @@
+{
+  "name": "Ring",
+  "zh": "Ring",
+  "zhHant": "Ring",
+  "owner": "amazon",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "门铃摄像头",
+  "domains": [
+    "ring.com"
+  ],
+  "statements": [
+    "^RING (YEARLY|MONTHLY|BASIC|PLUS|PROTECT|STANDARD)"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Sam's Club",
+  "zh": "山姆会员商店",
+  "zhHant": "山姆會員商店",
+  "owner": "walmart",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "沃尔玛旗下的会员制仓储店",
+  "aliases": [
+    "山姆"
+  ],
+  "domains": [
+    "samsclub.cn",
+    "samsclub.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "山姆(会员|超市)"
+  ]
+}

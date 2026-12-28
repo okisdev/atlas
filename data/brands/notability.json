@@ -1,0 +1,11 @@
+{
+  "name": "Notability",
+  "zh": "Notability",
+  "zhHant": "Notability",
+  "category": "productivity",
+  "type": "software",
+  "about": "手写笔记",
+  "domains": [
+    "notability.com"
+  ]
+}

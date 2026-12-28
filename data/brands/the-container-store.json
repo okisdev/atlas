@@ -1,0 +1,17 @@
+{
+  "name": "The Container Store",
+  "zh": "The Container Store",
+  "zhHant": "The Container Store",
+  "category": "shopping",
+  "type": "household",
+  "about": "美国的收纳用品",
+  "domains": [
+    "containerstore.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(THE )?CONTAINER ?STORE"
+  ]
+}

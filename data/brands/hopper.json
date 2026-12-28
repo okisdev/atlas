@@ -1,0 +1,11 @@
+{
+  "name": "Hopper",
+  "zh": "Hopper",
+  "zhHant": "Hopper",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "机票预订",
+  "domains": [
+    "hopper.com"
+  ]
+}

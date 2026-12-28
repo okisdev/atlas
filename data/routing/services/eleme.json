@@ -1,0 +1,8 @@
+{
+  "lists": {
+    "Library/Platforms/Alibaba.list": [
+      "DOMAIN-SUFFIX,ele.me",
+      "DOMAIN-SUFFIX,elemecdn.com"
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "MNBC",
+  "zh": "MNBC",
+  "zhHant": "MNBC",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "蒙古的宽带",
+  "aliases": [
+    "NBC",
+    "Mongolian Digital Broadcasting"
+  ],
+  "domains": [
+    "mnbctv.mn"
+  ]
+}

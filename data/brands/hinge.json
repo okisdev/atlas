@@ -1,0 +1,12 @@
+{
+  "name": "Hinge",
+  "zh": "Hinge",
+  "zhHant": "Hinge",
+  "owner": "match-group",
+  "category": "social",
+  "type": "dating",
+  "about": "交友",
+  "domains": [
+    "hinge.co"
+  ]
+}

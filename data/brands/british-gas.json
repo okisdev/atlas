@@ -1,0 +1,18 @@
+{
+  "name": "British Gas",
+  "zh": "英国燃气",
+  "zhHant": "英國燃氣",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "英国的能源",
+  "domains": [
+    "britishgas.co.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^BRITISH ?GAS\\b",
+    "^英国燃气"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Visual Studio",
+  "zh": "Visual Studio",
+  "zhHant": "Visual Studio",
+  "owner": "microsoft",
+  "category": "developer",
+  "type": "software",
+  "domains": [
+    "nuget.org",
+    "typescriptlang.org",
+    "update.code.visualstudio.com",
+    "visualstudio.com",
+    "vsassets.io",
+    "vscode-cdn.net",
+    "vscode-unpkg.net"
+  ]
+}

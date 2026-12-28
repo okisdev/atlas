@@ -1,0 +1,17 @@
+{
+  "name": "Armani",
+  "zh": "阿玛尼",
+  "zhHant": "阿瑪尼",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "armani.com",
+    "giorgioarmanibeauty.com"
+  ],
+  "statements": [
+    "^(GIORGIO|EMPORIO) ARMANI",
+    "^A[|]?X ARMANI",
+    "^阿玛尼"
+  ]
+}

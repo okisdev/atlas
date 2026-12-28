@@ -1,0 +1,20 @@
+{
+  "name": "Hua Xiaozhu",
+  "zh": "花小猪打车",
+  "zhHant": "花小豬打車",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "滴滴的平价网约车",
+  "aliases": [
+    "花小猪"
+  ],
+  "domains": [
+    "hongyibo.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^花小猪"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "OXO",
+  "zh": "OXO",
+  "zhHant": "OXO",
+  "category": "shopping",
+  "type": "household",
+  "about": "厨房用具",
+  "domains": [
+    "oxo.com"
+  ],
+  "statements": [
+    "^OXO\\b"
+  ]
+}

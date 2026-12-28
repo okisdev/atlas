@@ -1,0 +1,12 @@
+{
+  "name": "Dahua",
+  "zh": "大华",
+  "zhHant": "大華",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "监控",
+  "domains": [
+    "dahuasecurity.com",
+    "dahuatech.com"
+  ]
+}

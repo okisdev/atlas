@@ -1,0 +1,15 @@
+{
+  "name": "LG HelloVision",
+  "zh": "LG HelloVision",
+  "zhHant": "LG HelloVision",
+  "owner": "lg-uplus",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "韩国的宽带",
+  "aliases": [
+    "CJ HelloVision"
+  ],
+  "domains": [
+    "lghellovision.net"
+  ]
+}

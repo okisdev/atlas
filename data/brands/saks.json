@@ -1,0 +1,17 @@
+{
+  "name": "Saks Fifth Avenue",
+  "zh": "Saks Fifth Avenue",
+  "zhHant": "Saks Fifth Avenue",
+  "category": "shopping",
+  "type": "mall",
+  "about": "美国的高级百货",
+  "domains": [
+    "saksfifthavenue.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SAKS (FIFTH|OFF)"
+  ]
+}

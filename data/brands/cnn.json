@@ -1,0 +1,14 @@
+{
+  "name": "CNN",
+  "zh": "有线电视新闻网",
+  "zhHant": "有線電視新聞網",
+  "category": "news",
+  "type": "news",
+  "about": "电视新闻",
+  "domains": [
+    "cnn.com"
+  ],
+  "statements": [
+    "^CNN\\b"
+  ]
+}

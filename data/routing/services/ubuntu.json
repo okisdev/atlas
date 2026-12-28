@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      "DOMAIN,archive.ubuntu.com",
+      "DOMAIN,security.ubuntu.com",
+      "DOMAIN,ports.ubuntu.com",
+      "DOMAIN,esm.ubuntu.com"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Fanatics",
+  "zh": "Fanatics",
+  "zhHant": "Fanatics",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "球队周边",
+  "domains": [
+    "fanatics.com"
+  ],
+  "statements": [
+    "^FANATICS"
+  ]
+}

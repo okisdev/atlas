@@ -1,0 +1,14 @@
+{
+  "name": "Synear",
+  "zh": "思念食品",
+  "zhHant": "思念食品",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "速冻食品",
+  "domains": [
+    "synear.com"
+  ],
+  "statements": [
+    "^思念食品"
+  ]
+}

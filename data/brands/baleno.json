@@ -1,0 +1,17 @@
+{
+  "name": "Baleno",
+  "zh": "班尼路",
+  "zhHant": "班尼路",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "香港的服装",
+  "domains": [
+    "baleno.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^BALENO\\b"
+  ]
+}

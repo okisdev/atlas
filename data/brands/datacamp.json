@@ -1,0 +1,14 @@
+{
+  "name": "DataCamp",
+  "zh": "DataCamp",
+  "zhHant": "DataCamp",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "数据课程",
+  "domains": [
+    "datacamp.com"
+  ],
+  "statements": [
+    "^DATACAMP\\b"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Zelle",
+  "zh": "Zelle",
+  "zhHant": "Zelle",
+  "category": "finance",
+  "type": "payment",
+  "about": "美国的银行间转账",
+  "domains": [
+    "zelle.com",
+    "zellepay.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ZELLE\\b"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Garnier",
+  "zh": "卡尼尔",
+  "zhHant": "卡尼爾",
+  "owner": "loreal",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "garnier.com"
+  ],
+  "statements": [
+    "^GARNIER\\b",
+    "^卡尼尔"
+  ]
+}

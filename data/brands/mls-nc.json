@@ -1,0 +1,14 @@
+{
+  "name": "MLS",
+  "zh": "MLS",
+  "zhHant": "MLS",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "新喀里多尼亚的宽带",
+  "aliases": [
+    "Micro Logic Systems"
+  ],
+  "domains": [
+    "mls.nc"
+  ]
+}

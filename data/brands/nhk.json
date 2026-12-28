@@ -1,0 +1,17 @@
+{
+  "name": "NHK",
+  "zh": "日本广播协会",
+  "zhHant": "日本廣播協會",
+  "category": "news",
+  "type": "news",
+  "about": "广播",
+  "domains": [
+    "nhk.or.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^NHK\\b"
+  ]
+}

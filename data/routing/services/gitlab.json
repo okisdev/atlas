@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Developer/GitLab.list": [
+      "DOMAIN-SUFFIX,gitlab.com",
+      "DOMAIN-SUFFIX,gitlab.io",
+      "DOMAIN-SUFFIX,gitlab.net"
+    ]
+  }
+}

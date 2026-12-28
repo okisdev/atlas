@@ -1,0 +1,13 @@
+{
+  "name": "Robinhood",
+  "zh": "罗宾汉",
+  "zhHant": "羅賓漢",
+  "category": "finance",
+  "type": "broker",
+  "domains": [
+    "robinhood.com"
+  ],
+  "statements": [
+    "^ROBINHOOD"
+  ]
+}

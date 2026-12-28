@@ -1,0 +1,17 @@
+{
+  "name": "Zipcar",
+  "zh": "Zipcar",
+  "zhHant": "Zipcar",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "美国的分时租车",
+  "domains": [
+    "zipcar.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ZIPCAR"
+  ]
+}

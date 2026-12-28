@@ -1,0 +1,14 @@
+{
+  "name": "Aima",
+  "zh": "爱玛",
+  "zhHant": "愛瑪",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "电动车",
+  "domains": [
+    "aimatech.com"
+  ],
+  "statements": [
+    "^爱玛(电动车|科技|官方)"
+  ]
+}

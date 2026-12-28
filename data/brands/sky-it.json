@@ -1,0 +1,16 @@
+{
+  "name": "Sky Italy",
+  "zh": "Sky 意大利",
+  "zhHant": "Sky 意大利",
+  "owner": "comcast",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "意大利的虚拟运营商",
+  "aliases": [
+    "Sky Wifi",
+    "Sky Italia"
+  ],
+  "domains": [
+    "sky.it"
+  ]
+}

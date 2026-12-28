@@ -1,0 +1,17 @@
+{
+  "name": "Ministop",
+  "zh": "迷你岛",
+  "zhHant": "迷你島",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "日系连锁便利店",
+  "domains": [
+    "ministop.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^(PAYOO\\*)?MINISTOP"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Common App",
+  "zh": "Common App",
+  "zhHant": "Common App",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "美国大学申请",
+  "domains": [
+    "commonapp.org"
+  ],
+  "statements": [
+    "^COMMON ?APP"
+  ]
+}

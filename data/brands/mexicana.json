@@ -1,0 +1,11 @@
+{
+  "name": "Mexicana",
+  "zh": "Mexicana",
+  "zhHant": "Mexicana",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "墨西哥的航空公司",
+  "domains": [
+    "mexicana.gob.mx"
+  ]
+}

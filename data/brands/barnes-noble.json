@@ -1,0 +1,17 @@
+{
+  "name": "Barnes & Noble",
+  "zh": "巴诺书店",
+  "zhHant": "巴諾書店",
+  "category": "shopping",
+  "type": "books",
+  "about": "美国的连锁书店",
+  "domains": [
+    "barnesandnoble.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BARNES ?(&|AND) ?NOBLE"
+  ]
+}

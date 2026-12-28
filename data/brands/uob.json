@@ -1,0 +1,15 @@
+{
+  "name": "UOB",
+  "zh": "大华银行",
+  "zhHant": "大華銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "新加坡的银行",
+  "domains": [
+    "uob.com.sg",
+    "uobgroup.com"
+  ],
+  "statements": [
+    "^UOB\\b"
+  ]
+}

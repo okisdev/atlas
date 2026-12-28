@@ -1,0 +1,14 @@
+{
+  "name": "Fossil",
+  "zh": "Fossil",
+  "zhHant": "Fossil",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "fossil.com"
+  ],
+  "statements": [
+    "^FOSSIL (STORE|GROUP|OUT)"
+  ]
+}

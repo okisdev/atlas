@@ -1,0 +1,15 @@
+{
+  "name": "Bhutan Telecom",
+  "zh": "不丹电信",
+  "zhHant": "不丹電信",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "不丹的运营商",
+  "aliases": [
+    "B-Mobile",
+    "DrukNet"
+  ],
+  "domains": [
+    "bt.bt"
+  ]
+}

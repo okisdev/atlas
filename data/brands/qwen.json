@@ -1,0 +1,15 @@
+{
+  "name": "Qwen",
+  "zh": "通义千问",
+  "zhHant": "通義千問",
+  "owner": "alibaba",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "qianwen.com",
+    "qianwenai.com",
+    "qwen.ai",
+    "qwenwork.cn",
+    "tongyi.com"
+  ]
+}

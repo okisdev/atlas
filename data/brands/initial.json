@@ -1,0 +1,14 @@
+{
+  "name": "initial",
+  "zh": "initial",
+  "zhHant": "initial",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "香港的服装",
+  "domains": [
+    "initialfashion.com"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

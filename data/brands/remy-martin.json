@@ -1,0 +1,14 @@
+{
+  "name": "Rémy Martin",
+  "zh": "人头马",
+  "zhHant": "人頭馬",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "干邑",
+  "domains": [
+    "remymartin.com"
+  ],
+  "statements": [
+    "^人头马"
+  ]
+}

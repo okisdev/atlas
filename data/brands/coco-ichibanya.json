@@ -1,0 +1,21 @@
+{
+  "name": "CoCo Ichibanya",
+  "zh": "CoCo 壹番屋",
+  "zhHant": "CoCo 壹番屋",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "咖喱",
+  "aliases": [
+    "CoCo壹番屋"
+  ],
+  "domains": [
+    "ichibanya.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^COCO ?ICHI",
+    "^CoCo壹番屋"
+  ]
+}

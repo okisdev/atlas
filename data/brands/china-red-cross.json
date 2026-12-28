@@ -1,0 +1,18 @@
+{
+  "name": "Red Cross Society of China",
+  "zh": "中国红十字会",
+  "zhHant": "中國紅十字會",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "救灾",
+  "domains": [
+    "redcross.org.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^RED ?CROSS ?SOCIETY ?OF ?CHINA\\b",
+    "^中国红十字会"
+  ]
+}

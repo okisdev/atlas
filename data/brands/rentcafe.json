@@ -1,0 +1,17 @@
+{
+  "name": "RentCafe",
+  "zh": "RentCafe",
+  "zhHant": "RentCafe",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "美国的交租平台",
+  "domains": [
+    "rentcafe.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^RENTCAFE\\b"
+  ]
+}

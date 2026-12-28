@@ -1,0 +1,15 @@
+{
+  "name": "Beijing Hualian",
+  "zh": "北京华联",
+  "zhHant": "北京華聯",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "超市",
+  "domains": [
+    "beijing-hualian.com"
+  ],
+  "statements": [
+    "^BEIJING ?HUALIAN\\b",
+    "^北京华联"
+  ]
+}

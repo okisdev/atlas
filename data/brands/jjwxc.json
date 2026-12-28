@@ -1,0 +1,15 @@
+{
+  "name": "Jinjiang Literature",
+  "zh": "晋江文学城",
+  "zhHant": "晉江文學城",
+  "category": "shopping",
+  "type": "books",
+  "about": "网络小说",
+  "domains": [
+    "jjwxc.com",
+    "jjwxc.net"
+  ],
+  "statements": [
+    "^晋江(文学|原创)"
+  ]
+}

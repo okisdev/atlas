@@ -1,0 +1,13 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,cdnhwc1.com",
+      "DOMAIN-SUFFIX,cdnhwc2.com",
+      "DOMAIN-SUFFIX,cdnhwc3.com",
+      "DOMAIN-SUFFIX,hwcdn.cn"
+    ],
+    "Library/Platforms/Huawei.list": [
+      "DOMAIN-SUFFIX,huaweicloud.com"
+    ]
+  }
+}

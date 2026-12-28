@@ -1,0 +1,14 @@
+{
+  "name": "SKIMS",
+  "zh": "SKIMS",
+  "zhHant": "SKIMS",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "塑身衣",
+  "domains": [
+    "skims.com"
+  ],
+  "statements": [
+    "^SKIMS\\b"
+  ]
+}

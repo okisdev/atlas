@@ -1,0 +1,18 @@
+{
+  "name": "Taoyuan International Airport",
+  "zh": "桃园国际机场",
+  "zhHant": "桃園國際機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "台湾的机场",
+  "domains": [
+    "taoyuan-airport.com"
+  ],
+  "regions": [
+    "tw"
+  ],
+  "statements": [
+    "^TAOYUAN ?INTERNATIONAL ?AIRPORT\\b",
+    "^桃园国际机场(?!.*(停车|车场))"
+  ]
+}

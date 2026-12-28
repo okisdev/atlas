@@ -1,0 +1,17 @@
+{
+  "name": "FlowerPlus",
+  "zh": "花加",
+  "zhHant": "花加",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "鲜花",
+  "domains": [
+    "flowerplus.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^花加\\b"
+  ]
+}

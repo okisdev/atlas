@@ -1,0 +1,15 @@
+{
+  "name": "Supreme",
+  "zh": "Supreme",
+  "zhHant": "Supreme",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的潮流服饰",
+  "domains": [
+    "supreme.com",
+    "supremenewyork.com"
+  ],
+  "regions": [
+    "us"
+  ]
+}

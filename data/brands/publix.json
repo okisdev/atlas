@@ -1,0 +1,17 @@
+{
+  "name": "Publix",
+  "zh": "Publix",
+  "zhHant": "Publix",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国东南部的超市",
+  "domains": [
+    "publix.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PUBLIX"
+  ]
+}

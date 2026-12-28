@@ -1,0 +1,15 @@
+{
+  "name": "Nespresso",
+  "zh": "奈斯派索",
+  "zhHant": "奈斯派索",
+  "owner": "nestle",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "胶囊咖啡",
+  "domains": [
+    "nespresso.com"
+  ],
+  "statements": [
+    "^NESPRESSO"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Major Cineplex",
+  "zh": "Major Cineplex",
+  "zhHant": "Major Cineplex",
+  "category": "lifestyle",
+  "type": "cinema",
+  "about": "泰国的影院",
+  "domains": [
+    "majorcineplex.com"
+  ],
+  "regions": [
+    "th"
+  ],
+  "statements": [
+    "^MAJOR ?CINEPLEX\\b"
+  ]
+}

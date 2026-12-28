@@ -1,0 +1,18 @@
+{
+  "name": "Orion",
+  "zh": "好丽友",
+  "zhHant": "好麗友",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "零食",
+  "domains": [
+    "orion.cn",
+    "orionworld.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^好丽友"
+  ]
+}

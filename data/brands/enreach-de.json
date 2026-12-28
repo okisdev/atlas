@@ -1,0 +1,15 @@
+{
+  "name": "Enreach Germany",
+  "zh": "Enreach 德国",
+  "zhHant": "Enreach 德國",
+  "owner": "enreach",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "德国的虚拟运营商",
+  "aliases": [
+    "Voiceworks Germany"
+  ],
+  "domains": [
+    "enreach.de"
+  ]
+}

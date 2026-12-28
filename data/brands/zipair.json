@@ -1,0 +1,14 @@
+{
+  "name": "ZIPAIR",
+  "zh": "ZIPAIR",
+  "zhHant": "ZIPAIR",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "zipair.net"
+  ],
+  "statements": [
+    "^ZIPAIR"
+  ]
+}

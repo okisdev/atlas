@@ -1,0 +1,11 @@
+{
+  "subcategory": "bank",
+  "region": "cn",
+  "routes": [
+    "DOMAIN-SUFFIX,citicbank.com",
+    "DOMAIN-SUFFIX,citicbank.cn",
+    "DOMAIN-SUFFIX,bank.ecitic.com",
+    "DOMAIN-SUFFIX,tech.citic",
+    "DOMAIN-SUFFIX,cfhc.citic"
+  ]
+}

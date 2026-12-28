@@ -1,0 +1,14 @@
+{
+  "name": "DCI Telecom",
+  "zh": "DCI Telecom",
+  "zhHant": "DCI Telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的虚拟运营商",
+  "aliases": [
+    "DCI Wireless"
+  ],
+  "domains": [
+    "dcitelecom.ca"
+  ]
+}

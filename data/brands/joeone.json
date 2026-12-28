@@ -1,0 +1,14 @@
+{
+  "name": "Joeone",
+  "zh": "九牧王",
+  "zhHant": "九牧王",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "男装",
+  "domains": [
+    "joeone.net"
+  ],
+  "statements": [
+    "^九牧王"
+  ]
+}

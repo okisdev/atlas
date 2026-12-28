@@ -1,0 +1,18 @@
+{
+  "name": "Genki Sushi",
+  "zh": "元气寿司",
+  "zhHant": "元氣壽司",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "回转寿司",
+  "domains": [
+    "genkisushi.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^GENKI SUSHI",
+    "^元气寿司"
+  ]
+}

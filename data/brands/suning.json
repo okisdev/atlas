@@ -1,0 +1,14 @@
+{
+  "name": "Suning",
+  "zh": "苏宁易购",
+  "zhHant": "蘇寧易購",
+  "category": "shopping",
+  "type": "household",
+  "about": "家电和综合电商",
+  "domains": [
+    "suning.com"
+  ],
+  "statements": [
+    "^苏宁"
+  ]
+}

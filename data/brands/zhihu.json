@@ -1,0 +1,15 @@
+{
+  "name": "Zhihu",
+  "zh": "知乎",
+  "zhHant": "知乎",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "问答社区",
+  "domains": [
+    "zhihu.com",
+    "zhimg.com"
+  ],
+  "statements": [
+    "^知乎"
+  ]
+}

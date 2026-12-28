@@ -1,0 +1,19 @@
+{
+  "name": "Club Med",
+  "zh": "地中海俱乐部",
+  "zhHant": "地中海俱樂部",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "一价全包度假村",
+  "domains": [
+    "clubmed.com",
+    "clubmed.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CLUB ?MED\\b",
+    "^地中海俱乐部(?!.*(停车|车场))"
+  ]
+}

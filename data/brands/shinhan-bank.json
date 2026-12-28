@@ -1,0 +1,15 @@
+{
+  "name": "Shinhan Bank",
+  "zh": "新韩银行",
+  "zhHant": "新韓銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "韩国的银行",
+  "domains": [
+    "shinhan.com"
+  ],
+  "statements": [
+    "^SHINHAN ?BANK\\b",
+    "^新韩银行"
+  ]
+}

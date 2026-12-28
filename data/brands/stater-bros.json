@@ -1,0 +1,17 @@
+{
+  "name": "Stater Bros.",
+  "zh": "Stater Bros.",
+  "zhHant": "Stater Bros.",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国加州的超市",
+  "domains": [
+    "staterbros.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^STATER BROS"
+  ]
+}

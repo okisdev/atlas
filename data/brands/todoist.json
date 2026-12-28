@@ -1,0 +1,15 @@
+{
+  "name": "Todoist",
+  "zh": "Todoist",
+  "zhHant": "Todoist",
+  "category": "productivity",
+  "type": "software",
+  "about": "待办",
+  "domains": [
+    "doist.com",
+    "todoist.com"
+  ],
+  "statements": [
+    "^TODOIST"
+  ]
+}

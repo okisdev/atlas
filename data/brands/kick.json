@@ -1,0 +1,11 @@
+{
+  "name": "Kick",
+  "zh": "Kick",
+  "zhHant": "Kick",
+  "category": "video",
+  "type": "streaming",
+  "about": "游戏直播",
+  "domains": [
+    "kick.com"
+  ]
+}

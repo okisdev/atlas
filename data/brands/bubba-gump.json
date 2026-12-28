@@ -1,0 +1,15 @@
+{
+  "name": "Bubba Gump Shrimp",
+  "zh": "阿甘虾餐厅",
+  "zhHant": "阿甘蝦餐廳",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "海鲜",
+  "domains": [
+    "bubbagump.com"
+  ],
+  "statements": [
+    "^BUBBA ?GUMP ?SHRIMP\\b",
+    "^阿甘虾餐厅"
+  ]
+}

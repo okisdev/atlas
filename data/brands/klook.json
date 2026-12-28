@@ -1,0 +1,17 @@
+{
+  "name": "Klook",
+  "zh": "客路",
+  "zhHant": "客路",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "景点门票和当地玩乐",
+  "aliases": [
+    "KLOOK客路旅行"
+  ],
+  "domains": [
+    "klook.com"
+  ],
+  "statements": [
+    "^KLOOK"
+  ]
+}

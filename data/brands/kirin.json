@@ -1,0 +1,17 @@
+{
+  "name": "Kirin",
+  "zh": "麒麟",
+  "zhHant": "麒麟",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "啤酒与饮料",
+  "domains": [
+    "kirin.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^麒麟啤酒"
+  ]
+}

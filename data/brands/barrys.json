@@ -1,0 +1,14 @@
+{
+  "name": "Barry's",
+  "zh": "Barry's",
+  "zhHant": "Barry's",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "团课",
+  "domains": [
+    "barrys.com"
+  ],
+  "statements": [
+    "^BARRY'?S (BOOT|SAN|NEW|HK)"
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "name": "Con Edison",
+  "zh": "Con Edison",
+  "zhHant": "Con Edison",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "纽约的电力和燃气",
+  "aliases": [
+    "ConEd"
+  ],
+  "domains": [
+    "coned.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CON ?ED(ISON)?\\b"
+  ]
+}

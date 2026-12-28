@@ -1,0 +1,11 @@
+{
+  "name": "Trane",
+  "zh": "特灵",
+  "zhHant": "特靈",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "空调",
+  "domains": [
+    "trane.com"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SketchUp",
+  "zh": "草图大师",
+  "zhHant": "草圖大師",
+  "category": "productivity",
+  "type": "software",
+  "about": "三维建模",
+  "domains": [
+    "sketchup.com"
+  ],
+  "statements": [
+    "^SKETCHUP\\b",
+    "^草图大师"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "name": "WeLab Bank",
+  "zh": "汇立银行",
+  "zhHant": "匯立銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "welab.bank"
+  ]
+}

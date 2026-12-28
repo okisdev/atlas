@@ -1,0 +1,17 @@
+{
+  "name": "JOANN",
+  "zh": "JOANN",
+  "zhHant": "JOANN",
+  "category": "shopping",
+  "type": "household",
+  "about": "美国的布料店",
+  "domains": [
+    "joann.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^JOANN (STORE|FAB)"
+  ]
+}

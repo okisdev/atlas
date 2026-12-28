@@ -1,0 +1,17 @@
+{
+  "name": "PlayStation",
+  "zh": "PlayStation",
+  "zhHant": "PlayStation",
+  "category": "gaming",
+  "type": "gaming",
+  "domains": [
+    "playstation.com",
+    "playstation.net",
+    "playstationnetwork.com",
+    "sie.com",
+    "sonyentertainmentnetwork.com"
+  ],
+  "statements": [
+    "^PLAYSTATION"
+  ]
+}

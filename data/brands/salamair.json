@@ -1,0 +1,11 @@
+{
+  "name": "SalamAir",
+  "zh": "萨拉姆航空",
+  "zhHant": "薩拉姆航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "阿曼的航空公司",
+  "domains": [
+    "salamair.com"
+  ]
+}

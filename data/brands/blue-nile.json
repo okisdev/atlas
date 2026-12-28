@@ -1,0 +1,14 @@
+{
+  "name": "Blue Nile",
+  "zh": "Blue Nile",
+  "zhHant": "Blue Nile",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "网售钻石",
+  "domains": [
+    "bluenile.com"
+  ],
+  "statements": [
+    "^BLUE NILE"
+  ]
+}

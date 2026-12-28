@@ -1,33 +1,25 @@
-import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { loadBrands } from './directory/brands.ts';
-import { loadCatalog } from './directory/catalog.ts';
+import { loadDirectory } from './directory/brands.ts';
 import { isRegion } from './directory/territories.ts';
 import { validation } from './directory/validation.ts';
 import { loadNetworks } from './networks/published.ts';
-import { checkProtected, loadLists } from './routing/lists.ts';
+import { loadRouting } from './routing/load.ts';
 import { loadSubjects } from './subjects/index.ts';
 
 export type Source = ReturnType<typeof loadSource>;
 
 /** Reads and checks everything in the data folder. */
-export function loadSource(directory: string) {
+export function loadSource(data: string) {
   const checks = validation();
-  const networks = loadNetworks(join(directory, 'networks'), checks);
-  const { subcategories, addServiceBlock, close } = loadLists(join(directory, 'lists.json'), networks, checks);
-  checks.finish();
-  const { catalog, domainOwner } = loadCatalog(join(directory, 'services'), checks, subcategories, addServiceBlock);
-  checks.finish();
-  const { lists, unclassified } = close(catalog.services, domainOwner);
-  const protectedText = readFileSync(join(directory, 'protected.json'), 'utf8');
-  checkProtected(JSON.parse(protectedText), lists, checks);
-  const brands = loadBrands(directory, catalog, checks);
-  const { entries: subjects, bics } = loadSubjects(directory, brands.directory.brands, checks);
-  const serviceIds = new Set(catalog.services.map(({ id }) => id));
+  const directory = loadDirectory(data, checks);
+  const networks = loadNetworks(join(data, 'generated/networks'), checks);
+  const { entries: subjects, bics } = loadSubjects(data, directory.brands, checks);
+  const ids = new Set(directory.brands.map(({ id }) => id));
   for (const path of networks.keys()) {
     const [kind, id] = path.split('/');
-    if (kind === 'services' ? !serviceIds.has(id) : !isRegion(id)) checks.fail(`networks: ${path} names no ${kind === 'services' ? 'service' : 'territory'}`);
+    if (kind === 'services' ? !ids.has(id) : !isRegion(id)) checks.fail(`networks: ${path} names no ${kind === 'services' ? 'brand' : 'territory'}`);
   }
+  const routing = loadRouting(join(data, 'routing'), directory.brands, networks, checks);
   checks.finish();
-  return { lists, catalog, brands, subjects, bics, networks, protectedText, unclassified, domainCount: domainOwner.size };
+  return { directory, subjects, bics, networks, routing };
 }

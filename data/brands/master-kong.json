@@ -1,0 +1,18 @@
+{
+  "name": "Master Kong",
+  "zh": "康师傅",
+  "zhHant": "康師傅",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "方便面与饮料",
+  "domains": [
+    "masterkong.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^MASTER ?KONG\\b",
+    "^康师傅"
+  ]
+}

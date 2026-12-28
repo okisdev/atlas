@@ -1,0 +1,19 @@
+{
+  "name": "Fliggy",
+  "zh": "飞猪",
+  "zhHant": "飛豬",
+  "owner": "alibaba",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "阿里的旅行平台",
+  "aliases": [
+    "飞猪旅行"
+  ],
+  "domains": [
+    "alitrip.com",
+    "fliggy.com"
+  ],
+  "statements": [
+    "^飞猪"
+  ]
+}

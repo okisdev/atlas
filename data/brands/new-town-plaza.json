@@ -1,0 +1,14 @@
+{
+  "name": "New Town Plaza",
+  "zh": "新城市广场",
+  "zhHant": "新城市廣場",
+  "category": "shopping",
+  "type": "mall",
+  "about": "香港的商场",
+  "domains": [
+    "newtownplaza.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

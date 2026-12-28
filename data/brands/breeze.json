@@ -1,0 +1,14 @@
+{
+  "name": "Breeze Airways",
+  "zh": "Breeze Airways",
+  "zhHant": "Breeze Airways",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "flybreeze.com"
+  ],
+  "statements": [
+    "^BREEZE ?AIRWAYS\\b"
+  ]
+}

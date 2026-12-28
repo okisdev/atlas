@@ -1,0 +1,19 @@
+{
+  "name": "Chung Hwa Book",
+  "zh": "中华书局",
+  "zhHant": "中華書局",
+  "category": "shopping",
+  "type": "books",
+  "about": "书店",
+  "domains": [
+    "chunghwabook.com.hk",
+    "zhbc.com.cn"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^CHUNG HWA BOOK",
+    "^中华书局"
+  ]
+}

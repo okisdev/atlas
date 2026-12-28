@@ -1,0 +1,19 @@
+{
+  "name": "Yoshinoya",
+  "zh": "吉野家",
+  "zhHant": "吉野家",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "牛肉饭",
+  "domains": [
+    "yoshinoya.com",
+    "yoshinoya.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^吉野家",
+    "^YOSHINOYA"
+  ]
+}

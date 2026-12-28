@@ -1,0 +1,14 @@
+{
+  "name": "Vero Moda",
+  "zh": "Vero Moda",
+  "zhHant": "Vero Moda",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "女装",
+  "domains": [
+    "veromoda.com"
+  ],
+  "statements": [
+    "^VERO ?MODA\\b"
+  ]
+}

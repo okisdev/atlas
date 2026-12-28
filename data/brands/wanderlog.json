@@ -1,0 +1,14 @@
+{
+  "name": "Wanderlog",
+  "zh": "Wanderlog",
+  "zhHant": "Wanderlog",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "行程规划",
+  "domains": [
+    "wanderlog.com"
+  ],
+  "statements": [
+    "^WANDERLOG\\b"
+  ]
+}

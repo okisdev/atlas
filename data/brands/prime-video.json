@@ -1,0 +1,17 @@
+{
+  "name": "Prime Video",
+  "zh": "Prime Video",
+  "zhHant": "Prime Video",
+  "owner": "amazon",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "aiv-cdn.net",
+    "aiv-delivery.net",
+    "atv-ps.amazon.com",
+    "primevideo.com"
+  ],
+  "statements": [
+    "^PRIME ?VIDEO"
+  ]
+}

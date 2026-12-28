@@ -1,0 +1,16 @@
+{
+  "name": "Yamaha Motor",
+  "zh": "雅马哈发动机",
+  "zhHant": "雅馬哈發動機",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "摩托车",
+  "domains": [
+    "global.yamaha-motor.com",
+    "yamaha-motor.com"
+  ],
+  "statements": [
+    "^YAMAHA ?MOTOR\\b",
+    "^雅马哈发动机"
+  ]
+}

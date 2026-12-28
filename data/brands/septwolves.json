@@ -1,0 +1,15 @@
+{
+  "name": "Septwolves",
+  "zh": "七匹狼",
+  "zhHant": "七匹狼",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "男装",
+  "domains": [
+    "septwolves.com"
+  ],
+  "statements": [
+    "^SEPTWOLVES\\b",
+    "^七匹狼"
+  ]
+}

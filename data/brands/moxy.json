@@ -1,0 +1,15 @@
+{
+  "name": "Moxy Hotels",
+  "zh": "Moxy 酒店",
+  "zhHant": "Moxy 酒店",
+  "owner": "marriott",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "万豪旗下的年轻酒店",
+  "domains": [
+    "moxyhotels.com"
+  ],
+  "statements": [
+    "^MOXY\\b"
+  ]
+}

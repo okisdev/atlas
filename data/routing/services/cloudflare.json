@@ -1,0 +1,27 @@
+{
+  "lists": {
+    "AI/AI.list": [
+      "DOMAIN,gateway.ai.cloudflare.com"
+    ],
+    "Infrastructure/CloudflareTunnel.list": [
+      "DOMAIN-SUFFIX,argotunnel.com",
+      "DOMAIN-SUFFIX,cfargotunnel.com",
+      "DOMAIN-SUFFIX,trycloudflare.com",
+      "IP-CIDR,198.41.192.0/24,no-resolve",
+      "IP-CIDR,198.41.200.0/24,no-resolve"
+    ],
+    "Library/Direct/Download.list": [
+      "DOMAIN-SUFFIX,cloudflarestorage.com",
+      "DOMAIN-SUFFIX,r2.dev"
+    ],
+    "Library/Developer/Cloudflare.list": [
+      "DOMAIN-SUFFIX,cloudflare-dns.com",
+      "DOMAIN-SUFFIX,cloudflare.com",
+      "DOMAIN-SUFFIX,cloudflare.net",
+      "DOMAIN-SUFFIX,cloudflareinsights.com",
+      "DOMAIN-SUFFIX,cloudflareworkers.com",
+      "DOMAIN-SUFFIX,pages.dev",
+      "DOMAIN-SUFFIX,workers.dev"
+    ]
+  }
+}

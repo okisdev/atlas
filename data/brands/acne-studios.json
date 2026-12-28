@@ -1,0 +1,14 @@
+{
+  "name": "Acne Studios",
+  "zh": "Acne Studios",
+  "zhHant": "Acne Studios",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "acnestudios.com"
+  ],
+  "statements": [
+    "^ACNE ?STUDIOS\\b"
+  ]
+}

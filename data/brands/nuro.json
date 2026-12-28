@@ -1,0 +1,16 @@
+{
+  "name": "NURO",
+  "zh": "NURO",
+  "zhHant": "NURO",
+  "owner": "sony-network-communications",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的虚拟运营商",
+  "aliases": [
+    "NURO Hikari",
+    "NURO Mobile"
+  ],
+  "domains": [
+    "nuro.jp"
+  ]
+}

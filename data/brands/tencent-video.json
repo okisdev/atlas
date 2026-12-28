@@ -1,0 +1,16 @@
+{
+  "name": "Tencent Video",
+  "zh": "腾讯视频",
+  "zhHant": "騰訊視頻",
+  "owner": "tencent",
+  "category": "video",
+  "type": "streaming",
+  "domains": [
+    "v.qq.com",
+    "video.qq.com",
+    "wetv.vip"
+  ],
+  "statements": [
+    "^腾讯视频"
+  ]
+}

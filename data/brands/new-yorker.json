@@ -1,0 +1,15 @@
+{
+  "name": "The New Yorker",
+  "zh": "纽约客",
+  "zhHant": "紐約客",
+  "owner": "conde-nast",
+  "category": "news",
+  "type": "news",
+  "about": "周刊",
+  "domains": [
+    "newyorker.com"
+  ],
+  "statements": [
+    "^(THE )?NEW YORKER"
+  ]
+}

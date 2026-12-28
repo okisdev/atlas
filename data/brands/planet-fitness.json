@@ -1,0 +1,17 @@
+{
+  "name": "Planet Fitness",
+  "zh": "Planet Fitness",
+  "zhHant": "Planet Fitness",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "美国的健身房",
+  "domains": [
+    "planetfitness.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(PLANET FITNESS|PLANET FIT)"
+  ]
+}

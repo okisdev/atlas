@@ -1,0 +1,17 @@
+{
+  "name": "Telkomsel",
+  "zh": "Telkomsel",
+  "zhHant": "Telkomsel",
+  "owner": "telkom-indonesia",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "印度尼西亚的运营商",
+  "aliases": [
+    "Telekomunikasi Selular",
+    "simPATI",
+    "Telkomsel Halo"
+  ],
+  "domains": [
+    "telkomsel.com"
+  ]
+}

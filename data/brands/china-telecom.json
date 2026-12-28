@@ -1,0 +1,15 @@
+{
+  "name": "China Telecom",
+  "zh": "中国电信",
+  "zhHant": "中國電信",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "电讯商",
+  "domains": [
+    "189.cn",
+    "chinatelecom.com.cn"
+  ],
+  "statements": [
+    "^中国电信(?!香港|澳门|国际|加拿大)"
+  ]
+}

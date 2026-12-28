@@ -1,0 +1,17 @@
+{
+  "name": "NTT Docomo",
+  "zh": "都科摩",
+  "zhHant": "都科摩",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的运营商",
+  "aliases": [
+    "Docomo"
+  ],
+  "domains": [
+    "docomo.ne.jp"
+  ],
+  "statements": [
+    "^(NTT )?DOCOMO\\b(?! (BUSINESS|PACIFIC))"
+  ]
+}

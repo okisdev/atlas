@@ -1,0 +1,15 @@
+{
+  "name": "Philippine Airlines",
+  "zh": "菲律宾航空",
+  "zhHant": "菲律賓航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "philippineairlines.com"
+  ],
+  "statements": [
+    "^PHILIPPINE ?AIRLINES\\b",
+    "^菲律宾航空"
+  ]
+}

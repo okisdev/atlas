@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/Google.list": [
+      "DOMAIN-SUFFIX,crashlytics.com",
+      "DOMAIN-SUFFIX,firebase.com",
+      "DOMAIN-SUFFIX,firebaseio.com"
+    ]
+  }
+}

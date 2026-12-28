@@ -1,0 +1,14 @@
+{
+  "name": "XCMG",
+  "zh": "徐工",
+  "zhHant": "徐工",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "工程机械",
+  "domains": [
+    "xcmg.com"
+  ],
+  "statements": [
+    "^徐工(集团|机械)"
+  ]
+}

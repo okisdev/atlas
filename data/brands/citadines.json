@@ -1,0 +1,12 @@
+{
+  "name": "Citadines",
+  "zh": "馨乐庭",
+  "zhHant": "馨樂庭",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "雅诗阁旗下的服务公寓",
+  "statements": [
+    "^CITADINES\\b",
+    "^馨乐庭(?!.*(停车|车场))"
+  ]
+}

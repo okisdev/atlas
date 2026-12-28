@@ -1,0 +1,18 @@
+{
+  "name": "Suruga-ya",
+  "zh": "骏河屋",
+  "zhHant": "駿河屋",
+  "category": "shopping",
+  "type": "toys",
+  "about": "日本的二手动漫",
+  "domains": [
+    "suruga-ya.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^SURUGA-YA\\b",
+    "^骏河屋"
+  ]
+}

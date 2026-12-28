@@ -1,0 +1,20 @@
+{
+  "name": "Meet All Days",
+  "zh": "见福便利店",
+  "zhHant": "見福便利店",
+  "category": "shopping",
+  "type": "convenience-store",
+  "about": "厦门的便利店",
+  "aliases": [
+    "见福"
+  ],
+  "domains": [
+    "cvs-china.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^见福"
+  ]
+}

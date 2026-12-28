@@ -1,0 +1,14 @@
+{
+  "name": "Alittle Tea",
+  "zh": "1点点",
+  "zhHant": "1點點",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "台式奶茶",
+  "domains": [
+    "alittle-tea.com"
+  ],
+  "statements": [
+    "^1点点"
+  ]
+}

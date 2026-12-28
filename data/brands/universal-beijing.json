@@ -1,0 +1,17 @@
+{
+  "name": "Universal Beijing Resort",
+  "zh": "北京环球度假区",
+  "zhHant": "北京環球度假區",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "主题乐园",
+  "aliases": [
+    "北京环球影城"
+  ],
+  "domains": [
+    "universalbeijingresort.com"
+  ],
+  "statements": [
+    "^北京环球(度假|影城)"
+  ]
+}

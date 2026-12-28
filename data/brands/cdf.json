@@ -1,0 +1,19 @@
+{
+  "name": "China Duty Free",
+  "zh": "中国中免",
+  "zhHant": "中國中免",
+  "category": "shopping",
+  "type": "duty-free",
+  "about": "免税店",
+  "aliases": [
+    "中免",
+    "cdf免税店"
+  ],
+  "domains": [
+    "cdfgsanya.com",
+    "ctg.cn"
+  ],
+  "statements": [
+    "^(CDF|中免)"
+  ]
+}

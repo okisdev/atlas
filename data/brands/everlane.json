@@ -1,0 +1,17 @@
+{
+  "name": "Everlane",
+  "zh": "Everlane",
+  "zhHant": "Everlane",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的服装",
+  "domains": [
+    "everlane.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EVERLANE\\b"
+  ]
+}

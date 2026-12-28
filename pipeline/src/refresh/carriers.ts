@@ -51,7 +51,7 @@ async function fetchBulletin(number: number, years: number[]) {
 
 async function review(since: number) {
   const { carriers } = loadSource(data).subjects;
-  const unlisted = JSON.parse(readFileSync(join(data, 'unlisted.json'), 'utf8'));
+  const unlisted = JSON.parse(readFileSync(join(data, 'review/unlisted.json'), 'utf8'));
   const byCode = new Map(carriers.flatMap(({ id, plmns }) => plmns.map((plmn) => [plmn, id])));
   const byNetwork = new Set(carriers.flatMap(({ asns }) => asns));
 

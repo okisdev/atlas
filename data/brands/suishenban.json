@@ -1,0 +1,15 @@
+{
+  "name": "Suishenban",
+  "zh": "随申办",
+  "zhHant": "隨申辦",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "上海的政务",
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SUISHENBAN\\b",
+    "^随申办"
+  ]
+}

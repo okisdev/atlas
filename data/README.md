@@ -1,16 +1,83 @@
 # Data
 
-Edit routing lists, service identities and protected hosts in this directory. Run `pnpm build && pnpm test` from the repository root to check the data and write the published files to `dist/`. Git ignores the generated files.
+Everything the project publishes comes from this folder. Run `pnpm build && pnpm test` from the repository root to check it and write the published files to `dist/`. Git ignores the generated files.
 
-## Lists
+- `brands/`, `owners.json`, `types.json` and `trades.json` say who a brand is. `phones/` and `icons/` add to it.
+- `carriers/`, `airlines/`, `airports/` and `banks.json` are subjects. They refer to brands by `id`.
+- `routing/` holds the lists and how brands are routed. It reads the brands, and nothing outside it knows about routing.
+- `generated/` is written by commands only. Never edit it.
+- `review/` records what was looked at and left out.
 
-The array in `lists.json` defines profile order. Each entry has a relative `.list` path, a title, a kind and an array of header paragraphs. Set `sni` to `true` when the list needs matching on the TLS server name. It defaults to `false` in the manifest.
+## Brands
+
+`brands/<id>.json` describes one brand, a product or company as people know it. A published `id` is permanent. Never rename it or give it to another brand, because contact subscriptions and other projects refer to it. A brand needs a domain, a phone number or a type.
+
+```json
+{"name": "Example Bank", "zh": "示例银行", "zhHant": "示例銀行", "owner": "example-group", "category": "finance", "type": "bank", "domains": ["bank.example"]}
+```
+
+- `name` is English, `zh` Simplified Chinese and `zhHant` Traditional Chinese. Owners and types need all three too. Never put two languages in one field. Use the official name in each script, such as 滙豐 rather than 匯豐, and repeat the name the brand uses when it has no Chinese one.
+- `owner` is an ID in `owners.json`, which holds companies with two or more brands. A brand with the ID of its owner holds the shared names of the company.
+- `category` is one of `ai`, `cloud`, `developer`, `finance`, `gaming`, `lifestyle`, `music`, `news`, `platform`, `productivity`, `shopping`, `social`, `storage` and `video`.
+- `type` is an ID in `types.json` and says what kind of merchant it is.
+- `about` is one line in Chinese. It may open with the territory, as in `美国的休闲服饰`. `trades.json` holds the English of what follows, and the build fails when one is missing or unused.
+- `domains` lists every domain that identifies the brand, including those its routing rules name. A domain has one brand. Consumers use the longest matching domain on a label boundary. Claim a shared CDN under its operator and use a product’s own zone when known. [Catalog format](../docs/catalog.md)
+- `regions` lists the territories it serves that its phones, networks, codes and routing do not already show.
+- `aliases` lists other public names. An alias is a public name of the brand other than its three names and belongs to one brand. Never add a person, a private landlord or a name known only from someone's own payments. A chain that trades under one name in several regions is one brand with the domains of every region. Split it by region only when accounts or routing differ, as with banks and carriers.
+- `statements` lists regular expressions for how bank and card statements write the brand, such as the company that operates it or a shortened English name. They ignore case and must not match a name of another brand. An order through a platform belongs to the platform, so exclude it from the pattern of the shop. A car park is not the mall above it, so exclude it from the pattern of the mall. The names and aliases need no pattern when a statement writes exactly those. Take a pattern from what any customer of the brand would see. Leave out branches, cities, order numbers and anything else that comes from one person's own payments.
+
+`phones/<region>.json` maps a brand ID to its numbers in that region. Each entry has the `number` as dialled inside the region, with the trunk prefix and without spaces or punctuation, a `use` array of `support`, `outbound` or `card-loss`, the https `source` that publishes it and the date it was `checked`. Accept only a source from the brand or its regulator. Outside mainland China the build accepts a number that is valid in the region's numbering plan or a short code of three to six digits. A number belongs to one brand, except for such a short code, which every network answers itself. When brands share a line, give it to the operator.
+
+`icons/<id>.svg` holds the official vector logo of a brand or an owner. Name it `<id>.mono.svg` when it has one color and should take the text color. An SVG cannot contain scripts, embedded images or outside references. Use `<id>.png` only when the brand offers no usable vector, at most 256 pixels on each side, and record the official page it came from in `icons/sources.json`. Check that the page belongs to the brand, because unrelated companies share names. `icons/shared.json` maps a brand ID to the ID whose icon it uses. An owner's icon does not apply to its brands unless they are listed there.
+
+## Subjects
+
+To add another subject, such as railways, add its data, its shape in `pipeline/src/formats.ts`, with a line in `Subjects`, and a definition in `pipeline/src/subjects/` that `index.ts` lists. The build then checks its brands and publishes it as `catalog/<name>.json`, and the page receives its entries.
+
+`carriers/<region>.json` maps a brand ID to what the operator runs in that territory. Name the file after the territory, or `global` for satellite and other networks without one. `access` lists `mobile`, `broadband` or `satellite`. An operator without its own radio network sets `virtual` to `true` and may name the carriers it runs on in `hosts`. `plmns` holds mobile country and network codes as strings, because a leading zero counts. `asns` holds the AS numbers its customers reach the internet from. A code or an AS number belongs to one brand, so give a shared one to the network operator. `sources` lists where the codes were read and `checked` the date. Take a network code only from the ITU list and its amendments, the Android carrier list, the regulator or the operator. Every carrier has the type `telecom`, or `utility` when it is an energy company that also sells connections. An operator with a site of its own in each country is one brand per country, and one with a single site for many is one brand in several files. An operator sold by a shop, a bank or another company under that company's site claims no domain and cites the page in `sources`, because the domain identifies the company. Leave out private networks, such as those of railways and factories, and hosting networks.
+
+`airlines/<region>.json` maps a brand ID to the codes an airline flies under in that territory. Name the file after the territory that licenses it. `iata` holds the codes of two characters on tickets and `icao` those of three letters in flight plans. An airline that carries no passengers sets `cargo` to `true`. A subsidiary that sells under the brand and site of its parent is the same brand, in the file of its own territory. An ICAO code belongs to one brand. IATA gives some codes to two airlines, so check a repeated one before adding it. Take an ICAO code only from the FAA list of company designators or the regulator, and an IATA code only from the code search of IATA. Codes move to other airlines, so check that the holder and its country match. Every airline has the type `airline`, or `courier` when it flies parcels for its own service. Leave out airlines that have stopped flying, training schools, private fleets and state flights.
+
+`airports/<region>.json` maps an IATA code to an airport with scheduled flights, one per line. `icao`, `type`, `name`, `zh`, `zhHant`, `city` and `position` are described in the [brand directory](../docs/brands.md#airports). `brand` names a brand of type `airport` that runs it. List an airport only when the code search of IATA knows its code. A code that moved to a new airport moves with it, because travelers mean the airport that the code leads to now. Take a Chinese name from the airport, an authority or common use, and repeat the English one otherwise.
+
+`banks.json` maps a brand ID to its SWIFT codes of eight characters in `bics`, the ones for money that arrives at its customers. A code that `generated/bics/` does not hold needs the page of the bank that states it as `source` and the date it was `checked`.
+
+## Reviews
+
+`review/unlisted.json` states why a network code in use or a large network is left out of `carriers/`, by code under `plmns` and by AS number under `asns`. Remove the entry when the code is published.
+
+Run `pnpm -s review:carriers` to compare the carriers with their sources. It needs `pdftotext` from Poppler and prints JSON without changing files. `codes` lists what the ITU bulletins after the last one cited in `carriers/` add (`ADD`), withdraw (`SUP`) or rename (`LIR`), with the carrier that holds the code now. `networks` lists each AS number with at least one percent of a territory's users that is neither published nor in `review/unlisted.json`. Pass `--since` and a bulletin number to start elsewhere. Decide on each line, because a code can move to another company under the same name.
+
+Run `pnpm -s review:airlines` to read who holds each code in `airlines/` now. It prints JSON without changing files and accepts regions, such as `pnpm -s review:airlines hk jp`, to read only those. `lost` lists the airlines with a code that nobody holds any more, which often means that they stopped flying or merged. `entries` gives the holder of every code. Compare each with the airline, because a code can pass to another company.
+
+Run `pnpm -s review:airports` to compare `airports/` with OurAirports. It prints JSON without changing files. `gone` lists the airports that closed or lost their scheduled flights there, `moved` a new ICAO code, territory or position, and `missing` those with scheduled flights and a code that IATA knows. Pass regions, such as `pnpm -s review:airports hk jp`, to also read who holds each of their codes at IATA now, under `holders`. Keep an airport that has only closed for a while, and change one after its own site or an authority confirms the change.
+
+## Generated data
+
+Run `pnpm refresh:bics` to write `generated/bics/` again from the newest BIC to LEI table of SWIFT and GLEIF, which appears at the end of each month. It takes about two minutes, because the names come from an API with a limit. `generated/bics.json` holds the date of the table for the notice that its license requires. The command fails without changes when a known code is missing or the total changes by more than a fifth. Pass `--accept` once the new size has been confirmed.
+
+`generated/networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Run `pnpm refresh:networks` to read them again from the pages of the services, which `pipeline/src/refresh/networks.ts` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
+
+The same command takes a snapshot of two public domain tables, which state the country that uses each address and the AS that announces it. `generated/networks/snapshot.json` names the release of this repository that holds them and their digests. `generated/networks/countries/cn.txt` is cut from the first one for `Library/Geo/CN.list`.
+
+A source that fails, misplaces a known address or changes by more than a fifth leaves its files as they were and the command fails. Pass the name, such as `pnpm refresh:networks aws cn`, once the new size has been confirmed.
+
+Publish the snapshot before the commit that names it, because the deployment reads it. Never replace the files of an existing release.
+
+```sh
+tag=$(node -p 'require("./data/generated/networks/snapshot.json").release')
+gh release create "$tag" .cache/country.csv.gz .cache/network.csv.gz --latest=false --title "$tag" --notes "Address tables that data/generated/networks/snapshot.json names."
+```
+
+## Routing
+
+The array in `routing/lists.json` defines profile order. Each entry has a relative `.list` path, a title, a kind and an array of header paragraphs. Set `sni` to `true` when the list needs matching on the TLS server name. It defaults to `false` in the manifest.
 
 For `policy` and `service` entries, choose a policy from `direct`, `direct-or-proxy`, `proxy`, `mainland`, `reject`, `ai`, `streaming` or `gaming`. The build writes the opening “Expects” sentence from this value. An optional `policySuffix` qualifies the policy phrase before its period, including the joining space or comma. An optional `intro` continues the opening paragraph after that sentence. The `header` array holds the subsequent paragraphs.
 
 A list of kind `policy` owns all its rules in `blocks`. This includes reject sets, certificate validation, geographic ranges and process names. A list of kind `service` draws rules from the services that reference its path. It may also own blocks for names whose operator is unknown. The build reports unclaimed names.
 
-A block has a `rules` array and an optional `note` that explains the rules. The build emits service blocks in source file order, followed by the list’s own blocks. When multiple services contribute, their names appear above their blocks.
+A block has a `rules` array and an optional `note` that explains the rules. The build emits service blocks in the order of their brand IDs, followed by the list’s own blocks. When multiple services contribute, the names of their brands appear above their blocks.
 
 A `region` entry declares a unique kebab case `subcategory` ID at its `path`. It requires an English display name in `title` and a `header` array. It accepts optional `zh`, `intro`, `sni` and `legacy` keys and rejects `policy`, `policySuffix` and `blocks`. This entry groups bank routes at its position in the profile.
 
@@ -24,87 +91,20 @@ Within an entry, if a rule matches a subset of what a rule in another list match
 
 Set the optional `legacy` field on a region entry to keep two paths available for older profiles. Give it both paths, for example `{"proxy": "Library/Bank/Proxy.list", "direct": "Library/Bank/Direct.list"}`. Entries can share a path for the same policy. The build collects their blocks in region list order. Services in `cn` and services with `exit: "direct"` contribute to the direct path. All other routed services contribute to the proxy path. Both clients publish these files outside the manifest so new profiles use the region lists.
 
-A block of a `policy` list can name a file of `networks/` instead of `rules`, such as `{"networks": "services/telegram"}`. The build writes one address rule for each of its networks.
+A block of a `policy` list can name a file of `generated/networks/` instead of `rules`, such as `{"networks": "services/telegram"}`. The build writes one address rule for each of its networks.
 
-## Services
-
-A service represents one product. It has an `id`, a `category`, and a name in each of three fields: English in `name`, Simplified Chinese in `zh` and Traditional Chinese in `zhHant`. Owners and merchant types need all three too. Never put two languages in one field. Use the official name in each script, such as 滙豐 rather than 匯豐, and repeat the name the brand uses when it has no Chinese one. It also accepts optional `lists` and `names`. Each key in `lists` names a list path and contains an array of rules or blocks. Use `names` for domains that identify the service independently of routing.
+`routing/services/<id>.json` holds how the service of one brand is routed. Each key in its optional `lists` names a list path and contains an array of rules or blocks. Every `DOMAIN` and `DOMAIN-SUFFIX` it names must be, or be under, one of the `domains` of the brand. Address ranges, keywords, wildcards and process names affect routing only.
 
 For a regional service, set `subcategory` to an ID declared by a `region` entry and supply a lowercase ISO 3166-1 alpha-2 `region` code and a nonempty `routes` array. The `region`, `routes` and optional `exit` keys require `subcategory`. The `routes` array uses the same format as a `lists` value and accepts only `DOMAIN`, `DOMAIN-SUFFIX`, `DOMAIN-WILDCARD`, `IP-CIDR` and `IP-CIDR6`. CIDRs require `no-resolve`, zero host bits and canonical IPv6 text for IPv6 addresses. Use `lists` alongside `routes` for rules that belong in other service lists. The optional `exit` accepts only `"direct"` and keeps the service’s region in the catalog.
 
 ```json
-{"id": "example-bank", "name": "Example Bank", "zh": "示例银行", "zhHant": "示例銀行", "category": "finance", "subcategory": "bank", "region": "hk", "routes": ["DOMAIN-SUFFIX,bank.example"]}
+{"subcategory": "bank", "region": "hk", "routes": ["DOMAIN-SUFFIX,bank.example"]}
 ```
 
-A company with at least two services has a file named after its owner ID. The file contains the `owner` and its `services`. A service whose ID equals the owner ID holds the company’s shared names. Other services live in the file for their category. The categories are `ai`, `cloud`, `developer`, `finance`, `gaming`, `lifestyle`, `music`, `news`, `platform`, `productivity`, `shopping`, `social`, `storage` and `video`.
-
-A published `id` is permanent. Never rename it or give it to another service, because brand data, contact subscriptions and other projects refer to it. A service needs a domain, a phone number or an entry in `merchants.json`. The service catalog omits a service without a domain.
-
-Each service claims its `DOMAIN` and `DOMAIN-SUFFIX` values plus any explicit `names`. A domain has one owner in the catalog. Consumers use the longest matching domain on a label boundary. Claim a shared CDN under its operator and use a product’s own zone when known. Address ranges, keywords, wildcards and process names affect routing only. [Catalog format](../docs/catalog.md)
-
-## Brand data
-
-Each kind of brand data has its own path and refers to services by `id`. Names, owners and domains stay in `services/`. To add another subject, such as railways, add its data, its shape in `pipeline/src/formats.ts` and a definition in `pipeline/src/subjects/` that `index.ts` lists. The build then checks its brands and publishes it as `catalog/<name>.json`.
-
-`phones/<region>.json` maps a service ID to its numbers in that region. Each entry has the `number` as dialled inside the region, with the trunk prefix and without spaces or punctuation, a `use` array of `support`, `outbound` or `card-loss`, the https `source` that publishes it and the date it was `checked`. Accept only a source from the brand or its regulator. Outside mainland China the build accepts a number that is valid in the region's numbering plan or a short code of three to six digits. A number belongs to one service, except for such a short code, which every network answers itself. When brands share a line, give it to the operator.
-
-`merchants.json` declares merchant `types` and maps service IDs under `brands` to a `type`, an optional `about` line in Chinese and optional `aliases`. An alias is a public name of the brand other than its three names and belongs to one service. Never add a person, a private landlord or a name known only from someone's own payments. A chain that trades under one name in several regions is one service with the domains of every region. Split it by region only when accounts or routing differ, as with banks and carriers.
-
-`statements.json` maps a service ID to regular expressions for how bank and card statements write it, such as the company that operates it or a shortened English name. They ignore case and must not match a name of another brand. An order through a platform belongs to the platform, so exclude it from the pattern of the shop. A car park is not the mall above it, so exclude it from the pattern of the mall. The names and aliases need no pattern when a statement writes exactly those. Take a pattern from what any customer of the brand would see. Leave out branches, cities, order numbers and anything else that comes from one person's own payments.
-
-`carriers/<region>.json` maps a service ID to what the operator runs in that territory. Name the file after the territory, or `global` for satellite and other networks without one. `access` lists `mobile`, `broadband` or `satellite`. An operator without its own radio network sets `virtual` to `true` and may name the carriers it runs on in `hosts`. `plmns` holds mobile country and network codes as strings, because a leading zero counts. `asns` holds the AS numbers its customers reach the internet from. A code or an AS number belongs to one service, so give a shared one to the network operator. `sources` lists where the codes were read and `checked` the date. Take a network code only from the ITU list and its amendments, the Android carrier list, the regulator or the operator. Every carrier has a merchant entry of type `telecom`, or `utility` when it is an energy company that also sells connections. An operator with a site of its own in each country is one service per country, and one with a single site for many is one service in several files. An operator sold by a shop, a bank or another company under that company's site claims no domain and cites the page in `sources`, because the domain identifies the company. Leave out private networks, such as those of railways and factories, and hosting networks.
-
-`airlines/<region>.json` maps a service ID to the codes an airline flies under in that territory. Name the file after the territory that licenses it. `iata` holds the codes of two characters on tickets and `icao` those of three letters in flight plans. An airline that carries no passengers sets `cargo` to `true`. A subsidiary that sells under the brand and site of its parent is the same service, in the file of its own territory. An ICAO code belongs to one service. IATA gives some codes to two airlines, so check a repeated one before adding it. Take an ICAO code only from the FAA list of company designators or the regulator, and an IATA code only from the code search of IATA. Codes move to other airlines, so check that the holder and its country match. Every airline has a merchant entry of type `airline`, or `courier` when it flies parcels for its own service. Leave out airlines that have stopped flying, training schools, private fleets and state flights.
-
-`icons/<id>.svg` holds the official vector logo of a service or an owner. Name it `<id>.mono.svg` when it has one color and should take the text color. An SVG cannot contain scripts, embedded images or outside references. Use `<id>.png` only when the brand offers no usable vector, at most 256 pixels on each side, and record the official page it came from in `icons/sources.json`. Check that the page belongs to the brand, because unrelated companies share names. `icons/shared.json` maps a service ID to the ID whose icon it uses. An owner's icon does not apply to its services unless they are listed there.
-
-## Carrier review
-
-`unlisted.json` states why a network code in use or a large network is left out of `carriers/`, by code under `plmns` and by AS number under `asns`. Remove the entry when the code is published.
-
-Run `pnpm -s review:carriers` to compare the carriers with their sources. It needs `pdftotext` from Poppler and prints JSON without changing files. `codes` lists what the ITU bulletins after the last one cited in `carriers/` add (`ADD`), withdraw (`SUP`) or rename (`LIR`), with the carrier that holds the code now. `networks` lists each AS number with at least one percent of a territory's users that is neither published nor in `unlisted.json`. Pass `--since` and a bulletin number to start elsewhere. Decide on each line, because a code can move to another company under the same name.
-
-## Airline review
-
-Run `pnpm -s review:airlines` to read who holds each code in `airlines/` now. It prints JSON without changing files and accepts regions, such as `pnpm -s review:airlines hk jp`, to read only those. `lost` lists the airlines with a code that nobody holds any more, which often means that they stopped flying or merged. `entries` gives the holder of every code. Compare each with the airline, because a code can pass to another company.
-
-## Airports
-
-`airports/<region>.json` maps an IATA code to an airport with scheduled flights, one per line. `icao`, `type`, `name`, `zh`, `zhHant`, `city` and `position` are described in the [brand directory](../docs/brands.md#airports). `brand` names a service of merchant type `airport` that runs it. List an airport only when the code search of IATA knows its code. A code that moved to a new airport moves with it, because travelers mean the airport that the code leads to now. Take a Chinese name from the airport, an authority or common use, and repeat the English one otherwise.
-
-## Airport review
-
-Run `pnpm -s review:airports` to compare `airports/` with OurAirports. It prints JSON without changing files. `gone` lists the airports that closed or lost their scheduled flights there, `moved` a new ICAO code, territory or position, and `missing` those with scheduled flights and a code that IATA knows. Pass regions, such as `pnpm -s review:airports hk jp`, to also read who holds each of their codes at IATA now, under `holders`. Keep an airport that has only closed for a while, and change one after its own site or an authority confirms the change.
-
-## SWIFT codes
-
-`banks.json` maps a service ID to its SWIFT codes of eight characters in `bics`, the ones for money that arrives at its customers. A code that `bics/` does not hold needs the page of the bank that states it as `source` and the date it was `checked`.
-
-Never edit `bics/`. Run `pnpm refresh:bics` to write it again from the newest BIC to LEI table of SWIFT and GLEIF, which appears at the end of each month. It takes about two minutes, because the names come from an API with a limit. `bics.json` holds the date of the table for the notice that its license requires. The command fails without changes when a known code is missing or the total changes by more than a fifth. Pass `--accept` once the new size has been confirmed.
-
-## Networks
-
-`networks/services/<id>.txt` holds the addresses a service publishes as its own, one canonical CIDR on each line. Never edit these files. Run `pnpm refresh:networks` to read them again from the pages of the services, which `pipeline/src/refresh/networks.ts` lists. Add a service there only when it publishes its addresses itself. Ranges that it rents to customers stay out when the service lists them apart.
-
-The same command takes a snapshot of two public domain tables, which state the country that uses each address and the AS that announces it. `snapshot.json` names the release of this repository that holds them and their digests. `networks/countries/cn.txt` is cut from the first one for `Library/Geo/CN.list`.
-
-A source that fails, misplaces a known address or changes by more than a fifth leaves its files as they were and the command fails. Pass the name, such as `pnpm refresh:networks aws cn`, once the new size has been confirmed.
-
-Publish the snapshot before the commit that names it, because the deployment reads it. Never replace the files of an existing release.
-
-```sh
-tag=$(node -p 'require("./data/networks/snapshot.json").release')
-gh release create "$tag" .cache/country.csv.gz .cache/network.csv.gz --latest=false --title "$tag" --notes "Address tables that data/networks/snapshot.json names."
-```
-
-## Protected hosts
-
-Each entry in `protected.json` records a `host`, the functional reason to protect it, and optionally a `list` that must match it. Validation fails if any reject list matches the host or if its specified list misses it. Record the symptom as the `reason` when narrowing a rule after a false positive.
+Each entry in `routing/protected.json` records a `host`, the functional reason to protect it, and optionally a `list` that must match it. Validation fails if any reject list matches the host or if its specified list misses it. Record the symptom as the `reason` when narrowing a rule after a false positive.
 
 ## Build outputs
 
-For each routing list, the build emits a Surge list under `dist/surge/` and a classical YAML provider under `dist/mihomo/`. Both retain rule order and address options. The build also emits `dist/catalog/services.json` and copies `protected.json` verbatim.
+`dist/latest/` holds everything published under `/latest/`. [Published files](../README.md#published-files) `dist/page.json` is what the map loads, and it is not published.
 
-It joins the brand data into `dist/catalog/brands.json`, writes the carriers to `dist/catalog/carriers.json`, the airlines to `dist/catalog/airlines.json` and the airports to `dist/catalog/airports.json`, copies the icons and renders `dist/contacts/`. [Brand directory](../docs/brands.md)
-
-`dist/manifest.json` lists both client paths in profile order. Entries generated from a `region` declaration also contain the `subcategory` ID and the lowercase `region` code. The direct list has `region` set to `null`. Resolve each path against the published base URL. [Published files](../README.md#published-files)
+For each routing list, the build writes a Surge list under `surge/` and a classical YAML provider under `mihomo/`. Both retain rule order and address options. `manifest.json` lists both paths in profile order. Entries generated from a `region` declaration also contain the `subcategory` ID and the lowercase `region` code. The direct list has `region` set to `null`.

@@ -1,0 +1,14 @@
+{
+  "name": "August Home",
+  "zh": "August Home",
+  "zhHant": "August Home",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "智能门锁",
+  "domains": [
+    "august.com"
+  ],
+  "statements": [
+    "^AUGUST ?HOME\\b"
+  ]
+}

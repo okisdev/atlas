@@ -1,0 +1,16 @@
+{
+  "name": "Van Cleef & Arpels",
+  "zh": "梵克雅宝",
+  "zhHant": "梵克雅寶",
+  "owner": "richemont",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "珠宝",
+  "domains": [
+    "vancleefarpels.com"
+  ],
+  "statements": [
+    "^VAN ?CLEEF ?& ?ARPELS\\b",
+    "^梵克雅宝"
+  ]
+}

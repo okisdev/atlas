@@ -1,0 +1,19 @@
+{
+  "name": "SharkNinja",
+  "zh": "SharkNinja",
+  "zhHant": "SharkNinja",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "吸尘器与厨房电器",
+  "aliases": [
+    "Ninja Kitchen"
+  ],
+  "domains": [
+    "ninjakitchen.com",
+    "sharkclean.com",
+    "sharkninja.com"
+  ],
+  "statements": [
+    "^SHARKNINJA\\b"
+  ]
+}

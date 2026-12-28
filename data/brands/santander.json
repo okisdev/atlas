@@ -1,0 +1,20 @@
+{
+  "name": "Santander",
+  "zh": "桑坦德银行",
+  "zhHant": "桑坦德銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "西班牙的银行",
+  "domains": [
+    "santander.co.uk",
+    "santander.com",
+    "santanderbank.com"
+  ],
+  "regions": [
+    "es"
+  ],
+  "statements": [
+    "^SANTANDER\\b",
+    "^桑坦德银行"
+  ]
+}

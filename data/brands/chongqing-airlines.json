@@ -1,0 +1,11 @@
+{
+  "name": "Chongqing Airlines",
+  "zh": "重庆航空",
+  "zhHant": "重慶航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "中国的航空公司",
+  "domains": [
+    "flycq.com"
+  ]
+}

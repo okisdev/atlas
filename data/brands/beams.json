@@ -1,0 +1,14 @@
+{
+  "name": "BEAMS",
+  "zh": "BEAMS",
+  "zhHant": "BEAMS",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "日本的服装",
+  "domains": [
+    "beams.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

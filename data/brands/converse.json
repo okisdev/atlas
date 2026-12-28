@@ -1,0 +1,19 @@
+{
+  "name": "Converse",
+  "zh": "匡威",
+  "zhHant": "匡威",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "帆布鞋",
+  "domains": [
+    "converse.com",
+    "converse.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^CONVERSE (STORE|INC|FACT|HK|#)",
+    "^匡威"
+  ]
+}

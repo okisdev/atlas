@@ -1,0 +1,14 @@
+{
+  "name": "Fubo",
+  "zh": "Fubo",
+  "zhHant": "Fubo",
+  "category": "video",
+  "type": "streaming",
+  "about": "体育直播",
+  "domains": [
+    "fubo.tv"
+  ],
+  "statements": [
+    "^FUBO\\b"
+  ]
+}

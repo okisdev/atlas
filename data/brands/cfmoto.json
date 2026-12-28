@@ -1,0 +1,14 @@
+{
+  "name": "CFMOTO",
+  "zh": "春风动力",
+  "zhHant": "春風動力",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "摩托车",
+  "domains": [
+    "cfmoto.com"
+  ],
+  "statements": [
+    "^春风动力"
+  ]
+}

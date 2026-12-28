@@ -1,0 +1,19 @@
+{
+  "name": "MetLife",
+  "zh": "大都会人寿",
+  "zhHant": "大都會人壽",
+  "category": "finance",
+  "type": "insurance",
+  "about": "人寿保险",
+  "domains": [
+    "metlife.com",
+    "metlife.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^METLIFE",
+    "^大都会人寿"
+  ]
+}

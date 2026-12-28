@@ -1,0 +1,17 @@
+{
+  "name": "Eiffel Tower",
+  "zh": "埃菲尔铁塔",
+  "zhHant": "埃菲爾鐵塔",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "巴黎的铁塔",
+  "domains": [
+    "toureiffel.paris"
+  ],
+  "regions": [
+    "fr"
+  ],
+  "statements": [
+    "^TOUR EIFFEL"
+  ]
+}

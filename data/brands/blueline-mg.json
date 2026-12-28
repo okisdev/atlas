@@ -1,0 +1,15 @@
+{
+  "name": "Blueline Madagascar",
+  "zh": "Blueline 马达加斯加",
+  "zhHant": "Blueline 馬達加斯加",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "马达加斯加的运营商",
+  "aliases": [
+    "Gulfsat Madagascar",
+    "BIP"
+  ],
+  "domains": [
+    "blueline.mg"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Taiwan Mobile Broadband",
+  "zh": "台湾大宽频",
+  "zhHant": "台灣大寬頻",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "台湾的宽带",
+  "aliases": [
+    "TWM Broadband",
+    "Union Broadband Network"
+  ],
+  "domains": [
+    "twmbroadband.com"
+  ]
+}

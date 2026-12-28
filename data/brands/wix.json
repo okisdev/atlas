@@ -1,0 +1,14 @@
+{
+  "name": "Wix",
+  "zh": "Wix",
+  "zhHant": "Wix",
+  "category": "productivity",
+  "type": "software",
+  "about": "建站",
+  "domains": [
+    "wix.com"
+  ],
+  "statements": [
+    "^WIX\\.COM"
+  ]
+}

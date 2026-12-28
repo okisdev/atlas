@@ -1,0 +1,12 @@
+{
+  "name": "Shu Da Xia",
+  "zh": "蜀大侠",
+  "zhHant": "蜀大俠",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "火锅",
+  "statements": [
+    "^SHU ?DA ?XIA\\b",
+    "^蜀大侠"
+  ]
+}

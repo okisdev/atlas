@@ -1,0 +1,15 @@
+{
+  "name": "DITO Telecommunity",
+  "zh": "DITO Telecommunity",
+  "zhHant": "DITO Telecommunity",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "菲律宾的运营商",
+  "aliases": [
+    "DITO",
+    "Mislatel"
+  ],
+  "domains": [
+    "dito.ph"
+  ]
+}

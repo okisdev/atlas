@@ -1,0 +1,17 @@
+{
+  "name": "Insta360",
+  "zh": "影石",
+  "zhHant": "影石",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "全景和运动相机",
+  "aliases": [
+    "影石Insta360"
+  ],
+  "domains": [
+    "insta360.com"
+  ],
+  "statements": [
+    "^INSTA360"
+  ]
+}

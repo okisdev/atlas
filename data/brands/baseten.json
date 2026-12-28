@@ -1,0 +1,14 @@
+{
+  "name": "Baseten",
+  "zh": "Baseten",
+  "zhHant": "Baseten",
+  "category": "ai",
+  "type": "ai",
+  "about": "模型部署",
+  "domains": [
+    "baseten.co"
+  ],
+  "statements": [
+    "^BASETEN\\b"
+  ]
+}

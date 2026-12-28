@@ -1,0 +1,14 @@
+{
+  "name": "EV Power",
+  "zh": "依威能源",
+  "zhHant": "依威能源",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "香港的充电站",
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^EV ?POWER"
+  ]
+}

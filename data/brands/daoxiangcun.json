@@ -1,0 +1,14 @@
+{
+  "name": "Daoxiangcun",
+  "zh": "稻香村",
+  "zhHant": "稻香村",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "糕点",
+  "domains": [
+    "daoxiangcun.com"
+  ],
+  "statements": [
+    "^稻香村"
+  ]
+}

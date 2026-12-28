@@ -1,0 +1,15 @@
+{
+  "name": "John Deere",
+  "zh": "约翰迪尔",
+  "zhHant": "約翰迪爾",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "农业机械",
+  "domains": [
+    "deere.com"
+  ],
+  "statements": [
+    "^JOHN ?DEERE\\b",
+    "^约翰迪尔"
+  ]
+}

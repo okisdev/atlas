@@ -1,0 +1,18 @@
+{
+  "name": "Rasonic",
+  "zh": "乐信牌",
+  "zhHant": "樂信牌",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "香港的家电",
+  "domains": [
+    "rasonic.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^RASONIC\\b",
+    "^乐信牌"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Off-White",
+  "zh": "Off-White",
+  "zhHant": "Off-White",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "off---white.com"
+  ],
+  "statements": [
+    "^OFF-WHITE"
+  ]
+}

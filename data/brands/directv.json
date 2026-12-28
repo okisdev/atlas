@@ -1,0 +1,14 @@
+{
+  "name": "DIRECTV",
+  "zh": "DIRECTV",
+  "zhHant": "DIRECTV",
+  "category": "video",
+  "type": "streaming",
+  "about": "卫星电视",
+  "domains": [
+    "directv.com"
+  ],
+  "statements": [
+    "^DIRECTV(?! (LATIN|PUERTO|波多黎各|VENEZUELA))"
+  ]
+}

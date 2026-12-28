@@ -1,0 +1,14 @@
+{
+  "name": "Tello",
+  "zh": "Tello",
+  "zhHant": "Tello",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的手机卡",
+  "domains": [
+    "tello.com"
+  ],
+  "statements": [
+    "^TELLO\\b"
+  ]
+}

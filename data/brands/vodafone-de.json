@@ -1,0 +1,17 @@
+{
+  "name": "Vodafone Germany",
+  "zh": "Vodafone 德国",
+  "zhHant": "Vodafone 德國",
+  "owner": "vodafone-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "德国的运营商",
+  "aliases": [
+    "Vodafone D2",
+    "Kabel Deutschland",
+    "Unitymedia"
+  ],
+  "domains": [
+    "vodafone.de"
+  ]
+}

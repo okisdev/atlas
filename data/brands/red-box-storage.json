@@ -1,0 +1,18 @@
+{
+  "name": "Red Box Storage",
+  "zh": "红盒迷你仓",
+  "zhHant": "紅盒迷你倉",
+  "category": "lifestyle",
+  "type": "home-service",
+  "about": "香港的迷你仓",
+  "domains": [
+    "redboxstorage.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^RED ?BOX ?STORAGE\\b",
+    "^红盒迷你仓"
+  ]
+}

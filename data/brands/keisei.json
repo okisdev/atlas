@@ -1,0 +1,17 @@
+{
+  "name": "Keisei",
+  "zh": "京成电铁",
+  "zhHant": "京成電鐵",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "成田机场的私铁",
+  "domains": [
+    "keisei.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^KEISEI"
+  ]
+}

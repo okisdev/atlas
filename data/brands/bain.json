@@ -1,0 +1,14 @@
+{
+  "name": "Bain & Company",
+  "zh": "贝恩",
+  "zhHant": "貝恩",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "咨询",
+  "domains": [
+    "bain.com"
+  ],
+  "statements": [
+    "^BAIN ?& ?COMPANY\\b"
+  ]
+}

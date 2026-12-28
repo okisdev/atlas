@@ -1,0 +1,15 @@
+{
+  "name": "Woot",
+  "zh": "Woot",
+  "zhHant": "Woot",
+  "owner": "amazon",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "特价电商",
+  "domains": [
+    "woot.com"
+  ],
+  "statements": [
+    "^WOOT\\b"
+  ]
+}

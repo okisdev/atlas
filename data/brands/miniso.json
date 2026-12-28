@@ -1,0 +1,20 @@
+{
+  "name": "MINISO",
+  "zh": "名创优品",
+  "zhHant": "名創優品",
+  "owner": "miniso",
+  "category": "shopping",
+  "type": "household",
+  "about": "平价生活用品",
+  "domains": [
+    "miniso.cn",
+    "miniso.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^MINISO",
+    "^名创优品"
+  ]
+}

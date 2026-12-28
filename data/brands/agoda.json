@@ -1,0 +1,15 @@
+{
+  "name": "Agoda",
+  "zh": "安可达",
+  "zhHant": "安可達",
+  "owner": "booking-holdings",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "酒店预订",
+  "domains": [
+    "agoda.com"
+  ],
+  "statements": [
+    "^Agoda"
+  ]
+}

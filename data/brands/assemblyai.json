@@ -1,0 +1,14 @@
+{
+  "name": "AssemblyAI",
+  "zh": "AssemblyAI",
+  "zhHant": "AssemblyAI",
+  "category": "ai",
+  "type": "ai",
+  "about": "语音识别",
+  "domains": [
+    "assemblyai.com"
+  ],
+  "statements": [
+    "^ASSEMBLYAI"
+  ]
+}

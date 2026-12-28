@@ -1,0 +1,14 @@
+{
+  "name": "9 Air",
+  "zh": "九元航空",
+  "zhHant": "九元航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "9air.com"
+  ],
+  "statements": [
+    "^九元航空"
+  ]
+}

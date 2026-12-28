@@ -1,0 +1,18 @@
+{
+  "name": "Lotte Mart",
+  "zh": "乐天玛特",
+  "zhHant": "樂天瑪特",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "韩国的大卖场",
+  "domains": [
+    "lottemart.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^LOTTE ?MART\\b",
+    "^乐天玛特"
+  ]
+}

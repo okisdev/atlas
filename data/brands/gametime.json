@@ -1,0 +1,11 @@
+{
+  "name": "Gametime",
+  "zh": "Gametime",
+  "zhHant": "Gametime",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "临场票",
+  "domains": [
+    "gametime.co"
+  ]
+}

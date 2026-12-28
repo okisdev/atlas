@@ -1,0 +1,13 @@
+{
+  "name": "Chime",
+  "zh": "Chime",
+  "zhHant": "Chime",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "chime.com"
+  ],
+  "statements": [
+    "^CHIME\\b"
+  ]
+}

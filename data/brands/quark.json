@@ -1,0 +1,18 @@
+{
+  "name": "Quark",
+  "zh": "夸克",
+  "zhHant": "夸克",
+  "owner": "alibaba",
+  "category": "storage",
+  "type": "software",
+  "domains": [
+    "myquark.cn",
+    "quark.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^夸克(?!quark)"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Benjamin Moore",
+  "zh": "本杰明摩尔",
+  "zhHant": "本傑明摩爾",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "涂料",
+  "domains": [
+    "benjaminmoore.com"
+  ],
+  "statements": [
+    "^BENJAMIN ?MOORE\\b",
+    "^本杰明摩尔"
+  ]
+}

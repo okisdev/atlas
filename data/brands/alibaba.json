@@ -1,0 +1,22 @@
+{
+  "name": "Alibaba",
+  "zh": "阿里巴巴",
+  "zhHant": "阿里巴巴",
+  "owner": "alibaba",
+  "category": "platform",
+  "domains": [
+    "aliapp.org",
+    "alibaba-inc.com",
+    "alibaba.com",
+    "alibabachengdun.com",
+    "alibabachengdun.net",
+    "alibabausercontent.com",
+    "alicdn.com",
+    "alidns.com",
+    "alikunlun.com",
+    "alimebot.com",
+    "koubei.com",
+    "marmot-cloud.com",
+    "umeng.com"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Siji Minfu",
+  "zh": "四季民福",
+  "zhHant": "四季民福",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "烤鸭",
+  "statements": [
+    "^SIJI ?MINFU\\b",
+    "^四季民福"
+  ]
+}

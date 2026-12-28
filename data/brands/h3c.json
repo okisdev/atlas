@@ -1,0 +1,14 @@
+{
+  "name": "H3C",
+  "zh": "新华三",
+  "zhHant": "新華三",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "网络设备",
+  "domains": [
+    "h3c.com"
+  ],
+  "statements": [
+    "^新华三"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Paratus Angola",
+  "zh": "Paratus 安哥拉",
+  "zhHant": "Paratus 安哥拉",
+  "owner": "paratus-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "安哥拉的卫星宽带",
+  "aliases": [
+    "Internet Technologies Angola",
+    "ITA"
+  ],
+  "domains": [
+    "paratus.ao"
+  ]
+}

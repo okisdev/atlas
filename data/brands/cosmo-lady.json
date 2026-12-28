@@ -1,0 +1,15 @@
+{
+  "name": "Cosmo Lady",
+  "zh": "都市丽人",
+  "zhHant": "都市麗人",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣",
+  "domains": [
+    "cosmo-lady.com"
+  ],
+  "statements": [
+    "^COSMO ?LADY\\b",
+    "^都市丽人"
+  ]
+}

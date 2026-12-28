@@ -1,0 +1,17 @@
+{
+  "name": "Rivian",
+  "zh": "Rivian",
+  "zhHant": "Rivian",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "美国的电动车",
+  "domains": [
+    "rivian.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^RIVIAN"
+  ]
+}

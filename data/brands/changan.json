@@ -1,0 +1,18 @@
+{
+  "name": "Changan",
+  "zh": "长安汽车",
+  "zhHant": "長安汽車",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "changan.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^长安汽车",
+    "^重庆长安汽车"
+  ]
+}

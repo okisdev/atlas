@@ -1,0 +1,18 @@
+{
+  "name": "State Grid EV",
+  "zh": "e充电",
+  "zhHant": "e充電",
+  "owner": "state-grid",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "国家电网的充电网络",
+  "aliases": [
+    "国网智慧车联网"
+  ],
+  "domains": [
+    "echargenet.com"
+  ],
+  "statements": [
+    "^国网智慧车联网"
+  ]
+}

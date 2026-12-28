@@ -1,0 +1,12 @@
+{
+  "name": "JD Auto Care",
+  "zh": "京东养车",
+  "zhHant": "京東養車",
+  "owner": "jd",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "保养和洗车",
+  "statements": [
+    "^【?京东养车"
+  ]
+}

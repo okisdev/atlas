@@ -1,0 +1,14 @@
+{
+  "name": "Trainline",
+  "zh": "Trainline",
+  "zhHant": "Trainline",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "欧洲的火车票",
+  "domains": [
+    "thetrainline.com"
+  ],
+  "statements": [
+    "^(THE )?TRAINLINE"
+  ]
+}

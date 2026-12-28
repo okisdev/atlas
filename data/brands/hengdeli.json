@@ -1,0 +1,17 @@
+{
+  "name": "Hengdeli",
+  "zh": "亨得利",
+  "zhHant": "亨得利",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "钟表店",
+  "domains": [
+    "hengdeli.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^亨得利"
+  ]
+}

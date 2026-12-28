@@ -1,0 +1,19 @@
+{
+  "name": "Trae",
+  "zh": "Trae",
+  "zhHant": "Trae",
+  "owner": "bytedance",
+  "category": "ai",
+  "type": "ai",
+  "about": "编程工具",
+  "domains": [
+    "trae.ai",
+    "trae.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^TRAE\\b"
+  ]
+}

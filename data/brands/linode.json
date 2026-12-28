@@ -1,0 +1,14 @@
+{
+  "name": "Linode",
+  "zh": "Linode",
+  "zhHant": "Linode",
+  "category": "cloud",
+  "type": "software",
+  "about": "云主机",
+  "domains": [
+    "linode.com"
+  ],
+  "statements": [
+    "^LINODE"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Naturehike",
+  "zh": "挪客",
+  "zhHant": "挪客",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "露营用品",
+  "domains": [
+    "naturehike.com"
+  ],
+  "statements": [
+    "^(NATUREHIKE|挪客)"
+  ]
+}

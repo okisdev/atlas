@@ -1,0 +1,15 @@
+{
+  "name": "M&G",
+  "zh": "晨光文具",
+  "zhHant": "晨光文具",
+  "category": "shopping",
+  "type": "books",
+  "about": "文具",
+  "domains": [
+    "mg-pen.com"
+  ],
+  "statements": [
+    "^晨光(文具|生活馆)",
+    "^九木杂物社"
+  ]
+}

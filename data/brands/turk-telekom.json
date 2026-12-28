@@ -1,0 +1,19 @@
+{
+  "name": "Türk Telekom",
+  "zh": "土耳其电信",
+  "zhHant": "土耳其電信",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "土耳其的运营商",
+  "aliases": [
+    "Turk Telekom",
+    "TTNET",
+    "TT Mobil",
+    "Avea",
+    "Aria",
+    "Aycell"
+  ],
+  "domains": [
+    "turktelekom.com.tr"
+  ]
+}

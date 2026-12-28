@@ -1,0 +1,17 @@
+{
+  "name": "Notion",
+  "zh": "Notion",
+  "zhHant": "Notion",
+  "category": "productivity",
+  "type": "software",
+  "domains": [
+    "notion-static.com",
+    "notion.com",
+    "notion.site",
+    "notion.so",
+    "notionusercontent.com"
+  ],
+  "statements": [
+    "^NOTION LABS"
+  ]
+}

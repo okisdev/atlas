@@ -1,0 +1,14 @@
+{
+  "name": "Hostelworld",
+  "zh": "Hostelworld",
+  "zhHant": "Hostelworld",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "青年旅舍预订",
+  "domains": [
+    "hostelworld.com"
+  ],
+  "statements": [
+    "^HOSTELWORLD\\b"
+  ]
+}

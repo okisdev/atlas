@@ -1,0 +1,15 @@
+{
+  "name": "Diptyque",
+  "zh": "蒂普提克",
+  "zhHant": "蒂普提克",
+  "category": "shopping",
+  "type": "household",
+  "about": "香氛",
+  "domains": [
+    "diptyqueparis.com"
+  ],
+  "statements": [
+    "^DIPTYQUE\\b",
+    "^蒂普提克"
+  ]
+}

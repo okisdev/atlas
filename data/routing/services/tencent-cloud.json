@@ -1,0 +1,21 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,qcloudcdn.com"
+    ],
+    "Library/Platforms/Tencent.list": [
+      "DOMAIN-SUFFIX,myqcloud.com",
+      "DOMAIN-SUFFIX,qcloud.com",
+      "DOMAIN-SUFFIX,qlivecdn.com",
+      "DOMAIN-SUFFIX,tencent-cloud.net",
+      "DOMAIN-SUFFIX,tencentcos.cn",
+      "DOMAIN-SUFFIX,tencentcs.com",
+      "DOMAIN-SUFFIX,tliveapp.com",
+      "DOMAIN-SUFFIX,tlivecdn.com",
+      "DOMAIN-SUFFIX,tlivedns.com",
+      "DOMAIN-SUFFIX,tlivemcdn.com",
+      "DOMAIN-SUFFIX,tlivesource.com",
+      "DOMAIN-SUFFIX,tcdnlive.com"
+    ]
+  }
+}

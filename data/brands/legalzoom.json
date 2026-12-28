@@ -1,0 +1,17 @@
+{
+  "name": "LegalZoom",
+  "zh": "LegalZoom",
+  "zhHant": "LegalZoom",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "美国的法律服务",
+  "domains": [
+    "legalzoom.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LEGALZOOM\\b"
+  ]
+}

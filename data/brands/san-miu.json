@@ -1,0 +1,15 @@
+{
+  "name": "San Miu",
+  "zh": "新苗超市",
+  "zhHant": "新苗超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "澳门的超市",
+  "regions": [
+    "mo"
+  ],
+  "statements": [
+    "^SAN ?MIU\\b",
+    "^新苗超市"
+  ]
+}

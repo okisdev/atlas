@@ -1,0 +1,12 @@
+{
+  "name": "Wang Shun Ge",
+  "zh": "旺顺阁",
+  "zhHant": "旺順閣",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "鱼头",
+  "statements": [
+    "^WANG ?SHUN ?GE\\b",
+    "^旺顺阁"
+  ]
+}

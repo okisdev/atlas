@@ -1,0 +1,15 @@
+{
+  "name": "Chevron",
+  "zh": "雪佛龙",
+  "zhHant": "雪佛龍",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "domains": [
+    "chevron.com",
+    "chevronwithtechron.com"
+  ],
+  "statements": [
+    "^CHEVRON\\b"
+  ]
+}

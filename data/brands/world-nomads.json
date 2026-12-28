@@ -1,0 +1,14 @@
+{
+  "name": "World Nomads",
+  "zh": "World Nomads",
+  "zhHant": "World Nomads",
+  "category": "finance",
+  "type": "insurance",
+  "about": "旅行险",
+  "domains": [
+    "worldnomads.com"
+  ],
+  "statements": [
+    "^WORLD ?NOMADS\\b"
+  ]
+}

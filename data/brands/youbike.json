@@ -1,0 +1,17 @@
+{
+  "name": "YouBike",
+  "zh": "微笑单车",
+  "zhHant": "微笑單車",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "台湾的共享单车",
+  "domains": [
+    "youbike.com.tw"
+  ],
+  "regions": [
+    "tw"
+  ],
+  "statements": [
+    "^YOUBIKE"
+  ]
+}

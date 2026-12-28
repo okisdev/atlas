@@ -1,0 +1,15 @@
+{
+  "name": "Zhaopin",
+  "zh": "智联招聘",
+  "zhHant": "智聯招聘",
+  "category": "lifestyle",
+  "type": "jobs",
+  "about": "招聘",
+  "domains": [
+    "zhaopin.com"
+  ],
+  "statements": [
+    "^ZHAOPIN\\b",
+    "^智联招聘"
+  ]
+}

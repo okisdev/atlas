@@ -1,0 +1,16 @@
+{
+  "name": "Baidu",
+  "zh": "百度",
+  "zhHant": "百度",
+  "owner": "baidu",
+  "category": "platform",
+  "domains": [
+    "baidu.com",
+    "baidustatic.com",
+    "bdimg.com",
+    "bdstatic.com",
+    "bdurl.net",
+    "bdydns.com",
+    "hao123.com"
+  ]
+}

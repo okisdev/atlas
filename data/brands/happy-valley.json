@@ -1,0 +1,18 @@
+{
+  "name": "Happy Valley",
+  "zh": "欢乐谷",
+  "zhHant": "歡樂谷",
+  "owner": "oct",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "主题乐园",
+  "domains": [
+    "happyvalley.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^\\p{Script=Han}{0,3}欢乐谷"
+  ]
+}

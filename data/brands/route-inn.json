@@ -1,0 +1,18 @@
+{
+  "name": "Route Inn",
+  "zh": "露樱酒店",
+  "zhHant": "露櫻酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "日本的商务酒店",
+  "domains": [
+    "route-inn.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ROUTE ?INN\\b",
+    "^露樱酒店(?!.*(停车|车场))"
+  ]
+}

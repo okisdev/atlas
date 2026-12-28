@@ -1,0 +1,13 @@
+{
+  "name": "China Construction Bank",
+  "zh": "建设银行",
+  "zhHant": "建設銀行",
+  "owner": "ccb",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "ccb.cn",
+    "ccb.com",
+    "ccb.com.cn"
+  ]
+}

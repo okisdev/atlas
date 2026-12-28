@@ -1,0 +1,10 @@
+{
+  "name": "Rust",
+  "zh": "Rust",
+  "zhHant": "Rust",
+  "category": "developer",
+  "domains": [
+    "rust-lang.org",
+    "static.rust-lang.org"
+  ]
+}

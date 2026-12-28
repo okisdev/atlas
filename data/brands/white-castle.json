@@ -1,0 +1,18 @@
+{
+  "name": "White Castle",
+  "zh": "白色城堡",
+  "zhHant": "白色城堡",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "美国的汉堡",
+  "domains": [
+    "whitecastle.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^WHITE ?CASTLE\\b",
+    "^白色城堡"
+  ]
+}

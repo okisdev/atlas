@@ -1,0 +1,14 @@
+{
+  "name": "Upwork",
+  "zh": "Upwork",
+  "zhHant": "Upwork",
+  "category": "productivity",
+  "type": "software",
+  "about": "自由职业平台",
+  "domains": [
+    "upwork.com"
+  ],
+  "statements": [
+    "^UPWORK"
+  ]
+}

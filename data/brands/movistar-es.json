@@ -1,0 +1,16 @@
+{
+  "name": "Movistar Spain",
+  "zh": "Movistar 西班牙",
+  "zhHant": "Movistar 西班牙",
+  "owner": "telefonica",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "西班牙的运营商",
+  "aliases": [
+    "Telefónica de España",
+    "Telefónica Móviles España"
+  ],
+  "domains": [
+    "movistar.es"
+  ]
+}

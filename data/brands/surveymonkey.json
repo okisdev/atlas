@@ -1,0 +1,14 @@
+{
+  "name": "SurveyMonkey",
+  "zh": "SurveyMonkey",
+  "zhHant": "SurveyMonkey",
+  "category": "productivity",
+  "type": "software",
+  "about": "问卷",
+  "domains": [
+    "surveymonkey.com"
+  ],
+  "statements": [
+    "^SURVEYMONKEY"
+  ]
+}

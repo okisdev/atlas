@@ -1,0 +1,16 @@
+{
+  "name": "Le Labo",
+  "zh": "勒莱柏",
+  "zhHant": "勒萊柏",
+  "owner": "estee-lauder-companies",
+  "category": "shopping",
+  "type": "household",
+  "about": "香氛",
+  "domains": [
+    "lelabofragrances.com"
+  ],
+  "statements": [
+    "^LE ?LABO\\b",
+    "^勒莱柏"
+  ]
+}

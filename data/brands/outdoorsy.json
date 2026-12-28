@@ -1,0 +1,14 @@
+{
+  "name": "Outdoorsy",
+  "zh": "Outdoorsy",
+  "zhHant": "Outdoorsy",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "房车租赁",
+  "domains": [
+    "outdoorsy.com"
+  ],
+  "statements": [
+    "^OUTDOORSY\\b"
+  ]
+}

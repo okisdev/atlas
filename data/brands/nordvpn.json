@@ -1,0 +1,14 @@
+{
+  "name": "NordVPN",
+  "zh": "NordVPN",
+  "zhHant": "NordVPN",
+  "category": "productivity",
+  "type": "software",
+  "about": "VPN",
+  "domains": [
+    "nordvpn.com"
+  ],
+  "statements": [
+    "^NORDVPN"
+  ]
+}

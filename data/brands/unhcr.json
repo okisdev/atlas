@@ -1,0 +1,14 @@
+{
+  "name": "UNHCR",
+  "zh": "联合国难民署",
+  "zhHant": "聯合國難民署",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "难民",
+  "domains": [
+    "unhcr.org"
+  ],
+  "statements": [
+    "^UNHCR"
+  ]
+}

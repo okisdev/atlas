@@ -1,0 +1,14 @@
+{
+  "name": "AAA",
+  "zh": "美国汽车协会",
+  "zhHant": "美國汽車協會",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "道路救援",
+  "domains": [
+    "aaa.com"
+  ],
+  "statements": [
+    "^AAA (MEMB|NOR|SO|CA)"
+  ]
+}

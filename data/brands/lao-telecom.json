@@ -1,0 +1,15 @@
+{
+  "name": "Lao Telecom",
+  "zh": "Lao Telecom",
+  "zhHant": "Lao Telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "老挝的运营商",
+  "aliases": [
+    "LaoTel",
+    "LTC"
+  ],
+  "domains": [
+    "laotel.com"
+  ]
+}

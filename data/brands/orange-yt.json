@@ -1,0 +1,15 @@
+{
+  "name": "Orange Mayotte",
+  "zh": "Orange 马约特",
+  "zhHant": "Orange 馬約特",
+  "owner": "orange-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "马约特的运营商",
+  "domains": [
+    "mayotte.orange.fr"
+  ],
+  "regions": [
+    "fr"
+  ]
+}

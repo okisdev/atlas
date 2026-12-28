@@ -1,0 +1,15 @@
+{
+  "name": "Steinway & Sons",
+  "zh": "施坦威",
+  "zhHant": "施坦威",
+  "category": "shopping",
+  "type": "instruments",
+  "about": "钢琴",
+  "domains": [
+    "steinway.com"
+  ],
+  "statements": [
+    "^STEINWAY ?& ?SONS\\b",
+    "^施坦威"
+  ]
+}

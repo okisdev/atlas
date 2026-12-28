@@ -1,0 +1,15 @@
+{
+  "name": "Bell Aliant",
+  "zh": "Bell Aliant",
+  "zhHant": "Bell Aliant",
+  "owner": "bce",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加拿大的宽带",
+  "aliases": [
+    "Aliant"
+  ],
+  "domains": [
+    "aliant.bell.ca"
+  ]
+}

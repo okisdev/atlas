@@ -1,0 +1,16 @@
+{
+  "name": "Six Senses",
+  "zh": "六善酒店",
+  "zhHant": "六善酒店",
+  "owner": "ihg",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "洲际旗下的度假酒店",
+  "domains": [
+    "sixsenses.com"
+  ],
+  "statements": [
+    "^SIX ?SENSES\\b",
+    "^六善酒店(?!.*(停车|车场))"
+  ]
+}

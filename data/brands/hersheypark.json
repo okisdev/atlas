@@ -1,0 +1,17 @@
+{
+  "name": "Hersheypark",
+  "zh": "Hersheypark",
+  "zhHant": "Hersheypark",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "美国的乐园",
+  "domains": [
+    "hersheypark.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^HERSHEYPARK\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Bloomberg",
+  "zh": "彭博",
+  "zhHant": "彭博",
+  "category": "finance",
+  "type": "broker",
+  "about": "财经新闻与终端",
+  "domains": [
+    "bloomberg.com",
+    "bloomberg.net"
+  ],
+  "statements": [
+    "^BLOOMBERG"
+  ]
+}

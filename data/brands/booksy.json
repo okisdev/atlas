@@ -1,0 +1,11 @@
+{
+  "name": "Booksy",
+  "zh": "Booksy",
+  "zhHant": "Booksy",
+  "category": "lifestyle",
+  "type": "salon",
+  "about": "美容预约",
+  "domains": [
+    "booksy.com"
+  ]
+}

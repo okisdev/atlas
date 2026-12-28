@@ -1,0 +1,18 @@
+{
+  "name": "Cornerstone EV",
+  "zh": "基石科技",
+  "zhHant": "基石科技",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "香港的充电站",
+  "domains": [
+    "cstl.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^CORNERSTONE ?EV\\b",
+    "^基石科技"
+  ]
+}

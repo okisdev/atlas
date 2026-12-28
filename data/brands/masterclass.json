@@ -1,0 +1,14 @@
+{
+  "name": "MasterClass",
+  "zh": "大师班",
+  "zhHant": "大師班",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "名人课程",
+  "domains": [
+    "masterclass.com"
+  ],
+  "statements": [
+    "^MASTERCLASS"
+  ]
+}

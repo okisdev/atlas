@@ -1,0 +1,14 @@
+{
+  "name": "Toss",
+  "zh": "Toss",
+  "zhHant": "Toss",
+  "category": "finance",
+  "type": "payment",
+  "about": "韩国的支付",
+  "domains": [
+    "toss.im"
+  ],
+  "regions": [
+    "kr"
+  ]
+}

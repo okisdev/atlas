@@ -1,0 +1,17 @@
+{
+  "name": "Yelp",
+  "zh": "Yelp",
+  "zhHant": "Yelp",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "美国的点评",
+  "domains": [
+    "yelp.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^YELP\\b"
+  ]
+}

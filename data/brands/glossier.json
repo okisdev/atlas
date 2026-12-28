@@ -1,0 +1,17 @@
+{
+  "name": "Glossier",
+  "zh": "Glossier",
+  "zhHant": "Glossier",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美国的化妆品",
+  "domains": [
+    "glossier.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^GLOSSIER"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Yicai",
+  "zh": "第一财经",
+  "zhHant": "第一財經",
+  "category": "news",
+  "type": "news",
+  "about": "财经新闻",
+  "domains": [
+    "yicai.com"
+  ],
+  "statements": [
+    "^第一财经"
+  ]
+}

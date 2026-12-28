@@ -1,0 +1,18 @@
+{
+  "name": "Home Credit",
+  "zh": "捷信",
+  "zhHant": "捷信",
+  "category": "finance",
+  "type": "credit",
+  "about": "消费信贷",
+  "domains": [
+    "homecredit.cn",
+    "homecredit.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HOME ?CREDIT\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Huatu",
+  "zh": "华图教育",
+  "zhHant": "華圖教育",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "公考培训",
+  "domains": [
+    "huatu.com"
+  ],
+  "statements": [
+    "^华图教育"
+  ]
+}

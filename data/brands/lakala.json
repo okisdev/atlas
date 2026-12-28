@@ -1,0 +1,14 @@
+{
+  "name": "Lakala",
+  "zh": "拉卡拉",
+  "zhHant": "拉卡拉",
+  "category": "finance",
+  "type": "payment",
+  "about": "收单",
+  "domains": [
+    "lakala.com"
+  ],
+  "statements": [
+    "^拉卡拉"
+  ]
+}

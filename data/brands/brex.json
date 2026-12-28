@@ -1,0 +1,14 @@
+{
+  "name": "Brex",
+  "zh": "Brex",
+  "zhHant": "Brex",
+  "category": "finance",
+  "type": "bank",
+  "about": "企业卡",
+  "domains": [
+    "brex.com"
+  ],
+  "statements": [
+    "^BREX\\b"
+  ]
+}

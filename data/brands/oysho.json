@@ -1,0 +1,15 @@
+{
+  "name": "Oysho",
+  "zh": "奥依修",
+  "zhHant": "奧依修",
+  "owner": "inditex",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣",
+  "domains": [
+    "oysho.com"
+  ],
+  "statements": [
+    "^奥依修"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Instant Pot",
+  "zh": "Instant Pot",
+  "zhHant": "Instant Pot",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "电压力锅",
+  "domains": [
+    "instantpot.com"
+  ],
+  "statements": [
+    "^INSTANT ?POT\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Office Depot",
+  "zh": "欧迪办公",
+  "zhHant": "歐迪辦公",
+  "category": "shopping",
+  "type": "books",
+  "about": "美国的办公用品",
+  "domains": [
+    "officedepot.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^OFFICE ?(DEPOT|MAX)"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "TAG Heuer",
+  "zh": "泰格豪雅",
+  "zhHant": "泰格豪雅",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "tagheuer.com"
+  ],
+  "statements": [
+    "^TAG HEUER"
+  ]
+}

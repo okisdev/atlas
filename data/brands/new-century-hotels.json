@@ -1,0 +1,14 @@
+{
+  "name": "New Century Hotels",
+  "zh": "开元酒店",
+  "zhHant": "開元酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "酒店集团",
+  "domains": [
+    "kaiyuanhotels.com"
+  ],
+  "statements": [
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*(?:开元(名都|名庭|曼居|大)?酒店)"
+  ]
+}

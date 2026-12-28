@@ -1,0 +1,17 @@
+{
+  "name": "Bristol Farms",
+  "zh": "Bristol Farms",
+  "zhHant": "Bristol Farms",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国加州的超市",
+  "domains": [
+    "bristolfarms.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BRISTOL ?FARMS\\b"
+  ]
+}

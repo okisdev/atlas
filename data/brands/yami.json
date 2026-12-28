@@ -1,0 +1,18 @@
+{
+  "name": "Yami",
+  "zh": "亚米",
+  "zhHant": "亞米",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "北美的亚洲食品电商",
+  "aliases": [
+    "亚米网"
+  ],
+  "domains": [
+    "yami.com",
+    "yamibuy.com"
+  ],
+  "statements": [
+    "^YAMI ?BUY"
+  ]
+}

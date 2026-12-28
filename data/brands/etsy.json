@@ -1,0 +1,14 @@
+{
+  "name": "Etsy",
+  "zh": "Etsy",
+  "zhHant": "Etsy",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "手工和复古商品",
+  "domains": [
+    "etsy.com"
+  ],
+  "statements": [
+    "^ETSY\\b"
+  ]
+}

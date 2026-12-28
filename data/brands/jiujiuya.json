@@ -1,0 +1,12 @@
+{
+  "name": "Jiujiuya",
+  "zh": "久久丫",
+  "zhHant": "久久丫",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "卤味",
+  "statements": [
+    "^JIUJIUYA\\b",
+    "^久久丫"
+  ]
+}

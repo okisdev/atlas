@@ -1,0 +1,14 @@
+{
+  "name": "Saily",
+  "zh": "Saily",
+  "zhHant": "Saily",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "旅行 eSIM",
+  "domains": [
+    "saily.com"
+  ],
+  "statements": [
+    "^SAILY"
+  ]
+}

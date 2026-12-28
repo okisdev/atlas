@@ -1,0 +1,15 @@
+{
+  "name": "Hikvision",
+  "zh": "海康威视",
+  "zhHant": "海康威視",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "监控",
+  "domains": [
+    "hikvision.com"
+  ],
+  "statements": [
+    "^HIKVISION\\b",
+    "^海康威视"
+  ]
+}

@@ -1,0 +1,10 @@
+{
+  "lists": {
+    "Library/Platforms/Pinduoduo.list": [
+      "DOMAIN-SUFFIX,pddpic.com",
+      "DOMAIN-SUFFIX,pddugc.com",
+      "DOMAIN-SUFFIX,pinduoduo.com",
+      "DOMAIN-SUFFIX,yangkeduo.com"
+    ]
+  }
+}

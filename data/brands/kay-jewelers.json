@@ -1,0 +1,17 @@
+{
+  "name": "Kay Jewelers",
+  "zh": "Kay Jewelers",
+  "zhHant": "Kay Jewelers",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "美国的珠宝店",
+  "domains": [
+    "kay.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^KAY JEWEL"
+  ]
+}

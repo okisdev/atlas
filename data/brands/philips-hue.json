@@ -1,0 +1,15 @@
+{
+  "name": "Philips Hue",
+  "zh": "Philips Hue",
+  "zhHant": "Philips Hue",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "智能灯",
+  "domains": [
+    "meethue.com",
+    "philips-hue.com"
+  ],
+  "statements": [
+    "^PHILIPS ?HUE\\b"
+  ]
+}

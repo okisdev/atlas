@@ -1,0 +1,14 @@
+{
+  "name": "MCM",
+  "zh": "MCM",
+  "zhHant": "MCM",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "箱包",
+  "domains": [
+    "mcmworldwide.com"
+  ],
+  "statements": [
+    "^MCM (HK|STORE|FASH|PROD)"
+  ]
+}

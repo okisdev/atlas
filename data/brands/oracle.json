@@ -1,0 +1,15 @@
+{
+  "name": "Oracle",
+  "zh": "甲骨文",
+  "zhHant": "甲骨文",
+  "category": "cloud",
+  "type": "software",
+  "about": "数据库与云",
+  "domains": [
+    "oracle.com",
+    "oraclecloud.com"
+  ],
+  "statements": [
+    "^ORACLE (AMER|CORP|\\*)"
+  ]
+}

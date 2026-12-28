@@ -1,0 +1,20 @@
+{
+  "name": "App Store",
+  "zh": "App Store",
+  "zhHant": "App Store",
+  "owner": "apple",
+  "category": "platform",
+  "type": "software",
+  "about": "苹果的应用和订阅",
+  "domains": [
+    "apps.apple.com",
+    "appstore.com",
+    "iosapps.itunes.apple.com",
+    "osxapps.itunes.apple.com"
+  ],
+  "statements": [
+    "^App ?Store\\b",
+    "^APPLE\\.COM/BILL",
+    "^Apple Services"
+  ]
+}

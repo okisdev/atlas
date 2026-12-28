@@ -1,0 +1,15 @@
+{
+  "name": "Goodreads",
+  "zh": "Goodreads",
+  "zhHant": "Goodreads",
+  "owner": "amazon",
+  "category": "shopping",
+  "type": "books",
+  "about": "读书社区",
+  "domains": [
+    "goodreads.com"
+  ],
+  "statements": [
+    "^GOODREADS\\b"
+  ]
+}

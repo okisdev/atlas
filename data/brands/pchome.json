@@ -1,0 +1,17 @@
+{
+  "name": "PChome",
+  "zh": "PChome",
+  "zhHant": "PChome",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "台湾的网购",
+  "domains": [
+    "pchome.com.tw"
+  ],
+  "regions": [
+    "tw"
+  ],
+  "statements": [
+    "^PCHOME"
+  ]
+}

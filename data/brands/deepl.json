@@ -1,0 +1,14 @@
+{
+  "name": "DeepL",
+  "zh": "DeepL",
+  "zhHant": "DeepL",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "翻译",
+  "domains": [
+    "deepl.com"
+  ],
+  "statements": [
+    "^DEEPL\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Sexy Tea",
+  "zh": "茶颜悦色",
+  "zhHant": "茶顏悅色",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "长沙的茶饮",
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^茶颜悦色",
+    "^湖南茶悦"
+  ]
+}

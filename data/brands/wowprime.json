@@ -1,0 +1,17 @@
+{
+  "name": "Wowprime",
+  "zh": "王品",
+  "zhHant": "王品",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "牛排等餐厅",
+  "aliases": [
+    "王品牛排"
+  ],
+  "domains": [
+    "wowprime.com"
+  ],
+  "statements": [
+    "^WOWPRIME\\b"
+  ]
+}

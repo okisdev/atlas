@@ -9,7 +9,7 @@ export function buildNetworks({ subjects: { carriers }, networks: published }: S
   const [countries, networks] = [tables.country, tables.network].map(readTable);
   const files = networkFiles(countries, networks, carriers, isTerritory);
   if (files.get('countries/cn.txt') !== networkFile(published.get('countries/cn')!)) {
-    throw new Error('data/networks/countries/cn.txt does not come from the snapshot. Run pnpm refresh:networks.');
+    throw new Error('data/generated/networks/countries/cn.txt does not come from the snapshot. Run pnpm refresh:networks.');
   }
   const services = [...published].filter(([path]) => path.startsWith('services/')).flatMap(([path, values]) =>
     rangesOf(values, path).map((range) => ({ ...range, value: path.slice('services/'.length) })));

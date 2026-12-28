@@ -1,0 +1,18 @@
+{
+  "name": "Vail Resorts",
+  "zh": "范尔度假村",
+  "zhHant": "范爾度假村",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "滑雪场",
+  "aliases": [
+    "Epic Pass"
+  ],
+  "domains": [
+    "epicpass.com",
+    "vailresorts.com"
+  ],
+  "statements": [
+    "^(VAIL|EPIC PASS)"
+  ]
+}

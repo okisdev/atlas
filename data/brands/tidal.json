@@ -1,0 +1,14 @@
+{
+  "name": "TIDAL",
+  "zh": "TIDAL",
+  "zhHant": "TIDAL",
+  "category": "music",
+  "type": "streaming",
+  "about": "无损音乐",
+  "domains": [
+    "tidal.com"
+  ],
+  "statements": [
+    "^TIDAL\\b"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "tastytrade",
+  "zh": "tastytrade",
+  "zhHant": "tastytrade",
+  "category": "finance",
+  "type": "broker",
+  "about": "美国的期权券商",
+  "domains": [
+    "tastytrade.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TASTYTRADE\\b"
+  ]
+}

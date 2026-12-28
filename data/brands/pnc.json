@@ -1,0 +1,13 @@
+{
+  "name": "PNC Bank",
+  "zh": "PNC Bank",
+  "zhHant": "PNC Bank",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "pnc.com"
+  ],
+  "statements": [
+    "^PNC\\b"
+  ]
+}

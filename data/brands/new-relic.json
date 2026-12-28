@@ -1,0 +1,14 @@
+{
+  "name": "New Relic",
+  "zh": "New Relic",
+  "zhHant": "New Relic",
+  "category": "developer",
+  "type": "software",
+  "about": "监控",
+  "domains": [
+    "newrelic.com"
+  ],
+  "statements": [
+    "^NEW RELIC"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Juneyao Air",
+  "zh": "吉祥航空",
+  "zhHant": "吉祥航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "上海的航空公司",
+  "domains": [
+    "juneyaoair.com"
+  ],
+  "statements": [
+    "^JUNEYAO",
+    "^吉祥航空"
+  ]
+}

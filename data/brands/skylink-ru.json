@@ -1,0 +1,16 @@
+{
+  "name": "Skylink Russia",
+  "zh": "Skylink 俄罗斯",
+  "zhHant": "Skylink 俄羅斯",
+  "owner": "rostelecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的运营商",
+  "aliases": [
+    "Скай Линк",
+    "Sky Link"
+  ],
+  "domains": [
+    "skylink.ru"
+  ]
+}

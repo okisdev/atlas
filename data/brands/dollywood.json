@@ -1,0 +1,17 @@
+{
+  "name": "Dollywood",
+  "zh": "Dollywood",
+  "zhHant": "Dollywood",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "美国的乐园",
+  "domains": [
+    "dollywood.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DOLLYWOOD\\b"
+  ]
+}

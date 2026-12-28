@@ -1,0 +1,15 @@
+{
+  "name": "Swissôtel",
+  "zh": "瑞士酒店",
+  "zhHant": "瑞士酒店",
+  "owner": "accor",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "雅高旗下的酒店",
+  "domains": [
+    "swissotel.com"
+  ],
+  "statements": [
+    "^SWISS[OÔ]TEL"
+  ]
+}

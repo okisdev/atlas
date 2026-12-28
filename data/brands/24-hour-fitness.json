@@ -1,0 +1,17 @@
+{
+  "name": "24 Hour Fitness",
+  "zh": "24 Hour Fitness",
+  "zhHant": "24 Hour Fitness",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "美国的健身房",
+  "domains": [
+    "24hourfitness.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^24 ?HOUR FIT"
+  ]
+}

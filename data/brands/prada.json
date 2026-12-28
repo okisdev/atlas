@@ -1,0 +1,15 @@
+{
+  "name": "Prada",
+  "zh": "普拉达",
+  "zhHant": "普拉達",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "prada.com"
+  ],
+  "statements": [
+    "^PRADA\\b",
+    "^普拉达"
+  ]
+}

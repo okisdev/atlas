@@ -1,0 +1,15 @@
+{
+  "name": "Mozilla",
+  "zh": "Mozilla",
+  "zhHant": "Mozilla",
+  "category": "lifestyle",
+  "type": "charity",
+  "about": "浏览器与公益",
+  "domains": [
+    "firefox.com",
+    "mozilla.org"
+  ],
+  "statements": [
+    "^MOZILLA"
+  ]
+}

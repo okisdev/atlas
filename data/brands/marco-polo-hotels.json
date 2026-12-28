@@ -1,0 +1,15 @@
+{
+  "name": "Marco Polo Hotels",
+  "zh": "马哥孛罗酒店",
+  "zhHant": "馬哥孛羅酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "九龙仓旗下的酒店",
+  "domains": [
+    "marcopolohotels.com"
+  ],
+  "statements": [
+    "^MARCO POLO .*HOTEL",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*马哥孛罗酒店"
+  ]
+}

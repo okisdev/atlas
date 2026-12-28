@@ -1,0 +1,12 @@
+{
+  "name": "Apple Developer",
+  "zh": "Apple 开发者",
+  "zhHant": "Apple 開發者",
+  "owner": "apple",
+  "category": "developer",
+  "type": "software",
+  "domains": [
+    "appstoreconnect.apple.com",
+    "developer.apple.com"
+  ]
+}

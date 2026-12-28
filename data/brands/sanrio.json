@@ -1,0 +1,18 @@
+{
+  "name": "Sanrio",
+  "zh": "三丽鸥",
+  "zhHant": "三麗鷗",
+  "category": "shopping",
+  "type": "toys",
+  "about": "三丽鸥周边",
+  "domains": [
+    "sanrio.co.jp",
+    "sanrio.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^SANRIO"
+  ]
+}

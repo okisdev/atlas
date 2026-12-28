@@ -1,0 +1,15 @@
+{
+  "name": "SMBC",
+  "zh": "三井住友银行",
+  "zhHant": "三井住友銀行",
+  "category": "finance",
+  "type": "bank",
+  "about": "日本的银行",
+  "domains": [
+    "smbc.co.jp",
+    "smbcgroup.com"
+  ],
+  "statements": [
+    "^三井住友银行"
+  ]
+}

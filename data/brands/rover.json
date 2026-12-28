@@ -1,0 +1,14 @@
+{
+  "name": "Rover",
+  "zh": "Rover",
+  "zhHant": "Rover",
+  "category": "shopping",
+  "type": "pet",
+  "about": "宠物寄养",
+  "domains": [
+    "rover.com"
+  ],
+  "statements": [
+    "^ROVER\\.?COM"
+  ]
+}

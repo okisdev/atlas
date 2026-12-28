@@ -1,0 +1,14 @@
+{
+  "name": "Ted Baker",
+  "zh": "Ted Baker",
+  "zhHant": "Ted Baker",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "tedbaker.com"
+  ],
+  "statements": [
+    "^TED ?BAKER\\b"
+  ]
+}

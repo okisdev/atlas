@@ -1,0 +1,14 @@
+{
+  "name": "Marathon Sports",
+  "zh": "马拉松",
+  "zhHant": "馬拉松",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "香港的运动用品",
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MARATHON SPORT"
+  ]
+}

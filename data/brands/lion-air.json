@@ -1,0 +1,11 @@
+{
+  "name": "Lion Air",
+  "zh": "狮子航空",
+  "zhHant": "獅子航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "印度尼西亚的航空公司",
+  "domains": [
+    "lionair.co.id"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Shuyu Civilian",
+  "zh": "漱玉平民大药房",
+  "zhHant": "漱玉平民大藥房",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "药店",
+  "statements": [
+    "^SHUYU ?CIVILIAN\\b",
+    "^漱玉平民大药房"
+  ]
+}

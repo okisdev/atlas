@@ -1,0 +1,15 @@
+{
+  "name": "Goodbaby",
+  "zh": "好孩子",
+  "zhHant": "好孩子",
+  "category": "shopping",
+  "type": "baby",
+  "about": "童车",
+  "domains": [
+    "gbinternational.com.hk",
+    "haohaizi.com"
+  ],
+  "statements": [
+    "^好孩子(官方|集团|儿童)"
+  ]
+}

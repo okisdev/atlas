@@ -1,0 +1,14 @@
+{
+  "name": "Carnival Cruise Line",
+  "zh": "嘉年华邮轮",
+  "zhHant": "嘉年華郵輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "carnival.com"
+  ],
+  "statements": [
+    "^CARNIVAL CRUISE"
+  ]
+}

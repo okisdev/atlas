@@ -1,0 +1,26 @@
+{
+  "name": "Watsons",
+  "zh": "屈臣氏",
+  "zhHant": "屈臣氏",
+  "owner": "as-watson",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "药妆和个人护理",
+  "domains": [
+    "watsons.com.cn",
+    "watsons.com.hk",
+    "watsons.com.sg",
+    "watsons.com.tw"
+  ],
+  "regions": [
+    "cn",
+    "hk",
+    "sg",
+    "tw"
+  ],
+  "statements": [
+    "^屈臣氏(?!.*([蒸酒]|苏打水|饮用水|集团|集團))",
+    "^WATSON'?S\\b(?! ?(WATER|WINE))",
+    "^(广州|武汉)屈臣氏"
+  ]
+}

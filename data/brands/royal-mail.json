@@ -1,0 +1,17 @@
+{
+  "name": "Royal Mail",
+  "zh": "英国皇家邮政",
+  "zhHant": "英國皇家郵政",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "英国的邮政",
+  "domains": [
+    "royalmail.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^ROYAL MAIL"
+  ]
+}

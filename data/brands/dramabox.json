@@ -1,0 +1,14 @@
+{
+  "name": "DramaBox",
+  "zh": "DramaBox",
+  "zhHant": "DramaBox",
+  "category": "video",
+  "type": "streaming",
+  "about": "短剧",
+  "domains": [
+    "dramabox.com"
+  ],
+  "statements": [
+    "^DRAMABOX"
+  ]
+}

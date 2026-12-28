@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Library/Direct/CDNChina.list": [
+      "DOMAIN-SUFFIX,ykimg.com"
+    ],
+    "Library/Media/Youku.list": [
+      "DOMAIN-SUFFIX,soku.com",
+      "DOMAIN-SUFFIX,ykimg.com",
+      "DOMAIN-SUFFIX,youku.com"
+    ]
+  }
+}

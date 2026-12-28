@@ -1,0 +1,14 @@
+{
+  "name": "Konami",
+  "zh": "科乐美",
+  "zhHant": "科樂美",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "游戏",
+  "domains": [
+    "konami.com"
+  ],
+  "statements": [
+    "^KONAMI"
+  ]
+}

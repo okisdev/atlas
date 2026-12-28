@@ -1,0 +1,15 @@
+{
+  "name": "Country Style Cooking",
+  "zh": "乡村基",
+  "zhHant": "鄉村基",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "中式快餐",
+  "domains": [
+    "csc100.com"
+  ],
+  "statements": [
+    "^COUNTRY ?STYLE ?COOKING\\b",
+    "^乡村基"
+  ]
+}

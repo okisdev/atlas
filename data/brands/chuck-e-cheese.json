@@ -1,0 +1,17 @@
+{
+  "name": "Chuck E. Cheese",
+  "zh": "Chuck E. Cheese",
+  "zhHant": "Chuck E. Cheese",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "美国的亲子街机",
+  "domains": [
+    "chuckecheese.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CHUCK E"
+  ]
+}

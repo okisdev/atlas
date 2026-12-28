@@ -1,0 +1,19 @@
+{
+  "name": "ZEISS",
+  "zh": "蔡司",
+  "zhHant": "蔡司",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "镜片",
+  "domains": [
+    "zeiss.com",
+    "zeiss.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ZEISS\\b",
+    "^蔡司"
+  ]
+}

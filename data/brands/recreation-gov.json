@@ -1,0 +1,14 @@
+{
+  "name": "Recreation.gov",
+  "zh": "Recreation.gov",
+  "zhHant": "Recreation.gov",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "美国国家公园和营地预订",
+  "domains": [
+    "recreation.gov"
+  ],
+  "statements": [
+    "^RECREATION\\.GOV"
+  ]
+}

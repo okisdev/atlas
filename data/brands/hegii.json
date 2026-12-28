@@ -1,0 +1,14 @@
+{
+  "name": "Hegii",
+  "zh": "恒洁卫浴",
+  "zhHant": "恆潔衞浴",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "卫浴",
+  "domains": [
+    "hegii.com"
+  ],
+  "statements": [
+    "^恒洁卫浴"
+  ]
+}

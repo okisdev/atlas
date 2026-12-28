@@ -1,0 +1,16 @@
+{
+  "name": "MTN Eswatini",
+  "zh": "MTN 斯威士兰",
+  "zhHant": "MTN 斯威士蘭",
+  "owner": "mtn-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "斯威士兰的运营商",
+  "aliases": [
+    "Swazi MTN",
+    "MTN Swaziland"
+  ],
+  "domains": [
+    "mtn.co.sz"
+  ]
+}

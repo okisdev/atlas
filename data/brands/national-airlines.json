@@ -1,0 +1,11 @@
+{
+  "name": "National Airlines",
+  "zh": "National Airlines",
+  "zhHant": "National Airlines",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的航空公司",
+  "domains": [
+    "nationalairlines.com"
+  ]
+}

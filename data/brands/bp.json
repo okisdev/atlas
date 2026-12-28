@@ -1,0 +1,14 @@
+{
+  "name": "BP",
+  "zh": "英国石油",
+  "zhHant": "英國石油",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "加油站",
+  "domains": [
+    "bp.com"
+  ],
+  "statements": [
+    "^BP (#|\\d|PULSE|GAS|PROD)"
+  ]
+}

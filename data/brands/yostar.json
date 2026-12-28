@@ -1,0 +1,15 @@
+{
+  "name": "Yostar",
+  "zh": "悠星网络",
+  "zhHant": "悠星網絡",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "碧蓝档案",
+  "domains": [
+    "yo-star.com"
+  ],
+  "statements": [
+    "^YOSTAR",
+    "^(上海)?悠星"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Activision",
+  "zh": "动视",
+  "zhHant": "動視",
+  "owner": "microsoft",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "使命召唤",
+  "domains": [
+    "activision.com",
+    "callofduty.com"
+  ],
+  "statements": [
+    "^ACTIVISION"
+  ]
+}

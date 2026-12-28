@@ -1,0 +1,17 @@
+{
+  "name": "Big Lots",
+  "zh": "Big Lots",
+  "zhHant": "Big Lots",
+  "category": "shopping",
+  "type": "household",
+  "about": "美国的折扣店",
+  "domains": [
+    "biglots.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^BIG ?LOTS\\b"
+  ]
+}

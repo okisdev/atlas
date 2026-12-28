@@ -1,0 +1,14 @@
+{
+  "name": "LAOSAT",
+  "zh": "LAOSAT",
+  "zhHant": "LAOSAT",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "老挝的卫星通信",
+  "aliases": [
+    "Lao Asia Pacific Satellite"
+  ],
+  "domains": [
+    "laosat.la"
+  ]
+}

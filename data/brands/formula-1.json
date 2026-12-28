@@ -1,0 +1,17 @@
+{
+  "name": "Formula 1",
+  "zh": "一级方程式赛车",
+  "zhHant": "一級方程式賽車",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "赛车",
+  "aliases": [
+    "F1"
+  ],
+  "domains": [
+    "formula1.com"
+  ],
+  "statements": [
+    "^(FORMULA ?1|F1 TV)"
+  ]
+}

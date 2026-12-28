@@ -1,0 +1,18 @@
+{
+  "name": "Phoenix Donetsk",
+  "zh": "Phoenix Donetsk",
+  "zhHant": "Phoenix Donetsk",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌克兰的运营商",
+  "aliases": [
+    "Феникс",
+    "Republican Telecommunications Operator"
+  ],
+  "domains": [
+    "phoenix-dnr.ru"
+  ],
+  "regions": [
+    "ru"
+  ]
+}

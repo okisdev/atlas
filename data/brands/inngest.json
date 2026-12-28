@@ -1,0 +1,14 @@
+{
+  "name": "Inngest",
+  "zh": "Inngest",
+  "zhHant": "Inngest",
+  "category": "developer",
+  "type": "software",
+  "about": "后台任务",
+  "domains": [
+    "inngest.com"
+  ],
+  "statements": [
+    "^INNGEST\\b"
+  ]
+}

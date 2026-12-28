@@ -1,0 +1,16 @@
+{
+  "name": "dtac",
+  "zh": "dtac",
+  "zhHant": "dtac",
+  "owner": "true-th",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "泰国的运营商",
+  "aliases": [
+    "Total Access Communication",
+    "dtac TriNet"
+  ],
+  "domains": [
+    "dtac.co.th"
+  ]
+}

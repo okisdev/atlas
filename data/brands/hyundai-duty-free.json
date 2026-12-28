@@ -1,0 +1,17 @@
+{
+  "name": "Hyundai Duty Free",
+  "zh": "现代百货免税店",
+  "zhHant": "現代百貨免稅店",
+  "category": "shopping",
+  "type": "duty-free",
+  "about": "韩国的免税店",
+  "domains": [
+    "hddfs.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^HYUNDAI DUTY"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Sanjiang",
+  "zh": "三江购物",
+  "zhHant": "三江購物",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "宁波的超市",
+  "domains": [
+    "sanjiang.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^三江购物"
+  ]
+}

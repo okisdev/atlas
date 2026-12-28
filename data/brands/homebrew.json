@@ -1,0 +1,10 @@
+{
+  "name": "Homebrew",
+  "zh": "Homebrew",
+  "zhHant": "Homebrew",
+  "category": "developer",
+  "domains": [
+    "brew.sh",
+    "formulae.brew.sh"
+  ]
+}

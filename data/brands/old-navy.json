@@ -1,0 +1,19 @@
+{
+  "name": "Old Navy",
+  "zh": "Old Navy",
+  "zhHant": "Old Navy",
+  "owner": "gap",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "美国的平价服饰",
+  "domains": [
+    "oldnavy.com",
+    "oldnavy.gap.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^OLD NAVY"
+  ]
+}

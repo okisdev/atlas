@@ -1,0 +1,11 @@
+{
+  "name": "Wedome",
+  "zh": "味多美",
+  "zhHant": "味多美",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "蛋糕",
+  "statements": [
+    "^味多美"
+  ]
+}

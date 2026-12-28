@@ -1,0 +1,11 @@
+{
+  "name": "Speedtest",
+  "zh": "Speedtest",
+  "zhHant": "Speedtest",
+  "category": "platform",
+  "domains": [
+    "ookla.com",
+    "speedtest.net",
+    "stvidtest.net"
+  ]
+}

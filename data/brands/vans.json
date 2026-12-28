@@ -1,0 +1,18 @@
+{
+  "name": "Vans",
+  "zh": "范斯",
+  "zhHant": "范斯",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "板鞋",
+  "domains": [
+    "vans.com",
+    "vans.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^VANS (STORE|#|\\d|HK|INC)"
+  ]
+}

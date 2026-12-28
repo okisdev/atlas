@@ -1,0 +1,16 @@
+{
+  "name": "Guerlain",
+  "zh": "娇兰",
+  "zhHant": "嬌蘭",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美妆",
+  "domains": [
+    "guerlain.com"
+  ],
+  "statements": [
+    "^GUERLAIN",
+    "^娇兰(佳人)?(官方|上海)"
+  ]
+}

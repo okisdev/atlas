@@ -1,0 +1,15 @@
+{
+  "name": "Castrol",
+  "zh": "嘉实多",
+  "zhHant": "嘉實多",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "机油",
+  "domains": [
+    "castrol.com"
+  ],
+  "statements": [
+    "^CASTROL\\b",
+    "^嘉实多"
+  ]
+}

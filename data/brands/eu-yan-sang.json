@@ -1,0 +1,19 @@
+{
+  "name": "Eu Yan Sang",
+  "zh": "余仁生",
+  "zhHant": "余仁生",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "中药",
+  "domains": [
+    "euyansang.com",
+    "euyansang.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^EU ?YAN ?SANG\\b",
+    "^余仁生"
+  ]
+}

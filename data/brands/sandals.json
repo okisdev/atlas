@@ -1,0 +1,14 @@
+{
+  "name": "Sandals Resorts",
+  "zh": "Sandals Resorts",
+  "zhHant": "Sandals Resorts",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "加勒比的度假村",
+  "domains": [
+    "sandals.com"
+  ],
+  "statements": [
+    "^SANDALS ?RESORTS\\b"
+  ]
+}

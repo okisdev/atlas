@@ -1,0 +1,14 @@
+{
+  "name": "LangChain",
+  "zh": "LangChain",
+  "zhHant": "LangChain",
+  "category": "ai",
+  "type": "ai",
+  "about": "智能体框架",
+  "domains": [
+    "langchain.com"
+  ],
+  "statements": [
+    "^LANGCHAIN"
+  ]
+}

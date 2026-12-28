@@ -1,0 +1,17 @@
+{
+  "name": "Cost Plus Drugs",
+  "zh": "Cost Plus Drugs",
+  "zhHant": "Cost Plus Drugs",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "美国的网上药房",
+  "domains": [
+    "costplusdrugs.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^COST ?PLUS ?DRUGS\\b"
+  ]
+}

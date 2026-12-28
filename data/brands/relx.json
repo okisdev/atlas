@@ -1,0 +1,16 @@
+{
+  "name": "RELX",
+  "zh": "悦刻",
+  "zhHant": "悦刻",
+  "category": "shopping",
+  "type": "tobacco",
+  "about": "电子烟",
+  "domains": [
+    "relxnow.com",
+    "relxtech.com"
+  ],
+  "statements": [
+    "^RELX\\b",
+    "^悦刻"
+  ]
+}

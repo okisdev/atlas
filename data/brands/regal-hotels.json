@@ -1,0 +1,18 @@
+{
+  "name": "Regal Hotels",
+  "zh": "富豪酒店",
+  "zhHant": "富豪酒店",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "香港的酒店",
+  "domains": [
+    "regalhotel.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^REGAL (AIRPORT|HONGKONG|KOWLOON|ORIENTAL|RIVERSIDE)",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*(?:富豪(机场|香港|九龙|东方|海湾)?酒店)"
+  ]
+}

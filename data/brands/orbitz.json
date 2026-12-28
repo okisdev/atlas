@@ -1,0 +1,12 @@
+{
+  "name": "Orbitz",
+  "zh": "Orbitz",
+  "zhHant": "Orbitz",
+  "owner": "expedia-group",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "机酒预订",
+  "domains": [
+    "orbitz.com"
+  ]
+}

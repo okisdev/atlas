@@ -1,0 +1,16 @@
+{
+  "name": "Sky Mexico",
+  "zh": "Sky 墨西哥",
+  "zhHant": "Sky 墨西哥",
+  "owner": "grupo-televisa",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "墨西哥的卫星宽带",
+  "aliases": [
+    "Sky Internet",
+    "VeTV"
+  ],
+  "domains": [
+    "sky.com.mx"
+  ]
+}

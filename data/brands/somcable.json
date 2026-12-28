@@ -1,0 +1,15 @@
+{
+  "name": "SomCable",
+  "zh": "SomCable",
+  "zhHant": "SomCable",
+  "owner": "somcable",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "索马里的宽带",
+  "aliases": [
+    "SomCable Submarine Network"
+  ],
+  "domains": [
+    "somcablesubnet.com"
+  ]
+}

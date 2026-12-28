@@ -1,0 +1,15 @@
+{
+  "name": "C'estbon",
+  "zh": "怡宝",
+  "zhHant": "怡寶",
+  "owner": "china-resources",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "饮用水",
+  "domains": [
+    "c-estbon.com"
+  ],
+  "statements": [
+    "^怡宝"
+  ]
+}

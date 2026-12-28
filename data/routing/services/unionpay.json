@@ -1,0 +1,10 @@
+{
+  "subcategory": "payment",
+  "region": "cn",
+  "routes": [
+    "DOMAIN-SUFFIX,95516.com",
+    "DOMAIN-SUFFIX,unionpay.com",
+    "DOMAIN-SUFFIX,cup.com.cn",
+    "DOMAIN-SUFFIX,unionpayintl.com"
+  ]
+}

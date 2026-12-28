@@ -1,0 +1,20 @@
+{
+  "name": "111 Inc",
+  "zh": "1 药网",
+  "zhHant": "1 藥網",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "网上药房",
+  "aliases": [
+    "1药网"
+  ],
+  "domains": [
+    "111.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^111 ?INC\\b"
+  ]
+}

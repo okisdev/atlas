@@ -1,0 +1,19 @@
+{
+  "name": "LocknLock",
+  "zh": "乐扣乐扣",
+  "zhHant": "樂扣樂扣",
+  "category": "shopping",
+  "type": "household",
+  "about": "保鲜盒",
+  "domains": [
+    "locknlock.com",
+    "locknlock.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LOCK ?(N|&) ?LOCK",
+    "^乐扣乐扣"
+  ]
+}

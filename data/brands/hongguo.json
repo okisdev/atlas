@@ -1,0 +1,13 @@
+{
+  "name": "Hongguo",
+  "zh": "红果短剧",
+  "zhHant": "紅果短劇",
+  "owner": "bytedance",
+  "category": "video",
+  "type": "streaming",
+  "about": "短剧",
+  "statements": [
+    "^HONGGUO\\b",
+    "^红果短剧"
+  ]
+}

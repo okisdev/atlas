@@ -1,0 +1,19 @@
+{
+  "name": "Alibaba Health",
+  "zh": "阿里健康",
+  "zhHant": "阿里健康",
+  "owner": "alibaba",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "网上药房与挂号",
+  "domains": [
+    "alihealth.cn",
+    "alihealth.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^阿里健康"
+  ]
+}

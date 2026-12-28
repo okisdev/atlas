@@ -1,0 +1,17 @@
+{
+  "name": "AgroNet Crimea",
+  "zh": "AgroNet Crimea",
+  "zhHant": "AgroNet Crimea",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌克兰的宽带",
+  "aliases": [
+    "Агронет"
+  ],
+  "domains": [
+    "agronet.com.ru"
+  ],
+  "regions": [
+    "ru"
+  ]
+}

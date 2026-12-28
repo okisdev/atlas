@@ -1,0 +1,17 @@
+{
+  "name": "Guardian Health",
+  "zh": "佳宁",
+  "zhHant": "佳寧",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "新加坡的药店",
+  "aliases": [
+    "Guardian Singapore"
+  ],
+  "domains": [
+    "guardian.com.sg"
+  ],
+  "regions": [
+    "sg"
+  ]
+}

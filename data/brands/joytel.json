@@ -1,0 +1,14 @@
+{
+  "name": "Joytel",
+  "zh": "Joytel",
+  "zhHant": "Joytel",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "旅行上网卡",
+  "domains": [
+    "joytel.com"
+  ],
+  "statements": [
+    "^JOYTEL"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Sateliot",
+  "zh": "Sateliot",
+  "zhHant": "Sateliot",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "全球的卫星通信",
+  "domains": [
+    "sateliot.space"
+  ]
+}

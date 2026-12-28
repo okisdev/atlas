@@ -1,0 +1,19 @@
+{
+  "name": "Maxim's Cakes",
+  "zh": "美心西饼",
+  "zhHant": "美心西餅",
+  "owner": "maxims",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "香港的饼店",
+  "domains": [
+    "maximscakes.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^MAXIM'?S CAKES",
+    "^美心西饼"
+  ]
+}

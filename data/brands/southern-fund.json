@@ -1,0 +1,15 @@
+{
+  "name": "China Southern Fund",
+  "zh": "南方基金",
+  "zhHant": "南方基金",
+  "category": "finance",
+  "type": "fund",
+  "about": "基金公司",
+  "domains": [
+    "nffund.com"
+  ],
+  "statements": [
+    "^CHINA ?SOUTHERN ?FUND\\b",
+    "^南方基金"
+  ]
+}

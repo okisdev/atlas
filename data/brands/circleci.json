@@ -1,0 +1,14 @@
+{
+  "name": "CircleCI",
+  "zh": "CircleCI",
+  "zhHant": "CircleCI",
+  "category": "developer",
+  "type": "software",
+  "about": "持续集成",
+  "domains": [
+    "circleci.com"
+  ],
+  "statements": [
+    "^CIRCLECI"
+  ]
+}

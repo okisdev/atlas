@@ -1,0 +1,15 @@
+{
+  "name": "Mastercard",
+  "zh": "万事达卡",
+  "zhHant": "萬事達卡",
+  "category": "finance",
+  "type": "payment",
+  "about": "卡组织",
+  "domains": [
+    "mastercard.com",
+    "mastercard.us"
+  ],
+  "regions": [
+    "us"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Huawei Cloud",
+  "zh": "华为云",
+  "zhHant": "華為雲",
+  "owner": "huawei",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "cdnhwc1.com",
+    "cdnhwc2.com",
+    "cdnhwc3.com",
+    "huaweicloud.com",
+    "hwcdn.cn"
+  ]
+}

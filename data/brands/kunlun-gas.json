@@ -1,0 +1,21 @@
+{
+  "name": "Kunlun Energy",
+  "zh": "昆仑燃气",
+  "zhHant": "崑崙燃氣",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "燃气",
+  "aliases": [
+    "昆仑能源"
+  ],
+  "domains": [
+    "kunlun.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^KUNLUN ?ENERGY\\b",
+    "^昆仑燃气"
+  ]
+}

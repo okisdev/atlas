@@ -1,0 +1,16 @@
+{
+  "name": "Panerai",
+  "zh": "沛纳海",
+  "zhHant": "沛納海",
+  "owner": "richemont",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "panerai.com"
+  ],
+  "statements": [
+    "^PANERAI\\b",
+    "^沛纳海"
+  ]
+}

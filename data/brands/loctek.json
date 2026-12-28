@@ -1,0 +1,14 @@
+{
+  "name": "Loctek",
+  "zh": "乐歌",
+  "zhHant": "樂歌",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "升降桌",
+  "domains": [
+    "loctek.com"
+  ],
+  "statements": [
+    "^乐歌"
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "MOS Burger",
+  "zh": "摩斯汉堡",
+  "zhHant": "摩斯漢堡",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "日本的汉堡",
+  "domains": [
+    "mos.co.jp",
+    "mos.com.tw"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^MOS ?BURGER",
+    "^モスバーガー"
+  ]
+}

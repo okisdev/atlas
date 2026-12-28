@@ -1,0 +1,14 @@
+{
+  "name": "Partiful",
+  "zh": "Partiful",
+  "zhHant": "Partiful",
+  "category": "social",
+  "type": "social",
+  "about": "活动邀请",
+  "domains": [
+    "partiful.com"
+  ],
+  "statements": [
+    "^PARTIFUL\\b"
+  ]
+}

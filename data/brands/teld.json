@@ -1,0 +1,17 @@
+{
+  "name": "TELD",
+  "zh": "特来电",
+  "zhHant": "特來電",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "充电网络",
+  "domains": [
+    "teld.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^特来电"
+  ]
+}

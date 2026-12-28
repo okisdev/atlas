@@ -1,0 +1,14 @@
+{
+  "name": "UCLA",
+  "zh": "加州大学洛杉矶分校",
+  "zhHant": "加州大學洛杉磯分校",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "ucla.edu"
+  ],
+  "statements": [
+    "^加州大学洛杉矶分校(?!.*(出版|医院|附属))"
+  ]
+}

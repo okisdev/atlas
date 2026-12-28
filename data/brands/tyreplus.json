@@ -1,0 +1,12 @@
+{
+  "name": "Tyreplus",
+  "zh": "驰加",
+  "zhHant": "馳加",
+  "owner": "michelin",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "米其林的养车店",
+  "statements": [
+    "^驰加"
+  ]
+}

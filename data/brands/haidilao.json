@@ -1,0 +1,14 @@
+{
+  "name": "Haidilao",
+  "zh": "海底捞",
+  "zhHant": "海底撈",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "火锅",
+  "domains": [
+    "haidilao.com"
+  ],
+  "statements": [
+    "^海底捞"
+  ]
+}

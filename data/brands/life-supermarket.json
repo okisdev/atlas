@@ -1,0 +1,14 @@
+{
+  "name": "LIFE Supermarket",
+  "zh": "LIFE 超市",
+  "zhHant": "LIFE 超市",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "日本的超市",
+  "domains": [
+    "lifecorp.jp"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

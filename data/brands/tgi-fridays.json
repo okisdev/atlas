@@ -1,0 +1,17 @@
+{
+  "name": "TGI Fridays",
+  "zh": "星期五餐厅",
+  "zhHant": "星期五餐廳",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "美国的餐厅",
+  "domains": [
+    "tgifridays.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^TGI ?F"
+  ]
+}

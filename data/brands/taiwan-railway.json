@@ -1,0 +1,20 @@
+{
+  "name": "Taiwan Railway",
+  "zh": "台湾铁路",
+  "zhHant": "臺灣鐵路",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "台铁",
+  "aliases": [
+    "台铁"
+  ],
+  "domains": [
+    "railway.gov.tw"
+  ],
+  "regions": [
+    "tw"
+  ],
+  "statements": [
+    "^TRA TW"
+  ]
+}

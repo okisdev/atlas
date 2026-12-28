@@ -1,0 +1,14 @@
+{
+  "name": "Wealthfront",
+  "zh": "Wealthfront",
+  "zhHant": "Wealthfront",
+  "category": "finance",
+  "type": "fund",
+  "about": "智能投顾",
+  "domains": [
+    "wealthfront.com"
+  ],
+  "statements": [
+    "^WEALTHFRONT\\b"
+  ]
+}

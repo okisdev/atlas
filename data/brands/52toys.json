@@ -1,0 +1,14 @@
+{
+  "name": "52TOYS",
+  "zh": "52TOYS",
+  "zhHant": "52TOYS",
+  "category": "shopping",
+  "type": "toys",
+  "about": "潮玩",
+  "domains": [
+    "52toys.com"
+  ],
+  "statements": [
+    "^52 ?TOYS"
+  ]
+}

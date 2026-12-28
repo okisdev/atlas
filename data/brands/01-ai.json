@@ -1,0 +1,15 @@
+{
+  "name": "01.AI",
+  "zh": "零一万物",
+  "zhHant": "零一萬物",
+  "category": "ai",
+  "type": "ai",
+  "about": "大模型",
+  "domains": [
+    "01.ai",
+    "lingyiwanwu.com"
+  ],
+  "statements": [
+    "^零一万物"
+  ]
+}

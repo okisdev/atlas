@@ -1,0 +1,16 @@
+{
+  "name": "Airtel Madagascar",
+  "zh": "Airtel 马达加斯加",
+  "zhHant": "Airtel 馬達加斯加",
+  "owner": "airtel-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "马达加斯加的运营商",
+  "aliases": [
+    "Zain Madagascar",
+    "Celtel Madagascar"
+  ],
+  "domains": [
+    "airtel.mg"
+  ]
+}

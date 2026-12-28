@@ -1,0 +1,14 @@
+{
+  "name": "People's",
+  "zh": "People's",
+  "zhHant": "People's",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "奥地利的航空公司",
+  "domains": [
+    "peoples.ch"
+  ],
+  "regions": [
+    "ch"
+  ]
+}

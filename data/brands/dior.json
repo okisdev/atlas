@@ -1,0 +1,16 @@
+{
+  "name": "Dior",
+  "zh": "迪奥",
+  "zhHant": "迪奧",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "domains": [
+    "dior.com"
+  ],
+  "statements": [
+    "^(CHRISTIAN )?DIOR\\b",
+    "^迪奥"
+  ]
+}

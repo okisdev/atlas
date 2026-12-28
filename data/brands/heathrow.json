@@ -1,0 +1,17 @@
+{
+  "name": "Heathrow Airport",
+  "zh": "希思罗机场",
+  "zhHant": "希思羅機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "英国的机场",
+  "domains": [
+    "heathrow.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^HEATHROW"
+  ]
+}

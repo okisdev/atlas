@@ -1,0 +1,17 @@
+{
+  "name": "Qingting FM",
+  "zh": "蜻蜓 FM",
+  "zhHant": "蜻蜓 FM",
+  "category": "music",
+  "type": "streaming",
+  "about": "音频",
+  "aliases": [
+    "蜻蜓FM"
+  ],
+  "domains": [
+    "qingting.fm"
+  ],
+  "statements": [
+    "^蜻蜓FM"
+  ]
+}

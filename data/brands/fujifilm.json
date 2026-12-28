@@ -1,0 +1,16 @@
+{
+  "name": "Fujifilm",
+  "zh": "富士胶片",
+  "zhHant": "富士膠片",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "相机与胶片",
+  "domains": [
+    "fujifilm.com",
+    "instax.com"
+  ],
+  "statements": [
+    "^FUJIFILM\\b",
+    "^富士胶片"
+  ]
+}

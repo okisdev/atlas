@@ -1,0 +1,15 @@
+{
+  "name": "Port Apartment",
+  "zh": "泊寓",
+  "zhHant": "泊寓",
+  "owner": "vanke",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "万科的长租公寓",
+  "domains": [
+    "inboyu.com"
+  ],
+  "statements": [
+    "^泊寓"
+  ]
+}

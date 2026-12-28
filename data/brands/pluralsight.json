@@ -1,0 +1,14 @@
+{
+  "name": "Pluralsight",
+  "zh": "Pluralsight",
+  "zhHant": "Pluralsight",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "技术课程",
+  "domains": [
+    "pluralsight.com"
+  ],
+  "statements": [
+    "^PLURALSIGHT\\b"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "WHSmith",
+  "zh": "WHSmith",
+  "zhHant": "WHSmith",
+  "category": "shopping",
+  "type": "books",
+  "about": "车站与机场的书报店",
+  "domains": [
+    "whsmith.co.uk",
+    "whsmith.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^WH ?SMITH"
+  ]
+}

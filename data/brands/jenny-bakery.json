@@ -1,0 +1,20 @@
+{
+  "name": "Jenny Bakery",
+  "zh": "珍妮曲奇",
+  "zhHant": "珍妮曲奇",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "香港的曲奇",
+  "aliases": [
+    "珍妮饼家"
+  ],
+  "domains": [
+    "jennybakery.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^JENNY BAKERY"
+  ]
+}

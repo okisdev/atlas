@@ -1,0 +1,15 @@
+{
+  "name": "Vrbo",
+  "zh": "Vrbo",
+  "zhHant": "Vrbo",
+  "owner": "expedia-group",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "度假屋预订",
+  "domains": [
+    "vrbo.com"
+  ],
+  "statements": [
+    "^VRBO"
+  ]
+}

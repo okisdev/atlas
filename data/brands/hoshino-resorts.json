@@ -1,0 +1,18 @@
+{
+  "name": "Hoshino Resorts",
+  "zh": "星野集团",
+  "zhHant": "星野集團",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "日本的度假酒店",
+  "domains": [
+    "hoshinoresorts.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^HOSHINO ?RESORTS\\b",
+    "^星野集团(?!.*(停车|车场))"
+  ]
+}

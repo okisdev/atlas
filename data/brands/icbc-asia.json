@@ -1,0 +1,11 @@
+{
+  "name": "ICBC Asia",
+  "zh": "工银亚洲",
+  "zhHant": "工銀亞洲",
+  "owner": "icbc",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "icbcasia.com"
+  ]
+}

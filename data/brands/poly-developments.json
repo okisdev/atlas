@@ -1,0 +1,15 @@
+{
+  "name": "Poly Developments",
+  "zh": "保利发展",
+  "zhHant": "保利發展",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "开发商",
+  "domains": [
+    "polycn.com"
+  ],
+  "statements": [
+    "^POLY ?DEVELOPMENTS\\b",
+    "^保利发展"
+  ]
+}

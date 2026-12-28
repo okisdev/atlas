@@ -1,0 +1,15 @@
+{
+  "name": "m:tel Montenegro",
+  "zh": "m:tel 黑山",
+  "zhHant": "m:tel 黑山",
+  "owner": "telekom-srbija",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "黑山的运营商",
+  "aliases": [
+    "m:tel Crna Gora"
+  ],
+  "domains": [
+    "mtel.me"
+  ]
+}

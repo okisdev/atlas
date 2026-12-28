@@ -1,0 +1,15 @@
+{
+  "name": "Cebu Pacific",
+  "zh": "宿务太平洋航空",
+  "zhHant": "宿霧太平洋航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "cebupacificair.com"
+  ],
+  "statements": [
+    "^CEBU ?PACIFIC\\b",
+    "^宿务太平洋航空"
+  ]
+}

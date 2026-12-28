@@ -1,0 +1,15 @@
+{
+  "name": "Benihana",
+  "zh": "红花铁板烧",
+  "zhHant": "紅花鐵板燒",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "铁板烧",
+  "domains": [
+    "benihana.com"
+  ],
+  "statements": [
+    "^BENIHANA\\b",
+    "^红花铁板烧"
+  ]
+}

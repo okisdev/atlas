@@ -1,0 +1,19 @@
+{
+  "name": "China Southern",
+  "zh": "中国南方航空",
+  "zhHant": "中國南方航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "南航",
+  "aliases": [
+    "南航",
+    "南方航空"
+  ],
+  "domains": [
+    "csair.com"
+  ],
+  "statements": [
+    "^CHINA SOUTHERN(?! (POWER|FUND))",
+    "^(中国)?南方航空"
+  ]
+}

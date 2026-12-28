@@ -1,0 +1,18 @@
+{
+  "name": "Divvy",
+  "zh": "Divvy",
+  "zhHant": "Divvy",
+  "owner": "lyft",
+  "category": "lifestyle",
+  "type": "bike-sharing",
+  "about": "芝加哥的共享单车",
+  "domains": [
+    "divvybikes.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^DIVVY"
+  ]
+}

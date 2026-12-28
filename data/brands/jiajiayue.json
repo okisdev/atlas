@@ -1,0 +1,18 @@
+{
+  "name": "Jiajiayue",
+  "zh": "家家悦",
+  "zhHant": "家家悦",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "山东的超市",
+  "domains": [
+    "jiajiayue.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^JIAJIAYUE\\b",
+    "^家家悦"
+  ]
+}

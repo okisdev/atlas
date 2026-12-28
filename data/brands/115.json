@@ -1,0 +1,17 @@
+{
+  "name": "115",
+  "zh": "115 网盘",
+  "zhHant": "115 網盤",
+  "category": "storage",
+  "type": "software",
+  "about": "网盘",
+  "aliases": [
+    "115生活"
+  ],
+  "domains": [
+    "115.com"
+  ],
+  "statements": [
+    "^115(网盘|生活|科技|会员)"
+  ]
+}

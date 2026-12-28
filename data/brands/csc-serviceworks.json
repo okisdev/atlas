@@ -1,0 +1,17 @@
+{
+  "name": "CSC ServiceWorks",
+  "zh": "CSC ServiceWorks",
+  "zhHant": "CSC ServiceWorks",
+  "category": "shopping",
+  "type": "vending",
+  "about": "投币洗衣",
+  "aliases": [
+    "CSC GO"
+  ],
+  "domains": [
+    "cscsw.com"
+  ],
+  "statements": [
+    "^CSC SERV"
+  ]
+}

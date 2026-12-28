@@ -1,0 +1,14 @@
+{
+  "name": "Shanbay",
+  "zh": "扇贝",
+  "zhHant": "扇貝",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "背单词",
+  "domains": [
+    "shanbay.com"
+  ],
+  "statements": [
+    "^扇贝"
+  ]
+}

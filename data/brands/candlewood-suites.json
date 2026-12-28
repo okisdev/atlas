@@ -1,0 +1,15 @@
+{
+  "name": "Candlewood Suites",
+  "zh": "Candlewood Suites",
+  "zhHant": "Candlewood Suites",
+  "owner": "ihg",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "洲际旗下的长住酒店",
+  "domains": [
+    "candlewoodsuites.com"
+  ],
+  "statements": [
+    "^CANDLEWOOD ?SUITES\\b"
+  ]
+}

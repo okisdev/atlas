@@ -1,0 +1,17 @@
+{
+  "name": "Equinox",
+  "zh": "Equinox",
+  "zhHant": "Equinox",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "美国的高级健身房",
+  "domains": [
+    "equinox.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^EQUINOX\\b"
+  ]
+}

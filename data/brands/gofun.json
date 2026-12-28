@@ -1,0 +1,14 @@
+{
+  "name": "GoFun",
+  "zh": "GoFun 出行",
+  "zhHant": "GoFun 出行",
+  "category": "lifestyle",
+  "type": "car-rental",
+  "about": "共享汽车",
+  "domains": [
+    "shouqiev.com"
+  ],
+  "statements": [
+    "^GOFUN\\b"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Prisma",
+  "zh": "Prisma",
+  "zhHant": "Prisma",
+  "category": "developer",
+  "type": "software",
+  "about": "数据库工具",
+  "domains": [
+    "prisma.io"
+  ]
+}

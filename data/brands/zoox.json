@@ -1,0 +1,15 @@
+{
+  "name": "Zoox",
+  "zh": "Zoox",
+  "zhHant": "Zoox",
+  "owner": "amazon",
+  "category": "lifestyle",
+  "type": "ride-hailing",
+  "about": "自动驾驶出租车",
+  "domains": [
+    "zoox.com"
+  ],
+  "statements": [
+    "^ZOOX"
+  ]
+}

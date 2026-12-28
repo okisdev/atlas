@@ -1,0 +1,17 @@
+{
+  "name": "Youku",
+  "zh": "优酷",
+  "zhHant": "優酷",
+  "owner": "alibaba",
+  "category": "video",
+  "type": "streaming",
+  "about": "视频会员",
+  "domains": [
+    "soku.com",
+    "ykimg.com",
+    "youku.com"
+  ],
+  "statements": [
+    "^优酷"
+  ]
+}

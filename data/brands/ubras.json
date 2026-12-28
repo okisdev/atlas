@@ -1,0 +1,11 @@
+{
+  "name": "Ubras",
+  "zh": "Ubras",
+  "zhHant": "Ubras",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣",
+  "statements": [
+    "^UBRAS"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Ping An",
+  "zh": "平安",
+  "zhHant": "平安",
+  "owner": "ping-an",
+  "category": "finance",
+  "type": "insurance",
+  "about": "保险、银行和金融服务",
+  "domains": [
+    "orangebank.com.cn",
+    "paxdn.com",
+    "pingan.com",
+    "pingan.com.cn",
+    "sdb.com.cn"
+  ],
+  "statements": [
+    "平安财产保险",
+    "^平安保险",
+    "^平安产险"
+  ]
+}

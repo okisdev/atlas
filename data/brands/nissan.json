@@ -1,0 +1,20 @@
+{
+  "name": "Nissan",
+  "zh": "日产",
+  "zhHant": "日產",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "nissan-global.com",
+    "nissan.com.cn",
+    "nissanusa.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^NISSAN\\b",
+    "^东风日产"
+  ]
+}

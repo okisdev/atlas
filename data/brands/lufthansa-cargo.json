@@ -1,0 +1,11 @@
+{
+  "name": "Lufthansa Cargo",
+  "zh": "汉莎货运航空",
+  "zhHant": "漢莎貨運航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "德国的货运航空公司",
+  "domains": [
+    "lufthansa-cargo.com"
+  ]
+}

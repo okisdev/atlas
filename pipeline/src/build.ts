@@ -2,9 +2,10 @@ import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync
 import { dirname, join, relative, sep } from 'node:path';
 import { loadSource } from './load.ts';
 import { openTable, type Snapshot } from './networks/snapshot.ts';
-import { data, dist } from './paths.ts';
+import { data, page, published } from './paths.ts';
 import { buildArtifacts } from './publish/artifacts.ts';
 import { buildNetworks } from './publish/networks.ts';
+import { buildPage } from './publish/page.ts';
 
 type Files = Map<string, string | Buffer>;
 
@@ -34,21 +35,27 @@ export function staleFiles(directory: string, files: Files) {
 
 async function build(check: boolean) {
   const source = loadSource(data);
-  const snapshot: Snapshot = JSON.parse(readFileSync(join(data, 'networks/snapshot.json'), 'utf8'));
+  const snapshot: Snapshot = JSON.parse(readFileSync(join(data, 'generated/networks/snapshot.json'), 'utf8'));
   const [country, network] = await Promise.all([openTable(snapshot, 'country'), openTable(snapshot, 'network')]);
   const files: Files = new Map([...buildArtifacts(source), ...buildNetworks(source, { country, network })]);
+  const pageText = JSON.stringify(buildPage(source, files));
   if (check) {
-    const stale = staleFiles(dist, files);
+    const stale = staleFiles(published, files).map((path) => `latest/${path}`);
+    if (!existsSync(page) || readFileSync(page, 'utf8') !== pageText) stale.push('page.json');
     for (const path of stale) console.error(`out of date: dist/${path}`);
     if (stale.length) throw new Error('Rebuild dist/ with pnpm build.');
-  } else writeFiles(dist, files);
-
-  if (source.unclassified.length) {
-    console.log(`Names in service lists that no service claims (${source.unclassified.length}):`);
-    for (const name of source.unclassified) console.log(`  ${name}`);
+  } else {
+    writeFiles(published, files);
+    writeFileSync(page, pageText);
   }
-  const { owners, services } = source.catalog;
-  console.log(`${source.lists.length} lists, ${services.length} services, ${owners.length} owners, ${source.domainCount} domains, ${files.size} files.`);
+
+  const { lists, unclassified } = source.routing;
+  if (unclassified.length) {
+    console.log(`Names in service lists that no brand claims (${unclassified.length}):`);
+    for (const name of unclassified) console.log(`  ${name}`);
+  }
+  const { owners, brands } = source.directory;
+  console.log(`${lists.length} lists, ${brands.length} brands, ${owners.length} owners, ${brands.flatMap(({ domains }) => domains).length} domains, ${files.size} files.`);
 }
 
 if (import.meta.main) {

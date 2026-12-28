@@ -1,0 +1,17 @@
+{
+  "name": "Vatti",
+  "zh": "华帝",
+  "zhHant": "華帝",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "厨房电器",
+  "domains": [
+    "vatti.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^华帝(官方|股份)"
+  ]
+}

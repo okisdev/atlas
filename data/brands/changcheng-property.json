@@ -1,0 +1,15 @@
+{
+  "name": "Changcheng Property",
+  "zh": "长城物业",
+  "zhHant": "長城物業",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业服务",
+  "domains": [
+    "cc-pm.com"
+  ],
+  "statements": [
+    "^CHANGCHENG ?PROPERTY\\b",
+    "^长城物业"
+  ]
+}

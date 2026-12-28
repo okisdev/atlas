@@ -1,0 +1,14 @@
+{
+  "name": "Primark",
+  "zh": "普利马克",
+  "zhHant": "普利馬克",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "平价服装",
+  "domains": [
+    "primark.com"
+  ],
+  "statements": [
+    "^PRIMARK"
+  ]
+}

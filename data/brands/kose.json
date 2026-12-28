@@ -1,0 +1,17 @@
+{
+  "name": "KOSÉ",
+  "zh": "高丝",
+  "zhHant": "高絲",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美妆",
+  "domains": [
+    "kose.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^高丝(化妆|官方)"
+  ]
+}

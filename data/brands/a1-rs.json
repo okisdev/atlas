@@ -1,0 +1,16 @@
+{
+  "name": "A1 Serbia",
+  "zh": "A1 塞尔维亚",
+  "zhHant": "A1 塞爾維亞",
+  "owner": "a1-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "塞尔维亚的运营商",
+  "aliases": [
+    "A1 Srbija",
+    "Vip mobile"
+  ],
+  "domains": [
+    "a1.rs"
+  ]
+}

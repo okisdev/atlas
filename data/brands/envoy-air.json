@@ -1,0 +1,11 @@
+{
+  "name": "Envoy Air",
+  "zh": "Envoy Air",
+  "zhHant": "Envoy Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "美国的航空公司",
+  "domains": [
+    "envoyair.com"
+  ]
+}

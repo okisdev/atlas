@@ -1,0 +1,11 @@
+{
+  "name": "Shudder",
+  "zh": "Shudder",
+  "zhHant": "Shudder",
+  "category": "video",
+  "type": "streaming",
+  "about": "恐怖片",
+  "domains": [
+    "shudder.com"
+  ]
+}

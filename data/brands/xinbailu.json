@@ -1,0 +1,15 @@
+{
+  "name": "New White Deer",
+  "zh": "新白鹿",
+  "zhHant": "新白鹿",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "杭帮菜",
+  "domains": [
+    "xinbailu.com"
+  ],
+  "statements": [
+    "^NEW ?WHITE ?DEER\\b",
+    "^新白鹿"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "GiGO",
+  "zh": "GiGO",
+  "zhHant": "GiGO",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "日本的街机",
+  "domains": [
+    "gendagigo.jp",
+    "tempo.gendagigo.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^GIGO\\b"
+  ]
+}

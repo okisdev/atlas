@@ -1,0 +1,17 @@
+{
+  "name": "BYD",
+  "zh": "比亚迪",
+  "zhHant": "比亞迪",
+  "owner": "byd-group",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "电动车",
+  "domains": [
+    "byd.com",
+    "bydauto.com.cn"
+  ],
+  "statements": [
+    "^比亚迪(汽车|股份|官方)",
+    "^BYD\\b"
+  ]
+}

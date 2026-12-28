@@ -1,0 +1,15 @@
+{
+  "name": "Longfor",
+  "zh": "龙湖",
+  "zhHant": "龍湖",
+  "owner": "longfor",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "开发商",
+  "domains": [
+    "longfor.com"
+  ],
+  "statements": [
+    "^龙湖(地产|集团)"
+  ]
+}

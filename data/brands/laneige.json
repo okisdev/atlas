@@ -1,0 +1,15 @@
+{
+  "name": "Laneige",
+  "zh": "兰芝",
+  "zhHant": "蘭芝",
+  "owner": "amorepacific",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "laneige.com"
+  ],
+  "statements": [
+    "^LANEIGE"
+  ]
+}

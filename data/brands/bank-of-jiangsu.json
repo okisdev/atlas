@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Jiangsu",
+  "zh": "江苏银行",
+  "zhHant": "江蘇銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "jsbchina.cn"
+  ],
+  "statements": [
+    "^BANK ?OF ?JIANGSU\\b",
+    "^江苏银行"
+  ]
+}

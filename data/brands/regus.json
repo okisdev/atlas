@@ -1,0 +1,14 @@
+{
+  "name": "Regus",
+  "zh": "雷格斯",
+  "zhHant": "雷格斯",
+  "category": "lifestyle",
+  "type": "rental",
+  "about": "共享办公",
+  "domains": [
+    "regus.com"
+  ],
+  "statements": [
+    "^REGUS\\b"
+  ]
+}

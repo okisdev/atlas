@@ -1,0 +1,15 @@
+{
+  "name": "Generali",
+  "zh": "忠意保险",
+  "zhHant": "忠意保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "保险",
+  "domains": [
+    "generali.com"
+  ],
+  "statements": [
+    "^GENERALI\\b",
+    "^忠意保险"
+  ]
+}

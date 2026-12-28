@@ -1,0 +1,17 @@
+{
+  "name": "Ace Hardware",
+  "zh": "Ace Hardware",
+  "zhHant": "Ace Hardware",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "美国的五金店",
+  "domains": [
+    "acehardware.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^ACE ?HARDWARE\\b"
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "name": "CPIC",
+  "zh": "中国太平洋保险",
+  "zhHant": "中國太平洋保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "车险和人身保险",
+  "aliases": [
+    "太平洋保险",
+    "太保"
+  ],
+  "domains": [
+    "cpic.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^(中国)?太平洋(保险|产险|财产|人寿)"
+  ]
+}

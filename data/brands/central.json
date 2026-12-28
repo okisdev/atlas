@@ -1,0 +1,15 @@
+{
+  "name": "Central",
+  "zh": "尚泰百货",
+  "zhHant": "尚泰百貨",
+  "category": "shopping",
+  "type": "mall",
+  "about": "泰国的百货",
+  "domains": [
+    "central.co.th",
+    "centralretail.com"
+  ],
+  "regions": [
+    "th"
+  ]
+}

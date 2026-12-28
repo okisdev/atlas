@@ -1,0 +1,11 @@
+{
+  "name": "China Minsheng Bank",
+  "zh": "民生银行",
+  "zhHant": "民生銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "cmbc.cn",
+    "cmbc.com.cn"
+  ]
+}

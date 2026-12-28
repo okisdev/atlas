@@ -1,0 +1,14 @@
+{
+  "name": "Union Hospital Hong Kong",
+  "zh": "仁安医院",
+  "zhHant": "仁安醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "香港的私立医院",
+  "domains": [
+    "union.org"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Gentle Monster",
+  "zh": "Gentle Monster",
+  "zhHant": "Gentle Monster",
+  "category": "shopping",
+  "type": "eyewear",
+  "about": "韩国的眼镜",
+  "domains": [
+    "gentlemonster.com"
+  ],
+  "regions": [
+    "kr"
+  ],
+  "statements": [
+    "^GENTLE ?MONSTER\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Postman",
+  "zh": "Postman",
+  "zhHant": "Postman",
+  "category": "developer",
+  "type": "software",
+  "about": "接口调试",
+  "domains": [
+    "getpostman.com",
+    "postman.com"
+  ],
+  "statements": [
+    "^POSTMAN"
+  ]
+}

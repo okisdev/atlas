@@ -1,0 +1,24 @@
+{
+  "name": "WPS Office",
+  "zh": "金山办公",
+  "zhHant": "金山辦公",
+  "category": "productivity",
+  "type": "software",
+  "about": "办公软件",
+  "aliases": [
+    "WPS",
+    "金山WPS"
+  ],
+  "domains": [
+    "wps.cn",
+    "wps.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^WPS\\b",
+    "^金山(WPS|办公)",
+    "金山WPS"
+  ]
+}

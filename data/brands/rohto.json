@@ -1,0 +1,15 @@
+{
+  "name": "Rohto",
+  "zh": "乐敦",
+  "zhHant": "樂敦",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "肌研与眼药水",
+  "domains": [
+    "rohto.co.jp",
+    "rohto.com"
+  ],
+  "regions": [
+    "jp"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "JPush",
+  "zh": "极光推送",
+  "zhHant": "極光推送",
+  "category": "platform",
+  "domains": [
+    "jpush.cn",
+    "jpush.io"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

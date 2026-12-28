@@ -1,0 +1,11 @@
+{
+  "name": "IrAero",
+  "zh": "伊尔库茨克航空",
+  "zhHant": "伊爾庫茨克航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "俄罗斯的航空公司",
+  "domains": [
+    "iraero.ru"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "SWISS",
+  "zh": "瑞士国际航空",
+  "zhHant": "瑞士國際航空",
+  "owner": "lufthansa-group",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "swiss.com"
+  ],
+  "statements": [
+    "^SWISS (INT|AIR)"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Forever Bicycles",
+  "zh": "永久自行车",
+  "zhHant": "永久自行車",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "自行车",
+  "domains": [
+    "cnforever.com"
+  ],
+  "statements": [
+    "^FOREVER ?BICYCLES\\b",
+    "^永久自行车"
+  ]
+}

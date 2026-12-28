@@ -1,0 +1,17 @@
+{
+  "name": "TWG Tea",
+  "zh": "TWG Tea",
+  "zhHant": "TWG Tea",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "新加坡的茶",
+  "domains": [
+    "twgtea.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^TWG ?TEA\\b"
+  ]
+}

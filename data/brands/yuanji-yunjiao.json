@@ -1,0 +1,12 @@
+{
+  "name": "Yuanji Yunjiao",
+  "zh": "袁记云饺",
+  "zhHant": "袁記雲餃",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "云吞饺子",
+  "statements": [
+    "^YUANJI ?YUNJIAO\\b",
+    "^袁记云饺"
+  ]
+}

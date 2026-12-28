@@ -1,0 +1,17 @@
+{
+  "name": "Odakyu",
+  "zh": "小田急",
+  "zhHant": "小田急",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "日本的私铁",
+  "domains": [
+    "odakyu.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ODAKYU"
+  ]
+}

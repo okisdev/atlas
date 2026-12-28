@@ -1,0 +1,18 @@
+{
+  "name": "Wing On",
+  "zh": "永安百货",
+  "zhHant": "永安百貨",
+  "category": "shopping",
+  "type": "mall",
+  "about": "香港的百货",
+  "domains": [
+    "wingon.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^WING ON DEPT",
+    "^永安百货(?!.*(停车|车场))"
+  ]
+}

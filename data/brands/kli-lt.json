@@ -1,0 +1,14 @@
+{
+  "name": "KLI",
+  "zh": "KLI",
+  "zhHant": "KLI",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "立陶宛的宽带",
+  "aliases": [
+    "Besmegeniai"
+  ],
+  "domains": [
+    "kli.lt"
+  ]
+}

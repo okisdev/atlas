@@ -1,0 +1,14 @@
+{
+  "name": "HeyGen",
+  "zh": "HeyGen",
+  "zhHant": "HeyGen",
+  "category": "ai",
+  "type": "ai",
+  "about": "数字人",
+  "domains": [
+    "heygen.com"
+  ],
+  "statements": [
+    "^HEYGEN"
+  ]
+}

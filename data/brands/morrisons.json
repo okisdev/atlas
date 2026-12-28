@@ -1,0 +1,17 @@
+{
+  "name": "Morrisons",
+  "zh": "Morrisons",
+  "zhHant": "Morrisons",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "英国的超市",
+  "domains": [
+    "morrisons.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^MORRISONS\\b"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "FlyOne",
+  "zh": "FlyOne",
+  "zhHant": "FlyOne",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "摩尔多瓦的航空公司",
+  "domains": [
+    "flyone.aero"
+  ]
+}

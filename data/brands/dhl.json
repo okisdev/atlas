@@ -1,0 +1,14 @@
+{
+  "name": "DHL",
+  "zh": "敦豪",
+  "zhHant": "敦豪",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "国际快递",
+  "domains": [
+    "dhl.com"
+  ],
+  "statements": [
+    "^DHL\\b"
+  ]
+}

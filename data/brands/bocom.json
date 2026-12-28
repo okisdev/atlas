@@ -1,0 +1,11 @@
+{
+  "name": "Bank of Communications",
+  "zh": "交通银行",
+  "zhHant": "交通銀行",
+  "owner": "bocom",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bankcomm.com"
+  ]
+}

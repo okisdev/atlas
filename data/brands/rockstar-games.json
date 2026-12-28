@@ -1,0 +1,15 @@
+{
+  "name": "Rockstar Games",
+  "zh": "Rockstar Games",
+  "zhHant": "Rockstar Games",
+  "owner": "take-two",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "GTA 的开发商",
+  "domains": [
+    "rockstargames.com"
+  ],
+  "statements": [
+    "^ROCKSTAR GAMES"
+  ]
+}

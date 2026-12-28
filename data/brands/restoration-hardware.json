@@ -1,0 +1,20 @@
+{
+  "name": "RH",
+  "zh": "RH 家居",
+  "zhHant": "RH 家居",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "美国的家具",
+  "aliases": [
+    "Restoration Hardware"
+  ],
+  "domains": [
+    "rh.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^(RH|RESTORATION HARDWARE)$"
+  ]
+}

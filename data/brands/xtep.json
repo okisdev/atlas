@@ -1,0 +1,19 @@
+{
+  "name": "Xtep",
+  "zh": "特步",
+  "zhHant": "特步",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋",
+  "domains": [
+    "xtep.com",
+    "xtep.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^XTEP",
+    "^特步(中国|官方)"
+  ]
+}

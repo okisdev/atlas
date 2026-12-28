@@ -1,0 +1,14 @@
+{
+  "name": "Cold Stone Creamery",
+  "zh": "酷圣石",
+  "zhHant": "酷聖石",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "冰淇淋",
+  "domains": [
+    "coldstonecreamery.com"
+  ],
+  "statements": [
+    "^COLD ?STONE"
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "name": "Kimpton",
+  "zh": "金普顿酒店",
+  "zhHant": "金普頓酒店",
+  "owner": "ihg",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "洲际旗下的精品酒店",
+  "domains": [
+    "kimptonhotels.com"
+  ],
+  "statements": [
+    "^KIMPTON\\b",
+    "^金普顿酒店(?!.*(停车|车场))"
+  ]
+}

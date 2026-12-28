@@ -1,0 +1,15 @@
+{
+  "name": "OceanLink",
+  "zh": "OceanLink",
+  "zhHant": "OceanLink",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "基里巴斯的运营商",
+  "aliases": [
+    "OceanCell",
+    "OceanNet"
+  ],
+  "domains": [
+    "oceanlink.ki"
+  ]
+}

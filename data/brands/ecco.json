@@ -1,0 +1,14 @@
+{
+  "name": "ECCO",
+  "zh": "爱步",
+  "zhHant": "愛步",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "皮鞋",
+  "domains": [
+    "ecco.com"
+  ],
+  "statements": [
+    "^ECCO\\b"
+  ]
+}

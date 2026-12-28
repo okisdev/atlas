@@ -1,0 +1,15 @@
+{
+  "name": "Xianfeng Fruit",
+  "zh": "鲜丰水果",
+  "zhHant": "鮮豐水果",
+  "category": "shopping",
+  "type": "fresh-food",
+  "about": "水果连锁",
+  "domains": [
+    "xianfengsg.com"
+  ],
+  "statements": [
+    "^XIANFENG ?FRUIT\\b",
+    "^鲜丰水果"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Viking",
+  "zh": "维京游轮",
+  "zhHant": "維京遊輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "vikingcruises.com",
+    "vikingrivercruises.com"
+  ],
+  "statements": [
+    "^VIKING (RIVER|CRUIS|OCEAN)"
+  ]
+}

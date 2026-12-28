@@ -1,0 +1,16 @@
+{
+  "name": "Batik Air",
+  "zh": "巴迪航空",
+  "zhHant": "巴迪航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "batikair.com",
+    "batikair.com.my"
+  ],
+  "statements": [
+    "^BATIK ?AIR\\b",
+    "^巴迪航空"
+  ]
+}

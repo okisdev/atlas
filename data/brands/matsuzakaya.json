@@ -1,0 +1,18 @@
+{
+  "name": "Matsuzakaya",
+  "zh": "松坂屋",
+  "zhHant": "松坂屋",
+  "category": "shopping",
+  "type": "mall",
+  "about": "日本的百货",
+  "domains": [
+    "matsuzakaya.co.jp"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^MATSUZAKAYA\\b",
+    "^松坂屋(?!.*(停车|车场))"
+  ]
+}

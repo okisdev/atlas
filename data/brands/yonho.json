@@ -1,0 +1,14 @@
+{
+  "name": "Yonho",
+  "zh": "永和豆浆",
+  "zhHant": "永和豆漿",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "早餐",
+  "domains": [
+    "yonho.com"
+  ],
+  "statements": [
+    "^永和豆浆"
+  ]
+}

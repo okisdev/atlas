@@ -1,0 +1,14 @@
+{
+  "name": "iTSCOM",
+  "zh": "iTSCOM",
+  "zhHant": "iTSCOM",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的虚拟运营商",
+  "aliases": [
+    "its communications"
+  ],
+  "domains": [
+    "itscom.co.jp"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Takeda",
+  "zh": "武田制药",
+  "zhHant": "武田製藥",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "医药",
+  "domains": [
+    "takeda.com"
+  ],
+  "statements": [
+    "^武田制药"
+  ]
+}

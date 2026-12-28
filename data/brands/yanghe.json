@@ -1,0 +1,14 @@
+{
+  "name": "Yanghe",
+  "zh": "洋河股份",
+  "zhHant": "洋河股份",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "白酒",
+  "domains": [
+    "chinayanghe.com"
+  ],
+  "statements": [
+    "^洋河(股份|酒)"
+  ]
+}

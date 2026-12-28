@@ -1,0 +1,14 @@
+{
+  "name": "Beyond Meat",
+  "zh": "Beyond Meat",
+  "zhHant": "Beyond Meat",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "植物肉",
+  "domains": [
+    "beyondmeat.com"
+  ],
+  "statements": [
+    "^BEYOND ?MEAT\\b"
+  ]
+}

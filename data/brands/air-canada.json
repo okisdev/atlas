@@ -1,0 +1,16 @@
+{
+  "name": "Air Canada",
+  "zh": "加拿大航空",
+  "zhHant": "加拿大航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "aircanada.com",
+    "flyjazz.ca"
+  ],
+  "statements": [
+    "^AIR ?CANADA\\b",
+    "^加拿大航空"
+  ]
+}

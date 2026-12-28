@@ -1,0 +1,17 @@
+{
+  "name": "Thomann",
+  "zh": "Thomann",
+  "zhHant": "Thomann",
+  "category": "shopping",
+  "type": "instruments",
+  "about": "德国的乐器店",
+  "domains": [
+    "thomann.de"
+  ],
+  "regions": [
+    "de"
+  ],
+  "statements": [
+    "^THOMANN\\b"
+  ]
+}

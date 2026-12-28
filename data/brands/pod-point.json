@@ -1,0 +1,17 @@
+{
+  "name": "Pod Point",
+  "zh": "Pod Point",
+  "zhHant": "Pod Point",
+  "category": "lifestyle",
+  "type": "charging",
+  "about": "英国的充电站",
+  "domains": [
+    "pod-point.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^POD ?POINT\\b"
+  ]
+}

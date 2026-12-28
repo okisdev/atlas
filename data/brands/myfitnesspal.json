@@ -1,0 +1,14 @@
+{
+  "name": "MyFitnessPal",
+  "zh": "MyFitnessPal",
+  "zhHant": "MyFitnessPal",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "饮食记录",
+  "domains": [
+    "myfitnesspal.com"
+  ],
+  "statements": [
+    "^MYFITNESSPAL\\b"
+  ]
+}

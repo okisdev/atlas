@@ -1,0 +1,15 @@
+{
+  "name": "Maison Margiela",
+  "zh": "梅森马吉拉",
+  "zhHant": "梅森馬吉拉",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "服装",
+  "domains": [
+    "maisonmargiela.com"
+  ],
+  "statements": [
+    "^MAISON ?MARGIELA\\b",
+    "^梅森马吉拉"
+  ]
+}

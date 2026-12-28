@@ -1,0 +1,12 @@
+{
+  "name": "Synology",
+  "zh": "群晖",
+  "zhHant": "群暉",
+  "category": "storage",
+  "type": "electronics",
+  "domains": [
+    "synology.com",
+    "synologydownload.com",
+    "synologyupdate.com"
+  ]
+}

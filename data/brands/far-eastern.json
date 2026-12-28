@@ -1,0 +1,18 @@
+{
+  "name": "Far Eastern Department Stores",
+  "zh": "远东百货",
+  "zhHant": "遠東百貨",
+  "category": "shopping",
+  "type": "mall",
+  "about": "台湾的百货",
+  "domains": [
+    "feds.com.tw"
+  ],
+  "regions": [
+    "tw"
+  ],
+  "statements": [
+    "^FAR ?EASTERN ?DEPARTMENT ?STORES\\b",
+    "^远东百货(?!.*(停车|车场))"
+  ]
+}

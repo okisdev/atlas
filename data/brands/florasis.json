@@ -1,0 +1,15 @@
+{
+  "name": "Florasis",
+  "zh": "花西子",
+  "zhHant": "花西子",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "彩妆",
+  "domains": [
+    "florasis.com",
+    "huaxizi.com"
+  ],
+  "statements": [
+    "^花西子"
+  ]
+}

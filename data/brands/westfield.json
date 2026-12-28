@@ -1,0 +1,14 @@
+{
+  "name": "Westfield",
+  "zh": "Westfield",
+  "zhHant": "Westfield",
+  "category": "shopping",
+  "type": "mall",
+  "about": "商场",
+  "domains": [
+    "westfield.com"
+  ],
+  "statements": [
+    "^WESTFIELD (VAL|CEN|UTC|LON)"
+  ]
+}

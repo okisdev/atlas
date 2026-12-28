@@ -1,0 +1,14 @@
+{
+  "name": "Brompton",
+  "zh": "小布",
+  "zhHant": "小布",
+  "category": "shopping",
+  "type": "motorcycle",
+  "about": "折叠车",
+  "domains": [
+    "brompton.com"
+  ],
+  "statements": [
+    "^BROMPTON BIC"
+  ]
+}

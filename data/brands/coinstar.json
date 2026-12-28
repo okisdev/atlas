@@ -1,0 +1,14 @@
+{
+  "name": "Coinstar",
+  "zh": "Coinstar",
+  "zhHant": "Coinstar",
+  "category": "shopping",
+  "type": "vending",
+  "about": "硬币兑换",
+  "domains": [
+    "coinstar.com"
+  ],
+  "statements": [
+    "^COINSTAR"
+  ]
+}

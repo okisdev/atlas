@@ -1,0 +1,19 @@
+{
+  "name": "Salomon",
+  "zh": "萨洛蒙",
+  "zhHant": "薩洛蒙",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "越野鞋",
+  "domains": [
+    "salomon.cn",
+    "salomon.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SALOMON (SPORT|STORE|HK|USA)",
+    "^萨洛蒙"
+  ]
+}

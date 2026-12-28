@@ -1,0 +1,17 @@
+{
+  "name": "Lemonade",
+  "zh": "Lemonade",
+  "zhHant": "Lemonade",
+  "category": "finance",
+  "type": "insurance",
+  "about": "美国的租客险和宠物险",
+  "domains": [
+    "lemonade.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^LEMONADE INS"
+  ]
+}

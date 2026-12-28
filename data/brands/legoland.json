@@ -1,0 +1,16 @@
+{
+  "name": "LEGOLAND",
+  "zh": "乐高乐园",
+  "zhHant": "樂高樂園",
+  "owner": "merlin",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "主题乐园",
+  "domains": [
+    "legoland.com"
+  ],
+  "statements": [
+    "^LEGOLAND",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*乐高乐园"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Miro",
+  "zh": "Miro",
+  "zhHant": "Miro",
+  "category": "productivity",
+  "type": "software",
+  "about": "白板",
+  "domains": [
+    "miro.com"
+  ],
+  "statements": [
+    "^MIRO\\.COM"
+  ]
+}

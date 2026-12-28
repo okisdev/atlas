@@ -1,0 +1,14 @@
+{
+  "name": "Peatix",
+  "zh": "Peatix",
+  "zhHant": "Peatix",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "活动报名",
+  "domains": [
+    "peatix.com"
+  ],
+  "statements": [
+    "^PEATIX"
+  ]
+}

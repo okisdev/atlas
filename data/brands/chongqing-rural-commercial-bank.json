@@ -1,0 +1,14 @@
+{
+  "name": "Chongqing Rural Commercial Bank",
+  "zh": "重庆农商银行",
+  "zhHant": "重慶農商銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "cqrcb.com"
+  ],
+  "statements": [
+    "^CHONGQING ?RURAL ?COMMERCIAL ?BANK\\b",
+    "^重庆农商银行"
+  ]
+}

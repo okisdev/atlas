@@ -1,0 +1,17 @@
+{
+  "name": "Tom Ford",
+  "zh": "汤姆福特",
+  "zhHant": "湯姆福特",
+  "owner": "estee-lauder-companies",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "美妆与服装",
+  "domains": [
+    "tomford.com",
+    "tomfordbeauty.com"
+  ],
+  "statements": [
+    "^TOM ?FORD\\b",
+    "^汤姆福特"
+  ]
+}

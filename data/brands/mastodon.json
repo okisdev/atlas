@@ -1,0 +1,12 @@
+{
+  "name": "Mastodon",
+  "zh": "Mastodon",
+  "zhHant": "Mastodon",
+  "category": "social",
+  "type": "social",
+  "about": "去中心化社交",
+  "domains": [
+    "joinmastodon.org",
+    "mastodon.social"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Proya",
+  "zh": "珀莱雅",
+  "zhHant": "珀萊雅",
+  "category": "shopping",
+  "type": "health-beauty",
+  "about": "护肤",
+  "domains": [
+    "proya.com"
+  ],
+  "statements": [
+    "^珀莱雅"
+  ]
+}

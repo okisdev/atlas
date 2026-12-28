@@ -1,0 +1,14 @@
+{
+  "name": "MetaMask",
+  "zh": "小狐狸钱包",
+  "zhHant": "小狐狸錢包",
+  "category": "finance",
+  "type": "crypto",
+  "about": "钱包",
+  "domains": [
+    "metamask.io"
+  ],
+  "statements": [
+    "^METAMASK"
+  ]
+}

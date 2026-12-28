@@ -1,0 +1,17 @@
+{
+  "name": "San Diego Gas & Electric",
+  "zh": "San Diego Gas & Electric",
+  "zhHant": "San Diego Gas & Electric",
+  "category": "lifestyle",
+  "type": "utility",
+  "about": "美国圣地亚哥的电力",
+  "domains": [
+    "sdge.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SDG&?E"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Goodnotes",
+  "zh": "Goodnotes",
+  "zhHant": "Goodnotes",
+  "category": "productivity",
+  "type": "software",
+  "about": "手写笔记",
+  "domains": [
+    "goodnotes.com"
+  ],
+  "statements": [
+    "^GOODNOTES"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Wag!",
+  "zh": "Wag!",
+  "zhHant": "Wag!",
+  "category": "shopping",
+  "type": "pet",
+  "about": "遛狗",
+  "domains": [
+    "wagwalking.com"
+  ],
+  "statements": [
+    "^WAG ?(WALK|LABS)"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Orange",
+  "zh": "Orange",
+  "zhHant": "Orange",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "法国的运营商",
+  "domains": [
+    "orange.com",
+    "orange.fr"
+  ]
+}

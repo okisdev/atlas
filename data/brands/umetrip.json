@@ -1,0 +1,15 @@
+{
+  "name": "Umetrip",
+  "zh": "航旅纵横",
+  "zhHant": "航旅縱橫",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "航班信息",
+  "domains": [
+    "umetrip.com"
+  ],
+  "statements": [
+    "^UMETRIP\\b",
+    "^航旅纵横"
+  ]
+}

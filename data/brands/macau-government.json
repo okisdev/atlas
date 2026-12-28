@@ -1,0 +1,20 @@
+{
+  "name": "Macao SAR Government",
+  "zh": "澳门特区政府",
+  "zhHant": "澳門特區政府",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "澳门的政务",
+  "aliases": [
+    "澳门政府"
+  ],
+  "domains": [
+    "gov.mo"
+  ],
+  "regions": [
+    "mo"
+  ],
+  "statements": [
+    "^澳门(特区政府|特别行政区)"
+  ]
+}

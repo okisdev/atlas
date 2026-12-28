@@ -1,0 +1,9 @@
+{
+  "lists": {
+    "Library/Platforms/Alibaba.list": [
+      "DOMAIN-SUFFIX,alipay.com",
+      "DOMAIN-SUFFIX,alipay.com.cn",
+      "DOMAIN-SUFFIX,alipayobjects.com"
+    ]
+  }
+}

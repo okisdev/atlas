@@ -1,0 +1,16 @@
+{
+  "name": "Yinxiang Pai",
+  "zh": "网易印像派",
+  "zhHant": "網易印像派",
+  "owner": "netease",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "照片冲印",
+  "domains": [
+    "yxp.163.com"
+  ],
+  "statements": [
+    "^YINXIANG ?PAI\\b",
+    "^网易印像派"
+  ]
+}

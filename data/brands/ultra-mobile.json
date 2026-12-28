@@ -1,0 +1,15 @@
+{
+  "name": "Ultra Mobile",
+  "zh": "Ultra Mobile",
+  "zhHant": "Ultra Mobile",
+  "owner": "t-mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "美国的虚拟运营商",
+  "domains": [
+    "ultramobile.com"
+  ],
+  "statements": [
+    "^ULTRA ?MOBILE\\b"
+  ]
+}

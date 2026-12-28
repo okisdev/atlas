@@ -1,0 +1,17 @@
+{
+  "name": "iShenzhen",
+  "zh": "i 深圳",
+  "zhHant": "i 深圳",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "深圳的政务",
+  "aliases": [
+    "i深圳"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^ISHENZHEN\\b"
+  ]
+}

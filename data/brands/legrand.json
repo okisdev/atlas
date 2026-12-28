@@ -1,0 +1,19 @@
+{
+  "name": "Legrand",
+  "zh": "罗格朗",
+  "zhHant": "羅格朗",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "开关插座",
+  "domains": [
+    "legrand.com",
+    "legrand.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LEGRAND",
+    "^罗格朗"
+  ]
+}

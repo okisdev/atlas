@@ -1,0 +1,14 @@
+{
+  "name": "Al Jazeera Telecom",
+  "zh": "Al Jazeera Telecom",
+  "zhHant": "Al Jazeera Telecom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "伊拉克的宽带",
+  "aliases": [
+    "Al-Jazeera Al-Arabiya"
+  ],
+  "domains": [
+    "jt.iq"
+  ]
+}

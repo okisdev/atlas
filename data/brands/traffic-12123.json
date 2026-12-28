@@ -1,0 +1,20 @@
+{
+  "name": "Traffic Management 12123",
+  "zh": "交管 12123",
+  "zhHant": "交管 12123",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "驾照与违章",
+  "aliases": [
+    "交管12123"
+  ],
+  "domains": [
+    "122.gov.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^TRAFFIC ?MANAGEMENT ?12123\\b"
+  ]
+}

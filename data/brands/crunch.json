@@ -1,0 +1,17 @@
+{
+  "name": "Crunch Fitness",
+  "zh": "Crunch Fitness",
+  "zhHant": "Crunch Fitness",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "美国的健身房",
+  "domains": [
+    "crunch.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^CRUNCH FIT"
+  ]
+}

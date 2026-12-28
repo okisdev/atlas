@@ -1,0 +1,19 @@
+{
+  "name": "SFR Caraïbe",
+  "zh": "SFR Caraïbe",
+  "zhHant": "SFR Caraïbe",
+  "owner": "altice",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "法属圭亚那、瓜德罗普、马提尼克的运营商",
+  "aliases": [
+    "Outremer Telecom",
+    "Only"
+  ],
+  "domains": [
+    "sfrcaraibe.fr"
+  ],
+  "regions": [
+    "fr"
+  ]
+}

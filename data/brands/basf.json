@@ -1,0 +1,14 @@
+{
+  "name": "BASF",
+  "zh": "巴斯夫",
+  "zhHant": "巴斯夫",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "化工",
+  "domains": [
+    "basf.com"
+  ],
+  "statements": [
+    "^巴斯夫"
+  ]
+}

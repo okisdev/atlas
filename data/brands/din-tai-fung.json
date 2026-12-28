@@ -1,0 +1,19 @@
+{
+  "name": "Din Tai Fung",
+  "zh": "鼎泰丰",
+  "zhHant": "鼎泰豐",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "小笼包",
+  "domains": [
+    "dintaifung.com.tw",
+    "dintaifungusa.com"
+  ],
+  "regions": [
+    "tw"
+  ],
+  "statements": [
+    "^DIN TAI FUNG",
+    "^鼎泰丰"
+  ]
+}

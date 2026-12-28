@@ -1,0 +1,14 @@
+{
+  "name": "Udemy",
+  "zh": "Udemy",
+  "zhHant": "Udemy",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "在线课程",
+  "domains": [
+    "udemy.com"
+  ],
+  "statements": [
+    "^UDEMY"
+  ]
+}

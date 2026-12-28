@@ -1,0 +1,14 @@
+{
+  "name": "ToDesk",
+  "zh": "ToDesk",
+  "zhHant": "ToDesk",
+  "category": "productivity",
+  "type": "software",
+  "about": "远程控制",
+  "domains": [
+    "todesk.com"
+  ],
+  "statements": [
+    "^TODESK"
+  ]
+}

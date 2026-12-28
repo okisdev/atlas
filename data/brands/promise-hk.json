@@ -1,0 +1,18 @@
+{
+  "name": "Promise Hong Kong",
+  "zh": "邦民日本财务",
+  "zhHant": "邦民日本財務",
+  "category": "finance",
+  "type": "credit",
+  "about": "香港的私人贷款",
+  "domains": [
+    "promise.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^PROMISE ?HONG ?KONG\\b",
+    "^邦民日本财务"
+  ]
+}

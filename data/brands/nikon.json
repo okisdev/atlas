@@ -1,0 +1,19 @@
+{
+  "name": "Nikon",
+  "zh": "尼康",
+  "zhHant": "尼康",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "相机",
+  "domains": [
+    "nikon.com",
+    "nikon.com.cn",
+    "nikonusa.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^NIKON"
+  ]
+}

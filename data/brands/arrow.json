@@ -1,0 +1,17 @@
+{
+  "name": "Arrow",
+  "zh": "箭牌家居",
+  "zhHant": "箭牌家居",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "卫浴",
+  "aliases": [
+    "箭牌卫浴"
+  ],
+  "domains": [
+    "arrow-home.cn"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Paramount+",
+  "zh": "派拉蒙+",
+  "zhHant": "派拉蒙+",
+  "owner": "paramount",
+  "category": "video",
+  "type": "streaming",
+  "about": "美国的流媒体",
+  "domains": [
+    "paramountplus.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PARAMOUNT ?(\\+|PLUS)"
+  ]
+}

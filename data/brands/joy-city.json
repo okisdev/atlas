@@ -1,0 +1,17 @@
+{
+  "name": "Joy City",
+  "zh": "大悦城",
+  "zhHant": "大悅城",
+  "category": "shopping",
+  "type": "mall",
+  "about": "商场",
+  "domains": [
+    "joy-city.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^大悦城(?!.*(停车|车场))"
+  ]
+}

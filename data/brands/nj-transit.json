@@ -1,0 +1,17 @@
+{
+  "name": "NJ Transit",
+  "zh": "新泽西捷运",
+  "zhHant": "新澤西捷運",
+  "category": "lifestyle",
+  "type": "railway",
+  "about": "美国新泽西的公交铁路",
+  "domains": [
+    "njtransit.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^NJ ?TRANSIT"
+  ]
+}

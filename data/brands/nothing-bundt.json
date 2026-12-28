@@ -1,0 +1,14 @@
+{
+  "name": "Nothing Bundt Cakes",
+  "zh": "Nothing Bundt Cakes",
+  "zhHant": "Nothing Bundt Cakes",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "蛋糕",
+  "domains": [
+    "nothingbundtcakes.com"
+  ],
+  "statements": [
+    "^NOTHING ?BUNDT ?CAKES\\b"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Onitsuka Tiger",
+  "zh": "鬼塚虎",
+  "zhHant": "鬼塚虎",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "运动鞋",
+  "domains": [
+    "onitsukatiger.com"
+  ],
+  "statements": [
+    "^ONITSUKA ?TIGER\\b",
+    "^鬼塚虎"
+  ]
+}

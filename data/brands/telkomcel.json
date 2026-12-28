@@ -1,0 +1,15 @@
+{
+  "name": "Telkomcel",
+  "zh": "Telkomcel",
+  "zhHant": "Telkomcel",
+  "owner": "telkom-indonesia",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "东帝汶的运营商",
+  "aliases": [
+    "Telin Timor-Leste"
+  ],
+  "domains": [
+    "telkomcel.tl"
+  ]
+}

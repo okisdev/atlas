@@ -1,0 +1,17 @@
+{
+  "name": "Harrods",
+  "zh": "哈罗德",
+  "zhHant": "哈羅德",
+  "category": "shopping",
+  "type": "mall",
+  "about": "英国的百货",
+  "domains": [
+    "harrods.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^HARRODS"
+  ]
+}

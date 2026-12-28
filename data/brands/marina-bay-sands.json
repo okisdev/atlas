@@ -1,0 +1,18 @@
+{
+  "name": "Marina Bay Sands",
+  "zh": "滨海湾金沙",
+  "zhHant": "濱海灣金沙",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "新加坡的度假村",
+  "domains": [
+    "marinabaysands.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^MARINA ?BAY ?SANDS\\b",
+    "^滨海湾金沙(?!.*(停车|车场))"
+  ]
+}

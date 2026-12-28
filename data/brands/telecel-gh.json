@@ -1,0 +1,17 @@
+{
+  "name": "Telecel Ghana",
+  "zh": "Telecel 加纳",
+  "zhHant": "Telecel 加納",
+  "owner": "telecel-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "加纳的运营商",
+  "aliases": [
+    "Vodafone Ghana",
+    "Ghana Telecom",
+    "OneTouch"
+  ],
+  "domains": [
+    "telecel.com.gh"
+  ]
+}

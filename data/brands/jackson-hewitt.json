@@ -1,0 +1,17 @@
+{
+  "name": "Jackson Hewitt",
+  "zh": "Jackson Hewitt",
+  "zhHant": "Jackson Hewitt",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "美国的报税",
+  "domains": [
+    "jacksonhewitt.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^JACKSON ?HEWITT\\b"
+  ]
+}

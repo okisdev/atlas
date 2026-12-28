@@ -1,0 +1,15 @@
+{
+  "name": "DocuSign",
+  "zh": "DocuSign",
+  "zhHant": "DocuSign",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "电子签名",
+  "domains": [
+    "docusign.com",
+    "docusign.net"
+  ],
+  "statements": [
+    "^DOCUSIGN"
+  ]
+}

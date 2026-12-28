@@ -1,0 +1,14 @@
+{
+  "name": "Seeking Alpha",
+  "zh": "Seeking Alpha",
+  "zhHant": "Seeking Alpha",
+  "category": "finance",
+  "type": "broker",
+  "about": "投资研究",
+  "domains": [
+    "seekingalpha.com"
+  ],
+  "statements": [
+    "^SEEKING ?ALPHA\\b"
+  ]
+}

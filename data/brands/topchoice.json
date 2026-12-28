@@ -1,0 +1,18 @@
+{
+  "name": "Topchoice Medical",
+  "zh": "通策医疗",
+  "zhHant": "通策醫療",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "牙科连锁",
+  "domains": [
+    "tcmedical.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^TOPCHOICE ?MEDICAL\\b",
+    "^通策医疗"
+  ]
+}

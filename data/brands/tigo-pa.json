@@ -1,0 +1,16 @@
+{
+  "name": "Tigo Panama",
+  "zh": "Tigo 巴拿马",
+  "zhHant": "Tigo 巴拿馬",
+  "owner": "millicom",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "巴拿马的运营商",
+  "aliases": [
+    "Cable Onda",
+    "Movistar Panamá"
+  ],
+  "domains": [
+    "tigo.com.pa"
+  ]
+}

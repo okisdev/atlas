@@ -1,0 +1,17 @@
+{
+  "name": "The Peak Tram",
+  "zh": "山顶缆车",
+  "zhHant": "山頂纜車",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "香港的缆车",
+  "domains": [
+    "thepeak.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^(THE )?PEAK TRAM"
+  ]
+}

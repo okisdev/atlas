@@ -1,0 +1,17 @@
+{
+  "name": "Fandango",
+  "zh": "Fandango",
+  "zhHant": "Fandango",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "美国的电影票",
+  "domains": [
+    "fandango.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^FANDANGO"
+  ]
+}

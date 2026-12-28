@@ -1,0 +1,14 @@
+{
+  "name": "Printful",
+  "zh": "Printful",
+  "zhHant": "Printful",
+  "category": "lifestyle",
+  "type": "photography",
+  "about": "按需印刷",
+  "domains": [
+    "printful.com"
+  ],
+  "statements": [
+    "^PRINTFUL\\b"
+  ]
+}

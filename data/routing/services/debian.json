@@ -1,0 +1,14 @@
+{
+  "lists": {
+    "Registries/Registries.list": [
+      {
+        "note": "debian.map.fastlydns.net is the Fastly name behind deb.debian.org, which some clients dial directly.",
+        "rules": [
+          "DOMAIN,deb.debian.org",
+          "DOMAIN,security.debian.org",
+          "DOMAIN,debian.map.fastlydns.net"
+        ]
+      }
+    ]
+  }
+}

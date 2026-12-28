@@ -1,0 +1,14 @@
+{
+  "name": "Asahi Net",
+  "zh": "Asahi Net",
+  "zhHant": "Asahi Net",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的虚拟运营商",
+  "aliases": [
+    "ASAHI Net LTE"
+  ],
+  "domains": [
+    "asahi-net.jp"
+  ]
+}

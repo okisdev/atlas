@@ -1,0 +1,18 @@
+{
+  "name": "Midea",
+  "zh": "美的",
+  "zhHant": "美的",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "家电",
+  "domains": [
+    "midea.cn",
+    "midea.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^美的(官方|集团|旗舰)"
+  ]
+}

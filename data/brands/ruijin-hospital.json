@@ -1,0 +1,21 @@
+{
+  "name": "Ruijin Hospital",
+  "zh": "上海瑞金医院",
+  "zhHant": "上海瑞金醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "公立医院",
+  "aliases": [
+    "瑞金医院"
+  ],
+  "domains": [
+    "rjh.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^RUIJIN ?HOSPITAL\\b",
+    "^上海瑞金医院"
+  ]
+}

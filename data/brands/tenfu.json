@@ -1,0 +1,15 @@
+{
+  "name": "Ten Fu",
+  "zh": "天福茗茶",
+  "zhHant": "天福茗茶",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "茶叶",
+  "domains": [
+    "tenfu.com"
+  ],
+  "statements": [
+    "^TEN ?FU\\b",
+    "^天福茗茶"
+  ]
+}

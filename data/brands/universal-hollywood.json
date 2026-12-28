@@ -1,0 +1,18 @@
+{
+  "name": "Universal Studios Hollywood",
+  "zh": "好莱坞环球影城",
+  "zhHant": "好萊塢環球影城",
+  "owner": "comcast",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "洛杉矶的主题乐园",
+  "domains": [
+    "universalstudioshollywood.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^UNIVERSAL STUDIOS? HOLLY"
+  ]
+}

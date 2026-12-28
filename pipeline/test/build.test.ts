@@ -31,25 +31,24 @@ test('a build leaves exactly its own files and a check names the others', () => 
 });
 
 function sourceLists() {
-  const definitions = json(join(source, 'lists.json'));
+  const definitions = json(join(source, 'routing/lists.json'));
   const groups = new Map(definitions.filter(({ kind }) => kind === 'region').map(({ subcategory, path }) => [subcategory, path.slice(0, -5)]));
   const rules = new Map(definitions.filter(({ kind }) => kind !== 'region').map(({ path }) => [path, []]));
-  for (const file of readdirSync(join(source, 'services')).sort()) {
-    for (const service of json(join(source, 'services', file)).services) {
-      const destinations = Object.entries(service.lists ?? {});
-      if (service.routes) {
-        const region = service.exit === 'direct' ? 'Direct' : service.region.toUpperCase();
-        const path = `${groups.get(service.subcategory)}/${region}.list`;
-        if (!rules.has(path)) rules.set(path, []);
-        destinations.push([path, service.routes]);
-      }
-      for (const [path, blocks] of destinations) {
-        rules.get(path).push(...blocks.flatMap((block) => block.rules ?? block));
-      }
+  for (const file of readdirSync(join(source, 'routing/services')).sort()) {
+    const service = json(join(source, 'routing/services', file));
+    const destinations = Object.entries(service.lists ?? {});
+    if (service.routes) {
+      const region = service.exit === 'direct' ? 'Direct' : service.region.toUpperCase();
+      const path = `${groups.get(service.subcategory)}/${region}.list`;
+      if (!rules.has(path)) rules.set(path, []);
+      destinations.push([path, service.routes]);
+    }
+    for (const [path, blocks] of destinations) {
+      rules.get(path).push(...blocks.flatMap((block) => block.rules ?? block));
     }
   }
   for (const { path, blocks } of definitions) {
-    if (blocks) rules.get(path).push(...blocks.flatMap((block) => block.rules ?? readFileSync(join(source, 'networks', `${block.networks}.txt`), 'utf8')
+    if (blocks) rules.get(path).push(...blocks.flatMap((block) => block.rules ?? readFileSync(join(source, 'generated/networks', `${block.networks}.txt`), 'utf8')
       .trimEnd().split('\n').map((network) => `${network.includes(':') ? 'IP-CIDR6' : 'IP-CIDR'},${network},no-resolve`)));
   }
   const order = new Map(json(join(dist, 'manifest.json')).lists.map(({ path }, index) => [path, index]));
@@ -106,12 +105,12 @@ test('manifest contains each list in source order with both target paths', () =>
         surge: 'surge/Payment/HK.list', mihomo: 'mihomo/Payment/HK.yaml' },
     ],
   };
-  const expected = json(join(source, 'lists.json')).flatMap(({ path, title, kind, subcategory, policy, sni = false }) =>
+  const expected = json(join(source, 'routing/lists.json')).flatMap(({ path, title, kind, subcategory, policy, sni = false }) =>
     kind === 'region' ? generated[subcategory] : [{
       path, title, policy, sni, surge: 'surge/' + path, mihomo: 'mihomo/' + path.slice(0, -5) + '.yaml',
     }]);
   assert.deepEqual(manifest, { lists: expected });
-  assert.deepEqual(readFileSync(join(source, 'protected.json')), readFileSync(join(dist, 'protected.json')));
+  assert.deepEqual(readFileSync(join(source, 'routing/protected.json')), readFileSync(join(dist, 'protected.json')));
 });
 
 for (const target of ['surge', 'mihomo']) {
@@ -297,8 +296,14 @@ function regionFixture() {
     { id: 'local', name: 'Local', category: 'finance', subcategory: 'bank', region: 'hk', exit: 'direct', routes: ['DOMAIN,local.example'] },
   ];
   function build() {
-    const named = services.map((service) => ({ zh: service.name, zhHant: service.name, ...service }));
-    return buildArtifacts(load({ ...empty(), 'lists.json': lists, 'services/finance.json': { services: named } }));
+    const files = { ...empty(), 'routing/lists.json': lists };
+    for (const { id, name, category, names = [], ...service } of services) {
+      const rules = [service.routes ?? [], ...Object.values(service.lists ?? {})].flat().flatMap((block) => block.rules ?? block);
+      const domains = [...new Set([...names, ...rules.filter((rule) => /^DOMAIN(-SUFFIX)?,/.test(rule)).map((rule) => rule.split(',')[1])])];
+      files[`brands/${id}.json`] = { name, zh: name, zhHant: name, category, ...(domains.length ? { domains } : {}) };
+      files[`routing/services/${id}.json`] = service;
+    }
+    return buildArtifacts(load(files));
   }
   return { lists, services, build };
 }
@@ -328,9 +333,9 @@ test('regional routes expand in place for both clients and publish service ident
   const catalog = JSON.parse(files.get('catalog/services.json'));
   assert.deepEqual(catalog.subcategories, [{ id: 'bank', name: 'Banks', zh: '银行' }]);
   assert.deepEqual(catalog.services, [
-    { id: 'parent', name: 'Parent', category: 'finance', subcategory: 'bank', region: 'cn', domains: ['bank.example', 'shared.example'] },
     { id: 'branch', name: 'Branch', category: 'finance', subcategory: 'bank', region: 'hk', domains: ['login.bank.example'] },
     { id: 'local', name: 'Local', category: 'finance', subcategory: 'bank', region: 'hk', domains: ['local.example'] },
+    { id: 'parent', name: 'Parent', category: 'finance', subcategory: 'bank', region: 'cn', domains: ['bank.example', 'shared.example'] },
   ]);
 });
 
@@ -428,7 +433,7 @@ for (const rule of ['IP-CIDR,192.0.2.0/24,no-resolve', 'IP-CIDR6,2001:db8::/32,n
     const { services, build } = regionFixture();
     services[0].routes.push(rule);
     services[2].routes.push(rule);
-    assert.throws(build, { message: `service local: ${rule} appears in both Bank/CN.list and Bank/Direct.list` });
+    assert.throws(build, { message: `service parent: ${rule} appears in both Bank/Direct.list and Bank/CN.list` });
   });
 }
 

@@ -1,0 +1,20 @@
+{
+  "name": "Saint Laurent",
+  "zh": "圣罗兰",
+  "zhHant": "聖羅蘭",
+  "owner": "kering",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "aliases": [
+    "YSL"
+  ],
+  "domains": [
+    "ysl.com"
+  ],
+  "statements": [
+    "^(YVES )?SAINT LAURENT",
+    "^YSL\\b",
+    "^圣罗兰"
+  ]
+}

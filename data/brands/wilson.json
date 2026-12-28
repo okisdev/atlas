@@ -1,0 +1,14 @@
+{
+  "name": "Wilson",
+  "zh": "威尔胜",
+  "zhHant": "威爾勝",
+  "category": "shopping",
+  "type": "sporting-goods",
+  "about": "网球与篮球",
+  "domains": [
+    "wilson.com"
+  ],
+  "statements": [
+    "^WILSON SPORT"
+  ]
+}

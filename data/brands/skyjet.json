@@ -1,0 +1,11 @@
+{
+  "name": "SkyJet",
+  "zh": "SkyJet",
+  "zhHant": "SkyJet",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "菲律宾的航空公司",
+  "domains": [
+    "skyjetair.com"
+  ]
+}

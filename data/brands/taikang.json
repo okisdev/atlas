@@ -1,0 +1,17 @@
+{
+  "name": "Taikang",
+  "zh": "泰康保险",
+  "zhHant": "泰康保險",
+  "category": "finance",
+  "type": "insurance",
+  "about": "泰康人寿、泰康在线",
+  "aliases": [
+    "泰康"
+  ],
+  "domains": [
+    "taikang.com"
+  ],
+  "statements": [
+    "^泰康(人寿|在线|保险|养老)"
+  ]
+}

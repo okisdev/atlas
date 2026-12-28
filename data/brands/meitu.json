@@ -1,0 +1,18 @@
+{
+  "name": "Meitu",
+  "zh": "美图",
+  "zhHant": "美圖",
+  "category": "productivity",
+  "type": "software",
+  "about": "修图软件",
+  "aliases": [
+    "美图秀秀",
+    "美图公司"
+  ],
+  "domains": [
+    "meitu.com"
+  ],
+  "statements": [
+    "^美图"
+  ]
+}

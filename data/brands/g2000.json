@@ -1,0 +1,17 @@
+{
+  "name": "G2000",
+  "zh": "G2000",
+  "zhHant": "G2000",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "香港的职业装",
+  "domains": [
+    "g2000.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^G2000"
+  ]
+}

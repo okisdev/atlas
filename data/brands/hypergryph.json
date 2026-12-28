@@ -1,0 +1,16 @@
+{
+  "name": "Hypergryph",
+  "zh": "鹰角网络",
+  "zhHant": "鷹角網絡",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "明日方舟",
+  "domains": [
+    "gryphline.com",
+    "hypergryph.com"
+  ],
+  "statements": [
+    "^鹰角",
+    "^上海鹰角"
+  ]
+}

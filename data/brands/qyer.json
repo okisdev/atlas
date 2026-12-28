@@ -1,0 +1,14 @@
+{
+  "name": "Qyer",
+  "zh": "穷游",
+  "zhHant": "窮遊",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "旅行社区",
+  "domains": [
+    "qyer.com"
+  ],
+  "statements": [
+    "^穷游网"
+  ]
+}

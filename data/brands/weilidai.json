@@ -1,0 +1,12 @@
+{
+  "name": "Weilidai",
+  "zh": "微粒贷",
+  "zhHant": "微粒貸",
+  "category": "finance",
+  "type": "credit",
+  "about": "微众银行的贷款",
+  "statements": [
+    "^WEILIDAI\\b",
+    "^微粒贷"
+  ]
+}

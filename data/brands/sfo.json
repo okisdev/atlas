@@ -1,0 +1,18 @@
+{
+  "name": "San Francisco International Airport",
+  "zh": "旧金山国际机场",
+  "zhHant": "三藩市國際機場",
+  "category": "lifestyle",
+  "type": "airport",
+  "about": "美国的机场",
+  "domains": [
+    "flysfo.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^SAN ?FRANCISCO ?INTERNATIONAL ?AIRPORT\\b",
+    "^旧金山国际机场(?!.*(停车|车场))"
+  ]
+}

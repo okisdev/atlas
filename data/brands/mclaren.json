@@ -1,0 +1,15 @@
+{
+  "name": "McLaren",
+  "zh": "迈凯伦",
+  "zhHant": "麥拿倫",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "mclaren.com"
+  ],
+  "statements": [
+    "^MCLAREN\\b",
+    "^迈凯伦"
+  ]
+}

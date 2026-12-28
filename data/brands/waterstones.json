@@ -1,0 +1,17 @@
+{
+  "name": "Waterstones",
+  "zh": "Waterstones",
+  "zhHant": "Waterstones",
+  "category": "shopping",
+  "type": "books",
+  "about": "英国的书店",
+  "domains": [
+    "waterstones.com"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^WATERSTONES\\b"
+  ]
+}

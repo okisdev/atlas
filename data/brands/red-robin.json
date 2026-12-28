@@ -1,0 +1,14 @@
+{
+  "name": "Red Robin",
+  "zh": "Red Robin",
+  "zhHant": "Red Robin",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "汉堡",
+  "domains": [
+    "redrobin.com"
+  ],
+  "statements": [
+    "^RED ROBIN"
+  ]
+}

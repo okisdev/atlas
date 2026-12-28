@@ -1,0 +1,17 @@
+{
+  "name": "Philz Coffee",
+  "zh": "Philz Coffee",
+  "zhHant": "Philz Coffee",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "美国西岸的咖啡",
+  "domains": [
+    "philzcoffee.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PHILZ"
+  ]
+}

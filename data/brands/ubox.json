@@ -1,0 +1,14 @@
+{
+  "name": "Ubox",
+  "zh": "友宝",
+  "zhHant": "友寶",
+  "category": "shopping",
+  "type": "vending",
+  "about": "自动售货",
+  "domains": [
+    "uboxol.com"
+  ],
+  "statements": [
+    "^友宝"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "Telavox Norway",
+  "zh": "Telavox 挪威",
+  "zhHant": "Telavox 挪威",
+  "owner": "telavox",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "挪威的虚拟运营商",
+  "aliases": [
+    "eRate Norway"
+  ],
+  "domains": [
+    "telavox.no"
+  ]
+}

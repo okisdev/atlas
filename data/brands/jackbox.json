@@ -1,0 +1,14 @@
+{
+  "name": "Jackbox Games",
+  "zh": "Jackbox Games",
+  "zhHant": "Jackbox Games",
+  "category": "gaming",
+  "type": "gaming",
+  "about": "派对游戏",
+  "domains": [
+    "jackboxgames.com"
+  ],
+  "statements": [
+    "^JACKBOX ?GAMES\\b"
+  ]
+}

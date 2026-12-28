@@ -1,0 +1,15 @@
+{
+  "name": "Kaisa Prosperity",
+  "zh": "佳兆业美好",
+  "zhHant": "佳兆業美好",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业服务",
+  "domains": [
+    "jzywy.com"
+  ],
+  "statements": [
+    "^KAISA ?PROSPERITY\\b",
+    "^佳兆业美好"
+  ]
+}

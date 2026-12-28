@@ -1,0 +1,17 @@
+{
+  "name": "Louvre Museum",
+  "zh": "卢浮宫",
+  "zhHant": "盧浮宮",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "巴黎的博物馆",
+  "domains": [
+    "louvre.fr"
+  ],
+  "regions": [
+    "fr"
+  ],
+  "statements": [
+    "^MUS[EÉ]E DU LOUVRE"
+  ]
+}

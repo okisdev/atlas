@@ -1,0 +1,15 @@
+{
+  "name": "China Merchants Property",
+  "zh": "招商积余",
+  "zhHant": "招商積餘",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业",
+  "domains": [
+    "cmpo1914.com"
+  ],
+  "statements": [
+    "^深圳招商物业",
+    "^招商积余"
+  ]
+}

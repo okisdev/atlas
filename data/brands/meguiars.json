@@ -1,0 +1,14 @@
+{
+  "name": "Meguiar's",
+  "zh": "美光",
+  "zhHant": "美光",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "洗车用品",
+  "domains": [
+    "meguiars.com"
+  ],
+  "statements": [
+    "^MEGUIAR'?S\\b"
+  ]
+}

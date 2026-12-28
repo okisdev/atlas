@@ -1,0 +1,11 @@
+{
+  "name": "SUM Air",
+  "zh": "SUM Air",
+  "zhHant": "SUM Air",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "韩国的航空公司",
+  "domains": [
+    "sumair.kr"
+  ]
+}

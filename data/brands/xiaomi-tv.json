@@ -1,0 +1,11 @@
+{
+  "name": "Xiaomi TV",
+  "zh": "小米电视",
+  "zhHant": "小米電視",
+  "owner": "xiaomi",
+  "category": "video",
+  "domains": [
+    "duokanbox.com",
+    "mitvos.com"
+  ]
+}

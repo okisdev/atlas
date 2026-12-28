@@ -1,0 +1,16 @@
+{
+  "name": "DIGI Spain",
+  "zh": "DIGI 西班牙",
+  "zhHant": "DIGI 西班牙",
+  "owner": "digi-group",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "西班牙的运营商",
+  "aliases": [
+    "DIGI Mobil",
+    "DIGI Spain Telecom"
+  ],
+  "domains": [
+    "digimobil.es"
+  ]
+}

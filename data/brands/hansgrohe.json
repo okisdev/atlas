@@ -1,0 +1,19 @@
+{
+  "name": "Hansgrohe",
+  "zh": "汉斯格雅",
+  "zhHant": "漢斯格雅",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "卫浴",
+  "domains": [
+    "hansgrohe.com",
+    "hansgrohe.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^HANSGROHE\\b",
+    "^汉斯格雅"
+  ]
+}

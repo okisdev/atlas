@@ -1,0 +1,14 @@
+{
+  "name": "DDish",
+  "zh": "DDish",
+  "zhHant": "DDish",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "蒙古的卫星通信",
+  "aliases": [
+    "DDishTV"
+  ],
+  "domains": [
+    "ddishtv.mn"
+  ]
+}

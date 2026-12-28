@@ -1,0 +1,19 @@
+{
+  "name": "Volna Mobile",
+  "zh": "Volna Mobile",
+  "zhHant": "Volna Mobile",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌克兰的运营商",
+  "aliases": [
+    "Волна мобайл",
+    "KTK Telecom",
+    "КТК Телеком"
+  ],
+  "domains": [
+    "volnamobile.ru"
+  ],
+  "regions": [
+    "ru"
+  ]
+}

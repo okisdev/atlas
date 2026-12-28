@@ -1,0 +1,10 @@
+{
+  "name": "China Financial Certification Authority",
+  "zh": "中国金融认证中心",
+  "zhHant": "中國金融認證中心",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "cfca.com.cn"
+  ]
+}

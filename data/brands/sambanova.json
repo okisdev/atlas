@@ -1,0 +1,14 @@
+{
+  "name": "SambaNova",
+  "zh": "SambaNova",
+  "zhHant": "SambaNova",
+  "category": "ai",
+  "type": "ai",
+  "about": "模型推理",
+  "domains": [
+    "sambanova.ai"
+  ],
+  "statements": [
+    "^SAMBANOVA\\b"
+  ]
+}

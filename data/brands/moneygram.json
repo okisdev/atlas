@@ -1,0 +1,15 @@
+{
+  "name": "MoneyGram",
+  "zh": "速汇金",
+  "zhHant": "速匯金",
+  "category": "finance",
+  "type": "payment",
+  "about": "跨境汇款",
+  "domains": [
+    "moneygram.com"
+  ],
+  "statements": [
+    "^MONEYGRAM\\b",
+    "^速汇金"
+  ]
+}

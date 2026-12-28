@@ -1,0 +1,20 @@
+{
+  "name": "izzi",
+  "zh": "izzi",
+  "zhHant": "izzi",
+  "owner": "grupo-televisa",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "墨西哥的虚拟运营商",
+  "aliases": [
+    "izzi móvil",
+    "Cablevisión",
+    "Cablemás",
+    "Televisión Internacional",
+    "Cablevisión Monterrey"
+  ],
+  "domains": [
+    "izzi.mx",
+    "izzimovil.mx"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Crypto.com",
+  "zh": "Crypto.com",
+  "zhHant": "Crypto.com",
+  "category": "finance",
+  "type": "crypto",
+  "about": "交易所与信用卡",
+  "domains": [
+    "crypto.com"
+  ],
+  "statements": [
+    "^CRYPTO\\.COM\\b"
+  ]
+}

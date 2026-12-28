@@ -1,0 +1,11 @@
+{
+  "name": "Snowflake",
+  "zh": "Snowflake",
+  "zhHant": "Snowflake",
+  "category": "developer",
+  "type": "software",
+  "about": "数据仓库",
+  "domains": [
+    "snowflake.com"
+  ]
+}

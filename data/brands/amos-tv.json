@@ -1,0 +1,14 @@
+{
+  "name": "Amos TV",
+  "zh": "Amos TV",
+  "zhHant": "Amos TV",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "乌克兰的宽带",
+  "domains": [
+    "amostv.ru"
+  ],
+  "regions": [
+    "ru"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Guangzhou Restaurant",
+  "zh": "广州酒家",
+  "zhHant": "廣州酒家",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "早茶与月饼",
+  "domains": [
+    "gzr.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^GUANGZHOU ?RESTAURANT\\b",
+    "^广州酒家"
+  ]
+}

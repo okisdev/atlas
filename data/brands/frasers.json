@@ -1,0 +1,15 @@
+{
+  "name": "Frasers Hospitality",
+  "zh": "辉盛国际",
+  "zhHant": "輝盛國際",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "服务公寓",
+  "domains": [
+    "frasershospitality.com"
+  ],
+  "statements": [
+    "^FRASERS ?HOSPITALITY\\b",
+    "^辉盛国际(?!.*(停车|车场))"
+  ]
+}

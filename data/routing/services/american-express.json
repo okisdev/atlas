@@ -1,0 +1,8 @@
+{
+  "subcategory": "bank",
+  "region": "us",
+  "routes": [
+    "DOMAIN-SUFFIX,americanexpress.com",
+    "DOMAIN-SUFFIX,aexp-static.com"
+  ]
+}

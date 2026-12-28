@@ -1,0 +1,17 @@
+{
+  "name": "Uncommon Goods",
+  "zh": "Uncommon Goods",
+  "zhHant": "Uncommon Goods",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "美国的礼品",
+  "domains": [
+    "uncommongoods.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^UNCOMMON ?GOODS\\b"
+  ]
+}

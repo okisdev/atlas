@@ -1,0 +1,17 @@
+{
+  "name": "HK Ticketing",
+  "zh": "快达票",
+  "zhHant": "快達票",
+  "category": "lifestyle",
+  "type": "ticketing",
+  "about": "香港的演出票务",
+  "domains": [
+    "hkticketing.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HK TICKETING"
+  ]
+}

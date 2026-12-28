@@ -1,0 +1,17 @@
+{
+  "name": "Sincere",
+  "zh": "先施百货",
+  "zhHant": "先施百貨",
+  "category": "shopping",
+  "type": "mall",
+  "about": "香港的百货",
+  "domains": [
+    "sincere.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^先施(?!.*(停车|车场))"
+  ]
+}

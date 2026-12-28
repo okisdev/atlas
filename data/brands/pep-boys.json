@@ -1,0 +1,17 @@
+{
+  "name": "Pep Boys",
+  "zh": "Pep Boys",
+  "zhHant": "Pep Boys",
+  "category": "lifestyle",
+  "type": "car-care",
+  "about": "美国的修车",
+  "domains": [
+    "pepboys.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PEP ?BOYS"
+  ]
+}

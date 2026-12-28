@@ -1,0 +1,15 @@
+{
+  "name": "China United Airlines",
+  "zh": "中国联合航空",
+  "zhHant": "中國聯合航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "flycua.com"
+  ],
+  "statements": [
+    "^CHINA ?UNITED ?AIRLINES\\b",
+    "^中国联合航空"
+  ]
+}

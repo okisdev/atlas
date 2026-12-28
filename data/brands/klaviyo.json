@@ -1,0 +1,14 @@
+{
+  "name": "Klaviyo",
+  "zh": "Klaviyo",
+  "zhHant": "Klaviyo",
+  "category": "productivity",
+  "type": "software",
+  "about": "邮件营销",
+  "domains": [
+    "klaviyo.com"
+  ],
+  "statements": [
+    "^KLAVIYO\\b"
+  ]
+}

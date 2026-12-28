@@ -1,0 +1,14 @@
+{
+  "name": "Belmond",
+  "zh": "Belmond",
+  "zhHant": "Belmond",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "LVMH 旗下的酒店和列车",
+  "domains": [
+    "belmond.com"
+  ],
+  "statements": [
+    "^BELMOND\\b"
+  ]
+}

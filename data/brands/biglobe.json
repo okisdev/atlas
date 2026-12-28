@@ -1,0 +1,15 @@
+{
+  "name": "BIGLOBE",
+  "zh": "BIGLOBE",
+  "zhHant": "BIGLOBE",
+  "owner": "kddi",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "日本的虚拟运营商",
+  "aliases": [
+    "BIGLOBE Mobile"
+  ],
+  "domains": [
+    "biglobe.ne.jp"
+  ]
+}

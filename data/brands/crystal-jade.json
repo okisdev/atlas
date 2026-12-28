@@ -1,0 +1,20 @@
+{
+  "name": "Crystal Jade",
+  "zh": "翡翠餐饮",
+  "zhHant": "翡翠餐飲",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "新加坡的中餐",
+  "aliases": [
+    "翡翠拉面小笼包"
+  ],
+  "domains": [
+    "crystaljade.com"
+  ],
+  "regions": [
+    "sg"
+  ],
+  "statements": [
+    "^CRYSTAL JADE"
+  ]
+}

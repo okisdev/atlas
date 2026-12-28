@@ -1,0 +1,12 @@
+{
+  "name": "Xinghualou",
+  "zh": "杏花楼",
+  "zhHant": "杏花樓",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "月饼",
+  "statements": [
+    "^XINGHUALOU\\b",
+    "^杏花楼"
+  ]
+}

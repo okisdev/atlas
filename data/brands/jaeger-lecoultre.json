@@ -1,0 +1,15 @@
+{
+  "name": "Jaeger-LeCoultre",
+  "zh": "积家",
+  "zhHant": "積家",
+  "owner": "richemont",
+  "category": "shopping",
+  "type": "jewelry",
+  "about": "腕表",
+  "domains": [
+    "jaeger-lecoultre.com"
+  ],
+  "statements": [
+    "^JAEGER-LECOULTRE\\b"
+  ]
+}

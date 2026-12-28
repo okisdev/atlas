@@ -1,0 +1,14 @@
+{
+  "name": "Trust Wallet",
+  "zh": "Trust Wallet",
+  "zhHant": "Trust Wallet",
+  "category": "finance",
+  "type": "crypto",
+  "about": "钱包",
+  "domains": [
+    "trustwallet.com"
+  ],
+  "statements": [
+    "^TRUST ?WALLET\\b"
+  ]
+}

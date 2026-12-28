@@ -1,0 +1,17 @@
+{
+  "name": "MEO",
+  "zh": "MEO",
+  "zhHant": "MEO",
+  "owner": "altice",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "葡萄牙的运营商",
+  "aliases": [
+    "Portugal Telecom",
+    "TMN",
+    "Altice Portugal"
+  ],
+  "domains": [
+    "meo.pt"
+  ]
+}

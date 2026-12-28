@@ -1,0 +1,16 @@
+{
+  "name": "PLDT",
+  "zh": "PLDT",
+  "zhHant": "PLDT",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "菲律宾的宽带",
+  "aliases": [
+    "PLDT Home",
+    "Philippine Long Distance Telephone Company"
+  ],
+  "domains": [
+    "pldt.com",
+    "pldthome.com"
+  ]
+}

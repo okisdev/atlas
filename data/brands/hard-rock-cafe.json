@@ -1,0 +1,16 @@
+{
+  "name": "Hard Rock Cafe",
+  "zh": "硬石餐厅",
+  "zhHant": "硬石餐廳",
+  "category": "lifestyle",
+  "type": "restaurant",
+  "about": "主题餐厅",
+  "domains": [
+    "hardrock.com",
+    "hardrockcafe.com"
+  ],
+  "statements": [
+    "^HARD ?ROCK ?CAFE\\b",
+    "^硬石餐厅"
+  ]
+}

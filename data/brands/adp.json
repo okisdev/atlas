@@ -1,0 +1,14 @@
+{
+  "name": "ADP",
+  "zh": "安德普翰",
+  "zhHant": "安德普翰",
+  "category": "finance",
+  "type": "professional-service",
+  "about": "发薪",
+  "domains": [
+    "adp.com"
+  ],
+  "statements": [
+    "^ADP (PAY|INC|TAX)"
+  ]
+}

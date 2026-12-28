@@ -1,0 +1,15 @@
+{
+  "name": "The New York Times",
+  "zh": "纽约时报",
+  "zhHant": "紐約時報",
+  "category": "news",
+  "type": "news",
+  "about": "报纸",
+  "domains": [
+    "nyt.com",
+    "nytimes.com"
+  ],
+  "statements": [
+    "^(THE )?(NYTIMES|NEW YORK TIMES|NYT\\*)"
+  ]
+}

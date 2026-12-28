@@ -1,0 +1,15 @@
+{
+  "name": "Vitasoy",
+  "zh": "维他奶",
+  "zhHant": "維他奶",
+  "category": "shopping",
+  "type": "food-beverage",
+  "about": "饮料",
+  "domains": [
+    "vitasoy.com"
+  ],
+  "statements": [
+    "^VITASOY\\b",
+    "^维他奶"
+  ]
+}

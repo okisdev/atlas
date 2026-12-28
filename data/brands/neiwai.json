@@ -1,0 +1,17 @@
+{
+  "name": "NEIWAI",
+  "zh": "内外",
+  "zhHant": "內外",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "内衣",
+  "aliases": [
+    "NEIWAI内外"
+  ],
+  "domains": [
+    "neiwai.com"
+  ],
+  "statements": [
+    "^NEIWAI"
+  ]
+}

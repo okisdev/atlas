@@ -1,0 +1,20 @@
+{
+  "name": "Savills",
+  "zh": "第一太平戴维斯",
+  "zhHant": "第一太平戴維斯",
+  "category": "lifestyle",
+  "type": "property",
+  "about": "物业与地产代理",
+  "domains": [
+    "savills.com",
+    "savills.com.cn",
+    "savills.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "^SAVILLS"
+  ]
+}

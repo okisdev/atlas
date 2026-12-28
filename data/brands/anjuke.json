@@ -1,0 +1,15 @@
+{
+  "name": "Anjuke",
+  "zh": "安居客",
+  "zhHant": "安居客",
+  "owner": "58-group",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "房产平台",
+  "domains": [
+    "anjuke.com"
+  ],
+  "statements": [
+    "^安居客"
+  ]
+}

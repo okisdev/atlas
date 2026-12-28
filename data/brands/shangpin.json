@@ -1,0 +1,15 @@
+{
+  "name": "Shangpin Home",
+  "zh": "尚品宅配",
+  "zhHant": "尚品宅配",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "全屋定制",
+  "domains": [
+    "spzp.com"
+  ],
+  "statements": [
+    "^SHANGPIN ?HOME\\b",
+    "^尚品宅配"
+  ]
+}

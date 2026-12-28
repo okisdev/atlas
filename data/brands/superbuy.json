@@ -1,0 +1,17 @@
+{
+  "name": "Superbuy",
+  "zh": "Superbuy",
+  "zhHant": "Superbuy",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "中国的代购",
+  "domains": [
+    "superbuy.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^SUPERBUY\\b"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Fly.io",
+  "zh": "Fly.io",
+  "zhHant": "Fly.io",
+  "category": "cloud",
+  "type": "software",
+  "about": "应用托管",
+  "domains": [
+    "fly.io"
+  ],
+  "statements": [
+    "^FLY\\.IO"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Monzo",
+  "zh": "Monzo",
+  "zhHant": "Monzo",
+  "category": "finance",
+  "type": "bank",
+  "about": "英国的数字银行",
+  "domains": [
+    "monzo.com"
+  ],
+  "statements": [
+    "^MONZO\\b"
+  ]
+}

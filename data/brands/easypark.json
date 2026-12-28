@@ -1,0 +1,16 @@
+{
+  "name": "EasyPark",
+  "zh": "EasyPark",
+  "zhHant": "EasyPark",
+  "owner": "easypark",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "欧洲的停车",
+  "domains": [
+    "easypark.com",
+    "easyparkgroup.com"
+  ],
+  "statements": [
+    "^EASYPARK"
+  ]
+}

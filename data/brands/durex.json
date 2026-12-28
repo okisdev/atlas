@@ -1,0 +1,20 @@
+{
+  "name": "Durex",
+  "zh": "杜蕾斯",
+  "zhHant": "杜蕾斯",
+  "owner": "reckitt",
+  "category": "shopping",
+  "type": "medicine",
+  "about": "安全套",
+  "domains": [
+    "durex.com",
+    "durex.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^DUREX",
+    "^杜蕾斯"
+  ]
+}

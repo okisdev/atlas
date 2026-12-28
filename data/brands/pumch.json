@@ -1,0 +1,18 @@
+{
+  "name": "Peking Union Medical College Hospital",
+  "zh": "北京协和医院",
+  "zhHant": "北京協和醫院",
+  "category": "lifestyle",
+  "type": "healthcare",
+  "about": "公立医院",
+  "domains": [
+    "pumch.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^PEKING ?UNION ?MEDICAL ?COLLEGE ?HOSPITAL\\b",
+    "^北京协和医院"
+  ]
+}

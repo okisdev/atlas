@@ -1,0 +1,13 @@
+{
+  "name": "PrimeCredit",
+  "zh": "安信信贷",
+  "zhHant": "安信信貸",
+  "category": "finance",
+  "type": "credit",
+  "aliases": [
+    "安信"
+  ],
+  "domains": [
+    "primecredit.com"
+  ]
+}

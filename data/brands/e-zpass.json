@@ -1,0 +1,17 @@
+{
+  "name": "E-ZPass",
+  "zh": "E-ZPass",
+  "zhHant": "E-ZPass",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "美国东部的公路通行费",
+  "domains": [
+    "e-zpassny.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^E-?Z ?-?PASS"
+  ]
+}

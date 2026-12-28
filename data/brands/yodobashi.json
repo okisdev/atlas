@@ -1,0 +1,20 @@
+{
+  "name": "Yodobashi Camera",
+  "zh": "友都八喜",
+  "zhHant": "友都八喜",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "日本的电器连锁",
+  "aliases": [
+    "ヨドバシカメラ"
+  ],
+  "domains": [
+    "yodobashi.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^YODOBASHI"
+  ]
+}

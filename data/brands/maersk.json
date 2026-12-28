@@ -1,0 +1,14 @@
+{
+  "name": "Maersk",
+  "zh": "马士基",
+  "zhHant": "馬士基",
+  "category": "lifestyle",
+  "type": "courier",
+  "about": "海运",
+  "domains": [
+    "maersk.com"
+  ],
+  "statements": [
+    "^马士基"
+  ]
+}

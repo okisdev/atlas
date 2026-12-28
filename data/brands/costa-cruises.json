@@ -1,0 +1,16 @@
+{
+  "name": "Costa Cruises",
+  "zh": "歌诗达邮轮",
+  "zhHant": "歌詩達郵輪",
+  "category": "lifestyle",
+  "type": "cruise",
+  "about": "邮轮",
+  "domains": [
+    "costacruise.com",
+    "costacruises.com"
+  ],
+  "statements": [
+    "^COSTA ?CRUISES\\b",
+    "^歌诗达邮轮"
+  ]
+}

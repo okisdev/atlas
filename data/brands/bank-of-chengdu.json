@@ -1,0 +1,14 @@
+{
+  "name": "Bank of Chengdu",
+  "zh": "成都银行",
+  "zhHant": "成都銀行",
+  "category": "finance",
+  "type": "bank",
+  "domains": [
+    "bocd.com.cn"
+  ],
+  "statements": [
+    "^BANK ?OF ?CHENGDU\\b",
+    "^成都银行"
+  ]
+}

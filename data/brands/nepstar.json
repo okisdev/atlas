@@ -1,0 +1,17 @@
+{
+  "name": "Nepstar",
+  "zh": "海王星辰",
+  "zhHant": "海王星辰",
+  "category": "shopping",
+  "type": "pharmacy",
+  "about": "连锁药店",
+  "domains": [
+    "nepstar.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^海王星辰"
+  ]
+}

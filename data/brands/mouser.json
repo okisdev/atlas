@@ -1,0 +1,19 @@
+{
+  "name": "Mouser Electronics",
+  "zh": "贸泽电子",
+  "zhHant": "貿澤電子",
+  "category": "shopping",
+  "type": "industrial",
+  "about": "电子元件",
+  "domains": [
+    "mouser.cn",
+    "mouser.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^MOUSER ?ELECTRONICS\\b",
+    "^贸泽电子"
+  ]
+}

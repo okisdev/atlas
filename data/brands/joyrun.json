@@ -1,0 +1,14 @@
+{
+  "name": "Joyrun",
+  "zh": "悦跑圈",
+  "zhHant": "悦跑圈",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "跑步",
+  "domains": [
+    "thejoyrun.com"
+  ],
+  "statements": [
+    "^悦跑圈"
+  ]
+}

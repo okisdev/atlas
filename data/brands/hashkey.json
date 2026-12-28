@@ -1,0 +1,17 @@
+{
+  "name": "HashKey",
+  "zh": "HashKey",
+  "zhHant": "HashKey",
+  "category": "finance",
+  "type": "crypto",
+  "about": "香港的持牌交易所",
+  "domains": [
+    "hashkey.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^HASHKEY\\b"
+  ]
+}

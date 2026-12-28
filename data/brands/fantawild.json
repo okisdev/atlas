@@ -1,0 +1,15 @@
+{
+  "name": "Fantawild",
+  "zh": "方特",
+  "zhHant": "方特",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "主题乐园",
+  "domains": [
+    "fangte.com",
+    "fantawild.com"
+  ],
+  "statements": [
+    "^方特"
+  ]
+}

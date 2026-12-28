@@ -1,0 +1,15 @@
+{
+  "name": "Tailscale",
+  "zh": "Tailscale",
+  "zhHant": "Tailscale",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "console.tailscale.com",
+    "controlplane.tailscale.com",
+    "login.tailscale.com",
+    "tailscale.com",
+    "tailscale.io",
+    "ts.net"
+  ]
+}

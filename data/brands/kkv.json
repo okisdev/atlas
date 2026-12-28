@@ -1,0 +1,17 @@
+{
+  "name": "KKV",
+  "zh": "KKV",
+  "zhHant": "KKV",
+  "category": "shopping",
+  "type": "household",
+  "about": "生活用品集合店",
+  "domains": [
+    "kkgroup.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^KKV"
+  ]
+}

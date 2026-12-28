@@ -1,0 +1,14 @@
+{
+  "name": "Craft",
+  "zh": "Craft",
+  "zhHant": "Craft",
+  "category": "productivity",
+  "type": "software",
+  "about": "文档",
+  "domains": [
+    "craft.do"
+  ],
+  "regions": [
+    "do"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Round1",
+  "zh": "Round1",
+  "zhHant": "Round1",
+  "category": "lifestyle",
+  "type": "entertainment",
+  "about": "保龄球与街机",
+  "domains": [
+    "round1.co.jp",
+    "round1usa.com"
+  ],
+  "regions": [
+    "jp"
+  ],
+  "statements": [
+    "^ROUND ?1 (BOWL|ENT)"
+  ]
+}

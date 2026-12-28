@@ -1,0 +1,15 @@
+{
+  "name": "Finnair",
+  "zh": "芬兰航空",
+  "zhHant": "芬蘭航空",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "finnair.com"
+  ],
+  "statements": [
+    "^FINNAIR\\b",
+    "^芬兰航空"
+  ]
+}

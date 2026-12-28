@@ -1,0 +1,21 @@
+{
+  "name": "Starbucks",
+  "zh": "星巴克",
+  "zhHant": "星巴克",
+  "category": "lifestyle",
+  "type": "cafe",
+  "about": "连锁咖啡",
+  "domains": [
+    "starbucks.com",
+    "starbucks.com.cn",
+    "starbucks.com.hk"
+  ],
+  "regions": [
+    "cn",
+    "hk"
+  ],
+  "statements": [
+    "星巴克",
+    "^STARBUCKS"
+  ]
+}

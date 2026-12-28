@@ -1,0 +1,13 @@
+{
+  "name": "Poe",
+  "zh": "Poe",
+  "zhHant": "Poe",
+  "category": "ai",
+  "type": "ai",
+  "domains": [
+    "poe.com"
+  ],
+  "statements": [
+    "^POE\\.COM"
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "Aji Ichiban",
+  "zh": "优之良品",
+  "zhHant": "優之良品",
+  "category": "lifestyle",
+  "type": "bakery",
+  "about": "香港的零食店",
+  "domains": [
+    "ajiichiban.com.hk"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^AJI ICHIBAN"
+  ]
+}

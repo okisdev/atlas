@@ -1,0 +1,17 @@
+{
+  "name": "Sinomax",
+  "zh": "赛诺",
+  "zhHant": "賽諾",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "香港的床垫",
+  "domains": [
+    "sinomax.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^SINOMAX\\b"
+  ]
+}

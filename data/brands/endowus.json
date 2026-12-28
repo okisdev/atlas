@@ -1,0 +1,15 @@
+{
+  "name": "Endowus",
+  "zh": "智安投",
+  "zhHant": "智安投",
+  "category": "finance",
+  "type": "fund",
+  "about": "智能投顾",
+  "domains": [
+    "endowus.com"
+  ],
+  "statements": [
+    "^ENDOWUS\\b",
+    "^智安投"
+  ]
+}

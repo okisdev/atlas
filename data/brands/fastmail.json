@@ -1,0 +1,14 @@
+{
+  "name": "Fastmail",
+  "zh": "Fastmail",
+  "zhHant": "Fastmail",
+  "category": "productivity",
+  "type": "software",
+  "about": "邮箱",
+  "domains": [
+    "fastmail.com"
+  ],
+  "statements": [
+    "^FASTMAIL"
+  ]
+}

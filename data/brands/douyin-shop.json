@@ -1,0 +1,27 @@
+{
+  "name": "Douyin Shop",
+  "zh": "抖音电商",
+  "zhHant": "抖音電商",
+  "owner": "bytedance",
+  "category": "shopping",
+  "type": "online-shopping",
+  "about": "直播和短视频电商",
+  "aliases": [
+    "抖音商城"
+  ],
+  "domains": [
+    "ecombdapi.com",
+    "ecombdimg.com",
+    "ecombdpage.com",
+    "ecombdstatic.com",
+    "jinritemai.com"
+  ],
+  "statements": [
+    "^抖音电商",
+    "格物致品",
+    "^抖店平台",
+    "^抖音小店",
+    "^Douyin E-commerce",
+    "^微播(视界)?$"
+  ]
+}

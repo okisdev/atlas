@@ -1,0 +1,12 @@
+{
+  "name": "Ma Ji Yong",
+  "zh": "马记永",
+  "zhHant": "馬記永",
+  "category": "lifestyle",
+  "type": "fast-food",
+  "about": "兰州拉面",
+  "statements": [
+    "^MA ?JI ?YONG\\b",
+    "^马记永"
+  ]
+}

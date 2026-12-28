@@ -1,0 +1,14 @@
+{
+  "name": "Polymarket",
+  "zh": "Polymarket",
+  "zhHant": "Polymarket",
+  "category": "finance",
+  "type": "crypto",
+  "about": "预测市场",
+  "domains": [
+    "polymarket.com"
+  ],
+  "statements": [
+    "^POLYMARKET\\b"
+  ]
+}

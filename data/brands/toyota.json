@@ -1,0 +1,19 @@
+{
+  "name": "Toyota",
+  "zh": "丰田",
+  "zhHant": "豐田",
+  "owner": "toyota",
+  "category": "lifestyle",
+  "type": "automaker",
+  "about": "汽车",
+  "domains": [
+    "toyota.com",
+    "toyota.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^TOYOTA\\b(?! RENT)"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "VSCO",
+  "zh": "VSCO",
+  "zhHant": "VSCO",
+  "category": "productivity",
+  "type": "software",
+  "about": "修图",
+  "domains": [
+    "vsco.co"
+  ],
+  "statements": [
+    "^VSCO\\b"
+  ]
+}

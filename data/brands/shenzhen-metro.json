@@ -1,0 +1,15 @@
+{
+  "name": "Shenzhen Metro",
+  "zh": "深圳地铁",
+  "zhHant": "深圳地鐵",
+  "category": "lifestyle",
+  "type": "public-transport",
+  "about": "地铁",
+  "domains": [
+    "szmc.net"
+  ],
+  "statements": [
+    "^深圳(市)?地铁",
+    "SHENZHEN METRO"
+  ]
+}

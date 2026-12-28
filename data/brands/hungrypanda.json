@@ -1,0 +1,15 @@
+{
+  "name": "HungryPanda",
+  "zh": "熊猫外卖",
+  "zhHant": "熊貓外賣",
+  "category": "lifestyle",
+  "type": "food-delivery",
+  "about": "海外的中餐外卖",
+  "domains": [
+    "hungrypanda.co"
+  ],
+  "statements": [
+    "^HUNGRYPANDA\\b",
+    "^熊猫外卖"
+  ]
+}

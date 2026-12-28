@@ -1,0 +1,15 @@
+{
+  "name": "Stanford University",
+  "zh": "斯坦福大学",
+  "zhHant": "史丹福大學",
+  "category": "lifestyle",
+  "type": "education",
+  "about": "大学",
+  "domains": [
+    "stanford.edu"
+  ],
+  "statements": [
+    "^STANFORD ?UNIVERSITY\\b",
+    "^斯坦福大学(?!.*(出版|医院|附属))"
+  ]
+}

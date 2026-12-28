@@ -1,0 +1,17 @@
+{
+  "name": "Yangshipin",
+  "zh": "央视频",
+  "zhHant": "央視頻",
+  "category": "video",
+  "type": "streaming",
+  "about": "央视的视频",
+  "domains": [
+    "yangshipin.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^央视频"
+  ]
+}

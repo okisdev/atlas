@@ -1,0 +1,23 @@
+{
+  "name": "Tencent",
+  "zh": "腾讯",
+  "zhHant": "騰訊",
+  "owner": "tencent",
+  "category": "platform",
+  "domains": [
+    "cdntips.net",
+    "gtimg.cn",
+    "gtimg.com",
+    "idqqimg.com",
+    "ios.crashsight.wetest.net",
+    "qq.com",
+    "rdt.tfogc.com",
+    "smtcdns.com",
+    "tcdnos.com",
+    "tencent.com",
+    "woa.com"
+  ],
+  "regions": [
+    "cn"
+  ]
+}

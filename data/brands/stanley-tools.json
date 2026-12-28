@@ -1,0 +1,15 @@
+{
+  "name": "Stanley Tools",
+  "zh": "史丹利工具",
+  "zhHant": "史丹利工具",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "手动工具",
+  "domains": [
+    "stanleytools.com"
+  ],
+  "statements": [
+    "^STANLEY ?TOOLS\\b",
+    "^史丹利工具"
+  ]
+}

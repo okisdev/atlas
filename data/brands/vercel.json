@@ -1,0 +1,29 @@
+{
+  "name": "Vercel",
+  "zh": "Vercel",
+  "zhHant": "Vercel",
+  "owner": "vercel",
+  "category": "developer",
+  "type": "software",
+  "about": "网站托管",
+  "domains": [
+    "ai-gateway.vercel.sh",
+    "ai-sdk.dev",
+    "nextjs.org",
+    "now.sh",
+    "telemetry.nextjs.org",
+    "turbo.build",
+    "turborepo.com",
+    "vercel-insights.com",
+    "vercel-scripts.com",
+    "vercel-status.com",
+    "vercel-storage.com",
+    "vercel.ai",
+    "vercel.app",
+    "vercel.com",
+    "vercel.sh"
+  ],
+  "statements": [
+    "^VERCEL"
+  ]
+}

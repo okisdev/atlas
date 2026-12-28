@@ -1,0 +1,28 @@
+{
+  "name": "Tencent Cloud",
+  "zh": "腾讯云",
+  "zhHant": "騰訊雲",
+  "owner": "tencent",
+  "category": "cloud",
+  "type": "software",
+  "domains": [
+    "myqcloud.com",
+    "qcloud.com",
+    "qcloudcdn.com",
+    "qlivecdn.com",
+    "tcdnlive.com",
+    "tcloudbaseapp.com",
+    "tencent-cloud.net",
+    "tencentcloudapi.com",
+    "tencentcos.cn",
+    "tencentcs.com",
+    "tliveapp.com",
+    "tlivecdn.com",
+    "tlivedns.com",
+    "tlivemcdn.com",
+    "tlivesource.com"
+  ],
+  "statements": [
+    "^腾讯云"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "lists": {
+    "Library/Platforms/China.list": [
+      "DOMAIN-SUFFIX,tesla.cn"
+    ],
+    "Library/Proxy/AppServices.list": [
+      "DOMAIN-SUFFIX,tesla.com",
+      "DOMAIN-SUFFIX,tesla.services",
+      "DOMAIN-SUFFIX,teslamotors.com"
+    ]
+  }
+}

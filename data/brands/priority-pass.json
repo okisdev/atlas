@@ -1,0 +1,14 @@
+{
+  "name": "Priority Pass",
+  "zh": "Priority Pass",
+  "zhHant": "Priority Pass",
+  "category": "lifestyle",
+  "type": "travel",
+  "about": "机场贵宾室",
+  "domains": [
+    "prioritypass.com"
+  ],
+  "statements": [
+    "^PRIORITY ?PASS"
+  ]
+}

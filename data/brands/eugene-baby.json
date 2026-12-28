@@ -1,0 +1,18 @@
+{
+  "name": "Eugene Baby",
+  "zh": "荷花亲子",
+  "zhHant": "荷花親子",
+  "category": "shopping",
+  "type": "baby",
+  "about": "香港的母婴连锁",
+  "domains": [
+    "eugenebaby.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^EUGENE ?BABY\\b",
+    "^荷花亲子"
+  ]
+}

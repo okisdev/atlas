@@ -1,0 +1,11 @@
+{
+  "name": "Page One",
+  "zh": "叶壹堂",
+  "zhHant": "葉壹堂",
+  "category": "shopping",
+  "type": "books",
+  "about": "书店",
+  "statements": [
+    "^PAGE ONE"
+  ]
+}

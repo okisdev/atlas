@@ -1,0 +1,17 @@
+{
+  "name": "M+",
+  "zh": "M+ 博物馆",
+  "zhHant": "M+ 博物館",
+  "category": "lifestyle",
+  "type": "attraction",
+  "about": "香港的博物馆",
+  "aliases": [
+    "M+博物馆"
+  ],
+  "domains": [
+    "mplus.org.hk"
+  ],
+  "regions": [
+    "hk"
+  ]
+}

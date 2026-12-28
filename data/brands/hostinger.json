@@ -1,0 +1,14 @@
+{
+  "name": "Hostinger",
+  "zh": "Hostinger",
+  "zhHant": "Hostinger",
+  "category": "cloud",
+  "type": "software",
+  "about": "虚拟主机",
+  "domains": [
+    "hostinger.com"
+  ],
+  "statements": [
+    "^HOSTINGER"
+  ]
+}

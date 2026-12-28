@@ -1,0 +1,16 @@
+{
+  "name": "Johnnie Walker",
+  "zh": "尊尼获加",
+  "zhHant": "尊尼獲加",
+  "owner": "diageo",
+  "category": "shopping",
+  "type": "alcohol",
+  "about": "威士忌",
+  "domains": [
+    "johnniewalker.com"
+  ],
+  "statements": [
+    "^JOHNNIE ?WALKER\\b",
+    "^尊尼获加"
+  ]
+}

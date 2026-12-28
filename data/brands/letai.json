@@ -1,0 +1,17 @@
+{
+  "name": "Letai",
+  "zh": "Letai",
+  "zhHant": "Letai",
+  "category": "lifestyle",
+  "type": "telecom",
+  "about": "俄罗斯的运营商",
+  "aliases": [
+    "Летай",
+    "Tattelecom",
+    "Таттелеком"
+  ],
+  "domains": [
+    "letai.ru",
+    "tattelecom.ru"
+  ]
+}

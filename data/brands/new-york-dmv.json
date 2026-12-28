@@ -1,0 +1,17 @@
+{
+  "name": "New York DMV",
+  "zh": "纽约州车管局",
+  "zhHant": "紐約州車管局",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "美国的车管局",
+  "domains": [
+    "dmv.ny.gov"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^NYS? DMV"
+  ]
+}

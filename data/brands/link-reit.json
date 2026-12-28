@@ -1,0 +1,19 @@
+{
+  "name": "Link REIT",
+  "zh": "领展",
+  "zhHant": "領展",
+  "category": "lifestyle",
+  "type": "real-estate",
+  "about": "香港的商场与停车场",
+  "domains": [
+    "linkhk.com",
+    "linkreit.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^LINK (REIT|ASSET)",
+    "^领展"
+  ]
+}

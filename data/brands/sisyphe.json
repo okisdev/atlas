@@ -1,0 +1,17 @@
+{
+  "name": "Sisyphe",
+  "zh": "西西弗书店",
+  "zhHant": "西西弗書店",
+  "category": "shopping",
+  "type": "books",
+  "about": "书店",
+  "domains": [
+    "sisyphe.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^西西弗"
+  ]
+}

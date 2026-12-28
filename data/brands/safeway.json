@@ -1,0 +1,15 @@
+{
+  "name": "Safeway",
+  "zh": "西夫韦",
+  "zhHant": "西夫韋",
+  "owner": "albertsons",
+  "category": "shopping",
+  "type": "supermarket",
+  "about": "美国连锁超市",
+  "domains": [
+    "safeway.com"
+  ],
+  "statements": [
+    "^SAFEWAY"
+  ]
+}

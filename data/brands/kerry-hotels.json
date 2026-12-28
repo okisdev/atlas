@@ -1,0 +1,13 @@
+{
+  "name": "Kerry Hotels",
+  "zh": "嘉里大酒店",
+  "zhHant": "嘉里大酒店",
+  "owner": "shangri-la",
+  "category": "lifestyle",
+  "type": "lodging",
+  "about": "香格里拉旗下的酒店",
+  "statements": [
+    "^KERRY HOTEL",
+    "^(?!.*(停车|车场|美团|饿了么|大众点评|携程|飞猪|同程|去哪儿)).*嘉里大酒店"
+  ]
+}

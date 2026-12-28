@@ -1,0 +1,14 @@
+{
+  "name": "Airtable",
+  "zh": "Airtable",
+  "zhHant": "Airtable",
+  "category": "productivity",
+  "type": "software",
+  "about": "表格数据库",
+  "domains": [
+    "airtable.com"
+  ],
+  "statements": [
+    "^AIRTABLE"
+  ]
+}

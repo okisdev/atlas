@@ -1,0 +1,14 @@
+{
+  "name": "De'Longhi",
+  "zh": "德龙",
+  "zhHant": "德龍",
+  "category": "shopping",
+  "type": "furniture",
+  "about": "咖啡机",
+  "domains": [
+    "delonghi.com"
+  ],
+  "statements": [
+    "^DE ?'?LONGHI"
+  ]
+}

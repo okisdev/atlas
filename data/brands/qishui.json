@@ -1,0 +1,11 @@
+{
+  "name": "Qishui Music",
+  "zh": "汽水音乐",
+  "zhHant": "汽水音樂",
+  "owner": "bytedance",
+  "category": "music",
+  "type": "streaming",
+  "domains": [
+    "qishui.com"
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Guosen Securities",
+  "zh": "国信证券",
+  "zhHant": "國信證券",
+  "category": "finance",
+  "type": "broker",
+  "about": "券商",
+  "domains": [
+    "guosen.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^GUOSEN ?SECURITIES\\b",
+    "^国信证券"
+  ]
+}

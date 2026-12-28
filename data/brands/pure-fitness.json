@@ -1,0 +1,17 @@
+{
+  "name": "Pure Fitness",
+  "zh": "Pure Fitness",
+  "zhHant": "Pure Fitness",
+  "category": "lifestyle",
+  "type": "fitness",
+  "about": "香港的健身房",
+  "domains": [
+    "pure-fitness.com"
+  ],
+  "regions": [
+    "hk"
+  ],
+  "statements": [
+    "^PURE (FITNESS|YOGA)"
+  ]
+}

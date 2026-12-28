@@ -1,0 +1,17 @@
+{
+  "name": "ParkWhiz",
+  "zh": "ParkWhiz",
+  "zhHant": "ParkWhiz",
+  "category": "lifestyle",
+  "type": "parking",
+  "about": "美国的停车预订",
+  "domains": [
+    "parkwhiz.com"
+  ],
+  "regions": [
+    "us"
+  ],
+  "statements": [
+    "^PARKWHIZ"
+  ]
+}

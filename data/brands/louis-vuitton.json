@@ -1,0 +1,22 @@
+{
+  "name": "Louis Vuitton",
+  "zh": "路易威登",
+  "zhHant": "路易威登",
+  "owner": "lvmh",
+  "category": "shopping",
+  "type": "clothing",
+  "about": "奢侈品",
+  "aliases": [
+    "LV"
+  ],
+  "domains": [
+    "louisvuitton.cn",
+    "louisvuitton.com"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^LOUIS VUITTON"
+  ]
+}

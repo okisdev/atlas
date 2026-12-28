@@ -1,0 +1,15 @@
+{
+  "name": "Garuda Indonesia",
+  "zh": "印尼鹰航",
+  "zhHant": "印尼鷹航",
+  "category": "lifestyle",
+  "type": "airline",
+  "about": "航空公司",
+  "domains": [
+    "garuda-indonesia.com"
+  ],
+  "statements": [
+    "^GARUDA ?INDONESIA\\b",
+    "^印尼鹰航"
+  ]
+}

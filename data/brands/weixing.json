@@ -1,0 +1,14 @@
+{
+  "name": "Weixing",
+  "zh": "伟星新材",
+  "zhHant": "偉星新材",
+  "category": "shopping",
+  "type": "home-improvement",
+  "about": "管道",
+  "domains": [
+    "vasen.com"
+  ],
+  "statements": [
+    "^伟星新材"
+  ]
+}

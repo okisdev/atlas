@@ -1,0 +1,17 @@
+{
+  "name": "GOV.UK",
+  "zh": "英国政府",
+  "zhHant": "英國政府",
+  "category": "lifestyle",
+  "type": "government",
+  "about": "英国的政务",
+  "domains": [
+    "gov.uk"
+  ],
+  "regions": [
+    "gb"
+  ],
+  "statements": [
+    "^GOV\\.?UK"
+  ]
+}

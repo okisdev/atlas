@@ -1,0 +1,11 @@
+{
+  "name": "Arlo",
+  "zh": "Arlo",
+  "zhHant": "Arlo",
+  "category": "shopping",
+  "type": "electronics",
+  "about": "摄像头",
+  "domains": [
+    "arlo.com"
+  ]
+}

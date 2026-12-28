@@ -1,0 +1,17 @@
+{
+  "name": "Reflower",
+  "zh": "花点时间",
+  "zhHant": "花點時間",
+  "category": "shopping",
+  "type": "gifts",
+  "about": "鲜花",
+  "domains": [
+    "reflower.com.cn"
+  ],
+  "regions": [
+    "cn"
+  ],
+  "statements": [
+    "^花点时间"
+  ]
+}
