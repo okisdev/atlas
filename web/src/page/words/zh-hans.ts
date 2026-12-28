@@ -19,6 +19,7 @@ export const zhHans: Words = {
   language: '语言',
   map: '世界地图',
   failed: '数据没有加载成功。',
+  mapFailed: '地图没有加载成功。',
   reload: '重新加载',
   retry: '再试一次',
   looking: '正在查询…',

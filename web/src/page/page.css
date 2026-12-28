@@ -17,6 +17,7 @@ main :is(a, button):focus-visible { outline: 2px solid color-mix(in srgb, var(--
 
 .map { inline-size: 100%; block-size: 100%; }
 .map .maplibregl-canvas { outline: none; }
+.missing { position: absolute; inset-block-start: 30%; inset-inline: 24px; display: grid; justify-items: center; }
 
 .top { position: absolute; inset-block-start: 0; inset-inline: 0; display: flex; align-items: center; gap: 16px; block-size: 56px; padding-inline: 24px; color: var(--color-fg-3); background: linear-gradient(light-dark(#e9ecef, #101012) 40%, transparent); pointer-events: none; }
 .top > * { pointer-events: auto; }
