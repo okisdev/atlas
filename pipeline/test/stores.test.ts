@@ -75,6 +75,17 @@ test('stores without a code of their own keep apart, and Hong Kong is not China'
   assert.equal(places.get('hk')!.length, 1);
 });
 
+test('a name does not repeat the brand', () => {
+  const { places } = listed([
+    store('1', [139.7, 35.7], { name: 'Example - Boucher Road' }),
+    store('2', [139.8, 35.8], { name: 'Example 2' }),
+  ]);
+  assert.deepEqual(
+    places.get('jp')!.map(({ name }) => name),
+    ['Boucher Road', '2'],
+  );
+});
+
 test('a page stands for a missing code, and a list of phones for its first', () => {
   const { places } = listed([
     store('https://www.example.com/station/example-stryn/', [139.7, 35.7], { phone: '02-870-5710,091-002-7748' }),
@@ -82,11 +93,23 @@ test('a page stands for a missing code, and a list of phones for its first', () 
   assert.deepEqual(places.get('jp'), [{ id: 'example-stryn', phone: '02-870-5710', position: [139.7, 35.7] }]);
 });
 
+test('the mobile number of a person who runs a store stays out', () => {
+  const { places } = listed([
+    store('1', [139.7, 35.7], { phone: '+82 10-1234-5678' }),
+    store('2', [139.8, 35.8], { phone: '+82 2-333-5588' }),
+  ]);
+  assert.deepEqual(
+    places.get('jp')!.map(({ phone }) => phone),
+    [undefined, '+82 2-333-5588'],
+  );
+});
+
 test('capitals calm down only when there is nothing else', () => {
   assert.equal(calm('3905 LA VISTA RD.'), '3905 La Vista Rd.');
   assert.equal(calm('60 NW ÉCOLE ST, SW14 7ED'), '60 NW École St, SW14 7ED');
   assert.equal(calm('2105 6TH AVENUE SE'), '2105 6th Avenue SE');
   assert.equal(calm('2142 LASALLE BLVD., SUDBURY, ON, P3A 2A7, CA'), '2142 Lasalle Blvd., Sudbury, ON, P3A 2A7, CA');
+  assert.equal(calm("GERAGHTY'S"), "Geraghty's");
   assert.equal(calm('RN 193 CASAMOZZA'), 'RN 193 Casamozza');
   assert.equal(calm('KFC Drive'), 'KFC Drive');
 });
