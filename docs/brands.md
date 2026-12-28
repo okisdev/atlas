@@ -178,16 +178,16 @@ The country and AS tables are in the public domain. The files follow them weekly
 
 The lists come from weekly crawls and hold some hotels that take bookings before they open.
 
-## Universities
+## Universities and hospitals
 
-`catalog/universities/<region>.json` lists under `universities` the universities and other schools of higher education in a territory, the best known first. `catalog/universities/names.json` holds the names and domains of all of them in one file.
+`catalog/universities/<region>.json` lists under `universities` the universities and other schools of higher education in a territory, the best known first. `catalog/universities/names.json` holds the names and domains of all of them in one file. `catalog/hospitals/` holds the hospitals in the same form, under `hospitals`.
 
 - `id` is the last part of its ID in the [Research Organization Registry](https://ror.org), so `02zhqgq86` stands for `https://ror.org/02zhqgq86`.
 - `name` is English where the registry has an English name. `zh` and `zhHant` are present when a Chinese name is known, and `local` is its name in the main language of the territory when that is neither.
 - `aliases` lists short and former names, such as `HKU`.
 - `place` is its city as the registry names it, and `city` the ID of that city in [`cities.json`](#cities).
 - `position` is where it stands. When `near` is `true` it is the position of its city.
-- `domains` and `url` are its site, `established` the year it was founded.
+- `domains` and `url` are its site, `established` the year it was founded. A domain that more than five of them share, such as `nhs.uk`, belongs to a group and is not in `domains`.
 - `brand` is its ID in `brands.json` when it is a brand too.
 
 ## Stores

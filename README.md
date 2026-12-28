@@ -17,6 +17,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Brand directory | `catalog/brands.json` | Look up a brand's type, aliases, icon and phone numbers by ID |
 | Calling codes | `catalog/calling-codes.json` | Find the calling code of a territory, or the territory of a number |
 | Universities | `catalog/universities/hk.json` | Find a university, its site and its city, one file per territory |
+| Hospitals | `catalog/hospitals/hk.json` | Find a hospital, its site and its city, one file per territory |
 | Stores | `catalog/stores/shell/hk.json` | Find the stores of a chain and their positions, one file per brand and territory |
 | Phone numbers | `numbers/index.json` | Find the city and the carrier that a phone number was issued in and to, one file per range |
 | Carriers | `catalog/carriers.json` | Find the operator behind a mobile network code or an AS number |

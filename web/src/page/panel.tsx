@@ -1,6 +1,6 @@
 import type {
   Airport,
-  Organization,
+  OrganizationKind,
   PageBrand as Brand,
   PageCity as City,
   PageDirectory as Directory,
@@ -46,10 +46,10 @@ import {
   typeName,
 } from './directory.ts';
 import type { Asked } from './address.tsx';
-import { UniversityRows } from './organizations.tsx';
+import { OrganizationRows } from './organizations.tsx';
 import { type Shop, StoreList } from './stores.tsx';
 import { GroupBrands, hotelCounts, HotelList, type Stay } from './hotels.tsx';
-import { AIRPORT, ALL_KINDS, kindOf, EDUCATION, PUBLIC, RAILWAY, TRAVEL, type Kind } from './kinds.ts';
+import { AIRPORT, ALL_KINDS, kindOf, ORGANIZATIONS, PUBLIC, RAILWAY, TRAVEL, type Kind } from './kinds.ts';
 import { AirportIcon, Flag, KindIcon, StationIcon } from './icons.tsx';
 import { useWords } from './language.ts';
 import { Mark, Sign } from './mark.tsx';
@@ -248,8 +248,7 @@ export function Kinds({ directory, route, go }: Shared) {
     const count = (kind: Kind, more: number) => more && totals.set(kind, (totals.get(kind) ?? 0) + more);
     const runs = operators(directory);
     for (const brand of directory.brands) if (isAt(brand, place) && !runs.has(brand.id)) count(kindOf(brand), 1);
-    for (const [region, total] of Object.entries(directory.organizations.universities))
-      if (!place || region === place) count(PUBLIC, total);
+    for (const { kind } of ORGANIZATIONS) count(PUBLIC, organizationsIn(directory, kind, place));
     count(TRAVEL, airportsAt(directory, place).length + stationsAt(directory, place).length);
     return totals;
   }, [directory, place]);
@@ -321,13 +320,11 @@ function AirportRow({ airport, go }: { airport: Airport; go: Shared['go'] }) {
 export const FEW = 8;
 
 /** One kind. The map shows where it is, and the card who it is once a place is open. */
-export function Listing({
-  directory,
-  route,
-  go,
-  kind,
-  universities,
-}: Shared & { kind: Kind; universities: Asked<Organization[]> }) {
+/** How many universities or hospitals a place has, or all places together. */
+const organizationsIn = ({ organizations }: Directory, kind: OrganizationKind, place: string | undefined) =>
+  place ? (organizations[kind][place] ?? 0) : Object.values(organizations[kind]).reduce((sum, total) => sum + total, 0);
+
+export function Listing({ directory, route, go, kind }: Shared & { kind: Kind }) {
   const { place, type } = route;
   const words = useWords();
   const members = useMemo(() => {
@@ -352,21 +349,22 @@ export function Listing({
       (a, b) => size(b) - size(a) || a[words.field].localeCompare(b[words.field], words.tag),
     );
   }, [directory, kind, place, type, words]);
-  const teaching =
-    kind === PUBLIC && (!type || type === EDUCATION)
-      ? place
-        ? (directory.organizations.universities[place] ?? 0)
-        : Object.values(directory.organizations.universities).reduce((sum, total) => sum + total, 0)
-      : 0;
+  const sets = useMemo(
+    () =>
+      ORGANIZATIONS.filter((set) => kind === PUBLIC && (!type || type === set.type))
+        .map((set) => ({ set, total: organizationsIn(directory, set.kind, place) }))
+        .filter(({ total }) => total),
+    [directory, kind, type, place],
+  );
   const groups = useMemo(() => {
     const byType = new Map<string, Brand[]>();
     if (stations.length) byType.set(RAILWAY, []);
     if (airports.length) byType.set(AIRPORT, []);
-    if (teaching) byType.set(EDUCATION, []);
+    for (const { set } of sets) byType.set(set.type, []);
     for (const brand of members) byType.set(brand.type ?? '', [...(byType.get(brand.type ?? '') ?? []), brand]);
     const rank = (type: string) => (kind.types.includes(type) ? kind.types.indexOf(type) : 99);
     return [...byType].sort(([a], [b]) => rank(a) - rank(b));
-  }, [members, kind, airports, stations, teaching]);
+  }, [members, kind, airports, stations, sets]);
   if (!place) {
     const shown = type ? members.filter((brand) => brand.type === type) : members;
     const loose = shown.filter(({ regions }) => !regions.length).length;
@@ -383,7 +381,7 @@ export function Listing({
             shown.length > 0 && words.brands(shown.length),
             airports.length > 0 && words.airports(airports.length),
             stations.length > 0 && words.stations(stations.length),
-            teaching > 0 && words.universities(teaching),
+            ...sets.map(({ set, total }) => words.organizations[set.kind](total)),
           ]
             .filter(Boolean)
             .join(' · ')}
@@ -457,9 +455,18 @@ export function Listing({
                 </Go>
               </li>
             ))}
-            {id === EDUCATION && teaching > 0 && (
-              <UniversityRows asked={universities} total={teaching} whole={Boolean(type)} place={place} go={go} />
-            )}
+            {sets
+              .filter(({ set }) => set.type === id)
+              .map(({ set, total }) => (
+                <OrganizationRows
+                  key={`${set.kind} ${place}`}
+                  set={set}
+                  total={total}
+                  whole={Boolean(type)}
+                  place={place}
+                  go={go}
+                />
+              ))}
             {id === RAILWAY &&
               stations
                 .slice(0, type || stations.length <= FEW + 1 ? undefined : FEW)

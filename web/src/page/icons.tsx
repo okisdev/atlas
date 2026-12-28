@@ -1,5 +1,7 @@
 import {
+  GraduationCapIcon,
   HelicopterIcon,
+  HospitalIcon,
   LocomotiveIcon,
   MapPinIcon,
   PlaneIcon,
@@ -8,7 +10,7 @@ import {
   SubwayIcon,
   TramIcon,
 } from '@mokiea/react/icon';
-import type { Airport, PageStation as Station } from 'atlas-pipeline/formats';
+import type { Airport, OrganizationKind, PageStation as Station } from 'atlas-pipeline/formats';
 import type { Kind } from './kinds.ts';
 import { FLAGLESS, KIND, TYPE } from './signs.ts';
 
@@ -26,6 +28,10 @@ export function AirportIcon({ airport: { type } }: { airport: Airport }) {
 export function StationIcon({ station: { type } }: { station: Station }) {
   if (type === 'metro') return <SubwayIcon />;
   return type === 'light-rail' ? <TramIcon /> : <LocomotiveIcon />;
+}
+
+export function OrganizationIcon({ kind }: { kind: OrganizationKind }) {
+  return kind === 'hospitals' ? <HospitalIcon /> : <GraduationCapIcon />;
 }
 
 export function Flag({ place }: { place: string }) {

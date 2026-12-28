@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import { loadSource } from '../src/load.ts';
 import { kilometers } from '../src/networks/places.ts';
+import { isCalledLike } from '../src/organizations.ts';
 import { data } from '../src/paths.ts';
 import { chineseOf, entryOf, itemOf, kinds, type Known, type Registered } from '../src/refresh/organizations.ts';
 
@@ -66,7 +67,7 @@ test('each Chinese script comes from the other when only one is known', () => {
 
 const { organizations, subjects } = loadSource(data);
 
-test('every university is near a city of its territory', () => {
+test('every university and hospital is near a city of its territory', () => {
   const cities = Map.groupBy(subjects.cities, ({ region }) => region);
   const far = organizations.universities.all.filter(
     ({ region, position }) => !(cities.get(region) ?? []).some((city) => kilometers(city.position, position) < 400),
@@ -86,4 +87,23 @@ test('the best known come first', () => {
   assert.ok(first('hk').includes('University of Hong Kong'));
   assert.ok(first('gb').includes('University of Oxford'));
   assert.ok(first('cn').includes('Peking University'));
+});
+
+test('a hospital for animals is none', () => {
+  const { hospitals } = organizations;
+  assert.ok(hospitals.all.length > 9000);
+  assert.deepEqual(
+    hospitals.all.filter(({ name }) => /veterinar/i.test(name)),
+    [],
+  );
+});
+
+test('a domain of a group stands for none of its hospitals', () => {
+  assert.ok(isCalledLike({ name: 'Mount Sinai' }, ['Mount Sinai Hospital']));
+  assert.ok(!isCalledLike({ name: 'Mayo Clinic' }, ['Mayo Clinic in Florida']));
+  assert.ok(!isCalledLike({ name: 'Hospital Authority' }, ['Queen Elizabeth Hospital', 'QEH']));
+  const { hospitals, universities } = organizations;
+  const named = hospitals.places.get('hk')!.find(({ name }) => name === 'Queen Elizabeth Hospital')!;
+  assert.deepEqual([named.brand, named.domains], [undefined, undefined]);
+  assert.equal(universities.all.find(({ name }) => name === 'New York University')!.brand, 'nyu');
 });

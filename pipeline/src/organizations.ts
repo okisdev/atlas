@@ -2,7 +2,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { isTerritory, readTerritories } from './directory/territories.ts';
 import { type Checks, domain, isDate, isOfficialSource, isText } from './directory/validation.ts';
-import type { Brand, City, Organization } from './formats.ts';
+import type { Brand, City, Organization, OrganizationKind } from './formats.ts';
 import { cityReader } from './networks/places.ts';
 import { positionError } from './subjects/subject.ts';
 
@@ -12,12 +12,43 @@ export interface RawOrganization extends Omit<Organization, 'id' | 'region' | 'c
   links: number;
 }
 /** The organizations that the directory lists, with the type of the brands among them. */
-export const organizationKinds = { universities: 'education' } as const;
-export type OrganizationKind = keyof typeof organizationKinds;
+export const organizationKinds: Record<OrganizationKind, string> = {
+  universities: 'education',
+  hospitals: 'healthcare',
+};
 /** The organizations of each territory and all of them, the best known first. */
 export interface Organizations {
   places: Map<string, Organization[]>;
   all: Organization[];
+}
+
+/** A domain with more organizations than this is the one of a group, such as `nhs.uk`, and names none of them. */
+const mostOnDomain = 5;
+/** Words that say what an organization is and not which. */
+const common = new Set([
+  'hospital',
+  'university',
+  'health',
+  'medical',
+  'center',
+  'centre',
+  'college',
+  'institute',
+  'national',
+  'the',
+  'and',
+  'school',
+  'clinic',
+  'authority',
+  'service',
+  'system',
+]);
+
+/** Whether one of the names says no more than the brand does. `Mayo Clinic in Florida` is only a part of Mayo Clinic. */
+export function isCalledLike(brand: Pick<Brand, 'name' | 'aliases'>, names: string[]) {
+  const words = (text: string) => (text.toLowerCase().match(/\p{L}{3,}/gu) ?? []).filter((word) => !common.has(word));
+  const own = new Set([brand.name, ...(brand.aliases ?? [])].flatMap(words));
+  return names.map(words).some((parts) => parts.length > 0 && parts.every((word) => own.has(word)));
 }
 
 const fields = [
@@ -38,7 +69,7 @@ const fields = [
 export function loadOrganizations(
   directory: string,
   name: string,
-  { brands, cities }: { brands: Pick<Brand, 'id' | 'type' | 'domains'>[]; cities: City[] },
+  { brands, cities }: { brands: Pick<Brand, 'id' | 'name' | 'aliases' | 'type' | 'domains'>[]; cities: City[] },
   type: string,
   checks: Checks,
 ): Organizations {
@@ -49,18 +80,17 @@ export function loadOrganizations(
     fail(`data/${folder}.json: needs the date of the registry`);
   const cityAt = cityReader(cities);
   const brandOf = new Map(
-    brands.filter((brand) => brand.type === type).flatMap(({ id, domains }) => domains.map((own) => [own, id])),
+    brands.filter((brand) => brand.type === type).flatMap((brand) => brand.domains.map((own) => [own, brand])),
   );
   const found: { entry: Organization; links: number }[] = [];
   const seen = new Set<string>();
-  for (const { region, key: id, entry, where } of readTerritories<RawOrganization>(
-    directory,
-    folder,
-    checks,
-    isTerritory,
-  )) {
+  const listed = [...readTerritories<RawOrganization>(directory, folder, checks, isTerritory)];
+  const sharing = new Map<string, number>();
+  for (const own of listed.flatMap(({ entry }) => entry.domains ?? [])) sharing.set(own, (sharing.get(own) ?? 0) + 1);
+  for (const { region, key: id, entry, where } of listed) {
     if (!keys(entry, fields, where)) continue;
-    const { links, position, near, domains = [], aliases = [], url, ...rest } = entry;
+    const { links, position, near, domains: known = [], aliases = [], url, ...rest } = entry;
+    const domains = known.filter((own) => sharing.get(own)! <= mostOnDomain);
     if (!/^0[a-z0-9]{8}$/.test(id)) fail(`${where}: is not an ID of the registry`);
     if (seen.has(id)) fail(`${where}: stands in two territories`);
     seen.add(id);
@@ -73,7 +103,9 @@ export function loadOrganizations(
     const error = positionError(position);
     if (error) fail(`${where}: ${error}`);
     const city = cityAt(region, rest.place, position);
-    const brand = domains.map((own) => brandOf.get(own)).find(Boolean);
+    const brand = domains
+      .map((own) => brandOf.get(own))
+      .find((brand) => brand && isCalledLike(brand, [rest.name, ...aliases]))?.id;
     const { established, ...names } = rest;
     found.push({
       links,

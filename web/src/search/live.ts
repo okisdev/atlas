@@ -1,12 +1,18 @@
-import type { OrganizationNames, PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import type {
+  OrganizationKind,
+  OrganizationNames,
+  PageBrand as Brand,
+  PageDirectory as Directory,
+} from 'atlas-pipeline/formats';
 import { readAddress, readSpans } from '../lookup/address.ts';
 import { originOf, readNumbers } from '../lookup/numbers.ts';
 import { addressOf, type Holder, holderAt, holdersIn, type ReadTable, type Share } from '../lookup/tables.ts';
 import { territoryOf } from '../page/directory.ts';
+import { ORGANIZATIONS } from '../page/kinds.ts';
 import { type Hit, START, WHOLE, WORD } from './hit.ts';
 import { brandKey, brandRoute, placeKey } from './names.ts';
 import { isNamed, organizationHits } from './organizations.ts';
-import type { Entry, OrganizationKind } from './read.ts';
+import type { Entry } from './read.ts';
 import { marked } from './text.ts';
 
 export interface Files {
@@ -146,9 +152,13 @@ export function liveReader(
         }
       : undefined;
     const named = isNamed(query)
-      ? async () => organizationHits('universities', await organizationNames('universities'), query)
-      : undefined;
-    const asked = [holders, named].filter((read) => read !== undefined);
+      ? ORGANIZATIONS.map(
+          ({ kind }) =>
+            async () =>
+              organizationHits(kind, await organizationNames(kind), query),
+        )
+      : [];
+    const asked = [holders, ...named].filter((read) => read !== undefined);
     if (asked.length) return async () => (await Promise.all(asked.map((read) => read()))).flat();
   };
 }

@@ -3,11 +3,11 @@ import type {
   PageBrand as Brand,
   PageCity as City,
   PageStation as Station,
+  OrganizationKind,
   OrganizationNames,
 } from 'atlas-pipeline/formats';
 import type { Holder } from '../lookup/tables.ts';
 import type { Origin } from '../lookup/numbers.ts';
-import type { OrganizationKind } from './read.ts';
 import type { Route } from '../page/route.ts';
 
 /** What a hit is about. A row names it, and the route opens it. */
