@@ -8,7 +8,9 @@ import type {
 import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import {
+  BanknoteIcon,
   BoardingPassIcon,
+  CarIcon,
   ClockIcon,
   ChevronLeftIcon,
   ChevronRightIcon,
@@ -18,6 +20,7 @@ import {
   MapPinIcon,
   NetworkIcon,
   PhoneIcon,
+  PlugIcon,
   RouterIcon,
   SimCardIcon,
   UsersIcon,
@@ -31,6 +34,7 @@ import {
   BASE,
   callingCode,
   cityMark,
+  emergencyOf,
   isAt,
   isTerritoryItself,
   NOWHERE,
@@ -202,6 +206,34 @@ const joined = (parts: ReactNode[]) => {
 };
 
 /** Every kind with something here. */
+/** What a visitor needs to know about a place. */
+function Basics({ directory, place }: Pick<Shared, 'directory'> & { place: string }) {
+  const words = useWords();
+  const {
+    currencies = [],
+    plugs = [],
+    voltage,
+    drives,
+  } = directory.territories.find(({ region }) => region === place) ?? {};
+  const currency = new Intl.DisplayNames(words.tag, { type: 'currency' });
+  return (
+    <dl className="facts">
+      <Fact
+        sign={<BanknoteIcon />}
+        label={words.currency}
+        values={currencies.map((code) => `${currency.of(code)} ${code}`)}
+      />
+      <Fact sign={<PhoneIcon />} label={words.emergency} values={emergencyOf(directory, place, words)} />
+      <Fact
+        sign={<PlugIcon />}
+        label={words.sockets}
+        values={plugs.length ? [[plugs.join(words.comma), voltage && `${voltage} V`].filter(Boolean).join(' · ')] : []}
+      />
+      <Fact sign={<CarIcon />} label={words.traffic} values={drives ? [words.drives[drives]] : []} />
+    </dl>
+  );
+}
+
 export function Kinds({ directory, route, go }: Shared) {
   const { place } = route;
   const words = useWords();
@@ -244,6 +276,7 @@ export function Kinds({ directory, route, go }: Shared) {
         ))}
       </nav>
       {!counts.size && <None>{words.empty}</None>}
+      {place && <Basics directory={directory} place={place} />}
     </>
   );
 }

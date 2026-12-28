@@ -22,6 +22,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Banks | `catalog/banks.json` | Find the SWIFT codes of a brand |
 | SWIFT codes | `catalog/bics/hk.json` | Find the institution behind a SWIFT code, one file per territory |
 | Airports | `catalog/airports.json` | Find an airport, its city and its position by IATA or ICAO code |
+| Territories | `catalog/territories.json` | Find the currency, emergency numbers, sockets and side of the road of a territory |
 | Stations | `catalog/stations.json` | Find a railway or metro station by its code |
 | Cities | `catalog/cities.json` | Find a city, its names and its position |
 | Address places | `networks/places/index.json` | Find the city of an address without sending it, one file per range |

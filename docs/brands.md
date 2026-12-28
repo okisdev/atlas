@@ -71,6 +71,20 @@ An airport that has closed for a while, such as those of Ukraine, stays in the f
 
 The positions and codes start from OurAirports and the Chinese names from Wikidata, both free of copyright. An IATA code is listed when tickets use it.
 
+## Territories
+
+`catalog/territories.json` lists under `territories` what a visitor needs to know about each one. A field is absent when it is not known.
+
+- `region` is its lowercase code.
+- `currencies` are codes of ISO 4217, the main one first.
+- `emergency` holds the numbers to call. `use` lists `police`, `ambulance` or `fire`, and a number without it reaches all three.
+- `plugs` are the letters of the plugs that fit, and `voltage` is in volts.
+- `drives` is the side of the road, `left` or `right`.
+
+An emergency number is listed only when two sources agree that it is one and the numbers of the territory reach every service, so many territories have none here. That says nothing about whether they have a service. Check a number with an authority before relying on it.
+
+The currencies come from the CLDR of Unicode, the numbers from Wikidata, checked with the short numbers of libphonenumber, and the rest from Wikidata.
+
 ## Stations
 
 `catalog/stations.json` lists under `stations` railway stations of mainland China, the stations and light rail stops of the MTR, and the stations that the Shinkansen calls at.

@@ -69,6 +69,20 @@ export interface Airline {
   sources: string[];
   checked: string;
 }
+export type EmergencyService = 'police' | 'ambulance' | 'fire';
+export interface Territory {
+  region: string;
+  /** Codes of ISO 4217, the main one first. */
+  currencies?: string[];
+  /** A number without a use reaches every service. */
+  emergency?: { number: string; use?: EmergencyService[] }[];
+  /** The letters of the plugs that fit. */
+  plugs?: string[];
+  /** Volts. */
+  voltage?: number;
+  /** The side of the road. */
+  drives?: 'left' | 'right';
+}
 export interface City extends Names {
   /** The territory and the key of the city in it. */
   id: string;
@@ -113,6 +127,7 @@ export interface Bank {
 }
 /** The entries of every subject, by the name of its published file. */
 export interface Subjects {
+  territories: Territory[];
   cities: City[];
   stations: Station[];
   carriers: Carrier[];

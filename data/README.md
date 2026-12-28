@@ -4,7 +4,7 @@ Everything the project publishes comes from this folder. Run `pnpm build && pnpm
 
 - `brands/`, `owners.json`, `types.json` and `trades.json` say who a brand is. `phones/` and `icons/` add to it.
 - `carriers/`, `airlines/`, `airports/` and `banks.json` are subjects. They refer to brands by `id`.
-- `cities/` and `stations/` are subjects without brands. Airports and stations refer to `cities/`.
+- `territories.json`, `cities/` and `stations/` are subjects without brands. Airports and stations refer to `cities/`.
 - `routing/` holds the lists and how brands are routed. It reads the brands, and nothing outside it knows about routing.
 - `generated/` is written by commands only. Never edit it.
 - `sources.json` lists the data of others that the files build on, with its license.
@@ -41,6 +41,8 @@ To add another subject, such as railways, add its data, its shape in `pipeline/s
 `airlines/<region>.json` maps a brand ID to the codes an airline flies under in that territory. Name the file after the territory that licenses it. `iata` holds the codes of two characters on tickets and `icao` those of three letters in flight plans. An airline that carries no passengers sets `cargo` to `true`. A subsidiary that sells under the brand and site of its parent is the same brand, in the file of its own territory. An ICAO code belongs to one brand. IATA gives some codes to two airlines, so check a repeated one before adding it. Take an ICAO code only from the FAA list of company designators or the regulator, and an IATA code only from the airline's own site or a regulator. Never read codes from the site of IATA in bulk, because its terms forbid reuse. Codes move to other airlines, so check that the holder and its country match. Every airline has the type `airline`, or `courier` when it flies parcels for its own service. Leave out airlines that have stopped flying, training schools, private fleets and state flights.
 
 `airports/<region>.json` maps an IATA code to an airport with scheduled flights, one per line. `icao`, `type`, `name`, `zh`, `zhHant`, `city` and `position` are described in the [brand directory](../docs/brands.md#airports). Write `city` as the ID of a city, such as `cn-shanghai`, or as its three names when `cities/` does not list it. `brand` names a brand of type `airport` that runs it. List an airport only when its own site or an airline that flies there uses the code. A code that moved to a new airport moves with it, because travelers mean the airport that the code leads to now. Take a Chinese name from the airport, an authority or common use, and repeat the English one otherwise.
+
+`territories.json` maps a territory to its currencies, emergency numbers, sockets and side of the road, one per line. The fields are described in the [brand directory](../docs/brands.md#territories). Take an emergency number only from an authority of the territory, or when two sources agree on it, and leave the field out unless the numbers reach every service.
 
 `stations/<region>.json` maps a key to a station, one per line. The key is the code of the station in lower case, or its English name where it has no code. `code`, `type`, `local`, `city`, `position` and `wikidata` are described in the [brand directory](../docs/brands.md#stations). Take a station from Wikidata or its operator and list it only when passengers can use it. A new line or country belongs here once a free source has its stations.
 
