@@ -1,0 +1,9 @@
+{
+  "banjul": {"name":"Banjul","zh":"班珠尔","zhHant":"班珠爾","subdivision":"B","position":[-16.5917,13.4539],"wikidata":"Q3726"},
+  "bansang": {"name":"Bansang","zh":"班桑","zhHant":"班桑","subdivision":"M","position":[-14.65,13.4336],"wikidata":"Q806951"},
+  "basse-santa-su": {"name":"Basse Santa Su","zh":"巴塞圣苏","zhHant":"巴塞聖蘇","subdivision":"U","position":[-14.223,13.31],"wikidata":"Q153498"},
+  "brikama": {"name":"Brikama","zh":"布里卡马","zhHant":"布里卡馬","subdivision":"W","position":[-16.6599,13.2804],"wikidata":"Q916988"},
+  "georgetown": {"name":"Georgetown","zh":"詹江布尔","zhHant":"詹江布爾","subdivision":"M","position":[-14.767,13.551],"wikidata":"Q1002786"},
+  "kerewan": {"name":"Kerewan","zh":"凯雷万","zhHant":"凱雷萬","subdivision":"N","position":[-16.095,13.494],"wikidata":"Q1478583"},
+  "mansa-konko": {"name":"Mansa Konko","zh":"曼萨孔科","zhHant":"曼薩孔科","subdivision":"L","position":[-15.6786,13.3773],"wikidata":"Q972281"}
+}

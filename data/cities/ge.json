@@ -1,0 +1,9 @@
+{
+  "batumi": {"name":"Batumi","zh":"巴统","zhHant":"巴統","subdivision":"AJ","position":[41.63,41.6],"wikidata":"Q25475"},
+  "kutaisi": {"name":"Kutaisi","zh":"库塔伊西","zhHant":"庫塔伊西","subdivision":"IM","position":[42.73,42.25],"wikidata":"Q172415"},
+  "poti": {"name":"Poti","zh":"波季","zhHant":"波季","subdivision":"SZ","position":[41.6716,42.1557],"wikidata":"Q185345"},
+  "rustavi": {"name":"Rustavi","zh":"鲁斯塔维","zhHant":"魯斯塔維","subdivision":"KK","position":[45.05,41.5704],"wikidata":"Q182521"},
+  "sukhumi": {"name":"Sukhumi","zh":"苏呼米","zhHant":"蘇呼米","subdivision":"AB","position":[41.02,43.02],"wikidata":"Q40811"},
+  "tbilisi": {"name":"Tbilisi","zh":"第比利斯","zhHant":"第比利斯","subdivision":"TB","position":[44.7888,41.727],"wikidata":"Q994"},
+  "tskhinvali": {"name":"Tskhinvali","zh":"茨欣瓦利","zhHant":"茲辛瓦利","subdivision":"SK","position":[43.975,42.2325],"wikidata":"Q79863"}
+}

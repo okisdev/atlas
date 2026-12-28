@@ -1,0 +1,11 @@
+{
+  "belize-city": {"name":"Belize City","zh":"伯利兹市","zhHant":"貝里斯市","subdivision":"BZ","position":[-88.1884,17.4987],"wikidata":"Q108223"},
+  "belmopan": {"name":"Belmopan","zh":"贝尔墨邦","zhHant":"貝爾墨邦","subdivision":"CY","position":[-88.7671,17.252],"wikidata":"Q3043"},
+  "corozal": {"name":"Corozal","zh":"科罗萨尔","zhHant":"科羅薩爾","subdivision":"CZL","position":[-88.388,18.398],"wikidata":"Q882907"},
+  "dangriga": {"name":"Dangriga","zh":"丹格里加","zhHant":"丹格里加","subdivision":"SC","position":[-88.22,16.97],"wikidata":"Q888300"},
+  "el-cayo": {"name":"El Cayo","zh":"埃尔卡约","zhHant":"卡約","subdivision":"CY","position":[-89.061,17.156]},
+  "independence": {"name":"Independence","zh":"Independence","zhHant":"Independence","subdivision":"SC","position":[-88.4167,16.5333],"wikidata":"Q2688224"},
+  "orange-walk": {"name":"Orange Walk","zh":"橘园","zhHant":"橘園","subdivision":"OW","position":[-88.56,18.0904],"wikidata":"Q882964"},
+  "placencia": {"name":"Placencia","zh":"普拉森舍","zhHant":"普拉森舍機場","position":[-88.3667,16.5139],"wikidata":"Q2097877"},
+  "punta-gorda": {"name":"Punta Gorda","zh":"蓬塔戈尔达","zhHant":"蓬塔戈爾達","subdivision":"TOL","position":[-88.81,16.1003],"wikidata":"Q883362"}
+}

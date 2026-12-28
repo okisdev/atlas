@@ -1,7 +1,7 @@
 {
-  "AMS": {"icao":"EHAM","type":"hub","name":"Amsterdam Airport","zh":"阿姆斯特丹史基浦机场","zhHant":"阿姆斯特丹史基浦機場","city":{"name":"Amsterdam","zh":"阿姆斯特丹","zhHant":"阿姆斯特丹"},"position":[4.7639,52.3086]},
-  "EIN": {"icao":"EHEH","type":"large","name":"Eindhoven Airport","zh":"埃因霍温机场","zhHant":"燕豪芬機場","city":{"name":"Eindhoven","zh":"埃因霍温","zhHant":"燕豪芬"},"position":[5.3745,51.4501]},
-  "GRQ": {"icao":"EHGG","type":"large","name":"Groningen Airport","zh":"格罗宁根机场","zhHant":"格羅寧根機場","city":{"name":"Groningen","zh":"格罗宁根","zhHant":"格羅寧根"},"position":[6.5777,53.1191]},
-  "MST": {"icao":"EHBK","type":"large","name":"Maastricht Aachen Airport","zh":"马斯特里赫特机场","zhHant":"馬斯特里赫特/亞琛機場","city":{"name":"Maastricht","zh":"马斯特里赫特","zhHant":"馬斯特里赫特"},"position":[5.7694,50.9111]},
-  "RTM": {"icao":"EHRD","type":"large","name":"Rotterdam The Hague Airport","zh":"鹿特丹海牙机场","zhHant":"鹿特丹海牙機場","city":{"name":"Rotterdam","zh":"鹿特丹","zhHant":"鹿特丹"},"position":[4.4372,51.9569]}
+  "AMS": {"icao":"EHAM","type":"hub","name":"Amsterdam Airport","zh":"阿姆斯特丹史基浦机场","zhHant":"阿姆斯特丹史基浦機場","city":"nl-amsterdam","position":[4.7639,52.3086]},
+  "EIN": {"icao":"EHEH","type":"large","name":"Eindhoven Airport","zh":"埃因霍温机场","zhHant":"燕豪芬機場","city":"nl-eindhoven","position":[5.3745,51.4501]},
+  "GRQ": {"icao":"EHGG","type":"large","name":"Groningen Airport","zh":"格罗宁根机场","zhHant":"格羅寧根機場","city":"nl-groningen","position":[6.5777,53.1191]},
+  "MST": {"icao":"EHBK","type":"large","name":"Maastricht Aachen Airport","zh":"马斯特里赫特机场","zhHant":"馬斯特里赫特/亞琛機場","city":"nl-maastricht","position":[5.7694,50.9111]},
+  "RTM": {"icao":"EHRD","type":"large","name":"Rotterdam The Hague Airport","zh":"鹿特丹海牙机场","zhHant":"鹿特丹海牙機場","city":"nl-rotterdam","position":[4.4372,51.9569]}
 }

@@ -1,0 +1,15 @@
+{
+  "barclayville": {"name":"Barclayville","zh":"巴克利维尔","zhHant":"巴克利維爾","subdivision":"GK","position":[-8.1667,4.8],"wikidata":"Q807963"},
+  "bensonville": {"name":"Bensonville","zh":"本森维尔","zhHant":"本森維爾","subdivision":"MO","position":[-10.6,6.4333],"wikidata":"Q818201"},
+  "buchanan": {"name":"Buchanan","zh":"布坎南","zhHant":"布坎南","subdivision":"GB","position":[-10.0525,5.9161],"wikidata":"Q269222"},
+  "gbarnga": {"name":"Gbarnga","zh":"邦加","zhHant":"邦加","subdivision":"BG","position":[-9.49,7.0104],"wikidata":"Q985291"},
+  "greenville": {"name":"Greenville","zh":"格林维尔","zhHant":"格林維爾","subdivision":"SI","position":[-9.0388,5.0111],"wikidata":"Q1022899"},
+  "harper": {"name":"Harper","zh":"哈珀","zhHant":"哈珀","subdivision":"MY","position":[-7.717,4.3754],"wikidata":"Q1019486"},
+  "kakata": {"name":"Kakata","zh":"卡卡塔","zhHant":"卡卡塔","subdivision":"MG","position":[-10.349,6.526],"wikidata":"Q426891"},
+  "monrovia": {"name":"Monrovia","zh":"蒙罗维亚","zhHant":"蒙羅維亞","subdivision":"MO","position":[-10.7997,6.3146],"wikidata":"Q3748"},
+  "rivercess": {"name":"Rivercess","zh":"里弗塞斯","zhHant":"里弗塞斯","subdivision":"RI","position":[-9.578,5.465],"wikidata":"Q1057594"},
+  "robertsport": {"name":"Robertsport","zh":"罗伯茨港","zhHant":"羅伯茨港","subdivision":"CM","position":[-11.3686,6.7533],"wikidata":"Q1024892"},
+  "sanniquellie": {"name":"Sanniquellie","zh":"萨尼科莱","zhHant":"薩尼科萊","subdivision":"NI","position":[-8.685,7.371],"wikidata":"Q1968465"},
+  "voinjama": {"name":"Voinjama","zh":"沃因贾马","zhHant":"沃因賈馬","subdivision":"LO","position":[-9.75,8.4167],"wikidata":"Q1024888"},
+  "zwedru": {"name":"Zwedru","zh":"绥德鲁","zhHant":"綏德魯","subdivision":"GG","position":[-8.13,6.0704],"wikidata":"Q231884"}
+}

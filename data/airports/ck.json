@@ -1,5 +1,5 @@
 {
-  "AIT": {"icao":"NCAI","type":"small","name":"Aitutaki Airport","zh":"阿伊图塔基岛机场","zhHant":"阿伊圖塔基島機場","city":{"name":"Aitutaki","zh":"阿伊图塔基岛","zhHant":"阿伊圖塔基島"},"position":[-159.761,-18.8371]},
+  "AIT": {"icao":"NCAI","type":"small","name":"Aitutaki Airport","zh":"阿伊图塔基岛机场","zhHant":"阿伊圖塔基島機場","city":"ck-aitutaki","position":[-159.761,-18.8371]},
   "AIU": {"icao":"NCAT","type":"small","name":"Enua Airport","zh":"Enua Airport","zhHant":"Enua Airport","city":{"name":"Atiu Island","zh":"Atiu Island","zhHant":"Atiu Island"},"position":[-158.119,-19.9678]},
   "MHX": {"icao":"NCMH","type":"small","name":"Manihiki Island Airport","zh":"Manihiki Island Airport","zhHant":"Manihiki Island Airport","city":{"name":"Manihiki Atoll","zh":"Manihiki Atoll","zhHant":"Manihiki Atoll"},"position":[-160.9994,-10.3809]},
   "MOI": {"icao":"NCMR","type":"small","name":"Mitiaro Island Airport","zh":"Mitiaro Island Airport","zhHant":"Mitiaro Island Airport","city":{"name":"Mitiaro Island","zh":"Mitiaro Island","zhHant":"Mitiaro Island"},"position":[-157.703,-19.8425]},

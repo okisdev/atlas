@@ -1,22 +1,22 @@
 import { isTerritory, readTerritories } from '../directory/territories.ts';
 import { nameError } from '../directory/validation.ts';
-import type { Airport } from '../formats.ts';
-import type { Subject } from './subject.ts';
+import type { Airport, Names } from '../formats.ts';
+import { positionError, type Subject } from './subject.ts';
 
 const iataCode = /^[A-Z]{3}$/;
 const icaoCode = /^[A-Z][A-Z0-9]{3}$/;
 const types = ['hub', 'large', 'medium', 'small', 'heliport', 'seaplane'];
 
-const isDegree = (value: unknown, most: number) =>
-  typeof value === 'number' && Math.abs(value) <= most && Math.round(value * 1e4) / 1e4 === value;
+/** An airport names its city by its ID, or in full when the directory does not list it. */
+type Entry = Omit<Airport, 'iata' | 'region' | 'city'> & { city: string | Names };
 
 export const airports: Subject<Airport> = {
   brand: { of: ({ brand }) => brand, types: ['airport'] },
-  load(directory, checks) {
+  load(directory, checks, { cities }) {
     const { fail, keys } = checks;
     const airports: Airport[] = [];
     const claimed = new Map<string, string>();
-    for (const { region, key: iata, entry, where } of readTerritories<Omit<Airport, 'iata' | 'region'>>(
+    for (const { region, key: iata, entry, where } of readTerritories<Entry>(
       directory,
       'airports',
       checks,
@@ -33,25 +33,22 @@ export const airports: Subject<Airport> = {
       if (!types.includes(type)) fail(`${where}: type is one of ${types.join(', ')}`);
       const error = nameError(names);
       if (error) fail(`${where}: ${error}`);
-      if (keys(city, ['name', 'zh', 'zhHant'], `${where} city`)) {
+      const listed = typeof city === 'string' ? cities.get(city) : undefined;
+      if (typeof city === 'string') {
+        if (!listed) fail(`${where}: no city is called ${city}`);
+      } else if (keys(city, ['name', 'zh', 'zhHant'], `${where} city`)) {
         const cityError = nameError(city);
         if (cityError) fail(`${where} city: ${cityError}`);
       }
-      if (
-        !Array.isArray(position) ||
-        position.length !== 2 ||
-        !isDegree(position[0], 180) ||
-        !isDegree(position[1], 90)
-      ) {
-        fail(`${where}: position is a longitude and a latitude with up to four decimals`);
-      }
+      const misplaced = positionError(position);
+      if (misplaced) fail(`${where}: ${misplaced}`);
       airports.push({
         iata,
         ...(icao ? { icao } : {}),
         region,
         type,
         ...names,
-        city,
+        city: listed ? { id: listed.id, name: listed.name, zh: listed.zh, zhHant: listed.zhHant } : (city as Names),
         position,
         ...(brand ? { brand } : {}),
       });

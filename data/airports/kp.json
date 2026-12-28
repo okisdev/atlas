@@ -1,6 +1,6 @@
 {
-  "DSO": {"icao":"ZKSD","type":"medium","name":"Sondok Airport","zh":"善德机场","zhHant":"善德機場","city":{"name":"Hamhung","zh":"咸兴","zhHant":"咸興"},"position":[127.474,39.7452]},
-  "FNJ": {"icao":"ZKPY","type":"large","name":"Pyongyang Sunan International Airport","zh":"平壤顺安国际机场","zhHant":"平壤順安國際機場","city":{"name":"Pyongyang","zh":"平壤","zhHant":"平壤"},"position":[125.67,39.2241]},
-  "RGO": {"icao":"ZKHM","type":"medium","name":"Orang Airport","zh":"清津机场","zhHant":"清津機場","city":{"name":"Chongjin","zh":"清津","zhHant":"清津"},"position":[129.6476,41.4285]},
-  "WOS": {"icao":"ZKWS","type":"medium","name":"Wonsan Kalma Airport","zh":"元山机场","zhHant":"元山機場","city":{"name":"Wonsan","zh":"元山","zhHant":"元山"},"position":[127.4879,39.1652]}
+  "DSO": {"icao":"ZKSD","type":"medium","name":"Sondok Airport","zh":"善德机场","zhHant":"善德機場","city":"kp-hamhung","position":[127.474,39.7452]},
+  "FNJ": {"icao":"ZKPY","type":"large","name":"Pyongyang Sunan International Airport","zh":"平壤顺安国际机场","zhHant":"平壤順安國際機場","city":"kp-pyongyang","position":[125.67,39.2241]},
+  "RGO": {"icao":"ZKHM","type":"medium","name":"Orang Airport","zh":"清津机场","zhHant":"清津機場","city":"kp-chongjin","position":[129.6476,41.4285]},
+  "WOS": {"icao":"ZKWS","type":"medium","name":"Wonsan Kalma Airport","zh":"元山机场","zhHant":"元山機場","city":"kp-wonsan","position":[127.4879,39.1652]}
 }

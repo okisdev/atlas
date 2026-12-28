@@ -1,6 +1,6 @@
 {
-  "ABJ": {"icao":"DIAP","type":"large","name":"Félix-Houphouët-Boigny International Airport","zh":"阿比让国际机场","zhHant":"阿比讓國際機場","city":{"name":"Abidjan","zh":"阿比让","zhHant":"阿比讓"},"position":[-3.9263,5.2614]},
-  "BYK": {"icao":"DIBK","type":"medium","name":"Bouaké Airport","zh":"布瓦凯机场","zhHant":"布瓦凱機場","city":{"name":"Bouaké","zh":"布瓦凯","zhHant":"布瓦凱"},"position":[-5.0737,7.7388]},
-  "HGO": {"icao":"DIKO","type":"medium","name":"Korhogo Airport","zh":"科霍戈机场","zhHant":"科霍戈機場","city":{"name":"Korhogo","zh":"科霍戈","zhHant":"科霍戈"},"position":[-5.5567,9.3872]},
-  "SPY": {"icao":"DISP","type":"medium","name":"San Pedro Airport","zh":"圣佩德罗机场","zhHant":"聖佩德羅機場","city":{"name":"San-Pedro","zh":"圣佩德罗","zhHant":"聖佩德羅"},"position":[-6.6608,4.7467]}
+  "ABJ": {"icao":"DIAP","type":"large","name":"Félix-Houphouët-Boigny International Airport","zh":"阿比让国际机场","zhHant":"阿比讓國際機場","city":"ci-abidjan","position":[-3.9263,5.2614]},
+  "BYK": {"icao":"DIBK","type":"medium","name":"Bouaké Airport","zh":"布瓦凯机场","zhHant":"布瓦凱機場","city":"ci-bouake","position":[-5.0737,7.7388]},
+  "HGO": {"icao":"DIKO","type":"medium","name":"Korhogo Airport","zh":"科霍戈机场","zhHant":"科霍戈機場","city":"ci-korhogo","position":[-5.5567,9.3872]},
+  "SPY": {"icao":"DISP","type":"medium","name":"San Pedro Airport","zh":"圣佩德罗机场","zhHant":"聖佩德羅機場","city":"ci-san-pedro","position":[-6.6608,4.7467]}
 }

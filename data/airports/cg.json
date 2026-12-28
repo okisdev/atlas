@@ -1,4 +1,4 @@
 {
-  "BZV": {"icao":"FCBB","type":"large","name":"Maya-Maya International Airport","zh":"马亚-马亚国际机场","zhHant":"馬亞-馬亞國際機場","city":{"name":"Brazzaville","zh":"布拉柴维尔","zhHant":"布拉柴維爾"},"position":[15.253,-4.2517]},
-  "PNR": {"icao":"FCPP","type":"large","name":"Antonio Agostinho-Neto International Airport","zh":"安东尼奥·阿戈什蒂纽·内图国际机场","zhHant":"安東尼奧·阿戈什蒂紐·內圖國際機場","city":{"name":"Pointe-Noire","zh":"黑角","zhHant":"黑角"},"position":[11.8866,-4.816]}
+  "BZV": {"icao":"FCBB","type":"large","name":"Maya-Maya International Airport","zh":"马亚-马亚国际机场","zhHant":"馬亞-馬亞國際機場","city":"cg-brazzaville","position":[15.253,-4.2517]},
+  "PNR": {"icao":"FCPP","type":"large","name":"Antonio Agostinho-Neto International Airport","zh":"安东尼奥·阿戈什蒂纽·内图国际机场","zhHant":"安東尼奧·阿戈什蒂紐·內圖國際機場","city":"cg-pointe-noire","position":[11.8866,-4.816]}
 }

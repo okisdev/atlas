@@ -1,0 +1,14 @@
+{
+  "alayat-samail": {"name":"Alayat Samail","zh":"阿拉亚特萨迈勒","zhHant":"阿拉亞特薩邁勒","subdivision":"DA","position":[57.9782,23.3032]},
+  "duqm": {"name":"Duqm","zh":"杜古姆","zhHant":"杜古姆","subdivision":"WU","position":[57.7,19.65],"wikidata":"Q763346"},
+  "hilf": {"name":"Hilf","zh":"希尔夫","zhHant":"希爾夫","subdivision":"SH","position":[58.8768,20.6562]},
+  "ibri": {"name":"Ibri","zh":"伊比利","zhHant":"伊卜里","subdivision":"ZA","position":[56.517,23.2254],"wikidata":"Q225376"},
+  "khasab": {"name":"Khasab","zh":"海塞卜","zhHant":"加薩","subdivision":"MU","position":[56.25,26.1833],"wikidata":"Q426646"},
+  "mirbat": {"name":"Mirbat","zh":"米尔巴特","zhHant":"米爾巴特","subdivision":"ZU","position":[54.6918,16.9924],"wikidata":"Q1938064"},
+  "muscat": {"name":"Muscat","zh":"马斯喀特","zhHant":"馬斯喀特","subdivision":"MA","position":[58.5933,23.6133],"wikidata":"Q3826"},
+  "nizwa": {"name":"Nizwa","zh":"尼兹瓦","zhHant":"尼茲瓦","subdivision":"DA","position":[57.5314,22.9264],"wikidata":"Q1915327"},
+  "salalah": {"name":"Salalah","zh":"塞拉莱","zhHant":"塞拉萊","subdivision":"ZU","position":[54.0852,17.0255],"wikidata":"Q1294439"},
+  "seeb": {"name":"Seeb","zh":"锡卜","zhHant":"錫卜","subdivision":"MA","position":[58.1825,23.6802],"wikidata":"Q948050"},
+  "sohar": {"name":"Sohar","zh":"苏哈尔","zhHant":"蘇哈爾","subdivision":"BA","position":[56.7344,24.362],"wikidata":"Q943270"},
+  "sur": {"name":"Sur","zh":"苏尔","zhHant":"蘇爾","subdivision":"SH","position":[59.5348,22.5758],"wikidata":"Q737270"}
+}

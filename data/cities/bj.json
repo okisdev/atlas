@@ -1,0 +1,11 @@
+{
+  "abomey": {"name":"Abomey","zh":"阿波美","zhHant":"阿波美","subdivision":"ZO","position":[1.99,7.1904],"wikidata":"Q189685"},
+  "cotonou": {"name":"Cotonou","zh":"科托努","zhHant":"科托努","subdivision":"OU","position":[2.518,6.402],"wikidata":"Q43595"},
+  "djougou": {"name":"Djougou","zh":"朱古","zhHant":"朱古","subdivision":"DO","position":[1.68,9.7004],"wikidata":"Q868198"},
+  "kandi": {"name":"Kandi","zh":"康迪","zhHant":"康迪","subdivision":"AL","position":[2.94,11.1304],"wikidata":"Q845666"},
+  "lokossa": {"name":"Lokossa","zh":"洛科萨","zhHant":"洛科薩","subdivision":"MO","position":[1.715,6.615],"wikidata":"Q219058"},
+  "natitingou": {"name":"Natitingou","zh":"纳蒂廷古","zhHant":"納蒂廷古","subdivision":"AK","position":[1.39,10.3204],"wikidata":"Q994125"},
+  "ouidah": {"name":"Ouidah","zh":"威达","zhHant":"威達","subdivision":"AQ","position":[2.09,6.3604],"wikidata":"Q850031"},
+  "parakou": {"name":"Parakou","zh":"帕拉库","zhHant":"帕拉庫","subdivision":"BO","position":[2.62,9.34],"wikidata":"Q688324"},
+  "porto-novo": {"name":"Porto-Novo","zh":"波多诺伏","zhHant":"波多諾伏","subdivision":"OU","position":[2.6166,6.4833],"wikidata":"Q3799"}
+}

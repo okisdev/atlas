@@ -1,4 +1,4 @@
 {
   "PCP": {"icao":"FPPR","type":"medium","name":"Principe Airport","zh":"普林西比机场","zhHant":"普林西比機場","city":{"name":"Principe Island","zh":"普林西比岛","zhHant":"普林西比島"},"position":[7.4111,1.6612]},
-  "TMS": {"icao":"FPST","type":"large","name":"São Tomé International Airport","zh":"圣多美国际机场","zhHant":"聖多美國際機場","city":{"name":"São Tomé","zh":"圣多美","zhHant":"聖多美"},"position":[6.7122,0.3782]}
+  "TMS": {"icao":"FPST","type":"large","name":"São Tomé International Airport","zh":"圣多美国际机场","zhHant":"聖多美國際機場","city":"st-sao-tome","position":[6.7122,0.3782]}
 }

@@ -1,14 +1,14 @@
 {
-  "APL": {"icao":"FQNP","type":"large","name":"Nampula Airport","zh":"楠普拉机场","zhHant":"楠普拉機場","city":{"name":"Nampula","zh":"楠普拉","zhHant":"楠普拉"},"position":[39.2818,-15.1056]},
-  "BEW": {"icao":"FQBR","type":"large","name":"Beira International Airport","zh":"贝拉机场","zhHant":"貝拉機場","city":{"name":"Beira","zh":"贝拉","zhHant":"貝拉"},"position":[34.9076,-19.7964]},
-  "INH": {"icao":"FQIN","type":"medium","name":"Inhambane Airport","zh":"伊尼扬巴内机场","zhHant":"伊尼揚巴內機場","city":{"name":"Inhambane","zh":"伊尼扬巴内","zhHant":"伊尼揚巴內"},"position":[35.4085,-23.8764]},
-  "MNC": {"icao":"FQNC","type":"medium","name":"Nacala International Airport","zh":"纳卡拉国际机场","zhHant":"納卡拉國際機場","city":{"name":"Nacala","zh":"纳卡拉","zhHant":"納卡拉"},"position":[40.7122,-14.4882]},
-  "MPM": {"icao":"FQMA","type":"large","name":"Maputo Airport","zh":"马普托国际机场","zhHant":"馬普托國際機場","city":{"name":"Maputo","zh":"马普托","zhHant":"馬布多"},"position":[32.5726,-25.9208]},
-  "POL": {"icao":"FQPB","type":"medium","name":"Pemba Airport","zh":"彭巴机场","zhHant":"彭巴機場","city":{"name":"Pemba","zh":"彭巴","zhHant":"彭巴"},"position":[40.5249,-12.9933]},
-  "TET": {"icao":"FQTT","type":"large","name":"Tete Airport","zh":"太特机场","zhHant":"太特機場","city":{"name":"Tete","zh":"太特","zhHant":"太特"},"position":[33.6402,-16.1048]},
-  "UEL": {"icao":"FQQL","type":"medium","name":"Quelimane Airport","zh":"克利马内机场","zhHant":"克利馬內機場","city":{"name":"Quelimane","zh":"克利马内","zhHant":"克利馬內"},"position":[36.8691,-17.8555]},
-  "VJB": {"icao":"FQXA","type":"small","name":"Xai-Xai Chongoene Airport","zh":"Xai-Xai Chongoene Airport","zhHant":"Xai-Xai Chongoene Airport","city":{"name":"Xai-Xai","zh":"Xai-Xai","zhHant":"Xai-Xai"},"position":[33.753,-24.8929]},
+  "APL": {"icao":"FQNP","type":"large","name":"Nampula Airport","zh":"楠普拉机场","zhHant":"楠普拉機場","city":"mz-nampula","position":[39.2818,-15.1056]},
+  "BEW": {"icao":"FQBR","type":"large","name":"Beira International Airport","zh":"贝拉机场","zhHant":"貝拉機場","city":"mz-beira","position":[34.9076,-19.7964]},
+  "INH": {"icao":"FQIN","type":"medium","name":"Inhambane Airport","zh":"伊尼扬巴内机场","zhHant":"伊尼揚巴內機場","city":"mz-inhambane","position":[35.4085,-23.8764]},
+  "MNC": {"icao":"FQNC","type":"medium","name":"Nacala International Airport","zh":"纳卡拉国际机场","zhHant":"納卡拉國際機場","city":"mz-nacala","position":[40.7122,-14.4882]},
+  "MPM": {"icao":"FQMA","type":"large","name":"Maputo Airport","zh":"马普托国际机场","zhHant":"馬普托國際機場","city":"mz-maputo","position":[32.5726,-25.9208]},
+  "POL": {"icao":"FQPB","type":"medium","name":"Pemba Airport","zh":"彭巴机场","zhHant":"彭巴機場","city":"mz-pemba","position":[40.5249,-12.9933]},
+  "TET": {"icao":"FQTT","type":"large","name":"Tete Airport","zh":"太特机场","zhHant":"太特機場","city":"mz-tete","position":[33.6402,-16.1048]},
+  "UEL": {"icao":"FQQL","type":"medium","name":"Quelimane Airport","zh":"克利马内机场","zhHant":"克利馬內機場","city":"mz-quelimane","position":[36.8691,-17.8555]},
+  "VJB": {"icao":"FQXA","type":"small","name":"Xai-Xai Chongoene Airport","zh":"Xai-Xai Chongoene Airport","zhHant":"Xai-Xai Chongoene Airport","city":"mz-xai-xai","position":[33.753,-24.8929]},
   "VNX": {"icao":"FQVL","type":"medium","name":"Vilankulo Airport","zh":"维兰库卢什机场","zhHant":"維蘭庫盧什機場","city":{"name":"Vilankulos","zh":"维兰库洛","zhHant":"維蘭庫洛"},"position":[35.3133,-22.0184]},
-  "VPY": {"icao":"FQCH","type":"medium","name":"Chimoio Airport","zh":"希莫尤机场","zhHant":"希莫尤機場","city":{"name":"Chimoio","zh":"希莫尤","zhHant":"希莫尤"},"position":[33.429,-19.1513]},
-  "VXC": {"icao":"FQLC","type":"medium","name":"Lichinga Airport","zh":"利欣加机场","zhHant":"利欣加機場","city":{"name":"Lichinga","zh":"利欣加","zhHant":"利欣加"},"position":[35.2663,-13.274]}
+  "VPY": {"icao":"FQCH","type":"medium","name":"Chimoio Airport","zh":"希莫尤机场","zhHant":"希莫尤機場","city":"mz-chimoio","position":[33.429,-19.1513]},
+  "VXC": {"icao":"FQLC","type":"medium","name":"Lichinga Airport","zh":"利欣加机场","zhHant":"利欣加機場","city":"mz-lichinga","position":[35.2663,-13.274]}
 }

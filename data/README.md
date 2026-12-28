@@ -4,6 +4,7 @@ Everything the project publishes comes from this folder. Run `pnpm build && pnpm
 
 - `brands/`, `owners.json`, `types.json` and `trades.json` say who a brand is. `phones/` and `icons/` add to it.
 - `carriers/`, `airlines/`, `airports/` and `banks.json` are subjects. They refer to brands by `id`.
+- `cities/` is a subject without brands. Airports refer to it.
 - `routing/` holds the lists and how brands are routed. It reads the brands, and nothing outside it knows about routing.
 - `generated/` is written by commands only. Never edit it.
 - `review/` records what was looked at and left out.
@@ -38,7 +39,9 @@ To add another subject, such as railways, add its data, its shape in `pipeline/s
 
 `airlines/<region>.json` maps a brand ID to the codes an airline flies under in that territory. Name the file after the territory that licenses it. `iata` holds the codes of two characters on tickets and `icao` those of three letters in flight plans. An airline that carries no passengers sets `cargo` to `true`. A subsidiary that sells under the brand and site of its parent is the same brand, in the file of its own territory. An ICAO code belongs to one brand. IATA gives some codes to two airlines, so check a repeated one before adding it. Take an ICAO code only from the FAA list of company designators or the regulator, and an IATA code only from the code search of IATA. Codes move to other airlines, so check that the holder and its country match. Every airline has the type `airline`, or `courier` when it flies parcels for its own service. Leave out airlines that have stopped flying, training schools, private fleets and state flights.
 
-`airports/<region>.json` maps an IATA code to an airport with scheduled flights, one per line. `icao`, `type`, `name`, `zh`, `zhHant`, `city` and `position` are described in the [brand directory](../docs/brands.md#airports). `brand` names a brand of type `airport` that runs it. List an airport only when the code search of IATA knows its code. A code that moved to a new airport moves with it, because travelers mean the airport that the code leads to now. Take a Chinese name from the airport, an authority or common use, and repeat the English one otherwise.
+`airports/<region>.json` maps an IATA code to an airport with scheduled flights, one per line. `icao`, `type`, `name`, `zh`, `zhHant`, `city` and `position` are described in the [brand directory](../docs/brands.md#airports). Write `city` as the ID of a city, such as `cn-shanghai`, or as its three names when `cities/` does not list it. `brand` names a brand of type `airport` that runs it. List an airport only when the code search of IATA knows its code. A code that moved to a new airport moves with it, because travelers mean the airport that the code leads to now. Take a Chinese name from the airport, an authority or common use, and repeat the English one otherwise.
+
+`cities/<region>.json` maps a key to a city, one per line. Its ID is the territory, a hyphen and the key, and it is permanent. The key is the English name, followed by the state or province when the territory has two cities of that name. `subdivision`, `position` and `wikidata` are described in the [brand directory](../docs/brands.md#cities). Take the position and the names from Natural Earth, Wikidata or an authority. Never copy them from a source that asks for credit, such as GeoNames, and never use the position of an airport for its city.
 
 `banks.json` maps a brand ID to its SWIFT codes of eight characters in `bics`, the ones for money that arrives at its customers. A code that `generated/bics/` does not hold needs the page of the bank that states it as `source` and the date it was `checked`.
 
@@ -67,6 +70,13 @@ Publish the snapshot before the commit that names it, because the deployment rea
 ```sh
 tag=$(node -p 'require("./data/generated/networks/snapshot.json").release')
 gh release create "$tag" .cache/country.csv.gz .cache/network.csv.gz --latest=false --title "$tag" --notes "Address tables that data/generated/networks/snapshot.json names."
+```
+
+Run `pnpm refresh:places` once a month to read the table of places again from DB-IP, which publishes it in the first days of the month under CC BY 4.0. It takes about a minute. `generated/networks/places.json` names the release that holds the table and its digest. The build matches the places with `cities/`, so a new city needs no refresh. The command fails without changes when a known address is misplaced or the table changes by more than a fifth. Pass `--accept` once the new size has been confirmed. Publish the table before the commit that names it, as above.
+
+```sh
+tag=$(node -p 'require("./data/generated/networks/places.json").release')
+gh release create "$tag" .cache/place.jsonl.gz --latest=false --title "$tag" --notes "IP Geolocation by DB-IP (https://db-ip.com), licensed under CC BY 4.0. Cut into chunks, with subdivisions added."
 ```
 
 ## Routing

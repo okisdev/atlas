@@ -83,7 +83,7 @@ export function checkChange(before: Range[], after: Range[], where: string) {
 const tables = 'https://api.github.com/repos/sapics/ip-location-db/releases/tags/latest';
 const snapshotTables = { country: 'user-country.csv', network: 'origin-asn.csv' };
 /** Addresses whose country is beyond doubt, one for each way a wrong table has shown itself. */
-const known: Record<string, string> = {
+export const known: Record<string, string> = {
   '223.5.5.5': 'CN',
   '114.114.114.114': 'CN',
   '203.198.7.66': 'HK',

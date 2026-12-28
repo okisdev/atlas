@@ -1,0 +1,19 @@
+{
+  "alajuela": {"name":"Alajuela","zh":"阿拉胡埃拉","zhHant":"阿拉胡埃拉","subdivision":"A","position":[-84.23,10.02],"wikidata":"Q37104"},
+  "canas": {"name":"Cañas","zh":"卡尼亚斯区","zhHant":"卡尼亞斯區","subdivision":"G","position":[-85.1,10.43],"wikidata":"Q1706524"},
+  "cartago": {"name":"Cartago","zh":"卡塔戈","zhHant":"卡塔戈","subdivision":"C","position":[-83.93,9.87],"wikidata":"Q30617"},
+  "ciudad-cortes": {"name":"Ciudad Cortés","zh":"科尔特斯城区","zhHant":"科爾特斯城區","subdivision":"P","position":[-83.53,8.9604],"wikidata":"Q3925393"},
+  "golfito": {"name":"Golfito","zh":"戈尔菲托","zhHant":"戈爾菲托","subdivision":"P","position":[-83.15,8.65],"wikidata":"Q949409"},
+  "heredia": {"name":"Heredia","zh":"埃雷迪亚","zhHant":"埃雷迪亞","subdivision":"H","position":[-84.12,9.992],"wikidata":"Q30616"},
+  "la-cruz": {"name":"La Cruz","zh":"拉克鲁斯区","zhHant":"拉克魯斯區","subdivision":"G","position":[-85.63,11.0704],"wikidata":"Q3820791"},
+  "la-fortuna": {"name":"La Fortuna","zh":"拉福尔图纳","zhHant":"拉福爾圖納","subdivision":"A","position":[-84.6447,10.4714],"wikidata":"Q3209157"},
+  "liberia": {"name":"Liberia","zh":"利韦里亚","zhHant":"利韋里亞","subdivision":"G","position":[-85.4333,10.6338],"wikidata":"Q1387526"},
+  "limon": {"name":"Limón","zh":"利蒙","zhHant":"利蒙","subdivision":"L","position":[-83.0333,10],"wikidata":"Q30620"},
+  "nosara": {"name":"Nosara","zh":"诺萨拉","zhHant":"諾薩拉","subdivision":"G","position":[-85.6317,9.9783],"wikidata":"Q3374706"},
+  "puerto-jimenez": {"name":"Puerto Jimenez","zh":"希门尼斯港","zhHant":"希門尼斯港","subdivision":"P","position":[-83.461,8.5338],"wikidata":"Q2033984"},
+  "puntarenas": {"name":"Puntarenas","zh":"蓬塔雷纳斯","zhHant":"蓬塔雷納斯","subdivision":"P","position":[-84.8336,9.9702],"wikidata":"Q30687"},
+  "quepos": {"name":"Quepos","zh":"克波斯","zhHant":"克波斯","subdivision":"P","position":[-84.1387,9.4571],"wikidata":"Q2776723"},
+  "quesada": {"name":"Quesada","zh":"克萨达","zhHant":"克薩達","subdivision":"A","position":[-84.44,10.3305],"wikidata":"Q787675"},
+  "san-jose": {"name":"San José","zh":"圣何塞","zhHant":"聖荷西","subdivision":"SJ","position":[-84.086,9.937],"wikidata":"Q3070"},
+  "sixaola": {"name":"Sixaola","zh":"锡克绍拉","zhHant":"錫克紹拉","subdivision":"L","position":[-82.62,9.5204],"wikidata":"Q1759580"}
+}

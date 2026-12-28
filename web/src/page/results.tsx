@@ -1,9 +1,9 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { LandmarkIcon, NetworkIcon } from '@mokiea/react/icon';
+import { LandmarkIcon, MapPinIcon, NetworkIcon } from '@mokiea/react/icon';
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { Hit, Subject } from '../search/hit.ts';
 import { isHan } from '../search/text.ts';
-import { type About, aboutOf, placeName, typeName } from './directory.ts';
+import { type About, aboutOf, cityMark, placeName, typeName } from './directory.ts';
 import { AirportIcon, Flag, KindIcon } from './icons.tsx';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
@@ -33,6 +33,13 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
       what: subject.airport.iata,
       code: true,
       where: subject.airport.city[words.field],
+    };
+  if ('city' in subject)
+    return {
+      icon: <MapPinIcon />,
+      title: subject.city[words.field],
+      what: [words.city, cityMark(subject.city, directory, words)].filter(Boolean).join(' '),
+      where: place(subject.city.region),
     };
   if ('address' in subject) {
     const { address, holder, part } = subject;
@@ -65,6 +72,7 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
 export function placesOf({ subject }: Hit): string[] {
   if ('brand' in subject) return subject.place ? [subject.place] : subject.brand.regions;
   if ('airport' in subject) return [subject.airport.region];
+  if ('city' in subject) return [subject.city.region];
   if ('address' in subject) return subject.holder.country ? [subject.holder.country] : [];
   return 'place' in subject ? [subject.place] : [];
 }

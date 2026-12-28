@@ -1,0 +1,6 @@
+{
+  "aur-atoll": {"name":"Aur Atoll","zh":"奥尔环礁","zhHant":"奧爾環礁","position":[171.1,8.2],"wikidata":"Q260549"},
+  "kili-island": {"name":"Kili Island","zh":"基利岛","zhHant":"基利島","position":[169.1167,5.6167],"wikidata":"Q697832"},
+  "majuro": {"name":"Majuro","zh":"马朱罗","zhHant":"馬朱羅","subdivision":"T","position":[171.38,7.103],"wikidata":"Q12919"},
+  "ujae-atoll": {"name":"Ujae Atoll","zh":"乌贾环礁","zhHant":"烏賈環礁","position":[165.65,9.05],"wikidata":"Q697802"}
+}

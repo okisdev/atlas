@@ -1,14 +1,14 @@
-import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { BuildingIcon, NetworkIcon } from '@mokiea/react/icon';
+import type { PageDirectory as Directory, Place } from 'atlas-pipeline/formats';
+import { BuildingIcon, MapPinIcon, NetworkIcon } from '@mokiea/react/icon';
 import { useEffect, useState } from 'react';
 import { readAddress } from '../lookup/address.ts';
-import { type Holder, holderAt } from '../lookup/tables.ts';
-import { readTable } from '../search/read.ts';
-import { placeName } from './directory.ts';
+import { type Holder, holderAt, placeAt } from '../lookup/tables.ts';
+import { readPlaces, readTable } from '../search/read.ts';
+import { isTerritoryItself, placeName } from './directory.ts';
 import { useWords } from './language.ts';
 import { Sign } from './mark.tsx';
 import { Failed, Looking, None } from './none.tsx';
-import { BrandRow, Fact, Head, PlaceRow, type Shared } from './panel.tsx';
+import { BrandRow, CityRow, Fact, Head, PlaceRow, type Shared } from './panel.tsx';
 
 /** What a file says about the open page, and a way to ask again. */
 export interface Asked<T> {
@@ -37,11 +37,24 @@ export function useAsked<T>(key: string | undefined, read: (key: string) => Prom
   return { value: own?.value, failed: Boolean(own) && own!.value === undefined, retry: () => setAttempt(attempt + 1) };
 }
 
-export async function readHolder(ip: string): Promise<Holder> {
+/** Who has an address, and where it is thought to be. */
+export interface Located extends Holder {
+  place?: Place;
+}
+
+/** The place to show for an address, with its city. Neither adds anything to a territory that is one city. */
+export function locate(holder: Located | undefined, { cities }: Directory) {
+  const { place } = holder ?? {};
+  const city = place?.city ? cities.find(({ id }) => id === place.city) : undefined;
+  return city && isTerritoryItself(city) ? {} : { place, city };
+}
+
+export async function readHolder(ip: string): Promise<Located> {
   const address = readAddress(ip);
   const holder = address && (await holderAt(address, readTable));
   if (!holder) throw new Error(`${ip}: no answer`);
-  return holder;
+  /* The place only adds to the answer, which stands without it. */
+  return { ...holder, place: await placeAt(address, holder.country, readPlaces).catch(() => undefined) };
 }
 
 export function Waiting({ failed, retry }: Pick<Asked<unknown>, 'failed' | 'retry'>) {
@@ -55,10 +68,11 @@ export function Address({
   asked,
   directory,
   go,
-}: Pick<Shared, 'go'> & { ip: string; asked: Asked<Holder>; directory: Directory }) {
+}: Pick<Shared, 'go'> & { ip: string; asked: Asked<Located>; directory: Directory }) {
   const words = useWords();
   const { value: holder } = asked;
   const { country, asn, network } = holder ?? {};
+  const { place, city } = locate(holder, directory);
   const brands = holder
     ? [...new Set([holder.service, holder.carrier])].flatMap((id) =>
         directory.brands.filter((brand) => brand.id === id),
@@ -85,6 +99,7 @@ export function Address({
           <dl className="facts">
             <Fact sign={<BuildingIcon />} label={words.network} values={network ? [network] : []} />
             <Fact sign={<NetworkIcon />} label={words.asNumber} values={asn ? [`AS${asn}`] : []} />
+            <Fact sign={<MapPinIcon />} label={words.near} values={place && !city ? [place.name] : []} />
           </dl>
           <ul className="rows">
             {brands.map((brand) => (
@@ -96,8 +111,14 @@ export function Address({
                 go={go}
               />
             ))}
+            {city && <CityRow city={city} what={words.near} go={go} />}
             {country && <PlaceRow place={country} go={go} />}
           </ul>
+          {place && (
+            <a className="credit" href="https://db-ip.com" target="_blank" rel="noopener">
+              IP Geolocation by DB-IP
+            </a>
+          )}
         </>
       )}
     </>

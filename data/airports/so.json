@@ -1,9 +1,9 @@
 {
-  "BBO": {"icao":"HCMI","type":"medium","name":"Berbera Airport","zh":"柏培拉机场","zhHant":"柏培拉機場","city":{"name":"Berbera","zh":"柏培拉","zhHant":"柏培拉"},"position":[44.9367,10.385]},
-  "BLW": {"icao":"HCMN","type":"small","name":"Beledweyne Airport","zh":"贝莱德文机场","zhHant":"貝萊德文機場","city":{"name":"Beledweyne","zh":"贝莱德文","zhHant":"貝萊德文"},"position":[45.2388,4.767]},
-  "BSA": {"icao":"HCMF","type":"large","name":"Bender Qassim International Airport","zh":"班达卡西姆国际机场","zhHant":"班達卡西姆國際機場","city":{"name":"Bosaso","zh":"博萨索","zhHant":"博薩索"},"position":[49.1392,11.2752]},
-  "GGR": {"icao":"HCGR","type":"small","name":"Garowe Airport","zh":"加罗韦机场","zhHant":"加羅韋機場","city":{"name":"Garowe","zh":"加罗韦","zhHant":"加羅韋"},"position":[48.5681,8.4585]},
+  "BBO": {"icao":"HCMI","type":"medium","name":"Berbera Airport","zh":"柏培拉机场","zhHant":"柏培拉機場","city":"so-berbera","position":[44.9367,10.385]},
+  "BLW": {"icao":"HCMN","type":"small","name":"Beledweyne Airport","zh":"贝莱德文机场","zhHant":"貝萊德文機場","city":"so-beledweyne","position":[45.2388,4.767]},
+  "BSA": {"icao":"HCMF","type":"large","name":"Bender Qassim International Airport","zh":"班达卡西姆国际机场","zhHant":"班達卡西姆國際機場","city":"so-bosaso","position":[49.1392,11.2752]},
+  "GGR": {"icao":"HCGR","type":"small","name":"Garowe Airport","zh":"加罗韦机场","zhHant":"加羅韋機場","city":"so-garowe","position":[48.5681,8.4585]},
   "GLK": {"icao":"HCMR","type":"small","name":"Galcaio Airport","zh":"加勒卡约机场","zhHant":"加勒卡約機場","city":{"name":"Galcaio","zh":"加勒卡约","zhHant":"加勒卡約"},"position":[47.4547,6.7808]},
-  "HGA": {"icao":"HCMH","type":"large","name":"Egal International Airport","zh":"埃加勒国际机场","zhHant":"埃加勒國際機場","city":{"name":"Hargeisa","zh":"哈尔格萨","zhHant":"哈爾格薩"},"position":[44.0835,9.5141]},
-  "MGQ": {"icao":"HCMM","type":"large","name":"Aden Adde International Airport","zh":"亚丁·阿德国际机场","zhHant":"亞丁·阿德國際機場","city":{"name":"Mogadishu","zh":"摩加迪休","zhHant":"摩加迪沙"},"position":[45.3047,2.0144]}
+  "HGA": {"icao":"HCMH","type":"large","name":"Egal International Airport","zh":"埃加勒国际机场","zhHant":"埃加勒國際機場","city":"so-hargeisa","position":[44.0835,9.5141]},
+  "MGQ": {"icao":"HCMM","type":"large","name":"Aden Adde International Airport","zh":"亚丁·阿德国际机场","zhHant":"亞丁·阿德國際機場","city":"so-mogadishu","position":[45.3047,2.0144]}
 }

@@ -69,12 +69,22 @@ export interface Airline {
   sources: string[];
   checked: string;
 }
+export interface City extends Names {
+  /** The territory and the key of the city in it. */
+  id: string;
+  region: string;
+  /** The part of its ISO 3166-2 code after the country. */
+  subdivision?: string;
+  position: [longitude: number, latitude: number];
+  wikidata?: string;
+}
 export interface Airport extends Names {
   iata: string;
   icao?: string;
   region: string;
   type: 'hub' | 'large' | 'medium' | 'small' | 'heliport' | 'seaplane';
-  city: Names;
+  /** Without an ID when the directory does not list the city. */
+  city: Names & { id?: string };
   position: [longitude: number, latitude: number];
   /** The brand that runs it. */
   brand?: string;
@@ -86,6 +96,7 @@ export interface Bank {
 }
 /** The entries of every subject, by the name of its published file. */
 export interface Subjects {
+  cities: City[];
   carriers: Carrier[];
   airlines: Airline[];
   airports: Airport[];
@@ -101,11 +112,37 @@ export interface Institution {
 /** Where a stretch of addresses starts, with its territory, its AS number and its service. */
 export type LookupRow = [start: string, country: string | null, asn: string | null, service: string | null];
 export interface LookupChunk {
+  version: string;
   networks: Record<string, { name: string; carrier?: string }>;
   rows: LookupRow[];
 }
-/** The first address of each chunk. */
-export type LookupIndex = Record<4 | 6, string[]>;
+/** The first address of each chunk. The chunks of one index have its version. */
+export interface LookupIndex {
+  version: string;
+  4: string[];
+  6: string[];
+  /** The text that the license of the source asks every copy to carry. */
+  notice?: string;
+}
+
+/** Where the addresses of a stretch are thought to be. */
+export interface Place {
+  country: string;
+  /** The part of its ISO 3166-2 code after the country. */
+  subdivision?: string;
+  /** In English, as the source names it. */
+  name: string;
+  position: [longitude: number, latitude: number];
+  /** The city of the directory that it is or is part of. */
+  city?: string;
+}
+/** Where a stretch starts, without its trailing zeros, and its place in the chunk. */
+export type PlaceRow = [start: string, place: number | null];
+export interface PlaceChunk {
+  version: string;
+  places: Place[];
+  rows: PlaceRow[];
+}
 
 export interface Cards {
   books: Record<string, { ctag: string; ids: string[] }>;
@@ -113,7 +150,7 @@ export interface Cards {
 }
 
 /** Where an entry was checked, which the page leaves out. */
-export type Evidence = 'sources' | 'checked';
+export type Evidence = 'sources' | 'checked' | 'wikidata';
 type WithoutEvidence<Entry> = Entry extends unknown ? Omit<Entry, Evidence> : never;
 
 /** What the page loads. It is not published. */
@@ -128,6 +165,7 @@ export interface PageDirectory extends PageSubjects {
   networks: Record<string, number>;
 }
 export type PageSubjects = { [Name in keyof Subjects]: WithoutEvidence<Subjects[Name][number]>[] };
+export type PageCity = PageSubjects['cities'][number];
 export interface PageBrand extends Pick<
   Brand,
   'id' | 'name' | 'zh' | 'zhHant' | 'aliases' | 'domains' | 'type' | 'icon'

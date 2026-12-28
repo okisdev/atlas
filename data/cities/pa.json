@@ -1,0 +1,20 @@
+{
+  "almirante": {"name":"Almirante","zh":"阿尔米兰特","zhHant":"阿爾米蘭特","subdivision":"1","position":[-82.4,9.3],"wikidata":"Q22405685"},
+  "balboa": {"name":"Balboa","zh":"巴尔博亚","zhHant":"巴爾博亞","subdivision":"8","position":[-79.5667,8.95],"wikidata":"Q2078026"},
+  "bocas-del-toro": {"name":"Bocas del Toro","zh":"博卡斯德尔托罗","zhHant":"博卡斯德爾托羅","subdivision":"1","position":[-82.2475,9.3354],"wikidata":"Q888971"},
+  "changuinola": {"name":"Changuinola","zh":"钱吉诺拉","zhHant":"錢吉諾拉","subdivision":"1","position":[-82.5167,9.4333],"wikidata":"Q2956095"},
+  "chitre": {"name":"Chitré","zh":"奇特雷","zhHant":"奇特雷","subdivision":"6","position":[-80.42,7.97],"wikidata":"Q657763"},
+  "colon": {"name":"Colón","zh":"科隆","zhHant":"科隆","subdivision":"3","position":[-79.875,9.365],"wikidata":"Q12825018"},
+  "contadora-island": {"name":"Contadora Island","zh":"孔塔多拉岛","zhHant":"孔塔多拉島","position":[-79.0333,8.6333],"wikidata":"Q2562929"},
+  "david": {"name":"David","zh":"戴维","zhHant":"戴維","subdivision":"4","position":[-82.4333,8.4333],"wikidata":"Q279009"},
+  "el-porvenir": {"name":"El Porvenir","zh":"埃尔波韦尼尔","zhHant":"波爾凡尼爾","subdivision":"KY","position":[-78.972,9.5417],"wikidata":"Q1018577"},
+  "jaque": {"name":"Jaqué","zh":"哈克","zhHant":"哈克","subdivision":"5","position":[-78.166,7.519],"wikidata":"Q5016176"},
+  "la-palma": {"name":"La Palma","zh":"拉帕尔马","zhHant":"拉帕爾馬","subdivision":"5","position":[-78.1402,8.3982],"wikidata":"Q1798993"},
+  "las-tablas": {"name":"Las Tablas","zh":"拉斯塔布拉斯","zhHant":"拉斯塔布拉斯","subdivision":"7","position":[-80.28,7.7604],"wikidata":"Q2712890"},
+  "panama-city": {"name":"Panama City","zh":"巴拿马城","zhHant":"巴拿馬城","subdivision":"8","position":[-79.535,8.97],"wikidata":"Q3306"},
+  "penonome": {"name":"Penonome","zh":"佩诺诺梅","zhHant":"佩諾諾梅","subdivision":"2","position":[-80.36,8.51],"wikidata":"Q654169"},
+  "puerto-armuelles": {"name":"Puerto Armuelles","zh":"阿穆埃耶斯港","zhHant":"阿穆埃耶斯港","subdivision":"4","position":[-82.87,8.28],"wikidata":"Q3130855"},
+  "puerto-pina": {"name":"Puerto Piña","zh":"波多皮尼亚","zhHant":"波多皮尼亞","subdivision":"5","position":[-78.1833,7.5833],"wikidata":"Q7258583"},
+  "rio-hato": {"name":"Río Hato","zh":"里奥阿托","zhHant":"里奧阿托","subdivision":"2","position":[-80.17,8.38],"wikidata":"Q4845098"},
+  "santiago": {"name":"Santiago","zh":"圣地亚哥-德贝拉瓜斯","zhHant":"聖地亞哥-德委拉瓜斯","subdivision":"9","position":[-80.9833,8.1004],"wikidata":"Q685509"}
+}

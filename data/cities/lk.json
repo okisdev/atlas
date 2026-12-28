@@ -1,0 +1,19 @@
+{
+  "anuradhapura": {"name":"Anuradhapura","zh":"阿努拉德普勒","zhHant":"阿努拉德普勒","subdivision":"71","position":[80.3833,8.35],"wikidata":"Q5724"},
+  "badulla": {"name":"Badulla","zh":"巴杜勒","zhHant":"巴杜勒","subdivision":"81","position":[81.0499,6.9837],"wikidata":"Q390096"},
+  "batticaloa": {"name":"Batticaloa","zh":"巴提卡洛阿","zhHant":"巴提卡洛阿","subdivision":"51","position":[81.7,7.717],"wikidata":"Q810963"},
+  "bentota": {"name":"Bentota","zh":"本托特","zhHant":"本托特","subdivision":"31","position":[80,6.42],"wikidata":"Q4890663"},
+  "colombo": {"name":"Colombo","zh":"科伦坡","zhHant":"哥林堡","subdivision":"11","position":[79.8578,6.932],"wikidata":"Q35381"},
+  "galle": {"name":"Galle","zh":"加勒","zhHant":"加勒","subdivision":"31","position":[80.24,6.03],"wikidata":"Q319366"},
+  "hambantota": {"name":"Hambantota","zh":"汉班托塔","zhHant":"漢班托塔","position":[81.1253,6.1244],"wikidata":"Q1025283"},
+  "jaffna": {"name":"Jaffna","zh":"贾夫纳","zhHant":"賈夫納","subdivision":"41","position":[80.005,9.675],"wikidata":"Q215277"},
+  "kandy": {"name":"Kandy","zh":"康提","zhHant":"康提","subdivision":"21","position":[80.67,7.28],"wikidata":"Q203197"},
+  "kilinochchi": {"name":"Kilinochchi","zh":"基利诺奇","zhHant":"基利諾奇","subdivision":"42","position":[80.3999,9.4004],"wikidata":"Q303317"},
+  "koggala": {"name":"Koggala","zh":"Koggala","zhHant":"Koggala","subdivision":"31","position":[80.3267,5.9896],"wikidata":"Q2536094"},
+  "matara": {"name":"Matara","zh":"马塔拉","zhHant":"馬塔拉","subdivision":"32","position":[80.5428,5.949],"wikidata":"Q13360574"},
+  "moratuwa": {"name":"Moratuwa","zh":"莫拉图瓦","zhHant":"莫拉圖瓦","subdivision":"11","position":[79.88,6.7804],"wikidata":"Q867213"},
+  "puttalan": {"name":"Puttalan","zh":"普塔拉","zhHant":"普塔勒姆","subdivision":"62","position":[79.826,8.033],"wikidata":"Q3088741"},
+  "ratnapura": {"name":"Ratnapura","zh":"拉特纳普勒","zhHant":"拉特納普勒","subdivision":"91","position":[80.386,6.693],"wikidata":"Q508753"},
+  "sri-jayawardenepura-kotte": {"name":"Sri Jayawardenepura Kotte","zh":"斯里贾亚瓦德纳普拉科特","zhHant":"斯里賈亞瓦德納普拉科特","subdivision":"11","position":[79.95,6.9],"wikidata":"Q41963"},
+  "trincomalee": {"name":"Trincomalee","zh":"亭可马里","zhHant":"亭可馬里","subdivision":"53","position":[81.233,8.569],"wikidata":"Q323873"}
+}

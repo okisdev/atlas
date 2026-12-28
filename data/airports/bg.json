@@ -1,6 +1,6 @@
 {
-  "BOJ": {"icao":"LBBG","type":"large","name":"Burgas Airport","zh":"布尔加斯机场","zhHant":"布林加斯機場","city":{"name":"Burgas","zh":"布尔加斯","zhHant":"布爾加斯"},"position":[27.5152,42.5699]},
-  "PDV": {"icao":"LBPD","type":"large","name":"Plovdiv International Airport","zh":"普罗夫迪夫机场","zhHant":"普羅夫迪夫機場","city":{"name":"Plovdiv","zh":"普罗夫迪夫","zhHant":"普羅夫迪夫"},"position":[24.8508,42.0678]},
-  "SOF": {"icao":"LBSF","type":"large","name":"Sofia Airport","zh":"索非亚机场","zhHant":"索菲亞機場","city":{"name":"Sofia","zh":"索非亚","zhHant":"索菲亞"},"position":[23.4177,42.6964]},
-  "VAR": {"icao":"LBWN","type":"large","name":"Varna Airport","zh":"瓦尔纳机场","zhHant":"瓦爾納","city":{"name":"Varna","zh":"瓦尔纳","zhHant":"瓦爾納"},"position":[27.8251,43.2321]}
+  "BOJ": {"icao":"LBBG","type":"large","name":"Burgas Airport","zh":"布尔加斯机场","zhHant":"布林加斯機場","city":"bg-burgas","position":[27.5152,42.5699]},
+  "PDV": {"icao":"LBPD","type":"large","name":"Plovdiv International Airport","zh":"普罗夫迪夫机场","zhHant":"普羅夫迪夫機場","city":"bg-plovdiv","position":[24.8508,42.0678]},
+  "SOF": {"icao":"LBSF","type":"large","name":"Sofia Airport","zh":"索非亚机场","zhHant":"索菲亞機場","city":"bg-sofia","position":[23.4177,42.6964]},
+  "VAR": {"icao":"LBWN","type":"large","name":"Varna Airport","zh":"瓦尔纳机场","zhHant":"瓦爾納","city":"bg-varna","position":[27.8251,43.2321]}
 }

@@ -1,4 +1,4 @@
-import type { LookupChunk, LookupIndex, LookupRow } from 'atlas-pipeline/formats';
+import type { LookupChunk, LookupIndex, LookupRow, Place, PlaceChunk } from 'atlas-pipeline/formats';
 import type { Address, Span } from './address.ts';
 
 /** Reads a file of the address tables by its name, or gives nothing when it is missing. */
@@ -38,10 +38,25 @@ function holderOf([, country, asn, service]: LookupRow, { networks }: LookupChun
   };
 }
 
-export async function holderAt({ family, key }: Address, read: ReadTable): Promise<Holder | undefined> {
+async function chunkAt<Chunk>({ family, key }: Address, read: ReadTable): Promise<Chunk | undefined> {
   const index = await read<LookupIndex>('index');
-  const chunk =
-    index && (await read<LookupChunk>(`${family}-${index[family][lastBefore(index[family], itself, key)]}`));
+  return index && read<Chunk>(`${family}-${index[family][lastBefore(index[family], itself, key)]}`);
+}
+
+/**
+ * Where an address is thought to be. The table of places is wrong about the country of many networks that span several,
+ * so a place counts only in the country that the address tables name.
+ */
+export async function placeAt(address: Address, country: string | null, read: ReadTable): Promise<Place | undefined> {
+  const chunk = country ? await chunkAt<PlaceChunk>(address, read) : undefined;
+  const at = chunk?.rows[lastBefore(chunk.rows, ([start]) => start, address.key)][1];
+  const place = typeof at === 'number' ? chunk!.places[at] : undefined;
+  return place?.country === country ? place : undefined;
+}
+
+export async function holderAt(address: Address, read: ReadTable): Promise<Holder | undefined> {
+  const { key } = address;
+  const chunk = await chunkAt<LookupChunk>(address, read);
   return chunk && holderOf(chunk.rows[lastBefore(chunk.rows, startOf, key)], chunk);
 }
 

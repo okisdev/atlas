@@ -15,10 +15,21 @@ export interface Snapshot {
   files: Record<'country' | 'network', string>;
 }
 
+/** Names the release that holds the table of places, which changes once a month. */
+export interface PlaceSnapshot {
+  release: string;
+  /** How many stretches each family has, to notice a table that lost a part. */
+  rows: Record<4 | 6, number>;
+  files: Record<'place', string>;
+}
+
+const extensions = { country: 'csv', network: 'csv', place: 'jsonl' };
+type Table = keyof typeof extensions;
+
 const release = 'https://github.com/okisdev/atlas/releases/download';
 
 export const digest = (content: Buffer) => createHash('sha256').update(content).digest('hex');
-export const cacheFile = (name: string, sha256: string) => join(cache, `${name}-${sha256}.csv.gz`);
+export const cacheFile = (name: Table, sha256: string) => join(cache, `${name}-${sha256}.${extensions[name]}.gz`);
 
 /** Reads the first columns of a table as ranges with the value of the third. */
 export function readTable(text: string) {
@@ -47,12 +58,15 @@ export function readNames(text: string) {
 }
 
 /** A pinned table, from the cache or the release that holds it. */
-export async function openTable({ release: tag, files }: Snapshot, name: keyof Snapshot['files']) {
+export async function openTable<Name extends Table>(
+  { release: tag, files }: { release: string; files: Record<Name, string> },
+  name: Name,
+) {
   const file = cacheFile(name, files[name]);
   let content = existsSync(file) ? readFileSync(file) : undefined;
   if (!content || digest(content) !== files[name]) {
-    content = await download(`${release}/${tag}/${name}.csv.gz`);
-    if (digest(content) !== files[name]) throw new Error(`${tag}: ${name}.csv.gz does not match its digest`);
+    content = await download(`${release}/${tag}/${name}.${extensions[name]}.gz`);
+    if (digest(content) !== files[name]) throw new Error(`${tag}: ${name} does not match its digest`);
     mkdirSync(cache, { recursive: true });
     writeFileSync(file, content);
   }

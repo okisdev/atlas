@@ -1,5 +1,5 @@
 {
-  "BJM": {"icao":"HBBA","type":"large","name":"Bujumbura Melchior Ndadaye International Airport","zh":"布琼布拉国际机场","zhHant":"布瓊布拉國際機場","city":{"name":"Bujumbura","zh":"布琼布拉","zhHant":"布瓊布拉"},"position":[29.3185,-3.324]},
-  "GID": {"icao":"HBBE","type":"medium","name":"Gitega Airport","zh":"基特加机场","zhHant":"基特加機場","city":{"name":"Gitega","zh":"基特加","zhHant":"基特加"},"position":[29.9113,-3.4172]},
-  "KRE": {"icao":"HBBO","type":"small","name":"Kirundo Airport","zh":"基龙多机场","zhHant":"基龍多機場","city":{"name":"Kirundo","zh":"基龙多","zhHant":"基龍多"},"position":[30.0946,-2.5448]}
+  "BJM": {"icao":"HBBA","type":"large","name":"Bujumbura Melchior Ndadaye International Airport","zh":"布琼布拉国际机场","zhHant":"布瓊布拉國際機場","city":"bi-bujumbura","position":[29.3185,-3.324]},
+  "GID": {"icao":"HBBE","type":"medium","name":"Gitega Airport","zh":"基特加机场","zhHant":"基特加機場","city":"bi-gitega","position":[29.9113,-3.4172]},
+  "KRE": {"icao":"HBBO","type":"small","name":"Kirundo Airport","zh":"基龙多机场","zhHant":"基龍多機場","city":"bi-kirundo","position":[30.0946,-2.5448]}
 }

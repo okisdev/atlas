@@ -1,0 +1,21 @@
+{
+  "abeche": {"name":"Abéché","zh":"阿贝歇","zhHant":"阿貝歇","subdivision":"OD","position":[20.83,13.84],"wikidata":"Q242587"},
+  "am-timan": {"name":"Am Timan","zh":"安提曼","zhHant":"安提曼","subdivision":"SA","position":[20.2833,11.0333],"wikidata":"Q451529"},
+  "ati": {"name":"Ati","zh":"阿提","zhHant":"阿提","subdivision":"BA","position":[18.3333,13.2171],"wikidata":"Q755791"},
+  "biltine": {"name":"Biltine","zh":"比尔廷","zhHant":"比爾廷","subdivision":"WF","position":[20.9167,14.5333],"wikidata":"Q1809024"},
+  "bol": {"name":"Bol","zh":"博尔","zhHant":"博爾","subdivision":"LC","position":[14.7147,13.459],"wikidata":"Q891241"},
+  "bongor": {"name":"Bongor","zh":"邦戈尔","zhHant":"邦戈爾","subdivision":"ME","position":[15.3872,10.2859],"wikidata":"Q892441"},
+  "doba": {"name":"Doba","zh":"多巴","zhHant":"多巴","subdivision":"LR","position":[16.85,8.6504],"wikidata":"Q985618"},
+  "fada": {"name":"Fada","zh":"法达","zhHant":"法達","position":[21.5902,17.1847],"wikidata":"Q985562"},
+  "faya-largeau": {"name":"Faya Largeau","zh":"法亚-拉若","zhHant":"法亞-拉若","subdivision":"BO","position":[19.1167,17.9167],"wikidata":"Q516769"},
+  "kelo": {"name":"Kelo","zh":"凯洛","zhHant":"凱洛","subdivision":"TA","position":[15.8,9.3171],"wikidata":"Q1011669"},
+  "lai": {"name":"Laï","zh":"拉伊","zhHant":"拉伊","subdivision":"TA","position":[16.305,9.395],"wikidata":"Q1856972"},
+  "mao": {"name":"Mao","zh":"马奥","zhHant":"馬奧","subdivision":"KA","position":[15.3133,14.1194],"wikidata":"Q1786045"},
+  "mongo": {"name":"Mongo","zh":"蒙戈","zhHant":"蒙戈","subdivision":"GR","position":[18.7,12.1837],"wikidata":"Q540895"},
+  "moundou": {"name":"Moundou","zh":"蒙杜","zhHant":"蒙杜","subdivision":"LR","position":[16.09,8.55],"wikidata":"Q333074"},
+  "ndjamena": {"name":"N'Djamena","zh":"恩贾梅纳","zhHant":"恩賈梅納","subdivision":"ND","position":[15.0472,12.115],"wikidata":"Q3659"},
+  "oum-hadjer": {"name":"Oum Hadjer","zh":"乌姆哈杰尔","zhHant":"烏姆哈傑爾","subdivision":"BA","position":[19.6833,13.3004],"wikidata":"Q2656174"},
+  "pala": {"name":"Pala","zh":"帕拉","zhHant":"帕拉","subdivision":"MO","position":[14.9666,9.3504],"wikidata":"Q1774419"},
+  "sarh": {"name":"Sarh","zh":"萨尔","zhHant":"薩爾","subdivision":"MC","position":[18.39,9.15],"wikidata":"Q337530"},
+  "zouar": {"name":"Zouar","zh":"兹瓦尔","zhHant":"茲瓦爾","subdivision":"TI","position":[16.5278,20.4587],"wikidata":"Q2586396"}
+}

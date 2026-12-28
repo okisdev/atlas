@@ -1,4 +1,4 @@
 {
   "NEV": {"icao":"TKPN","type":"medium","name":"Vance W. Amory International Airport","zh":"万斯·艾默里国际机场","zhHant":"尼維斯","city":{"name":"Nevis","zh":"尼维斯岛","zhHant":"尼維斯島"},"position":[-62.5899,17.2057]},
-  "SKB": {"icao":"TKPK","type":"large","name":"Robert L. Bradshaw International Airport","zh":"罗伯特·L·布拉德肖国际机场","zhHant":"聖基茨島","city":{"name":"Basseterre","zh":"巴斯特尔","zhHant":"巴斯特爾"},"position":[-62.7191,17.3108]}
+  "SKB": {"icao":"TKPK","type":"large","name":"Robert L. Bradshaw International Airport","zh":"罗伯特·L·布拉德肖国际机场","zhHant":"聖基茨島","city":"kn-basseterre","position":[-62.7191,17.3108]}
 }

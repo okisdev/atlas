@@ -1,7 +1,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
 import { dirname, join, relative, sep } from 'node:path';
 import { loadSource } from './load.ts';
-import { openTable, type Snapshot } from './networks/snapshot.ts';
+import { openTable, type PlaceSnapshot, type Snapshot } from './networks/snapshot.ts';
 import { data, page, published } from './paths.ts';
 import { buildArtifacts } from './publish/artifacts.ts';
 import { buildNetworks } from './publish/networks.ts';
@@ -36,9 +36,15 @@ export function staleFiles(directory: string, files: Files) {
 
 async function build(check: boolean) {
   const source = loadSource(data);
-  const snapshot: Snapshot = JSON.parse(readFileSync(join(data, 'generated/networks/snapshot.json'), 'utf8'));
-  const [country, network] = await Promise.all([openTable(snapshot, 'country'), openTable(snapshot, 'network')]);
-  const files: Files = new Map([...buildArtifacts(source), ...buildNetworks(source, { country, network })]);
+  const pinned = (name: string) => JSON.parse(readFileSync(join(data, `generated/networks/${name}.json`), 'utf8'));
+  const snapshot: Snapshot = pinned('snapshot');
+  const placed: PlaceSnapshot = pinned('places');
+  const [country, network, place] = await Promise.all([
+    openTable(snapshot, 'country'),
+    openTable(snapshot, 'network'),
+    openTable(placed, 'place'),
+  ]);
+  const files: Files = new Map([...buildArtifacts(source), ...buildNetworks(source, { country, network, place })]);
   const pageText = JSON.stringify(buildPage(source, files));
   if (check) {
     const stale = staleFiles(published, files).map((path) => `latest/${path}`);

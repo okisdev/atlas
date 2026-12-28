@@ -15,13 +15,31 @@ function readFile<T>(path: string): Promise<T> {
   return file;
 }
 
-const INDEX = 'networks/lookup/index.json';
-/** Reads the address tables. A new deployment names its files anew, so a missing one drops the index that led to it. */
-export const readTable: ReadTable = (name) =>
-  readFile<never>(`networks/lookup/${name}.json`).catch((error) => {
-    kept.delete(INDEX);
-    throw error;
-  });
+/**
+ * Reads the tables of a folder. A new deployment cuts its chunks anew, so one that is missing or was cut for another index
+ * drops the index that led to it.
+ */
+const tableReader = (folder: string): ReadTable => {
+  const pathOf = (name: string) => `networks/${folder}/${name}.json`;
+  const index = pathOf('index');
+  return async <T>(name: string) => {
+    if (name === 'index') return readFile<T>(index);
+    try {
+      const [{ version }, chunk] = await Promise.all([
+        readFile<{ version: string }>(index),
+        readFile<T & { version: string }>(pathOf(name)),
+      ]);
+      if (chunk.version !== version) throw new Error(`${pathOf(name)}: not of version ${version}`);
+      return chunk;
+    } catch (error) {
+      kept.delete(index);
+      kept.delete(pathOf(name));
+      throw error;
+    }
+  };
+};
+export const readTable = tableReader('lookup');
+export const readPlaces = tableReader('places');
 
 export interface Entry extends Institution {
   bic: string;

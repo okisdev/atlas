@@ -1,0 +1,15 @@
+{
+  "brno": {"name":"Brno","zh":"布尔诺","zhHant":"布爾諾","subdivision":"JM","position":[16.61,49.2004],"wikidata":"Q14960"},
+  "ceske-budejovice": {"name":"České Budějovice","zh":"捷克布杰约维采","zhHant":"捷克布傑約維采","subdivision":"JC","position":[14.46,48.98],"wikidata":"Q16506"},
+  "hradec-kralove": {"name":"Hradec Králové","zh":"赫拉德茨-克拉洛韦","zhHant":"赫拉德茨-克拉洛韋","subdivision":"KR","position":[15.812,50.206],"wikidata":"Q180139"},
+  "jihlava": {"name":"Jihlava","zh":"伊赫拉瓦","zhHant":"伊赫拉瓦","subdivision":"VY","position":[15.5833,49.4004],"wikidata":"Q183111"},
+  "karlovy-vary": {"name":"Karlovy Vary","zh":"卡罗维发利","zhHant":"卡羅維瓦利","subdivision":"KA","position":[12.8725,50.2306],"wikidata":"Q384544"},
+  "liberec": {"name":"Liberec","zh":"利贝雷茨","zhHant":"利貝雷茨","subdivision":"LI","position":[15.08,50.8],"wikidata":"Q146351"},
+  "olomouc": {"name":"Olomouc","zh":"奥洛穆克","zhHant":"奧洛穆克","subdivision":"OL","position":[17.25,49.63],"wikidata":"Q81137"},
+  "ostrava": {"name":"Ostrava","zh":"俄斯特拉发","zhHant":"奧斯特拉華","subdivision":"MO","position":[18.25,49.8304],"wikidata":"Q8385"},
+  "pardubice": {"name":"Pardubice","zh":"帕尔杜比采","zhHant":"帕爾杜比採","subdivision":"PA","position":[15.76,50.0404],"wikidata":"Q36989"},
+  "pizen": {"name":"Pizen","zh":"比尔森","zhHant":"皮爾森","subdivision":"PL","position":[13.36,49.7404],"wikidata":"Q43453"},
+  "prague": {"name":"Prague","zh":"布拉格","zhHant":"布拉格","subdivision":"PR","position":[14.464,50.0853],"wikidata":"Q1085"},
+  "usti-nad-labem": {"name":"Usti Nad Labem","zh":"拉贝河畔乌斯季","zhHant":"拉貝河畔烏斯季","subdivision":"US","position":[14.081,50.663],"wikidata":"Q156974"},
+  "zlin": {"name":"Zlín","zh":"兹林","zhHant":"茲林","subdivision":"ZL","position":[17.65,49.2304],"wikidata":"Q171018"}
+}

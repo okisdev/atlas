@@ -16,7 +16,7 @@ function describe(about: string, trades: Record<string, string>): Names {
 }
 
 function withoutEvidence<Entry extends object>(entry: Entry) {
-  const { sources, checked, ...rest } = entry as Entry & Partial<Record<Evidence, unknown>>;
+  const { sources, checked, wikidata, ...rest } = entry as Entry & Partial<Record<Evidence, unknown>>;
   return rest;
 }
 
@@ -42,7 +42,8 @@ export function buildPage(
   const owned = [ranges('carriers'), ranges('services')];
   const { books }: Cards = JSON.parse(String(files.get('contacts/cards.json')));
   const carried = new Map<string, string[]>();
-  for (const entry of Object.values(subjects).flat()) {
+  const { cities, ...run } = subjects;
+  for (const entry of Object.values(run).flat()) {
     if (!('id' in entry) || !entry.region) continue;
     const { id, region } = entry;
     carried.set(id, [...(carried.get(id) ?? []), region]);

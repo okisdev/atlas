@@ -5,16 +5,24 @@ import { airports } from './airports.ts';
 import { banks } from './banks.ts';
 import { loadBics } from './bics.ts';
 import { carriers } from './carriers.ts';
-import type { Subject } from './subject.ts';
+import { cities } from './cities.ts';
+import type { Known, Subject } from './subject.ts';
 
-const subjects: { [Name in keyof Subjects]: Subject<Subjects[Name][number]> } = { carriers, airlines, airports, banks };
+const subjects: { [Name in keyof Subjects]: Subject<Subjects[Name][number]> } = {
+  cities,
+  carriers,
+  airlines,
+  airports,
+  banks,
+};
 
 /** Reads every subject and checks that its brands exist and have a fitting type. */
 export function loadSubjects(directory: string, brands: Brand[], checks: Checks) {
   const types = new Map(brands.map(({ id, type }) => [id, type]));
   const bics = loadBics(directory, checks);
+  const known: Known = { institutions: bics.territories, cities: new Map() };
   function load<Entry>(name: string, { load, brand }: Subject<Entry>) {
-    const entries = load(directory, checks, bics.territories);
+    const entries = load(directory, checks, known);
     for (const id of new Set(entries.map(brand.of))) {
       if (id === undefined) continue;
       if (!types.has(id)) checks.fail(`${name}: no brand is called ${id}`);
@@ -23,8 +31,12 @@ export function loadSubjects(directory: string, brands: Brand[], checks: Checks)
     }
     return entries;
   }
-  const entries = Object.fromEntries(
-    Object.entries(subjects).map(([name, subject]) => [name, load(name, subject as Subject<unknown>)]),
-  ) as unknown as Subjects;
+  const { cities: places, ...others } = subjects;
+  const listed = load('cities', places);
+  known.cities = new Map(listed.map((city) => [city.id, city]));
+  const entries = Object.fromEntries([
+    ['cities', listed],
+    ...Object.entries(others).map(([name, subject]) => [name, load(name, subject as Subject<unknown>)]),
+  ]) as unknown as Subjects;
   return { entries, bics };
 }

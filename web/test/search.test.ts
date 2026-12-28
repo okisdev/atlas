@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from 'node:fs';
 import test from 'node:test';
 import type { PageDirectory } from 'atlas-pipeline/formats';
 import type { Hit } from '../src/search/hit.ts';
-import { aboutOf, placeName } from '../src/page/directory.ts';
+import { aboutOf, cityMark, placeName } from '../src/page/directory.ts';
 import { KINDS } from '../src/page/kinds.ts';
 import { FLAGLESS, TYPE } from '../src/page/signs.ts';
 import { LANGUAGES } from '../src/page/words/index.ts';
@@ -27,6 +27,10 @@ for (const [text, wanted, from, within] of [
   ['HSBCHKHH', 'brand hsbc-hk', 4, 2],
   ['cathaypacific.com', 'brand cathay-pacific', 4, 3],
   ['https://www.cathaypacific.com/hk', 'brand cathay-pacific', 16, 3],
+  ['榆林', 'city cn-yulin-shaanxi', 2, 3],
+  ['玉林', 'city cn-yulin-guangxi', 2, 3],
+  ['shanghai', 'city cn-shanghai', 5, 6],
+  ['kyoto', 'city jp-kyoto', 5, 3],
   ['tokyo airport', 'airport HND', 4, 3],
   ['东京机场', 'airport HND', 2, 3],
   ['Nain机场', 'airport YDP', 4, 5],
@@ -140,4 +144,21 @@ test('every category, type and place has a sign', () => {
   ])) {
     assert.ok(FLAGLESS.includes(place) || existsSync(new URL(`../public/flags/${place}.png`, import.meta.url)), place);
   }
+});
+
+test('two cities of one name are told apart, and a city that is a territory is not listed twice', () => {
+  const { cities } = directory;
+  const [words] = LANGUAGES;
+  const named = (id: string) =>
+    cityMark(
+      cities.find((city) => city.id === id)!,
+      directory,
+      words,
+    );
+  assert.deepEqual(
+    [named('us-springfield-illinois'), named('us-springfield-ohio'), named('jp-tokyo')],
+    ['IL', 'OH', undefined],
+  );
+  for (const text of ['hong kong', 'singapore', '澳门'])
+    assert.ok(!keys(text).some((key) => /^city (hk|sg|mo)-/.test(key)), text);
 });

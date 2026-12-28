@@ -1,4 +1,10 @@
-import type { Airport, CallingCode, PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import type {
+  Airport,
+  CallingCode,
+  PageBrand as Brand,
+  PageCity as City,
+  PageDirectory as Directory,
+} from 'atlas-pipeline/formats';
 import type { Words } from './words/en.ts';
 import { LANGUAGES } from './words/index.ts';
 
@@ -11,6 +17,14 @@ const territories = new Map(LANGUAGES.map(({ tag }) => [tag, new Intl.DisplayNam
 export const standardName = (code: string, { tag }: Words) => territories.get(tag)!.of(code.toUpperCase()) ?? code;
 export const placeName = (code: string, words: Words) =>
   (words.place as Record<string, string>)[code] ?? standardName(code, words);
+/** Hong Kong and Singapore are listed as territories, which says it all. */
+export const isTerritoryItself = (city: City) =>
+  LANGUAGES.some((words) => city[words.field] === placeName(city.region, words));
+/** What tells a city from another of the same name in its territory. */
+export const cityMark = (city: City, { cities }: Directory, { field }: Words) =>
+  cities.some((other) => other !== city && other.region === city.region && other[field] === city[field])
+    ? city.subdivision
+    : undefined;
 export const typeName = (type: string | undefined, { types }: Directory, words: Words) =>
   type ? ((words.type as Record<string, string>)[type] ?? types[type]?.[words.field] ?? type) : words.kind.other;
 

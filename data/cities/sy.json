@@ -1,0 +1,23 @@
+{
+  "abu-kamal": {"name":"Abu Kamal","zh":"阿布凯马勒","zhHant":"阿布凱馬勒","subdivision":"DY","position":[40.9186,34.4504],"wikidata":"Q152828"},
+  "ad-nabk": {"name":"Ad Nabk","zh":"奈卜克","zhHant":"奈卜克","subdivision":"RD","position":[36.7333,34.017],"wikidata":"Q2317068"},
+  "al-hasakah": {"name":"Al Hasakah","zh":"哈塞克","zhHant":"哈塞克","subdivision":"HA","position":[40.75,36.4833],"wikidata":"Q311321"},
+  "al-qunaytirah": {"name":"Al Qunaytirah","zh":"库奈特拉","zhHant":"庫奈特拉","position":[35.8236,33.1257],"wikidata":"Q576368"},
+  "aleppo": {"name":"Aleppo","zh":"阿勒颇","zhHant":"阿勒頗","subdivision":"HL","position":[37.1681,36.2319],"wikidata":"Q41183"},
+  "ar-raqqah": {"name":"Ar Raqqah","zh":"拉卡","zhHant":"拉卡","subdivision":"RA","position":[39.02,35.9304],"wikidata":"Q283368"},
+  "as-suwayda": {"name":"As Suwayda","zh":"苏韦达","zhHant":"蘇韋達","subdivision":"SU","position":[36.5666,32.7004],"wikidata":"Q311099"},
+  "damascus": {"name":"Damascus","zh":"大马士革","zhHant":"大馬士革","subdivision":"DI","position":[36.2981,33.502],"wikidata":"Q3766"},
+  "dara": {"name":"Dar'a","zh":"德拉","zhHant":"德拉","subdivision":"DR","position":[36.105,32.625],"wikidata":"Q238217"},
+  "dayr-az-zawr": {"name":"Dayr az Zawr","zh":"代尔祖尔","zhHant":"代爾祖爾","subdivision":"DY","position":[40.13,35.3304],"wikidata":"Q239097"},
+  "douma": {"name":"Douma","zh":"杜马","zhHant":"杜馬","subdivision":"RD","position":[36.4,33.5833],"wikidata":"Q403446"},
+  "hamah": {"name":"Hamah","zh":"哈马","zhHant":"哈馬","subdivision":"HM","position":[36.73,35.1503],"wikidata":"Q173545"},
+  "homs": {"name":"Homs","zh":"霍姆斯","zhHant":"霍姆斯","subdivision":"HI","position":[36.7181,34.7319],"wikidata":"Q131301"},
+  "idlib": {"name":"Idlib","zh":"伊德利卜","zhHant":"伊德利卜","subdivision":"ID","position":[36.6317,35.9297],"wikidata":"Q504657"},
+  "izaz": {"name":"Izaz","zh":"阿扎兹","zhHant":"阿扎茲","subdivision":"HL","position":[37.0441,36.5888],"wikidata":"Q277674"},
+  "latakia": {"name":"Latakia","zh":"拉塔基亚","zhHant":"拉塔基亞","subdivision":"LA","position":[35.78,35.54],"wikidata":"Q200030"},
+  "madinat-ath-thawrah": {"name":"Madinat ath Thawrah","zh":"穆赫塔尔","zhHant":"塔布卡","subdivision":"RA","position":[38.5481,35.8367],"wikidata":"Q1822804"},
+  "manbij": {"name":"Manbij","zh":"曼比季","zhHant":"曼比季","subdivision":"HL","position":[37.9563,36.5266],"wikidata":"Q1146939"},
+  "qamishli": {"name":"Qamishli","zh":"卡米什利","zhHant":"卡米什利","subdivision":"HA","position":[41.23,37.03],"wikidata":"Q212757"},
+  "tadmur": {"name":"Tadmur","zh":"泰德穆尔","zhHant":"帕邁拉","subdivision":"HI","position":[38.2833,34.5504],"wikidata":"Q938457"},
+  "tartus": {"name":"Tartus","zh":"塔尔图斯","zhHant":"塔爾圖斯","subdivision":"TA","position":[35.8866,34.8846],"wikidata":"Q174916"}
+}

@@ -1,5 +1,5 @@
 {
-  "JUB": {"icao":"HJJJ","type":"large","name":"Juba International Airport","zh":"朱巴机场","zhHant":"朱巴機場","city":{"name":"Juba","zh":"朱巴","zhHant":"朱巴"},"position":[31.6011,4.872]},
-  "MAK": {"icao":"HSSM","type":"medium","name":"Malakal International Airport","zh":"马拉卡勒国际机场","zhHant":"馬拉卡勒國際機場","city":{"name":"Malakal","zh":"马拉卡勒","zhHant":"馬拉卡勒"},"position":[31.6519,9.5587]},
-  "WUU": {"icao":"HSWW","type":"medium","name":"Wau Airport","zh":"瓦乌机场","zhHant":"瓦烏機場","city":{"name":"Wau","zh":"瓦乌","zhHant":"瓦烏"},"position":[27.975,7.7258]}
+  "JUB": {"icao":"HJJJ","type":"large","name":"Juba International Airport","zh":"朱巴机场","zhHant":"朱巴機場","city":"ss-juba","position":[31.6011,4.872]},
+  "MAK": {"icao":"HSSM","type":"medium","name":"Malakal International Airport","zh":"马拉卡勒国际机场","zhHant":"馬拉卡勒國際機場","city":"ss-malakal","position":[31.6519,9.5587]},
+  "WUU": {"icao":"HSWW","type":"medium","name":"Wau Airport","zh":"瓦乌机场","zhHant":"瓦烏機場","city":"ss-wau","position":[27.975,7.7258]}
 }

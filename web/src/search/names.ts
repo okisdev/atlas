@@ -1,10 +1,13 @@
-import type { Airport, PageBrand as Brand, PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { NOWHERE, placeName, sizeOf, standardName } from '../page/directory.ts';
+import type { Airport, PageBrand as Brand, PageCity as City, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import { isTerritoryItself, NOWHERE, placeName, sizeOf, standardName } from '../page/directory.ts';
 import { AIRPORT, KINDS, kindOf, TRAVEL } from '../page/kinds.ts';
 import type { Route } from '../page/route.ts';
 import { LANGUAGES } from '../page/words/index.ts';
 import { AROUND, type Hit, INSIDE, START, type Subject, WHOLE, WORD } from './hit.ts';
 import { byScript, isHan, plain, wordsOf } from './text.ts';
+
+/** Words that many entries share, such as the names of a territory, so that a search reads them once. */
+type Around = Set<string>;
 
 interface Entry extends Pick<Hit, 'key' | 'to' | 'subject' | 'weight'> {
   names: string[];
@@ -12,13 +15,14 @@ interface Entry extends Pick<Hit, 'key' | 'to' | 'subject' | 'weight'> {
   code?: string;
   words: string[];
   /** Words that describe it without naming it, such as its place and what it is. */
-  around: Set<string>;
+  around: Around[];
   /** Added when the whole of a name was typed. */
   prominence: number;
 }
 
 const unique = (values: string[]) => [...new Set(values.map(plain))];
 export const airportRoute = ({ region, iata }: Airport): Route => ({ place: region, kind: TRAVEL.id, airport: iata });
+export const cityRoute = ({ id, region }: Pick<City, 'id' | 'region'>): Route => ({ place: region, city: id });
 export const brandRoute = (brand: Brand, place?: string): Route => ({
   place: place ?? (brand.regions.length === 1 ? brand.regions[0] : undefined),
   id: brand.id,
@@ -28,6 +32,7 @@ export const airportWeight = (airport: Airport) => WEIGHTS[sizeOf(airport)];
 export const brandWeight = (brand: Brand) => brand.regions.length + (brand.icon ? 1 : 0) + (brand.phones ? 1 : 0);
 export const brandKey = ({ id }: Pick<Brand, 'id'>) => `brand ${id}`;
 export const airportKey = ({ iata }: Airport) => `airport ${iata}`;
+export const cityKey = ({ id }: Pick<City, 'id'>) => `city ${id}`;
 export const placeKey = (place: string) => `place ${place}`;
 
 /** What people call a territory besides its names. */
@@ -58,12 +63,19 @@ export function nameReader(directory: Directory) {
       ]),
     ]),
   );
+  const shared = new Map<string, Around>();
+  const aroundOf = (key: string, texts: () => string[]): Around => {
+    if (!shared.has(key)) shared.set(key, new Set(texts().flatMap((text) => [text, ...wordsOf(text)])));
+    return shared.get(key)!;
+  };
+  const aroundPlace = (place: string) => aroundOf(`place ${place}`, () => [place, ...placeNames(place)]);
+  const aroundType = (type: string) => aroundOf(`type ${type}`, () => typeNames.get(type) ?? []);
   const entry = (
     key: string,
     to: Route,
     subject: Subject,
     names: string[],
-    around: string[],
+    around: Around[],
     weight: number,
     prominence: number,
   ): Entry => ({
@@ -72,7 +84,7 @@ export function nameReader(directory: Directory) {
     subject,
     names,
     words: names.flatMap(wordsOf),
-    around: new Set(around.flatMap((text) => [text, ...wordsOf(text)])),
+    around,
     weight,
     prominence,
   });
@@ -86,6 +98,11 @@ export function nameReader(directory: Directory) {
   const sizes = new Map<string, number>();
   for (const { regions } of directory.brands)
     for (const region of regions) sizes.set(region, (sizes.get(region) ?? 0) + 1);
+  const busiest = new Map<string, number>();
+  for (const airport of directory.airports) {
+    const { id } = airport.city;
+    if (id) busiest.set(id, Math.max(busiest.get(id) ?? 0, airportWeight(airport)));
+  }
   const present = new Set(directory.brands.map(({ type }) => type));
   const entries: Entry[] = [
     ...places.map((place) => ({
@@ -100,6 +117,20 @@ export function nameReader(directory: Directory) {
           entry(`kind ${id} ${type}`, { kind: id, type }, { kind: id, type }, typeNames.get(type) ?? [], [], 190, 900),
         ),
     ]),
+    ...directory.cities.flatMap((city) => {
+      if (isTerritoryItself(city)) return [];
+      const names = unique([city.name, city.zh, city.zhHant]);
+      const weight = busiest.get(city.id) ?? 0;
+      return entry(
+        cityKey(city),
+        cityRoute(city),
+        { city },
+        names,
+        [aroundPlace(city.region)],
+        weight,
+        weight > 1 ? 500 : 50,
+      );
+    }),
     ...directory.airports.map((airport) => {
       const { name, zh, zhHant, city, region } = airport;
       return entry(
@@ -108,10 +139,9 @@ export function nameReader(directory: Directory) {
         { airport },
         unique([name, zh, zhHant]),
         [
-          ...unique([city.name, city.zh, city.zhHant]),
-          region,
-          ...placeNames(region),
-          ...(typeNames.get(AIRPORT) ?? []),
+          aroundOf(`city ${city.name} ${city.zh} ${city.zhHant}`, () => unique([city.name, city.zh, city.zhHant])),
+          aroundPlace(region),
+          aroundType(AIRPORT),
         ],
         airportWeight(airport),
         100,
@@ -124,9 +154,9 @@ export function nameReader(directory: Directory) {
         { brand },
         unique([brand.name, brand.zh, brand.zhHant, brand.id, ...(brand.aliases ?? [])]),
         [
-          ...brand.regions.filter((place) => place !== NOWHERE).flatMap((place) => [place, ...placeNames(place)]),
-          ...(typeNames.get(brand.type ?? '') ?? []),
-          ...LANGUAGES.map(({ kind }) => plain(kind[kindOf(brand).id])),
+          ...brand.regions.filter((place) => place !== NOWHERE).map(aroundPlace),
+          aroundType(brand.type ?? ''),
+          aroundOf(`kind ${kindOf(brand).id}`, () => LANGUAGES.map(({ kind }) => plain(kind[kindOf(brand).id]))),
         ],
         brandWeight(brand),
         1000,
@@ -158,6 +188,14 @@ export function nameReader(directory: Directory) {
     const tokens = wordsOf(query);
     if (!tokens.length) return [];
     const apart = tokens.flatMap(byScript).flatMap(split);
+    const told = new Map(apart.map((token) => [token, new Map<Around, boolean>()]));
+    const tells = (around: Around[], token: string) => {
+      const known = told.get(token)!;
+      return around.some((words) => {
+        if (!known.has(words)) known.set(words, starts(words, token));
+        return known.get(words);
+      });
+    };
     const fitOf = ({ key, names, code, words, around }: Entry): number | undefined => {
       if (code === query || names.includes(query)) return WHOLE;
       const city = cities.get(key);
@@ -169,7 +207,7 @@ export function nameReader(directory: Directory) {
         apart.every(
           (token) =>
             starts(words, token) ||
-            starts(around, token) ||
+            tells(around, token) ||
             (isHan(token) && names.some((name) => name.includes(token))),
         )
       )

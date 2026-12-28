@@ -1,6 +1,4 @@
-import type { LookupIndex } from 'atlas-pipeline/formats';
-
-export type Family = keyof LookupIndex;
+export type Family = 4 | 6;
 export interface Address {
   ip: string;
   family: Family;

@@ -10,6 +10,7 @@ import {
   GlobeIcon,
   KeyIcon,
   LinkIcon,
+  MapPinIcon,
   PhoneIcon,
   PlaneIcon,
   RadioTowerIcon,
@@ -82,6 +83,7 @@ export function Files({ directory, go }: Shared) {
     ['carriers', RadioTowerIcon, directory.carriers.length, 'carriers.json'],
     ['airlines', PlaneIcon, directory.airlines.length, 'airlines.json'],
     ['airports', BuildingOfficeIcon, directory.airports.length, 'airports.json'],
+    ['cities', MapPinIcon, directory.cities.length, 'cities.json'],
     ['callingCodes', PhoneIcon, directory.callingCodes.length, 'calling-codes.json'],
     ['domains', GlobeIcon, directory.brands.reduce((total, { domains }) => total + domains.length, 0), 'services.json'],
   ] as const;

@@ -1,6 +1,6 @@
 {
-  "AAK": {"icao":"NGUK","type":"small","name":"Aranuka Airport","zh":"阿拉鲁卡机场","zhHant":"阿拉魯卡機場","city":{"name":"Aranuka","zh":"阿拉努卡环礁","zhHant":"阿拉努卡環礁"},"position":[173.637,0.1853]},
+  "AAK": {"icao":"NGUK","type":"small","name":"Aranuka Airport","zh":"阿拉鲁卡机场","zhHant":"阿拉魯卡機場","city":"ki-aranuka","position":[173.637,0.1853]},
   "BBG": {"icao":"NGTU","type":"small","name":"Butaritari Airport","zh":"布塔里塔里机场","zhHant":"布塔里塔里機場","city":{"name":"Butaritari","zh":"布塔里塔里","zhHant":"布塔里塔里"},"position":[172.811,3.0858]},
-  "CXI": {"icao":"PLCH","type":"large","name":"Cassidy International Airport","zh":"卡西迪国际机场","zhHant":"卡西迪國際機場","city":{"name":"Kiritimati","zh":"圣诞岛","zhHant":"聖誕島"},"position":[-157.35,1.9863]},
-  "TRW": {"icao":"NGTA","type":"large","name":"Bonriki International Airport","zh":"邦里基国际机场","zhHant":"邦里基國際機場","city":{"name":"Tarawa","zh":"塔拉瓦","zhHant":"塔拉瓦"},"position":[173.147,1.3816]}
+  "CXI": {"icao":"PLCH","type":"large","name":"Cassidy International Airport","zh":"卡西迪国际机场","zhHant":"卡西迪國際機場","city":"ki-kiritimati","position":[-157.35,1.9863]},
+  "TRW": {"icao":"NGTA","type":"large","name":"Bonriki International Airport","zh":"邦里基国际机场","zhHant":"邦里基國際機場","city":"ki-tarawa","position":[173.147,1.3816]}
 }

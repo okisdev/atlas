@@ -26,6 +26,7 @@ export function load(files: Files) {
       'carriers',
       'airlines',
       'airports',
+      'cities',
       'icons',
       'generated/bics',
       'generated/networks/countries',
@@ -117,6 +118,9 @@ export const sample = (): Files => ({
     'cathay-pacific': airline({ iata: ['CX'], icao: ['CPA'] }),
     'hk-express': airline({ iata: ['UO'], icao: ['HKE'] }),
   },
+  'cities/hk.json': {
+    'hong-kong': { name: 'Hong Kong', zh: '香港', zhHant: '香港', position: [114.1831, 22.3069], wikidata: 'Q8646' },
+  },
   'airports/hk.json': {
     HKG: {
       icao: 'VHHH',
@@ -124,7 +128,7 @@ export const sample = (): Files => ({
       name: 'Hong Kong',
       zh: '香港',
       zhHant: '香港',
-      city: { name: 'Hong Kong', zh: '香港', zhHant: '香港' },
+      city: 'hk-hong-kong',
       position: [113.9145, 22.3089],
       brand: 'hkia',
     },
