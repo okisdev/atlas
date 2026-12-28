@@ -277,7 +277,7 @@ const round = (degrees: number) => Math.round(degrees * 1e4) / 1e4;
 function regionOf({ 'addr:country': country, 'addr:postcode': postcode = '', phone = '' }: Properties) {
   const own = {
     CN: { '+852': 'hk', '+853': 'mo', '+886': 'tw' }[phone.slice(0, 4)],
-    US: { '006': 'pr', '007': 'pr', '008': 'vi', '009': 'pr', '969': 'gu' }[postcode.slice(0, 3)],
+    US: { '006': 'pr', '007': 'pr', '008': 'vi', '009': 'pr' }[postcode.slice(0, 3)],
   }[country ?? ''];
   return own ?? country?.toLowerCase();
 }
