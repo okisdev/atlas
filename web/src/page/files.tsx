@@ -1,16 +1,27 @@
 import {
+  BuildingOfficeIcon,
   ChevronRightIcon,
+  ContactBookIcon,
+  DatabaseIcon,
   DownloadIcon,
   EllipsisIcon,
   ExternalLinkIcon,
+  FileIcon,
+  GlobeIcon,
+  KeyIcon,
   LinkIcon,
+  PhoneIcon,
+  PlaneIcon,
+  RadioTowerIcon,
+  StoreIcon,
   TerminalIcon,
 } from '@mokiea/react/icon';
 import * as Menu from '@mokiea/react/menu';
 import { Segmented } from '@mokiea/react/segmented';
-import { useState } from 'react';
+import { type ReactNode, useState } from 'react';
 import { BASE } from './directory.ts';
 import { useWords } from './language.ts';
+import { Sign } from './mark.tsx';
 import { Fact, Go, Head, type Shared } from './panel.tsx';
 import { tellCopied } from './tell.ts';
 
@@ -18,7 +29,7 @@ const BOOKS = ['all', 'cn', 'hk'] as const;
 const HOST = new URL(BASE).host;
 
 /** One file. The whole row opens what can be done with it. */
-function FileRow({ name, total, file }: { name: string; total: string; file: string }) {
+function FileRow({ sign, name, total, file }: { sign: ReactNode; name: string; total: string; file: string }) {
   const words = useWords();
   const { data } = words;
   const address = `${BASE}catalog/${file}`;
@@ -32,7 +43,8 @@ function FileRow({ name, total, file }: { name: string; total: string; file: str
     <Menu.Root
       label={file}
       trigger={({ open, toggle }) => (
-        <button type="button" aria-haspopup="menu" aria-expanded={open} onClick={toggle}>
+        <button type="button" data-item aria-haspopup="menu" aria-expanded={open} onClick={toggle}>
+          <i aria-hidden>{sign}</i>
           <b>{name}</b>
           <span>{total}</span>
           <small>{file}</small>
@@ -66,24 +78,35 @@ function FileRow({ name, total, file }: { name: string; total: string; file: str
 export function Files({ directory, go }: Shared) {
   const { tag, data } = useWords();
   const files = [
-    ['brands', directory.brands.length, 'brands.json'],
-    ['carriers', directory.carriers.length, 'carriers.json'],
-    ['airlines', directory.airlines.length, 'airlines.json'],
-    ['airports', directory.airports.length, 'airports.json'],
-    ['callingCodes', directory.callingCodes.length, 'calling-codes.json'],
-    ['domains', directory.brands.reduce((total, { domains }) => total + domains.length, 0), 'services.json'],
+    ['brands', StoreIcon, directory.brands.length, 'brands.json'],
+    ['carriers', RadioTowerIcon, directory.carriers.length, 'carriers.json'],
+    ['airlines', PlaneIcon, directory.airlines.length, 'airlines.json'],
+    ['airports', BuildingOfficeIcon, directory.airports.length, 'airports.json'],
+    ['callingCodes', PhoneIcon, directory.callingCodes.length, 'calling-codes.json'],
+    ['domains', GlobeIcon, directory.brands.reduce((total, { domains }) => total + domains.length, 0), 'services.json'],
   ] as const;
   return (
     <>
-      <Head title={data.title} go={go} />
+      <Head
+        title={data.title}
+        mark={
+          <Sign>
+            <DatabaseIcon />
+          </Sign>
+        }
+        go={go}
+      />
       <ul className="rows files">
-        {files.map(([name, total, file]) => (
+        {files.map(([name, Icon, total, file]) => (
           <li key={name}>
-            <FileRow name={data[name]} total={total.toLocaleString(tag)} file={file} />
+            <FileRow sign={<Icon />} name={data[name]} total={total.toLocaleString(tag)} file={file} />
           </li>
         ))}
         <li>
           <Go to={{ data: 'contacts' }} go={go}>
+            <i aria-hidden>
+              <ContactBookIcon />
+            </i>
             <b>{data.contacts}</b>
             <span>{directory.books.all.toLocaleString(tag)}</span>
             <ChevronRightIcon />
@@ -100,7 +123,17 @@ export function Contacts({ directory, go }: Shared) {
   const file = `${BASE}contacts/${book}.vcf`;
   return (
     <>
-      <Head title={data.contacts} note={data.calls} back={{ data: 'files' }} go={go} />
+      <Head
+        title={data.contacts}
+        mark={
+          <Sign>
+            <ContactBookIcon />
+          </Sign>
+        }
+        note={data.calls}
+        back={{ data: 'files' }}
+        go={go}
+      />
       <div className="books">
         <Segmented
           label={data.book}
@@ -110,14 +143,18 @@ export function Contacts({ directory, go }: Shared) {
         />
       </div>
       <dl className="facts">
-        <Fact label="CardDAV" values={[book === 'all' ? HOST : `https://${HOST}/dav/${book}/`]} />
+        <Fact sign={<LinkIcon />} label="CardDAV" values={[book === 'all' ? HOST : `https://${HOST}/dav/${book}/`]} />
         <div>
-          <dt>{data.signIn}</dt>
+          <dt>
+            <KeyIcon />
+            {data.signIn}
+          </dt>
           <dd>
             <span>{data.anyone}</span>
           </dd>
         </div>
         <Fact
+          sign={<FileIcon />}
           label={data.file}
           values={[file]}
           href={() => `/latest/contacts/${book}.vcf`}

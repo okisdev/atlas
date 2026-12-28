@@ -4,7 +4,10 @@
   "zhHant": "新加坡航空",
   "category": "lifestyle",
   "type": "airline",
-  "about": "新航",
+  "about": "新加坡的航空公司",
+  "aliases": [
+    "新航"
+  ],
   "domains": [
     "singaporeair.com"
   ],

@@ -1,65 +1,62 @@
-import { Button } from '@mokiea/react/button';
-import { useEffect, useState } from 'react';
+import { BuildingIcon, IdBadgeIcon, LandmarkIcon } from '@mokiea/react/icon';
+import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
+import { bicIn } from '../search/live.ts';
+import { type Entry, institutionsAt } from '../search/read.ts';
+import { type Asked, Waiting } from './address.tsx';
 import { placeName } from './directory.ts';
 import { useWords } from './language.ts';
-import { Fact, Go } from './panel.tsx';
-import type { Route } from './route.ts';
+import { Sign } from './mark.tsx';
+import { None } from './none.tsx';
+import { BrandRow, Fact, Head, PlaceRow, type Shared } from './panel.tsx';
 
-interface Entry {
-  bic: string;
-  name: string;
-  local?: string;
-  lei: string;
-}
+/** The entry of a code, or null when nobody listed uses it. */
+export const readInstitution = (code: string): Promise<Entry | null> =>
+  institutionsAt(code.slice(4, 6).toLowerCase()).then((entries) => entries.find(({ bic }) => bic === code) ?? null);
 
-/** Who holds a SWIFT code that no brand of the directory has. The codes of a place are read when one of them is asked for. */
-export function Institution({ bic, onPick }: { bic: string; onPick: (route: Route) => void }) {
+/** Who holds a SWIFT code. */
+export function Institution({
+  bic,
+  asked,
+  directory,
+  go,
+}: Pick<Shared, 'go'> & { bic: string; asked: Asked<Entry | null>; directory: Directory }) {
   const words = useWords();
-  const place = bic.slice(4, 6).toLowerCase();
-  const [attempt, setAttempt] = useState(0);
-  const [entries, setEntries] = useState<Entry[] | 'failed'>();
-  useEffect(() => {
-    const leaving = new AbortController();
-    setEntries(undefined);
-    fetch(`/latest/catalog/bics/${place}.json`, {
-      signal: AbortSignal.any([leaving.signal, AbortSignal.timeout(10_000)]),
-    })
-      .then((response) => (response.ok ? response.json() : Promise.reject(response)))
-      .then(
-        ({ bics }) => setEntries(bics),
-        () => leaving.signal.aborted || setEntries('failed'),
-      );
-    return () => leaving.abort();
-  }, [place, attempt]);
-  if (!entries)
-    return (
-      <p className="none" role="status">
-        {words.looking}
-      </p>
-    );
-  if (entries === 'failed')
-    return (
-      <p className="none">
-        {words.failed}
-        <Button onClick={() => setAttempt(attempt + 1)}>{words.retry}</Button>
-      </p>
-    );
-  const entry = entries.find((candidate) => candidate.bic === bic);
+  const place = bicIn(bic, directory)?.place;
+  const { value: entry } = asked;
+  const brands = directory.banks
+    .filter(({ bics }) => bics.includes(bic))
+    .flatMap(({ id }) => directory.brands.filter((brand) => brand.id === id));
   return (
     <>
-      {!entry && <p className="none">{words.unknownCode}</p>}
-      <dl className="facts">
-        <Fact label={words.legalName} values={entry ? [entry.name, ...(entry.local ? [entry.local] : [])] : []} />
-        <Fact label={words.swiftCode} values={entry ? [entry.bic] : []} />
-        <Fact label="LEI" values={entry ? [entry.lei] : []} />
-      </dl>
+      <Head
+        title={bic}
+        mark={
+          <Sign>
+            <LandmarkIcon />
+          </Sign>
+        }
+        note={place && placeName(place, words)}
+        go={go}
+      />
+      {entry === undefined ? (
+        <Waiting {...asked} />
+      ) : !entry ? (
+        <None>{words.unknownCode}</None>
+      ) : (
+        <dl className="facts">
+          <Fact
+            sign={<BuildingIcon />}
+            label={words.legalName}
+            values={[entry.name, ...(entry.local ? [entry.local] : [])]}
+          />
+          <Fact sign={<IdBadgeIcon />} label="LEI" values={[entry.lei]} />
+        </dl>
+      )}
       <ul className="rows">
-        <li>
-          <Go to={{ place }} go={onPick}>
-            <b>{placeName(place, words)}</b>
-            <small>{words.region}</small>
-          </Go>
-        </li>
+        {brands.map((brand) => (
+          <BrandRow key={brand.id} brand={brand} place={place} directory={directory} go={go} />
+        ))}
+        {place && <PlaceRow place={place} go={go} />}
       </ul>
     </>
   );

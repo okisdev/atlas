@@ -93,6 +93,8 @@ function placesOf(units) {
 
 const simplified = Converter({ from: 'hk', to: 'cn' });
 const traditional = Converter({ from: 'cn', to: 'hk' });
+/** Towns that the page spells in another way. */
+const SPELLED = { Macau: 'Macao' };
 /** The source mixes both scripts in its Chinese names. */
 const named = (name, zh) => (zh ? { name, zh: simplified(zh), zhHant: traditional(simplified(zh)) } : { name });
 
@@ -134,7 +136,10 @@ const layers = {
   ),
   town: thin(
     towns,
-    ({ NAME: name, NAME_EN: english, NAME_ZH: zh, MIN_ZOOM: rank }) => ({ ...named(english || name, zh), rank }),
+    ({ NAME: name, NAME_EN: english, NAME_ZH: zh, MIN_ZOOM: rank }) => ({
+      ...named(SPELLED[english || name] ?? (english || name), zh),
+      rank,
+    }),
     ({ MIN_ZOOM: zoom }) => zoom - 1.7,
   ),
 };

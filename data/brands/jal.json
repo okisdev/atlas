@@ -4,9 +4,10 @@
   "zhHant": "日本航空",
   "category": "lifestyle",
   "type": "airline",
-  "about": "日航",
+  "about": "日本的航空公司",
   "aliases": [
-    "JAL"
+    "JAL",
+    "日航"
   ],
   "domains": [
     "jal.co.jp",

@@ -33,14 +33,17 @@ export const en = {
   unlisted: 'Nobody announces this address. It may be private or reserved.',
 
   kinds: 'Categories',
+  category: 'Category',
   types: 'Subcategories',
   empty: 'Nothing listed here yet.',
-  missing:
-    'No match. Try a country, a brand, a domain, a phone number, a calling code, a flight number, an airport, a SWIFT code, a network code, an AS number or an IP address.',
+  results: 'Results',
+  missing: 'No match.',
+  /** An address that is too short to list its networks. */
+  wide: 'Many networks start like this. Keep typing.',
   region: 'Country or region',
   brands: (total: number) => count(total, 'brand', 'brands'),
   airports: (total: number) => count(total, 'airport', 'airports'),
-  regions: (total: number) => count(total, 'country or region', 'countries and regions'),
+  regions: (total: number) => count(total, 'region', 'regions'),
 
   website: 'Website',
   phone: 'Phone',

@@ -1,0 +1,32 @@
+import type { Airport, PageBrand as Brand } from 'atlas-pipeline/formats';
+import type { Holder } from '../lookup/tables.ts';
+import type { Route } from '../page/route.ts';
+
+/** What a hit is about. A row names it, and the route opens it. */
+export type Subject =
+  | { brand: Brand; place?: string }
+  | { airport: Airport }
+  | { place: string }
+  | { kind: string; type?: string }
+  /** An address, or the first of a network among those that an unfinished one can still become. */
+  | { address: string; holder: Holder; part?: true }
+  | { bic: string; name: string; local?: string; place: string };
+
+/** How well the text fits, from the whole of a name or code to a part somewhere inside. */
+export const WHOLE = 0;
+export const START = 1;
+export const WORD = 2;
+export const AROUND = 3;
+export const INSIDE = 4;
+
+export interface Hit {
+  /** One subject has one key, whatever led to it. */
+  key: string;
+  to: Route;
+  subject: Subject;
+  fit: number;
+  /** Orders the hits of one fit. */
+  weight: number;
+  /** The number, code or domain that matched, when the name does not show why. */
+  evidence?: { text: string; from: number; to: number };
+}

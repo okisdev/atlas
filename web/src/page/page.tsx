@@ -1,18 +1,27 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { Button, IconButton } from '@mokiea/react/button';
-import { SearchIcon, XIcon } from '@mokiea/react/icon';
+import { IconButton } from '@mokiea/react/button';
+import { DatabaseIcon, LanguagesIcon, NetworkIcon, SearchIcon, XIcon } from '@mokiea/react/icon';
 import { Kbd, useShortcut } from '@mokiea/react/kbd';
 import * as Menu from '@mokiea/react/menu';
-import { lazy, Suspense, useDeferredValue, useEffect, useMemo, useRef, useState } from 'react';
-import { Address, addressIn } from './address.tsx';
+import { lazy, Suspense, useEffect, useMemo, useRef, useState } from 'react';
+import { readAddress } from '../lookup/address.ts';
+import type { Hit } from '../search/hit.ts';
+import { isQuery } from '../search/text.ts';
+import { Address, readHolder, useAsked } from './address.tsx';
+import { operators } from './directory.ts';
 import { Contacts, Files } from './files.tsx';
-import { bicIn, operators, search } from './directory.ts';
+import { useFound } from './find.ts';
 import { Fold } from './fold.tsx';
+import { Institution, readInstitution } from './institution.tsx';
+import { useKeys } from './keys.ts';
 import { AIRPORT, ALL_KINDS, kindOf, TRAVEL } from './kinds.ts';
-import { choose, LANGUAGES, useWords } from './language.ts';
-import { Institution } from './institution.tsx';
-import { AirportCard, Kinds, Listing, Profile, Results, routeOf } from './panel.tsx';
-import { useRoute, type Route } from './route.ts';
+import { choose, useWords } from './language.ts';
+import { AirportCard, Kinds, Listing, Profile } from './panel.tsx';
+import { Failed, Looking, None } from './none.tsx';
+import { useQuery } from './query.ts';
+import { LIST, placesOf, Results, rowId } from './results.tsx';
+import { hrefOf, push, type Route, useRoute } from './route.ts';
+import { LANGUAGES } from './words/index.ts';
 
 const WorldMap = lazy(() => import('./map.tsx'));
 function Language() {
@@ -28,6 +37,7 @@ function Language() {
           aria-expanded={open}
           onClick={toggle}
         >
+          <LanguagesIcon />
           {words.self}
         </button>
       )}
@@ -47,25 +57,31 @@ function Language() {
 
 export function Page() {
   const words = useWords();
-  const [route, go] = useRoute();
-  const [query, setQuery] = useState('');
+  const route = useRoute();
+  const { query, opened, change, leave } = useQuery();
   const [active, setActive] = useState(false);
   const [directory, setDirectory] = useState<Directory>();
   const [failed, setFailed] = useState(false);
   const field = useRef<HTMLInputElement>(null);
-  const settled = useDeferredValue(query);
-  const ip = addressIn(settled);
-  const matches = useMemo(() => (directory && !ip ? search(directory, settled) : []), [directory, ip, settled]);
-  const bic = directory && !matches.length ? bicIn(settled, directory) : undefined;
+  const found = useFound(directory, query);
+
+  /** A search leaves the map where it was until something is opened. */
+  const [under, setUnder] = useState<Route>(route.q ? {} : route);
+  if (!route.q && hrefOf(route) !== hrefOf(under)) setUnder(route);
+  const here = route.q ? under : route;
   const brand = useMemo(
-    () => (route.id ? directory?.brands.find(({ id }) => id === route.id) : undefined),
-    [directory, route.id],
+    () => (here.id ? directory?.brands.find(({ id }) => id === here.id) : undefined),
+    [directory, here.id],
   );
   const airport = useMemo(
-    () => (route.airport ? directory?.airports.find(({ iata }) => iata === route.airport) : undefined),
-    [directory, route.airport],
+    () => (here.airport ? directory?.airports.find(({ iata }) => iata === here.airport) : undefined),
+    [directory, here.airport],
   );
-  const kind = ALL_KINDS.find(({ id }) => id === route.kind);
+  const kind = ALL_KINDS.find(({ id }) => id === here.kind);
+  const ip = here.ip && readAddress(here.ip)?.ip;
+  const bic = here.bic && /^[A-Z\d]{4}[A-Z]{2}[A-Z\d]{2}$/.test(here.bic) ? here.bic : undefined;
+  const holder = useAsked(ip, readHolder);
+  const institution = useAsked(bic, readInstitution);
 
   useEffect(() => {
     import('virtual:directory').then(
@@ -84,38 +100,94 @@ export function Page() {
     const runs = operators(directory);
     for (const member of directory.brands) {
       if (runs.has(member.id)) continue;
-      if (kind && (kindOf(member) !== kind || (route.type && member.type !== route.type))) continue;
+      if (kind && (kindOf(member) !== kind || (here.type && member.type !== here.type))) continue;
       member.regions.forEach(count);
     }
-    if (kind === TRAVEL && (!route.type || route.type === AIRPORT))
+    if (kind === TRAVEL && (!here.type || here.type === AIRPORT))
       for (const { region } of directory.airports) count(region);
     return counts;
-  }, [directory, kind, route.type]);
+  }, [directory, kind, here.type]);
+
+  /** The row that the reader moved to, which stays while hits join the same text. */
+  const [moved, setMoved] = useState<{ text: string; key: string }>();
+  const hits = found?.hits ?? [];
+  const wanted = moved?.text === found?.text ? moved?.key : opened;
+  const current = Math.max(
+    0,
+    hits.findIndex(({ key }) => key === wanted),
+  );
+  const moveTo = (index: number) => setMoved({ text: found!.text, key: hits[index].key });
+
   const visit = (next: Route) => {
-    setQuery('');
+    leave(next);
     field.current?.blur();
-    go(next);
   };
-  const shared = { directory: directory!, route, go: visit };
+  const open = (hit: Hit, inNewTab = false) => {
+    if (inNewTab) return void window.open(hrefOf(hit.to), '_blank', 'noopener');
+    leave(hit.to, hit.key);
+    field.current?.blur();
+  };
+  /** An Enter that came before the answer to its text waits for it. A row that the reader moved to is meant as it is. */
+  const [entered, setEntered] = useState<{ text: string; inNewTab: boolean }>();
+  const ready = found?.text === query && !found.pending;
+  const enter = (inNewTab: boolean) => {
+    if (!ready && moved?.text !== query) setEntered({ text: query, inNewTab });
+    else if (hits.length) open(hits[current], inNewTab);
+  };
+  const openNow = useRef(enter);
+  openNow.current = enter;
+  useEffect(() => {
+    if (!entered || (entered.text === query && !ready)) return;
+    setEntered(undefined);
+    if (entered.text === query) openNow.current(entered.inNewTab);
+  }, [entered, query, ready]);
+  const stepBack = () => {
+    if (query) return change('');
+    const back = document.querySelector<HTMLElement>('.card:not([data-gone]) [data-back]');
+    if (back) return back.click();
+    if (hrefOf(route) !== hrefOf({})) push({});
+    (document.activeElement as HTMLElement | null)?.blur();
+  };
+  useKeys(
+    field,
+    isQuery(query)
+      ? {
+          move: (step) => hits.length && moveTo((current + step + hits.length) % hits.length),
+          open: enter,
+        }
+      : undefined,
+    stepBack,
+  );
+
+  const shared = { directory: directory!, route: here, go: visit };
   const content = failed ? (
-    <p className="none">
-      {words.failed}
-      <Button onClick={() => location.reload()}>{words.reload}</Button>
-    </p>
-  ) : !directory ? undefined : settled.trim() ? (
-    ip ? (
-      <Address ip={ip} directory={directory} onPick={visit} />
-    ) : bic ? (
-      <Institution bic={bic} onPick={visit} />
+    <Failed action={words.reload} onAction={() => location.reload()} />
+  ) : !directory ? (
+    query.trim() ? (
+      <Looking />
+    ) : undefined
+  ) : found ? (
+    hits.length ? (
+      <Results directory={directory} hits={hits} current={current} onCurrent={moveTo} onOpen={open} />
+    ) : found.state === 'failed' ? (
+      <Failed action={words.retry} onAction={found.retry} />
+    ) : found.state === 'looking' ? (
+      <Looking />
+    ) : found.state === 'wide' ? (
+      <None sign={<NetworkIcon />}>{words.wide}</None>
     ) : (
-      <Results directory={directory} matches={matches} onPick={visit} />
+      <None>{words.missing}</None>
     )
-  ) : route.data ? (
-    route.data === 'contacts' ? (
+  ) : here.data ? (
+    here.data === 'contacts' ? (
       <Contacts {...shared} />
     ) : (
       <Files {...shared} />
     )
+  ) : ip ? (
+    <Address {...shared} ip={ip} asked={holder} />
+  ) : bic ? (
+    <Institution {...shared} bic={bic} asked={institution} />
   ) : airport ? (
     <AirportCard {...shared} airport={airport} />
   ) : brand ? (
@@ -123,31 +195,46 @@ export function Page() {
   ) : kind ? (
     <Listing {...shared} kind={kind} />
   ) : (
-    (route.place || active) && <Kinds {...shared} />
+    (here.place || active) && <Kinds {...shared} />
   );
   const steps = [
-    route.place,
-    route.kind,
-    route.type,
-    route.id,
-    route.airport,
-    route.data,
-    route.airport || route.data === 'contacts' ? 'deeper' : undefined,
+    here.place,
+    here.kind,
+    here.type,
+    here.id,
+    here.airport,
+    ip,
+    bic,
+    here.data,
+    here.airport || here.data === 'contacts' ? 'deeper' : undefined,
   ];
-  const view = !content ? undefined : settled.trim() ? 'search' : `at ${steps.join(' ')}`;
+  const searching = Boolean(directory ? found : query.trim());
+  const view = !content ? undefined : searching ? 'search' : `at ${steps.join(' ')}`;
+  const chosen = here.place
+    ? [here.place]
+    : airport
+      ? [airport.region]
+      : ip
+        ? holder.value?.country
+          ? [holder.value.country]
+          : []
+        : bic
+          ? [bic.slice(4, 6).toLowerCase()]
+          : (brand?.regions ?? []);
   return (
     <main>
       {directory && (
         <Suspense>
           <WorldMap
             totals={totals}
-            counted={Boolean(kind) && !brand && !route.place}
+            counted={Boolean(kind) && !brand && !here.place}
             airports={directory.airports}
             airport={airport}
             onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
-            chosen={route.place ? [route.place] : airport ? [airport.region] : (brand?.regions ?? [])}
+            chosen={chosen}
+            lit={hits.length ? placesOf(hits[current]) : chosen}
             layers={kind?.layers}
-            onPlace={(code) => visit(code || route.place ? { place: code, kind: route.kind, type: route.type } : {})}
+            onPlace={(code) => visit(code || here.place ? { place: code, kind: here.kind, type: here.type } : {})}
           />
         </Suspense>
       )}
@@ -155,17 +242,26 @@ export function Page() {
         <strong>atlas</strong>
         {directory && (
           <button type="button" onClick={() => visit({ data: 'files' })}>
+            <DatabaseIcon />
             {words.data.title}
           </button>
         )}
-        <a href="https://github.com/okisdev/atlas">GitHub</a>
+        <a href="https://github.com/okisdev/atlas">
+          <span className="github" aria-hidden />
+          GitHub
+        </a>
         <Language />
       </header>
-      <div className="bar">
+      <div
+        className="bar"
+        onFocus={() => setActive(true)}
+        onBlur={(event) => event.currentTarget.contains(event.relatedTarget) || setActive(false)}
+      >
         {/* Pressing inside the card keeps the field focused, or the card would close under the pointer. */}
         <Fold
           view={view}
-          depth={settled.trim() ? 9 : steps.filter(Boolean).length}
+          steady={searching}
+          depth={searching ? 9 : steps.filter(Boolean).length}
           onMouseDown={(event) => active && event.preventDefault()}
         >
           {content}
@@ -174,7 +270,7 @@ export function Page() {
           role="search"
           onSubmit={(event) => {
             event.preventDefault();
-            if (matches.length) visit(routeOf(matches[0]));
+            if (isQuery(query)) enter(false);
           }}
         >
           <SearchIcon />
@@ -184,12 +280,12 @@ export function Page() {
             value={query}
             aria-label={words.search}
             placeholder={words.hint}
-            onChange={(event) => setQuery(event.target.value)}
-            onFocus={() => setActive(true)}
-            onBlur={() => setActive(false)}
-            onKeyDown={(event) =>
-              event.key === 'Escape' && !event.nativeEvent.isComposing && (query ? setQuery('') : visit({}))
-            }
+            onChange={(event) => change(event.target.value)}
+            role="combobox"
+            aria-autocomplete="list"
+            aria-expanded={hits.length > 0}
+            aria-controls={hits.length ? LIST : undefined}
+            aria-activedescendant={hits.length ? rowId(current) : undefined}
             data-1p-ignore
             data-lpignore="true"
             autoComplete="off"
@@ -204,7 +300,7 @@ export function Page() {
               size="sm"
               icon={<XIcon />}
               onClick={() => {
-                setQuery('');
+                change('');
                 field.current?.focus();
               }}
             />

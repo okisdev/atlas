@@ -4,9 +4,12 @@
   "zhHant": "中國體育彩票",
   "category": "lifestyle",
   "type": "lottery",
-  "about": "体彩",
+  "about": "中国的体育彩票",
   "aliases": [
     "体彩"
+  ],
+  "regions": [
+    "cn"
   ],
   "statements": [
     "^中国体育彩票"

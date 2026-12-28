@@ -4,7 +4,10 @@
   "zhHant": "英國航空",
   "category": "lifestyle",
   "type": "airline",
-  "about": "英航",
+  "about": "英国的航空公司",
+  "aliases": [
+    "英航"
+  ],
   "domains": [
     "britishairways.com"
   ],

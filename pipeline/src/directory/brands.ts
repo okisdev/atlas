@@ -1,7 +1,7 @@
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import type { Brand, BrandType, Names, Owner } from '../formats.ts';
-import { partsOf } from './descriptions.ts';
+import { tradeOf } from './descriptions.ts';
 import { loadIcons } from './icons.ts';
 import { loadPhones } from './phones.ts';
 import { checkStatements } from './statements.ts';
@@ -51,7 +51,8 @@ function loadTypes(file: string, { fail, keys }: Checks) {
   for (const type of types) {
     if (!keys(type, ['id', 'name', 'zh', 'zhHant'], `type ${type?.id}`)) continue;
     if (!isId(type.id)) fail(`type ${String(type.id)}: needs an id`);
-    if (nameError(type)) fail(`type ${type.id}: ${nameError(type)}`);
+    const error = nameError(type);
+    if (error) fail(`type ${type.id}: ${error}`);
     if (ids.has(type.id)) fail(`type ${type.id}: listed twice`);
     ids.add(type.id);
   }
@@ -63,7 +64,8 @@ function loadOwners(file: string, { fail, keys }: Checks) {
   for (const [id, names] of Object.entries<Names>(JSON.parse(readFileSync(file, 'utf8')))) {
     if (!keys(names, ['name', 'zh', 'zhHant'], `owner ${id}`)) continue;
     if (!isId(id)) fail(`owner ${String(id)}: needs an id`);
-    if (nameError(names)) fail(`owner ${id}: ${nameError(names)}`);
+    const error = nameError(names);
+    if (error) fail(`owner ${id}: ${error}`);
     owners.push({ id, ...names });
   }
   return owners.sort((a, b) => (a.id < b.id ? -1 : 1));
@@ -72,9 +74,10 @@ function loadOwners(file: string, { fail, keys }: Checks) {
 /** Every description needs its English, by what the brand does. */
 function checkTrades(brands: Listing[], trades: Record<string, string>, { fail }: Checks) {
   const used = new Set<string>();
-  for (const { id, about } of brands) {
+  for (const { id, about, name, zh, aliases = [] } of brands) {
     if (about === undefined) continue;
-    const { trade } = partsOf(about);
+    if ([name, zh, ...aliases].includes(about)) fail(`brand ${id}: about says what it does, not its name`);
+    const trade = tradeOf(about);
     used.add(trade);
     if (!isText(trades[trade])) fail(`brand ${id}: data/trades.json has no English for ${trade}`);
   }
