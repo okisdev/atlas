@@ -1,7 +1,7 @@
 import { download } from '../download.ts';
 import { loadSource } from '../load.ts';
 import { data } from '../paths.ts';
-import type { Airport } from '../subjects/airports.ts';
+import type { Airport } from '../formats.ts';
 import { readRows } from './airlines.ts';
 
 type Row = Record<string, string>;
@@ -61,7 +61,7 @@ async function holders(codes: string[]) {
 
 if (import.meta.main) {
   const regions = process.argv.slice(2);
-  const { airports } = loadSource(data).brands;
+  const { airports } = loadSource(data).subjects;
   const rows = readTable(String(await download(listing)));
   if (rows.length < 50_000) throw new Error(`${listing}: only ${rows.length} airports`);
   const { gone, moved, missing } = compare(airports, rows);

@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "exports": {
-    "./phones": "./src/subjects/phones.ts",
+    "./formats": "./src/formats.ts",
+    "./phones": "./src/directory/phones.ts",
     "./snapshot": "./src/networks/snapshot.ts",
     "./tables": "./src/networks/tables.ts"
   },

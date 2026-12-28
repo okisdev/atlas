@@ -1,16 +1,8 @@
-import type { Carrier } from '../subjects/carriers.ts';
+import type { Carrier, LookupChunk, LookupIndex, LookupRow } from '../formats.ts';
 import { type Family, mergeRanges, networkFile, toNetworks } from './ranges.ts';
 import type { Row } from './snapshot.ts';
 
 type Owner = Pick<Carrier, 'id' | 'asns'>;
-/** Where a stretch of addresses starts, with its territory, its AS number and its service. */
-export type LookupRow = [start: string, country: string | null, asn: string | null, service: string | null];
-export interface LookupChunk {
-  networks: Record<string, { name: string; carrier?: string }>;
-  rows: LookupRow[];
-}
-/** The first address of each chunk. */
-export type LookupIndex = Record<Family, string[]>;
 
 const chunkSize = 2000;
 const digits = { 4: 8, 6: 32 };

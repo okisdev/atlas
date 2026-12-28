@@ -1,26 +1,10 @@
-import { readFileSync, readdirSync } from 'node:fs';
-import { join } from 'node:path';
 import { Metadata } from 'libphonenumber-js/core';
 import { type CountryCode, getCountries, getCountryCallingCode, isSupportedCountry, parsePhoneNumberFromString } from 'libphonenumber-js/max';
 import metadata from 'libphonenumber-js/max/metadata';
-import { type Checks, isDate, isOfficialSource } from '../directory/validation.ts';
+import type { CallingCode, Phone } from '../formats.ts';
+import { readTerritories } from './territories.ts';
+import { type Checks, isDate, isOfficialSource } from './validation.ts';
 
-export interface Phone {
-  region: string;
-  /** As dialled inside the region. */
-  number: string;
-  /** Absent when the number works only inside its region. */
-  international?: string;
-  use: ('support' | 'outbound' | 'card-loss')[];
-  source: string;
-  checked: string;
-}
-export interface CallingCode {
-  region: string;
-  code: string;
-  /** What its numbers start with when other places share the code. */
-  areas: string[];
-}
 type Dialled = Pick<Phone, 'region' | 'number'>;
 
 /** Mainland service numbers are outside the public numbering plan and arrive with and without the country code. */
@@ -97,42 +81,37 @@ export function callerNumbers(phone: Dialled) {
   return phone.region === 'cn' ? [phone.number, full!] : [full ?? phone.number];
 }
 
-export function loadPhones(directory: string, { fail, keys }: Checks) {
+const isPlan = (region: string) => region === region.toLowerCase() && isSupportedCountry(region.toUpperCase());
+
+export function loadPhones(directory: string, checks: Checks) {
+  const { fail, keys } = checks;
   const phones = new Map<string, Phone[]>();
   const claimed = new Map<string, string>();
-  for (const file of readdirSync(directory).sort()) {
-    const region = file.slice(0, -'.json'.length);
-    if (!file.endsWith('.json') || region !== region.toLowerCase() || !isSupportedCountry(region.toUpperCase())) {
-      fail(`data/phones/${file}: must be named after a region with a numbering plan`);
+  for (const { region, key: id, entry: entries, where } of readTerritories<Phone[]>(directory, 'phones', checks, isPlan)) {
+    if (!Array.isArray(entries) || !entries.length) {
+      fail(`${where}: must be a non empty array`);
       continue;
     }
-    for (const [id, entries] of Object.entries<Phone[]>(JSON.parse(readFileSync(join(directory, file), 'utf8')))) {
-      const where = `phones ${region} ${id}`;
-      if (!Array.isArray(entries) || !entries.length) {
-        fail(`${where}: must be a non empty array`);
+    for (const entry of entries) {
+      if (!keys(entry, ['number', 'use', 'source', 'checked'], where)) continue;
+      const { number, use, source, checked } = entry;
+      if (!isDialled(region, number)) {
+        fail(`${where}: ${number} is not a national number in ${region}`);
         continue;
       }
-      for (const entry of entries) {
-        if (!keys(entry, ['number', 'use', 'source', 'checked'], where)) continue;
-        const { number, use, source, checked } = entry;
-        if (!isDialled(region, number)) {
-          fail(`${where}: ${number} is not a national number in ${region}`);
-          continue;
-        }
-        if (!Array.isArray(use) || !use.length || new Set(use).size !== use.length || !use.every((value) => uses.includes(value))) {
-          fail(`${where}: ${number} needs distinct uses from ${uses.join(', ')}`);
-        }
-        if (!isOfficialSource(source)) fail(`${where}: ${number} needs an https source`);
-        if (!isDate(checked)) fail(`${where}: ${number} needs the date it was checked`);
-        if (!isNetworkCode(region, number)) {
-          const key = `${region} ${number}`;
-          if (claimed.has(key)) fail(`${where}: ${number} already belongs to ${claimed.get(key)}`);
-          claimed.set(key, id);
-        }
-        if (!phones.has(id)) phones.set(id, []);
-        const full = fullNumber({ region, number });
-        phones.get(id)!.push({ region, number, ...(full ? { international: full } : {}), use, source, checked });
+      if (!Array.isArray(use) || !use.length || new Set(use).size !== use.length || !use.every((value) => uses.includes(value))) {
+        fail(`${where}: ${number} needs distinct uses from ${uses.join(', ')}`);
       }
+      if (!isOfficialSource(source)) fail(`${where}: ${number} needs an https source`);
+      if (!isDate(checked)) fail(`${where}: ${number} needs the date it was checked`);
+      if (!isNetworkCode(region, number)) {
+        const key = `${region} ${number}`;
+        if (claimed.has(key)) fail(`${where}: ${number} already belongs to ${claimed.get(key)}`);
+        claimed.set(key, id);
+      }
+      if (!phones.has(id)) phones.set(id, []);
+      const full = fullNumber({ region, number });
+      phones.get(id)!.push({ region, number, ...(full ? { international: full } : {}), use, source, checked });
     }
   }
   return phones;

@@ -22,6 +22,10 @@ function describe(about) {
   return { name: trades[trade], zh: about, zhHant };
 }
 
+const subjects = ['carriers', 'airlines', 'airports', 'banks'];
+/** The page shows codes, not where they were checked. */
+const shown = ({ sources, checked, access, virtual, hosts, cargo, ...entry }) => entry;
+
 const json = (path) => JSON.parse(readFileSync(join(dist, path), 'utf8'));
 
 /** The files of address ranges of one kind, with how many each holds. */
@@ -31,10 +35,7 @@ const ranges = (kind) => new Map(readdirSync(join(dist, 'networks', kind)).map((
 function directory() {
   const owned = [ranges('carriers'), ranges('services')];
   const { types, brands } = json('catalog/brands.json');
-  const { carriers } = json('catalog/carriers.json');
-  const { airlines } = json('catalog/airlines.json');
-  const { airports } = json('catalog/airports.json');
-  const { banks } = json('catalog/banks.json');
+  const { carriers, airlines, airports, banks } = Object.fromEntries(subjects.map((name) => [name, json(`catalog/${name}.json`)[name].map(shown)]));
   const { callingCodes } = json('catalog/calling-codes.json');
   const { books } = json('contacts/cards.json');
   const carried = new Map();
@@ -51,10 +52,7 @@ function directory() {
         networks: owned.some((files) => files.has(id)) ? owned.flatMap((files) => files.get(id) ?? []) : undefined,
       };
     }),
-    carriers: carriers.map(({ id, region, plmns, asns }) => ({ id, region, plmns, asns })),
-    airlines: airlines.map(({ id, region, iata, icao }) => ({ id, region, iata, icao })),
-    airports,
-    banks,
+    carriers, airlines, airports, banks,
     bics: Object.fromEntries(readdirSync(join(dist, 'catalog/bics')).map((file) => [file.slice(0, 2), json(`catalog/bics/${file}`).bics.length])),
     callingCodes,
     books: Object.fromEntries(Object.entries(books).map(([book, { ids }]) => [book, ids.length])),

@@ -1,8 +1,9 @@
 import { createHash } from 'node:crypto';
 import { Resvg } from '@resvg/resvg-js';
-import type { Brand, Brands } from '../directory/brands.ts';
+import type { Brands } from '../directory/brands.ts';
 import type { Icon } from '../directory/icons.ts';
-import { callerNumbers } from '../subjects/phones.ts';
+import { callerNumbers } from '../directory/phones.ts';
+import type { Brand, Cards } from '../formats.ts';
 
 type WithPhones = Brand & Required<Pick<Brand, 'phones'>>;
 
@@ -84,7 +85,7 @@ export function renderContacts({ directory, icons }: Pick<Brands, 'directory' | 
     return { id: brand.id, etag: hash(text), regions: [...new Set(brand.phones.map(({ region }) => region))], card: text };
   });
   const files = new Map<string, string>();
-  const books: Record<string, { ctag: string; ids: string[] }> = {};
+  const books: Cards['books'] = {};
   for (const book of ['all', ...regions]) {
     const members = cards.filter((member) => book === 'all' || member.regions.includes(book));
     files.set(`contacts/${book}.vcf`, members.map((member) => member.card).join(''));
@@ -92,6 +93,6 @@ export function renderContacts({ directory, icons }: Pick<Brands, 'directory' | 
   }
   files.set('contacts/cards.json', JSON.stringify({
     books, cards: Object.fromEntries(cards.map(({ id, etag, card }) => [id, { etag, card }])),
-  }) + '\n');
+  } satisfies Cards) + '\n');
   return files;
 }

@@ -6,6 +6,7 @@ import { isRegion } from './directory/territories.ts';
 import { validation } from './directory/validation.ts';
 import { loadNetworks } from './networks/published.ts';
 import { checkProtected, loadLists } from './routing/lists.ts';
+import { loadSubjects } from './subjects/index.ts';
 
 export type Source = ReturnType<typeof loadSource>;
 
@@ -21,11 +22,12 @@ export function loadSource(directory: string) {
   const protectedText = readFileSync(join(directory, 'protected.json'), 'utf8');
   checkProtected(JSON.parse(protectedText), lists, checks);
   const brands = loadBrands(directory, catalog, checks);
+  const { entries: subjects, bics } = loadSubjects(directory, brands.directory.brands, checks);
   const serviceIds = new Set(catalog.services.map(({ id }) => id));
   for (const path of networks.keys()) {
     const [kind, id] = path.split('/');
     if (kind === 'services' ? !serviceIds.has(id) : !isRegion(id)) checks.fail(`networks: ${path} names no ${kind === 'services' ? 'service' : 'territory'}`);
   }
   checks.finish();
-  return { lists, catalog, brands, networks, protectedText, unclassified, domainCount: domainOwner.size };
+  return { lists, catalog, brands, subjects, bics, networks, protectedText, unclassified, domainCount: domainOwner.size };
 }

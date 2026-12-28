@@ -50,7 +50,7 @@ async function fetchBulletin(number: number, years: number[]) {
 }
 
 async function review(since: number) {
-  const { carriers } = loadSource(data).brands;
+  const { carriers } = loadSource(data).subjects;
   const unlisted = JSON.parse(readFileSync(join(data, 'unlisted.json'), 'utf8'));
   const byCode = new Map(carriers.flatMap(({ id, plmns }) => plmns.map((plmn) => [plmn, id])));
   const byNetwork = new Set(carriers.flatMap(({ asns }) => asns));
@@ -76,7 +76,7 @@ async function review(since: number) {
 
 if (import.meta.main) {
   const [, , flag, value] = process.argv;
-  const { carriers } = loadSource(data).brands;
+  const { carriers } = loadSource(data).subjects;
   const read = carriers.flatMap(({ sources }) => sources.map((source) => Number(bulletin.exec(source)?.[1] ?? 0)));
   const since = flag === '--since' ? Number(value) : Math.max(...read);
   if (!Number.isInteger(since) || since < 1280) throw new Error('Pass the last bulletin already read, for example --since 1354');

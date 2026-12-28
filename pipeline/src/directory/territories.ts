@@ -1,3 +1,7 @@
+import { readFileSync, readdirSync } from 'node:fs';
+import { join } from 'node:path';
+import type { Checks } from './validation.ts';
+
 const codes = new Set(`
 ad ae af ag ai al am ao aq ar as at au aw ax az
 ba bb bd be bf bg bh bi bj bl bm bn bo bq br bs bt bv bw by bz
@@ -48,3 +52,25 @@ export const countryCodes = new Map(`
 /** A territory of the directory. Kosovo has networks and airports but no ISO code. */
 export const isTerritory = (region: string) => region !== 'global' && isNetworkRegion(region);
 export const isNetworkRegion = (region: string) => isRegion(region) || countryCodes.has(region);
+
+interface Found<Entry> {
+  region: string;
+  key: string;
+  entry: Entry;
+  /** Names the entry in an error. */
+  where: string;
+}
+
+/** Reads every entry of a folder that has a file for each territory. */
+export function* readTerritories<Entry>(directory: string, folder: string, { fail }: Checks, accepts: (region: string) => boolean): Generator<Found<Entry>> {
+  for (const file of readdirSync(join(directory, folder)).sort()) {
+    const region = file.slice(0, -'.json'.length);
+    if (!file.endsWith('.json') || !accepts(region)) {
+      fail(`data/${folder}/${file}: must be named after a territory`);
+      continue;
+    }
+    for (const [key, entry] of Object.entries<Entry>(JSON.parse(readFileSync(join(directory, folder, file), 'utf8')))) {
+      yield { region, key, entry, where: `${folder} ${region} ${key}` };
+    }
+  }
+}

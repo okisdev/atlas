@@ -3,8 +3,9 @@ import { execFileSync } from 'node:child_process';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { download } from '../download.ts';
+import type { Institution } from '../formats.ts';
 import { data } from '../paths.ts';
-import type { Institution, Institutions } from '../subjects/bics.ts';
+import type { Institutions } from '../subjects/subject.ts';
 
 interface OtherName {
   name: string;
@@ -100,7 +101,7 @@ if (import.meta.main) {
   const territories = tableOf(rows, await readEntities([...new Set(rows.map(({ lei }) => lei))]));
 
   const total = [...territories.values()].reduce((sum, { size }) => sum + size, 0);
-  const files = existsSync(root) ? readdirSync(root).filter((file) => /^[a-z]{2}\.json$/.test(file)) : [];
+  const files = existsSync(root) ? readdirSync(root) : [];
   const before = files.reduce((sum, file) => sum + Object.keys(JSON.parse(readFileSync(join(root, file), 'utf8'))).length, 0);
   const missing = known.filter((code) => !territories.get(code.slice(4, 6).toLowerCase())?.has(code));
   if (missing.length) throw new Error(`${date}: ${missing.join(', ')} is missing`);
@@ -109,6 +110,6 @@ if (import.meta.main) {
   mkdirSync(root, { recursive: true });
   for (const file of files) if (!territories.has(file.slice(0, 2))) rmSync(join(root, file));
   for (const [region, entries] of territories) writeFileSync(join(root, `${region}.json`), fileOf(entries));
-  writeFileSync(join(root, 'version.json'), `${JSON.stringify({ date })}\n`);
+  writeFileSync(join(data, 'bics.json'), `${JSON.stringify({ date })}\n`);
   console.log(`${date}: ${total} codes in ${territories.size} territories, ${before} before.`);
 }

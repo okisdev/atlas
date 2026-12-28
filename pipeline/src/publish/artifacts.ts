@@ -1,8 +1,8 @@
 import { renderContacts } from './contacts.ts';
-import type { Owner } from '../directory/catalog.ts';
 import type { Icon } from '../directory/icons.ts';
+import { callingCodes } from '../directory/phones.ts';
+import type { Owner } from '../formats.ts';
 import type { Source } from '../load.ts';
-import { callingCodes } from '../subjects/phones.ts';
 import { networkFile } from '../networks/ranges.ts';
 import type { List } from '../routing/lists.ts';
 import type { Target } from '../routing/rules.ts';
@@ -45,11 +45,8 @@ export function buildArtifacts(source: Source) {
     services: services.filter(({ domains }) => domains.length).map(describe),
   }));
   files.set('catalog/brands.json', json(source.brands.directory));
-  files.set('catalog/carriers.json', json({ carriers: source.brands.carriers }));
-  files.set('catalog/airlines.json', json({ airlines: source.brands.airlines }));
-  files.set('catalog/airports.json', json({ airports: source.brands.airports }));
-  files.set('catalog/banks.json', json({ banks: source.brands.banks }));
-  const { territories, notice } = source.brands.bics;
+  for (const [name, entries] of Object.entries(source.subjects)) files.set(`catalog/${name}.json`, json({ [name]: entries }));
+  const { territories, notice } = source.bics;
   for (const [region, entries] of territories) {
     files.set(`catalog/bics/${region}.json`, json({ notice, bics: [...entries].map(([bic, entry]) => ({ bic, ...entry })) }));
   }

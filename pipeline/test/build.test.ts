@@ -1,5 +1,5 @@
 import assert from 'node:assert/strict';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { after, before, test } from 'node:test';
@@ -9,6 +9,7 @@ import { data as source } from '../src/paths.ts';
 import { buildArtifacts } from '../src/publish/artifacts.ts';
 import { createHostMatcher } from '../src/routing/matcher.ts';
 import { targetRule } from '../src/routing/rules.ts';
+import { empty, load } from './sample.ts';
 
 const fixture = mkdtempSync(join(tmpdir(), 'atlas-'));
 const dist = join(fixture, 'dist');
@@ -283,8 +284,6 @@ test('an unsupported rule type or target has no silent fallback', () => {
 });
 
 function regionFixture() {
-  const directory = mkdtempSync(join(fixture, 'region-'));
-  for (const name of ['services', 'phones', 'carriers', 'airlines', 'airports', 'bics', 'icons']) mkdirSync(join(directory, name));
   const lists = [
     { path: 'Shared.list', title: 'Shared', kind: 'service', policy: 'direct', header: [] },
     { path: 'Bank.list', title: 'Banks', kind: 'region', subcategory: 'bank', zh: '银行', header: ['Bank routing.'] },
@@ -298,14 +297,8 @@ function regionFixture() {
     { id: 'local', name: 'Local', category: 'finance', subcategory: 'bank', region: 'hk', exit: 'direct', routes: ['DOMAIN,local.example'] },
   ];
   function build() {
-    writeFileSync(join(directory, 'lists.json'), JSON.stringify(lists));
     const named = services.map((service) => ({ zh: service.name, zhHant: service.name, ...service }));
-    writeFileSync(join(directory, 'services/finance.json'), JSON.stringify({ services: named }));
-    writeFileSync(join(directory, 'protected.json'), '[]');
-    writeFileSync(join(directory, 'merchants.json'), JSON.stringify({ types: [], brands: {} }));
-    for (const file of ['statements', 'banks']) writeFileSync(join(directory, `${file}.json`), '{}');
-    for (const file of ['shared', 'sources']) writeFileSync(join(directory, `icons/${file}.json`), '{}');
-    return buildArtifacts(loadSource(directory));
+    return buildArtifacts(load({ ...empty(), 'lists.json': lists, 'services/finance.json': { services: named } }));
   }
   return { lists, services, build };
 }

@@ -1,15 +1,9 @@
-import { readFileSync, readdirSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { isTerritory } from '../directory/territories.ts';
+import { isTerritory, readTerritories } from '../directory/territories.ts';
 import { type Checks, isDate, isText } from '../directory/validation.ts';
-
-export interface Institution {
-  name: string;
-  /** The legal name when it is not in Latin letters. */
-  local?: string;
-  lei: string;
-}
-export type Institutions = Map<string, Map<string, Institution>>;
+import type { Institution } from '../formats.ts';
+import type { Institutions } from './subject.ts';
 
 export const bicCode = /^[A-Z0-9]{4}([A-Z]{2})[A-Z0-9]{2}$/;
 const leiCode = /^[A-Z0-9]{20}$/;
@@ -21,28 +15,20 @@ export function noticeOf(date: string) {
 }
 
 /** Every institution code by territory, with the notice of the table they come from. */
-export function loadBics(directory: string, { fail, keys }: Checks): { territories: Institutions; notice?: string } {
+export function loadBics(directory: string, checks: Checks): { territories: Institutions; notice?: string } {
+  const { fail, keys } = checks;
   const territories: Institutions = new Map();
-  const files = readdirSync(directory).sort();
-  if (!files.length) return { territories };
-  const { date } = JSON.parse(readFileSync(join(directory, 'version.json'), 'utf8'));
-  if (!isDate(date)) fail('data/bics/version.json: needs the date of the table');
-  for (const file of files) {
-    if (file === 'version.json') continue;
-    const region = file.slice(0, -'.json'.length);
-    if (!file.endsWith('.json') || !isTerritory(region)) {
-      fail(`data/bics/${file}: must be named after a territory`);
-      continue;
-    }
-    const entries = Object.entries<Institution>(JSON.parse(readFileSync(join(directory, file), 'utf8')));
-    for (const [bic, entry] of entries) {
-      const where = `bics ${region} ${bic}`;
-      if (bicCode.exec(bic)?.[1].toLowerCase() !== region) fail(`${where}: is not a code of ${region}`);
-      if (!keys(entry, ['name', 'local', 'lei'], where)) continue;
-      if (![entry.name, entry.local ?? entry.name].every(isText)) fail(`${where}: names are one line of text`);
-      if (!leiCode.test(entry.lei)) fail(`${where}: ${entry.lei} is not an LEI`);
-    }
-    territories.set(region, new Map(entries));
+  const version = join(directory, 'bics.json');
+  if (!existsSync(version)) return { territories };
+  const { date } = JSON.parse(readFileSync(version, 'utf8'));
+  if (!isDate(date)) fail('data/bics.json: needs the date of the table');
+  for (const { region, key: bic, entry, where } of readTerritories<Institution>(directory, 'bics', checks, isTerritory)) {
+    if (bicCode.exec(bic)?.[1].toLowerCase() !== region) fail(`${where}: is not a code of ${region}`);
+    if (!keys(entry, ['name', 'local', 'lei'], where)) continue;
+    if (![entry.name, entry.local ?? entry.name].every(isText)) fail(`${where}: names are one line of text`);
+    if (!leiCode.test(entry.lei)) fail(`${where}: ${entry.lei} is not an LEI`);
+    if (!territories.has(region)) territories.set(region, new Map());
+    territories.get(region)!.set(bic, entry);
   }
   return { territories, notice: noticeOf(date) };
 }
