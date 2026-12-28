@@ -133,7 +133,7 @@ const below = async (parts: string[]) =>
     )
   ).map(({ i }) => last(i!.value));
 
-async function stationsIn(country: string, region: string, classes: Classes, byHand: string[], parts: string[]) {
+async function stationsIn(country: string[], region: string, classes: Classes, byHand: string[], parts: string[]) {
   /* The usual classes hold too many stations for one answer. */
   const usual = ['Q55488', 'Q928830', 'Q22808403', 'Q22808404', 'Q55678'];
   const rest = [...classes.station.union(classes.tram)].filter(
@@ -144,13 +144,13 @@ async function stationsIn(country: string, region: string, classes: Classes, byH
     ...(await inTurn([...usual.map((name) => [name]), ...cut(rest, 60)], async (group) =>
       (
         await ask(
-          `SELECT DISTINCT ?i WHERE { VALUES ?c { ${group.map((name) => `wd:${name}`).join(' ')} } ?i wdt:P31 ?c; wdt:P17 wd:${country} }`,
+          `SELECT DISTINCT ?i WHERE { VALUES ?c { ${group.map((name) => `wd:${name}`).join(' ')} } VALUES ?in { ${country.map((name) => `wd:${name}`).join(' ')} } ?i wdt:P31 ?c; wdt:P17 ?in }`,
         )
       ).map(({ i }) => last(i!.value)),
     )),
   ]);
   /* Those of a part can name the whole as their country. */
-  if (Object.values(within).flat().includes(region)) for (const item of await below([country])) items.add(item);
+  if (Object.values(within).flat().includes(region)) for (const item of await below(country)) items.add(item);
   if (parts.length) for (const item of await below(parts)) items.delete(item);
   for (const item of doubled) items.delete(item);
   const languages = [...new Set(['en', 'mul', spokenIn(region), ...chinese])];
@@ -203,29 +203,29 @@ if (import.meta.main) {
   checks.finish();
   const fits = placeChecker(cities);
   const classes = await classesBelow();
-  const countries = new Map(
-    (await ask('SELECT ?c ?code WHERE { ?c wdt:P297 ?code }')).map(({ c, code }) => [
-      code!.value.toLowerCase(),
-      last(c!.value),
-    ]),
+  /* Denmark shares its code with the kingdom around it, and only the kingdom has the one of the Netherlands. */
+  const countries = Map.groupBy(
+    (await ask('SELECT ?c ?code WHERE { ?c wdt:P297 ?code }')).map(({ c, code }) => ({
+      code: code!.value.toLowerCase(),
+      item: last(c!.value),
+    })),
+    ({ code }) => code,
   );
+  const itemsOf = (region: string) => [
+    ...(countries.get(region) ?? []).map(({ item }) => item),
+    ...(region === 'nl' ? ['Q55'] : []),
+  ];
   const root = join(data, 'generated/stations');
   mkdirSync(root, { recursive: true });
   const today = new Date().toISOString().slice(0, 10);
   for (const region of wanted) {
-    const country = countries.get(region);
-    if (!country) throw new Error(`${region}: is not a territory`);
+    const country = itemsOf(region);
+    if (!country.length) throw new Error(`${region}: is not a territory`);
     const byHand = new Set(
       listed.flatMap((own) => (own.region === region && own.entry.wikidata ? [own.entry.wikidata] : [])),
     );
     const others = new Set(listed.flatMap(({ entry }) => (entry.wikidata ? [entry.wikidata] : [])));
-    const known = await stationsIn(
-      country,
-      region,
-      classes,
-      [...byHand],
-      (within[region] ?? []).map((part) => countries.get(part)!),
-    );
+    const known = await stationsIn(country, region, classes, [...byHand], (within[region] ?? []).flatMap(itemsOf));
     const found = merged(
       known.flatMap(([item, about]): [string, RawStation][] => {
         const entry = others.has(item) ? undefined : entryOf(about, region, classes, today);
