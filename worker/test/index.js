@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import worker from '../src/index.ts';
 
-const origin = 'https://ruleset.harisfox.com';
+const origin = 'https://atlas.harisfox.com';
 const etag = '"asset-etag"';
 
 function assets(entries = {}) {

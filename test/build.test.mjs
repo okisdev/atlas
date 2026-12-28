@@ -11,7 +11,7 @@ import { createHostMatcher } from '../src/matcher.mjs';
 import { targetRule } from '../src/rules.mjs';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
-const fixture = mkdtempSync(join(tmpdir(), 'ruleset-'));
+const fixture = mkdtempSync(join(tmpdir(), 'atlas-'));
 const dist = join(fixture, 'dist');
 const source = join(fixture, 'source');
 const json = (path) => JSON.parse(readFileSync(path, 'utf8'));

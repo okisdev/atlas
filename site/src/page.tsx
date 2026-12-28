@@ -102,9 +102,9 @@ export function Page() {
         </Suspense>
       )}
       <header className="top">
-        <strong>ruleset</strong>
+        <strong>atlas</strong>
         {directory && <button type="button" onClick={() => visit({ data: 'files' })}>{words.data.title}</button>}
-        <a href="https://github.com/okisdev/ruleset">GitHub</a>
+        <a href="https://github.com/okisdev/atlas">GitHub</a>
         <Language />
       </header>
       <div className="bar">

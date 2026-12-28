@@ -64,7 +64,7 @@ export interface Directory {
   networks: Record<string, number>;
 }
 
-export const BASE = 'https://ruleset.harisfox.com/latest/';
+export const BASE = 'https://atlas.harisfox.com/latest/';
 /** The place of a brand that no single territory can claim. It has no spot on the map. */
 export const NOWHERE = 'none';
 

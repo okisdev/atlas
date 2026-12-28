@@ -2,7 +2,7 @@
 
 The library groups services by routing policy. The overlay precedes the library in the profile.
 
-Read `manifest.json` at the published base URL. The `Library/` entries and the regional `Bank/` and `Payment/` entries give the expected policy and both client paths. [Published rulesets](../README.md#published-rulesets) · [Policy definitions](surge.md#policies)
+Read `manifest.json` at the published base URL. The `Library/` entries and the regional `Bank/` and `Payment/` entries give the expected policy and both client paths. [Published files](../README.md#published-files) · [Policy definitions](surge.md#policies)
 
 ## How to use it
 

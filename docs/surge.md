@@ -1,6 +1,6 @@
 # Surge rule sets
 
-Read `manifest.json` at the published base URL for the lists in profile order. Append each entry’s `surge` path to the base URL and set `extended-matching` on references marked `sni`. [Published rulesets](../README.md#published-rulesets)
+Read `manifest.json` at the published base URL for the lists in profile order. Append each entry’s `surge` path to the base URL and set `extended-matching` on references marked `sni`. [Published files](../README.md#published-files)
 
 ## Policies
 

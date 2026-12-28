@@ -2,7 +2,7 @@
 
 The build generates `dist/catalog/services.json` from the service definitions. The catalog identifies domain owners independently of routing policy and profile order. [Source format](../source/README.md#services)
 
-Append `catalog/services.json` to the published base URL to retrieve the catalog. [Published rulesets](../README.md#published-rulesets)
+Append `catalog/services.json` to the published base URL to retrieve the catalog. [Published files](../README.md#published-files)
 
 - `owners` contains companies with two or more services. Each owner has an `id`, a `name`, an optional `zh` and an optional `icon`.
 - `subcategories` contains the subcategories declared by region entries, in declaration order. Each has a kebab case `id`, an English `name` from the entry’s title and an optional Chinese name in `zh`.

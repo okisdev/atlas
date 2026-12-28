@@ -65,7 +65,7 @@ export function checkChange(before, after, where) {
 
 /** The daily tables that say which country uses an address and which network announces it. Both are in the public domain. */
 const tables = 'https://api.github.com/repos/sapics/ip-location-db/releases/tags/latest';
-const release = 'https://github.com/okisdev/ruleset/releases/download';
+const release = 'https://github.com/okisdev/atlas/releases/download';
 const snapshotTables = { country: 'user-country.csv', network: 'origin-asn.csv' };
 /** Addresses whose country is beyond doubt, one for each way a wrong table has shown itself. */
 const known = { '223.5.5.5': 'CN', '114.114.114.114': 'CN', '203.198.7.66': 'HK', '8.8.8.8': 'US', '168.95.1.1': 'TW' };

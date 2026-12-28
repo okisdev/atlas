@@ -1,4 +1,4 @@
-name: Deploy ruleset
+name: Deploy atlas
 
 on:
   push:
@@ -9,7 +9,7 @@ permissions:
   contents: read
 
 concurrency:
-  group: ruleset-deploy-${{ github.ref }}
+  group: atlas-deploy-${{ github.ref }}
   cancel-in-progress: false
 
 env:
@@ -33,7 +33,7 @@ jobs:
       - run: node --test
       - run: pnpm exec tsc -p worker --noEmit
       - run: pnpm exec tsc -p site --noEmit
-      - run: pnpm --filter ruleset-site build
+      - run: pnpm --filter atlas-site build
       - name: Build the Worker and assets
         if: github.event_name == 'push' && github.ref == 'refs/heads/main'
         working-directory: worker

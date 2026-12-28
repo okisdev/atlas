@@ -1,5 +1,5 @@
 {
-  "name": "ruleset-worker",
+  "name": "atlas-worker",
   "private": true,
   "type": "module",
   "devDependencies": {
