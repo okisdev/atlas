@@ -13,6 +13,7 @@ const json = (path: string) => JSON.parse(readFileSync(new URL(path, published),
 const directory: PageDirectory = JSON.parse(readFileSync(new URL('../page.json', published), 'utf8'));
 const asked: string[] = [];
 const { universities } = json('catalog/universities/names.json');
+const { hospitals } = json('catalog/hospitals/names.json');
 const files = {
   readTable: async (name: string) => {
     asked.push(name);
@@ -21,7 +22,7 @@ const files = {
   readNumberTable: async (name: string) => json(`numbers/${name}.json`),
   organizationNames: async (kind: string) => {
     asked.push(kind);
-    return universities;
+    return kind === 'hospitals' ? hospitals : universities;
   },
   institutionsAt: async (place: string) => json(`catalog/bics/${place}.json`).bics,
 };
@@ -152,6 +153,14 @@ test('a university is found by its name, its short name, its Chinese name and it
     assert.ok((await keys(text)).slice(0, 3).includes(`universities ${id}`), text);
 });
 
+test('a hospital is found next to the universities', async () => {
+  for (const text of ['queen mary hospital', '瑪麗醫院', '玛丽医院'])
+    assert.ok(
+      ((await found(text)) as Hit[]).slice(0, 4).some(({ to }) => to.hospital && to.place === 'hk'),
+      text,
+    );
+});
+
 test('a university that is a brand stands in the list once', async () => {
   assert.ok(!(await keys('university of hong kong')).includes('universities 02zhqgq86'));
 });
@@ -160,7 +169,7 @@ test('a letter or two do not load the names of every university, and an address 
   for (const text of ['ab', '清', '8.8.8.8', '10.', '2001:db8::1', '955']) {
     asked.length = 0;
     void live(text)?.();
-    assert.ok(!asked.includes('universities'), text);
+    assert.ok(!asked.includes('universities') && !asked.includes('hospitals'), text);
   }
 });
 

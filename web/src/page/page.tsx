@@ -13,12 +13,12 @@ import { operators, territoryOf } from './directory.ts';
 import { Contacts, Files } from './files.tsx';
 import { useFound } from './find.ts';
 import { Fold } from './fold.tsx';
-import { readOrganizations, UniversityCard } from './organizations.tsx';
+import { OrganizationCard, readOrganizations } from './organizations.tsx';
 import { originNow, PhoneNumber } from './number.tsx';
 import { Institution, readInstitution } from './institution.tsx';
 import { brandsOf, HotelCard, readHotels } from './hotels.tsx';
 import { useKeys } from './keys.ts';
-import { AIRPORT, ALL_KINDS, EDUCATION, kindOf, PUBLIC, RAILWAY, TRAVEL } from './kinds.ts';
+import { AIRPORT, ALL_KINDS, kindOf, ORGANIZATIONS, PUBLIC, RAILWAY, TRAVEL } from './kinds.ts';
 import { choose, useWords } from './language.ts';
 import { AirportCard, CityCard, Kinds, Listing, Profile, StationCard } from './panel.tsx';
 import { Failed, Looking, None } from './none.tsx';
@@ -105,31 +105,30 @@ export function Page() {
   );
   const shop = here.store ? shops.value?.find(({ id }) => id === here.store) : undefined;
   const shopPoints = useMemo(() => shops.value?.map(pointOf), [shops.value]);
-  const teaching =
-    here.university || (kind === PUBLIC && (!here.type || here.type === EDUCATION) && !brand) ? here.place : undefined;
-  const universities = useAsked(
-    teaching && directory?.organizations.universities[teaching] ? `universities ${teaching}` : undefined,
+  /** The universities or hospitals that the reader asked for alone, or one of them. */
+  const set = ORGANIZATIONS.find(({ part, type }) =>
+    ORGANIZATIONS.some((other) => here[other.part]) ? here[part] : kind === PUBLIC && here.type === type && !brand,
+  );
+  const member = set && here[set.part];
+  const organizations = useAsked(
+    set && here.place && directory?.organizations[set.kind][here.place] ? `${set.kind} ${here.place}` : undefined,
     readOrganizations,
   );
-  const university = here.university ? universities.value?.find(({ id }) => id === here.university) : undefined;
-  /** The universities of the place, once the reader asks for them alone. */
-  const campuses = useMemo(
-    () =>
-      here.university || here.type === EDUCATION
-        ? universities.value?.map((entry) => ({ ...entry, city: entry.place, brand: entry.brand ?? '' }))
-        : undefined,
-    [universities.value, here.university, here.type],
+  const organization = member ? organizations.value?.find(({ id }) => id === member) : undefined;
+  const sites = useMemo(
+    () => organizations.value?.map((entry) => ({ ...entry, city: entry.place, brand: entry.brand ?? '' })),
+    [organizations.value],
   );
   const located = ip ? holder.value : undefined;
   const spot = useMemo(() => {
     const issued = number && origin.value?.place?.city;
     if (issued) return directory?.cities.find(({ id }) => id === issued);
-    if (!located || !directory) return hotel ?? (shop && pointOf(shop)) ?? university ?? airport ?? station ?? city;
+    if (!located || !directory) return hotel ?? (shop && pointOf(shop)) ?? organization ?? airport ?? station ?? city;
     const { place, city: near } = locate(located, directory);
     if (!place) return;
     const { name, zh, zhHant } = near ?? { name: place.name, zh: place.name, zhHant: place.name };
     return { name, zh, zhHant, position: place.position };
-  }, [directory, hotel, shop, university, airport, station, city, located, number, origin.value]);
+  }, [directory, hotel, shop, organization, airport, station, city, located, number, origin.value]);
 
   useEffect(() => {
     again(() => import('virtual:directory')).then(
@@ -155,9 +154,10 @@ export function Page() {
       for (const { region } of directory.airports) count(region);
     if (kind === TRAVEL && (!here.type || here.type === RAILWAY))
       for (const { region } of directory.stations) count(region);
-    if (kind === PUBLIC && (!here.type || here.type === EDUCATION))
-      for (const [region, total] of Object.entries(directory.organizations.universities))
-        counts.set(region, (counts.get(region) ?? 0) + total);
+    for (const { kind: name, type } of ORGANIZATIONS)
+      if (kind === PUBLIC && (!here.type || here.type === type))
+        for (const [region, total] of Object.entries(directory.organizations[name]))
+          counts.set(region, (counts.get(region) ?? 0) + total);
     return counts;
   }, [directory, kind, here.type]);
 
@@ -243,8 +243,8 @@ export function Page() {
     <PhoneNumber {...shared} number={number} asked={origin} />
   ) : bic ? (
     <Institution {...shared} bic={bic} asked={institution} />
-  ) : here.university && here.place ? (
-    <UniversityCard {...shared} id={here.university} place={here.place} asked={universities} />
+  ) : set && member && here.place ? (
+    <OrganizationCard {...shared} set={set} id={member} place={here.place} asked={organizations} />
   ) : airport ? (
     <AirportCard {...shared} airport={airport} />
   ) : station ? (
@@ -258,7 +258,7 @@ export function Page() {
   ) : brand ? (
     <Profile {...shared} brand={brand} hotels={hotels} shops={shops} />
   ) : kind ? (
-    <Listing {...shared} kind={kind} universities={universities} />
+    <Listing {...shared} kind={kind} />
   ) : (
     (here.place || active) && <Kinds {...shared} />
   );
@@ -272,7 +272,7 @@ export function Page() {
     here.station,
     hotel?.id,
     shop?.id,
-    here.university,
+    member,
     ip,
     number,
     bic,
@@ -304,12 +304,10 @@ export function Page() {
           spot={spot}
           stations={directory.stations}
           onStation={({ region, id }) => visit({ place: region, station: id })}
-          hotels={shopPoints ?? hotels.value ?? campuses}
+          hotels={shopPoints ?? hotels.value ?? sites}
           onHotel={({ region, brand: id, id: code }) =>
             visit(
-              campuses
-                ? { place: region, university: code }
-                : { place: region, id, [shopPoints ? 'store' : 'hotel']: code },
+              set ? { place: region, [set.part]: code } : { place: region, id, [shopPoints ? 'store' : 'hotel']: code },
             )
           }
           onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}

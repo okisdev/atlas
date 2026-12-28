@@ -1,16 +1,10 @@
-import {
-  CalendarIcon,
-  ChevronRightIcon,
-  EllipsisIcon,
-  GlobeIcon,
-  GraduationCapIcon,
-  MapPinIcon,
-} from '@mokiea/react/icon';
-import type { Organization, PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { type OrganizationKind, organizationsAt } from '../search/read.ts';
-import { type Asked, Waiting } from './address.tsx';
+import { CalendarIcon, ChevronRightIcon, EllipsisIcon, GlobeIcon, MapPinIcon } from '@mokiea/react/icon';
+import type { Organization, OrganizationKind, PageDirectory as Directory } from 'atlas-pipeline/formats';
+import { organizationsAt } from '../search/read.ts';
+import { type Asked, useAsked, Waiting } from './address.tsx';
 import { isTerritoryItself, placeName } from './directory.ts';
-import { EDUCATION, PUBLIC } from './kinds.ts';
+import { OrganizationIcon } from './icons.tsx';
+import { type OrganizationSet, PUBLIC } from './kinds.ts';
 import { useWords } from './language.ts';
 import { Sign } from './mark.tsx';
 import { None } from './none.tsx';
@@ -18,26 +12,22 @@ import { writtenName } from './number.tsx';
 import { useMore } from './stores.tsx';
 import { BrandRow, CityRow, Fact, FEW, Go, Head, type Shared } from './panel.tsx';
 
-/** Reads the organizations of a place, written as `universities hk`. */
+/** Reads the organizations of a place, written as `hospitals hk`. */
 export function readOrganizations(key: string): Promise<Organization[]> {
   const [kind, place] = key.split(' ');
   return organizationsAt(kind as OrganizationKind, place);
 }
 
-/** The universities of a place, the best known first. A list among others shows a few and leads to the rest. */
-export function UniversityRows({
-  asked,
+/** The organizations of a place, the best known first. A list among others shows a few and leads to the rest. */
+export function OrganizationRows({
+  set: { kind, part, type },
   total,
   whole,
   go,
   place,
-}: Pick<Shared, 'go'> & {
-  asked: Asked<Organization[]>;
-  total: number;
-  whole: boolean;
-  place: string;
-}) {
+}: Pick<Shared, 'go'> & { set: OrganizationSet; total: number; whole: boolean; place: string }) {
   const words = useWords();
+  const asked = useAsked(`${kind} ${place}`, readOrganizations);
   /* A brand of the directory is listed as one. */
   const listed = asked.value?.filter(({ brand }) => !brand);
   const { shown: most, more } = useMore(listed?.length ?? 0);
@@ -52,9 +42,9 @@ export function UniversityRows({
     <>
       {shown.map((organization) => (
         <li key={organization.id}>
-          <Go to={{ place, university: organization.id }} go={go}>
+          <Go to={{ place, [part]: organization.id }} go={go}>
             <i aria-hidden>
-              <GraduationCapIcon />
+              <OrganizationIcon kind={kind} />
             </i>
             <b>{writtenName(organization, words)}</b>
             <small>{organization.place}</small>
@@ -64,11 +54,11 @@ export function UniversityRows({
       {whole && more && <li>{more}</li>}
       {!whole && shown.length < listed.length && (
         <li>
-          <Go to={{ place, kind: PUBLIC.id, type: EDUCATION }} go={go}>
+          <Go to={{ place, kind: PUBLIC.id, type }} go={go}>
             <i aria-hidden>
               <EllipsisIcon />
             </i>
-            <b>{words.universities(total)}</b>
+            <b>{words.organizations[kind](total)}</b>
             <ChevronRightIcon />
           </Go>
         </li>
@@ -77,16 +67,23 @@ export function UniversityRows({
   );
 }
 
-export function UniversityCard({
+export function OrganizationCard({
+  set: { kind, type },
   id,
   place,
   asked,
   directory,
   go,
-}: Pick<Shared, 'go'> & { id: string; place: string; asked: Asked<Organization[]>; directory: Directory }) {
+}: Pick<Shared, 'go'> & {
+  set: OrganizationSet;
+  id: string;
+  place: string;
+  asked: Asked<Organization[]>;
+  directory: Directory;
+}) {
   const words = useWords();
   const found = asked.value?.find((organization) => organization.id === id);
-  const title = found ? writtenName(found, words) : words.university;
+  const title = found ? writtenName(found, words) : words.organization[kind];
   const city = directory.cities.find((city) => city.id === found?.city);
   const brand = directory.brands.find((brand) => brand.id === found?.brand);
   return (
@@ -95,13 +92,13 @@ export function UniversityCard({
         title={title}
         mark={
           <Sign>
-            <GraduationCapIcon />
+            <OrganizationIcon kind={kind} />
           </Sign>
         }
         note={[found?.name, found?.local, placeName(place, words)]
           .filter((part, index, all) => part && part !== title && all.indexOf(part) === index)
           .join(' · ')}
-        back={{ place, kind: PUBLIC.id, type: EDUCATION }}
+        back={{ place, kind: PUBLIC.id, type }}
         go={go}
       />
       {!asked.value ? (

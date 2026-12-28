@@ -1,6 +1,6 @@
-import type { OrganizationNames } from 'atlas-pipeline/formats';
+import type { OrganizationKind, OrganizationNames } from 'atlas-pipeline/formats';
+import { ORGANIZATIONS } from '../page/kinds.ts';
 import { type Hit, INSIDE, START, WHOLE, WORD } from './hit.ts';
-import type { OrganizationKind } from './read.ts';
 import { isHan, marked, plain, wordsOf } from './text.ts';
 
 const MOST = 8;
@@ -75,7 +75,7 @@ export function organizationHits(kind: OrganizationKind, list: OrganizationNames
     const shown = domain ?? (alias >= 0 ? organization.aliases![alias] : undefined);
     hits.push({
       key: `${kind} ${id}`,
-      to: { place: region, university: id },
+      to: { place: region, [ORGANIZATIONS.find((set) => set.kind === kind)!.part]: id },
       subject: { organization, kind },
       fit,
       weight,

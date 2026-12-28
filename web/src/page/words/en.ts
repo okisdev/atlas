@@ -49,8 +49,11 @@ export const en = {
   hotels: (total: number) => count(total, 'hotel', 'hotels'),
   stores: (total: number) => count(total, 'location', 'locations'),
   more: 'Show more',
-  university: 'University',
-  universities: (total: number) => count(total, 'university', 'universities'),
+  organization: { universities: 'University', hospitals: 'Hospital' },
+  organizations: {
+    universities: (total: number) => count(total, 'university', 'universities'),
+    hospitals: (total: number) => count(total, 'hospital', 'hospitals'),
+  },
   founded: 'Founded',
   regions: (total: number) => count(total, 'region', 'regions'),
 

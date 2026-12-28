@@ -18,6 +18,7 @@ Read a whole file once instead of asking for one entry at a time. The files chan
 - [SWIFT codes of a territory](https://atlas.harisfox.com/latest/catalog/bics/hk.json): one file per territory
 - [Calling codes](https://atlas.harisfox.com/latest/catalog/calling-codes.json): the territory of a phone number
 - [Universities of a territory](https://atlas.harisfox.com/latest/catalog/universities/hk.json): names in English and Chinese, domains and cities. `names.json` next to it holds every one
+- [Hospitals of a territory](https://atlas.harisfox.com/latest/catalog/hospitals/hk.json): the same for hospitals
 - [Stores of a chain](https://atlas.harisfox.com/latest/catalog/stores/shell/hk.json): addresses and positions, one file per brand and territory
 - [Phone numbers](https://atlas.harisfox.com/latest/numbers/index.json): the city and the carrier that a number was issued in and to, by its first digits. Keep the notice of the files with every copy
 - [Routing lists](https://atlas.harisfox.com/latest/manifest.json): every list for Surge and mihomo in order

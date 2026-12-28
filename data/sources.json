@@ -110,14 +110,14 @@
     "name": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
     "license": "CC0 1.0",
-    "use": "Chinese names and positions of universities, Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/, catalog/stations.json, and the emergency numbers, sockets and side of the road in catalog/territories.json.",
+    "use": "Chinese names and positions of universities and hospitals, Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/, catalog/stations.json, and the emergency numbers, sockets and side of the road in catalog/territories.json.",
     "reads": ["https://query.wikidata.org/"]
   },
   {
     "name": "Research Organization Registry",
     "url": "https://ror.org/about/",
     "license": "CC0 1.0",
-    "use": "The universities in catalog/universities/, with their names, domains and cities.",
+    "use": "The universities in catalog/universities/ and the hospitals in catalog/hospitals/, with their names, domains and cities.",
     "reads": ["https://api.github.com/repos/ror-community/ror-data/", "https://raw.githubusercontent.com/ror-community/ror-data/"]
   },
   {

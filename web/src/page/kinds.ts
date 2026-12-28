@@ -108,9 +108,13 @@ export const TRAVEL = KINDS.find(({ id }) => id === 'travel')!;
 export const AIRPORT = 'airport';
 /** Lists the stations of the directory next to the companies that run trains. */
 export const RAILWAY = 'railway';
-/** Lists the universities of the directory next to the brands that teach. */
+/** Lists the universities and hospitals of the directory next to the brands of the same type. `part` is their part of the address. */
 export const PUBLIC = KINDS.find(({ id }) => id === 'public')!;
-export const EDUCATION = 'education';
+export const ORGANIZATIONS = [
+  { kind: 'universities', part: 'university', type: 'education' },
+  { kind: 'hospitals', part: 'hospital', type: 'healthcare' },
+] as const;
+export type OrganizationSet = (typeof ORGANIZATIONS)[number];
 /** Catches every type that has no kind yet, so nothing in the catalog goes missing. */
 const OTHER: Kind = { id: 'other', types: [] };
 export const ALL_KINDS = [...KINDS, OTHER];

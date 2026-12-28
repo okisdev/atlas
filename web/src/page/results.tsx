@@ -1,10 +1,10 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { GraduationCapIcon, LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
+import { LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { Hit, Subject } from '../search/hit.ts';
 import { isHan } from '../search/text.ts';
 import { type About, aboutOf, cityMark, isTerritoryItself, numberText, placeName, typeName } from './directory.ts';
-import { AirportIcon, Flag, KindIcon, StationIcon } from './icons.tsx';
+import { AirportIcon, Flag, KindIcon, OrganizationIcon, StationIcon } from './icons.tsx';
 import { useWords } from './language.ts';
 import { Mark } from './mark.tsx';
 import { writtenName } from './number.tsx';
@@ -68,9 +68,9 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
   if ('organization' in subject) {
     const { organization } = subject;
     return {
-      icon: <GraduationCapIcon />,
+      icon: <OrganizationIcon kind={subject.kind} />,
       title: writtenName(organization, words),
-      what: words.university,
+      what: words.organization[subject.kind],
       where: place(organization.region),
     };
   }

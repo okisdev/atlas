@@ -167,7 +167,7 @@ export interface Store {
   position: [longitude: number, latitude: number];
 }
 
-/** A university of a territory. */
+/** A university or a hospital of a territory. */
 export interface Organization extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
   /** The last part of its ID in the Research Organization Registry. */
   id: string;
@@ -190,6 +190,7 @@ export interface Organization extends Pick<Names, 'name'>, Partial<Omit<Names, '
   brand?: string;
 }
 
+export type OrganizationKind = 'universities' | 'hospitals';
 /** What a search needs to know of an organization. */
 export type OrganizationNames = Pick<
   Organization,
@@ -280,8 +281,8 @@ export interface PageDirectory extends PageSubjects {
   hotels: Record<string, Record<string, number>>;
   /** How many stores each brand has in each place. */
   stores: Record<string, Record<string, number>>;
-  /** How many universities each place has. */
-  organizations: Record<'universities', Record<string, number>>;
+  /** How many universities and hospitals each place has. */
+  organizations: Record<OrganizationKind, Record<string, number>>;
   /** The brands of a group with hotels, by the brand that stands for the group. */
   groups: Record<string, string[]>;
   books: Record<string, number>;

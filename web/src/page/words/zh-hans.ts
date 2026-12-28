@@ -40,8 +40,11 @@ export const zhHans: Words = {
   hotels: (total) => `${number.format(total)} 家酒店`,
   stores: (total) => `${number.format(total)} 家门店`,
   more: '显示更多',
-  university: '大学',
-  universities: (total) => `${number.format(total)} 所大学`,
+  organization: { universities: '大学', hospitals: '医院' },
+  organizations: {
+    universities: (total) => `${number.format(total)} 所大学`,
+    hospitals: (total) => `${number.format(total)} 家医院`,
+  },
   founded: '创办',
   regions: (total) => `${number.format(total)} 个地区`,
 

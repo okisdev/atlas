@@ -8,6 +8,7 @@ import { isTerritory } from '../directory/territories.ts';
 import { download } from '../download.ts';
 import { kilometers } from '../networks/places.ts';
 import { data } from '../paths.ts';
+import type { OrganizationKind } from '../formats.ts';
 import type { RawOrganization } from '../organizations.ts';
 import { round } from './crawl.ts';
 
@@ -43,13 +44,21 @@ interface Kind {
   called: RegExp;
   not: RegExp;
 }
-export const kinds: Record<string, Kind> = {
+export const kinds: Record<OrganizationKind, Kind> = {
   universities: {
     type: 'education',
     root: 'Q38723',
     other: ['Q180958', 'Q1075106', 'Q2680291'],
     called: /^(the )?universi|\buniversi(ty|té|dade?|dad|tät|teit|tas|tet|ta|tà)$|\buniversity of\b|大学$|大學$/i,
     not: /hospital|press\b|librar|school district|high school|clinic|foundation|association|network|consortium|\bcent(er|re)\b|institute (of|for)|system$|college of|school of|faculty|department/i,
+  },
+  hospitals: {
+    type: 'healthcare',
+    root: 'Q16917',
+    other: ['Q1706476', 'Q60856723', 'Q2473971', 'Q6953133', 'Q64578911'],
+    called:
+      /\bhospitals?\b|\bh[oô]pital\b|\bospedale\b|\bkrankenhaus\b|\bklinikum\b|\bziekenhuis\b|\bsjukhus\b|\bsykehus\b|\bszpital\b|\bnemocnice\b|医院|醫院|病院|병원/i,
+    not: /association|federation|foundation|network|authority|trust\b|\bsystem\b|department|research|school|college|society|council|alliance|\bunit\b|group|division|laborator|hospitals\b|services|corporation|company|veterinary|animal/i,
   },
 };
 
@@ -153,7 +162,11 @@ export function entryOf(record: Registered, known: Known | undefined, kind: Kind
   const english = names.find(({ lang, types }) => lang === 'en' && types.includes('label')) ?? main;
   const meant = known?.classes.some((name) => classes.has(name)) ?? false;
   const said = names.some(({ value, types }) => types.includes('label') && kind.called.test(value));
-  if (!meant && !(said && !kind.not.test(names.map(({ value }) => value).join('\n')))) return;
+  if (
+    /veterinar|\banimal\b/i.test(main.value) ||
+    (!meant && !(said && !kind.not.test(names.map(({ value }) => value).join('\n'))))
+  )
+    return;
   const { country_code, lat, lng, name: city } = locations[0]?.geonames_details ?? {};
   const region = country_code?.toLowerCase();
   if (!region || !isTerritory(region)) return;

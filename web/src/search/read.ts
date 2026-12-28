@@ -1,4 +1,11 @@
-import type { Hotel, Institution, Organization, OrganizationNames, Store } from 'atlas-pipeline/formats';
+import type {
+  Hotel,
+  Institution,
+  Organization,
+  OrganizationKind,
+  OrganizationNames,
+  Store,
+} from 'atlas-pipeline/formats';
 import type { ReadTable } from '../lookup/tables.ts';
 
 const kept = new Map<string, Promise<unknown>>();
@@ -48,7 +55,6 @@ export const hotelsUnder = (brand: string) =>
 export const storesUnder = (brand: string, place: string) =>
   readFile<{ stores: Store[] }>(`catalog/stores/${brand}/${place}.json`).then(({ stores }) => stores);
 
-export type OrganizationKind = 'universities';
 export const organizationsAt = (kind: OrganizationKind, place: string) =>
   readFile<Record<string, Organization[]>>(`catalog/${kind}/${place}.json`).then((file) => file[kind]);
 export const organizationNames = (kind: OrganizationKind) =>
