@@ -19,7 +19,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=4A"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AMP": "ATSA"
+    }
   },
   "jetsmart": {
     "icao": [
@@ -28,7 +31,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JAP": "RED SMART"
+    }
   },
   "latam": {
     "iata": [
@@ -39,9 +45,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LP"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LP",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "LPE": "LANPERU"
+    },
+    "dot": [
+      "20188"
+    ]
   },
   "sky-airline": {
     "iata": [
@@ -52,9 +65,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=H8"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=H8",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "SKX": "SKY PERU"
+    },
+    "dot": [
+      "22102"
+    ]
   },
   "star-peru": {
     "iata": [
@@ -67,6 +87,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=2I"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SRU": "STAR-UP"
+    }
   }
 }

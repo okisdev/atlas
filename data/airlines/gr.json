@@ -6,11 +6,19 @@
     "icao": [
       "AEE"
     ],
+    "alliance": "star",
+    "hubs": [
+      "ATH"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A3"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A3",
+      "https://www.airnewzealand.com/star-alliance-aegean-airlines"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "AEE": "AEGEAN"
+    }
   },
   "air-mediterranean": {
     "iata": [
@@ -23,7 +31,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MV"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MAR": "HELLASMED"
+    }
   },
   "bluebird-airways": {
     "iata": [
@@ -36,7 +47,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BZ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BBG": "CANDIA BIRD"
+    }
   },
   "marathon-airlines": {
     "iata": [
@@ -49,7 +63,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=O8"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MTO": "MARATHON"
+    }
   },
   "olympic-air": {
     "iata": [
@@ -62,7 +79,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=OA"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "OAL": "OLYMPIC"
+    }
   },
   "panellenic-airlines": {
     "icao": [
@@ -71,7 +91,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RJB": "PANELLENIC"
+    }
   },
   "sky-express-gr": {
     "iata": [
@@ -84,6 +107,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SEH": "AIR CRETE"
+    }
   }
 }

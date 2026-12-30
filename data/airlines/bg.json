@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=8H"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BGH": "BALKAN HOLIDAYS"
+    }
   },
   "bul-air": {
     "iata": [
@@ -23,7 +26,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LB"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BVL": "BULGARY"
+    }
   },
   "bulgaria-air": {
     "iata": [
@@ -36,7 +42,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FB"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LZB": "FLYING BULGARIA"
+    }
   },
   "cargo-air-bg": {
     "cargo": true,
@@ -46,7 +55,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CGF": "CLEVER"
+    }
   },
   "compass-cargo-airlines": {
     "cargo": true,
@@ -60,7 +72,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ADZ": "MIGRATOR"
+    }
   },
   "electra-airways": {
     "iata": [
@@ -73,7 +88,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=3E"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EAF": "ELECTRA"
+    }
   },
   "european-air-charter": {
     "iata": [
@@ -86,7 +104,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=H6"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BUC": "EUROCHARTER"
+    }
   },
   "fly2sky": {
     "iata": [
@@ -99,7 +120,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=F6"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "VAW": "SOFIA JET"
+    }
   },
   "gp-aviation": {
     "iata": [
@@ -112,6 +136,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=IV"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "GPX": "IVORY"
+    }
   }
 }

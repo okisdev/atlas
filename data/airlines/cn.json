@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=AQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JYH": "TRANS JADE"
+    }
   },
   "air-changan": {
     "iata": [
@@ -23,7 +26,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=9H"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CGN": "CHANG AN"
+    }
   },
   "air-china": {
     "iata": [
@@ -32,11 +38,27 @@
     "icao": [
       "CCA"
     ],
+    "alliance": "star",
+    "hubs": [
+      "PEK"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CA"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CA",
+      "https://www.airnewzealand.com/star-alliance-air-china",
+      "https://m.airchina.com.cn/ac/c/invoke/cjwt%40pg",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CCA": "AIR CHINA"
+    },
+    "prefixes": [
+      "999"
+    ],
+    "dot": [
+      "19543"
+    ]
   },
   "air-china-cargo": {
     "cargo": true,
@@ -50,7 +72,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CA"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CAO": "AIRCHINA FREIGHT"
+    }
   },
   "air-guilin": {
     "iata": [
@@ -63,7 +88,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CGH": "WELKIN"
+    }
   },
   "air-travel": {
     "iata": [
@@ -76,7 +104,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=A6"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "OTC": "AIR TRAVEL"
+    }
   },
   "beijing-airlines": {
     "icao": [
@@ -85,7 +116,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BJN": "AIR JINGHUA"
+    }
   },
   "capital-airlines": {
     "iata": [
@@ -98,7 +132,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=JD"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CBJ": "CAPITAL JET"
+    }
   },
   "central-airlines": {
     "cargo": true,
@@ -112,7 +149,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=I9"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HLF": "HOMELAND"
+    }
   },
   "chengdu-airlines": {
     "iata": [
@@ -125,7 +165,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=EU"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "UEA": "UNITED EAGLE"
+    }
   },
   "china-cargo-airlines": {
     "cargo": true,
@@ -139,7 +182,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CK"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CKK": "CARGO KING"
+    }
   },
   "china-central-longhao-airlines": {
     "cargo": true,
@@ -153,7 +199,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GI"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LHA": "AIR CANTON"
+    }
   },
   "china-eastern": {
     "iata": [
@@ -162,11 +211,29 @@
     "icao": [
       "CES"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "PVG",
+      "SHA"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MU"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MU",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.klm.com/china-eastern-treedt-toe-tot-skyteam-en/",
+      "https://global.ceair.com/global/static/Announcement/TravelTips/dsGeneralCondition/chinaEasternLuggageRules/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CES": "CHINA EASTERN"
+    },
+    "prefixes": [
+      "781"
+    ],
+    "dot": [
+      "19958"
+    ]
   },
   "china-express-airlines": {
     "iata": [
@@ -179,7 +246,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=G5"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HXA": "CHINA EXPRESS"
+    }
   },
   "china-postal-airlines": {
     "cargo": true,
@@ -193,7 +263,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CF"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CYZ": "CHINA POST"
+    }
   },
   "china-southern": {
     "iata": [
@@ -205,9 +278,17 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CZ"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CZ",
+      "https://www.csair.com/cts-oss/MIGRATION_RESOURCE/cts-products/group1/M00/0D/DF/rBtJFGdubOmAFGh1AA05TqhYuWw870.pdf#page=3"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CSN": "CHINA SOUTHERN",
+      "CSG": "SOUTHERN CARGO"
+    },
+    "prefixes": [
+      "784"
+    ]
   },
   "china-united-airlines": {
     "iata": [
@@ -220,7 +301,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=KN"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CUA": "CHINA UNITED"
+    }
   },
   "chongqing-airlines": {
     "iata": [
@@ -233,7 +317,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=OQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CQN": "CHONG QING"
+    }
   },
   "colorful-guizhou-airlines": {
     "iata": [
@@ -246,7 +333,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CGZ": "COLORFUL"
+    }
   },
   "dalian-airlines": {
     "icao": [
@@ -255,7 +345,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CCD": "XIANGJIAN"
+    }
   },
   "donghai-airlines": {
     "iata": [
@@ -268,7 +361,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=DZ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EPA": "DONGHAI AIR"
+    }
   },
   "fuzhou-airlines": {
     "iata": [
@@ -281,7 +377,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FU"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FZA": "STRAIT AIR"
+    }
   },
   "genghis-khan-airlines": {
     "iata": [
@@ -294,7 +393,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=9D"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NMG": "TIANJIAO AIR"
+    }
   },
   "grand-china-air": {
     "iata": [
@@ -307,7 +409,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CN"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "GDC": "GRAND CHINA"
+    }
   },
   "gx-airlines": {
     "iata": [
@@ -320,7 +425,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GX"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CBG": "GREEN CITY"
+    }
   },
   "hainan-airlines": {
     "iata": [
@@ -329,11 +437,27 @@
     "icao": [
       "CHH"
     ],
+    "prefixes": [
+      "880"
+    ],
+    "hubs": [
+      "HAK",
+      "PEK"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HU"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HU",
+      "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?LANGUAGE=GB&COUNTRY_SITE=INT&SITE=CBHZCBHZ&PAGE=GCIC",
+      "https://www.hainanairlines.com/HUPortal/dyn/portal/DisplayPage?LANGUAGE=GB&COUNTRY_SITE=INT&SITE=CBHZCBHZ&PAGE=ITRA",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CHH": "HAINAN"
+    },
+    "dot": [
+      "21271"
+    ]
   },
   "hebei-airlines": {
     "iata": [
@@ -346,7 +470,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=NS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HBH": "HEBEI AIR"
+    }
   },
   "jiangsu-jd-cargo-airlines": {
     "cargo": true,
@@ -360,7 +487,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=JG"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JDL": "JINGDONG"
+    }
   },
   "jiangxi-air": {
     "iata": [
@@ -373,7 +503,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=RY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CJX": "AIR CRANE"
+    }
   },
   "juneyao": {
     "iata": [
@@ -386,7 +519,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HO"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "DKH": "AIR JUNEYAO"
+    }
   },
   "kunming-airlines": {
     "iata": [
@@ -399,7 +535,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=KY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KNA": "KUNMING AIR"
+    }
   },
   "longjiang-airlines": {
     "iata": [
@@ -412,7 +551,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SNG": "SNOW EAGLE"
+    }
   },
   "loong-air": {
     "iata": [
@@ -425,7 +567,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CDC": "LOONG AIR"
+    }
   },
   "lucky-air": {
     "iata": [
@@ -438,7 +583,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=8L"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LKE": "LUCKY AIR"
+    }
   },
   "north-western-cargo-international-airlines": {
     "cargo": true,
@@ -452,7 +600,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CO"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CNW": "TANG"
+    }
   },
   "okay-airways": {
     "iata": [
@@ -465,7 +616,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BK"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "OKA": "OKAYJET"
+    }
   },
   "qingdao-airlines": {
     "iata": [
@@ -478,7 +632,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QW"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "QDA": "SKY LEGEND"
+    }
   },
   "ruili-airlines": {
     "iata": [
@@ -491,7 +648,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=DR"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RLH": "SENDI"
+    }
   },
   "sf-airlines": {
     "cargo": true,
@@ -505,7 +665,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=O3"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CSS": "SHUN FENG"
+    }
   },
   "shandong-airlines": {
     "iata": [
@@ -518,7 +681,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SC"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CDG": "SHANDONG"
+    }
   },
   "shanghai-airlines": {
     "iata": [
@@ -531,7 +697,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FM"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CSH": "SHANGHAI AIR"
+    }
   },
   "shenzhen-airlines": {
     "iata": [
@@ -540,11 +709,20 @@
     "icao": [
       "CSZ"
     ],
+    "alliance": "star",
+    "hubs": [
+      "SZX",
+      "CAN"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZH"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZH",
+      "https://www.airnewzealand.com/star-alliance-shenzhen-airlines"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CSZ": "SHENZHEN AIR"
+    }
   },
   "sichuan-airlines": {
     "iata": [
@@ -555,9 +733,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3U"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=3U",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CSC": "SI CHUAN"
+    },
+    "dot": [
+      "21557"
+    ]
   },
   "spring-airlines": {
     "iata": [
@@ -570,7 +755,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=9C"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CQH": "AIR SPRING"
+    }
   },
   "suparna-airlines": {
     "iata": [
@@ -583,7 +771,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=Y8"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "YZR": "YANGTZE RIVER"
+    }
   },
   "tianjin-air-cargo": {
     "cargo": true,
@@ -597,7 +788,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CTJ": "TIANJIN CARGO"
+    }
   },
   "tianjin-airlines": {
     "iata": [
@@ -610,7 +804,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "GCR": "BO HAI"
+    }
   },
   "tibet-airlines": {
     "iata": [
@@ -623,7 +820,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TV"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TBA": "TIBET"
+    }
   },
   "urumqi-air": {
     "iata": [
@@ -636,7 +836,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=UQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CUH": "LOULAN"
+    }
   },
   "west-air": {
     "iata": [
@@ -649,7 +852,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=PN"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CHB": "WEST CHINA"
+    }
   },
   "xiamen-air": {
     "iata": [
@@ -658,11 +864,26 @@
     "icao": [
       "CXA"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "XMN",
+      "FOC",
+      "HGH"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MF"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MF",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.klm.com/skyteam-welcomes-xiamen-airlines-en/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CXA": "XIAMEN AIR"
+    },
+    "dot": [
+      "21770"
+    ]
   },
   "yto-cargo-airlines": {
     "cargo": true,
@@ -676,6 +897,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=YG"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HYT": "QUICK AIR"
+    }
   }
 }

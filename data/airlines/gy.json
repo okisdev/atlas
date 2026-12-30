@@ -6,7 +6,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ROR": "RORAIMA"
+    }
   },
   "trans-guyana-airways": {
     "icao": [
@@ -15,6 +18,9 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TGY": "TRANS GUYANA"
+    }
   }
 }

@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=XK"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CCM": "CORSICA"
+    }
   },
   "air-france": {
     "iata": [
@@ -21,12 +24,30 @@
       "AFR",
       "HOP"
     ],
+    "prefixes": [
+      "057"
+    ],
+    "alliance": "skyteam",
+    "hubs": [
+      "CDG"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=AF",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A5"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A5",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.klm.com/klm-air-france-and-virgin-atlantic-launch-codeshare-partnership/",
+      "https://www.bluebiz.com/en/service-centre/travel-agents/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "AFR": "AIRFRANS",
+      "HOP": "AIR HOP"
+    },
+    "dot": [
+      "19532"
+    ]
   },
   "airbus-transport-international": {
     "cargo": true,
@@ -40,7 +61,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=4Y"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BGA": "BELOUGA"
+    }
   },
   "amelia-fr": {
     "iata": [
@@ -53,7 +77,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=8R"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AIA": "AMELIA"
+    }
   },
   "asl-airlines": {
     "iata": [
@@ -66,7 +93,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=5O"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FPO": "FRENCH POST"
+    }
   },
   "chalair-aviation": {
     "iata": [
@@ -79,7 +109,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CE"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CLG": "CHALLAIR"
+    }
   },
   "cma-cgm-air-cargo": {
     "cargo": true,
@@ -93,7 +126,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=2C"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CMA": "FRENCH CARGO"
+    }
   },
   "corsair-air": {
     "iata": [
@@ -106,7 +142,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CRL": "CORSAIR"
+    }
   },
   "finistair": {
     "icao": [
@@ -115,7 +154,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FTR": "FINISTAIR"
+    }
   },
   "french-bee": {
     "iata": [
@@ -128,7 +170,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BF"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FBU": "FRENCH BEE"
+    }
   },
   "la-compagnie": {
     "iata": [
@@ -139,9 +184,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=B0"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=B0",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "DJT": "DREAMJET"
+    },
+    "dot": [
+      "21626"
+    ]
   },
   "transavia": {
     "iata": [
@@ -154,7 +206,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TO"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TVF": "FRANCE SOLEIL"
+    }
   },
   "twin-jet": {
     "iata": [
@@ -167,6 +222,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=T7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TJT": "TWINJET"
+    }
   }
 }

@@ -66,8 +66,41 @@ export interface Airline {
   cargo?: true;
   iata: string[];
   icao: string[];
+  callsigns?: Record<string, string>;
+  prefixes?: string[];
+  dot?: string[];
+  alliance?: 'oneworld' | 'star' | 'skyteam';
+  hubs?: string[];
   sources: string[];
   checked: string;
+}
+export interface Leg {
+  id: string;
+  region: string;
+  from: string;
+  to: string;
+}
+
+export interface Flight extends Leg {
+  number: string;
+  shares?: string[];
+  itinerary?: string[];
+  departure?: string;
+  arrival?: string;
+  start: string;
+  end: string;
+  /** ISO weekdays, Monday first. Absent for a single date. */
+  days?: string;
+}
+
+export type FlightFeed = { start: string; end: string } & (
+  | { source: 'hk' | 'tw' | 'tpe'; flights: Flight[] }
+  | { source: 'us'; flights: (Leg & { count: number })[] }
+);
+
+export interface FlightCatalog {
+  notice: string;
+  feeds: FlightFeed[];
 }
 export type EmergencyService = 'police' | 'ambulance' | 'fire';
 export interface Territory {
@@ -278,6 +311,7 @@ type WithoutEvidence<Entry> = Entry extends unknown ? Omit<Entry, Evidence> : ne
 
 /** What the page loads. It is not published. */
 export interface PageDirectory extends PageSubjects {
+  flightLegs: number;
   types: Record<string, Names>;
   brands: PageBrand[];
   /** How many SWIFT codes each place has. */

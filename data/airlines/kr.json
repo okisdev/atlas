@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=RF"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EOK": "AEROHANGUK"
+    }
   },
   "air-busan": {
     "iata": [
@@ -23,7 +26,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BX"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ABL": "AIR BUSAN"
+    }
   },
   "air-premia": {
     "iata": [
@@ -34,9 +40,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YP"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YP",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "APZ": "AIR PREMIA"
+    },
+    "dot": [
+      "22136"
+    ]
   },
   "air-seoul": {
     "iata": [
@@ -49,7 +62,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=RS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ASV": "AIR SEOUL"
+    }
   },
   "airzeta": {
     "cargo": true,
@@ -63,7 +79,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=KJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AIH": "AIR INCHEON"
+    }
   },
   "eastar-jet": {
     "iata": [
@@ -76,7 +95,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZE"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ESR": "EASTARJET"
+    }
   },
   "jeju-air": {
     "iata": [
@@ -87,9 +109,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7C"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=7C",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "JJA": "JEJU AIR"
+    },
+    "dot": [
+      "21592"
+    ]
   },
   "jin-air": {
     "iata": [
@@ -100,9 +129,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LJ"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LJ",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "JNA": "JIN AIR"
+    },
+    "dot": [
+      "21416"
+    ]
   },
   "korean-air": {
     "iata": [
@@ -111,11 +147,28 @@
     "icao": [
       "KAL"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "ICN"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KE"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KE",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.delta.com/delta-korean-air-strengthen-partnerships-westjet",
+      "https://www.koreanair.com/contents/plan-your-travel/service-by-class/first/before-boarding",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "KAL": "KOREANAIR"
+    },
+    "prefixes": [
+      "180"
+    ],
+    "dot": [
+      "19550"
+    ]
   },
   "parata-air": {
     "iata": [
@@ -128,7 +181,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WE"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PTA": "PARATA AIR"
+    }
   },
   "sum-air": {
     "iata": [
@@ -141,7 +197,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=XU"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "XUM": "AWESUMAIR"
+    }
   },
   "tway": {
     "iata": [
@@ -154,6 +213,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TW"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TWB": "TEEWAY"
+    }
   }
 }

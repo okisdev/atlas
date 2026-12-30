@@ -15,6 +15,7 @@
     "refresh:organizations": "node pipeline/src/refresh/organizations.ts",
     "refresh:stations": "node pipeline/src/refresh/stations.ts",
     "refresh:stores": "node pipeline/src/refresh/stores.ts",
+    "refresh:flights": "node pipeline/src/refresh/flights.ts",
     "review:carriers": "node pipeline/src/refresh/carriers.ts",
     "review:airlines": "node pipeline/src/refresh/airlines.ts",
     "review:airports": "node pipeline/src/refresh/airports.ts",

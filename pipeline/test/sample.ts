@@ -33,6 +33,7 @@ export function load(files: Files) {
       'stations',
       'icons',
       'generated/bics',
+      'generated/flights',
       'generated/networks/countries',
       'generated/networks/services',
       'routing/services',

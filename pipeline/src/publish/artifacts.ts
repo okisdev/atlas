@@ -2,7 +2,7 @@ import { renderContacts } from './contacts.ts';
 import { renderNotice } from './notice.ts';
 import type { Icon } from '../directory/icons.ts';
 import { callingCodes } from '../directory/phones.ts';
-import type { Brand, Owner, Service } from '../formats.ts';
+import type { Brand, FlightCatalog, Owner, Service } from '../formats.ts';
 import type { Source } from '../load.ts';
 import { networkFile } from '../networks/ranges.ts';
 import type { List } from '../routing/lists.ts';
@@ -28,7 +28,7 @@ const catalogEntry =
     ...rest,
   });
 
-export function buildArtifacts({ upstreams, directory, routing, subjects, bics, hotels, networks }: Source) {
+export function buildArtifacts({ upstreams, directory, routing, subjects, flights, bics, hotels, networks }: Source) {
   const files = new Map<string, string | Buffer>();
   const lists: ListEntry[] = [];
   for (const list of routing.lists) {
@@ -83,6 +83,14 @@ export function buildArtifacts({ upstreams, directory, routing, subjects, bics, 
     );
   }
   for (const [brand, entries] of hotels) files.set(`catalog/hotels/${brand}.json`, json({ hotels: entries }));
+  const flightNotice = upstreams
+    .filter(({ use }) => use.includes('catalog/flights.json'))
+    .map(({ name, url, license }) => [name, url, license].join('\n'))
+    .join('\n\n');
+  files.set(
+    'catalog/flights.json',
+    JSON.stringify({ notice: flightNotice, feeds: flights } satisfies FlightCatalog) + '\n',
+  );
   files.set('catalog/calling-codes.json', json({ callingCodes: callingCodes() }));
   for (const { path, content } of icons.values()) files.set(path, content);
   for (const [path, content] of renderContacts(directory)) files.set(path, content);

@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=JK"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ACL": "ADMIRE"
+    }
   },
   "aerosucre": {
     "cargo": true,
@@ -24,7 +27,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=A4"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KRE": "AEROSUCRE"
+    }
   },
   "avianca": {
     "iata": [
@@ -35,12 +41,25 @@
       "AVA",
       "AVR"
     ],
+    "alliance": "star",
+    "hubs": [
+      "BOG"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=AV",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EX"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EX",
+      "https://www.airnewzealand.com/star-alliance-avianca",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "AVA": "AVIANCA",
+      "AVR": "AVAEXPRESS"
+    },
+    "dot": [
+      "19537"
+    ]
   },
   "avianca-cargo": {
     "cargo": true,
@@ -54,7 +73,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TPA": "TAMPA"
+    }
   },
   "clic-air": {
     "iata": [
@@ -76,7 +98,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JEC": "JETROCK"
+    }
   },
   "latam": {
     "iata": [
@@ -87,9 +112,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4C"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4C",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ARE": "LAN COLOMBIA"
+    },
+    "dot": [
+      "21463"
+    ]
   },
   "latam-cargo": {
     "cargo": true,
@@ -103,7 +135,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=L7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LAE": "LANCO"
+    }
   },
   "satena": {
     "iata": [
@@ -116,7 +151,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=9R"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NSE": "SATENA"
+    }
   },
   "searca": {
     "icao": [
@@ -125,7 +163,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SRC": "SEARCA"
+    }
   },
   "wingo": {
     "iata": [
@@ -138,6 +179,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=P5"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RPB": "AEROREPUBLICA"
+    }
   }
 }

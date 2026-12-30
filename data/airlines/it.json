@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=XZ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AEZ": "AEROITALIA"
+    }
   },
   "air-dolomiti": {
     "iata": [
@@ -23,7 +26,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=EN"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "DLA": "DOLOMITI"
+    }
   },
   "cargolux": {
     "cargo": true,
@@ -37,7 +43,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=C8"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ICV": "CARGOLUX ITALIA"
+    }
   },
   "ita-airways": {
     "iata": [
@@ -46,11 +55,23 @@
     "icao": [
       "ITY"
     ],
+    "alliance": "star",
+    "hubs": [
+      "FCO"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AZ"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AZ",
+      "https://www.airnewzealand.com/star-alliance-ita-airways",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ITY": "ITARROW"
+    },
+    "dot": [
+      "19539"
+    ]
   },
   "msc-air-cargo": {
     "cargo": true,
@@ -64,7 +85,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CP"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LSI": "POSEIDON"
+    }
   },
   "neos": {
     "iata": [
@@ -75,9 +99,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NO"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NO",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "NOS": "MOONFLOWER"
+    },
+    "dot": [
+      "22079"
+    ]
   },
   "poste-air-cargo": {
     "cargo": true,
@@ -91,7 +122,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=M4"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MSA": "MISTRAL WINGS"
+    }
   },
   "sky-alps": {
     "iata": [
@@ -104,6 +138,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SWU": "SKYALPS"
+    }
   }
 }

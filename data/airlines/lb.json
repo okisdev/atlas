@@ -6,10 +6,19 @@
     "icao": [
       "MEA"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "BEY"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ME"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ME",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.klm.com/middle-east-airlines-treedt-toe-tot-skyteam-en/"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "MEA": "CEDAR JET"
+    }
   }
 }

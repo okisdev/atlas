@@ -6,7 +6,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ATM": "AIRTAS"
+    }
   },
   "airnorth": {
     "iata": [
@@ -19,7 +22,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TL"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ANO": "TOPEND"
+    }
   },
   "alliance-airlines-au": {
     "iata": [
@@ -32,7 +38,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "UTY": "UNITY"
+    }
   },
   "asl-airlines-australia": {
     "cargo": true,
@@ -46,7 +55,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=PH"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PHA": "PARSEC"
+    }
   },
   "flypelican": {
     "iata": [
@@ -68,7 +80,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=OI"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HND": "HINTERLAND"
+    }
   },
   "jetstar": {
     "iata": [
@@ -81,7 +96,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=JQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JST": "JETSTAR"
+    }
   },
   "link-airways": {
     "iata": [
@@ -103,7 +121,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WO"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JTE": "JETEX"
+    }
   },
   "nexus-airlines": {
     "iata": [
@@ -121,7 +142,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PFY": "PELFLIGHT"
+    }
   },
   "qantas": {
     "iata": [
@@ -133,12 +157,31 @@
       "QLK",
       "EFA"
     ],
+    "prefixes": [
+      "081"
+    ],
+    "alliance": "oneworld",
+    "hubs": [
+      "SYD"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QF",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QE"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QE",
+      "https://www.oneworld.com/members/qantas",
+      "https://www.airnewzealand.com/co-operation-partners-qantas",
+      "https://www.westjet.com/en-ca/rewards/partner-airlines/qantas-airways",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "QFA": "QANTAS",
+      "QLK": "Q LINK",
+      "EFA": "EXPRESS FREIGHT"
+    },
+    "dot": [
+      "19566"
+    ]
   },
   "rex-airlines": {
     "iata": [
@@ -192,7 +235,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TMN": "TASMAN"
+    }
   },
   "virgin-australia": {
     "iata": [
@@ -205,6 +251,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=VA"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "VOZ": "VELOCITY"
+    }
   }
 }

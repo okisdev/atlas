@@ -6,7 +6,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BAV": "BAMBOO"
+    }
   },
   "pacific-airlines": {
     "iata": [
@@ -19,7 +22,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BL"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PIC": "PACIFIC AIRLINES"
+    }
   },
   "sun-phuquoc-airways": {
     "iata": [
@@ -32,7 +38,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=9G"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SPQ": "SUN LUX"
+    }
   },
   "vasco": {
     "iata": [
@@ -45,7 +54,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=0V"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "VFC": "VASCO AIR"
+    }
   },
   "vietjet": {
     "iata": [
@@ -58,7 +70,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=VJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "VJC": "VIETJETAIR"
+    }
   },
   "vietnam-airlines": {
     "iata": [
@@ -67,11 +82,22 @@
     "icao": [
       "HVN"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "HAN",
+      "SGN"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VN"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VN",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://www.sasgroup.net/newsroom/press-releases/2025/scandinavian-airlines-and-vietnam-airlines-enter-codeshare-partnership/",
+      "https://www.sasgroup.net/newsroom/press-releases/2025/sas-and-vietnam-airlines-expand-codeshare-partnership-with-new-routes/"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "HVN": "VIET NAM AIRLINES"
+    }
   },
   "vietravel-airlines": {
     "iata": [
@@ -84,6 +110,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=VU"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "VAG": "VIETRAVEL AIR"
+    }
   }
 }

@@ -6,7 +6,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "GUE": "AERO GUERRERO"
+    }
   },
   "aeromexico": {
     "iata": [
@@ -17,12 +20,27 @@
       "AMX",
       "SLI"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "MEX"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=AM",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5D"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=5D",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://www.sasgroup.net/newsroom/press-releases/2025/sas-and-aeromexico-expand-partnership-with-new-codeshare-agreement/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "AMX": "AEROMEXICO",
+      "SLI": "COSTERA"
+    },
+    "dot": [
+      "19534",
+      "20250"
+    ]
   },
   "aeronaves-tsm": {
     "cargo": true,
@@ -32,7 +50,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "VTM": "AERONAVES TSM"
+    }
   },
   "aerus": {
     "iata": [
@@ -45,7 +66,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZV"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RFD": "RAFILHER"
+    }
   },
   "avianca-cargo": {
     "cargo": true,
@@ -59,7 +83,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=6R"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TNO": "AEROUNION"
+    }
   },
   "awesome-cargo": {
     "cargo": true,
@@ -73,7 +100,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=A7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "WIN": "TEME AIRLINES"
+    }
   },
   "estafeta-carga-aerea": {
     "cargo": true,
@@ -87,7 +117,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=E7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ESF": "ESTAFETA"
+    }
   },
   "mas-air": {
     "cargo": true,
@@ -101,7 +134,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=M7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MAA": "MAS CARGA"
+    }
   },
   "mayair": {
     "icao": [
@@ -110,7 +146,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MYI": "MAYAIR"
+    }
   },
   "mexicana": {
     "iata": [
@@ -123,7 +162,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=XN"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MXA": "MEXICANA"
+    }
   },
   "tar-mx": {
     "iata": [
@@ -136,7 +178,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=YQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LCT": "CONEXION LINK"
+    }
   },
   "viva-mx": {
     "iata": [
@@ -147,9 +192,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VB"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VB",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "VIV": "AEROENLACES"
+    },
+    "dot": [
+      "21342"
+    ]
   },
   "volaris": {
     "iata": [
@@ -160,8 +212,15 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Y4"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Y4",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "VOI": "VOLARIS"
+    },
+    "dot": [
+      "21351"
+    ]
   }
 }

@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HD"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ADO": "AIR DO"
+    }
   },
   "amakusa-airlines": {
     "iata": [
@@ -23,7 +26,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MZ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AHX": "AMAKUSA AIR"
+    }
   },
   "ana": {
     "iata": [
@@ -32,11 +38,30 @@
     "icao": [
       "ANA"
     ],
+    "alliance": "star",
+    "hubs": [
+      "HND",
+      "NRT",
+      "KIX",
+      "ITM"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NH"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NH",
+      "https://www.airnewzealand.com/star-alliance-ana",
+      "https://cad.www.ana.co.jp/en/jp/guide/amc/upgrade/international/application/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ANA": "ALL NIPPON"
+    },
+    "prefixes": [
+      "205"
+    ],
+    "dot": [
+      "19791"
+    ]
   },
   "ana-wings": {
     "iata": [
@@ -49,7 +74,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=EH"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AKX": "ALFA WING"
+    }
   },
   "fuji-dream-airlines": {
     "iata": [
@@ -62,7 +90,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=JH"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FDA": "FUJI DREAM"
+    }
   },
   "hokkaido-air-system": {
     "icao": [
@@ -71,7 +102,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NTH": "NORTH AIR"
+    }
   },
   "ibex-airlines": {
     "iata": [
@@ -84,7 +118,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FW"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "IBX": "IBEX"
+    }
   },
   "jal": {
     "iata": [
@@ -93,11 +130,28 @@
     "icao": [
       "JAL"
     ],
+    "alliance": "oneworld",
+    "hubs": [
+      "HND",
+      "NRT"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JL"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JL",
+      "https://www.oneworld.com/members/japan-airlines",
+      "https://www.jal.co.jp/jp/en/inter/airport/service/db/info.html",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "JAL": "JAPANAIR"
+    },
+    "prefixes": [
+      "131"
+    ],
+    "dot": [
+      "19548"
+    ]
   },
   "japan-air-commuter": {
     "icao": [
@@ -106,7 +160,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JAC": "COMMUTER"
+    }
   },
   "japan-transocean-air": {
     "iata": [
@@ -115,11 +172,18 @@
     "icao": [
       "JTA"
     ],
+    "hubs": [
+      "OKA"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NU"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NU",
+      "https://www.oneworld.com/members/japan-airlines"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "JTA": "JAI OCEAN"
+    }
   },
   "jetstar": {
     "iata": [
@@ -132,7 +196,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GK"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JJP": "ORANGE LINER"
+    }
   },
   "new-japan-aviation": {
     "icao": [
@@ -141,7 +208,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NJA": "SHIN NIHON"
+    }
   },
   "nippon-cargo-airlines": {
     "cargo": true,
@@ -155,7 +225,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=KZ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NCA": "NIPPON CARGO"
+    }
   },
   "oriental-air-bridge": {
     "iata": [
@@ -168,7 +241,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=OC"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ORC": "ORIENTAL BRIDGE"
+    }
   },
   "peach": {
     "iata": [
@@ -181,7 +257,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MM"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "APJ": "AIR PEACH"
+    }
   },
   "skymark": {
     "iata": [
@@ -194,7 +273,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BC"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SKY": "SKYMARK"
+    }
   },
   "solaseed-air": {
     "iata": [
@@ -207,7 +289,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=6J"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SNJ": "NEWSKY"
+    }
   },
   "spring-japan": {
     "iata": [
@@ -220,7 +305,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=IJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SJO": "JEY SPRING"
+    }
   },
   "starflyer": {
     "iata": [
@@ -233,7 +321,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=7G"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SFJ": "STARFLYER"
+    }
   },
   "toki-air": {
     "iata": [
@@ -253,8 +344,15 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZG"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZG",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "TZP": "ZIPPY"
+    },
+    "dot": [
+      "22069"
+    ]
   }
 }

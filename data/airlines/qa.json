@@ -6,11 +6,24 @@
     "icao": [
       "QTR"
     ],
+    "alliance": "oneworld",
+    "hubs": [
+      "DOH"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QR"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QR",
+      "https://www.oneworld.com/members/qatar-airways",
+      "https://www.oneworld.com/news/qatar-airways-joins-oneworld",
+      "https://www.qatarairways.com/en/help.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "QTR": "QATARI"
+    },
+    "prefixes": [
+      "157"
+    ]
   },
   "qatar-airways-cargo": {
     "cargo": true,

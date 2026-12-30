@@ -6,7 +6,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PNX": "SPINNER"
+    }
   },
   "corendon-airlines": {
     "iata": [
@@ -19,7 +22,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CD"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CND": "DUTCH CORENDON"
+    }
   },
   "klm": {
     "iata": [
@@ -30,12 +36,30 @@
       "KLM",
       "KLC"
     ],
+    "prefixes": [
+      "074"
+    ],
+    "alliance": "skyteam",
+    "hubs": [
+      "AMS"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=KL",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WA"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WA",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.klm.com/klm-air-france-and-virgin-atlantic-launch-codeshare-partnership/",
+      "https://www.bluebiz.com/en/service-centre/travel-agents/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "KLM": "KLM",
+      "KLC": "CITY"
+    },
+    "dot": [
+      "19551"
+    ]
   },
   "martinair": {
     "cargo": true,
@@ -49,7 +73,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MP"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MPH": "MARTINAIR"
+    }
   },
   "transavia": {
     "iata": [
@@ -62,7 +89,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HV"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TRA": "TRANSAVIA"
+    }
   },
   "tui-fly-netherlands": {
     "iata": [
@@ -75,6 +105,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=OR"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TFL": "ORANGE"
+    }
   }
 }

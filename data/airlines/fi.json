@@ -6,11 +6,27 @@
     "icao": [
       "FIN"
     ],
+    "prefixes": [
+      "105"
+    ],
+    "alliance": "oneworld",
+    "hubs": [
+      "HEL"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AY"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AY",
+      "https://www.oneworld.com/members/finnair",
+      "https://www.finnair.com/en/customer-care-and-contact-information/contact-and-request-forms/order-a-vat-receipt",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "FIN": "FINNAIR"
+    },
+    "dot": [
+      "19538"
+    ]
   },
   "nordic-regional-airlines": {
     "iata": [
@@ -23,6 +39,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=N7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FCM": "FINNCOMM"
+    }
   }
 }

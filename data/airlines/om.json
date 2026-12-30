@@ -6,11 +6,20 @@
     "icao": [
       "OMA"
     ],
+    "alliance": "oneworld",
+    "hubs": [
+      "MCT"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WY"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WY",
+      "https://www.oneworld.com/members/oman-air",
+      "https://www.muscatairport.co.om/en/operating-airlines"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "OMA": "OMAN AIR"
+    }
   },
   "salamair": {
     "iata": [
@@ -23,6 +32,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=OV"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "OMS": "MAZOON"
+    }
   }
 }

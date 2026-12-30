@@ -7,11 +7,25 @@
       "AEA",
       "OVA"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "MAD"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UX"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UX",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://www.sasgroup.net/newsroom/press-releases/2025/sas-and-air-europa-expand-global-reach-through-new-codeshare-agreement/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "AEA": "EUROPA",
+      "OVA": "AERONOVA"
+    },
+    "dot": [
+      "20119"
+    ]
   },
   "air-nostrum": {
     "iata": [
@@ -24,7 +38,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=YW"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ANE": "NOSTRU AIR"
+    }
   },
   "binter-canarias": {
     "iata": [
@@ -38,7 +55,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=NT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "IBB": "BINTER"
+    }
   },
   "canaryfly": {
     "iata": [
@@ -51,7 +71,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=PM"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CNF": "CANARY"
+    }
   },
   "cygnus-air": {
     "cargo": true,
@@ -61,7 +84,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RGN": "CYGNUS AIR"
+    }
   },
   "iberia": {
     "iata": [
@@ -70,11 +96,23 @@
     "icao": [
       "IBE"
     ],
+    "alliance": "oneworld",
+    "hubs": [
+      "MAD"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IB"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=IB",
+      "https://www.oneworld.com/members/iberia",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "IBE": "IBERIA"
+    },
+    "dot": [
+      "19547"
+    ]
   },
   "iberia-express": {
     "iata": [
@@ -83,11 +121,18 @@
     "icao": [
       "IBS"
     ],
+    "hubs": [
+      "MAD"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=I2"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=I2",
+      "https://www.oneworld.com/members/iberia"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "IBS": "IBEREXPRES"
+    }
   },
   "iberojet": {
     "iata": [
@@ -100,7 +145,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=E9"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EVE": "EVELOP"
+    }
   },
   "level": {
     "iata": [
@@ -111,9 +159,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LL"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LL",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "LVL": "DALI"
+    },
+    "dot": [
+      "22156"
+    ]
   },
   "privilege-style": {
     "iata": [
@@ -126,7 +181,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=P6"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PVG": "PRIVILEGE"
+    }
   },
   "swiftair": {
     "iata": [
@@ -139,7 +197,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SWT": "SWIFT"
+    }
   },
   "volotea": {
     "iata": [
@@ -152,7 +213,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=V7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "VOE": "VOLOTEA"
+    }
   },
   "vueling": {
     "iata": [
@@ -165,7 +229,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=VY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "VLG": "VUELING"
+    }
   },
   "wamos-air": {
     "iata": [
@@ -178,7 +245,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=EB"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PLM": "PULLMAN"
+    }
   },
   "world2fly": {
     "iata": [
@@ -191,6 +261,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=2W"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "WFL": "BLUE WORLD"
+    }
   }
 }

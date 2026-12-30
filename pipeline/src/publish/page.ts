@@ -23,7 +23,7 @@ function withoutEvidence<Entry extends object>(entry: Entry) {
 
 /** What the map loads: the directory without its evidence, and how much each published file holds. */
 export function buildPage(
-  { directory, subjects, bics, hotels, organizations, stations, routing }: Source,
+  { directory, subjects, flights, bics, hotels, organizations, stations, routing }: Source,
   stores: Stores,
   files: Map<string, string | Buffer>,
 ): PageDirectory {
@@ -74,6 +74,9 @@ export function buildPage(
   for (const { id, owner } of directory.brands) if (owner && hotels.has(id)) (groups[owner] ??= []).push(id);
 
   return {
+    flightLegs: new Set(
+      flights.flatMap((feed) => feed.flights.map(({ id, region, from, to }) => [id, region, from, to].join(' '))),
+    ).size,
     types: Object.fromEntries(directory.types.map(({ id, name, zh, zhHant }) => [id, { name, zh, zhHant }])),
     brands: directory.brands.map(({ id, name, zh, zhHant, aliases, domains, type, about, icon, phones, regions }) => {
       const placed = routing.placements.get(id)?.region;

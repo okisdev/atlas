@@ -68,8 +68,50 @@
     "name": "FAA Order JO 7340.2, company designators",
     "url": "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
     "license": "Public domain, work of the United States government",
-    "use": "The ICAO codes in catalog/airlines.json were checked against it.",
+    "use": "ICAO codes and telephony designators in catalog/airlines.json.",
     "reads": ["https://www.faa.gov/air_traffic/publications/atpubs/"]
+  },
+  {
+    "name": "U.S. Bureau of Transportation Statistics, Airline ID lookup",
+    "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ",
+    "license": "Public domain, work of the United States government",
+    "use": "The reporting carrier identifiers in catalog/airlines.json and their matches in catalog/flights.json.",
+    "reads": []
+  },
+  {
+    "name": "U.S. Bureau of Transportation Statistics, T-100 International Segment (All Carriers)",
+    "url": "https://www.transtats.bts.gov/Fields.asp?gnoyr_VQ=FJE",
+    "license": "Public domain, work of the United States government",
+    "use": "Monthly counts of scheduled international passenger departures performed in catalog/flights.json.",
+    "reads": ["https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FJE"]
+  },
+  {
+    "name": "Flight Information, Airport Authority Hong Kong, Government of the Hong Kong Special Administrative Region and DATA.GOV.HK",
+    "url": "https://data.gov.hk/en-data/dataset/aahk-team1-flight-info",
+    "license": "Intellectual property rights remain with Airport Authority Hong Kong and the Government of the Hong Kong Special Administrative Region as applicable. https://data.gov.hk/en/terms-and-conditions",
+    "use": "Passenger flights at Hong Kong International Airport in catalog/flights.json.",
+    "reads": ["https://www.hongkongairport.com/flightinfo-rest/rest/flights/past"]
+  },
+  {
+    "name": "International and cross strait schedules, Civil Aviation Administration, Ministry of Transportation and Communications, Taiwan",
+    "url": "https://data.gov.tw/dataset/9973",
+    "license": "Open Government Data License, version 1.0. https://data.gov.tw/license",
+    "use": "Scheduled international flights in catalog/flights.json.",
+    "reads": ["https://www.caa.gov.tw/FileAtt.ashx"]
+  },
+  {
+    "name": "Scheduled flights, Taoyuan International Airport Corporation",
+    "url": "https://data.gov.tw/dataset/7869",
+    "license": "Open Government Data License, version 1.0. https://data.gov.tw/license",
+    "use": "Operating dates and weekdays for matching flight legs in catalog/flights.json.",
+    "reads": ["https://odp.taoyuan-airport.com/dataset/2022110903"]
+  },
+  {
+    "name": "Scheduled flights, second edition, Taoyuan International Airport Corporation",
+    "url": "https://data.gov.tw/dataset/177643",
+    "license": "Open Government Data License, version 1.0. https://data.gov.tw/license",
+    "use": "Dated flight legs serving Taiwan in catalog/flights.json.",
+    "reads": ["https://odp.taoyuan-airport.com/dataset/2025092301"]
   },
   {
     "name": "ITU Operational Bulletin",

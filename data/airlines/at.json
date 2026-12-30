@@ -6,11 +6,23 @@
     "icao": [
       "AUA"
     ],
+    "alliance": "star",
+    "hubs": [
+      "VIE"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OS"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OS",
+      "https://www.airnewzealand.com/star-alliance-austrian-airlines-group",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "AUA": "AUSTRIAN"
+    },
+    "dot": [
+      "19873"
+    ]
   },
   "dhl": {
     "cargo": true,
@@ -24,7 +36,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=Q7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "DHA": "YELLOW TAIL"
+    }
   },
   "easyjet": {
     "iata": [
@@ -37,7 +52,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=EC"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EJU": "ALPINE"
+    }
   },
   "peoples-air": {
     "iata": [
@@ -50,6 +68,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=PE"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PEV": "PEOPLES"
+    }
   }
 }

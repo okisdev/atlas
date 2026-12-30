@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=4Z"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LNK": "LINK"
+    }
   },
   "allegiance-air": {
     "icao": [
@@ -19,7 +22,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ANJ": "AIR ALLEGIANCE"
+    }
   },
   "cemair": {
     "iata": [
@@ -32,7 +38,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=5Z"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KEM": "CEMAIR"
+    }
   },
   "federal-air": {
     "iata": [
@@ -45,7 +54,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=7V"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FDR": "FEDAIR"
+    }
   },
   "flysafair": {
     "iata": [
@@ -58,7 +70,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FA"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SFR": "CARGO"
+    }
   },
   "global-aviation": {
     "icao": [
@@ -67,7 +82,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "GBB": "GLOBE"
+    }
   },
   "lift-za": {
     "iata": [
@@ -85,10 +103,18 @@
     "icao": [
       "SAA"
     ],
+    "alliance": "star",
+    "hubs": [
+      "JNB"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SA"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SA",
+      "https://www.airnewzealand.com/star-alliance-south-african-airways"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "SAA": "SPRINGBOK"
+    }
   }
 }

@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=E5"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RBG": "ARABIA EGYPT"
+    }
   },
   "air-cairo": {
     "iata": [
@@ -46,7 +49,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=UJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LMU": "ALMASRIA"
+    }
   },
   "egyptair": {
     "iata": [
@@ -55,11 +61,23 @@
     "icao": [
       "MSR"
     ],
+    "alliance": "star",
+    "hubs": [
+      "CAI"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MS"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MS",
+      "https://www.airnewzealand.com/star-alliance-egyptair",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "MSR": "EGYPTAIR"
+    },
+    "dot": [
+      "19747"
+    ]
   },
   "egyptair-cargo": {
     "cargo": true,
@@ -73,7 +91,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MSX": "EGYPTAIR CARGO"
+    }
   },
   "flyplus": {
     "iata": [
@@ -86,7 +107,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=NE"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NMA": "NESMA"
+    }
   },
   "nile-air": {
     "iata": [
@@ -99,7 +123,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=NP"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NIA": "NILE BIRD"
+    }
   },
   "petroleum-air-services": {
     "iata": [
@@ -112,7 +139,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=UF"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PER": "PAS AIR"
+    }
   },
   "red-sea-airlines": {
     "iata": [
@@ -125,7 +155,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=4S"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RSX": "RED SEA"
+    }
   },
   "sky-vision-airlines": {
     "iata": [

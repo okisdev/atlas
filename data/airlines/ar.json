@@ -6,11 +6,25 @@
     "icao": [
       "ARG"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "EZE",
+      "AEP"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AR"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AR",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.klm.com/aerol-neas-argentinas-treedt-toe-tot-skyteam-en/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ARG": "ARGENTINA"
+    },
+    "dot": [
+      "19535"
+    ]
   },
   "andes-lineas-aereas": {
     "iata": [
@@ -32,6 +46,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JES": "SMARTBIRD"
+    }
   }
 }

@@ -28,13 +28,21 @@ async function review(regions: string[]) {
     ({ region }) => !regions.length || regions.includes(region),
   );
   const listed = new Map(
-    readRows(String(await download(designators)), 3).map(([code, name, country]) => [code, { name, country }]),
+    readRows(String(await download(designators)), 3).map(([code, name, country, callsign]) => [
+      code,
+      { name, country, callsign },
+    ]),
   );
   if (listed.size < 5000) throw new Error(`${designators}: only ${listed.size} designators`);
-  return airlines.map(({ id, region, iata, icao }) => ({
+  return airlines.map(({ id, region, iata, icao, callsigns, prefixes, dot, alliance, hubs }) => ({
     id,
     region,
     iata,
+    callsigns,
+    prefixes,
+    dot,
+    alliance,
+    hubs,
     icao: Object.fromEntries(icao.map((code) => [code, listed.get(code) ?? null])),
   }));
 }
