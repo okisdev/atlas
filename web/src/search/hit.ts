@@ -14,6 +14,7 @@ import type { Route } from '../page/route.ts';
 export type Subject =
   | { brand: Brand; place?: string }
   | { airport: Airport }
+  | { model: string; mark?: string }
   | { city: City }
   | { station: StationNames }
   | { place: string }

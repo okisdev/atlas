@@ -5,8 +5,7 @@ import { BoardingPassIcon, ChevronRightIcon, GlobeIcon, PlaneIcon, RadioTowerIco
 import type { Airport, PageBrand } from 'atlas-pipeline/formats';
 import { airportRoute } from '../search/names.ts';
 import type { Asked } from './address.tsx';
-import { readAircraft } from '../search/read.ts';
-import { useAsked, Waiting } from './address.tsx';
+import { Waiting } from './address.tsx';
 import { connectionOf, type Connection, type Network } from './airways.ts';
 import { Flag } from './icons.tsx';
 import { useWords } from './language.ts';
@@ -158,12 +157,7 @@ function daysOf(days: string, words: Words) {
   return Array.from(days, (n) => day.format(Date.UTC(2024, 0, Number(n)))).join(words.comma);
 }
 
-function Details({
-  connection,
-  network,
-  go,
-  route,
-}: Pick<Shared, 'go' | 'route'> & { connection: Connection; network: Network }) {
+function Details({ directory, connection, network, go, route }: Shared & { connection: Connection; network: Network }) {
   const words = useWords();
   const { from, to } = connection;
   const daily = useMemo(
@@ -182,10 +176,6 @@ function Details({
   const week = date && monday(date);
   const dates = new Intl.DateTimeFormat(words.tag, { dateStyle: 'medium', timeZone: 'UTC' });
   const km = Math.round(kilometers(from.position, to.position));
-  const aircraft = useAsked(
-    services.some((s) => 'number' in s && s.aircraftType) ? 'aircraft' : undefined,
-    readAircraft,
-  );
   const station = (s?: string) => (s ? ' · ' + words.terminal + ' ' + s : '');
 
   return (
@@ -302,8 +292,9 @@ function Details({
                       {info?.aircraftType && (
                         <p>
                           {words.aircraft}{' '}
-                          {aircraft.value?.aircraftTypes.find((a) => a.id === info.aircraftType)?.name ??
-                            info.aircraftType}
+                          <Go go={go} to={{ model: info.aircraftType, id: s.id }}>
+                            {directory.equipment.find((a) => a.id === info.aircraftType)?.name ?? info.aircraftType}
+                          </Go>
                         </p>
                       )}
                       {info?.shares && (
@@ -337,12 +328,13 @@ function Details({
 }
 
 export function FlightPanel({
+  directory,
   route,
   go,
   brand,
   airport,
   asked,
-}: Pick<Shared, 'route' | 'go'> & { brand?: PageBrand; airport?: Airport; asked: Routes }) {
+}: Shared & { brand?: PageBrand; airport?: Airport; asked: Routes }) {
   const words = useWords();
   const { value: network } = asked;
   const { leg, flight, day: _, ...base } = route;
@@ -376,7 +368,7 @@ export function FlightPanel({
       ) : (
         <>
           {selected ? (
-            <Details route={route} connection={selected} network={network} go={go} />
+            <Details directory={directory} route={route} connection={selected} network={network} go={go} />
           ) : list && network.pairs.length ? (
             <>
               <section>

@@ -86,6 +86,7 @@ export function Files({ directory, go }: Shared) {
     ['flightDays', PlaneIcon, directory.flightDays, 'flight-days.json'],
     ['flights', PlaneIcon, directory.flightLegs, 'flights.json'],
     ['flightHistory', DatabaseIcon, directory.flightArchives, 'flights/history.json'],
+    ['profiles', PlaneIcon, directory.aircraftRecords, 'aircraft.json'],
     ['aircraftTypes', PlaneIcon, directory.aircraftTypes, 'aircraft-types.json'],
     ['guide', BuildingOfficeIcon, directory.guide.total, 'airport-guide.json'],
     ['airports', BuildingOfficeIcon, directory.airports.length, 'airports.json'],

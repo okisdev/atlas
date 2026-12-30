@@ -1,3 +1,4 @@
+import { FleetLink } from './aircraft.tsx';
 import { Guide } from './guide.tsx';
 import type {
   Airport,
@@ -592,6 +593,7 @@ export function Profile({
           show={(address) => words.ranges(brand.networks!.find(({ file }) => address.endsWith(file))!.total)}
         />
       </dl>
+      {directory.fleetBrands.includes(brand.id) && <FleetLink directory={directory} go={go} brand={brand.id} />}
       {flies.length > 0 && <Guide directory={directory} go={go} airline={brand.id} />}
       {airports.length > 0 && (
         <ul className="rows">

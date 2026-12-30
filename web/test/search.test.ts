@@ -207,3 +207,10 @@ test('a metropolitan code finds its airports while preserving direct airport loo
     }
   }
 });
+
+test('registrations, manufacturer numbers and hex addresses identify the individual aircraft', () => {
+  for (const text of ['ph-bcd', 'PHBCD', 'MSN 42149', '484fde'])
+    assert.equal(search(text).find((h) => h.to.airframe)?.to.airframe, 'boeing-737-800-42149');
+  for (const text of ['A333', 'A330-300', '333']) assert.ok(search(text).some((h) => h.to.model === 'airbus-a330-300'));
+  assert.ok(!search('42149').some((h) => h.to.airframe));
+});
