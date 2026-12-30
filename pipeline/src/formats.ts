@@ -80,6 +80,32 @@ export interface Leg {
   from: string;
   to: string;
 }
+export interface AircraftType {
+  id: string;
+  name: string;
+  manufacturer: string;
+  icao?: string;
+  iata?: string[];
+  sources: string[];
+  checked: string;
+}
+export interface AircraftCatalog {
+  notice: string;
+  aircraftTypes: AircraftType[];
+}
+export type CodePeriod = {
+  kind: 'iata' | 'icao';
+  code: string;
+  region: string;
+  start?: string;
+  end?: string;
+  checked: string;
+  sources: string[];
+} & ({ id: string; name?: string } | { id: null; name: string });
+export interface CodeHistory {
+  airports: CodePeriod[];
+  airlines: CodePeriod[];
+}
 
 export interface Flight extends Leg {
   number: string;
@@ -87,6 +113,10 @@ export interface Flight extends Leg {
   itinerary?: string[];
   departure?: string;
   arrival?: string;
+  arrivalDayOffset?: number;
+  departureTerminal?: string;
+  arrivalTerminal?: string;
+  aircraftType?: string;
   start: string;
   end: string;
   /** ISO weekdays, Monday first. Absent for a single date. */
@@ -98,9 +128,18 @@ export type FlightFeed = { start: string; end: string } & (
   | { source: 'us'; flights: (Leg & { count: number })[] }
 );
 
+export type FlightSnapshot = FlightFeed & {
+  checked: string;
+  sources: string[];
+  coverage: 'partial' | 'sample';
+} & (
+    | { source: 'hk'; dateBasis: 'airport'; airport: 'HKG' }
+    | { source: 'tw' | 'tpe'; dateBasis: 'departure' }
+    | { source: 'us'; dateBasis: 'month' }
+  );
 export interface FlightCatalog {
   notice: string;
-  feeds: FlightFeed[];
+  feeds: FlightSnapshot[];
 }
 export type EmergencyService = 'police' | 'ambulance' | 'fire';
 export interface Territory {
@@ -151,6 +190,7 @@ export type StationNames = Pick<Station, 'id' | 'region' | 'type' | 'code' | 'na
 export interface Airport extends Names {
   iata: string;
   icao?: string;
+  timezone: string;
   region: string;
   type: 'hub' | 'large' | 'medium' | 'small' | 'heliport' | 'seaplane';
   /** Without an ID when the directory does not list the city. */
@@ -312,6 +352,8 @@ type WithoutEvidence<Entry> = Entry extends unknown ? Omit<Entry, Evidence> : ne
 /** What the page loads. It is not published. */
 export interface PageDirectory extends PageSubjects {
   flightLegs: number;
+  aircraftTypes: number;
+  flightArchives: number;
   types: Record<string, Names>;
   brands: PageBrand[];
   /** How many SWIFT codes each place has. */

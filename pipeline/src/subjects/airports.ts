@@ -1,5 +1,5 @@
 import { isTerritory, readTerritories } from '../directory/territories.ts';
-import { nameError } from '../directory/validation.ts';
+import { isTimezone, nameError } from '../directory/validation.ts';
 import type { Airport, Names } from '../formats.ts';
 import { positionError, type Subject } from './subject.ts';
 
@@ -22,8 +22,10 @@ export const airports: Subject<Airport> = {
       checks,
       isTerritory,
     )) {
-      if (!keys(entry, ['icao', 'type', 'name', 'zh', 'zhHant', 'city', 'position', 'brand'], where)) continue;
+      if (!keys(entry, ['icao', 'timezone', 'type', 'name', 'zh', 'zhHant', 'city', 'position', 'brand'], where))
+        continue;
       const { icao, type, city, position, brand, ...names } = entry;
+      if (!isTimezone(entry.timezone)) fail(where + ': invalid airport time zone');
       if (!iataCode.test(iata)) fail(`${where}: an IATA code is three letters`);
       if (icao !== undefined && !icaoCode.test(icao)) fail(`${where}: ${icao} is not an ICAO code`);
       for (const code of [iata, ...(icao ? [icao] : [])]) {

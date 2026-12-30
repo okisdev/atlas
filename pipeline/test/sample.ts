@@ -16,6 +16,21 @@ export const empty = (): Files => ({
   'icons/shared.json': {},
   'icons/sources.json': {},
   'sources.json': [],
+  'aircraft-types.json': {
+    notice: 'Sample',
+    aircraftTypes: [
+      {
+        id: 'sample-plane',
+        name: 'Sample Plane',
+        manufacturer: 'Sample',
+        icao: 'SAMP',
+        iata: ['321'],
+        checked: '2026-12-15',
+        sources: ['https://example.com/'],
+      },
+    ],
+  },
+  'code-history.json': { airports: [], airlines: [] },
   'routing/lists.json': [],
   'routing/protected.json': [],
 });
@@ -143,6 +158,7 @@ export const sample = (): Files => ({
   'airports/hk.json': {
     HKG: {
       icao: 'VHHH',
+      timezone: 'Asia/Hong_Kong',
       type: 'hub',
       name: 'Hong Kong',
       zh: '香港',

@@ -9,6 +9,7 @@ import type { List } from '../routing/lists.ts';
 import type { Target } from '../routing/rules.ts';
 import { surge } from '../routing/surge.ts';
 import { mihomo } from '../routing/mihomo.ts';
+import { snapshotName } from '../subjects/flights.ts';
 
 /** A list in the manifest, with the path of its file for each client. */
 interface ListEntry
@@ -28,7 +29,19 @@ const catalogEntry =
     ...rest,
   });
 
-export function buildArtifacts({ upstreams, directory, routing, subjects, flights, bics, hotels, networks }: Source) {
+export function buildArtifacts({
+  upstreams,
+  directory,
+  routing,
+  subjects,
+  flights,
+  archive,
+  aircraft,
+  assignments,
+  bics,
+  hotels,
+  networks,
+}: Source) {
   const files = new Map<string, string | Buffer>();
   const lists: ListEntry[] = [];
   for (const list of routing.lists) {
@@ -74,8 +87,17 @@ export function buildArtifacts({ upstreams, directory, routing, subjects, flight
     }),
   );
   const { territories, notice } = bics;
-  for (const [name, entries] of Object.entries(subjects))
-    files.set(`catalog/${name}.json`, json({ ...(name === 'banks' ? { notice } : {}), [name]: entries }));
+  for (const [name, entries] of Object.entries(subjects)) {
+    const codes = name === 'airports' || name === 'airlines' ? assignments[name] : undefined;
+    const attribution =
+      name === 'banks'
+        ? notice
+        : name === 'airports'
+          ? upstreams.find((source) => source.name.startsWith('airportsdata,'))?.license
+          : undefined;
+    files.set(`catalog/${name}.json`, json({ notice: attribution, ...codes, [name]: entries }));
+  }
+  files.set('catalog/aircraft-types.json', json(aircraft));
   for (const [region, entries] of territories) {
     files.set(
       `catalog/bics/${region}.json`,
@@ -91,6 +113,13 @@ export function buildArtifacts({ upstreams, directory, routing, subjects, flight
     'catalog/flights.json',
     JSON.stringify({ notice: flightNotice, feeds: flights } satisfies FlightCatalog) + '\n',
   );
+  const snapshots = archive.map((snapshot) => {
+    const { flights: rows, ...meta } = snapshot;
+    const file = 'catalog/flights/history/' + snapshotName(snapshot);
+    files.set(file, JSON.stringify({ notice: flightNotice, feeds: [snapshot] } satisfies FlightCatalog) + '\n');
+    return { ...meta, file, total: rows.length };
+  });
+  files.set('catalog/flights/history.json', json({ notice: flightNotice, snapshots }));
   files.set('catalog/calling-codes.json', json({ callingCodes: callingCodes() }));
   for (const { path, content } of icons.values()) files.set(path, content);
   for (const [path, content] of renderContacts(directory)) files.set(path, content);

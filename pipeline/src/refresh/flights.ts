@@ -1,11 +1,19 @@
-import { existsSync, readFileSync, renameSync, writeFileSync, rmSync } from 'node:fs';
+import { mkdirSync, existsSync, readFileSync, renameSync, writeFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { isDate, validation } from '../directory/validation.ts';
 import { download } from '../download.ts';
-import type { Flight, FlightFeed, Subjects } from '../formats.ts';
+import type { AircraftType, Flight, FlightFeed, FlightSnapshot, Subjects } from '../formats.ts';
 import { loadSource } from '../load.ts';
 import { data } from '../paths.ts';
-import { checkFeed, clock, flightNumber } from '../subjects/flights.ts';
+import {
+  checkFeed,
+  clock,
+  flightNumber,
+  snapshotName,
+  snapshotOf,
+  terminal,
+  type FlightDirectory,
+} from '../subjects/flights.ts';
 import { refreshUS } from './bts.ts';
 import { readTable } from './airports.ts';
 
@@ -85,6 +93,7 @@ function schedule(source: Schedule['source'], flights: Flight[]): Schedule {
 
 interface Movement {
   status: string;
+  terminal?: string;
   origin?: string[];
   destination?: string[];
   time: string;
@@ -124,10 +133,12 @@ export function observations(subjects: Carriers, boards: Board[]) {
         leg.number,
         others.map((f) => f?.no),
       );
+      const station = row.terminal && terminal.test(row.terminal) ? row.terminal : undefined;
       const entry = {
         ...leg,
         ...(shares.length ? { shares } : {}),
         ...(arrival ? { arrival: row.time } : { departure: row.time }),
+        ...(station ? (arrival ? { arrivalTerminal: station } : { departureTerminal: station }) : {}),
       };
       const key = JSON.stringify(entry);
       const previous = records.get(key);
@@ -150,8 +161,12 @@ function time(s: string) {
     .replace(/^(\d\d:\d\d):\d\d$/, '$1');
   return value && clock.test(value) ? value : undefined;
 }
-export function timetable(subjects: Carriers, source: 'tw' | 'tpe', csv: string) {
+export function timetable(subjects: Carriers, source: 'tw' | 'tpe', csv: string, aircraft: AircraftType[] = []) {
   const match = index(subjects);
+  const byType = Map.groupBy(
+    aircraft.flatMap((a) => (a.iata ?? []).map((code) => ({ code, id: a.id }))),
+    (a) => a.code,
+  );
   const taiwanAirports = new Set(subjects.airports.filter((a) => a.region === 'tw').map((a) => a.iata));
   const flights: Flight[] = [];
   const rows = table(
@@ -178,10 +193,16 @@ export function timetable(subjects: Carriers, source: 'tw' | 'tpe', csv: string)
       const departure = time(r.表訂起飛時間),
         arrival = time(r.表定抵達時間);
       if (!leg || leg.number.slice(0, 2) !== r.航空公司 || !isDate(r.飛行日期) || !departure || !arrival) continue;
+      const start = r.表訂起飛時間.split('T')[0],
+        arrivalDate = r.表定抵達時間.split('T')[0];
+      if (!isDate(start) || !isDate(arrivalDate)) continue;
+      const arrivalDayOffset = (Date.parse(arrivalDate) - Date.parse(start)) / day;
+      if (arrivalDayOffset < -1 || arrivalDayOffset > 2) continue;
       flights.push({
         ...leg,
-        start: r.飛行日期,
-        end: r.飛行日期,
+        start,
+        end: start,
+        arrivalDayOffset,
         departure,
         arrival,
       });
@@ -191,6 +212,8 @@ export function timetable(subjects: Carriers, source: 'tw' | 'tpe', csv: string)
       const start = r.ScheduleStartDate.replaceAll('/', '-'),
         end = r.ScheduleEndDate.replaceAll('/', '-');
       if (!isDate(start) || !isDate(end) || start > end || !validWeek(r.WeekDay)) continue;
+      const types = byType.get(r.AircraftType);
+      const aircraftType = types?.length === 1 ? types[0].id : undefined;
       const shares = sharesOf(number, r.CodeShareInfo.split(';'));
       const stops = [1, 2, 3, 4, 5].filter((n) => r['TransitAirport_' + n]);
       const path = [r.DepartureAirport, ...stops.map((n) => r['TransitAirport_' + n]), r.ArrivalAirport];
@@ -205,6 +228,7 @@ export function timetable(subjects: Carriers, source: 'tw' | 'tpe', csv: string)
           end,
           ...(start !== end ? { days: sorted(r.WeekDay.replaceAll('0', '')) } : {}),
           ...(shares.length ? { shares } : {}),
+          ...(aircraftType ? { aircraftType } : {}),
           departure,
           arrival,
         });
@@ -247,7 +271,19 @@ export function withWeekdays(dated: Schedule, csv: string) {
       );
     if (matches?.length !== 1) return f;
     const [{ 有效起始日期: start, 有效終止日期: end, 起飛或抵達的星期: days }] = matches;
-    return start === end ? f : { ...f, start, end, days: sorted(days.replaceAll('0', '')) };
+    const { 增減日: offset, 航廈別: building } = matches[0];
+    if (
+      offset !== undefined &&
+      (!['', '0', '+1', '+2', '-1'].includes(offset) || Number(offset) !== f.arrivalDayOffset)
+    )
+      return f;
+    const station =
+      building && terminal.test(building)
+        ? f.from === 'TPE'
+          ? { departureTerminal: building }
+          : { arrivalTerminal: building }
+        : {};
+    return { ...f, ...station, start, end, ...(start !== end ? { days: sorted(days.replaceAll('0', '')) } : {}) };
   });
   return schedule('tpe', flights);
 }
@@ -273,16 +309,19 @@ async function lastWeek(subjects: Carriers) {
 }
 
 export function saveSchedule(
-  subjects: Carriers,
+  subjects: FlightDirectory,
   feed: FlightFeed,
   folder = join(data, 'generated/flights'),
   accept = false,
+  checked = iso(Date.now()),
+  coverage: FlightSnapshot['coverage'] = 'partial',
 ) {
   const checks = validation();
+  if (!isDate(checked)) throw new Error('Invalid verification date');
   checkFeed(feed, feed.source, subjects, checks);
   checks.finish();
   const file = join(folder, feed.source + '.json');
-  const previous: FlightFeed | undefined = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : undefined;
+  const previous: FlightSnapshot | undefined = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : undefined;
   if (previous) {
     const older = feed.end < previous.end;
     const fewer = feed.flights.length < previous.flights.length * 0.8;
@@ -294,22 +333,25 @@ export function saveSchedule(
         `${feed.source}: older or incomplete schedule. Verify the dates and totals before using --accept.`,
       );
   }
+  const next = snapshotOf(feed, checked, coverage);
+  if (previous && JSON.stringify({ ...previous, checked }) === JSON.stringify(next)) return;
+  if (previous) {
+    if (previous.checked > checked) throw new Error('Verification date predates current snapshot');
+    const history = join(folder, 'history');
+    mkdirSync(history, { recursive: true });
+    const archived = join(history, snapshotName(previous));
+    const prior = readFileSync(file, 'utf8');
+    if (!existsSync(archived)) atomicWrite(archived, prior);
+    else if (readFileSync(archived, 'utf8') !== prior) throw new Error('Inconsistent history file');
+  }
+  const { flights, ...metadata } = next;
+  const rows = flights.map((row) => JSON.stringify(row)).join(',\n    ');
+  atomicWrite(file, JSON.stringify(metadata, null, 2).slice(0, -2) + ',\n  "flights": [\n    ' + rows + '\n  ]\n}\n');
+}
+function atomicWrite(file: string, content: string) {
   const temporary = file + '.' + process.pid + '.tmp';
   try {
-    const { source, start, end, flights } = feed;
-    const rows = flights.map((row) => JSON.stringify(row)).join(',\n    ');
-    writeFileSync(
-      temporary,
-      `{
-  "source": "${source}",
-  "start": "${start}",
-  "end": "${end}",
-  "flights": [
-    ${rows}
-  ]
-}
-`,
-    );
+    writeFileSync(temporary, content);
     renameSync(temporary, file);
   } finally {
     rmSync(temporary, { force: true });
@@ -317,14 +359,18 @@ export function saveSchedule(
 }
 
 if (import.meta.main) {
-  const { subjects } = loadSource(data);
+  const { flightDirectory: subjects, aircraft } = loadSource(data);
   const accept = process.argv.includes('--accept');
   const sources = process.argv.slice(2).filter((arg) => arg !== '--accept');
   if (accept && sources.length !== 1) throw new Error('Name one verified source with --accept.');
   const jobs = {
     us: () => refreshUS(subjects),
     hk: () => lastWeek(subjects),
-    tw: async () => timetable(subjects, 'tw', String(await download(taiwan))),
+    tw: async () => {
+      const result = timetable(subjects, 'tw', String(await download(taiwan)), aircraft.aircraftTypes);
+      if (result.flights.length < 100) throw new Error('Incomplete Taiwan timetable');
+      return result;
+    },
     tpe: async () => {
       const [dated, week] = await Promise.all([download(taoyuan), download(weekly)]);
       return withWeekdays(timetable(subjects, 'tpe', String(dated)), String(week));
