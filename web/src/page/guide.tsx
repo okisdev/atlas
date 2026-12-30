@@ -26,7 +26,7 @@ function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
   if (!entries.length) return null;
   return (
     <>
-      <b>{w.typical}</b>
+      {!airline && <b>{w.typical}</b>}
       {entries.map(({ brand, counters, service, wing, floor }, i) => (
         <p key={i}>
           {airline ? (
@@ -48,6 +48,32 @@ function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
 
 function LineDetails({ line, guide, go }: Pick<Props, 'go'> & { line: Line; guide: AirportGuide }) {
   const { field, guide: w, tag, comma } = useWords();
+  if (line.mode === 'ferry')
+    return (
+      <div className="access">
+        <b>{line.stops.map((stop) => stop[field]).join(' · ')}</b>
+        <p>
+          {[line.operator[field], line.status && w.suspended, line.transitOnly && w.transit]
+            .filter(Boolean)
+            .join(' · ')}
+        </p>
+        {line.stops.map((s, i) => (
+          <div key={i}>
+            {s.airport && (
+              <Go go={go} to={{ airport: s.airport }}>
+                {s.airport} {s.terminals?.join(' / ')}
+              </Go>
+            )}
+            {s.interchange?.map((id) => (
+              <p key={id}>
+                {s[field]} · {w.transfer} {guide.connections.find((l) => l.id === id)?.[field]}
+              </p>
+            ))}
+          </div>
+        ))}
+        <Reference record={line} />
+      </div>
+    );
   const weekday = new Intl.DateTimeFormat(tag, { weekday: 'short', timeZone: 'UTC' });
   return (
     <details>
