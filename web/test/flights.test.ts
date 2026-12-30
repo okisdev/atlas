@@ -174,3 +174,44 @@ test('through flights follow stop order in either direction and match leading ze
   };
   assert.deepEqual(networkOf(ambiguous, catalog, { id: 'jal', flight: 'JL7054' }).legs, []);
 });
+
+test('adjacent weeks with identical service show once without merging different aircraft or mutating source dates', async () => {
+  const { networkOf } = await import('../src/page/airways.ts');
+  const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const leg = {
+    id: 'eva-air',
+    region: 'tw',
+    from: 'NRT',
+    to: 'KHH',
+    number: 'BR107',
+    days: '1234567',
+    departure: '12:25',
+    arrival: '15:45',
+    aircraftType: 'airbus-a330-300',
+  };
+  const rows = [
+    { ...leg, start: '2026-12-07', end: '2026-12-13' },
+    { ...leg, start: '2026-12-14', end: '2026-12-20' },
+    { ...leg, start: '2026-12-21', end: '2026-12-27', aircraftType: 'airbus-a321' },
+    { ...leg, start: '2026-12-29', end: '2026-12-31', aircraftType: 'airbus-a321' },
+  ];
+  const catalog: FlightCatalog = {
+    notice: 'sample',
+    feeds: [
+      {
+        source: 'tw',
+        dateBasis: 'departure',
+        coverage: 'partial',
+        checked: '2026-12-21',
+        sources: ['https://example.com/'],
+        start: '2026-12-07',
+        end: '2026-12-31',
+        flights: rows,
+      },
+    ],
+  };
+  const result = networkOf(directory, catalog, { id: 'eva-air', flight: 'BR107' });
+  assert.equal(result.pairs[0].services.length, 3);
+  assert.equal(result.pairs[0].services[0].end, '2026-12-20');
+  assert.equal(rows[0].end, '2026-12-13');
+});

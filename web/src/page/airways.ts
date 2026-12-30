@@ -19,6 +19,7 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
   const marketing = issuers.length === 1 && airlines.includes(issuers[0]);
   const hubs = new Set(airlines.flatMap((a) => a.hubs ?? []));
   const connections = new Map<string, Connection>();
+  const latest = new Map<string, Service>();
   const served = new Set<Airport>();
   const carriers = new Set<string>();
   const sources = new Set<FlightFeed['source']>();
@@ -57,6 +58,16 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
         ...row,
         source: feed.source,
       };
+      if ('days' in service && service.days) {
+        const { start, end, ...details } = service;
+        const key = JSON.stringify(details);
+        const previous = latest.get(key);
+        if (previous && Date.parse(start) - Date.parse(previous.end) === 86_400_000) {
+          previous.end = end;
+          continue;
+        }
+        latest.set(key, service);
+      }
       connection.services.push(service);
       connections.set(code, connection);
     }
