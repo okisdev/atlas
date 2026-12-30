@@ -362,7 +362,9 @@ export type Evidence = 'sources' | 'checked' | 'wikidata';
 type WithoutEvidence<Entry> = Entry extends unknown ? Omit<Entry, Evidence> : never;
 
 /** What the page loads. It is not published. */
+export type { AirportGuide } from './subjects/guide.ts';
 export interface PageDirectory extends PageSubjects {
+  guide: { airports: string[]; airlines: string[]; stations: string[]; total: number };
   flightLegs: number;
   flightDays: number;
   aircraftTypes: number;

@@ -23,7 +23,7 @@ function withoutEvidence<Entry extends object>(entry: Entry) {
 
 /** What the map loads: the directory without its evidence, and how much each published file holds. */
 export function buildPage(
-  { directory, subjects, flights, archive, aircraft, bics, hotels, organizations, stations, routing }: Source,
+  { directory, subjects, guide, flights, archive, aircraft, bics, hotels, organizations, stations, routing }: Source,
   stores: Stores,
   files: Map<string, string | Buffer>,
 ): PageDirectory {
@@ -74,6 +74,28 @@ export function buildPage(
   for (const { id, owner } of directory.brands) if (owner && hotels.has(id)) (groups[owner] ??= []).push(id);
 
   return {
+    guide: {
+      airports: [
+        ...new Set([
+          ...guide.terminals.map((t) => t.airport),
+          ...guide.facilities.map((t) => t.airport),
+          ...guide.connections.flatMap((c) => c.airports),
+        ]),
+      ],
+      stations: [
+        ...new Set([
+          ...guide.stations.map((s) => s.id),
+          ...guide.connections.flatMap((c) => c.stops.flatMap((s) => (s.station ? [s.station] : []))),
+        ]),
+      ],
+      airlines: [
+        ...new Set([
+          ...guide.services.map((r) => r.id),
+          ...guide.terminals.flatMap((t) => t.checkIn.map((c) => c.brand)),
+        ]),
+      ],
+      total: guide.terminals.length + guide.facilities.length + guide.services.length + guide.connections.length,
+    },
     aircraftTypes: aircraft.aircraftTypes.length,
     flightArchives: archive.length,
     flightDays: JSON.parse(String(files.get('catalog/flight-days.json'))).total,

@@ -40,6 +40,7 @@ export function buildArtifacts({
   aircraft,
   assignments,
   metros,
+  guide,
   bics,
   hotels,
   networks,
@@ -102,6 +103,7 @@ export function buildArtifacts({
       json({ notice: attribution, ...codes, ...(name === 'airports' ? { metros } : {}), [name]: entries }),
     );
   }
+  files.set('catalog/airport-guide.json', json(guide));
   files.set('catalog/aircraft-types.json', json(aircraft));
   for (const [region, entries] of territories) {
     files.set(
