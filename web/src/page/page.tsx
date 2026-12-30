@@ -22,7 +22,9 @@ import { AIRPORT, ALL_KINDS, kindOf, ORGANIZATIONS, PUBLIC, RAILWAY, TRAVEL } fr
 import { choose, useWords } from './language.ts';
 import { AirportCard, CityCard, Kinds, Listing, Profile } from './panel.tsx';
 import { StationCard } from './stations.tsx';
-import { stationsAt } from '../search/read.ts';
+import { readFlights, stationsAt } from '../search/read.ts';
+import { connectionOf, networkOf } from './airways.ts';
+import { FlightPanel } from './flight-panel.tsx';
 import { Failed, Looking, None } from './none.tsx';
 import { pointOf, readShops, StoreCard } from './stores.tsx';
 import { useQuery } from './query.ts';
@@ -89,6 +91,22 @@ export function Page() {
     [directory, here.city],
   );
   const kind = ALL_KINDS.find(({ id }) => id === here.kind);
+  const airline =
+    brand && directory?.airlines.some((a) => !a.cargo && a.id === brand.id && (!here.place || a.region === here.place));
+  const catalog = useAsked(airline || airport ? 'flights' : undefined, readFlights);
+  const network = useMemo(
+    () =>
+      directory && catalog.value
+        ? networkOf(directory, catalog.value, {
+            airport: airport?.iata,
+            id: brand?.id,
+            place: here.place,
+            flight: here.flight,
+          })
+        : undefined,
+    [directory, catalog.value, airport, brand, here.place, here.flight],
+  );
+  const routes = { ...catalog, value: network };
   const stops = useAsked(
     here.place &&
       directory?.stations[here.place] &&
@@ -253,8 +271,10 @@ export function Page() {
     <Institution {...shared} bic={bic} asked={institution} />
   ) : set && member && here.place ? (
     <OrganizationCard {...shared} set={set} id={member} place={here.place} asked={organizations} />
+  ) : (airport || airline) && (here.leg || here.flight) ? (
+    <FlightPanel {...shared} airport={airport} brand={brand} asked={routes} />
   ) : airport ? (
-    <AirportCard {...shared} airport={airport} />
+    <AirportCard {...shared} airport={airport} network={routes} />
   ) : here.station && here.place ? (
     <StationCard {...shared} id={here.station} place={here.place} asked={stops} />
   ) : city ? (
@@ -264,7 +284,7 @@ export function Page() {
   ) : brand && shop ? (
     <StoreCard {...shared} brand={brand} shop={shop} />
   ) : brand ? (
-    <Profile {...shared} brand={brand} hotels={hotels} shops={shops} />
+    <Profile {...shared} brand={brand} hotels={hotels} shops={shops} network={airline ? routes : undefined} />
   ) : kind ? (
     <Listing {...shared} kind={kind} stops={stops} />
   ) : (
@@ -276,6 +296,8 @@ export function Page() {
     here.type,
     here.id,
     here.airport,
+    here.flight,
+    here.leg,
     here.city,
     here.station,
     hotel?.id,
@@ -309,6 +331,9 @@ export function Page() {
           totals={totals}
           counted={Boolean(kind) && !brand && !here.place}
           airports={directory.airports}
+          legs={airport && !here.leg && !here.flight ? undefined : network?.legs}
+          selectedLeg={connectionOf(network, here.leg)?.code}
+          onLeg={(leg) => visit({ ...here, leg })}
           spot={spot}
           stations={stops.value}
           onStation={({ region, id }) => visit({ place: region, station: id })}

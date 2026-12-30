@@ -50,10 +50,21 @@ export function codeReader(directory: Directory) {
     }
 
     const flight = /^((?=.?[A-Z])[A-Z\d]{2}|[A-Z]{3})(?:[ -]?\d{1,4}[A-Z]?)?$/.exec(query)?.[1];
-    if (flight)
-      for (const { id, region, iata, icao } of directory.airlines) {
-        if (iata.includes(flight) || icao.includes(flight))
-          hits.push(...hold(id, region, flight, flight.length, flight === query || !asn ? WHOLE : WORD, 400));
+    const ticket = /^(\d{3})(?:[ -]?\d{10})?$/.exec(query)?.[1];
+    const dot = /^(?:DOT\s*)?(\d{5})$/.exec(query)?.[1];
+    if (flight || ticket || dot || /^[A-Z][A-Z0-9 '-]{2,}$/.test(query))
+      for (const { id, region, iata, icao, prefixes, callsigns, cargo, dot: certificates } of directory.airlines) {
+        if (dot && certificates?.includes(dot)) hits.push(...hold(id, region, dot, 5, WHOLE, 400));
+        if (ticket && prefixes?.includes(ticket)) hits.push(...hold(id, region, ticket, 3, WHOLE, 450));
+        if (callsigns && Object.values(callsigns).includes(query))
+          hits.push(...hold(id, region, query, query.length, WHOLE, 350));
+        if (flight && (iata.includes(flight) || icao.includes(flight))) {
+          if (cargo && flight !== query && iata.includes(flight)) continue;
+          const found = hold(id, region, flight, flight.length, flight === query || !asn ? WHOLE : WORD, 400);
+          if (query !== flight && iata.includes(flight))
+            for (const hit of found) hit.to.flight = query.replace(/[ -]/g, '');
+          hits.push(...found);
+        }
       }
 
     if (/^[A-Z][A-Z\d]{2,3}$/.test(query))

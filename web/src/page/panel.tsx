@@ -52,6 +52,7 @@ import { GroupBrands, hotelCounts, HotelList, type Stay } from './hotels.tsx';
 import { AIRPORT, ALL_KINDS, kindOf, ORGANIZATIONS, PUBLIC, RAILWAY, TRAVEL, type Kind } from './kinds.ts';
 import { AirportIcon, Flag, KindIcon } from './icons.tsx';
 import { useWords } from './language.ts';
+import { AirlineFacts, RouteLink, type Routes, Serving } from './flight-panel.tsx';
 import { Mark, Sign } from './mark.tsx';
 import { None } from './none.tsx';
 import { hrefOf, markNow, type Route } from './route.ts';
@@ -511,7 +512,8 @@ export function Profile({
   brand,
   hotels,
   shops,
-}: Shared & { brand: Brand; hotels: Asked<Stay[]>; shops: Asked<Shop[]> }) {
+  network,
+}: Shared & { brand: Brand; hotels: Asked<Stay[]>; shops: Asked<Shop[]>; network?: Routes }) {
   const { place, kind, type } = route;
   const words = useWords();
   const title = brand[words.field];
@@ -550,7 +552,9 @@ export function Profile({
         back={back}
         go={go}
       />
+      {network && <RouteLink network={network} route={route} go={go} />}
       <dl className="facts">
+        {flies.length > 0 && <AirlineFacts directory={directory} route={route} go={go} />}
         <Fact
           sign={<GlobeIcon />}
           label={words.website}
@@ -567,11 +571,6 @@ export function Profile({
               show={(number) => phones.find(({ international }) => international === number)?.shown ?? number}
             />
             <Fact sign={<LandmarkIcon />} label={words.swiftCode} values={banks.flatMap(({ bics }) => bics)} />
-            <Fact
-              sign={<BoardingPassIcon />}
-              label={words.airlineCode}
-              values={[...new Set(flies.flatMap(({ iata, icao }) => [...iata, ...icao]))]}
-            />
             <Fact
               sign={<SimCardIcon />}
               label={words.networkCode}
@@ -638,7 +637,13 @@ export function Profile({
   );
 }
 
-export function AirportCard({ directory, go, airport }: Pick<Shared, 'directory' | 'go'> & { airport: Airport }) {
+export function AirportCard({
+  directory,
+  route,
+  go,
+  airport,
+  network,
+}: Shared & { airport: Airport; network: Routes }) {
   const words = useWords();
   const { region, iata, icao, city, position } = airport;
   const brand = directory.brands.find(({ id }) => id === airport.brand);
@@ -664,6 +669,7 @@ export function AirportCard({ directory, go, airport }: Pick<Shared, 'directory'
         back={{ place: region, kind: TRAVEL.id, type: AIRPORT }}
         go={go}
       />
+      <RouteLink network={network} route={route} go={go} />
       <dl className="facts">
         <Fact sign={<BoardingPassIcon />} label={words.airportCode} values={[iata, ...(icao ? [icao] : [])]} />
         <Fact
@@ -679,6 +685,7 @@ export function AirportCard({ directory, go, airport }: Pick<Shared, 'directory'
           <CityRow city={listed} go={go} />
         </ul>
       )}
+      {network.value && <Serving network={network.value} directory={directory} go={go} />}
     </>
   );
 }

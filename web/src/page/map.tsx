@@ -2,14 +2,16 @@ import 'maplibre-gl/dist/maplibre-gl.css';
 import {
   Map as MapLibre,
   setWorkerUrl,
+  type FeatureIdentifier,
   type GeoJSONSource,
   type LngLatBoundsLike,
   type MapMouseEvent,
 } from 'maplibre-gl';
 import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Airport, Names, Station } from 'atlas-pipeline/formats';
 import { placeName, sizeOf } from './directory.ts';
+import { flightsOf } from './flights.ts';
 import type { Stay } from './hotels.tsx';
 import type { Kind } from './kinds.ts';
 import { useWords } from './language.ts';
@@ -33,6 +35,16 @@ const room = () =>
   narrow.matches
     ? { top: 64, right: 24, bottom: innerHeight * 0.55, left: 24 }
     : { top: 72, right: 72, bottom: Math.min(400, innerHeight * 0.42), left: 72 };
+const noPadding = { top: 0, right: 0, bottom: 0, left: 0 };
+
+/** MapLibre constrains the destination zoom against the padding at the start of a flight. */
+function padMap(map: MapLibre, padding: ReturnType<typeof room>) {
+  const { top, bottom, left } = map.getPadding();
+  if (padding.bottom === bottom && padding.top === top && padding.left === left) return;
+  const center = map.unproject([innerWidth / 2, (innerHeight + padding.top - padding.bottom) / 2]);
+  map.setPadding(padding);
+  map.setCenter(center);
+}
 
 export interface Spot extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
   position: [longitude: number, latitude: number];
@@ -47,6 +59,9 @@ interface WorldMapProps {
   /** The places to color, which a search moves through without moving the map. */
   lit: string[];
   airports: Airport[];
+  legs?: { from: string; to: string }[];
+  selectedLeg?: string;
+  onLeg?: (code: string) => void;
   /** The open point: an airport, a hotel, a city or where an address is. */
   spot: Spot | undefined;
   onAirport: (airport: Airport) => void;
@@ -135,7 +150,10 @@ export default function WorldMap({
   totals,
   counted,
   airports,
-  spot,
+  legs,
+  selectedLeg,
+  onLeg,
+  spot: open,
   onAirport,
   stations,
   onStation,
@@ -150,8 +168,31 @@ export default function WorldMap({
   const [map, setMap] = useState<MapLibre>();
   const [ready, setReady] = useState(0);
   const words = useWords();
-  const latest = useRef({ totals, counted, airports, stations, hotels, words, onAirport, onStation, onHotel, onPlace });
-  latest.current = { totals, counted, airports, stations, hotels, words, onAirport, onStation, onHotel, onPlace };
+  const codes = legs
+    ?.map(({ from, to }) => `${from}-${to}`)
+    .sort()
+    .join(' ');
+  const flights = useMemo(() => (codes ? flightsOf(airports, codes.split(' ')) : undefined), [airports, codes]);
+  const flying = Boolean(flights);
+  const focus = selectedLeg && flights?.routes.has(selectedLeg) ? selectedLeg : '';
+  const frame = flights?.routes.get(focus) ?? flights?.bounds;
+  const spot = flying ? undefined : open;
+  const current = {
+    totals,
+    counted,
+    airports,
+    flights,
+    stations,
+    hotels,
+    words,
+    onAirport,
+    onLeg,
+    onStation,
+    onHotel,
+    onPlace,
+  };
+  const latest = useRef(current);
+  latest.current = current;
 
   useEffect(() => {
     const draw = () =>
@@ -161,6 +202,7 @@ export default function WorldMap({
         airportsOf(latest.current.airports),
         stationsOf(latest.current.stations ?? []),
         latest.current.words,
+        latest.current.flights?.data,
       );
     const created = new MapLibre({
       container: element.current!,
@@ -178,12 +220,17 @@ export default function WorldMap({
     created.touchZoomRotate.disableRotation();
     created.on('style.load', () => setReady((count) => count + 1));
 
-    let hover: string | undefined;
-    const light = (code: string | undefined) => {
-      if (code === hover) return;
-      if (hover) created.setFeatureState({ source: 'ground', sourceLayer: 'territory', id: hover }, { hover: false });
-      if (code) created.setFeatureState({ source: 'ground', sourceLayer: 'territory', id: code }, { hover: true });
-      hover = code;
+    let hover: FeatureIdentifier | undefined;
+    const light = (code?: string) => {
+      const source = latest.current.flights ? 'flights' : 'ground';
+      if (hover && (hover.id !== code || hover.source !== source)) {
+        created.setFeatureState(hover, { hover: false });
+        hover = undefined;
+      }
+      if (code && !hover) {
+        hover = source === 'ground' ? { source, sourceLayer: 'territory', id: code } : { source, id: code };
+        created.setFeatureState(hover, { hover: true });
+      }
       created.getCanvas().style.cursor = code ? 'pointer' : '';
     };
     const under = ({ point: { x, y } }: MapMouseEvent): string | undefined => {
@@ -197,15 +244,24 @@ export default function WorldMap({
       )[0];
       return (near ?? created.queryRenderedFeatures([x, y], { layers: ['territory'] })[0])?.properties.code;
     };
-    const codeUnder = ({ point: { x, y } }: MapMouseEvent, layer: string): string | undefined =>
-      created.getLayer(layer) &&
-      created.queryRenderedFeatures(
+    const codeUnder = ({ point: { x, y } }: MapMouseEvent, ...layers: string[]): string | undefined => {
+      if (!created.getLayer(layers[0])) return;
+      const r = layers[0] === 'flight' ? 7 : 4;
+      return created.queryRenderedFeatures(
         [
-          [x - 4, y - 4],
-          [x + 4, y + 4],
+          [x - r, y - r],
+          [x + r, y + r],
         ],
-        { layers: [layer] },
+        { layers },
       )[0]?.properties.code;
+    };
+    const flightUnder = (event: MapMouseEvent) => {
+      const { flights, onLeg } = latest.current;
+      const stop = codeUnder(event, 'flight-dot', 'flight-name');
+      if (stop && flights?.stops.has(stop)) return stop;
+      const code = onLeg && codeUnder(event, 'flight');
+      return code && flights?.routes.has(code) ? code : undefined;
+    };
     /** What a press here opens instead of a place. */
     const pointUnder = (event: MapMouseEvent): (() => void) | undefined => {
       const { airports, stations, hotels, onAirport, onStation, onHotel } = latest.current;
@@ -220,13 +276,23 @@ export default function WorldMap({
       return station ? () => onStation(station) : undefined;
     };
     created.on('mousemove', (event) => {
+      if (latest.current.flights) return light(flightUnder(event));
       const point = pointUnder(event);
       light(point ? undefined : under(event));
       if (point) created.getCanvas().style.cursor = 'pointer';
-      else if (!hover) created.getCanvas().style.cursor = '';
     });
-    created.on('mouseout', () => light(undefined));
+    created.on('mouseout', () => light());
+    created.on('movestart', () => light());
     created.on('click', (event) => {
+      const { flights, onLeg, airports, onAirport } = latest.current;
+      if (flights) {
+        const code = flightUnder(event);
+        if (!code) return;
+        if (flights.routes.has(code)) return onLeg?.(code);
+        const airport = airports.find(({ iata }) => iata === code);
+        if (airport) onAirport(airport);
+        return;
+      }
       const point = pointUnder(event);
       if (point) point();
       else latest.current.onPlace(under(event));
@@ -276,8 +342,18 @@ export default function WorldMap({
       ['airport', 'airport'],
     ] as const)
       if (map!.getLayer(layer))
-        map!.setLayoutProperty(layer, 'visibility', layers?.includes(group) ? 'visible' : 'none');
-  }, [map, ready, layers]);
+        map!.setLayoutProperty(layer, 'visibility', !flying && layers?.includes(group) ? 'visible' : 'none');
+  }, [map, ready, layers, flying]);
+  useEffect(() => {
+    if (!ready || !map) return;
+    const source = map.getSource<GeoJSONSource>('flights');
+    if (!source) return;
+    map.setGlobalStateProperty('flying', Boolean(flights));
+    void source.setData(flights?.data ?? { type: 'FeatureCollection', features: [] });
+  }, [map, ready, flights]);
+  useEffect(() => {
+    if (ready && map?.getSource('flights')) map.setGlobalStateProperty('leg', focus);
+  }, [map, ready, focus]);
   useEffect(() => {
     if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(spotOf(spot));
   }, [map, ready, spot]);
@@ -298,10 +374,25 @@ export default function WorldMap({
       map!.setFeatureState({ source: 'places', id: code }, { on });
     }
   }, [map, ready, colored]);
-  const key = chosen.join(' ');
+  const key = flying ? '' : chosen.join(' ');
   useEffect(() => {
     if (!map) return;
     const motion = { duration: still.matches ? 0 : 900 };
+    if (frame) {
+      const fit = () => {
+        map.setMinZoom(Math.log2(innerWidth / 512));
+        const padding = room();
+        const width = innerWidth - padding.left - padding.right;
+        padding.bottom = Math.max(padding.bottom, innerHeight - padding.top - width);
+        padMap(map, padding);
+        map.fitBounds(frame, { maxZoom: 8, ...motion });
+      };
+      fit();
+      const subscription = map.on('resize', fit);
+      return () => subscription.unsubscribe();
+    }
+    map.setMinZoom(0.6);
+    padMap(map, noPadding);
     const frames = spot
       ? [[...spot.position, ...spot.position]]
       : key
@@ -311,8 +402,7 @@ export default function WorldMap({
     const west = Math.min(...frames.map(([west]) => west));
     const east = Math.max(...frames.map(([, , east]) => east));
     /* A brand on most continents would show them twice. */
-    if (!frames.length || east - west > 270)
-      return void map.flyTo({ ...world(), ...motion, padding: { top: 0, right: 0, bottom: 0, left: 0 } });
+    if (!frames.length || east - west > 270) return void map.flyTo({ ...world(), ...motion, padding: noPadding });
     const bounds: LngLatBoundsLike = [
       west,
       Math.min(...frames.map(([, south]) => south)),
@@ -320,7 +410,7 @@ export default function WorldMap({
       Math.max(...frames.map(([, , , north]) => north)),
     ];
     map.fitBounds(bounds, { padding: room(), maxZoom: 8, ...motion });
-  }, [map, key, spot]);
+  }, [map, key, spot, frame]);
 
   return <div className="map" ref={element} />;
 }
