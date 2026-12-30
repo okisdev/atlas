@@ -122,13 +122,23 @@ test('through flights follow stop order in either direction and match leading ze
     shares: ['JL7054', 'QR4971'],
   };
   const back = { ...base, number: 'CX565', from: 'TPE', to: 'HKG', itinerary: ['KIX', 'TPE', 'HKG'] };
+  const evidence = { checked: '2026-12-16', coverage: 'partial' as const, sources: ['https://example.org/'] };
   const catalog: FlightCatalog = {
     notice: 'sample',
     feeds: [
-      { source: 'hk', ...period, flights: [hk, back, { ...base, number: 'CX008', from: 'HKG', to: 'TPE' }] },
+      {
+        source: 'hk',
+        ...period,
+        ...evidence,
+        dateBasis: 'airport',
+        airport: 'HKG',
+        flights: [hk, back, { ...base, number: 'CX008', from: 'HKG', to: 'TPE' }],
+      },
       {
         source: 'tpe',
         ...period,
+        ...evidence,
+        dateBasis: 'departure',
         flights: [
           { ...base, number: 'CX564', from: 'TPE', to: 'KIX' },
           { ...base, number: 'CX565', from: 'KIX', to: 'TPE' },

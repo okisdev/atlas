@@ -1,7 +1,7 @@
 import type { Airport, FlightCatalog, FlightFeed, PageDirectory } from 'atlas-pipeline/formats';
 import type { Route } from './route.ts';
 
-type Service = Pick<FlightFeed, 'start' | 'end' | 'source'> & FlightFeed['flights'][number];
+type Service = Pick<FlightFeed, 'start' | 'end' | 'source'> & { sample: boolean } & FlightFeed['flights'][number];
 
 export interface Connection {
   code: string;
@@ -50,7 +50,13 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
       const [from, to] = reverse ? [dest, origin] : [origin, dest];
       const code = from.iata + '-' + to.iata;
       const connection = connections.get(code) ?? { code, from, to, services: [] };
-      const service = { start: feed.start, end: feed.end, ...row, source: feed.source };
+      const service = {
+        sample: feed.coverage === 'sample',
+        start: feed.start,
+        end: feed.end,
+        ...row,
+        source: feed.source,
+      };
       connection.services.push(service);
       connections.set(code, connection);
     }
@@ -70,7 +76,14 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
     regions: new Set([...served].map((a) => a.region)).size,
     coverage: catalog.feeds
       .filter((f) => sources.has(f.source))
-      .map(({ source, start, end }) => ({ source, start, end })),
+      .map(({ source, start, end, checked, sources, coverage }) => ({
+        source,
+        start,
+        end,
+        checked,
+        sources,
+        coverage,
+      })),
   };
 }
 
