@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { loadSource } from '../src/load.ts';
-import { kilometers } from '../src/networks/places.ts';
+import { kilometers } from '../src/distance.ts';
 import { isCalledLike } from '../src/organizations.ts';
 import { data } from '../src/paths.ts';
 import { chineseOf, entryOf, itemOf, kinds, type Known, type Registered } from '../src/refresh/organizations.ts';
