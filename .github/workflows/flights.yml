@@ -1,0 +1,61 @@
+name: Refresh flight schedules
+
+on:
+  schedule:
+    - cron: '23 3 * * 3'
+  workflow_dispatch:
+  pull_request:
+    paths:
+      - .github/workflows/flights.yml
+
+permissions:
+  contents: read
+
+concurrency:
+  group: flight-schedules-${{ github.ref }}
+
+jobs:
+  schedules:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # ratchet:actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
+      - uses: pnpm/action-setup@73e46992e05b19abd31f2f3c20e0e7370d762115 # ratchet:pnpm/action-setup@v6.1.1
+        with:
+          version: 12.31.0
+      - uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # ratchet:actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+          cache: pnpm
+      - run: pnpm install --frozen-lockfile
+      - name: Refresh each source independently
+        id: refresh
+        continue-on-error: true
+        run: pnpm refresh:flights
+      - name: Verify the candidate and retain source terms
+        run: |
+          node --test pipeline/test/flights.test.ts pipeline/test/bts.test.ts
+          node --input-type=module <<'JS'
+          import {writeFileSync} from 'node:fs';
+          import {loadSource} from './pipeline/src/load.ts';
+          import {renderNotice} from './pipeline/src/publish/notice.ts';
+          const {upstreams, flights}=loadSource('data');
+          for(const {source,start,end,checked,coverage,flights:rows} of flights) console.log(source,start,end,checked,coverage,rows.length);
+          writeFileSync('NOTICE.txt',renderNotice(upstreams));
+          JS
+          git diff --stat -- data/generated/flights
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # ratchet:actions/upload-artifact@v7.0.2
+        with:
+          name: flight-schedules
+          path: |
+            data/generated/flights
+            NOTICE.txt
+          if-no-files-found: error
+          retention-days: 30
+      - name: Report incomplete refreshes
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          echo 'At least one source failed. Its last verified data was retained.' >> "$GITHUB_STEP_SUMMARY"
+          exit 1
