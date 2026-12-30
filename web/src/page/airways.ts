@@ -1,4 +1,5 @@
 import type { Airport, FlightCatalog, FlightFeed, PageDirectory } from 'atlas-pipeline/formats';
+import { flightKey, type Planned } from 'atlas-pipeline/schedule';
 import type { Route } from './route.ts';
 
 type Service = Pick<FlightFeed, 'start' | 'end' | 'source'> & { sample: boolean } & FlightFeed['flights'][number];
@@ -8,8 +9,8 @@ export interface Connection {
   from: Airport;
   to: Airport;
   services: Service[];
+  planned: Planned[];
 }
-const flightKey = (number: string) => number.replace(/^([A-Z0-9]{2})0+(?=\d)/, '$1');
 
 export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { airport, id, place, flight }: Route) {
   const airports = new Map(directory.airports.map((a) => [a.iata, a]));
@@ -50,7 +51,7 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
             : dest.iata < origin.iata);
       const [from, to] = reverse ? [dest, origin] : [origin, dest];
       const code = from.iata + '-' + to.iata;
-      const connection = connections.get(code) ?? { code, from, to, services: [] };
+      const connection = connections.get(code) ?? { code, from, to, services: [], planned: [] };
       const service = {
         sample: feed.coverage === 'sample',
         start: feed.start,
@@ -72,6 +73,16 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
       connections.set(code, connection);
     }
   }
+  const byLeg = new Map<string, Connection>();
+  for (const pair of connections.values())
+    for (const row of pair.services)
+      if ('number' in row) byLeg.set([row.from, row.to, row.id, row.region, flightKey(row.number)].join(' '), pair);
+  for (const feed of catalog.feeds)
+    if (feed.dateBasis === 'departure')
+      for (const row of feed.flights) {
+        const pair = byLeg.get([row.from, row.to, row.id, row.region, flightKey(row.number)].join(' '));
+        if (pair) pair.planned.push({ ...row, source: feed.source, sample: feed.coverage === 'sample' });
+      }
   const pairs = [...connections.values()].sort(
     (a, b) => Number(hubs.has(b.from.iata)) - Number(hubs.has(a.from.iata)) || a.code.localeCompare(b.code, 'en'),
   );
@@ -81,6 +92,7 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
   }
   return {
     pairs,
+    wanted,
     legs: pairs.map(({ from, to }) => ({ from: from.iata, to: to.iata })),
     airlines: directory.brands.filter((b) => carriers.has(b.id)),
     cities: new Set([...served].map((a) => a.city.id ?? a.region + ' ' + a.city.name)).size,

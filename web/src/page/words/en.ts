@@ -77,6 +77,20 @@ export const en = {
   noRoutes: 'No routes in these records.',
   scope: 'Partial coverage · local times',
   observed: 'Airport records',
+  metroCode: 'City code',
+  byDate: 'Departure date',
+  allPeriods: 'All records',
+  ambiguous: 'Conflicting records excluded from totals.',
+  greatCircle: (distance: number) => 'Great circle · ' + number.format(distance) + ' km',
+  elapsed: (hours: number, minutes: number) =>
+    'Planned · ' + number.format(hours) + ' h ' + number.format(minutes) + ' min',
+  weekOf: (date: string, total: number, carriers: number) =>
+    'Week of ' +
+    date +
+    ' · ' +
+    count(total, 'listed departure', 'listed departures') +
+    ' · ' +
+    count(carriers, 'airline', 'airlines'),
   scheduled: 'Timetable',
   daysAll: 'Daily',
   depart: 'Departs',
@@ -131,6 +145,7 @@ export const en = {
     carriers: 'Carriers',
     aircraftTypes: 'Aircraft types',
     flightHistory: 'Flight archives',
+    flightDays: 'Scheduled departures',
     flights: 'Flight legs',
     airlines: 'Airlines',
     airports: 'Airports',

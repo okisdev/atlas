@@ -68,6 +68,15 @@ export const zhHans: Words = {
   noRoutes: '现有资料未收录相关航线。',
   scope: '仅覆盖部分航线 · 当地时间',
   observed: '机场记录',
+  metroCode: '城市代码',
+  byDate: '出发日期',
+  allPeriods: '全部记录',
+  ambiguous: '记录冲突，未计入总数。',
+  greatCircle: (distance: number) => '直线距离 · ' + number.format(distance) + ' km',
+  elapsed: (hours: number, minutes: number) =>
+    '计划时长 · ' + number.format(hours) + ' 小时 ' + number.format(minutes) + ' 分',
+  weekOf: (date: string, total: number, carriers: number) =>
+    date + ' 起一周 · ' + number.format(total) + ' 个已收录班次 · ' + number.format(carriers) + ' 家航司',
   scheduled: '计划班表',
   daysAll: '每天',
   depart: '起飞',
@@ -122,6 +131,7 @@ export const zhHans: Words = {
     carriers: '运营商',
     aircraftTypes: '机型',
     flightHistory: '历史班表',
+    flightDays: '计划出发班次',
     flights: '航段',
     airlines: '航空公司',
     airports: '机场',

@@ -76,6 +76,15 @@ export const zhHant: Words = {
   noRoutes: '現有資料未收錄相關航線。',
   scope: '僅涵蓋部分航線 · 當地時間',
   observed: '機場紀錄',
+  metroCode: '城市代碼',
+  byDate: '出發日期',
+  allPeriods: '全部紀錄',
+  ambiguous: '紀錄有衝突，未計入總數。',
+  greatCircle: (distance: number) => '直線距離 · ' + number.format(distance) + ' km',
+  elapsed: (hours: number, minutes: number) =>
+    '預計需時 · ' + number.format(hours) + ' 小時 ' + number.format(minutes) + ' 分鐘',
+  weekOf: (date: string, total: number, carriers: number) =>
+    date + ' 起一週 · ' + number.format(total) + ' 個已收錄班次 · ' + number.format(carriers) + ' 間航空公司',
   scheduled: '航班時間表',
   daysAll: '每日',
   depart: '起飛',
@@ -130,6 +139,7 @@ export const zhHant: Words = {
     carriers: '營運商',
     aircraftTypes: '機型',
     flightHistory: '歷史班表',
+    flightDays: '計劃出發班次',
     flights: '航段',
     airlines: '航空公司',
     airports: '機場',

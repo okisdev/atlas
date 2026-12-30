@@ -674,6 +674,7 @@ export function AirportCard({
       <dl className="facts">
         <Fact sign={<ClockIcon />} label={words.localTime} values={local ? [local] : []} />
         <Fact sign={<GlobeIcon />} label={words.timezone} values={airport.timezone ? [airport.timezone] : []} />
+        {airport.metro && <Fact sign={<GlobeIcon />} label={words.metroCode} values={[airport.metro]} />}
         <Fact sign={<BoardingPassIcon />} label={words.airportCode} values={[iata, ...(icao ? [icao] : [])]} />
         <Fact
           sign={<GlobeIcon />}

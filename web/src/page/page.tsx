@@ -333,7 +333,7 @@ export function Page() {
           airports={directory.airports}
           legs={airport && !here.leg && !here.flight ? undefined : network?.legs}
           selectedLeg={connectionOf(network, here.leg)?.code}
-          onLeg={(leg) => visit({ ...here, leg })}
+          onLeg={(leg) => visit({ ...here, leg, day: undefined })}
           spot={spot}
           stations={stops.value}
           onStation={({ region, id }) => visit({ place: region, station: id })}

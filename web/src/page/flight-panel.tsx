@@ -1,3 +1,6 @@
+import { useMemo } from 'react';
+import { kilometers } from 'atlas-pipeline/distance';
+import { flightKey, monday, scheduleOf, type Departure } from 'atlas-pipeline/schedule';
 import { BoardingPassIcon, ChevronRightIcon, GlobeIcon, PlaneIcon, RadioTowerIcon } from '@mokiea/react/icon';
 import type { Airport, PageBrand } from 'atlas-pipeline/formats';
 import { airportRoute } from '../search/names.ts';
@@ -155,9 +158,30 @@ function daysOf(days: string, words: Words) {
   return Array.from(days, (n) => day.format(Date.UTC(2024, 0, Number(n)))).join(words.comma);
 }
 
-function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection: Connection; network: Network }) {
+function Details({
+  connection,
+  network,
+  go,
+  route,
+}: Pick<Shared, 'go' | 'route'> & { connection: Connection; network: Network }) {
   const words = useWords();
-  const { from, to, services } = connection;
+  const { from, to } = connection;
+  const daily = useMemo(
+    () =>
+      scheduleOf(connection.planned, [connection.from, connection.to]).filter(
+        (r) =>
+          !network.wanted ||
+          flightKey(r.number) === network.wanted ||
+          r.shares?.some((n) => flightKey(n) === network.wanted),
+      ),
+    [connection, network.wanted],
+  );
+  const days = [...new Set(daily.map((r) => r.start))];
+  const date = route.day && days.includes(route.day) ? route.day : undefined;
+  const services = date ? daily.filter((r) => r.start === date) : connection.services;
+  const week = date && monday(date);
+  const dates = new Intl.DateTimeFormat(words.tag, { dateStyle: 'medium', timeZone: 'UTC' });
+  const km = Math.round(kilometers(from.position, to.position));
   const aircraft = useAsked(
     services.some((s) => 'number' in s && s.aircraftType) ? 'aircraft' : undefined,
     readAircraft,
@@ -174,6 +198,23 @@ function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection:
           </Go>
         ))}
       </div>
+      <div className="flight-calendar">
+        <small>{words.greatCircle(km)}</small>
+        {daily.length > 0 && (
+          <select
+            aria-label={words.byDate}
+            value={date ?? ''}
+            onChange={(e) => go({ ...route, day: e.target.value || undefined })}
+          >
+            <option value="">{words.allPeriods}</option>
+            {days.map((d) => (
+              <option key={d} value={d}>
+                {dates.format(new Date(d))}
+              </option>
+            ))}
+          </select>
+        )}
+      </div>
       {[from, to].map((origin) => {
         const group = services
           .filter((s) => s.from === origin.iata)
@@ -183,16 +224,26 @@ function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection:
               ('number' in a && 'number' in b ? a.number.localeCompare(b.number) : a.id.localeCompare(b.id)),
           );
         if (!group.length) return null;
+        const weekly = week
+          ? daily.filter((r) => r.from === origin.iata && !r.ambiguous && monday(r.start) === week)
+          : [];
+        const carriers = new Set(weekly.map((r) => r.id + ' ' + r.region));
         return (
           <section key={origin.iata}>
             <h2>
               <PlaneIcon />
               {origin.iata} → {group[0].to}
             </h2>
+            {week && (
+              <small className="credit">
+                {words.weekOf(dates.format(new Date(week)), weekly.length, carriers.size)}
+              </small>
+            )}
             <ul className="departures">
               {group.map((s, index) => {
                 const airline = network.airlines.find((b) => b.id === s.id);
                 const info = 'number' in s ? s : undefined;
+                const dated = 'evidence' in s ? (s as Departure) : undefined;
                 const hours =
                   info &&
                   [
@@ -221,6 +272,10 @@ function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection:
                           {info?.days && ' · ' + daysOf(info.days, words)}
                         </p>
                       )}
+                      {dated?.minutes !== undefined && (
+                        <p>{words.elapsed(Math.floor(dated.minutes / 60), dated.minutes % 60)}</p>
+                      )}
+                      {dated?.ambiguous && <p>{words.ambiguous}</p>}
                       {info?.aircraftType && (
                         <p>
                           {words.aircraft}{' '}
@@ -239,7 +294,7 @@ function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection:
                         </p>
                       )}
                       <small>
-                        {sourceNames[s.source]}
+                        {dated ? dated.evidence.map((name) => sourceNames[name]).join(' + ') : sourceNames[s.source]}
                         {s.sample ? ' · ' + words.sample : ''} ·{' '}
                         {s.source === 'us'
                           ? ''
@@ -267,7 +322,7 @@ export function FlightPanel({
 }: Pick<Shared, 'route' | 'go'> & { brand?: PageBrand; airport?: Airport; asked: Routes }) {
   const words = useWords();
   const { value: network } = asked;
-  const { leg, flight, ...base } = route;
+  const { leg, flight, day: _, ...base } = route;
   const selected = connectionOf(network, leg);
   const { shown, more } = useMore(network?.pairs.length ?? 0);
   const title = selected
@@ -298,7 +353,7 @@ export function FlightPanel({
       ) : (
         <>
           {selected ? (
-            <Details connection={selected} network={network} go={go} />
+            <Details route={route} connection={selected} network={network} go={go} />
           ) : list && network.pairs.length ? (
             <>
               <section>
@@ -314,7 +369,7 @@ export function FlightPanel({
                     const [origin, destination] = forward ? [from, to] : [to, from];
                     return (
                       <li key={code}>
-                        <Go go={go} to={{ ...route, leg: code }}>
+                        <Go go={go} to={{ ...route, leg: code, day: undefined }}>
                           <i aria-hidden>
                             <Flag place={to.region} />
                           </i>

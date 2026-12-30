@@ -69,7 +69,14 @@ export function codeReader(directory: Directory) {
 
     if (/^[A-Z][A-Z\d]{2,3}$/.test(query))
       for (const airport of directory.airports) {
-        const code = airport.iata === query ? airport.iata : airport.icao?.startsWith(query) ? airport.icao : undefined;
+        const code =
+          airport.iata === query
+            ? airport.iata
+            : airport.metro === query
+              ? query
+              : airport.icao?.startsWith(query)
+                ? airport.icao
+                : undefined;
         if (!code) continue;
         const fit = fitOf(code, query);
         hits.push({

@@ -10,6 +10,7 @@ export interface Route {
   airport?: string;
   leg?: string;
   flight?: string;
+  day?: string;
   /** The ID of a city. */
   city?: string;
   /** The ID of a station. */
@@ -39,6 +40,7 @@ const PARTS = [
   'airport',
   'leg',
   'flight',
+  'day',
   'city',
   'station',
   'hotel',

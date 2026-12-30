@@ -193,3 +193,17 @@ test('a passenger flight number skips the cargo holder while a bare code still l
   assert.ok(keys('QR 4971').includes('brand qatar-airways'));
   assert.ok(keys('DOT 19779').includes('brand cathay-pacific'));
 });
+
+test('a metropolitan code finds its airports while preserving direct airport lookup', () => {
+  for (const [code, members] of [
+    ['TYO', ['HND', 'NRT']],
+    ['NYC', ['JFK', 'EWR', 'LGA']],
+    ['SEL', ['ICN', 'GMP']],
+  ] as const) {
+    for (const airport of members) {
+      const hit = search(code).find((h) => h.to.airport === airport);
+      assert.equal(hit?.evidence?.text, code);
+      assert.ok(keys(airport).includes('airport ' + airport));
+    }
+  }
+});
