@@ -11,7 +11,7 @@ const fileName = /^([a-z0-9]+(?:-[a-z0-9]+)*)(?:(?:\.mono)?\.(svg)|\.(png))$/;
 const active =
   /<(script|foreignObject|image|iframe|animate|set|a)\b|\son\w+\s*=|<!(DOCTYPE|ENTITY)|@import|url\(\s*['"]?(?!#)|href\s*=\s*['"](?!#)/i;
 const signature = Buffer.from('89504e470d0a1a0a', 'hex');
-const largest = 256;
+const largest = 512;
 const settings = new Set(['shared.json', 'sources.json']);
 
 function svgError(svg: string) {

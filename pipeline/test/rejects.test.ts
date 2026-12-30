@@ -109,7 +109,7 @@ for (const [name, path, change, message] of [
     /not allowed/,
   ],
   ['a png that is something else', 'icons/keeta.png', '<svg/>', /must be a png/],
-  ['an oversized png', 'icons/keeta.png', pngOf(512), /at most 256 pixels/],
+  ['an oversized png', 'icons/keeta.png', pngOf(513), /at most 512 pixels/],
   [
     'a png without a source',
     'icons/sources.json',
