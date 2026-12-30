@@ -110,6 +110,16 @@ A departure uses the same local date for `start` and `end`. Join its `evidence` 
 
 A weekly row groups one airline and region, direction and Monday `start`. It gives the resolved `count`, the number of excluded source records in `unresolved`, the distinct planned type IDs in `aircraft` and the approximate great circle distance in `km`. Compare like periods. Coverage can be partial, especially on the first or last week of a feed.
 
+## Airport guide
+
+`catalog/airport-guide.json` joins selected airports, stations and airlines by their directory codes and IDs. Keep its `notice`, per-record notices, verification dates and sources. A missing record means coverage is unknown.
+
+- `terminals` gives usual check-in locations, a terminal map, station IDs and directed transfers. Follow `stationVia` when the station serves the terminal through another building. The small `stations` list names these stations. Walking and transfer minutes exclude time at counters and border checks. Confirm the operating flight before travelling.
+- `facilities` lists passenger services, access sides and locations. Check a lounge's `eligibility` link for its own admission rules.
+- `services` uses the airline brand ID. The optional links in `links` lead to the airline. `apps` holds Apple app IDs and Android package names. Airlines can share a `loyalty` program ID.
+- `connections` lists railway, metro and ferry stops in order. A station ID opens the matching regional station file. A port ID is shared across water routes. An airport can require one change. Follow `interchange` at a stop to another connection ID. Respect suspended and transit only services. A partial line omits some stops, and a conditional stop has limited service.
+- Where published, `trains.forward` follows stop order and `back` runs in reverse. Weekdays are numbered from Monday (1) to Sunday (7), daily when absent. Check public holiday service with the operator. A timetable's effective date and a record's verification date refer to different events.
+
 ## Airports
 
 `catalog/airports.json` lists under `airports` the airports with scheduled flights that have an IATA code, one entry each.

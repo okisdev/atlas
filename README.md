@@ -29,6 +29,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Flight archives | `catalog/flights/history.json` | Find earlier snapshots by source and period |
 | Banks | `catalog/banks.json` | Find the SWIFT codes of a brand |
 | SWIFT codes | `catalog/bics/hk.json` | Find the institution behind a SWIFT code, one file per territory |
+| Airport guide | `catalog/airport-guide.json` | Find terminal access, airline services, airport facilities, rail links and ferries |
 | Airports | `catalog/airports.json` | Look up airports by IATA, ICAO or metropolitan code |
 | Territories | `catalog/territories.json` | Find the currency, emergency numbers, sockets and side of the road of a territory |
 | Stations | `catalog/stations/kr.json` | Find a railway or metro station by its name or code, one file per territory |
