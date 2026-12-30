@@ -100,10 +100,24 @@
     "reads": []
   },
   {
+    "name": "Korea Airports Corporation, international passenger schedules",
+    "url": "https://www.data.go.kr/data/15003087/fileData.do",
+    "license": "Unrestricted use with attribution to Korea Airports Corporation, https://www.data.go.kr/ugs/selectPortalPolicyView.do",
+    "use": "Selected international schedules in catalog/flights.json and the dated departure files.",
+    "reads": ["https://www.data.go.kr/"]
+  },
+  {
+    "name": "Korea Airports Corporation, domestic passenger schedules",
+    "url": "https://www.data.go.kr/data/15043890/fileData.do",
+    "license": "Unrestricted use with attribution to Korea Airports Corporation, https://www.data.go.kr/ugs/selectPortalPolicyView.do",
+    "use": "Selected domestic schedules in catalog/flights.json and the dated departure files.",
+    "reads": []
+  },
+  {
     "name": "U.S. Bureau of Transportation Statistics, T-100 International Segment (All Carriers)",
     "url": "https://www.transtats.bts.gov/Fields.asp?gnoyr_VQ=FJE",
     "license": "Public domain, work of the United States government",
-    "use": "Monthly counts of scheduled international passenger departures performed in catalog/flights.json.",
+    "use": "Monthly international passenger departures, seats, passengers and equipment statistics in catalog/flights.json.",
     "reads": ["https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FJE"]
   },
   {
