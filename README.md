@@ -23,6 +23,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Carriers | `catalog/carriers.json` | Find the operator behind a mobile network code or an AS number |
 | Service networks | `networks/services/telegram.txt` | Read the addresses that a service publishes, one CIDR per line |
 | Airlines | `catalog/airlines.json` | Find an airline by IATA or ICAO code, call sign or ticket prefix |
+| Aircraft | `catalog/aircraft.json` | Compare aircraft specifications, cabin versions, registrations and operator history |
 | Aircraft types | `catalog/aircraft-types.json` | Match equipment codes to aircraft models and families |
 | Flight legs | `catalog/flights.json` | Look up routes by airline or airport, with dated schedules and operating records where available |
 | Departures by date | `catalog/flight-days.json` | Compare local departure dates, scheduled durations and weekly counts by airline and direction |

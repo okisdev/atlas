@@ -83,6 +83,15 @@ Check a dated record against the inclusive local dates `start` and `end`. An abs
 
 `catalog/aircraft-types.json` contains a separate `notice` and `aircraftTypes`. Preserve its attribution and license. Use the stable `id` when linking a type, its `name` for display and `manufacturer` for grouping. The optional `icao` designator and optional `iata` list belong to different code systems. Some equipment codes identify only a family. Do not infer a variant, a registration or an actual aircraft from a scheduled type.
 
+## Aircraft and cabins
+
+`catalog/aircraft.json` links to the aircraft type directory by stable ID. Preserve the source notice, evidence and verification dates. Coverage is selective.
+
+- `models` gives dimensions in metres, published range and speed with units, engine options and known milestones. The figures describe particular configurations, not a guarantee of performance. The optional dates retain the precision of the source. Open `views` relative to the published base for an original schematic of the aircraft from above, the side and the front. The views follow overall length, span and height. They approximate component shapes.
+- `fleets` links an airline and a type to alternative cabin versions. Seat pitch, width and bed length are in inches. A range has two endpoints. Missing amenities or bed information are unknown. Check the operator's seat map before selecting a seat. Do not infer a layout from capacity or equipment code alone. A dated fleet total counts aircraft once across all cabin versions.
+- `airframes` identifies individual aircraft by stable ID, with the manufacturer serial number in `msn`. Use a registration, an ICAO hex address or a serial preceded by `MSN` to search. Serial numbers can repeat across types. Preserve all matches and narrow them by type and date.
+- Registration and operator histories track separate facts. Here `start` is inclusive, `end` is exclusive and an absent start does not establish a dated assignment. Do not extend an assignment past `checked`. A registration does not prove operation. Whole years since first flight are only available if that date is known.
+
 ## Flight legs
 
 `catalog/flights.json` holds a `notice` to preserve with every copy and a list of `feeds`. Each has a `source`, inclusive `start` and `end` dates and a list of `flights`. Coverage is partial. Check the dates before using a record. Neither a scheduled service nor a past flight guarantees that a route runs today.
