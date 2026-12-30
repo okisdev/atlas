@@ -64,10 +64,26 @@ The choice of networks draws on the per network user estimates of APNIC Labs.
 
 - `iata` holds the codes of two characters that start a flight number on a ticket, `CX` in `CX888`.
 - `icao` holds the codes of three letters that flight trackers use, `CPA` in `CPA888`. Either list may be empty.
+- `callsigns` maps an ICAO code to its spoken designator when known.
+- `dot` lists the five digit airline identifiers of the US Department of Transportation. A reporting carrier can use a different code from the one printed on tickets.
+- `prefixes` lists the first three digits of passenger ticket numbers issued by the airline. Keep leading zeroes. An issuer need not fly any particular leg of the trip.
+- `hubs` lists verified hub airports by IATA code. `alliance` is `oneworld`, `skyteam` or `star`. A missing field means no information.
 - `cargo` is `true` for an airline that carries no passengers.
 - `sources` and `checked` state where the codes were read and when.
 
 An ICAO code leads to one `id`. IATA lets two airlines share a code when their routes do not meet, so a lookup by it can give more than one. A flight number names the airline that sells the flight, which may not be the one that flies it.
+
+## Flight legs
+
+`catalog/flights.json` holds a `notice` to preserve with every copy and a list of `feeds`. Each has a `source`, inclusive `start` and `end` dates and a list of `flights`. Coverage is partial. Check the dates before using a record. Neither a scheduled service nor a past flight guarantees that a route runs today.
+
+Join `id` and `region` to one entry in `airlines`, and `id` to the brand for its name and icon. Each directed leg joins `from` and `to` to airport IATA codes. A through flight has a separate leg for each consecutive pair of airports that a source confirms. When available, `itinerary` gives the stops in order.
+
+- `hk` covers passenger arrivals and departures recorded at Hong Kong. The first listed flight number and its ICAO code identify the reporting airline. This does not verify the operator independently. Only the leg adjacent to Hong Kong is counted.
+- `tw` covers international passenger schedules published by the Civil Aviation Administration of Taiwan. `tpe` covers dated flight pairs published by Taoyuan International Airport, including services at other airports in Taiwan.
+- `us` reports monthly `count` of scheduled international passenger departures performed to or from the United States and its territories. A count has no flight number or timetable.
+
+Numbered records give the primary `number`, optional marketing numbers in `shares`, and scheduled local clock times in `departure` or `arrival` or both. These times do not specify elapsed time. The inclusive dates refer to the source's local schedule. `days` lists operating weekdays from `1` for Monday to `7` for Sunday and is absent on a single date. For airport records it describes observations only. Do not add the shared numbers, schedules and operating counts together. A service can appear in multiple feeds.
 
 ## Airports
 
