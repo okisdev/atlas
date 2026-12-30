@@ -293,6 +293,8 @@ test('unknown aircraft, impossible offsets, malformed terminals or dates and edi
   assert.equal(load(base).flights.length, 1);
   for (const entry of [
     { departureTerminal: 'Bad terminal' },
+    { arrivalTerminal: '1234567' },
+    { arrivalDayOffset: 0, departure: undefined },
     { arrivalDayOffset: 3 },
     { arrivalDayOffset: -2 },
     { arrivalDayOffset: 0.5 },
@@ -312,6 +314,8 @@ test('unknown aircraft, impossible offsets, malformed terminals or dates and edi
       /invalid date basis|missing snapshot metadata|missing flight source/,
     );
   }
+  const hk = snapshotOf({ source: 'hk', start: date, end: date, flights: [row] }, date);
+  assert.throws(() => load({ ...base, 'generated/flights/hk.json': hk }), /Hong Kong side/);
   const file = 'generated/flights/history/' + snapshotName(feed);
   assert.equal(load({ ...sample(), [file]: feed }).archive.length, 1);
   assert.throws(() => load({ ...sample(), [file]: { ...feed, checked: '2026-12-17' } }), /snapshot name/);

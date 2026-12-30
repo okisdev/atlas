@@ -9,6 +9,7 @@ import {
   checkFeed,
   clock,
   flightNumber,
+  loadFlights,
   snapshotName,
   snapshotOf,
   terminal,
@@ -361,7 +362,11 @@ function atomicWrite(file: string, content: string) {
 if (import.meta.main) {
   const { flightDirectory: subjects, aircraft } = loadSource(data);
   const accept = process.argv.includes('--accept');
-  const sources = process.argv.slice(2).filter((arg) => arg !== '--accept');
+  const args = process.argv.slice(2).filter((arg) => arg !== '--accept');
+  const from = args[0] === '--from' ? args[1] : undefined;
+  if (args[0] === '--from' && (!from || args.length < 3 || accept))
+    throw new Error('Specify a candidate data directory and at least one source without --accept.');
+  const sources = from ? args.slice(2) : args;
   if (accept && sources.length !== 1) throw new Error('Name one verified source with --accept.');
   const jobs = {
     us: () => refreshUS(subjects),
@@ -378,10 +383,16 @@ if (import.meta.main) {
   };
   const chosen = sources.length ? sources : Object.keys(jobs);
   for (const source of chosen) if (!Object.hasOwn(jobs, source)) throw new Error(`Unknown source ${source}`);
+  const checks = validation();
+  const candidates = from ? loadFlights(from, subjects, checks).flights : undefined;
+  checks.finish();
   const results = await Promise.allSettled(
     [...new Set(chosen)].map(async (source) => {
-      const feed = await jobs[source as keyof typeof jobs]();
-      saveSchedule(subjects, feed, undefined, accept);
+      const input = candidates?.find((f) => f.source === source);
+      if (from && (!input || input.checked > iso(Date.now()) || input.coverage === 'sample'))
+        throw new Error(source + ': no verified candidate');
+      const feed = input ?? (await jobs[source as keyof typeof jobs]());
+      saveSchedule(subjects, feed, undefined, accept, input?.checked);
       console.log(source, feed.start, feed.end, feed.flights.length);
     }),
   );

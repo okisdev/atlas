@@ -30,13 +30,15 @@ jobs:
           node-version: 24
           cache: pnpm
       - run: pnpm install --frozen-lockfile
-      - name: Refresh each source independently
+      - name: Refresh Hong Kong, Taiwan CAA and US records
         id: refresh
         continue-on-error: true
-        run: pnpm refresh:flights
+        run: pnpm refresh:flights hk tw us
       - name: Verify the candidate and retain source terms
         run: |
           node --test pipeline/test/flights.test.ts pipeline/test/bts.test.ts
+          pnpm refresh:flights --from data tpe
+          git diff --exit-code -- data/generated/flights/tpe.json
           node --input-type=module <<'JS'
           import {writeFileSync} from 'node:fs';
           import {loadSource} from './pipeline/src/load.ts';
