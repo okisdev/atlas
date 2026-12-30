@@ -1,0 +1,530 @@
+[
+  {
+    "id": "hkg-t1",
+    "airport": "HKG",
+    "terminal": "T1",
+    "stations": ["hk-air"],
+    "checkIn": [
+      {"brand": "cathay-pacific", "floor": "L7", "counters": "B, C"},
+      {"brand": "eva-air", "floor": "L7", "counters": "E"},
+      {"brand": "china-airlines", "floor": "L7", "counters": "F"}
+    ],
+    "transfers": [
+      {"to": "hkg-t2", "area": "landside", "mode": "walk"}
+    ],
+    "map": "https://www.hongkongairport.com/en/map/",
+    "sources": [
+      "https://www.hongkongairport.com/en/flights/airlines-information/airlines.page",
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/customer-services-centres",
+      "https://www.mtr.com.hk/en/customer/services/aestations_airport.html",
+      "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1857",
+      "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1852"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hkg-t2",
+    "airport": "HKG",
+    "terminal": "T2",
+    "stations": ["hk-air"],
+    "checkIn": [
+      {"brand": "hk-express", "floor": "L7", "counters": "U"},
+      {"brand": "hong-kong-airlines", "floor": "L7", "counters": "Q, R"},
+      {"brand": "greater-bay-airlines", "floor": "L7", "counters": "Q, S"}
+    ],
+    "transfers": [
+      {"to": "hkg-t1", "area": "landside", "mode": "walk"},
+      {"to": "hkg-t1", "area": "airside", "mode": "people-mover", "via": "APM after immigration"}
+    ],
+    "map": "https://www.hongkongairport.com/en/map/",
+    "sources": [
+      "https://www.hongkongairport.com/en/flights/airlines-information/airlines.page",
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/customer-services-centres",
+      "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1857",
+      "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1852",
+      "https://www.hongkongairport.com/en/media-centre/press-release/2026/pr_1868",
+      "https://www.hongkongairport.com/en/passenger-guide/airport-facilities-services/automated-people-mover"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hnd-t1",
+    "airport": "HND",
+    "terminal": "T1",
+    "stations": ["jp-q906745", "jp-q5647752"],
+    "checkIn": [
+      {"brand": "jal", "service": "domestic", "floor": "2F"},
+      {"brand": "skymark", "service": "domestic", "floor": "2F"},
+      {"brand": "starflyer", "service": "domestic", "floor": "2F"}
+    ],
+    "transfers": [
+      {"to": "hnd-t2", "area": "landside", "mode": "shuttle", "via": "1F stop 8"},
+      {"to": "hnd-t3", "area": "landside", "mode": "shuttle", "via": "1F stop 8"}
+    ],
+    "map": "https://tokyo-haneda.com/en/floor/floor-guide.html?area=7&tab=terminal1",
+    "sources": [
+      "https://tokyo-haneda.com/en/flight/dms/dep_step.html?tab=terminal1",
+      "https://www.tokyo-monorail.co.jp/english/guidance/haneda1/index.html",
+      "https://www.haneda-tokyo-access.com/en/haneda-airport/to-terminal.html",
+      "https://tokyo-haneda.com/en/access/travel_between_terminals/index.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hnd-t2",
+    "airport": "HND",
+    "terminal": "T2",
+    "stations": ["jp-q906745", "jp-q5647754"],
+    "checkIn": [
+      {"brand": "ana", "service": "domestic", "floor": "2F"},
+      {"brand": "air-do", "service": "domestic", "floor": "2F"},
+      {"brand": "solaseed-air", "service": "domestic", "floor": "2F"}
+    ],
+    "transfers": [
+      {"to": "hnd-t1", "area": "landside", "mode": "shuttle", "via": "1F stop 9"},
+      {"to": "hnd-t3", "area": "landside", "mode": "shuttle", "via": "1F stop 9 via T1"}
+    ],
+    "map": "https://tokyo-haneda.com/en/floor/floor-guide.html?area=8&tab=terminal2",
+    "sources": [
+      "https://tokyo-haneda.com/en/flight/dms/dep_step.html?tab=terminal2",
+      "https://www.tokyo-monorail.co.jp/english/guidance/haneda2/index.html",
+      "https://www.haneda-tokyo-access.com/en/haneda-airport/to-terminal.html",
+      "https://tokyo-haneda.com/en/access/travel_between_terminals/index.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hnd-t3",
+    "airport": "HND",
+    "terminal": "T3",
+    "stations": ["jp-q124478321", "jp-q5364359"],
+    "checkIn": [
+      {"brand": "vietnam-airlines", "service": "international", "floor": "3F"}
+    ],
+    "transfers": [
+      {"to": "hnd-t1", "area": "landside", "mode": "shuttle", "via": "1F stop 0"},
+      {"to": "hnd-t2", "area": "landside", "mode": "shuttle", "via": "1F stop 0 via T1"}
+    ],
+    "map": "https://tokyo-haneda.com/en/floor/floor-guide.html?area=9&tab=terminal3",
+    "sources": [
+      "https://tokyo-haneda.com/en/flight/int/dep_step.html?tab=terminal3",
+      "https://www.vietnamairlines.com/tw/en/travel-information/airports-transit/airport-guides/jcr:content/root/maincontent/container/container_1759204696/container_613805266/airport_info_copy_co.vna.search.json?city=vna:flight-route/NORTH-EAST-ASIA/JP/TYO/HND&country=jp",
+      "https://www.tokyo-monorail.co.jp/english/guidance/kokusaisen/index.html",
+      "https://www.haneda-tokyo-access.com/en/haneda-airport/to-terminal.html",
+      "https://tokyo-haneda.com/en/access/travel_between_terminals/index.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "icn-t1",
+    "airport": "ICN",
+    "terminal": "T1",
+    "stations": ["kr-q54255"],
+    "checkIn": [
+      {"brand": "eva-air", "floor": "3F"},
+      {"brand": "jeju-air", "floor": "3F"},
+      {"brand": "cathay-pacific", "floor": "3F"},
+      {"brand": "singapore-airlines", "floor": "3F"}
+    ],
+    "transfers": [
+      {"to": "icn-t2", "area": "landside", "mode": "train", "via": "Airport Railroad", "minutes": 6},
+      {"to": "icn-t2", "area": "landside", "mode": "shuttle", "via": "Airport 04 at 3F gate 8"},
+      {"to": "icn-t2", "area": "airside", "mode": "people-mover", "via": "Change trains at the concourse"}
+    ],
+    "map": "https://www.airport.kr/geomap/ap_en/view.do",
+    "sources": [
+      "https://www.airport.kr/ap_en/1408/subview.do",
+      "https://www.airport.kr/ap_en/1421/subview.do",
+      "https://www.airport.kr/ap_en/1512/subview.do",
+      "https://www.airport.kr/ap_en/1525/subview.do",
+      "https://www.airport.kr/ap_en/6605/subview.do",
+      "https://www.airport.kr/ap_en/1458/subview.do"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "icn-t2",
+    "airport": "ICN",
+    "terminal": "T2",
+    "stations": ["kr-q31178924"],
+    "checkIn": [
+      {"brand": "korean-air", "floor": "3F"},
+      {"brand": "jin-air", "floor": "3F"},
+      {"brand": "china-airlines", "floor": "3F"}
+    ],
+    "transfers": [
+      {"to": "icn-t1", "area": "landside", "mode": "train", "via": "Airport Railroad", "minutes": 6},
+      {"to": "icn-t1", "area": "landside", "mode": "shuttle", "via": "Airport 03 at 3F gate 7"},
+      {"to": "icn-t1", "area": "airside", "mode": "people-mover", "via": "Change trains at the concourse"}
+    ],
+    "map": "https://www.airport.kr/geomap/ap_en/view.do",
+    "sources": [
+      "https://www.airport.kr/ap_en/1408/subview.do",
+      "https://www.airport.kr/ap_en/1421/subview.do",
+      "https://www.airport.kr/ap_en/1512/subview.do",
+      "https://www.airport.kr/ap_en/1525/subview.do",
+      "https://www.airport.kr/ap_en/1518/subview.do",
+      "https://www.airport.kr/ap_en/1464/subview.do"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "nrt-t1",
+    "airport": "NRT",
+    "terminal": "T1",
+    "stations": ["jp-q906732"],
+    "walkMinutes": 5,
+    "checkIn": [
+      {"brand": "eva-air", "service": "international", "floor": "4F", "wing": "South Wing"},
+      {"brand": "ana", "service": "international", "floor": "4F", "wing": "South Wing"},
+      {"brand": "ana", "service": "domestic", "floor": "1F", "wing": "South Wing"},
+      {"brand": "korean-air", "service": "international", "floor": "4F", "wing": "North Wing"}
+    ],
+    "transfers": [
+      {"to": "nrt-t2", "area": "landside", "mode": "shuttle", "via": "Stop 6", "minutes": 10},
+      {"to": "nrt-t3", "area": "landside", "mode": "shuttle", "via": "Stop 6", "minutes": 14}
+    ],
+    "map": "https://www.narita-airport.jp/en/map/",
+    "sources": [
+      "https://www.narita-airport.jp/en/flight/airline-search/br/",
+      "https://www.narita-airport.jp/en/flight/airline-search/nh/",
+      "https://www.narita-airport.jp/en/flight/airline-search/ke/",
+      "https://www.narita-airport.jp/en/access/train/",
+      "https://www.narita-airport.jp/en/access/train/railway-route-1/",
+      "https://www.narita-airport.jp/en/access/shuttlebus/"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "nrt-t2",
+    "airport": "NRT",
+    "terminal": "T2",
+    "stations": ["jp-q841454"],
+    "walkMinutes": 5,
+    "checkIn": [
+      {"brand": "jal", "service": "international", "floor": "3F"},
+      {"brand": "jal", "service": "domestic", "floor": "1F"},
+      {"brand": "china-airlines", "service": "international", "floor": "3F"},
+      {"brand": "cathay-pacific", "service": "international", "floor": "3F"}
+    ],
+    "transfers": [
+      {"to": "nrt-t1", "area": "landside", "mode": "shuttle", "via": "Stop 8 or 18", "minutes": 10},
+      {"to": "nrt-t3", "area": "landside", "mode": "shuttle", "via": "Stop 1", "minutes": 6},
+      {"to": "nrt-t3", "area": "landside", "mode": "walk", "via": "Access corridor"}
+    ],
+    "map": "https://www.narita-airport.jp/en/map/",
+    "sources": [
+      "https://www.narita-airport.jp/en/flight/airline-search/jl/",
+      "https://www.narita-airport.jp/en/flight/airline-search/ci/",
+      "https://www.narita-airport.jp/en/flight/airline-search/cx/",
+      "https://www.narita-airport.jp/en/access/train/",
+      "https://www.narita-airport.jp/en/access/train/railway-route-2/",
+      "https://www.narita-airport.jp/en/access/shuttlebus/",
+      "https://www.narita-airport.jp/en/access/shuttlebus/walking-through/"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "nrt-t3",
+    "airport": "NRT",
+    "terminal": "T3",
+    "stations": ["jp-q841454"],
+    "walkMinutes": 10,
+    "checkIn": [
+      {"brand": "jetstar", "floor": "2F"},
+      {"brand": "spring-japan", "floor": "2F"}
+    ],
+    "transfers": [
+      {"to": "nrt-t1", "area": "landside", "mode": "shuttle", "via": "Via T2"},
+      {"to": "nrt-t2", "area": "landside", "mode": "shuttle", "minutes": 3},
+      {"to": "nrt-t2", "area": "landside", "mode": "walk", "via": "Access corridor"}
+    ],
+    "map": "https://www.narita-airport.jp/en/map/",
+    "sources": [
+      "https://www.narita-airport.jp/en/flight/airline-search/gk/",
+      "https://www.narita-airport.jp/en/flight/airline-search/ij/",
+      "https://www.narita-airport.jp/en/access/train/",
+      "https://www.narita-airport.jp/en/access/shuttlebus/",
+      "https://www.narita-airport.jp/en/access/shuttlebus/walking-through/"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "pvg-t1",
+    "airport": "PVG",
+    "terminal": "T1",
+    "stations": ["cn-q1038308"],
+    "checkIn": [
+      {"brand": "china-eastern", "floor": "3F"},
+      {"brand": "shanghai-airlines", "floor": "3F"},
+      {"brand": "jal", "floor": "3F", "counters": "F"},
+      {"brand": "korean-air", "floor": "3F", "counters": "D, E"},
+      {"brand": "china-airlines", "floor": "3F", "counters": "G"}
+    ],
+    "transfers": [
+      {"to": "sha-t2", "area": "landside", "mode": "train", "via": "Airport Link Line"},
+      {"to": "sha-t2", "area": "landside", "mode": "metro", "via": "Line 2"}
+    ],
+    "map": "https://www.shanghaiairport.com/jcznt/index.html",
+    "sources": [
+      "https://www.shanghaiairport.com/airlines/index.html",
+      "https://www.shanghaiairport.com/jcznt/index.html",
+      "https://www.shanghaiairport.com/gdjt/index.html",
+      "https://www.shanghaiairport.com/syt/index.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "pvg-t2",
+    "airport": "PVG",
+    "terminal": "T2",
+    "stations": ["cn-q1038308"],
+    "checkIn": [
+      {"brand": "air-china", "floor": "3F", "counters": "H, K"},
+      {"brand": "china-southern", "floor": "3F", "counters": "B"},
+      {"brand": "eva-air", "floor": "3F", "counters": "H"},
+      {"brand": "juneyao", "floor": "3F", "counters": "J, L"}
+    ],
+    "transfers": [
+      {"to": "sha-t2", "area": "landside", "mode": "train", "via": "Airport Link Line"},
+      {"to": "sha-t2", "area": "landside", "mode": "metro", "via": "Line 2"}
+    ],
+    "map": "https://www.shanghaiairport.com/jcznt/index.html",
+    "sources": [
+      "https://www.shanghaiairport.com/airlines/index.html",
+      "https://www.shanghaiairport.com/jcznt/index.html",
+      "https://www.shanghaiairport.com/gdjt/index.html",
+      "https://www.shanghaiairport.com/syt/index.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sha-t1",
+    "airport": "SHA",
+    "terminal": "T1",
+    "stations": ["cn-q986492"],
+    "checkIn": [
+      {"brand": "eva-air", "floor": "2F", "counters": "B"},
+      {"brand": "jal", "floor": "2F", "counters": "A"},
+      {"brand": "ana", "floor": "2F", "counters": "B"},
+      {"brand": "cathay-pacific", "floor": "2F", "counters": "A"},
+      {"brand": "spring-airlines", "service": "domestic", "floor": "2F", "counters": "D"}
+    ],
+    "transfers": [
+      {"to": "sha-t2", "area": "landside", "mode": "metro", "via": "Line 10"}
+    ],
+    "map": "https://www.shanghaiairport.com/hongqiao/jcznt/index.html",
+    "sources": [
+      "https://www.shanghaiairport.com/airlines/index.html",
+      "https://www.shanghaiairport.com/hongqiao/jcznt/index.html",
+      "https://www.shanghaiairport.com/hongqiao/gdjt/index.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sha-t2",
+    "airport": "SHA",
+    "terminal": "T2",
+    "stations": ["cn-q997461"],
+    "checkIn": [
+      {"brand": "china-eastern", "service": "domestic", "floor": "3F", "counters": "B, C, D, F"},
+      {"brand": "shanghai-airlines", "service": "domestic", "floor": "3F", "counters": "B, C, D, F"},
+      {"brand": "air-china", "service": "domestic", "floor": "3F", "counters": "A"},
+      {"brand": "china-southern", "service": "domestic", "floor": "3F", "counters": "D"}
+    ],
+    "transfers": [
+      {"to": "sha-t1", "area": "landside", "mode": "metro", "via": "Line 10"},
+      {"to": "pvg-t1", "area": "landside", "mode": "train", "via": "Airport Link Line"},
+      {"to": "pvg-t2", "area": "landside", "mode": "train", "via": "Airport Link Line"},
+      {"to": "pvg-t1", "area": "landside", "mode": "metro", "via": "Line 2"},
+      {"to": "pvg-t2", "area": "landside", "mode": "metro", "via": "Line 2"}
+    ],
+    "map": "https://www.shanghaiairport.com/hongqiao/jcznt/index.html",
+    "sources": [
+      "https://www.shanghaiairport.com/airlines/index.html",
+      "https://www.shanghaiairport.com/hongqiao/jcznt/index.html",
+      "https://www.shanghaiairport.com/hongqiao/gdjt/index.html",
+      "https://www.shanghaiairport.com/syt/index.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sin-t1",
+    "airport": "SIN",
+    "terminal": "T1",
+    "stations": ["sg-q3268527"],
+    "stationVia": "sin-t2",
+    "checkIn": [
+      {"brand": "scoot", "floor": "L2"},
+      {"brand": "xiamen-air", "floor": "L2"}
+    ],
+    "transfers": [
+      {"to": "sin-t2", "area": "landside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t2", "area": "airside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t2", "area": "landside", "mode": "walk", "via": "Jewel L3 link bridge", "minutes": 5, "maxMinutes": 10},
+      {"to": "sin-t3", "area": "landside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t3", "area": "airside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t3", "area": "landside", "mode": "walk", "via": "Jewel L3 link bridge", "minutes": 5, "maxMinutes": 10},
+      {"to": "sin-t4", "area": "landside", "mode": "shuttle", "via": "T1 departure central kerbside", "minutes": 10}
+    ],
+    "map": "https://www.changiairport.com/en/at-changi/map.html",
+    "sources": [
+      "https://www.changiairport.com/en/fly/departure-guide/fast-check-in.html",
+      "https://www.changiairport.com/content/dam/changiairport/sg/airport/evergreen/changi-terminals/special-assistance/terminal-pdf/Changi-Airport-Sensory-Map-Apr2025-T1.pdf",
+      "https://www.changiairport.com/en/at-changi/transport-and-directions/getting-to-changi-airport.html",
+      "https://www.changiairport.com/en/at-changi/transport-and-directions/transferring-between-terminals-jewel.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sin-t2",
+    "airport": "SIN",
+    "terminal": "T2",
+    "stations": ["sg-q3268527"],
+    "checkIn": [
+      {"brand": "ana", "floor": "L2"},
+      {"brand": "starlux", "floor": "L2", "counters": "12"},
+      {"brand": "malaysia-airlines", "floor": "L2"},
+      {"brand": "singapore-airlines", "floor": "L2"},
+      {"brand": "jetstar", "floor": "L2"}
+    ],
+    "transfers": [
+      {"to": "sin-t1", "area": "landside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t1", "area": "airside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t1", "area": "landside", "mode": "walk", "via": "Jewel L3 link bridge", "minutes": 5, "maxMinutes": 10},
+      {"to": "sin-t3", "area": "landside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t3", "area": "airside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t3", "area": "landside", "mode": "walk", "via": "Mezzanine link bridge", "minutes": 5, "maxMinutes": 10},
+      {"to": "sin-t4", "area": "landside", "mode": "shuttle", "via": "T2 arrivals door 1", "minutes": 10}
+    ],
+    "map": "https://www.changiairport.com/en/at-changi/map.html",
+    "sources": [
+      "https://www.changiairport.com/en/fly/departure-guide/fast-check-in.html",
+      "https://www.changiairport.com/content/dam/changiairport/sg/airport/evergreen/changi-terminals/special-assistance/terminal-pdf/changi-airport-sensory-map-apr-2026-t2.pdf",
+      "https://www.changiairport.com/en/at-changi/transport-and-directions/getting-to-changi-airport.html",
+      "https://www.changiairport.com/en/at-changi/transport-and-directions/transferring-between-terminals-jewel.html",
+      "https://www.starlux-airlines.com/en-TW/check-in-fly/travel-information/airport-and-transportation/southeast-asia/singapore"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sin-t3",
+    "airport": "SIN",
+    "terminal": "T3",
+    "stations": ["sg-q3268527"],
+    "checkIn": [
+      {"brand": "eva-air", "floor": "L2"},
+      {"brand": "china-airlines", "floor": "L2"},
+      {"brand": "singapore-airlines", "floor": "L2"},
+      {"brand": "vietnam-airlines", "floor": "L2"}
+    ],
+    "transfers": [
+      {"to": "sin-t1", "area": "landside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t1", "area": "airside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t1", "area": "landside", "mode": "walk", "via": "Jewel L3 link bridge", "minutes": 5, "maxMinutes": 10},
+      {"to": "sin-t2", "area": "landside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t2", "area": "airside", "mode": "people-mover", "via": "Skytrain"},
+      {"to": "sin-t2", "area": "landside", "mode": "walk", "via": "Mezzanine link bridge", "minutes": 5, "maxMinutes": 10}
+    ],
+    "map": "https://www.changiairport.com/en/at-changi/map.html",
+    "sources": [
+      "https://www.changiairport.com/en/fly/departure-guide/fast-check-in.html",
+      "https://www.changiairport.com/content/dam/changiairport/sg/airport/evergreen/changi-terminals/special-assistance/terminal-pdf/Changi-Airport-Sensory-Map-Apr2025-T3.pdf",
+      "https://www.changiairport.com/en/at-changi/transport-and-directions/getting-to-changi-airport.html",
+      "https://www.changiairport.com/en/at-changi/transport-and-directions/transferring-between-terminals-jewel.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sin-t4",
+    "airport": "SIN",
+    "terminal": "T4",
+    "stations": ["sg-q3268527"],
+    "stationVia": "sin-t2",
+    "checkIn": [
+      {"brand": "cathay-pacific", "floor": "L2"},
+      {"brand": "korean-air", "floor": "L2"},
+      {"brand": "airasia", "floor": "L2"}
+    ],
+    "transfers": [
+      {"to": "sin-t1", "area": "landside", "mode": "shuttle", "via": "T4 arrivals bus lounge", "minutes": 10},
+      {"to": "sin-t2", "area": "landside", "mode": "shuttle", "via": "T4 arrivals bus lounge", "minutes": 10}
+    ],
+    "map": "https://www.changiairport.com/en/at-changi/map.html",
+    "sources": [
+      "https://www.changiairport.com/en/fly/departure-guide/fast-check-in.html",
+      "https://www.changiairport.com/content/dam/changiairport/sg/airport/evergreen/changi-terminals/special-assistance/terminal-pdf/changi-airport-sensory-map-t4.pdf",
+      "https://www.changiairport.com/en/at-changi/transport-and-directions/getting-to-changi-airport.html",
+      "https://www.changiairport.com/en/at-changi/transport-and-directions/transferring-between-terminals-jewel.html"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "tpe-t1",
+    "airport": "TPE",
+    "terminal": "T1",
+    "stations": ["tw-q11122129"],
+    "checkIn": [
+      {"brand": "jetstar", "floor": "1F"},
+      {"brand": "starlux", "floor": "1F"},
+      {"brand": "tigerair-taiwan", "floor": "1F"},
+      {"brand": "cathay-pacific", "floor": "1F"},
+      {"brand": "china-airlines", "floor": "1F"},
+      {"brand": "peach", "floor": "1F"},
+      {"brand": "scoot", "floor": "1F"},
+      {"brand": "hk-express", "floor": "1F"}
+    ],
+    "transfers": [
+      {"to": "tpe-t2", "area": "landside", "mode": "metro", "via": "Airport MRT from A12 to A13"},
+      {"to": "tpe-t2", "area": "landside", "mode": "shuttle"},
+      {"to": "tpe-t2", "area": "airside", "mode": "people-mover", "via": "Skytrain"}
+    ],
+    "map": "https://www.taoyuan-airport.com/maps?lang=en",
+    "sources": [
+      "https://www.tymetro.com.tw/tymetro-new/en/_pages/travel-guide/A12",
+      "https://www.tymetro.com.tw/tymetro-new/en/_pages/travel-guide/dep-A12",
+      "https://www.starlux-airlines.com/en-TW/check-in-fly/travel-information/airport-and-transportation",
+      "https://www.jetstar.com/au/en/help/airports-and-terminals",
+      "https://www.taiwanobsessed.com/taoyuan-airport-what-to-do/",
+      "https://web.customs.gov.tw/etaipei/singlehtml/1312",
+      "https://data.gov.tw/dataset/7869",
+      "https://data.gov.tw/dataset/177643"
+    ],
+    "checked": "2026-12-30",
+    "notice": "Taoyuan International Airport Corporation, 2026. Scheduled flights (桃園國際機場定期航班) and Scheduled flights, second edition (桃園國際機場定期航班第二版). Airline terminal assignments derived under the Open Government Data License, version 1.0. https://data.gov.tw/license"
+  },
+  {
+    "id": "tpe-t2",
+    "airport": "TPE",
+    "terminal": "T2",
+    "stations": ["tw-q11122132"],
+    "checkIn": [
+      {"brand": "eva-air", "floor": "3F"},
+      {"brand": "china-airlines", "floor": "3F"},
+      {"brand": "starlux", "floor": "3F"},
+      {"brand": "vietnam-airlines", "floor": "3F"},
+      {"brand": "ana", "floor": "3F"},
+      {"brand": "jal", "floor": "3F"},
+      {"brand": "air-china", "floor": "3F"},
+      {"brand": "uni-air", "floor": "3F"}
+    ],
+    "transfers": [
+      {"to": "tpe-t1", "area": "landside", "mode": "metro", "via": "Airport MRT from A13 to A12"},
+      {"to": "tpe-t1", "area": "landside", "mode": "shuttle"},
+      {"to": "tpe-t1", "area": "airside", "mode": "people-mover", "via": "Skytrain"}
+    ],
+    "map": "https://www.taoyuan-airport.com/maps?lang=en",
+    "sources": [
+      "https://www.tymetro.com.tw/tymetro-new/en/_pages/travel-guide/A13",
+      "https://www.tymetro.com.tw/tymetro-new/en/_pages/travel-guide/dep-A13",
+      "https://www.starlux-airlines.com/en-TW/check-in-fly/travel-information/airport-and-transportation/taiwan/taoyuan-international-airport-t2",
+      "https://www.vietnamairlines.com/tw/en/travel-information/airports-transit/airport-guides/jcr:content/root/maincontent/container/container_1759204696/container_613805266/airport_info_copy_co.vna.search.json?city=vna:flight-route/NORTH-EAST-ASIA/TW/TPE&country=tw",
+      "https://www.taiwanobsessed.com/taoyuan-airport-what-to-do/",
+      "https://web.customs.gov.tw/etaipei/singlehtml/1312",
+      "https://data.gov.tw/dataset/7869",
+      "https://data.gov.tw/dataset/177643"
+    ],
+    "checked": "2026-12-30",
+    "notice": "Taoyuan International Airport Corporation, 2026. Scheduled flights (桃園國際機場定期航班) and Scheduled flights, second edition (桃園國際機場定期航班第二版). Airline terminal assignments derived under the Open Government Data License, version 1.0. https://data.gov.tw/license"
+  }
+]

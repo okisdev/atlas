@@ -1,5 +1,19 @@
 [
   {
+    "name": "Airport authorities, facility operators and airlines",
+    "url": "https://www.narita-airport.jp/en/access/train/",
+    "license": "Individual facts with source links. No license to reproduce maps, branding or website content.",
+    "use": "Terminal access, check-in, passenger facilities and official service links in catalog/airport-guide.json. Keep each terminal notice, including the Taoyuan International Airport Corporation attribution.",
+    "reads": []
+  },
+  {
+    "name": "Rail and ferry operators, including Taiwan High Speed Rail, Nankai and MTR",
+    "url": "https://www.mtr.com.hk/en/customer/services/timetable_index.html",
+    "license": "Selected facts with links to the operators. Their maps and timetables remain their own.",
+    "use": "Airport connections and selected service numbers in catalog/airport-guide.json. The records cite their operators.",
+    "reads": []
+  },
+  {
     "name": "BIC to LEI mapping table of SWIFT and GLEIF",
     "url": "https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files",
     "license": "BIC/LEI Mapping Table License Agreement",
