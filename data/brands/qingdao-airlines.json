@@ -4,7 +4,10 @@
   "zhHant": "青島航空",
   "category": "lifestyle",
   "type": "airline",
-  "about": "航空公司",
+  "about": "中国的航空公司",
+  "aliases": [
+    "青航"
+  ],
   "domains": [
     "qdairlines.com"
   ],

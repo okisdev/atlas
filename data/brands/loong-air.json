@@ -4,7 +4,11 @@
   "zhHant": "長龍航空",
   "category": "lifestyle",
   "type": "airline",
-  "about": "航空公司",
+  "about": "中国的航空公司",
+  "aliases": [
+    "浙江长龙航空",
+    "Zhejiang Loong Airlines"
+  ],
   "domains": [
     "loongair.cn"
   ],

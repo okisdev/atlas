@@ -313,11 +313,18 @@
     "icao": [
       "CQN"
     ],
+    "prefixes": [
+      "878"
+    ],
+    "hubs": [
+      "CKG"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=OQ"
+      "https://www.chongqingairlines.cn/tourguide/index.html",
+      "https://www.chongqingairlines.cn/contactus/"
     ],
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "callsigns": {
       "CQN": "CHONG QING"
     }
@@ -563,11 +570,18 @@
     "icao": [
       "CDC"
     ],
+    "prefixes": [
+      "891"
+    ],
+    "hubs": [
+      "HGH"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GJ"
+      "https://www.loongair.cn/static/js/app.eee0ede37596f2336831.js",
+      "https://www.loongair.cn/#/web/other/aboutUs/loongair"
     ],
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "callsigns": {
       "CDC": "LOONG AIR"
     }
@@ -628,11 +642,18 @@
     "icao": [
       "QDA"
     ],
+    "prefixes": [
+      "912"
+    ],
+    "hubs": [
+      "TAO"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QW"
+      "https://dfsb2c.qdairlines.com/group1/M00/11/1F/Ch4VN2pEaOCAZQ3IAAl1Piw_Jr8995.pdf#page=11",
+      "https://www.qdairlines.com/articles?cur=89&par=29"
     ],
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "callsigns": {
       "QDA": "SKY LEGEND"
     }
@@ -677,11 +698,20 @@
     "icao": [
       "CDG"
     ],
+    "prefixes": [
+      "324"
+    ],
+    "hubs": [
+      "TNA",
+      "TAO",
+      "YNT"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SC"
+      "https://www.sda.cn/article/3165.html",
+      "https://www.sda.cn/channel/introductionAir/"
     ],
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "callsigns": {
       "CDG": "SHANDONG"
     }
@@ -693,11 +723,13 @@
     "icao": [
       "CSH"
     ],
+    "alliance": "skyteam",
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FM"
+      "https://global.ceair.com/global/static/Announcement/TravelTips/dsGeneralCondition/shanghaiAirlinesLuggageRules/shdomesticRules/",
+      "https://news.klm.com/china-eastern-treedt-toe-tot-skyteam-en/"
     ],
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "callsigns": {
       "CSH": "SHANGHAI AIR"
     }
@@ -767,11 +799,20 @@
     "icao": [
       "YZR"
     ],
+    "prefixes": [
+      "871"
+    ],
+    "hubs": [
+      "SZX",
+      "NKG"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Y8"
+      "https://www.yzr.com.cn/micro/main/help/63d9ff0c6345b43cbd1e4165",
+      "https://www.yzr.com.cn/micro/main/aboutus/63ca0a89b5240a7602621d60",
+      "https://www.yzr.com.cn/micro/main/help/63e0ca5875e9cd1bd1db972f"
     ],
-    "checked": "2026-12-27",
+    "checked": "2026-12-30",
     "callsigns": {
       "YZR": "YANGTZE RIVER"
     }
