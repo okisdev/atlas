@@ -10,10 +10,11 @@ Read a whole file once instead of asking for one entry at a time. The files chan
 - [Services](https://atlas.harisfox.com/latest/catalog/services.json): the service behind a domain, by its longest match
 - [Carriers](https://atlas.harisfox.com/latest/catalog/carriers.json): mobile network codes and AS numbers
 - [Airlines](https://atlas.harisfox.com/latest/catalog/airlines.json) lists IATA and ICAO codes, call signs, ticket prefixes, alliances and hubs.
+- [Departures by date](https://atlas.harisfox.com/latest/catalog/flight-days.json) groups matching timetables by local departure day and counts weekly service by direction.
 - [Flight legs](https://atlas.harisfox.com/latest/catalog/flights.json) lists dated schedules, airport records and monthly counts by airline and airport pair. Coverage is partial.
 - [Flight archives](https://atlas.harisfox.com/latest/catalog/flights/history.json) list earlier snapshots with their dates and paths.
 - [Aircraft types](https://atlas.harisfox.com/latest/catalog/aircraft-types.json) lists aircraft models, families and equipment codes under its own license.
-- [Airports](https://atlas.harisfox.com/latest/catalog/airports.json) lists current and historical codes, cities, time zones and positions.
+- [Airports](https://atlas.harisfox.com/latest/catalog/airports.json) lists current and historical codes, metropolitan airport groups, cities, time zones and positions.
 - [Territories](https://atlas.harisfox.com/latest/catalog/territories.json): currencies, emergency numbers, sockets and the side of the road
 - [Stations of a territory](https://atlas.harisfox.com/latest/catalog/stations/kr.json): its railway, metro and light rail stations, with names, city and position
 - [Stations with codes](https://atlas.harisfox.com/latest/catalog/stations.json): railway stations of mainland China and the Shinkansen, and the MTR

@@ -101,10 +101,19 @@ Each feed lists its `sources`, verification date `checked` and `coverage`. A sam
 
 `catalog/flights/history.json` lists prior versions in `snapshots`. Each carries the feed metadata, a row count in `total` and a `file` relative to the published base. Each file has its own notice and one feed. Periods may overlap. Pick one applicable snapshot per source instead of adding revisions together.
 
+### Scheduled departures by date
+
+`catalog/flight-days.json` carries the source notice, timetable metadata in `feeds`, a `months` index and `weeks` beginning on Mondays. Each month gives the `file` relative to the published base and its `total` row count. Read `departures` from that file. Only timetables indexed by departure date belong here. Compare airport observations and monthly operating counts in their own feeds.
+
+A departure uses the same local date for `start` and `end`. Join its `evidence` codes to the feeds. To combine rows, require one per source, matching airline and region, primary number ignoring numeric padding, endpoints, local date and both clocks. Keep conflicting records separately with `ambiguous` set and exclude them from totals. A shared number can find the same departure. Never count it as another flight. Use `minutes` for scheduled elapsed time only when the arrival date offset and both local instants are known. An ambiguous or nonexistent clock during a daylight saving transition gives no duration.
+
+A weekly row groups one airline and region, direction and Monday `start`. It gives the resolved `count`, the number of excluded source records in `unresolved`, the distinct planned type IDs in `aircraft` and the approximate great circle distance in `km`. Compare like periods. Coverage can be partial, especially on the first or last week of a feed.
+
 ## Airports
 
 `catalog/airports.json` lists under `airports` the airports with scheduled flights that have an IATA code, one entry each.
 
+- The optional `metro` code joins the airport to the `metros` list of city codes, selected airport members, sources and verification dates. These groups help find nearby alternatives. Check interchangeability with the airline.
 - `timezone` is the IANA zone of the airport. Use this field for the local clock and keep the airport file’s attribution notice.
 - `iata` is the code of three letters on a ticket, `HKG`. It is unique in the file.
 - `icao` is the code of four characters that pilots and flight trackers use, `VHHH`. It is absent when the airport has none.

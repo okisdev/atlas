@@ -48,6 +48,8 @@ To add another subject, such as railways, add its data, its shape in `pipeline/s
 
 `cities/<region>.json` maps a key to a city, one per line. Its ID is the territory, a hyphen and the key, and it is permanent. The key is the English name, followed by the state or province when the territory has two cities of that name. `subdivision`, `position`, `timezone`, `population` and `wikidata` are described in the [brand directory](../docs/brands.md#cities). Take the position and the names from Natural Earth, Wikidata or an authority. Never copy them from a source that asks for credit, such as GeoNames, and never use the position of an airport for its city.
 
+Keep metropolitan codes in `travel/metros.json`. Check the city code and each airport against a published city market or an airline directory. Retain the source and verification date. Do not infer membership from proximity or the city name.
+
 Record verified code changes in `code-history.json` with the local dates on which each holder used the code. Preserve a null ID and a name for an unlisted airport or airline. Keep codes shared by multiple current airlines separate from chronological changes. Use an airline, airport or authority for evidence.
 
 Keep the IDs in `aircraft-types.json` stable. Use an equipment family when the source does not identify a model. Check each code against the dated sources and carry the attribution notice with every copy.
