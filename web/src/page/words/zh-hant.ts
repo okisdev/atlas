@@ -85,6 +85,10 @@ export const zhHant: Words = {
     '預計需時 · ' + number.format(hours) + ' 小時 ' + number.format(minutes) + ' 分鐘',
   weekOf: (date: string, total: number, carriers: number) =>
     date + ' 起一週 · ' + number.format(total) + ' 個已收錄班次 · ' + number.format(carriers) + ' 間航空公司',
+  seats: (n: number) => '可用座位 · ' + number.format(n),
+  passengers: (n: number) => '旅客人數 · ' + number.format(n),
+  occupancy: (rate: string) => '載客率 · ' + rate,
+  equipment: 'BTS 機型代碼',
   scheduled: '航班時間表',
   daysAll: '每日',
   depart: '起飛',

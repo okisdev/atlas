@@ -17,7 +17,7 @@ import type { Words } from './words/en.ts';
 
 export type Routes = Asked<Network>;
 
-const sourceNames = { hk: 'HKIA', tw: 'CAA', tpe: 'TPE', us: 'BTS' };
+const sourceNames = { kr: 'KAC', hk: 'HKIA', tw: 'CAA', tpe: 'TPE', us: 'BTS' };
 const alliances = { star: 'Star Alliance', skyteam: 'SkyTeam', oneworld: 'oneworld' };
 
 export function AirlineFacts({ directory, route: { id, place }, go }: Shared) {
@@ -266,6 +266,29 @@ function Details({
                       <ChevronRightIcon />
                     </Go>
                     <div>
+                      {'count' in s && (
+                        <>
+                          {s.seats !== undefined && <p>{words.seats(s.seats)}</p>}
+                          {s.passengers !== undefined && <p>{words.passengers(s.passengers)}</p>}
+                          {s.loadFactor !== undefined && (
+                            <p>
+                              {words.occupancy(
+                                new Intl.NumberFormat(words.tag, { style: 'percent', maximumFractionDigits: 1 }).format(
+                                  s.loadFactor,
+                                ),
+                              )}
+                            </p>
+                          )}
+                          {s.aircraftMix && (
+                            <p>
+                              {words.equipment} ·{' '}
+                              {Object.entries(s.aircraftMix)
+                                .map(([code, n]) => code + ' × ' + n)
+                                .join(words.comma)}
+                            </p>
+                          )}
+                        </>
+                      )}
                       {hours && (
                         <p>
                           {hours}

@@ -77,6 +77,10 @@ export const zhHans: Words = {
     '计划时长 · ' + number.format(hours) + ' 小时 ' + number.format(minutes) + ' 分',
   weekOf: (date: string, total: number, carriers: number) =>
     date + ' 起一周 · ' + number.format(total) + ' 个已收录班次 · ' + number.format(carriers) + ' 家航司',
+  seats: (n: number) => '可用座位 · ' + number.format(n),
+  passengers: (n: number) => '旅客人数 · ' + number.format(n),
+  occupancy: (rate: string) => '客座率 · ' + rate,
+  equipment: 'BTS 机型代码',
   scheduled: '计划班表',
   daysAll: '每天',
   depart: '起飞',

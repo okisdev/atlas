@@ -100,7 +100,7 @@ test('the assembled directory connects either end of a route and isolates market
   assert.deepEqual(networkOf(directory, catalog, { airport: 'XXX' }).legs, []);
   assert.deepEqual(
     catalog.feeds.map((feed) => feed.source),
-    ['hk', 'tpe', 'tw', 'us'],
+    ['hk', 'kr', 'tpe', 'tw', 'us'],
   );
   assert.equal(
     new Set(catalog.feeds.flatMap((feed) => feed.flights.map((r) => [r.id, r.region, r.from, r.to].join(' ')))).size,

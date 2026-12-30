@@ -91,6 +91,10 @@ export const en = {
     count(total, 'listed departure', 'listed departures') +
     ' · ' +
     count(carriers, 'airline', 'airlines'),
+  seats: (n: number) => 'Available seats · ' + number.format(n),
+  passengers: (n: number) => 'Passengers · ' + number.format(n),
+  occupancy: (rate: string) => 'Load factor · ' + rate,
+  equipment: 'BTS type',
   scheduled: 'Timetable',
   daysAll: 'Daily',
   depart: 'Departs',
