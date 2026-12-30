@@ -23,10 +23,12 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Carriers | `catalog/carriers.json` | Find the operator behind a mobile network code or an AS number |
 | Service networks | `networks/services/telegram.txt` | Read the addresses that a service publishes, one CIDR per line |
 | Airlines | `catalog/airlines.json` | Find an airline by IATA or ICAO code, call sign or ticket prefix |
+| Aircraft types | `catalog/aircraft-types.json` | Match equipment codes to aircraft models and families |
 | Flight legs | `catalog/flights.json` | Look up routes by airline or airport, with dated schedules and operating records where available |
+| Flight archives | `catalog/flights/history.json` | Find earlier snapshots by source and period |
 | Banks | `catalog/banks.json` | Find the SWIFT codes of a brand |
 | SWIFT codes | `catalog/bics/hk.json` | Find the institution behind a SWIFT code, one file per territory |
-| Airports | `catalog/airports.json` | Find an airport, its city and its position by IATA or ICAO code |
+| Airports | `catalog/airports.json` | Find an airport, city, time zone and position by IATA or ICAO code |
 | Territories | `catalog/territories.json` | Find the currency, emergency numbers, sockets and side of the road of a territory |
 | Stations | `catalog/stations/kr.json` | Find a railway or metro station by its name or code, one file per territory |
 | Cities | `catalog/cities.json` | Find a city, its names and its position |

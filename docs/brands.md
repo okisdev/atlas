@@ -73,6 +73,16 @@ The choice of networks draws on the per network user estimates of APNIC Labs.
 
 An ICAO code leads to one `id`. IATA lets two airlines share a code when their routes do not meet, so a lookup by it can give more than one. A flight number names the airline that sells the flight, which may not be the one that flies it.
 
+## Code history
+
+Both airline and airport files carry `codeHistory` and `codeConflicts` beside their current entries. A history row gives the `kind` (`iata` or `icao`), `code`, `region`, `id`, `sources` and `checked` date. An airport ID points to its current IATA code. An airline ID points to a brand, including a former airline whose brand remains. A holder outside the directory has a null ID and a name.
+
+Check a dated record against the inclusive local dates `start` and `end`. An absent boundary is unknown. Two assignments can meet on the day of a handover. A conflict lists the kind and code when there are multiple holders across time or in the current directory. Keep multiple candidates when a date cannot resolve the holder. Never attach an old airport to its replacement merely because the code is the same.
+
+## Aircraft types
+
+`catalog/aircraft-types.json` contains a separate `notice` and `aircraftTypes`. Preserve its attribution and license. Use the stable `id` when linking a type, its `name` for display and `manufacturer` for grouping. The optional `icao` designator and optional `iata` list belong to different code systems. Some equipment codes identify only a family. Do not infer a variant, a registration or an actual aircraft from a scheduled type.
+
 ## Flight legs
 
 `catalog/flights.json` holds a `notice` to preserve with every copy and a list of `feeds`. Each has a `source`, inclusive `start` and `end` dates and a list of `flights`. Coverage is partial. Check the dates before using a record. Neither a scheduled service nor a past flight guarantees that a route runs today.
@@ -85,10 +95,17 @@ Join `id` and `region` to one entry in `airlines`, and `id` to the brand for its
 
 Numbered records give the primary `number`, optional marketing numbers in `shares`, and scheduled local clock times in `departure` or `arrival` or both. These times do not specify elapsed time. The inclusive dates refer to the source's local schedule. `days` lists operating weekdays from `1` for Monday to `7` for Sunday and is absent on a single date. For airport records it describes observations only. Do not add the shared numbers, schedules and operating counts together. A service can appear in multiple feeds.
 
+Each feed lists its `sources`, verification date `checked` and `coverage`. A sample contains selected verified records. Partial coverage also omits records the source does not supply or that cannot be resolved. Use `dateBasis` when reading dates and weekdays. For `airport`, use the local day at `airport` (Hong Kong for both directions), including when an arrival left the origin on a different day. For `departure`, use the local departure day. For `month`, use the reporting month.
+
+`departureTerminal` and `arrivalTerminal` belong to the named end of the leg. Keep the source label as written. The signed integer `arrivalDayOffset` is the local arrival date minus the local departure date in calendar days. An absent offset is unknown, even when both clocks are present. A scheduled `aircraftType` refers to the type directory by ID.
+
+`catalog/flights/history.json` lists prior versions in `snapshots`. Each carries the feed metadata, a row count in `total` and a `file` relative to the published base. Each file has its own notice and one feed. Periods may overlap. Pick one applicable snapshot per source instead of adding revisions together.
+
 ## Airports
 
 `catalog/airports.json` lists under `airports` the airports with scheduled flights that have an IATA code, one entry each.
 
+- `timezone` is the IANA zone of the airport. Use this field for the local clock and keep the airport file’s attribution notice.
 - `iata` is the code of three letters on a ticket, `HKG`. It is unique in the file.
 - `icao` is the code of four characters that pilots and flight trackers use, `VHHH`. It is absent when the airport has none.
 - `region` is the lowercase code of the territory it stands in.
