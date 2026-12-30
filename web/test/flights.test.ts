@@ -215,3 +215,40 @@ test('adjacent weeks with identical service show once without merging different 
   assert.equal(result.pairs[0].services[0].end, '2026-12-20');
   assert.equal(rows[0].end, '2026-12-13');
 });
+
+test('a marketing search retains the contributing timetable but not a disjoint season', async () => {
+  const { networkOf } = await import('../src/page/airways.ts');
+  const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const row = {
+    id: 'eva-air',
+    region: 'tw',
+    from: 'NRT',
+    to: 'KHH',
+    number: 'BR107',
+    departure: '12:25',
+    arrival: '15:45',
+    start: '2026-12-15',
+    end: '2026-12-15',
+  };
+  const meta = {
+    dateBasis: 'departure' as const,
+    checked: '2026-12-20',
+    coverage: 'partial' as const,
+    sources: ['https://example.org/'],
+    start: '2026-12-14',
+    end: '2026-12-20',
+  };
+  const f: FlightCatalog = {
+    notice: 'example',
+    feeds: [
+      { ...meta, source: 'tw', flights: [{ ...row, shares: ['NH5831'] }] },
+      { ...meta, source: 'tpe', flights: [{ ...row, arrivalDayOffset: 0 }] },
+      { ...meta, source: 'kr', flights: [{ ...row, start: '2026-12-16', end: '2026-12-16' }] },
+    ],
+  };
+  const network = networkOf(directory, f, { id: 'ana', flight: 'NH5831' });
+  assert.deepEqual(
+    network.coverage.map((r) => r.source),
+    ['tw', 'tpe'],
+  );
+});

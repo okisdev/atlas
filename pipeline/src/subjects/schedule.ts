@@ -68,7 +68,7 @@ function joinRows(rows: Planned[]): Departure[] {
   return [joined];
 }
 
-export function scheduleOf(rows: Planned[], airports: Pick<Airport, 'iata' | 'timezone'>[]) {
+export function scheduleOf(rows: Planned[], airports: Pick<Airport, 'iata' | 'timezone'>[], wanted?: string) {
   const zones = new Map(airports.map((a) => [a.iata, a.timezone]));
   const dates: Planned[] = [];
   for (const row of rows) {
@@ -83,6 +83,8 @@ export function scheduleOf(rows: Planned[], airports: Pick<Airport, 'iata' | 'ti
   const key = (r: Flight) => [r.start, r.id, r.region, r.from, r.to, flightKey(r.number)].join(' ');
   const departures: Departure[] = [];
   for (const group of Map.groupBy(dates, key).values()) {
+    if (wanted && !group.some((r) => flightKey(r.number) === wanted || r.shares?.some((n) => flightKey(n) === wanted)))
+      continue;
     for (const r of joinRows(group)) {
       const from = zones.get(r.from),
         to = zones.get(r.to);
