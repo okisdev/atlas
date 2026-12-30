@@ -1,3 +1,4 @@
+import { Guide } from './guide.tsx';
 import type {
   Airport,
   OrganizationKind,
@@ -591,6 +592,7 @@ export function Profile({
           show={(address) => words.ranges(brand.networks!.find(({ file }) => address.endsWith(file))!.total)}
         />
       </dl>
+      {flies.length > 0 && <Guide directory={directory} go={go} airline={brand.id} />}
       {airports.length > 0 && (
         <ul className="rows">
           {airports.map((airport) => (
@@ -689,6 +691,7 @@ export function AirportCard({
           <CityRow city={listed} go={go} />
         </ul>
       )}
+      <Guide directory={directory} go={go} airport={iata} />
       {network.value && <Serving network={network.value} directory={directory} go={go} />}
     </>
   );

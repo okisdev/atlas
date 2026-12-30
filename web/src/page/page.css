@@ -103,6 +103,19 @@ header + .rows { margin-block-start: 8px; }
 .credit a { text-decoration: underline; text-underline-offset: 2px; }
 .flight-calendar { display: flex; align-items: center; flex-wrap: wrap; gap: 6px 12px; margin-block-start: 10px; color: var(--color-fg-3); }
 .flight-calendar select { min-inline-size: 0; max-inline-size: 100%; padding: 5px; border-radius: 6px; background: var(--fill-soft); color: var(--color-fg); font: inherit; font-size: 13px; border: 1px solid var(--color-border); }
+.guide { overflow-wrap: anywhere; }
+.guide summary { padding-block: 8px; cursor: pointer; font-weight: 500; color: var(--color-fg); }
+.guide summary i { display: inline-block; inline-size: 9px; block-size: 9px; border-radius: 50%; margin-inline-end: 5px; }
+.guide details + details, .access + .access { border-block-start: 0.5px solid var(--color-border); }
+.guide details details { margin-inline-start: 12px; }
+.guide ol { padding-inline-start: 24px; margin-block: 6px; }
+.guide li, .guide p { padding-block: 3px; }
+.guide small { color: var(--color-fg-3); }
+.guide a:not(.chips a) { text-decoration: underline; text-underline-offset: 2px; }
+.guide .credit { margin-block: 4px 8px; }
+.guide .chips { margin-block-end: 8px; }
+.guide .chips a { block-size: auto; min-block-size: 30px; min-inline-size: 0; }
+.access { padding-block: 6px; }
 .departures li { padding-block: 6px; }
 .departures li + li { border-block-start: 0.5px solid var(--color-border); }
 .departures a { display: flex; align-items: center; gap: 10px; min-block-size: 32px; }

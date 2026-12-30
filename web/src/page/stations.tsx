@@ -1,3 +1,4 @@
+import { Guide } from './guide.tsx';
 import { BoardingPassIcon, ChevronRightIcon, EllipsisIcon, MapPinIcon } from '@mokiea/react/icon';
 import type { Station } from 'atlas-pipeline/formats';
 import { type Asked, Waiting } from './address.tsx';
@@ -106,6 +107,7 @@ export function StationCard({
           <Fact sign={<MapPinIcon />} label={words.position} values={[station.position.toReversed().join(', ')]} />
         </dl>
       )}
+      {station && <Guide directory={directory} go={go} station={station.id} />}
       {city && !isTerritoryItself(city) && (
         <ul className="rows">
           <CityRow city={city} go={go} />
