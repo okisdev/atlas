@@ -3,6 +3,8 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./schedule": "./src/subjects/schedule.ts",
+    "./distance": "./src/distance.ts",
     "./formats": "./src/formats.ts",
     "./names": "./src/names.ts",
     "./phones": "./src/directory/phones.ts",

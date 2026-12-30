@@ -30,6 +30,7 @@ export const empty = (): Files => ({
       },
     ],
   },
+  'travel/metros.json': [],
   'code-history.json': { airports: [], airlines: [] },
   'routing/lists.json': [],
   'routing/protected.json': [],

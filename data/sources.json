@@ -86,6 +86,13 @@
     "reads": ["https://www.faa.gov/air_traffic/publications/atpubs/"]
   },
   {
+    "name": "U.S. Bureau of Transportation Statistics, airport codes and city markets",
+    "url": "https://www.transtats.bts.gov/DL_SelectFields.aspx?gnoyr_VQ=FLL&QO_fu146_anzr=N8vn6v10%20f722146%20gnoyr5",
+    "license": "Public domain, work of the United States government",
+    "use": "Metropolitan codes and selected member airports in catalog/airports.json.",
+    "reads": []
+  },
+  {
     "name": "U.S. Bureau of Transportation Statistics, Airline ID lookup",
     "url": "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ",
     "license": "Public domain, work of the United States government",

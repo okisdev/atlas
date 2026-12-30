@@ -76,6 +76,7 @@ export function buildPage(
   return {
     aircraftTypes: aircraft.aircraftTypes.length,
     flightArchives: archive.length,
+    flightDays: JSON.parse(String(files.get('catalog/flight-days.json'))).total,
     flightLegs: new Set(
       flights.flatMap((feed) => feed.flights.map(({ id, region, from, to }) => [id, region, from, to].join(' '))),
     ).size,

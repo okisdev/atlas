@@ -188,6 +188,7 @@ export type StationNames = Pick<Station, 'id' | 'region' | 'type' | 'code' | 'na
     rank: number;
   };
 export interface Airport extends Names {
+  metro?: string;
   iata: string;
   icao?: string;
   timezone: string;
@@ -352,6 +353,7 @@ type WithoutEvidence<Entry> = Entry extends unknown ? Omit<Entry, Evidence> : ne
 /** What the page loads. It is not published. */
 export interface PageDirectory extends PageSubjects {
   flightLegs: number;
+  flightDays: number;
   aircraftTypes: number;
   flightArchives: number;
   types: Record<string, Names>;

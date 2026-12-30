@@ -1,3 +1,4 @@
+import { flightDays } from '../subjects/schedule.ts';
 import { renderContacts } from './contacts.ts';
 import { renderNotice } from './notice.ts';
 import type { Icon } from '../directory/icons.ts';
@@ -38,6 +39,7 @@ export function buildArtifacts({
   archive,
   aircraft,
   assignments,
+  metros,
   bics,
   hotels,
   networks,
@@ -95,7 +97,10 @@ export function buildArtifacts({
         : name === 'airports'
           ? upstreams.find((source) => source.name.startsWith('airportsdata,'))?.license
           : undefined;
-    files.set(`catalog/${name}.json`, json({ notice: attribution, ...codes, [name]: entries }));
+    files.set(
+      `catalog/${name}.json`,
+      json({ notice: attribution, ...codes, ...(name === 'airports' ? { metros } : {}), [name]: entries }),
+    );
   }
   files.set('catalog/aircraft-types.json', json(aircraft));
   for (const [region, entries] of territories) {
@@ -112,6 +117,20 @@ export function buildArtifacts({
   files.set(
     'catalog/flights.json',
     JSON.stringify({ notice: flightNotice, feeds: flights } satisfies FlightCatalog) + '\n',
+  );
+  const days = flightDays(flights, subjects.airports);
+  const feeds = flights.filter((f) => f.dateBasis === 'departure').map(({ flights: _, ...info }) => info);
+  const months = Array.from(
+    Map.groupBy(days.departures, (r) => r.start.slice(0, 7)),
+    ([month, departures]) => {
+      const file = 'catalog/flights/days/' + month + '.json';
+      files.set(file, JSON.stringify({ notice: flightNotice, feeds, departures }) + '\n');
+      return { month, file, total: departures.length };
+    },
+  );
+  files.set(
+    'catalog/flight-days.json',
+    JSON.stringify({ notice: flightNotice, feeds, months, total: days.departures.length, weeks: days.weeks }) + '\n',
   );
   const snapshots = archive.map((snapshot) => {
     const { flights: rows, ...meta } = snapshot;
