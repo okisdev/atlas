@@ -649,6 +649,7 @@ export function AirportCard({
   const brand = directory.brands.find(({ id }) => id === airport.brand);
   const listed = directory.cities.find(({ id }) => id === city.id);
   const title = airport[words.field];
+  const local = useClock(airport.timezone, words.tag);
   const place = placeName(region, words);
   return (
     <>
@@ -671,6 +672,8 @@ export function AirportCard({
       />
       <RouteLink network={network} route={route} go={go} />
       <dl className="facts">
+        <Fact sign={<ClockIcon />} label={words.localTime} values={local ? [local] : []} />
+        <Fact sign={<GlobeIcon />} label={words.timezone} values={airport.timezone ? [airport.timezone] : []} />
         <Fact sign={<BoardingPassIcon />} label={words.airportCode} values={[iata, ...(icao ? [icao] : [])]} />
         <Fact
           sign={<GlobeIcon />}

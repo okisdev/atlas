@@ -4,6 +4,7 @@ import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import test from 'node:test';
 import { observations, saveSchedule, timetable, withWeekdays } from '../src/refresh/flights.ts';
+import { snapshotName, snapshotOf } from '../src/subjects/flights.ts';
 import { load, sample, airline, pngOf } from './sample.ts';
 
 const airport = sample()['airports/hk.json'].HKG;
@@ -202,12 +203,120 @@ test('only a confirmed change in schedule coverage can replace a larger period',
       'Airline,FlightNumber,CodeShareInfo,DepartureAirport,DepartureDateTime,ArrivalAirport,ArrivalDateTime,ScheduleStartDate,ScheduleEndDate,WeekDay\nCX,CX564,,HKG,0830,TPE,1010,2026/12/14,2026/12/20,1234567';
     const before = timetable(subjects, 'tw', csv);
     const change = timetable(subjects, 'tw', csv.replace('12/20', '12/19'));
-    saveSchedule(subjects, before, dir);
+    saveSchedule(subjects, before, dir, false, '2026-12-14');
     assert.throws(() => saveSchedule(subjects, change, dir), /--accept/);
-    saveSchedule(subjects, change, dir, true);
+    saveSchedule(subjects, change, dir, true, '2026-12-15');
     assert.throws(() => saveSchedule(subjects, { ...change, flights: [] }, dir, true), /no flights/);
-    assert.deepEqual(JSON.parse(readFileSync(join(dir, 'tw.json'), 'utf8')), change);
+    const current = snapshotOf(change, '2026-12-15');
+    const prior = snapshotOf(before, '2026-12-14');
+    assert.deepEqual(JSON.parse(readFileSync(join(dir, 'tw.json'), 'utf8')), current);
+    const archived = join(dir, 'history', snapshotName(prior));
+    assert.deepEqual(JSON.parse(readFileSync(archived, 'utf8')), prior);
+    saveSchedule(subjects, change, dir, false, '2026-12-16');
+    assert.equal(readdirSync(join(dir, 'history')).length, 1);
+    assert.deepEqual(JSON.parse(readFileSync(join(dir, 'tw.json'), 'utf8')), current);
   } finally {
     rmSync(dir, { recursive: true, force: true });
   }
+});
+
+test('terminal numbers stay at the reporting airport and do not imply a date change', () => {
+  const result = observations(subjects, [
+    { ...board, list: [{ ...outbound, terminal: 'T2' }] },
+    { ...board, arrival: true, list: [{ ...outbound, origin: ['TPE'], status: 'At gate 12:00', terminal: 'T1' }] },
+  ]);
+  const out = result.flights.find((r) => r.from === 'HKG')!,
+    incoming = result.flights.find((r) => r.to === 'HKG')!;
+  assert.deepEqual(
+    [out.departureTerminal, out.arrivalTerminal, incoming.departureTerminal, incoming.arrivalTerminal],
+    ['T2', undefined, undefined, 'T1'],
+  );
+  assert.equal(incoming.arrivalDayOffset, undefined);
+  const feed = snapshotOf(result, date);
+  assert.equal(feed.dateBasis, 'airport');
+  assert.ok('airport' in feed && feed.airport === 'HKG');
+});
+
+test('dated departure and arrival timestamps take precedence across midnight and the date line', () => {
+  const columns = '飛行日期,航空公司,航班號,出發地,表訂起飛時間,目的地,表定抵達時間';
+  const weekly =
+    '航空公司代碼,班次,預定時間,增減日,航班目的地,預定時間,航廈別,起飛或抵達的星期,有效起始日期,有效終止日期\n';
+  for (const [offset, end] of [
+    [-1, '2026-12-14'],
+    [0, date],
+    [1, '2026-12-16'],
+    [2, '2026-12-17'],
+  ] as const) {
+    const dated = timetable(
+      subjects,
+      'tpe',
+      columns + '\n2026-12-15,CX,CX564,TPE,2026-12-15T11:15:00,KIX,' + end + 'T14:45:00',
+    );
+    assert.equal(dated.flights[0].arrivalDayOffset, offset);
+    const line =
+      'CX,564,11:15:00,' + (offset > 0 ? '+' + offset : offset) + ',KIX,14:45:00,2,0204007,2026-12-14,2026-12-20';
+    const extended = withWeekdays(dated, weekly + line);
+    assert.equal(extended.flights[0].departureTerminal, '2');
+    assert.equal(extended.flights[0].arrivalTerminal, undefined);
+    assert.equal(extended.flights[0].arrivalDayOffset, offset);
+    assert.deepEqual(withWeekdays(dated, weekly + line.replace(/00,[^,]+,KIX/, '00,+9,KIX')), dated);
+  }
+});
+
+test('a type is attached only when the published primary equipment code resolves uniquely', () => {
+  const csv =
+    'Airline,FlightNumber,CodeShareInfo,DepartureAirport,DepartureDateTime,ArrivalAirport,ArrivalDateTime,ScheduleStartDate,ScheduleEndDate,WeekDay,AircraftType,AircraftTypeSecondary_1\nCX,CX564,,HKG,0830,TPE,1010,2026/12/14,2026/12/20,1234567,321,333';
+  const types = sample()['aircraft-types.json'].aircraftTypes;
+  assert.equal(timetable(subjects, 'tw', csv, types).flights[0].aircraftType, 'sample-plane');
+  assert.equal(timetable(subjects, 'tw', csv, [...types, ...types]).flights[0].aircraftType, undefined);
+  assert.equal(
+    timetable(subjects, 'tw', csv.replace(',321,333', ',AAA,321'), types).flights[0].aircraftType,
+    undefined,
+  );
+});
+
+test('unknown aircraft, impossible offsets, malformed terminals or dates and edited history fail the build', () => {
+  const row = {
+    id: 'cathay-pacific',
+    region: 'hk',
+    number: 'CX564',
+    from: 'HKG',
+    to: 'TPE',
+    departure: '08:30',
+    arrival: '10:10',
+    start: date,
+    end: date,
+  };
+  const feed = snapshotOf({ source: 'tpe', start: date, end: date, flights: [row] }, date);
+  const f = 'generated/flights/tpe.json';
+  const base = { ...sample(), 'airports/tw.json': { TPE: { ...airport, icao: 'RCTP' } }, [f]: feed };
+  assert.equal(load(base).flights.length, 1);
+  for (const entry of [
+    { departureTerminal: 'Bad terminal' },
+    { arrivalTerminal: '1234567' },
+    { arrivalDayOffset: 0, departure: undefined },
+    { arrivalDayOffset: 3 },
+    { arrivalDayOffset: -2 },
+    { arrivalDayOffset: 0.5 },
+    { arrivalDayOffset: 0, arrival: undefined },
+    { aircraftType: 'unknown' },
+  ])
+    assert.throws(() => load({ ...base, [f]: { ...feed, flights: [{ ...row, ...entry }] } }), /flights/);
+  for (const entry of [
+    { dateBasis: 'month' },
+    { checked: '2026-02-31' },
+    { sources: [] },
+    { sources: ['https://example.com/'] },
+    { coverage: undefined },
+  ]) {
+    assert.throws(
+      () => load({ ...base, [f]: { ...feed, ...entry } }),
+      /invalid date basis|missing snapshot metadata|missing flight source/,
+    );
+  }
+  const hk = snapshotOf({ source: 'hk', start: date, end: date, flights: [row] }, date);
+  assert.throws(() => load({ ...base, 'generated/flights/hk.json': hk }), /Hong Kong side/);
+  const file = 'generated/flights/history/' + snapshotName(feed);
+  assert.equal(load({ ...sample(), [file]: feed }).archive.length, 1);
+  assert.throws(() => load({ ...sample(), [file]: { ...feed, checked: '2026-12-17' } }), /snapshot name/);
 });

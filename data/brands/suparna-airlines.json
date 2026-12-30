@@ -5,6 +5,9 @@
   "category": "lifestyle",
   "type": "airline",
   "about": "中国的航空公司",
+  "aliases": [
+    "扬子江航空"
+  ],
   "domains": [
     "yzr.com.cn"
   ]

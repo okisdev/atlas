@@ -20,4 +20,4 @@ pnpm install
 pnpm build && pnpm exec vp check && pnpm test
 ```
 
-Your contribution is licensed as the files it changes are: [CC BY 4.0](data/LICENSE) in `data/`, [MIT](LICENSE) elsewhere.
+Original contributions to `data/` use [CC BY 4.0](data/LICENSE). Code uses the [MIT License](LICENSE). Third party data retains the terms in [the source list](data/sources.json), including [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) for the aircraft type directory. Keep the attribution notices with the data.

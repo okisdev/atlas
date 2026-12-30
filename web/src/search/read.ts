@@ -1,4 +1,5 @@
 import type {
+  AircraftCatalog,
   FlightCatalog,
   Hotel,
   Institution,
@@ -52,6 +53,7 @@ export const readTable = tableReader('networks/lookup');
 export const readPlaces = tableReader('networks/places');
 export const readNumberTable = tableReader('numbers');
 
+export const readAircraft = () => readFile<AircraftCatalog>('catalog/aircraft-types.json');
 export const readFlights = () => readFile<FlightCatalog>('catalog/flights.json');
 
 export const hotelsUnder = (brand: string) =>

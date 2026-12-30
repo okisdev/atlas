@@ -84,6 +84,8 @@ export function Files({ directory, go }: Shared) {
     ['carriers', RadioTowerIcon, directory.carriers.length, 'carriers.json'],
     ['airlines', PlaneIcon, directory.airlines.length, 'airlines.json'],
     ['flights', PlaneIcon, directory.flightLegs, 'flights.json'],
+    ['flightHistory', DatabaseIcon, directory.flightArchives, 'flights/history.json'],
+    ['aircraftTypes', PlaneIcon, directory.aircraftTypes, 'aircraft-types.json'],
     ['airports', BuildingOfficeIcon, directory.airports.length, 'airports.json'],
     ['stations', LocomotiveIcon, stationsIn(directory, undefined), 'stations/index.json'],
     ['cities', MapPinIcon, directory.cities.length, 'cities.json'],

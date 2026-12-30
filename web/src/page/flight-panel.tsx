@@ -2,7 +2,8 @@ import { BoardingPassIcon, ChevronRightIcon, GlobeIcon, PlaneIcon, RadioTowerIco
 import type { Airport, PageBrand } from 'atlas-pipeline/formats';
 import { airportRoute } from '../search/names.ts';
 import type { Asked } from './address.tsx';
-import { Waiting } from './address.tsx';
+import { readAircraft } from '../search/read.ts';
+import { useAsked, Waiting } from './address.tsx';
 import { connectionOf, type Connection, type Network } from './airways.ts';
 import { Flag } from './icons.tsx';
 import { useWords } from './language.ts';
@@ -92,7 +93,16 @@ function Coverage({ network, detail }: { network: Network; detail: boolean }) {
         network.coverage.map((feed) => (
           <span key={feed.source}>
             {' '}
-            · {sourceNames[feed.source]} {period(feed, words)}
+            ·{' '}
+            {feed.sources?.[0] ? (
+              <a href={feed.sources[0]} target="_blank" rel="noreferrer">
+                {sourceNames[feed.source]}
+              </a>
+            ) : (
+              sourceNames[feed.source]
+            )}{' '}
+            {period(feed, words)} {feed.coverage === 'sample' && words.sample}{' '}
+            {feed.checked && words.checked + ' ' + feed.checked}
           </span>
         ))}
     </small>
@@ -148,6 +158,12 @@ function daysOf(days: string, words: Words) {
 function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection: Connection; network: Network }) {
   const words = useWords();
   const { from, to, services } = connection;
+  const aircraft = useAsked(
+    services.some((s) => 'number' in s && s.aircraftType) ? 'aircraft' : undefined,
+    readAircraft,
+  );
+  const station = (s?: string) => (s ? ' · ' + words.terminal + ' ' + s : '');
+
   return (
     <>
       <div className="chips">
@@ -180,8 +196,13 @@ function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection:
                 const hours =
                   info &&
                   [
-                    info.departure && words.depart + ' ' + info.departure,
-                    info.arrival && words.arrive + ' ' + info.arrival,
+                    info.departure && words.depart + ' ' + info.departure + station(info.departureTerminal),
+                    info.arrival &&
+                      words.arrive +
+                        ' ' +
+                        info.arrival +
+                        (info.arrivalDayOffset ? ' (' + words.offsetDays(info.arrivalDayOffset) + ')' : '') +
+                        station(info.arrivalTerminal),
                   ]
                     .filter(Boolean)
                     .join(' · ');
@@ -200,6 +221,13 @@ function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection:
                           {info?.days && ' · ' + daysOf(info.days, words)}
                         </p>
                       )}
+                      {info?.aircraftType && (
+                        <p>
+                          {words.aircraft}{' '}
+                          {aircraft.value?.aircraftTypes.find((a) => a.id === info.aircraftType)?.name ??
+                            info.aircraftType}
+                        </p>
+                      )}
                       {info?.shares && (
                         <p>
                           {words.codeshare} {info.shares.join(words.comma)}
@@ -211,8 +239,11 @@ function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection:
                         </p>
                       )}
                       <small>
-                        {sourceNames[s.source]} ·{' '}
-                        {s.source === 'us' ? '' : (s.source === 'hk' ? words.observed : words.scheduled) + ' · '}
+                        {sourceNames[s.source]}
+                        {s.sample ? ' · ' + words.sample : ''} ·{' '}
+                        {s.source === 'us'
+                          ? ''
+                          : (s.source === 'hk' ? words.observed + ' · ' + words.hongKongDate : words.scheduled) + ' · '}
                         {period(s, words)}
                       </small>
                     </div>

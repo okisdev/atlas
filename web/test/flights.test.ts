@@ -122,13 +122,23 @@ test('through flights follow stop order in either direction and match leading ze
     shares: ['JL7054', 'QR4971'],
   };
   const back = { ...base, number: 'CX565', from: 'TPE', to: 'HKG', itinerary: ['KIX', 'TPE', 'HKG'] };
+  const evidence = { checked: '2026-12-16', coverage: 'partial' as const, sources: ['https://example.org/'] };
   const catalog: FlightCatalog = {
     notice: 'sample',
     feeds: [
-      { source: 'hk', ...period, flights: [hk, back, { ...base, number: 'CX008', from: 'HKG', to: 'TPE' }] },
+      {
+        source: 'hk',
+        ...period,
+        ...evidence,
+        dateBasis: 'airport',
+        airport: 'HKG',
+        flights: [hk, back, { ...base, number: 'CX008', from: 'HKG', to: 'TPE' }],
+      },
       {
         source: 'tpe',
         ...period,
+        ...evidence,
+        dateBasis: 'departure',
         flights: [
           { ...base, number: 'CX564', from: 'TPE', to: 'KIX' },
           { ...base, number: 'CX565', from: 'KIX', to: 'TPE' },
@@ -163,4 +173,45 @@ test('through flights follow stop order in either direction and match leading ze
     airlines: [...directory.airlines, { id: 'duplicate', region: 'xx', iata: ['JL'], icao: [] }],
   };
   assert.deepEqual(networkOf(ambiguous, catalog, { id: 'jal', flight: 'JL7054' }).legs, []);
+});
+
+test('adjacent weeks with identical service show once without merging different aircraft or mutating source dates', async () => {
+  const { networkOf } = await import('../src/page/airways.ts');
+  const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const leg = {
+    id: 'eva-air',
+    region: 'tw',
+    from: 'NRT',
+    to: 'KHH',
+    number: 'BR107',
+    days: '1234567',
+    departure: '12:25',
+    arrival: '15:45',
+    aircraftType: 'airbus-a330-300',
+  };
+  const rows = [
+    { ...leg, start: '2026-12-07', end: '2026-12-13' },
+    { ...leg, start: '2026-12-14', end: '2026-12-20' },
+    { ...leg, start: '2026-12-21', end: '2026-12-27', aircraftType: 'airbus-a321' },
+    { ...leg, start: '2026-12-29', end: '2026-12-31', aircraftType: 'airbus-a321' },
+  ];
+  const catalog: FlightCatalog = {
+    notice: 'sample',
+    feeds: [
+      {
+        source: 'tw',
+        dateBasis: 'departure',
+        coverage: 'partial',
+        checked: '2026-12-21',
+        sources: ['https://example.com/'],
+        start: '2026-12-07',
+        end: '2026-12-31',
+        flights: rows,
+      },
+    ],
+  };
+  const result = networkOf(directory, catalog, { id: 'eva-air', flight: 'BR107' });
+  assert.equal(result.pairs[0].services.length, 3);
+  assert.equal(result.pairs[0].services[0].end, '2026-12-20');
+  assert.equal(rows[0].end, '2026-12-13');
 });

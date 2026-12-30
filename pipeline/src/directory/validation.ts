@@ -59,3 +59,18 @@ export function isDate(value: unknown) {
     new Date(value).toISOString().startsWith(value)
   );
 }
+
+const timezones = new Map<string, boolean>();
+export function isTimezone(name: string) {
+  if (!timezones.has(name)) {
+    try {
+      timezones.set(
+        name,
+        /^[A-Z]\w+\/[\w/-]+$/.test(name) && Boolean(new Intl.DateTimeFormat('en', { timeZone: name })),
+      );
+    } catch {
+      timezones.set(name, false);
+    }
+  }
+  return timezones.get(name)!;
+}

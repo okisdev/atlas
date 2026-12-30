@@ -2,6 +2,12 @@
   "source": "us",
   "start": "2026-09-01",
   "end": "2026-09-30",
+  "dateBasis": "month",
+  "sources": [
+    "https://www.transtats.bts.gov/Fields.asp?gnoyr_VQ=FJE"
+  ],
+  "checked": "2026-12-30",
+  "coverage": "partial",
   "flights": [
     {"id":"aer-lingus","region":"ie","from":"BDL","to":"DUB","count":30},
     {"id":"aer-lingus","region":"ie","from":"BNA","to":"DUB","count":22},

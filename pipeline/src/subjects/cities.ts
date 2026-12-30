@@ -1,22 +1,7 @@
 import { isTerritory, readTerritories } from '../directory/territories.ts';
-import { isId, nameError } from '../directory/validation.ts';
+import { isId, isTimezone, nameError } from '../directory/validation.ts';
 import type { City } from '../formats.ts';
 import { positionError, type Subject } from './subject.ts';
-
-const timezones = new Map<string, boolean>();
-function isTimezone(name: string) {
-  if (!timezones.has(name)) {
-    try {
-      timezones.set(
-        name,
-        /^[A-Z]\w+\/[\w/-]+$/.test(name) && Boolean(new Intl.DateTimeFormat('en', { timeZone: name })),
-      );
-    } catch {
-      timezones.set(name, false);
-    }
-  }
-  return timezones.get(name)!;
-}
 
 export const cities: Subject<City> = {
   brand: { of: () => undefined },

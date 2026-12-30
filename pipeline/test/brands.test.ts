@@ -270,3 +270,42 @@ test('the soft edges of a thin icon count as the color they are drawn in', () =>
   assert.deepEqual([isWhite(ring('#111')), needsPlate(ring('#111'))], [false, true]);
   assert.deepEqual([isWhite(ring('#777')), needsPlate(ring('#777'))], [false, false]);
 });
+
+test('published flight snapshots preserve attribution, date semantics and valid type links', () => {
+  const read = (file) => JSON.parse(files.get('catalog/' + file + '.json'));
+  const aircraft = read('aircraft-types'),
+    current = read('flights'),
+    history = read('flights/history');
+  const ids = new Set(aircraft.aircraftTypes.map((a) => a.id));
+  assert.match(aircraft.notice, /CC BY-SA/);
+  assert.match(read('airports').notice, /MIT License/);
+  assert.ok(
+    read('airports').airports.every((a) => a.timezone && new Intl.DateTimeFormat('en', { timeZone: a.timezone })),
+  );
+  assert.ok(read('airports').codeConflicts.some((entry) => entry.code === 'HKG'));
+  assert.ok(read('airlines').codeConflicts.some((entry) => entry.code === 'TR'));
+  for (const feed of current.feeds) {
+    assert.ok(feed.sources.length && feed.sources.every((url) => current.notice.includes(url)));
+    assert.equal(feed.dateBasis, feed.source === 'hk' ? 'airport' : feed.source === 'us' ? 'month' : 'departure');
+    for (const row of feed.flights) if (row.aircraftType) assert.ok(ids.has(row.aircraftType));
+  }
+  assert.ok(history.snapshots.length >= 3);
+  for (const snapshot of history.snapshots) {
+    const entry = JSON.parse(files.get(snapshot.file));
+    assert.equal(entry.notice, history.notice);
+    assert.equal(entry.feeds.length, 1);
+    const { flights, ...info } = entry.feeds[0];
+    assert.deepEqual({ ...info, file: snapshot.file, total: flights.length }, snapshot);
+  }
+});
+
+test('airline marks used by the catalog resolve to square artwork', () => {
+  const { brands } = JSON.parse(files.get('catalog/brands.json'));
+  const { airlines } = JSON.parse(files.get('catalog/airlines.json'));
+  for (const code of ['FM', 'OQ', 'Y8', 'SC', 'GJ', 'QW']) {
+    const airline = airlines.find((a) => a.iata.includes(code));
+    const image = files.get(brands.find((b) => b.id === airline.id).icon);
+    assert.equal(image.readUInt32BE(16), image.readUInt32BE(20), code);
+    assert.ok(image.readUInt32BE(16) >= 144, code);
+  }
+});
