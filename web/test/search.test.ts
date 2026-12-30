@@ -214,3 +214,9 @@ test('registrations, manufacturer numbers and hex addresses identify the individ
   for (const text of ['A333', 'A330-300', '333']) assert.ok(search(text).some((h) => h.to.model === 'airbus-a330-300'));
   assert.ok(!search('42149').some((h) => h.to.airframe));
 });
+
+test('manufacturer numbers ignore numeric padding and equipment names do not match arbitrary fragments', () => {
+  for (const code of ['MSN 7484', 'msn07484'])
+    assert.equal(search(code).find((h) => h.to.airframe)?.to.airframe, 'airbus-a320neo-07484');
+  for (const token of ['ORD', 'ING', 'USA', 'ANA']) assert.ok(!search(token).some((h) => h.to.model), token);
+});

@@ -1,3 +1,4 @@
+import { serial } from 'atlas-pipeline/airframes';
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { type Hit, START, WHOLE, WORD } from './hit.ts';
 import { airportKey, airportRoute, airportWeight, brandKey, brandRoute, brandWeight } from './names.ts';
@@ -40,7 +41,15 @@ export function codeReader(directory: Directory) {
       for (const t of directory.equipment) {
         const code = [t.icao, ...(t.iata ?? [])].find((c) => c === compact);
         const name = t.name.toUpperCase().replace(/[ -]/g, '');
-        if (!code && !name.includes(compact)) continue;
+        if (
+          !code &&
+          !name.startsWith(compact) &&
+          !t.name
+            .toUpperCase()
+            .split(/[^A-Z0-9-]+/)
+            .some((part) => part.replaceAll('-', '').startsWith(compact))
+        )
+          continue;
         hits.push({
           key: 'model ' + t.id,
           to: { model: t.id },
@@ -54,7 +63,12 @@ export function codeReader(directory: Directory) {
         for (const r of directory.registrations) {
           const reg = r.marks.find((m) => m.replaceAll('-', '') === compact);
           const label =
-            reg ?? (r.hex.includes(compact) ? compact : compact === 'MSN' + r.msn ? 'MSN ' + r.msn : undefined);
+            reg ??
+            (r.hex.includes(compact)
+              ? compact
+              : compact.startsWith('MSN') && serial(compact.slice(3)) === serial(r.msn)
+                ? 'MSN ' + r.msn
+                : undefined);
           const type = aircraft.get(r.aircraftType);
           if (type && label)
             hits.push({

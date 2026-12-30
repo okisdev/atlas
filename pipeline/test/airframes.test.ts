@@ -158,3 +158,11 @@ test('invalid evidence, identities, addresses and periods fail publication', () 
   ])
     reject({ registrations: [{ ...klm.registrations[0], ...period }] });
 });
+
+test('a destroyed airframe does not keep aging beyond its recorded history', () => {
+  const [plane] = airframesByRegistration(rows, 'PH-BUF');
+  assert.equal(airframeAge(plane, '1977-03-27'), 5);
+  assert.equal(airframeAge(plane, '1977-03-28'), undefined);
+  assert.equal(airframeAge(plane, plane.checked), undefined);
+  assert.equal(airframesByMsn([{ ...plane, msn: 'A-123' }], 'A123')[0].id, plane.id);
+});

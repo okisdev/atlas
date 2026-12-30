@@ -182,7 +182,9 @@ function History({ airframe, directory, go, route }: Shared & { airframe: Airfra
           </p>
         )}
         {at.operator && <p>{operator(at.operator)}</p>}
-        {(!at.registration || !at.operator) && <small>{w.uncertain}</small>}
+        {(!at.registration || !at.operator) && (
+          <small>{at.registration ? w.noOperator : at.operator ? w.noRegistration : w.uncertain}</small>
+        )}
         <h2>{w.history}</h2>
         {airframe.registrations.map((r, i) => (
           <p key={i}>

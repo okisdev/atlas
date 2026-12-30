@@ -25,10 +25,11 @@ export interface Airframe {
 }
 
 const mark = (registration: string) => registration.trim().toUpperCase().replace('-', '');
-const serial = (msn: string) =>
+export const serial = (msn: string) =>
   msn
     .trim()
     .toUpperCase()
+    .replaceAll('-', '')
     .replace(/^0+(?=\d+$)/, '');
 
 function matches(period: Period, checked: string, date?: string) {
@@ -69,9 +70,11 @@ export function airframeAt(row: Airframe, date: string) {
   return { registration: registration?.registration, icaoHex: registration?.icaoHex, operator: operator?.brand };
 }
 
-/** Whole years since first flight. A registration or delivery date cannot establish the aircraft's age. */
-export function airframeAge({ firstFlight }: Airframe, asOf: string) {
-  if (!firstFlight || !isDate(asOf) || asOf < firstFlight) return undefined;
+/** A last recorded assignment bounds the known lifetime without implying an exact retirement date. */
+export function airframeAge({ firstFlight, status, registrations, checked }: Airframe, asOf: string) {
+  if (!firstFlight || !isDate(asOf) || asOf < firstFlight || asOf > checked) return undefined;
+  const end = registrations.at(-1)?.end;
+  if (status && status !== 'registered' && (!end || asOf >= end)) return undefined;
   return Number(asOf.slice(0, 4)) - Number(firstFlight.slice(0, 4)) - Number(asOf.slice(5) < firstFlight.slice(5));
 }
 
