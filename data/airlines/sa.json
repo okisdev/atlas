@@ -19,7 +19,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=F3"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FAD": "ADEAL"
+    }
   },
   "flynas": {
     "iata": [
@@ -32,7 +35,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=XY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KNE": "FLYNAS"
+    }
   },
   "riyadh-air": {
     "iata": [
@@ -45,7 +51,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=RX"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RXI": "RIYADH AIR"
+    }
   },
   "saudia": {
     "iata": [
@@ -54,10 +63,25 @@
     "icao": [
       "SVA"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "JED",
+      "RUH",
+      "DMM"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SV"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SV",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.klm.com/saudia-treedt-toe-tot-skyteam-en/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "SVA": "SAUDIA"
+    },
+    "dot": [
+      "19624"
+    ]
   }
 }

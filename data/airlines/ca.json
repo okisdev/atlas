@@ -10,13 +10,35 @@
       "ROU",
       "JZA"
     ],
+    "alliance": "star",
+    "hubs": [
+      "YYZ",
+      "YUL",
+      "YVR"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=AC",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=RV",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QK"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=QK",
+      "https://www.airnewzealand.com/star-alliance-air-canada",
+      "https://www.aircanada.com/ca/en/aco/home/aeroplan/earn/air-canada.html",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ACA": "AIR CANADA",
+      "ROU": "ROUGE",
+      "JZA": "JAZZ"
+    },
+    "prefixes": [
+      "014"
+    ],
+    "dot": [
+      "19531",
+      "20206",
+      "21610"
+    ]
   },
   "air-creebec": {
     "iata": [
@@ -29,7 +51,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=YN"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CRQ": "CREE"
+    }
   },
   "air-inuit": {
     "iata": [
@@ -42,7 +67,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=3H"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AIE": "INUIT"
+    }
   },
   "air-liaison": {
     "iata": [
@@ -64,7 +92,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=4N"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ANT": "AIR NORTH"
+    }
   },
   "air-nunavut": {
     "icao": [
@@ -73,7 +104,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BFF": "AIR BAFFIN"
+    }
   },
   "air-tindi": {
     "iata": [
@@ -95,7 +129,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TSC": "AIR TRANSAT"
+    }
   },
   "bearskin-airlines": {
     "iata": [
@@ -108,7 +145,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=JV"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BLS": "BEARSKIN"
+    }
   },
   "buffalo-airways": {
     "iata": [
@@ -121,7 +161,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=J0"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BFL": "BUFFALO"
+    }
   },
   "calm-air": {
     "iata": [
@@ -134,7 +177,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MO"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CAV": "CALM AIR"
+    }
   },
   "canadian-north": {
     "iata": [
@@ -157,7 +203,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=W8"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CJT": "CARGOJET"
+    }
   },
   "central-mountain-air": {
     "iata": [
@@ -170,7 +219,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=9M"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "GLR": "GLACIER"
+    }
   },
   "chrono-aviation": {
     "iata": [
@@ -183,7 +235,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MB"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NDL": "NEEDLE"
+    }
   },
   "flair-airlines": {
     "iata": [
@@ -194,18 +249,29 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=F8"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=F8",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "FLE": "FLAIR"
+    },
+    "dot": [
+      "21136"
+    ]
   },
   "harbour-air": {
     "iata": [
       "YB"
     ],
     "sources": [
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YB"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=YB",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "dot": [
+      "22098"
+    ]
   },
   "keewatin-air": {
     "icao": [
@@ -214,7 +280,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KEW": "BLIZZARD"
+    }
   },
   "kenn-borek-air": {
     "icao": [
@@ -223,7 +292,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KBA": "BOREK AIR"
+    }
   },
   "kf-cargo": {
     "cargo": true,
@@ -243,7 +315,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MAL": "MORNINGSTAR"
+    }
   },
   "nolinor-aviation": {
     "iata": [
@@ -256,7 +331,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=N5"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NRL": "NOLINOR"
+    }
   },
   "north-cariboo-air": {
     "icao": [
@@ -265,7 +343,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NCB": "NORTH CARIBOU"
+    }
   },
   "north-wright-airways": {
     "iata": [
@@ -278,7 +359,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HW"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NWL": "NORTHWRIGHT"
+    }
   },
   "northern-thunderbird-air": {
     "icao": [
@@ -287,7 +371,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NTA": "THUNDERBIRD"
+    }
   },
   "pacific-coastal-airlines": {
     "iata": [
@@ -300,7 +387,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=8P"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PCO": "PASCO"
+    }
   },
   "pal-airlines": {
     "iata": [
@@ -314,7 +404,11 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=PB"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PVL": "PROVINCIAL",
+      "LBR": "NORTHLIGHT"
+    }
   },
   "pascan-aviation": {
     "iata": [
@@ -327,7 +421,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=P6"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PSC": "PASCAN"
+    }
   },
   "perimeter-aviation": {
     "icao": [
@@ -336,7 +433,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PAG": "PERIMETER"
+    }
   },
   "porter": {
     "iata": [
@@ -347,9 +447,17 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PD"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PD",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "POE": "PORTER AIR"
+    },
+    "dot": [
+      "21226",
+      "22145"
+    ]
   },
   "propair": {
     "iata": [
@@ -362,7 +470,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=PP"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PRO": "PROPAIR"
+    }
   },
   "rise-air": {
     "iata": [
@@ -389,7 +500,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "THU": "AIR THUNDER"
+    }
   },
   "voyageur-airways": {
     "icao": [
@@ -398,7 +512,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "VAL": "VOYAGEUR"
+    }
   },
   "wasaya-airways": {
     "iata": [
@@ -411,7 +528,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WP"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "WSG": "WASAYA"
+    }
   },
   "westjet": {
     "iata": [
@@ -422,11 +542,29 @@
       "WJA",
       "WEN"
     ],
+    "prefixes": [
+      "838"
+    ],
+    "hubs": [
+      "YYC",
+      "YYZ",
+      "YVR"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WS",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WR"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WR",
+      "https://www.westjet.com/en-ca/who-we-are",
+      "https://www.westjet.com/en-ca/help/ticket-number",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "WJA": "WESTJET",
+      "WEN": "ENCORE"
+    },
+    "dot": [
+      "20229"
+    ]
   }
 }

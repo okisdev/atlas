@@ -1,4 +1,5 @@
 import type {
+  FlightCatalog,
   Hotel,
   Institution,
   Organization,
@@ -50,6 +51,8 @@ const tableReader = (folder: string): ReadTable => {
 export const readTable = tableReader('networks/lookup');
 export const readPlaces = tableReader('networks/places');
 export const readNumberTable = tableReader('numbers');
+
+export const readFlights = () => readFile<FlightCatalog>('catalog/flights.json');
 
 export const hotelsUnder = (brand: string) =>
   readFile<{ hotels: Hotel[] }>(`catalog/hotels/${brand}.json`).then(({ hotels }) => hotels);

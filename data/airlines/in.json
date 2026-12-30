@@ -16,11 +16,20 @@
     "icao": [
       "AIC"
     ],
+    "alliance": "star",
+    "hubs": [
+      "DEL",
+      "BOM"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AI"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AI",
+      "https://www.airnewzealand.com/star-alliance-air-india"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "AIC": "AIRINDIA"
+    }
   },
   "air-india-express": {
     "iata": [
@@ -33,7 +42,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=IX"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AXB": "EXPRESS INDIA"
+    }
   },
   "akasa-air": {
     "iata": [
@@ -46,7 +58,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QP"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AKJ": "AKASA AIR"
+    }
   },
   "alliance-air-in": {
     "iata": [
@@ -59,7 +74,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=9I"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LLR": "ALLIED"
+    }
   },
   "blue-dart-aviation": {
     "cargo": true,
@@ -73,7 +91,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BZ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BDA": "BLUE DART"
+    }
   },
   "fly91": {
     "iata": [
@@ -86,7 +107,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=IC"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "GOA": "GOAN"
+    }
   },
   "indigo": {
     "iata": [
@@ -99,7 +123,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=6E"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "IGO": "IFLY"
+    }
   },
   "quikjet-airlines": {
     "cargo": true,
@@ -113,7 +140,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QO"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FQA": "QUIK LIFT"
+    }
   },
   "spicejet": {
     "iata": [
@@ -126,7 +156,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SG"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SEJ": "SPICEJET"
+    }
   },
   "star-air-in": {
     "iata": [
@@ -139,6 +172,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=S5"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SDG": "HI STAR"
+    }
   }
 }

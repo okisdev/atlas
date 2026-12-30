@@ -1,0 +1,166 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { GeoJSONVT } from '@maplibre/geojson-vt';
+import type { Airport, FlightCatalog, PageDirectory } from 'atlas-pipeline/formats';
+import { flightsOf } from '../src/page/flights.ts';
+
+const airports = ['hk', 'tw', 'jp', 'us'].flatMap((region) => {
+  const file = new URL(`../../data/airports/${region}.json`, import.meta.url);
+  const entries: Record<string, Pick<Airport, 'position'>> = JSON.parse(readFileSync(file, 'utf8'));
+  return Object.entries(entries).map(([iata, { position }]) => ({ iata, position }));
+});
+
+test('a network has one dot per endpoint and a separate frame for each selectable leg', () => {
+  const { data, routes, bounds, stops } = flightsOf(airports, ['HKG-TPE', 'TPE-SFO', 'HKG-TPE', 'HKG-HKG', 'TPE-???']);
+  assert.deepEqual([...routes.keys()], ['HKG-TPE', 'TPE-SFO']);
+  assert.deepEqual([...stops.keys()], ['HKG', 'TPE', 'SFO']);
+  const points = data.features.filter(({ geometry }) => geometry.type === 'Point');
+  assert.equal(points.length, 3);
+  assert.equal(points.find(({ properties }) => properties?.code === 'TPE')?.properties?.count, 2);
+  assert.ok(bounds);
+  const local = routes.get('HKG-TPE')!;
+  assert.ok(local[2] - local[0] < 8);
+  assert.equal(bounds[0], local[0]);
+  assert.ok(bounds[2] > 230 && bounds[2] < 240);
+});
+
+test('both directions across the Pacific curve north and draw only in the two outer tile columns', () => {
+  for (const code of ['NRT-SFO', 'SFO-NRT']) {
+    const { data, bounds } = flightsOf(airports, [code]);
+    assert.ok(bounds);
+    const [west, , east, north] = bounds;
+    assert.ok(west > 140 && east > 180 && east - west < 98);
+    assert.ok(north > 48 && north < 49);
+    const line = data.features[0].geometry;
+    assert.equal(line.type, 'LineString');
+    assert.equal(Math.max(...line.coordinates.map(([, lat]) => lat)), north);
+    const tiles = new GeoJSONVT(data, { promoteId: 'code' });
+    const columns = [0, 1, 2, 3].filter((x) => tiles.getTile(2, x, 1)?.features.some(({ id }) => id === code));
+    assert.deepEqual(columns, [0, 3]);
+  }
+});
+
+test('a route spanning the largest gap between airports stays inside the network frame', () => {
+  const { bounds } = flightsOf(
+    [
+      { iata: 'AAA', position: [-170, 0] },
+      { iata: 'BBB', position: [-10, 0] },
+      { iata: 'CCC', position: [90, 0] },
+    ],
+    ['AAA-BBB', 'BBB-CCC'],
+  );
+  assert.ok(bounds);
+  assert.equal(bounds[0], -170);
+  assert.equal(bounds[2], 90);
+});
+
+test('empty or unresolved legs produce no phantom airports or invalid camera bounds', () => {
+  for (const codes of [[], ['HKG-???'], ['TPE-TPE']]) {
+    const { data, bounds } = flightsOf(airports, codes);
+    assert.equal(bounds, undefined);
+    assert.deepEqual(data.features, []);
+  }
+});
+
+test('polar arcs stay inside Mercator and a network spanning every longitude fits one world', () => {
+  const { bounds, routes, data } = flightsOf(
+    [
+      { iata: 'AAA', position: [-120, 60] },
+      { iata: 'BBB', position: [0, 60] },
+      { iata: 'CCC', position: [120, 60] },
+      { iata: 'DDD', position: [180, 60] },
+    ],
+    ['AAA-BBB', 'BBB-CCC', 'CCC-AAA', 'BBB-DDD'],
+  );
+  assert.ok(bounds);
+  assert.equal(bounds[2] - bounds[0], 360);
+  assert.ok(routes.get('BBB-DDD')![3] > 85);
+  for (const { geometry } of data.features)
+    if (geometry.type === 'LineString')
+      for (const [lng, lat] of geometry.coordinates) {
+        assert.ok(Number.isFinite(lng));
+        assert.ok(Math.abs(lat) < 85.052);
+      }
+});
+
+test('the assembled directory connects either end of a route and isolates marketing flights', async () => {
+  const { networkOf } = await import('../src/page/airways.ts');
+  const read = (file: string) => JSON.parse(readFileSync(new URL('../../dist/' + file, import.meta.url), 'utf8'));
+  const directory: PageDirectory = read('page.json');
+  const catalog: FlightCatalog = read('latest/catalog/flights.json');
+  assert.match(catalog.notice, /DATA.GOV.HK/);
+  assert.match(catalog.notice, /Taoyuan/);
+  assert.match(catalog.notice, /Bureau of Transportation/);
+  const network = networkOf(directory, catalog, { id: 'cathay-pacific', place: 'hk' });
+  assert.equal(network.pairs.filter((p) => p.code === 'HKG-TPE').length, 1);
+  assert.ok(network.cities > 1 && network.regions > 1);
+  assert.ok(networkOf(directory, catalog, { airport: 'TPE' }).airlines.some((b) => b.id === 'cathay-pacific'));
+  assert.deepEqual(networkOf(directory, catalog, { id: 'cathay-pacific', place: 'us' }).legs, []);
+  assert.deepEqual(networkOf(directory, catalog, { airport: 'XXX' }).legs, []);
+  assert.deepEqual(
+    catalog.feeds.map((feed) => feed.source),
+    ['hk', 'tpe', 'tw', 'us'],
+  );
+  assert.equal(
+    new Set(catalog.feeds.flatMap((feed) => feed.flights.map((r) => [r.id, r.region, r.from, r.to].join(' ')))).size,
+    directory.flightLegs,
+  );
+});
+
+test('through flights follow stop order in either direction and match leading zeroes', async () => {
+  const { networkOf, connectionOf } = await import('../src/page/airways.ts');
+  const directory: PageDirectory = JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8'));
+  const period = { start: '2026-12-15', end: '2026-12-15' };
+  const base = { ...period, id: 'cathay-pacific', region: 'hk', departure: '08:30' };
+  const hk = {
+    ...base,
+    number: 'CX564',
+    from: 'HKG',
+    to: 'TPE',
+    itinerary: ['HKG', 'TPE', 'KIX'],
+    shares: ['JL7054', 'QR4971'],
+  };
+  const back = { ...base, number: 'CX565', from: 'TPE', to: 'HKG', itinerary: ['KIX', 'TPE', 'HKG'] };
+  const catalog: FlightCatalog = {
+    notice: 'sample',
+    feeds: [
+      { source: 'hk', ...period, flights: [hk, back, { ...base, number: 'CX008', from: 'HKG', to: 'TPE' }] },
+      {
+        source: 'tpe',
+        ...period,
+        flights: [
+          { ...base, number: 'CX564', from: 'TPE', to: 'KIX' },
+          { ...base, number: 'CX565', from: 'KIX', to: 'TPE' },
+        ],
+      },
+    ],
+  };
+  const find = (flight: string, id = 'cathay-pacific') => networkOf(directory, catalog, { id, flight });
+  assert.deepEqual(
+    find('CX564').pairs.map((p) => p.code),
+    ['HKG-TPE', 'TPE-KIX'],
+  );
+  assert.deepEqual(
+    find('CX565').pairs.map((p) => p.code),
+    ['KIX-TPE', 'TPE-HKG'],
+  );
+  assert.equal(connectionOf(find('CX564'), 'KIX-TPE')?.code, 'TPE-KIX');
+  assert.equal(connectionOf(find('CX564'), 'TPE-XXX'), undefined);
+  assert.deepEqual(find('CX8').legs, [{ from: 'HKG', to: 'TPE' }]);
+  assert.deepEqual(
+    find('JL7054', 'jal').airlines.map((b) => b.id),
+    ['cathay-pacific'],
+  );
+  assert.deepEqual(find('QR4971', 'qatar-airways-cargo').legs, []);
+  assert.equal(find('QR4971', 'qatar-airways').legs.length, 1);
+  assert.deepEqual(networkOf(directory, catalog, { airport: 'KIX', flight: 'CX564' }).legs, [
+    { from: 'TPE', to: 'KIX' },
+  ]);
+  assert.deepEqual(networkOf(directory, catalog, { id: 'jal' }).legs, []);
+  const ambiguous = {
+    ...directory,
+    airlines: [...directory.airlines, { id: 'duplicate', region: 'xx', iata: ['JL'], icao: [] }],
+  };
+  assert.deepEqual(networkOf(ambiguous, catalog, { id: 'jal', flight: 'JL7054' }).legs, []);
+});

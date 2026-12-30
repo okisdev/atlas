@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=E4"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ENT": "ENTERAIR"
+    }
   },
   "exin": {
     "cargo": true,
@@ -20,7 +23,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EXN": "EXIN"
+    }
   },
   "lot": {
     "iata": [
@@ -29,11 +35,23 @@
     "icao": [
       "LOT"
     ],
+    "alliance": "star",
+    "hubs": [
+      "WAW"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LO"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LO",
+      "https://www.airnewzealand.com/star-alliance-lot-polish-airlines",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "LOT": "LOT"
+    },
+    "dot": [
+      "19555"
+    ]
   },
   "ryanair": {
     "iata": [
@@ -46,7 +64,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=RR"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RYS": "MAGIC SUN"
+    }
   },
   "skytaxi": {
     "cargo": true,
@@ -60,7 +81,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TE"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "IGA": "IGUANA"
+    }
   },
   "smartwings": {
     "iata": [
@@ -73,7 +97,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=3Z"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TVP": "JET TRAVEL"
+    }
   },
   "sprintair": {
     "iata": [
@@ -86,6 +113,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=P8"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SRN": "SPRINTAIR"
+    }
   }
 }

@@ -8,9 +8,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LR"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LR",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "LRC": "LACSA"
+    },
+    "dot": [
+      "19556"
+    ]
   },
   "costa-rica-green-airways": {
     "iata": [
@@ -43,8 +50,15 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Q6"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=Q6",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "VOC": "COSTA RICAN"
+    },
+    "dot": [
+      "22001"
+    ]
   }
 }

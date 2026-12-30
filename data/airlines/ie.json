@@ -9,9 +9,17 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EI"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EI",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "EIN": "SHAMROCK",
+      "EAI": "GEMSTONE"
+    },
+    "dot": [
+      "19623"
+    ]
   },
   "asl-airlines": {
     "cargo": true,
@@ -21,7 +29,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ABR": "CONTRACT"
+    }
   },
   "cityjet": {
     "iata": [
@@ -34,7 +45,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WX"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BCY": "CITY-IRELAND"
+    }
   },
   "ryanair": {
     "iata": [
@@ -47,7 +61,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FR"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RYR": "RYANAIR"
+    }
   },
   "sas": {
     "iata": [
@@ -60,6 +77,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SL"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SZS": "SPINNAKER"
+    }
   }
 }

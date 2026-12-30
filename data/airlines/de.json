@@ -11,7 +11,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=3S"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BOX": "GERMAN CARGO"
+    }
   },
   "avanti-air": {
     "iata": [
@@ -24,7 +27,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ATV": "AVANTI AIR"
+    }
   },
   "condor": {
     "iata": [
@@ -33,11 +39,18 @@
     "icao": [
       "CFG"
     ],
+    "hubs": [
+      "FRA"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DE"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=DE",
+      "https://news.alaskaair.com/alaska-airlines/alaska-airlines-celebrates-enhanced-partnership-with-condor-airlines/"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CFG": "CONDOR"
+    }
   },
   "dhl": {
     "cargo": true,
@@ -51,7 +64,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BCS": "POSTMAN"
+    }
   },
   "discover-airlines": {
     "iata": [
@@ -62,9 +78,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4Y"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=4Y",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "OCN": "OCEAN"
+    },
+    "dot": [
+      "22090"
+    ]
   },
   "eurowings": {
     "iata": [
@@ -77,7 +100,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=EW"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EWG": "EUROWINGS"
+    }
   },
   "german-airways": {
     "iata": [
@@ -99,7 +125,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HR"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HHN": "ROOSTER"
+    }
   },
   "leav-aviation": {
     "iata": [
@@ -112,7 +141,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=KK"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NGN": "YODA"
+    }
   },
   "lufthansa": {
     "iata": [
@@ -121,11 +153,28 @@
     "icao": [
       "DLH"
     ],
+    "alliance": "star",
+    "hubs": [
+      "FRA",
+      "MUC"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LH"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LH",
+      "https://www.airnewzealand.com/star-alliance-lufthansa",
+      "https://www.lufthansa.com/cy/en/book-and-manage/pax-receipt",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "DLH": "LUFTHANSA"
+    },
+    "prefixes": [
+      "220"
+    ],
+    "dot": [
+      "19554"
+    ]
   },
   "lufthansa-cargo": {
     "cargo": true,
@@ -139,7 +188,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LH"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "GEC": "LUFTHANSA CARGO"
+    }
   },
   "lufthansa-city-airlines": {
     "iata": [
@@ -148,11 +200,19 @@
     "icao": [
       "LHX"
     ],
+    "hubs": [
+      "MUC",
+      "FRA"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VL"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VL",
+      "https://www.airnewzealand.com/star-alliance-lufthansa-city-airlines"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "LHX": "CITYAIR"
+    }
   },
   "sundair": {
     "iata": [
@@ -165,7 +225,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SR"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SDR": "SUNDAIR"
+    }
   },
   "sylt-air": {
     "iata": [
@@ -178,7 +241,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=7E"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AWU": "SYLT AIR"
+    }
   },
   "tui-fly": {
     "iata": [
@@ -191,6 +257,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=X3"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TUI": "TUI JET"
+    }
   }
 }

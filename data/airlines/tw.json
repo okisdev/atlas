@@ -6,11 +6,29 @@
     "icao": [
       "CAL"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "TPE"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CI"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CI",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://www.china-airlines.com/us/en/about-china-airlines/media/news/20180418.html",
+      "https://news.klm.com/china-airlines-treedt-toe-tot-skyteam-en/",
+      "https://flights.china-airlines.com/en-tw/london-express",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CAL": "DYNASTY"
+    },
+    "prefixes": [
+      "297"
+    ],
+    "dot": [
+      "19544"
+    ]
   },
   "eva-air": {
     "iata": [
@@ -19,11 +37,27 @@
     "icao": [
       "EVA"
     ],
+    "alliance": "star",
+    "hubs": [
+      "TPE"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BR"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=BR",
+      "https://www.airnewzealand.com/star-alliance-eva-air",
+      "https://www.evaair.com/en-us/fly-prepare/baggage/excess-baggage-and-other-optional-fees/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "EVA": "EVA"
+    },
+    "prefixes": [
+      "695"
+    ],
+    "dot": [
+      "20005"
+    ]
   },
   "mandarin-airlines": {
     "iata": [
@@ -32,11 +66,18 @@
     "icao": [
       "MDA"
     ],
+    "prefixes": [
+      "803"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AE"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AE",
+      "https://www.mandarin-airlines.com/b2c/refund"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "MDA": "MANDARIN"
+    }
   },
   "starlux": {
     "iata": [
@@ -45,11 +86,26 @@
     "icao": [
       "SJX"
     ],
+    "prefixes": [
+      "189"
+    ],
+    "hubs": [
+      "TPE"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JX"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JX",
+      "https://www.starlux-airlines.com/en-US/booking/manage-my-trip/online-refund",
+      "https://news.alaskaair.com/destinations/alaska-airlines-celebrates-new-flights-between-seattle-and-taipei-on-starlux-airlines/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "SJX": "STARWALKER"
+    },
+    "dot": [
+      "22106"
+    ]
   },
   "tigerair-taiwan": {
     "iata": [
@@ -62,7 +118,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=IT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TTW": "SMART CAT"
+    }
   },
   "uni-air": {
     "iata": [
@@ -71,10 +130,14 @@
     "icao": [
       "UIA"
     ],
+    "prefixes": [
+      "525"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=B7"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=B7",
+      "https://www.uniair.com.tw/rwd/B2C/service/checkin/uck_login.aspx"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30"
   }
 }

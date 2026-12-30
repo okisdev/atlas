@@ -7,10 +7,24 @@
       "FJI",
       "FJA"
     ],
+    "alliance": "oneworld",
+    "hubs": [
+      "NAN"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FJ"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FJ",
+      "https://www.oneworld.com/members/fiji-airways",
+      "https://www.finnair.com/en/finnair-plus/collect-and-use-avios/collect-avios-and-tier-points-from-flights",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "FJI": "FIJI",
+      "FJA": "LINK FIJI"
+    },
+    "dot": [
+      "20059"
+    ]
   }
 }

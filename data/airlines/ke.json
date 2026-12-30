@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "IHO": "UMOJA"
+    }
   },
   "airkenya-express": {
     "iata": [
@@ -23,7 +26,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=P2"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "XAK": "SUNEXPRESS"
+    }
   },
   "als-ke": {
     "iata": [
@@ -46,7 +52,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=8V"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ACP": "ASTRAL CARGO"
+    }
   },
   "blue-sky-aviation-services": {
     "icao": [
@@ -55,7 +64,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SBK": "MAWINGU"
+    }
   },
   "bluebird-aviation": {
     "icao": [
@@ -64,7 +76,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BBZ": "COBRA"
+    }
   },
   "fly540": {
     "icao": [
@@ -73,7 +88,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FFV": "SWIFT TANGO"
+    }
   },
   "jambojet": {
     "iata": [
@@ -91,7 +109,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "JBW": "AIRJUB"
+    }
   },
   "kenya-airways": {
     "iata": [
@@ -100,11 +121,24 @@
     "icao": [
       "KQA"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "NBO"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KQ"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=KQ",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.klm.com/klm-and-kenya-airways-have-signed-an-extended-sales-agreement/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "KQA": "KENYA"
+    },
+    "dot": [
+      "21949"
+    ]
   },
   "mombasa-air-safari": {
     "icao": [
@@ -113,7 +147,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RRV": "SKYROVER"
+    }
   },
   "renegade-air": {
     "icao": [
@@ -122,7 +159,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RNG": "RENEGADE"
+    }
   },
   "safari-express-cargo": {
     "cargo": true,
@@ -136,7 +176,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZF"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SXY": "SAFARI EXPRESS"
+    }
   },
   "safarilink-aviation": {
     "iata": [
@@ -149,7 +192,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=F2"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "XLK": "SAFARILINK"
+    }
   },
   "skyward-airlines": {
     "iata": [
@@ -162,7 +208,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=OW"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SEW": "SKYWARD EXPRESS"
+    }
   },
   "transafrican-air": {
     "cargo": true,

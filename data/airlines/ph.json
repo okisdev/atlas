@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=Z2"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "APG": "COOL RED"
+    }
   },
   "cebu-pacific": {
     "iata": [
@@ -29,7 +32,12 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=DG",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=T6"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CEB": "CEBU AIR",
+      "SRQ": "BLUE JAY",
+      "ATX": "AIRSWIFT"
+    }
   },
   "philippine-airlines": {
     "iata": [
@@ -40,12 +48,24 @@
       "PAL",
       "GAP"
     ],
+    "hubs": [
+      "MNL"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=PR",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2P"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=2P",
+      "https://www.oneworld.com/members/philippine-airlines",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "PAL": "PHILIPPINE",
+      "GAP": "AIRPHIL"
+    },
+    "dot": [
+      "19564"
+    ]
   },
   "seair-international": {
     "iata": [
@@ -58,7 +78,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=XO"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SGD": "AIR BLUE"
+    }
   },
   "skyjet": {
     "icao": [
@@ -67,7 +90,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MSJ": "MAGNUM AIR"
+    }
   },
   "skyway-airlines": {
     "iata": [
@@ -89,6 +115,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=2R"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RLB": "SUNLIGHT"
+    }
   }
 }

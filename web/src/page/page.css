@@ -47,6 +47,7 @@ main :is(a, button):focus-visible { outline: 2px solid color-mix(in srgb, var(--
 .card header > div { flex: 1; min-inline-size: 0; }
 .card header > button:last-child { align-self: start; margin-inline-end: -4px; }
 .card h1 { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--color-fg); font-size: 17px; line-height: 24px; font-weight: 600; }
+.card:has(.connections, .departures) h1 { white-space: normal; overflow-wrap: anywhere; }
 .card header p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--color-fg-3); }
 .card h2 { color: var(--color-fg-3); font-size: var(--text-meta); line-height: var(--leading-meta); font-weight: 400; display: flex; align-items: center; gap: 10px; }
 /* A sign before a label takes the width of a logo, so that signs, logos and texts each keep to one line down the card. */
@@ -79,6 +80,8 @@ header + .rows { margin-block-start: 8px; }
 .rows [aria-expanded='true'] { background: var(--fill-hover); }
 .rows :is(li, li > span) > :is(a, button) > svg { flex: none; color: var(--color-fg-3); }
 .rows b { flex: 1 1 auto; min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--color-fg); font-weight: 400; }
+.rows.connections li > a { block-size: auto; min-block-size: 36px; padding-block: 6px; }
+.connections b { white-space: normal; overflow-wrap: anywhere; }
 .rows small { flex: none; max-inline-size: 45%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--color-fg-3); font-size: 12px; font-variant-numeric: tabular-nums; }
 
 .rows i { display: grid; place-items: center; flex: none; inline-size: 24px; block-size: 24px; color: var(--color-fg-3); }
@@ -97,6 +100,14 @@ header + .rows { margin-block-start: 8px; }
 .facts { display: grid; grid-template-columns: minmax(56px, max-content) minmax(0, 1fr); gap: 8px 16px; margin-block-start: 12px; }
 .facts:empty { display: none; }
 .credit { display: block; margin-block-start: 8px; color: var(--color-fg-3); font-size: 12px; }
+.credit a { text-decoration: underline; text-underline-offset: 2px; }
+.departures li { padding-block: 6px; }
+.departures li + li { border-block-start: 0.5px solid var(--color-border); }
+.departures a { display: flex; align-items: center; gap: 10px; min-block-size: 32px; }
+.departures b { font-weight: 500; color: var(--color-fg); }
+.departures a > span:last-of-type { flex: 1; min-inline-size: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.departures li > div { margin-inline-start: 34px; font-size: 12px; font-variant-numeric: tabular-nums; }
+.departures small { font-size: inherit; color: var(--color-fg-3); }
 .facts:first-child { margin-block-start: 0; }
 .facts:not(:empty) + .rows { margin-block-start: 8px; }
 .facts > div { display: grid; grid-column: 1 / -1; grid-template-columns: subgrid; }

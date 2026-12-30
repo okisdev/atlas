@@ -1,0 +1,317 @@
+import { BoardingPassIcon, ChevronRightIcon, GlobeIcon, PlaneIcon, RadioTowerIcon } from '@mokiea/react/icon';
+import type { Airport, PageBrand } from 'atlas-pipeline/formats';
+import { airportRoute } from '../search/names.ts';
+import type { Asked } from './address.tsx';
+import { Waiting } from './address.tsx';
+import { connectionOf, type Connection, type Network } from './airways.ts';
+import { Flag } from './icons.tsx';
+import { useWords } from './language.ts';
+import { Mark, Sign } from './mark.tsx';
+import { BrandRow, Fact, Go, Head, type Shared } from './panel.tsx';
+import { useMore } from './stores.tsx';
+import type { Words } from './words/en.ts';
+
+export type Routes = Asked<Network>;
+
+const sourceNames = { hk: 'HKIA', tw: 'CAA', tpe: 'TPE', us: 'BTS' };
+const alliances = { star: 'Star Alliance', skyteam: 'SkyTeam', oneworld: 'oneworld' };
+
+export function AirlineFacts({ directory, route: { id, place }, go }: Shared) {
+  const words = useWords();
+  const entries = directory.airlines.filter((a) => a.id === id && (!place || a.region === place));
+  const hubs = new Set(entries.flatMap((a) => a.hubs ?? []));
+  const unique = (values: string[]) => [...new Set(values)];
+  return (
+    <>
+      <Fact sign={<BoardingPassIcon />} label="IATA" values={unique(entries.flatMap((a) => a.iata))} />
+      <Fact sign={<PlaneIcon />} label="ICAO" values={unique(entries.flatMap((a) => a.icao))} />
+      <Fact sign={<PlaneIcon />} label="DOT ID" values={unique(entries.flatMap((a) => a.dot ?? []))} />
+      <Fact
+        sign={<RadioTowerIcon />}
+        label={words.callsign}
+        values={unique(entries.flatMap((a) => Object.values(a.callsigns ?? {})))}
+      />
+      <Fact
+        sign={<BoardingPassIcon />}
+        label={words.prefix}
+        values={unique(entries.flatMap((a) => a.prefixes ?? []))}
+      />
+      <Fact
+        sign={<GlobeIcon />}
+        label={words.alliance}
+        values={unique(entries.flatMap((a) => (a.alliance ? [alliances[a.alliance]] : [])))}
+      />
+      {hubs.size > 0 && (
+        <div>
+          <dt>
+            <PlaneIcon />
+            {words.hubs}
+          </dt>
+          <dd>
+            {directory.airports
+              .filter((a) => hubs.has(a.iata))
+              .map((a) => (
+                <span key={a.iata}>
+                  <Go go={go} to={airportRoute(a)}>
+                    {a.city[words.field]} · {a.iata}
+                  </Go>
+                </span>
+              ))}
+          </dd>
+        </div>
+      )}
+    </>
+  );
+}
+
+function period({ start, end }: { start: string; end: string }, words: Words) {
+  const dates = new Intl.DateTimeFormat(words.tag, {
+    year: 'numeric',
+    month: 'short',
+    day: 'numeric',
+    timeZone: 'UTC',
+  });
+  return dates.formatRange(new Date(start), new Date(end));
+}
+
+function scopeOf(network: Network, words: Words) {
+  return [words.legs(network.pairs.length), words.servedCities(network.cities), words.regions(network.regions)].join(
+    ' · ',
+  );
+}
+
+function Coverage({ network, detail }: { network: Network; detail: boolean }) {
+  const words = useWords();
+  return (
+    <small className="credit">
+      {words.scope} ·{' '}
+      <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">
+        {words.data.license}
+      </a>
+      {!detail &&
+        network.coverage.map((feed) => (
+          <span key={feed.source}>
+            {' '}
+            · {sourceNames[feed.source]} {period(feed, words)}
+          </span>
+        ))}
+    </small>
+  );
+}
+
+export function RouteLink({ network, route, go }: Pick<Shared, 'route' | 'go'> & { network: Routes }) {
+  const words = useWords();
+  if (!network.value) return <Waiting {...network} />;
+  if (!network.value.legs.length) return <p className="credit">{words.noRoutes}</p>;
+  return (
+    <ul className="rows connections">
+      <li>
+        <Go go={go} to={{ ...route, leg: 'all' }}>
+          <i aria-hidden>
+            <PlaneIcon />
+          </i>
+          <b>{scopeOf(network.value, words)}</b>
+          <ChevronRightIcon />
+        </Go>
+      </li>
+    </ul>
+  );
+}
+
+export function Serving({ network, directory, go }: Pick<Shared, 'directory' | 'go'> & { network: Network }) {
+  const words = useWords();
+  const carriers = network.airlines.toSorted((a, b) => a[words.field].localeCompare(b[words.field], words.tag));
+  const { shown, more } = useMore(carriers.length);
+  if (!carriers.length) return null;
+  return (
+    <section>
+      <h2>
+        <PlaneIcon />
+        {words.serving}
+      </h2>
+      <ul className="rows">
+        {carriers.slice(0, shown).map((brand) => (
+          <BrandRow key={brand.id} brand={brand} directory={directory} go={go} />
+        ))}
+      </ul>
+      {more}
+    </section>
+  );
+}
+
+function daysOf(days: string, words: Words) {
+  if (days === '1234567') return words.daysAll;
+  const day = new Intl.DateTimeFormat(words.tag, { weekday: 'short', timeZone: 'UTC' });
+  return Array.from(days, (n) => day.format(Date.UTC(2024, 0, Number(n)))).join(words.comma);
+}
+
+function Details({ connection, network, go }: Pick<Shared, 'go'> & { connection: Connection; network: Network }) {
+  const words = useWords();
+  const { from, to, services } = connection;
+  return (
+    <>
+      <div className="chips">
+        {[from, to].map((a) => (
+          <Go key={a.iata} to={airportRoute(a)} go={go}>
+            <Flag place={a.region} />
+            {a.iata}
+          </Go>
+        ))}
+      </div>
+      {[from, to].map((origin) => {
+        const group = services
+          .filter((s) => s.from === origin.iata)
+          .sort(
+            (a, b) =>
+              b.end.localeCompare(a.end) ||
+              ('number' in a && 'number' in b ? a.number.localeCompare(b.number) : a.id.localeCompare(b.id)),
+          );
+        if (!group.length) return null;
+        return (
+          <section key={origin.iata}>
+            <h2>
+              <PlaneIcon />
+              {origin.iata} → {group[0].to}
+            </h2>
+            <ul className="departures">
+              {group.map((s, index) => {
+                const airline = network.airlines.find((b) => b.id === s.id);
+                const info = 'number' in s ? s : undefined;
+                const hours =
+                  info &&
+                  [
+                    info.departure && words.depart + ' ' + info.departure,
+                    info.arrival && words.arrive + ' ' + info.arrival,
+                  ]
+                    .filter(Boolean)
+                    .join(' · ');
+                return (
+                  <li key={index}>
+                    <Go go={go} to={{ id: s.id, place: s.region }}>
+                      {airline && <Mark brand={airline} size={24} />}
+                      <b>{info?.number ?? airline?.[words.field]}</b>
+                      <span>{'count' in s ? words.performed(s.count) : airline?.[words.field]}</span>
+                      <ChevronRightIcon />
+                    </Go>
+                    <div>
+                      {hours && (
+                        <p>
+                          {hours}
+                          {info?.days && ' · ' + daysOf(info.days, words)}
+                        </p>
+                      )}
+                      {info?.shares && (
+                        <p>
+                          {words.codeshare} {info.shares.join(words.comma)}
+                        </p>
+                      )}
+                      {info?.itinerary && (
+                        <p>
+                          {words.itinerary} {info.itinerary.join(' → ')}
+                        </p>
+                      )}
+                      <small>
+                        {sourceNames[s.source]} ·{' '}
+                        {s.source === 'us' ? '' : (s.source === 'hk' ? words.observed : words.scheduled) + ' · '}
+                        {period(s, words)}
+                      </small>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          </section>
+        );
+      })}
+    </>
+  );
+}
+
+export function FlightPanel({
+  route,
+  go,
+  brand,
+  airport,
+  asked,
+}: Pick<Shared, 'route' | 'go'> & { brand?: PageBrand; airport?: Airport; asked: Routes }) {
+  const words = useWords();
+  const { value: network } = asked;
+  const { leg, flight, ...base } = route;
+  const selected = connectionOf(network, leg);
+  const { shown, more } = useMore(network?.pairs.length ?? 0);
+  const title = selected
+    ? [selected.from.city[words.field], selected.to.city[words.field]].join(' · ')
+    : (flight ?? words.routes);
+  const name = brand?.[words.field] ?? airport?.[words.field];
+  const list = !selected;
+  const back = list ? base : { ...base, flight, leg: flight ? undefined : 'all' };
+  return (
+    <>
+      <Head
+        title={title}
+        mark={
+          brand ? (
+            <Mark brand={brand} size={36} />
+          ) : (
+            <Sign>
+              <PlaneIcon />
+            </Sign>
+          )
+        }
+        note={name}
+        back={back}
+        go={go}
+      />
+      {!network ? (
+        <Waiting {...asked} />
+      ) : (
+        <>
+          {selected ? (
+            <Details connection={selected} network={network} go={go} />
+          ) : list && network.pairs.length ? (
+            <>
+              <section>
+                <h2>
+                  <GlobeIcon />
+                  {scopeOf(network, words)}
+                </h2>
+                <ul className="rows connections">
+                  {network.pairs.slice(0, shown).map(({ from, to, code, services }) => {
+                    const forward = services.some((s) => s.from === from.iata),
+                      reverse = services.some((s) => s.from === to.iata);
+                    const arrow = forward && reverse ? ' ↔ ' : ' → ';
+                    const [origin, destination] = forward ? [from, to] : [to, from];
+                    return (
+                      <li key={code}>
+                        <Go go={go} to={{ ...route, leg: code }}>
+                          <i aria-hidden>
+                            <Flag place={to.region} />
+                          </i>
+                          <b>
+                            {origin.city[words.field]}
+                            {arrow}
+                            {destination.city[words.field]}
+                          </b>
+                          <small>
+                            {origin.iata}
+                            {arrow}
+                            {destination.iata}
+                          </small>
+                          <ChevronRightIcon />
+                        </Go>
+                      </li>
+                    );
+                  })}
+                </ul>
+                {more}
+              </section>
+            </>
+          ) : (
+            <p className="credit">{words.noRoutes}</p>
+          )}
+          <Coverage network={network} detail={!!selected} />
+        </>
+      )}
+    </>
+  );
+}

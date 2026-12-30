@@ -8,6 +8,8 @@ export interface Route {
   id?: string;
   /** The IATA code of an airport. */
   airport?: string;
+  leg?: string;
+  flight?: string;
   /** The ID of a city. */
   city?: string;
   /** The ID of a station. */
@@ -35,6 +37,8 @@ const PARTS = [
   'type',
   'id',
   'airport',
+  'leg',
+  'flight',
   'city',
   'station',
   'hotel',

@@ -175,3 +175,21 @@ test('two cities of one name are told apart, and a city that is a territory is n
   for (const text of ['hong kong', 'singapore', '澳门'])
     assert.ok(!keys(text).some((key) => /^city (hk|sg|mo)-/.test(key)), text);
 });
+
+test('airline codes, callsigns and ticket prefixes keep the matching region and do not replace phone matches', () => {
+  for (const text of ['CX', 'CPA', 'CATHAY', '160', '160-1234567890', '国泰航空']) {
+    const match = search(text).find((h) => h.key === 'brand cathay-pacific');
+    assert.equal(match?.to.id, 'cathay-pacific', text);
+  }
+  assert.ok(keys('160').includes('brand kazakhtelecom'));
+  assert.ok(keys('001').includes('brand american-airlines'));
+  assert.equal(search('CX 564').find((h) => h.key === 'brand cathay-pacific')?.to.flight, 'CX564');
+  assert.ok(keys('SPEEDBIRD').includes('brand british-airways'));
+});
+
+test('a passenger flight number skips the cargo holder while a bare code still lists it', () => {
+  assert.ok(keys('QR').includes('brand qatar-airways-cargo'));
+  assert.ok(!keys('QR 4971').includes('brand qatar-airways-cargo'));
+  assert.ok(keys('QR 4971').includes('brand qatar-airways'));
+  assert.ok(keys('DOT 19779').includes('brand cathay-pacific'));
+});

@@ -11,9 +11,17 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SP",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S4"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=S4",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "SAT": "SATA",
+      "RZO": "AIR AZORES"
+    },
+    "dot": [
+      "20360"
+    ]
   },
   "euroatlantic-airways": {
     "iata": [
@@ -26,7 +34,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=YU"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MMZ": "EUROATLANTIC"
+    }
   },
   "hi-fly": {
     "iata": [
@@ -39,7 +50,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=5K"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HFY": "SKY FLYER"
+    }
   },
   "iberojet": {
     "iata": [
@@ -52,7 +66,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=6O"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "OBS": "ORBEST"
+    }
   },
   "sevenair": {
     "icao": [
@@ -61,7 +78,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RVP": "SEVAIR"
+    }
   },
   "tap-portugal": {
     "iata": [
@@ -72,12 +92,25 @@
       "TAP",
       "PGA"
     ],
+    "alliance": "star",
+    "hubs": [
+      "LIS"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TP",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NI"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=NI",
+      "https://www.airnewzealand.com/star-alliance-tap-portugal",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "TAP": "AIR PORTUGAL",
+      "PGA": "PORTUGALIA"
+    },
+    "dot": [
+      "19576"
+    ]
   },
   "white-airways": {
     "iata": [
@@ -90,7 +123,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WI"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "WHT": "WHITEJET"
+    }
   },
   "world2fly": {
     "iata": [
@@ -103,6 +139,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=3P"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "WPT": "NEW BLUE"
+    }
   }
 }

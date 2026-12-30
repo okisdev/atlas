@@ -11,7 +11,11 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=EG"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EUK": "GREEN FLIGHT",
+      "EAG": "GREENSTONE"
+    }
   },
   "ascend-airways": {
     "icao": [
@@ -20,7 +24,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SYG": "SYNERGY"
+    }
   },
   "aurigny": {
     "iata": [
@@ -33,7 +40,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GR"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AUR": "AYLINE"
+    }
   },
   "british-airways": {
     "iata": [
@@ -47,13 +57,32 @@
       "EFW",
       "SHT"
     ],
+    "alliance": "oneworld",
+    "hubs": [
+      "LHR"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BA",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CJ",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A0"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=A0",
+      "https://www.oneworld.com/members/british-airways",
+      "https://www.britishairways.com/content/information/help/faqs/the-british-airways-club",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "BAW": "SPEEDBIRD",
+      "CFE": "FLYER",
+      "EFW": "GRIFFIN",
+      "SHT": "SHUTTLE"
+    },
+    "prefixes": [
+      "125"
+    ],
+    "dot": [
+      "19540"
+    ]
   },
   "coyne-airways": {
     "cargo": true,
@@ -67,7 +96,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=7C"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "COY": "COYNE AIR"
+    }
   },
   "dhl": {
     "cargo": true,
@@ -81,7 +113,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=D0"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "DHK": "WORLD EXPRESS"
+    }
   },
   "easyjet": {
     "iata": [
@@ -94,7 +129,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=U2"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EZY": "EASY"
+    }
   },
   "isles-of-scilly-skybus": {
     "iata": [
@@ -107,7 +145,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=8Y"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "IOS": "SCILLONIA"
+    }
   },
   "jet2": {
     "iata": [
@@ -120,7 +161,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EXS": "CHANNEX"
+    }
   },
   "loganair": {
     "iata": [
@@ -133,7 +177,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LM"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LOG": "LOGAN"
+    }
   },
   "lyddair": {
     "icao": [
@@ -142,7 +189,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LYD": "LYDDAIR"
+    }
   },
   "one-air": {
     "cargo": true,
@@ -156,7 +206,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HE"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HGO": "HAMPTON"
+    }
   },
   "ryanair": {
     "iata": [
@@ -169,7 +222,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=RK"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RUK": "BLUE MAX"
+    }
   },
   "titan-airways": {
     "iata": [
@@ -182,7 +238,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=ZT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AWC": "ZAP"
+    }
   },
   "tui-airways": {
     "iata": [
@@ -195,7 +254,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=BY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TOM": "TOMJET"
+    }
   },
   "virgin-atlantic": {
     "iata": [
@@ -204,11 +266,30 @@
     "icao": [
       "VIR"
     ],
+    "prefixes": [
+      "932"
+    ],
+    "alliance": "skyteam",
+    "hubs": [
+      "LHR",
+      "MAN"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VS"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=VS",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://www.westjet.com/en-ca/news/2024/westjet-and-virgin-atlantic-announce-significant-expansion-of-co",
+      "https://news.klm.com/klm-air-france-and-virgin-atlantic-launch-codeshare-partnership/",
+      "https://flywith.virginatlantic.com/gb/en/partner-hub/policies/schedule-changes.html",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "VIR": "VIRGIN"
+    },
+    "dot": [
+      "19682"
+    ]
   },
   "west-atlantic": {
     "cargo": true,
@@ -218,7 +299,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NPT": "NEPTUNE"
+    }
   },
   "wizz-air": {
     "iata": [
@@ -231,6 +315,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=W9"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "WUK": "WIZZ GO"
+    }
   }
 }

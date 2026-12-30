@@ -43,5 +43,8 @@ export function loadSubjects(directory: string, brands: Brand[], checks: Checks)
     ['cities', listed],
     ...Object.entries(others).map(([name, subject]) => [name, load(name, subject as Subject<unknown>)]),
   ]) as unknown as Subjects;
+  const codes = new Set(entries.airports.map(({ iata }) => iata));
+  for (const { id, hubs } of entries.airlines)
+    if (Array.isArray(hubs)) for (const hub of hubs) if (!codes.has(hub)) checks.fail(`${id}: unknown hub ${hub}`);
   return { entries, bics, hotels: loadHotels(directory, brands, checks) };
 }

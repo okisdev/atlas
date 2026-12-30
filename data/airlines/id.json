@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QZ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AWQ": "WAGON AIR"
+    }
   },
   "airfast-indonesia": {
     "iata": [
@@ -23,7 +26,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AFE": "AIRFAST"
+    }
   },
   "asia-cargo-airlines": {
     "cargo": true,
@@ -33,7 +39,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TMG": "TRILINES"
+    }
   },
   "batik-air": {
     "iata": [
@@ -46,7 +55,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=ID"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BTK": "BATIK"
+    }
   },
   "bbn-airlines-indonesia": {
     "iata": [
@@ -59,7 +71,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=0B"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BBL": "IRON BIRD"
+    }
   },
   "black-stone-airlines": {
     "cargo": true,
@@ -82,7 +97,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=QG"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CTV": "SUPERGREEN"
+    }
   },
   "flyjaya": {
     "iata": [
@@ -100,11 +118,22 @@
     "icao": [
       "GIA"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "CGK",
+      "DPS"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GA"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=GA",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://news.klm.com/garuda-indonesia-20th-member-of-skyteam-alliance/",
+      "https://www.sasgroup.net/newsroom/press-releases/2026/sas-and-garuda-indonesia-expand-global-connectivity-through-new-codeshare-partnership/"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "GIA": "INDONESIA"
+    }
   },
   "indonesia-air-transport": {
     "icao": [
@@ -113,7 +142,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "IDA": "INTRA"
+    }
   },
   "lion-air": {
     "iata": [
@@ -126,7 +158,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=JT"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LNI": "LION INTER"
+    }
   },
   "my-indo-airlines": {
     "cargo": true,
@@ -140,7 +175,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=3Y"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MYU": "INDO"
+    }
   },
   "nam-air": {
     "iata": [
@@ -162,7 +200,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=IP"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PAS": "PELITA"
+    }
   },
   "sriwijaya-air": {
     "iata": [
@@ -175,7 +216,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SJY": "SRIWIJAYA"
+    }
   },
   "super-air-jet": {
     "iata": [
@@ -188,7 +232,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=IU"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SJV": "PROSPER"
+    }
   },
   "susi-air": {
     "icao": [
@@ -197,7 +244,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SQS": "SKY QUEEN"
+    }
   },
   "transnusa-air-services": {
     "iata": [
@@ -210,7 +260,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=8B"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TNU": "TRANSNUSA"
+    }
   },
   "travira-air": {
     "icao": [
@@ -219,7 +272,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TVV": "PARAMITA"
+    }
   },
   "trigana-air-service": {
     "iata": [
@@ -232,7 +288,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=IL"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TGN": "TRIGANA"
+    }
   },
   "wings-air": {
     "iata": [
@@ -245,6 +304,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=IW"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "WON": "WINGS ABADI"
+    }
   }
 }

@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CSW": "EIGER"
+    }
   },
   "easyjet": {
     "iata": [
@@ -23,7 +26,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=DS"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EZS": "TOPSWISS"
+    }
   },
   "edelweiss-air": {
     "iata": [
@@ -34,9 +40,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WK"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=WK",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "EDW": "EDELWEISS"
+    },
+    "dot": [
+      "20234"
+    ]
   },
   "helvetic-airways": {
     "iata": [
@@ -49,7 +62,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=2L"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "OAW": "HELVETIC"
+    }
   },
   "swiss": {
     "iata": [
@@ -58,11 +74,27 @@
     "icao": [
       "SWR"
     ],
+    "alliance": "star",
+    "hubs": [
+      "ZRH"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LX"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=LX",
+      "https://www.airnewzealand.com/star-alliance-swiss-international",
+      "https://www.swiss.com/pt/en/customer-support/faq/change-cancel-booking",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "SWR": "SWISS"
+    },
+    "prefixes": [
+      "724"
+    ],
+    "dot": [
+      "20233"
+    ]
   },
   "zimex-aviation": {
     "iata": [
@@ -75,6 +107,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=XM"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "IMX": "ZIMEX"
+    }
   }
 }

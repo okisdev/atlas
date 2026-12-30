@@ -13,7 +13,11 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=AK",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=D7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AXM": "RED CAP",
+      "XAX": "XANADU"
+    }
   },
   "airborneo": {
     "iata": [
@@ -26,7 +30,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MWG": "MASWINGS"
+    }
   },
   "ascend-airways": {
     "iata": [
@@ -48,7 +55,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=OD"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MXD": "MALINDO"
+    }
   },
   "berjaya-air": {
     "iata": [
@@ -61,7 +71,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=J8"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BVT": "BERJAYA"
+    }
   },
   "firefly": {
     "iata": [
@@ -74,7 +87,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FFM": "FIREFLY"
+    }
   },
   "malaysia-airlines": {
     "iata": [
@@ -83,11 +99,20 @@
     "icao": [
       "MAS"
     ],
+    "alliance": "oneworld",
+    "hubs": [
+      "KUL"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MH"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=MH",
+      "https://www.oneworld.com/members/malaysia-airlines",
+      "https://www.finnair.com/en/finnair-plus/collect-and-use-avios/collect-avios-and-tier-points-from-flights"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "MAS": "MALAYSIAN"
+    }
   },
   "mjets-air": {
     "cargo": true,
@@ -101,7 +126,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WW"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KXP": "XPRESS KARGO"
+    }
   },
   "my-jet-xpress-airlines": {
     "cargo": true,
@@ -111,7 +139,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NEP": "WARISAN"
+    }
   },
   "raya-airways": {
     "cargo": true,
@@ -125,7 +156,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TH"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RMY": "RAYA EXPRESS"
+    }
   },
   "world-cargo-airlines": {
     "cargo": true,
@@ -139,6 +173,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=3G"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "WCM": "WORLD CARGO"
+    }
   }
 }

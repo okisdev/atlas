@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=3O"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MAC": "ARABIA MAROC"
+    }
   },
   "royal-air-maroc": {
     "iata": [
@@ -20,10 +23,23 @@
       "RXP",
       "RAM"
     ],
+    "alliance": "oneworld",
+    "hubs": [
+      "CMN"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AT"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=AT",
+      "https://www.oneworld.com/members/royal-air-maroc",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "RXP": "EXPRESS MAROC",
+      "RAM": "ROYALAIR MAROC"
+    },
+    "dot": [
+      "19536"
+    ]
   }
 }

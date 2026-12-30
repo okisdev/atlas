@@ -6,10 +6,22 @@
     "icao": [
       "ETH"
     ],
+    "alliance": "star",
+    "hubs": [
+      "ADD"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ET"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=ET",
+      "https://www.airnewzealand.com/star-alliance-ethiopian",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ETH": "ETHIOPIAN"
+    },
+    "dot": [
+      "20153"
+    ]
   }
 }

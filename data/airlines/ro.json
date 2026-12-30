@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=V3"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KRP": "CARPATAIR"
+    }
   },
   "dan-air": {
     "iata": [
@@ -28,7 +31,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LIL": "LILIES"
+    }
   },
   "hellojets": {
     "iata": [
@@ -41,7 +47,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=H3"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HLJ": "HELLOJETS"
+    }
   },
   "hisky": {
     "iata": [
@@ -54,7 +63,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=H4"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HYS": "SKY EUROPE"
+    }
   },
   "romcargo": {
     "cargo": true,
@@ -68,7 +80,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=NJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RCR": "ROMCARGO"
+    }
   },
   "tarom": {
     "iata": [
@@ -77,10 +92,19 @@
     "icao": [
       "ROT"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "OTP"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RO"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=RO",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://www.sasgroup.net/newsroom/press-releases/2026/sas-and-tarom-expand-partnership-with-new-codeshare-agreement/"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ROT": "TAROM"
+    }
   }
 }

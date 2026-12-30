@@ -13,7 +13,11 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=G9",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=3L"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ABY": "ARABIA",
+      "ADY": "NAWRAS"
+    }
   },
   "emirates": {
     "iata": [
@@ -24,9 +28,20 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EK"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EK",
+      "https://www.emirates.com/us/english/help/faq-topics/tools-and-resources/faq/where-can-i-find-the-booking-reference-pnr/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "UAE": "EMIRATES"
+    },
+    "prefixes": [
+      "176"
+    ],
+    "dot": [
+      "20392"
+    ]
   },
   "etihad": {
     "iata": [
@@ -35,11 +50,26 @@
     "icao": [
       "ETD"
     ],
+    "hubs": [
+      "AUH"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EY"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=EY",
+      "https://www.airnewzealand.com/co-operation-partners-etihad-airways",
+      "https://www.etihad.com/en-qa/plan/etihad-services",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ETD": "ETIHAD"
+    },
+    "prefixes": [
+      "607"
+    ],
+    "dot": [
+      "21107"
+    ]
   },
   "flydubai": {
     "iata": [
@@ -52,7 +82,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FZ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FDB": "SKY DUBAI"
+    }
   },
   "solitair": {
     "cargo": true,

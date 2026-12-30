@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=CC"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "ABD": "ATLANTA"
+    }
   },
   "icelandair": {
     "iata": [
@@ -19,11 +22,22 @@
     "icao": [
       "ICE"
     ],
+    "hubs": [
+      "KEF"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FI"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=FI",
+      "https://www.westjet.com/en-ca/news/2026/westjet-and-icelandair-deepen-partnership-with-reciprocal-codesh",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ICE": "ICEAIR"
+    },
+    "dot": [
+      "19546"
+    ]
   },
   "norlandair": {
     "icao": [

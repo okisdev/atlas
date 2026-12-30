@@ -13,7 +13,11 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FD",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=XJ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AIQ": "THAI ASIA",
+      "TAX": "EXPRESS WING"
+    }
   },
   "bangkok-airways": {
     "iata": [
@@ -22,11 +26,18 @@
     "icao": [
       "BKP"
     ],
+    "hubs": [
+      "BKK"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PG"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=PG",
+      "https://www.sasgroup.net/newsroom/press-releases/2026/new-sasbangkok-airways-codeshare-makes-more-of-thailand-easier-to-reach/"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "BKP": "BANGKOK AIR"
+    }
   },
   "k-mile-air": {
     "cargo": true,
@@ -40,7 +51,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=8K"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KMI": "KAY-MILE AIR"
+    }
   },
   "nok-air": {
     "iata": [
@@ -53,7 +67,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=DD"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NOK": "NOK AIR"
+    }
   },
   "pattaya-airways": {
     "cargo": true,
@@ -67,7 +84,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=VV"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PTW": "PATTAYA"
+    }
   },
   "thai-airways": {
     "iata": [
@@ -76,11 +96,23 @@
     "icao": [
       "THA"
     ],
+    "alliance": "star",
+    "hubs": [
+      "BKK"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TG"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TG",
+      "https://www.airnewzealand.com/star-alliance-thai-airways-international",
+      "https://www.thaiairways.com/static/common/pdf/news_announcement/Internet%20E-receipt_en.pdf#page=2"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "THA": "THAI"
+    },
+    "prefixes": [
+      "217"
+    ]
   },
   "thai-lion-air": {
     "iata": [
@@ -93,7 +125,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=SL"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TLM": "MENTARI"
+    }
   },
   "vietjet": {
     "iata": [
@@ -106,6 +141,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=VZ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TVJ": "THAIVIET JET"
+    }
   }
 }

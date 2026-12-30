@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TY"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TPC": "AIRCAL"
+    }
   },
   "aircalin": {
     "iata": [
@@ -19,10 +22,17 @@
     "icao": [
       "ACI"
     ],
+    "hubs": [
+      "NOU"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SB"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SB",
+      "https://www.airnewzealand.com/co-operation-partners-aircalin"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ACI": "AIRCALIN"
+    }
   }
 }

@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=C7"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CIN": "CINNAMON"
+    }
   },
   "fitsair": {
     "iata": [
@@ -23,7 +26,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=8D"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "EXV": "EXPOAVIA"
+    }
   },
   "srilankan": {
     "iata": [
@@ -32,10 +38,19 @@
     "icao": [
       "ALK"
     ],
+    "alliance": "oneworld",
+    "hubs": [
+      "CMB"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UL"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=UL",
+      "https://www.oneworld.com/members/srilankan-airlines",
+      "https://www.oneworld.com/news/srilankan-airlines-to-join-oneworld-on-1-may"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "ALK": "SRILANKAN"
+    }
   }
 }

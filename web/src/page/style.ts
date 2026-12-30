@@ -53,6 +53,7 @@ export function labelsOf({ field, stack }: Words): [layer: string, property: 'te
     ['airport', 'text-font', stack],
     ['airport-open', 'text-font', stack],
     ['place-name', 'text-font', stack],
+    ['flight-name', 'text-font', stack],
   ];
 }
 
@@ -66,6 +67,7 @@ export function styleOf(
   airports: GeoJSON.GeoJSON,
   stations: GeoJSON.FeatureCollection,
   words: Words,
+  flights?: GeoJSON.FeatureCollection,
 ): StyleSpecification {
   const label = (layer: string) =>
     Object.fromEntries(
@@ -75,6 +77,10 @@ export function styleOf(
     );
   const halo = { 'text-halo-color': palette.land, 'text-halo-width': 1.5 };
   const counted: ExpressionSpecification = ['>', ['get', 'count'], 0];
+  const leg: ExpressionSpecification = ['string', ['global-state', 'leg']];
+  const selected: ExpressionSpecification = ['in', ['get', 'code'], leg];
+  const bright: ExpressionSpecification = ['any', selected, state('hover')];
+  const endpoint: ExpressionSpecification = ['==', ['geometry-type'], 'Point'];
   const layers: LayerSpecification[] = [
     { id: 'water', type: 'background', paint: { 'background-color': palette.water } },
     {
@@ -284,9 +290,56 @@ export function styleOf(
       },
       paint: { 'text-color': palette.ink, ...halo },
     },
+    {
+      id: 'flight',
+      type: 'line',
+      source: 'flights',
+      filter: ['==', ['geometry-type'], 'LineString'],
+      layout: { 'line-cap': 'round', 'line-join': 'round', 'line-sort-key': ['case', selected, 1, 0] },
+      paint: {
+        'line-color': palette.accent,
+        'line-width': ['case', bright, 3, 1.6],
+        'line-opacity': ['case', bright, 1, ['==', leg, ''], 0.56, 0.2],
+      },
+    },
+    {
+      id: 'flight-dot',
+      type: 'circle',
+      source: 'flights',
+      filter: endpoint,
+      paint: {
+        'circle-color': ['case', bright, palette.accent, palette.land],
+        'circle-radius': ['case', bright, 5, ['>', ['get', 'count'], 1], 4, 3],
+        'circle-stroke-color': ['case', bright, palette.land, palette.accent],
+        'circle-stroke-width': 1.75,
+      },
+    },
+    {
+      id: 'flight-name',
+      type: 'symbol',
+      source: 'flights',
+      filter: endpoint,
+      layout: {
+        ...label('flight-name'),
+        'text-field': ['get', 'code'],
+        'text-size': ['case', selected, 14, 12],
+        'text-variable-anchor': ['top', 'bottom', 'left', 'right'],
+        'text-radial-offset': 0.75,
+        'text-padding': 4,
+        'symbol-sort-key': ['case', selected, -1, ['/', 1, ['get', 'count']]],
+      },
+      paint: { 'text-color': ['case', bright, palette.accent, palette.ink], ...halo },
+    },
   ];
+  for (const layer of layers) {
+    if (layer.layout?.visibility || ['land', 'water', 'border', 'lake', 'province'].includes(layer.id)) continue;
+    const flight = 'source' in layer && layer.source === 'flights';
+    layer.layout ??= {};
+    layer.layout.visibility = ['case', ['==', ['global-state', 'flying'], flight], 'visible', 'none'];
+  }
   return {
     version: 8,
+    state: { flying: { default: Boolean(flights) }, leg: { default: '' } },
     sources: {
       ground: {
         type: 'vector',
@@ -299,6 +352,7 @@ export function styleOf(
       stations: { type: 'geojson', data: stations },
       hotels: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       open: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
+      flights: { type: 'geojson', data: flights ?? { type: 'FeatureCollection', features: [] }, promoteId: 'code' },
     },
     layers,
   };

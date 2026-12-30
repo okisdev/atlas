@@ -6,7 +6,10 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AEB": "AVION EXPRESS"
+    }
   },
   "azul-airlines": {
     "iata": [
@@ -21,7 +24,10 @@
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=AD",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=2F"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AZU": "AZUL"
+    }
   },
   "gol-airlines": {
     "iata": [
@@ -32,9 +38,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=G3"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=G3",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "GLO": "GOL TRANSPORTE"
+    },
+    "dot": [
+      "21605"
+    ]
   },
   "latam": {
     "iata": [
@@ -45,9 +58,16 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JJ"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=JJ",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "TAM": "TAM"
+    },
+    "dot": [
+      "20167"
+    ]
   },
   "latam-cargo": {
     "cargo": true,
@@ -61,7 +81,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=M3"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "LTG": "TAMCARGO"
+    }
   },
   "modern-logistics": {
     "cargo": true,
@@ -75,7 +98,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=WD"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MWM": "MODERNAIR"
+    }
   },
   "sideral-linhas-aereas": {
     "icao": [
@@ -84,6 +110,9 @@
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SID": "SIDERAL"
+    }
   }
 }

@@ -10,6 +10,7 @@ import { loadRouting } from './routing/load.ts';
 import { loadUpstreams } from './sources.ts';
 import { loadStations } from './stations.ts';
 import { loadSubjects } from './subjects/index.ts';
+import { loadFlights } from './subjects/flights.ts';
 
 export type Source = ReturnType<typeof loadSource>;
 
@@ -19,6 +20,7 @@ export function loadSource(data: string) {
   const directory = loadDirectory(data, checks);
   const networks = loadNetworks(join(data, 'generated/networks'), checks);
   const { entries: subjects, bics, hotels } = loadSubjects(data, directory.brands, checks);
+  const flights = loadFlights(data, subjects, checks);
   const numbers = loadNumbers(data, subjects.carriers, checks);
   const organizations = Object.fromEntries(
     Object.entries(organizationKinds).map(([name, type]) => [
@@ -36,5 +38,5 @@ export function loadSource(data: string) {
   const routing = loadRouting(join(data, 'routing'), directory.brands, networks, checks);
   const upstreams = loadUpstreams(data, checks);
   checks.finish();
-  return { upstreams, directory, subjects, bics, hotels, networks, numbers, organizations, stations, routing };
+  return { upstreams, directory, subjects, flights, bics, hotels, networks, numbers, organizations, stations, routing };
 }

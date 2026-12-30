@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TR"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TGW": "SCOOTER"
+    }
   },
   "singapore-airlines": {
     "iata": [
@@ -19,10 +22,26 @@
     "icao": [
       "SIA"
     ],
+    "alliance": "star",
+    "hubs": [
+      "SIN"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SQ"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SQ",
+      "https://www.airnewzealand.com/star-alliance-singapore-airlines",
+      "https://www.singaporeair.com/en_UK/de/travel-info/baggage/additional-baggage-tnc/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "SIA": "SINGAPORE"
+    },
+    "prefixes": [
+      "618"
+    ],
+    "dot": [
+      "19572"
+    ]
   }
 }

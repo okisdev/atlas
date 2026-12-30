@@ -11,7 +11,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=LD"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "AHK": "AIR HONG KONG"
+    }
   },
   "cathay-pacific": {
     "iata": [
@@ -20,11 +23,28 @@
     "icao": [
       "CPA"
     ],
+    "prefixes": [
+      "160"
+    ],
+    "alliance": "oneworld",
+    "hubs": [
+      "HKG"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CX"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=CX",
+      "https://www.oneworld.com/members/cathay-pacific",
+      "https://www.airnewzealand.com/co-operation-partners-cathay-pacific",
+      "https://www.cathaypacific.com/cx/en_HK/manage-booking/travel-extras/prepaid-extra-baggage.html",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CPA": "CATHAY"
+    },
+    "dot": [
+      "19779"
+    ]
   },
   "greater-bay-airlines": {
     "iata": [
@@ -38,7 +58,10 @@
       "https://www.hongkongairport.com/flightinfo-rest/rest/flights/past?date=2026-12-26&arrival=false&lang=en&cargo=false",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HB"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HGB": "GREATER BAY"
+    }
   },
   "hk-express": {
     "iata": [
@@ -51,7 +74,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=UO"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HKE": "HONGKONG SHUTTLE"
+    }
   },
   "hong-kong-air-cargo": {
     "cargo": true,
@@ -65,7 +91,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=RH"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "HKC": "MASCOT"
+    }
   },
   "hong-kong-airlines": {
     "iata": [
@@ -76,8 +105,15 @@
     ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HX"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=HX",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "CRK": "BAUHINIA"
+    },
+    "dot": [
+      "21707"
+    ]
   }
 }

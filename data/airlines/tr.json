@@ -11,7 +11,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=9T"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "RUN": "CARGO TURK"
+    }
   },
   "air-anka": {
     "iata": [
@@ -24,7 +27,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=6K"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TAH": "AIR ANKA"
+    }
   },
   "bbn-airlines-turkiye": {
     "iata": [
@@ -37,7 +43,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=B5"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BBT": "BIG BLUE"
+    }
   },
   "corendon-airlines": {
     "iata": [
@@ -50,7 +59,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=XC"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "CAI": "CORENDON"
+    }
   },
   "freebird-airlines": {
     "iata": [
@@ -63,7 +75,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=FH"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "FHY": "FREEBIRD AIR"
+    }
   },
   "mavi-gok-airlines": {
     "cargo": true,
@@ -77,7 +92,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=4M"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MGH": "MAVI"
+    }
   },
   "mng-airlines": {
     "cargo": true,
@@ -91,7 +109,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=MB"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "MNB": "BLACK SEA"
+    }
   },
   "pegasus-airlines": {
     "iata": [
@@ -104,7 +125,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=PC"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "PGT": "SUNTURK"
+    }
   },
   "southwind-airlines": {
     "iata": [
@@ -117,7 +141,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=2S"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "STW": "MOON STAR"
+    }
   },
   "sunexpress": {
     "iata": [
@@ -143,7 +170,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=TI"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "TWI": "TAILWIND"
+    }
   },
   "turkish-airlines": {
     "iata": [
@@ -152,11 +182,27 @@
     "icao": [
       "THY"
     ],
+    "alliance": "star",
+    "hubs": [
+      "IST"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TK"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=TK",
+      "https://www.airnewzealand.com/star-alliance-turkish-airlines",
+      "https://www.turkishairlines.com/uk-ua/flights/fly-different/touristanbul/faq/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "THY": "TURKISH"
+    },
+    "prefixes": [
+      "235"
+    ],
+    "dot": [
+      "19821"
+    ]
   },
   "uls-airlines-cargo": {
     "cargo": true,
@@ -170,6 +216,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=GO"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "KZU": "UNIVERSAL CARGO"
+    }
   }
 }

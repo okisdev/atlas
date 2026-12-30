@@ -10,7 +10,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=HP"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "APF": "AMAPOLA"
+    }
   },
   "bra-braathens-regional-airlines": {
     "iata": [
@@ -32,7 +35,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=D8"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "NSZ": "REDNOSE"
+    }
   },
   "sas": {
     "iata": [
@@ -42,11 +48,27 @@
       "SAS",
       "SVS"
     ],
+    "alliance": "skyteam",
+    "hubs": [
+      "CPH",
+      "OSL",
+      "ARN"
+    ],
     "sources": [
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
-      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SK"
+      "https://www.iata.org/en/publications/directories/code-search/?airline.search=SK",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://www.sasgroup.net/about-sas/",
+      "https://www.transtats.bts.gov/Download_Lookup.asp?Y11x72=Y_NVeYVaR_VQ"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-30",
+    "callsigns": {
+      "SAS": "SCANDINAVIAN",
+      "SVS": "DISCOVER"
+    },
+    "dot": [
+      "19571"
+    ]
   },
   "tui-fly-nordic": {
     "iata": [
@@ -59,7 +81,10 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=6B"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "BLX": "BLUESCAN"
+    }
   },
   "west-atlantic": {
     "cargo": true,
@@ -73,6 +98,9 @@
       "https://www.faa.gov/air_traffic/publications/atpubs/cnt_html/chap3_section_3.html",
       "https://www.iata.org/en/publications/directories/code-search/?airline.search=T2"
     ],
-    "checked": "2026-12-27"
+    "checked": "2026-12-27",
+    "callsigns": {
+      "SWN": "AIR SWEDEN"
+    }
   }
 }
