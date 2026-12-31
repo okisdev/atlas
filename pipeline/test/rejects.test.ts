@@ -4,7 +4,7 @@ import { airline, carrier, load, phone, pngOf, sample } from './sample.ts';
 
 test('the sample loads', () => {
   const { directory, subjects, routing } = load(sample());
-  assert.equal(directory.brands.length, 16);
+  assert.equal(directory.brands.length, 17);
   assert.deepEqual(
     routing.lists.map(({ path }) => path),
     ['Bank/HK.list'],
@@ -317,6 +317,36 @@ for (const [name, path, change, message] of [
       delete value.HSBCHKHH.lei;
     },
     /is not an LEI/,
+  ],
+  [
+    'a card network without a brand',
+    'card-networks.json',
+    (value) => ({ nobody: value.unionpay }),
+    /no brand is called nobody/,
+  ],
+  [
+    'a shop passed off as a card network',
+    'card-networks.json',
+    (value) => ({ ikea: value.unionpay }),
+    /needs the type payment or bank/,
+  ],
+  [
+    'a card network without home markets',
+    'card-networks.json',
+    (value) => ({ unionpay: { ...value.unionpay, regions: [] } }),
+    /distinct territory codes/,
+  ],
+  [
+    'a card network with an invalid source',
+    'card-networks.json',
+    (value) => ({ unionpay: { ...value.unionpay, sources: ['http://example.com'] } }),
+    /needs https sources/,
+  ],
+  [
+    'a card network with an impossible date',
+    'card-networks.json',
+    (value) => ({ unionpay: { ...value.unionpay, checked: '2026-02-29' } }),
+    /needs the date it was checked/,
   ],
   [
     'a SWIFT code of an unknown id',

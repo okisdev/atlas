@@ -1,0 +1,11 @@
+{
+  "name": "Elo",
+  "zh": "Elo",
+  "zhHant": "Elo",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "elo.com.br"
+  ]
+}

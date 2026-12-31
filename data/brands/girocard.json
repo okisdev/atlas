@@ -1,0 +1,11 @@
+{
+  "name": "girocard",
+  "zh": "girocard",
+  "zhHant": "girocard",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "girocard.eu"
+  ]
+}

@@ -5,6 +5,9 @@
   "category": "finance",
   "type": "payment",
   "about": "新加坡的支付",
+  "aliases": [
+    "NETS Bank Card"
+  ],
   "domains": [
     "nets.com.sg"
   ],

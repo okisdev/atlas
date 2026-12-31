@@ -1,0 +1,11 @@
+{
+  "name": "Verve",
+  "zh": "Verve",
+  "zhHant": "Verve",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "myverveworld.com"
+  ]
+}

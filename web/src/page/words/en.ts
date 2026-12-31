@@ -128,6 +128,7 @@ export const en = {
   data: {
     title: 'Data',
     brands: 'Brands',
+    cardNetworks: 'Card networks',
     carriers: 'Carriers',
     aircraftTypes: 'Aircraft types',
     flightHistory: 'Flight archives',

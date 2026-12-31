@@ -1,0 +1,14 @@
+{
+  "name": "AFFN",
+  "zh": "AFFN",
+  "zhHant": "AFFN",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "Armed Forces Financial Network"
+  ],
+  "domains": [
+    "affn.org"
+  ]
+}

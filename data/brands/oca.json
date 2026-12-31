@@ -1,0 +1,12 @@
+{
+  "name": "OCA",
+  "zh": "OCA",
+  "zhHant": "OCA",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "oca.uy",
+    "oca.com.uy"
+  ]
+}

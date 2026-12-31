@@ -1,0 +1,11 @@
+{
+  "name": "SHAZAM",
+  "zh": "SHAZAM",
+  "zhHant": "SHAZAM",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "shazam.net"
+  ]
+}

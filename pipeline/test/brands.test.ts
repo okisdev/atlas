@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { before, test } from 'node:test';
 import { callerNumbers, spaced } from '../src/directory/phones.ts';
+import type { Brand, CardNetwork, Owner } from '../src/formats.ts';
 import { loadSource } from '../src/load.ts';
 import { data as source } from '../src/paths.ts';
 import { buildArtifacts } from '../src/publish/artifacts.ts';
@@ -38,6 +39,25 @@ test('the brand directory joins every facet by id', () => {
     if (type !== undefined) assert.ok(known.has(type), id);
     if (icon !== undefined) assert.ok(files.has(icon), id);
   }
+});
+
+test('card networks keep their brands, evidence and home markets', () => {
+  const { cardNetworks }: { cardNetworks: CardNetwork[] } = JSON.parse(files.get('catalog/card-networks.json'));
+  const { brands, owners }: { brands: Brand[]; owners: Owner[] } = JSON.parse(files.get('catalog/brands.json'));
+  const byId = new Map(brands.map((brand) => [brand.id, brand]));
+  const networks = new Map(cardNetworks.map((network) => [network.id, network.regions]));
+  assert.equal(networks.size, cardNetworks.length);
+  for (const { id, sources, checked } of cardNetworks) {
+    assert.ok(byId.has(id) && sources.length && checked, id);
+    if (owners.some((owner) => owner.id === id)) assert.equal(byId.get(id)?.owner, id);
+  }
+  for (const id of ['visa', 'mastercard', 'unionpay', 'american-express', 'jcb', 'discover', 'diners-club'])
+    assert.ok(networks.has(id), id);
+  assert.equal(byId.get('american-express')?.type, 'bank');
+  assert.deepEqual(networks.get('unionpay'), ['cn']);
+  assert.deepEqual(networks.get('jetco'), ['hk', 'mo']);
+  assert.deepEqual(networks.get('gim-uemoa'), ['bf', 'bj', 'ci', 'gw', 'ml', 'ne', 'sn', 'tg']);
+  for (const id of ['alipay', 'icbc', 'china-unionpay-merchant-services']) assert.ok(!networks.has(id), id);
 });
 
 test('every brand, owner and type has a name in each language', () => {

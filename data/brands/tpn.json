@@ -1,0 +1,11 @@
+{
+  "name": "Thai Payment Network",
+  "zh": "Thai Payment Network",
+  "zhHant": "Thai Payment Network",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "TPN"
+  ]
+}

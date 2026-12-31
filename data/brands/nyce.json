@@ -1,0 +1,11 @@
+{
+  "name": "NYCE",
+  "zh": "NYCE",
+  "zhHant": "NYCE",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "nyce.net"
+  ]
+}

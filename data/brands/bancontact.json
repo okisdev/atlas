@@ -1,0 +1,11 @@
+{
+  "name": "Bancontact",
+  "zh": "Bancontact",
+  "zhHant": "Bancontact",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "bancontact.com"
+  ]
+}

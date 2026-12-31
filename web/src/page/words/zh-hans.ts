@@ -121,6 +121,7 @@ export const zhHans: Words = {
     brands: '品牌',
     carriers: '运营商',
     aircraftTypes: '机型',
+    cardNetworks: '银行卡组织',
     flightHistory: '历史班表',
     flights: '航段',
     airlines: '航空公司',

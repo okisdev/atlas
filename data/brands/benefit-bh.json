@@ -1,0 +1,11 @@
+{
+  "name": "BENEFIT",
+  "zh": "BENEFIT",
+  "zhHant": "BENEFIT",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "benefit.bh"
+  ]
+}

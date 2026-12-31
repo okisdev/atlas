@@ -1,0 +1,15 @@
+{
+  "name": "BC Card",
+  "zh": "BC Card",
+  "zhHant": "BC Card",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "BC Global",
+    "비씨카드"
+  ],
+  "domains": [
+    "bccard.com"
+  ]
+}

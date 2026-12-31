@@ -1,0 +1,14 @@
+{
+  "name": "PROSTIR",
+  "zh": "PROSTIR",
+  "zhHant": "PROSTIR",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "ПРОСТІР"
+  ],
+  "domains": [
+    "prostir.gov.ua"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "name": "mada",
+  "zh": "mada",
+  "zhHant": "mada",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "مدى"
+  ],
+  "domains": [
+    "mada.com.sa"
+  ]
+}

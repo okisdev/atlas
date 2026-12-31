@@ -1,6 +1,6 @@
 # Atlas
 
-> An open directory of the brands, carriers, airlines, airports, banks and IP networks of every territory, with the domains, phone numbers and codes that belong to them. It also publishes routing rules for Surge and mihomo.
+> An open directory of the brands, carriers, airlines, airports, banks, card networks and IP networks of every territory, with the domains, phone numbers and codes that belong to them. It also publishes routing rules for Surge and mihomo.
 
 Read a whole file once instead of asking for one entry at a time. The files change at most a few times a day and answer conditional requests with an ETag. The data is under CC BY 4.0. Credit Atlas with a link to https://atlas.harisfox.com/.
 
@@ -19,6 +19,7 @@ Read a whole file once instead of asking for one entry at a time. The files chan
 - [Stations with codes](https://atlas.harisfox.com/latest/catalog/stations.json): railway stations of mainland China and the Shinkansen, and the MTR
 - [Cities](https://atlas.harisfox.com/latest/catalog/cities.json): names in English and Chinese, states and positions
 - [Banks](https://atlas.harisfox.com/latest/catalog/banks.json): SWIFT codes of the listed brands
+- [Card networks](https://atlas.harisfox.com/latest/catalog/card-networks.json) lists payment networks by brand ID and home market. Coverage is partial.
 - [SWIFT codes of a territory](https://atlas.harisfox.com/latest/catalog/bics/hk.json): one file per territory
 - [Calling codes](https://atlas.harisfox.com/latest/catalog/calling-codes.json): the territory of a phone number
 - [Universities of a territory](https://atlas.harisfox.com/latest/catalog/universities/hk.json): names in English and Chinese, domains and cities. `names.json` next to it holds every one

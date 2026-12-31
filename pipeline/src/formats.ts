@@ -204,6 +204,13 @@ export interface Bank {
   region: string;
   bics: string[];
 }
+export interface CardNetwork {
+  id: string;
+  /** Home markets, independent of where a card is accepted. */
+  regions: string[];
+  sources: string[];
+  checked: string;
+}
 /** The entries of every subject, by the name of its published file. */
 export interface Subjects {
   territories: Territory[];
@@ -213,6 +220,7 @@ export interface Subjects {
   airlines: Airline[];
   airports: Airport[];
   banks: Bank[];
+  cardNetworks: CardNetwork[];
 }
 export interface Institution {
   name: string;

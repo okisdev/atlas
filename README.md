@@ -1,6 +1,6 @@
 # Atlas
 
-Atlas is an open directory of the brands, carriers, airlines, airports, banks and IP networks of every territory, with the domains, phone numbers and codes that belong to them. It also publishes routing rules for Surge and mihomo, which share the same source rules and profile order. Explore it on a map at [atlas.harisfox.com](https://atlas.harisfox.com/).
+Atlas is an open directory of the brands, carriers, airlines, airports, banks, card networks and IP networks of every territory, with the domains, phone numbers and codes that belong to them. It also publishes routing rules for Surge and mihomo, which share the same source rules and profile order. Explore it on a map at [atlas.harisfox.com](https://atlas.harisfox.com/).
 
 ## Published files
 
@@ -27,6 +27,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Flight legs | `catalog/flights.json` | Look up routes by airline or airport, with dated schedules and operating records where available |
 | Flight archives | `catalog/flights/history.json` | Find earlier snapshots by source and period |
 | Banks | `catalog/banks.json` | Find the SWIFT codes of a brand |
+| [Card networks](docs/brands.md#card-networks) | `catalog/card-networks.json` | Look up payment networks and their home markets by brand ID |
 | SWIFT codes | `catalog/bics/hk.json` | Find the institution behind a SWIFT code, one file per territory |
 | Airports | `catalog/airports.json` | Find an airport, city, time zone and position by IATA or ICAO code |
 | Territories | `catalog/territories.json` | Find the currency, emergency numbers, sockets and side of the road of a territory |
