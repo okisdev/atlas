@@ -1,0 +1,13 @@
+{
+  "name": "Smart Pay",
+  "zh": "Smart Pay",
+  "zhHant": "Smart Pay",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "SmartPay",
+    "金融卡消費扣款",
+    "金融卡消费扣款"
+  ]
+}

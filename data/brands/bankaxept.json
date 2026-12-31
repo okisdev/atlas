@@ -1,0 +1,11 @@
+{
+  "name": "BankAxept",
+  "zh": "BankAxept",
+  "zhHant": "BankAxept",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "bankaxept.no"
+  ]
+}

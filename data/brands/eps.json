@@ -1,0 +1,11 @@
+{
+  "name": "EPS",
+  "zh": "易办事",
+  "zhHant": "易辦事",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "eps.com.hk"
+  ]
+}

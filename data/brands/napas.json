@@ -1,0 +1,11 @@
+{
+  "name": "NAPAS",
+  "zh": "NAPAS",
+  "zhHant": "NAPAS",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "napas.com.vn"
+  ]
+}

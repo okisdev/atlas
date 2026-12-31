@@ -1,0 +1,14 @@
+{
+  "name": "LankaPay",
+  "zh": "LankaPay",
+  "zhHant": "LankaPay",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "LankaPay Card"
+  ],
+  "domains": [
+    "lankapay.net"
+  ]
+}

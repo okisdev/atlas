@@ -4,6 +4,7 @@ import { airlines } from './airlines.ts';
 import { airports } from './airports.ts';
 import { banks } from './banks.ts';
 import { loadBics } from './bics.ts';
+import { cardNetworks } from './card-networks.ts';
 import { carriers } from './carriers.ts';
 import { cities } from './cities.ts';
 import { loadHotels } from './hotels.ts';
@@ -19,6 +20,7 @@ const subjects: { [Name in keyof Subjects]: Subject<Subjects[Name][number]> } = 
   airlines,
   airports,
   banks,
+  cardNetworks,
 };
 
 /** Reads every subject and checks that its brands exist and have a fitting type. */

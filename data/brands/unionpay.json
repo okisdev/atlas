@@ -7,6 +7,9 @@
   "type": "payment",
   "about": "银行卡组织",
   "aliases": [
+    "China UnionPay",
+    "中国银联",
+    "中國銀聯",
     "云闪付"
   ],
   "domains": [

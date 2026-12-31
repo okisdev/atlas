@@ -2,6 +2,7 @@ import {
   BuildingOfficeIcon,
   ChevronRightIcon,
   ContactBookIcon,
+  CreditCardIcon,
   DatabaseIcon,
   DownloadIcon,
   EllipsisIcon,
@@ -81,6 +82,7 @@ export function Files({ directory, go }: Shared) {
   const { tag, data } = useWords();
   const files = [
     ['brands', StoreIcon, directory.brands.length, 'brands.json'],
+    ['cardNetworks', CreditCardIcon, directory.cardNetworks.length, 'card-networks.json'],
     ['carriers', RadioTowerIcon, directory.carriers.length, 'carriers.json'],
     ['airlines', PlaneIcon, directory.airlines.length, 'airlines.json'],
     ['flights', PlaneIcon, directory.flightLegs, 'flights.json'],

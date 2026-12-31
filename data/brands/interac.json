@@ -1,0 +1,14 @@
+{
+  "name": "Interac",
+  "zh": "Interac",
+  "zhHant": "Interac",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "Interac Debit"
+  ],
+  "domains": [
+    "interac.ca"
+  ]
+}

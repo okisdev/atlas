@@ -1,0 +1,11 @@
+{
+  "name": "KNET",
+  "zh": "KNET",
+  "zhHant": "KNET",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "knet.com.kw"
+  ]
+}

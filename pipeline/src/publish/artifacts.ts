@@ -95,7 +95,8 @@ export function buildArtifacts({
         : name === 'airports'
           ? upstreams.find((source) => source.name.startsWith('airportsdata,'))?.license
           : undefined;
-    files.set(`catalog/${name}.json`, json({ notice: attribution, ...codes, [name]: entries }));
+    const file = name.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
+    files.set(`catalog/${file}.json`, json({ notice: attribution, ...codes, [name]: entries }));
   }
   files.set('catalog/aircraft-types.json', json(aircraft));
   for (const [region, entries] of territories) {

@@ -1,0 +1,14 @@
+{
+  "name": "Elcart",
+  "zh": "Elcart",
+  "zhHant": "Elcart",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "Элкарт"
+  ],
+  "domains": [
+    "elcart.kg"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Tarjeta Naranja",
+  "zh": "Tarjeta Naranja",
+  "zhHant": "Tarjeta Naranja",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "Naranja"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "GIMAC",
+  "zh": "GIMAC",
+  "zhHant": "GIMAC",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "gimac-afr.com"
+  ]
+}

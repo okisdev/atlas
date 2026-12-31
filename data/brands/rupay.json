@@ -1,0 +1,11 @@
+{
+  "name": "RuPay",
+  "zh": "RuPay",
+  "zhHant": "RuPay",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "rupay.co.in"
+  ]
+}

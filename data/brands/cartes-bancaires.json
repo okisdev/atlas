@@ -1,0 +1,14 @@
+{
+  "name": "Cartes Bancaires",
+  "zh": "Cartes Bancaires",
+  "zhHant": "Cartes Bancaires",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "CB"
+  ],
+  "domains": [
+    "cartes-bancaires.com"
+  ]
+}

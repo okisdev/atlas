@@ -4,6 +4,9 @@
   "zhHant": "美國運通",
   "category": "finance",
   "type": "bank",
+  "aliases": [
+    "Amex"
+  ],
   "domains": [
     "aexp-static.com",
     "americanexpress.com"

@@ -13,6 +13,7 @@ export const empty = (): Files => ({
   'trades.json': {},
   'territories.json': {},
   'banks.json': {},
+  'card-networks.json': {},
   'icons/shared.json': {},
   'icons/sources.json': {},
   'sources.json': [],
@@ -97,7 +98,7 @@ const brand = (type: string, name: string, zh = name, zhHant = zh) => ({
 /** A small data folder with something of every kind, which loads without an error. */
 export const sample = (): Files => ({
   ...empty(),
-  'types.json': ['shop', 'telecom', 'airline', 'airport', 'bank', 'app'].map((id) => ({
+  'types.json': ['shop', 'telecom', 'airline', 'airport', 'bank', 'payment', 'app'].map((id) => ({
     id,
     name: id,
     zh: id,
@@ -125,6 +126,7 @@ export const sample = (): Files => ({
   'brands/hk-express.json': brand('airline', 'HK Express'),
   'brands/hkia.json': brand('airport', 'Hong Kong Airport'),
   'brands/icbc.json': brand('bank', 'ICBC', '工商银行', '工商銀行'),
+  'brands/unionpay.json': brand('payment', 'UnionPay', '银联', '銀聯'),
   'brands/hsbc-hk.json': { ...brand('bank', 'HSBC Hong Kong', '汇丰香港', '滙豐香港'), domains: ['hsbc.example'] },
   'phones/cn.json': { icbc: [phone('95588')], apple: [phone('4006668800')] },
   'phones/hk.json': { 'hsbc-hk': [phone('22333000')] },
@@ -171,6 +173,7 @@ export const sample = (): Files => ({
   'generated/bics.json': { date: '2026-12-25', notice: noticeOf('2026-12-25') },
   'generated/bics/hk.json': { HSBCHKHH: { name: 'HSBC', lei: '2HI3YI5320L3RW6NJ957' } },
   'banks.json': { 'hsbc-hk': { bics: ['HSBCHKHH'] } },
+  'card-networks.json': { unionpay: { regions: ['cn'], ...evidence } },
   'routing/lists.json': [{ path: 'Bank.list', title: 'Banks', kind: 'region', subcategory: 'bank', header: [] }],
   'routing/services/hsbc-hk.json': { subcategory: 'bank', region: 'hk', routes: ['DOMAIN-SUFFIX,hsbc.example'] },
   'icons/icbc.svg': '<svg viewBox="0 0 1 1"/>',

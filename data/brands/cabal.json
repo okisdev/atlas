@@ -1,0 +1,12 @@
+{
+  "name": "Cabal",
+  "zh": "Cabal",
+  "zhHant": "Cabal",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "cabal.coop",
+    "cabal.com.uy"
+  ]
+}

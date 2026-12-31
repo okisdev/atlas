@@ -1,0 +1,11 @@
+{
+  "name": "UZCARD",
+  "zh": "UZCARD",
+  "zhHant": "UZCARD",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "uzcard.uz"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "name": "Dankort",
+  "zh": "Dankort",
+  "zhHant": "Dankort",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "dankort.dk"
+  ]
+}
