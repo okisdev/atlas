@@ -637,3 +637,5 @@ export interface TransitStatus {
   lifts: { station: string; text: string }[];
   crowds: { station: string; level: 'low' | 'medium' | 'high'; until: number }[];
 }
+export type FareGroup = 'rail' | 'airport' | 'light';
+export type HongKongFares = Record<FareGroup, { pairs: Record<string, number>; rates: (number | null)[][] }>;

@@ -36,6 +36,22 @@ export const en = {
   overview: 'Street detail unavailable here',
   tileRetry: 'Retry map tiles',
   transit: {
+    fare: 'Station fare',
+    baseFare: 'Published base fare. Transfers and discounts may change the amount.',
+    noFare: 'No published through fare',
+    separate: 'Separate gates. Single tickets require a new ticket after exiting.',
+    tickets: [
+      'Adult Octopus',
+      'Adult single ticket',
+      'Child Octopus',
+      'Child single ticket',
+      'Student Octopus',
+      'JoyYou 65+',
+      'Senior single ticket',
+      'Disability Octopus',
+      'JoyYou 60 to 64',
+    ],
+
     noNotice: 'No current rail notices in the transport feed',
     allDest: 'All destinations',
     via: 'via',

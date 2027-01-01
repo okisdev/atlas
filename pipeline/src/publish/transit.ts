@@ -4,6 +4,7 @@ import { gunzipSync } from 'node:zlib';
 import type {
   Station,
   TransitNetwork,
+  HongKongFares,
   TransitExit,
   TransitShapes,
   TransitVolume,
@@ -198,6 +199,18 @@ function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
     if (!pairs.has(pair) || shape.length < 2 || !shape.every(insideHK))
       throw new Error('Invalid Hong Kong track ' + pair);
   if (Object.keys(rail).length < 576) throw new Error('Review Hong Kong track coverage');
+  const prices = read<HongKongFares>('fares');
+  for (const group of ['airport', 'light', 'rail'] as const) {
+    const { pairs, rates } = prices[group];
+    const count = Object.keys(pairs).length;
+    if (
+      count < { rail: 9116, light: 4556, airport: 14 }[group] ||
+      Object.values(pairs).some((i) => !Number.isSafeInteger(i) || !rates[i]) ||
+      rates.some((row) => row.length !== 9 || row.some((n) => n !== null && (!Number.isSafeInteger(n) || n < 0)))
+    )
+      throw new Error('Incomplete fare matrix ' + group);
+  }
+  save('fares', prices);
   save('rail', rail);
   save('network', net);
 }
