@@ -485,7 +485,7 @@ export default function WorldMap({
       <div className="map" ref={element} />
       <div className="map-credit">
         <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
-          © OpenStreetMap
+          © OpenStreetMap contributors
         </a>
         {' · '}
         <a href="https://protomaps.com" target="_blank" rel="noreferrer">

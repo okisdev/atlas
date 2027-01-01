@@ -1,5 +1,12 @@
 [
   {
+    "name": "Protomaps, regional basemaps",
+    "url": "https://docs.protomaps.com/basemaps/downloads",
+    "license": "© OpenStreetMap contributors, Open Database License 1.0, https://www.openstreetmap.org/copyright. Natural Earth is in the public domain.",
+    "use": "Street, railway, land use and building detail in the independent /tiles/ layer. See docs/basemap.md for the source revision and extraction procedure.",
+    "reads": []
+  },
+  {
     "name": "Brazilian National Civil Aviation Agency (ANAC), Brazilian Aeronautical Registry",
     "url": "https://sistemas.anac.gov.br/dadosabertos/Aeronaves/RAB/",
     "license": "Brazilian government open data, credit ANAC. See https://www.gov.br/anac/pt-br/acesso-a-informacao/dados-abertos",
