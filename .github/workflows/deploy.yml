@@ -41,6 +41,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: pnpm refresh:rail:latest
+      - name: Validate Hong Kong transit data
+        if: github.ref == 'refs/heads/main'
+        timeout-minutes: 4
+        run: pnpm refresh:hk
       - run: pnpm run build
       - run: pnpm exec vp check
       - run: pnpm test

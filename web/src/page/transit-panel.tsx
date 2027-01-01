@@ -1,6 +1,6 @@
 import { Kowloon } from './kowloon.tsx';
 import { Indoors } from './indoor.tsx';
-import { HKTrains, RailUpdates } from './hk-trains.tsx';
+import { AccessGuide, HKTrains, RailUpdates } from './hk-trains.tsx';
 import type { TransitNetwork, TransitPattern, TransitTimes, BoardingPoint } from 'atlas-pipeline/formats';
 import { kilometers } from 'atlas-pipeline/distance';
 import { serviceClock as clock } from 'atlas-pipeline/service-day';
@@ -663,6 +663,9 @@ function Board(props: Props) {
                 HKG · {l.airport}
               </Go>
             </nav>
+          )}
+          {net.region === 'hk' && stop.arrivalCode && /^[A-Z]/.test(stop.arrivalCode) && (
+            <AccessGuide key={id} point={stop} />
           )}
           {stop.special && <p className="rail-note">{l.special}</p>}{' '}
           {!stop.special && <StationSearch net={net} route={route} go={go} />}

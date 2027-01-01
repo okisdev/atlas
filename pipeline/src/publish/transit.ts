@@ -4,6 +4,7 @@ import { gunzipSync } from 'node:zlib';
 import type {
   Station,
   StationPlan,
+  StationAccess,
   IndoorGraph,
   Interchange,
   TransitNetwork,
@@ -153,11 +154,27 @@ function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
   const save = (key: string, value: unknown) => files.set('catalog/transit/hk/' + key + '.json', JSON.stringify(value));
   const points = read<TransitNetwork['points']>('points');
   const patterns = read<TransitNetwork['patterns']>('patterns');
-  const version = read<{ version: string }>('release').version;
+  const { version, facilities, sources, fares, timetable } = read<{
+    version: string;
+    facilities: StationAccess;
+    sources: Record<string, string>;
+    fares?: HongKongFares;
+    timetable?: Required<Pick<TransitTimes, 'calendars' | 'frequencies'>>;
+  }>('release');
+  if (
+    Object.keys(sources).length !== 10 ||
+    Object.values(sources).some((value) => !/^[a-f0-9]{64}$/.test(value)) ||
+    Object.keys(facilities.stations).length < 95
+  )
+    throw new Error('Invalid Hong Kong release');
+  save('facilities', facilities);
+  save('sources', { version, sources });
+
   if (!isDate(version)) throw new Error('Invalid MTR edition');
   const surface = read<
     Pick<TransitNetwork, 'points' | 'patterns'> & Required<Pick<TransitTimes, 'calendars' | 'frequencies'>>
   >('surface');
+  if (timetable) Object.assign(surface, { calendars: timetable.calendars, frequencies: timetable.frequencies });
   if (surface.patterns.length !== 14 || Object.keys(surface.points).length !== 123)
     throw new Error('Incomplete tram release');
   for (const pattern of surface.patterns) {
@@ -231,7 +248,7 @@ function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
     if (!pairs.has(pair) || shape.length < 2 || !shape.every(insideHK))
       throw new Error('Invalid Hong Kong track ' + pair);
   if (Object.keys(rail).length < 971) throw new Error('Review Hong Kong track coverage');
-  const prices = read<HongKongFares>('fares');
+  const prices = fares ?? read<HongKongFares>('fares');
   for (const group of ['airport', 'light', 'rail'] as const) {
     const { pairs, rates } = prices[group];
     const count = Object.keys(pairs).length;

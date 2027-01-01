@@ -99,3 +99,18 @@ test('Hong Kong Tramways and Peak Tram publish directional calls and dated depar
   assert.equal(serviceBands(times, '4001.1', '2027-01-02').length > 5, true);
   assert.ok(!times.scheduled['4001.1']);
 });
+
+test('the published release carries a verifiable set of MTR and transport sources and static facilities', () => {
+  const readFile = (key: string) =>
+    JSON.parse(readFileSync(new URL('../../dist/latest/catalog/transit/hk/' + key + '.json', import.meta.url), 'utf8'));
+  const manifest = readFile('sources');
+  const facilities = readFile('facilities') as import('../src/formats.ts').StationAccess;
+  assert.equal(manifest.version, readFile('network').version);
+  assert.equal(manifest.version, readFile('times').version);
+  assert.equal(Object.keys(manifest.sources).length, 10);
+  for (const v of Object.values(manifest.sources)) assert.match(String(v), /^[a-f0-9]{64}$/);
+  assert.ok(facilities.stations['94'].length > 0);
+  assert.equal(Object.keys(facilities.categories).length, 36);
+  for (const rows of Object.values(facilities.stations))
+    for (const [code] of rows) assert.ok(Object.hasOwn(facilities.categories, code));
+});

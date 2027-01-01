@@ -28,6 +28,9 @@ export const zhHans: Words = {
   overview: '这里暂未覆盖街道详图',
   tileRetry: '重新加载底图',
   transit: {
+    accessGuide: '无障碍设施',
+    unknownAccess: '暂无设施信息',
+
     border: '仅估算步行距离。请另留验票和通关时间。',
     west: '西九龙 · 高铁',
     austin: '柯士甸',

@@ -1,10 +1,11 @@
 import { useState } from 'react';
-import type { TransitNetwork, BoardingPoint } from 'atlas-pipeline/formats';
+import type { StationAccess, TransitNetwork, BoardingPoint } from 'atlas-pipeline/formats';
 import type { TrainBoard } from '../hk-board.ts';
 import { useWords } from './language.ts';
 import { useFeed } from './transit-data.ts';
 import { titles } from '../search/transit.ts';
-import { Waiting } from './address.tsx';
+import { catalog } from '../catalog.ts';
+import { useAsked, Waiting } from './address.tsx';
 import { serviceClock } from 'atlas-pipeline/service-day';
 
 type Notice = { en: string; zh: string; published: number };
@@ -146,5 +147,41 @@ export function HKTrains({ stop, net }: { stop: BoardingPoint; net: TransitNetwo
         </>
       )}
     </>
+  );
+}
+
+const readAccess = () => catalog<StationAccess>(location.origin, 'catalog/transit/hk/facilities.json');
+export function AccessGuide({ point }: { point: BoardingPoint }) {
+  const [active, open] = useState(false);
+  const { field, transit: l } = useWords();
+  const asked = useAsked(active ? 'hk' : undefined, readAccess);
+  const details = asked.value;
+  const records = new Set<string>();
+  const i = field === 'name' ? 0 : 1;
+  if (details)
+    for (const id of Object.values(point.fareIds ?? {}))
+      for (const [code, en, zh] of details.stations[id] ?? []) {
+        const name = details.categories[code]?.[i],
+          ref = i === 0 ? en : zh;
+        if (name) records.add(name + (ref ? ' · ' + ref : ''));
+      }
+  return (
+    <details className="transit-details hk-access" onToggle={(e) => open(e.currentTarget.open)}>
+      <summary>{l.accessGuide}</summary>
+      {active &&
+        (!details ? (
+          <Waiting {...asked} />
+        ) : (
+          <>
+            <p className="rail-note">{l.staticWalk}</p>
+            <ul>
+              {[...records].map((r) => (
+                <li key={r}>{r}</li>
+              ))}
+            </ul>
+            {!records.size && <p>{l.unknownAccess}</p>}
+          </>
+        ))}
+    </details>
   );
 }
