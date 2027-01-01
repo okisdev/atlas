@@ -470,6 +470,18 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
                   go={go}
                 />
               ))}
+            {id === RAILWAY && (place === 'cn' || place === 'hk') && (
+              <li>
+                <Go go={go} to={{ rail: 'cn', place: 'cn' }}>
+                  <i>
+                    <KindIcon kind="travel" type="railway" />
+                  </i>
+                  <b>{words.rail.network}</b>
+                  <small>{words.rail.travel}</small>
+                  <ChevronRightIcon />
+                </Go>
+              </li>
+            )}
             {id === RAILWAY && stations > 0 && (
               <StationRows
                 key={place}

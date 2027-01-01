@@ -18,6 +18,7 @@ import { shardsIn, stationHits } from './stations.ts';
 import { marked } from './text.ts';
 
 export interface Files {
+  railHits?: (text: string) => Promise<Hit[]>;
   readTable: ReadTable;
   readNumberTable: ReadTable;
   institutionsAt: (place: string) => Promise<Entry[]>;
@@ -57,7 +58,7 @@ export const isAddress = (text: string) => Boolean(readAddress(bare(text)) ?? re
 /** Answers that need a file: who has an address or a part of one, and who holds a SWIFT code that no brand has. */
 export function liveReader(
   directory: Directory,
-  { readTable, readNumberTable, institutionsAt, organizationNames, stationNames }: Files,
+  { readTable, readNumberTable, institutionsAt, organizationNames, stationNames, railHits }: Files,
 ) {
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
   const behind = ({ service, carrier }: Holder) =>
@@ -95,6 +96,7 @@ export function liveReader(
         ];
       };
 
+    if (railHits && query === '12306') return () => railHits(query);
     const numbers = query.includes('.') ? [] : readNumbers(query);
     if (numbers.length)
       return async () =>
@@ -164,7 +166,22 @@ export function liveReader(
           ),
         ]
       : [];
-    const asked = [holders, ...named].filter((read) => read !== undefined);
-    if (asked.length) return async () => (await Promise.all(asked.map((read) => read()))).flat();
+    const railway =
+      railHits &&
+      (/^[GCDZTKVNSY]\d{1,5}$/i.test(query) ||
+        /[\p{Script=Han}]/u.test(query) ||
+        /^[a-z]{3}$/i.test(query) ||
+        /railway|station|high.speed/i.test(query))
+        ? () => railHits(query)
+        : undefined;
+    const asked = [holders, ...named, railway].filter((read) => read !== undefined);
+    if (asked.length)
+      return async () => {
+        const answers = await Promise.allSettled(asked.map((read) => read()));
+        const hits = answers.flatMap((result) => (result.status === 'fulfilled' ? result.value : []));
+        if (!hits.length && answers.some((result) => result.status === 'rejected'))
+          throw new Error('Search unavailable');
+        return hits;
+      };
   };
 }

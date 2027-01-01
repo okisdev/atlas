@@ -15,6 +15,15 @@ export interface Route {
   connection?: string;
   leg?: string;
   flight?: string;
+  rail?: string;
+  train?: string;
+  line?: string;
+  from?: string;
+  to?: string;
+  tier?: string;
+  run?: string;
+  facility?: string;
+
   day?: string;
   /** The ID of a city. */
   city?: string;
@@ -50,6 +59,15 @@ const PARTS = [
   'connection',
   'leg',
   'flight',
+  'rail',
+  'train',
+  'line',
+  'from',
+  'to',
+  'tier',
+  'run',
+  'facility',
+
   'day',
   'city',
   'station',

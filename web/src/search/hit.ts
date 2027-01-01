@@ -17,6 +17,11 @@ export type Subject =
   | { model: string; mark?: string }
   | { city: City }
   | { station: StationNames }
+  | {
+      rail: 'train' | 'line' | 'station' | 'network';
+      label: { name: string; zh: string; zhHant: string };
+      code?: string;
+    }
   | { place: string }
   | { kind: string; type?: string }
   /** An address, or the first of a network among those that an unfinished one can still become. */

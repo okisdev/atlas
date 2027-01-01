@@ -107,6 +107,15 @@ export function StationCard({
           <Fact sign={<MapPinIcon />} label={words.position} values={[station.position.toReversed().join(', ')]} />
         </dl>
       )}
+      {station && ((station.region === 'cn' && station.type === 'railway') || station.id === 'hk-wek') && (
+        <nav className="chips rail-link">
+          <Go to={{ place: 'cn', rail: 'cn', from: station.id }} go={go}>
+            <StationIcon station={station} />
+            {words.rail.board}
+            <ChevronRightIcon />
+          </Go>
+        </nav>
+      )}
       {station && <Guide directory={directory} go={go} station={station.id} />}
       {city && !isTerritoryItself(city) && (
         <ul className="rows">

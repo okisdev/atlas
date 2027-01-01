@@ -40,6 +40,9 @@ import { hrefOf, push, type Route, useRoute } from './route.ts';
 import { LANGUAGES } from './words/index.ts';
 import { pointRoute, type MapPoint } from './points.ts';
 import type { MapStatus } from './basemap.ts';
+import { useRail } from './rail-map.ts';
+import { RailPanel } from './rail-panel.tsx';
+import { national, lineLink, boardLink } from '../search/rail.ts';
 import { World } from './world.tsx';
 
 function Language() {
@@ -199,8 +202,9 @@ export function Page() {
   const legs = airport && !here.leg && !here.flight ? undefined : network?.legs;
   const [mapStatus, setMapStatus] = useState<MapStatus>('loading');
   const [viewport, setViewport] = useState<Viewport>();
+  const railway = useRail(here, viewport);
   const visible =
-    legs?.length || here.connection || here.area === 'all' || here.model || here.airframe || here.data
+    railway.active || legs?.length || here.connection || here.area === 'all' || here.model || here.airframe || here.data
       ? undefined
       : viewport;
   const district = areas.value?.features.find(
@@ -343,6 +347,8 @@ export function Page() {
     ) : (
       <None>{words.missing}</None>
     )
+  ) : railway.active ? (
+    <RailPanel {...shared} asked={railway.asked} path={railway.path} />
   ) : here.connection ? (
     <TransitCard {...shared} asked={transit} />
   ) : here.access && here.place ? (
@@ -391,6 +397,12 @@ export function Page() {
     (here.place || active) && <Kinds {...shared} />
   );
   const steps = [
+    here.rail,
+    here.from,
+    here.to,
+    here.train,
+    here.line,
+    here.facility,
     here.place,
     here.area,
     here.access,
@@ -416,19 +428,23 @@ export function Page() {
   ];
   const searching = Boolean(directory ? found : query.trim());
   const view = !content ? undefined : searching ? 'search' : `at ${steps.join(' ')}`;
-  const chosen = here.place
-    ? [here.place]
-    : airport
-      ? [airport.region]
-      : ip
-        ? holder.value?.country
-          ? [holder.value.country]
-          : []
-        : number
-          ? [origin.value?.region ?? (directory && territoryOf(number, directory))].filter((code) => code !== undefined)
-          : bic
-            ? [bic.slice(4, 6).toLowerCase()]
-            : (brand?.regions ?? []);
+  const chosen = railway.active
+    ? ['cn']
+    : here.place
+      ? [here.place]
+      : airport
+        ? [airport.region]
+        : ip
+          ? holder.value?.country
+            ? [holder.value.country]
+            : []
+          : number
+            ? [origin.value?.region ?? (directory && territoryOf(number, directory))].filter(
+                (code) => code !== undefined,
+              )
+            : bic
+              ? [bic.slice(4, 6).toLowerCase()]
+              : (brand?.regions ?? []);
   return (
     <main>
       <World
@@ -437,22 +453,28 @@ export function Page() {
         airports={directory?.airports}
         legs={legs}
         transit={transit.value?.path}
-        onStop={(id) => visit({ station: id, place: id.split('-')[0] })}
+        onStop={(id) => visit(railway.active ? boardLink(id, here.day) : { station: id, place: id.split('-')[0] })}
         selectedLeg={connectionOf(network, here.leg)?.code}
         onLeg={(leg) => visit({ ...here, leg, day: undefined })}
-        spot={spot}
+        railway={railway.tracks}
+        journey={railway.journey?.data}
+        railBounds={railway.journey?.bounds ?? railway.bounds}
+        onRailLine={railway.active ? (id) => visit(lineLink(id, here.day)) : undefined}
+        spot={railway.active ? railway.spot : spot}
         spotZoom={
-          entry
-            ? 16
-            : airport
-              ? 12
-              : station
-                ? 14
-                : hotel || shop || (organization && !organization.near)
-                  ? 15
-                  : city
-                    ? 10
-                    : 8
+          railway.active
+            ? 14
+            : entry
+              ? 16
+              : airport
+                ? 12
+                : station
+                  ? 14
+                  : hotel || shop || (organization && !organization.near)
+                    ? 15
+                    : city
+                      ? 10
+                      : 8
         }
         areas={areas.value}
         area={here.area}
@@ -460,7 +482,7 @@ export function Page() {
         onArea={({ region, id }) => visit({ place: region, area: id })}
         cities={directory?.cities}
         onCity={({ region, id }) => visit({ place: region, city: id })}
-        points={drawn}
+        points={railway.active ? railway.points : drawn}
         onViewport={(next) =>
           setViewport((prev) =>
             prev &&
@@ -474,7 +496,15 @@ export function Page() {
           )
         }
         onStatus={setMapStatus}
-        onPoint={(point) => visit(pointRoute(point))}
+        onPoint={(point) =>
+          visit(
+            railway.active
+              ? point.id.startsWith('osm-')
+                ? { ...national, facility: point.id.slice(4), day: here.day }
+                : boardLink(point.id, here.day)
+              : pointRoute(point),
+          )
+        }
         onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
         chosen={chosen}
         lit={hits.length ? placesOf(hits[current]) : chosen}
@@ -485,8 +515,9 @@ export function Page() {
           status={mapStatus}
           loading={(!directory && !failed) || nearby.pending || !!(accessPlace && !access.value && !access.failed)}
           retry={
-            nearby.failed || (access.failed && !here.access) || (areas.failed && !here.area)
+            railway.failed || nearby.failed || (access.failed && !here.access) || (areas.failed && !here.area)
               ? () => {
+                  railway.failed?.retry();
                   if (nearby.failed) nearby.retry();
                   if (areas.failed) areas.retry();
                   if (access.failed) access.retry();
