@@ -17,6 +17,7 @@
     "refresh:stations": "node pipeline/src/refresh/stations.ts",
     "refresh:stores": "node pipeline/src/refresh/stores.ts",
     "refresh:rail:latest": "node pipeline/src/refresh/rail-release.ts",
+    "refresh:sg-status": "node pipeline/src/refresh/sg-status.ts",
     "refresh:rail": "node pipeline/src/refresh/rail.ts",
     "refresh:flights": "node pipeline/src/refresh/flights.ts",
     "review:carriers": "node pipeline/src/refresh/carriers.ts",

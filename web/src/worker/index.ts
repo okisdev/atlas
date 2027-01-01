@@ -1,6 +1,7 @@
 import type { InferEnv } from 'cf/config';
 import type config from '../../cloudflare.config.ts';
 import { handleContacts, isContactsPath } from './carddav.ts';
+import { arrivals } from './arrivals.ts';
 import { iconAsset } from './icons.ts';
 import { LICENSE } from './license.ts';
 import { isWithinLimit } from './limit.ts';
@@ -48,11 +49,13 @@ async function answer(request: Request, env: Env, context: ExecutionContext): Pr
   const { method } = request;
   const { pathname } = new URL(request.url);
   const contacts = isContactsPath(request.url);
-  if ((contacts || isLookupPath(pathname)) && !(await isWithinLimit(request, env.LIMITER)))
+  const bus = pathname.startsWith('/transit/sg/arrivals/');
+  if ((contacts || bus || isLookupPath(pathname)) && !(await isWithinLimit(request, env.LIMITER)))
     return errorResponse(method, 429);
   if (contacts) return handleContacts(request, env.ASSETS);
   if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
 
+  if (bus) return arrivals(request, context);
   if (pathname.startsWith('/tiles/')) return handleTile(request, env.GROUND, context, env.ASSETS);
   if (isLookupPath(pathname)) return handleLookup(request, env.ASSETS);
   if (pathname === SECURITY_PATH)
@@ -85,7 +88,10 @@ async function answer(request: Request, env: Env, context: ExecutionContext): Pr
   if (!asset.ok && asset.status !== 304) return errorResponse(method, 404);
   const response = new Response(asset.body, asset);
   response.headers.set('Access-Control-Allow-Origin', '*');
-  response.headers.set('Cache-Control', icon ? 'public, max-age=86400' : 'public, max-age=300');
+  response.headers.set(
+    'Cache-Control',
+    path === 'catalog/transit/sg/status.json' ? 'no-store' : icon ? 'public, max-age=86400' : 'public, max-age=300',
+  );
   response.headers.set('Content-Type', contentType(path));
   response.headers.set('Link', LICENSE);
   if (path.endsWith('.svg')) {
