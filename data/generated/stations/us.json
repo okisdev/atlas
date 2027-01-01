@@ -75,7 +75,7 @@
   "q633313": {"type":"metro","name":"Forest Avenue","zh":"森林大道车站","zhHant":"森林大道車站","position":[-73.902,40.7046],"links":9},
   "q638007": {"type":"metro","name":"Christopher Street – Stonewall","zh":"克里斯多福街-石墙站","zhHant":"克里斯多福街-石牆站","position":[-74.0028,40.7333],"links":11},
   "q643274": {"type":"metro","name":"Bay Parkway","zh":"海湾公园道车站","zhHant":"海灣公園道車站","position":[-73.9752,40.6209],"links":9},
-  "q648421": {"type":"metro","name":"Howard Beach – JFK Airport","zh":"兰布尔斯维尔车站","zhHant":"蘭布林斯維爾車站","position":[-73.8303,40.6604],"links":9},
+  "q648421": {"links":9},
   "q649968": {"type":"metro","name":"Sutphin Boulevard – Archer Avenue – JFK Airport","zh":"Sutphin大道－射手大道－甘迺迪机场","zhHant":"Sutphin大道－射手大道－甘迺迪機場","position":[-73.8077,40.7005],"links":10},
   "q652399": {"type":"metro","name":"Oak Park","zh":"橡树公园站","zhHant":"橡樹公園站","position":[-87.7943,41.8868],"links":5},
   "q657681": {"type":"metro","name":"East 105th Street station","zh":"东105街车站","zhHant":"東105街車站","position":[-73.899,40.6513],"links":9},

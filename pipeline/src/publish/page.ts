@@ -110,12 +110,7 @@ export function buildPage(
           ...guide.connections.flatMap((c) => c.airports),
         ]),
       ],
-      stations: [
-        ...new Set([
-          ...guide.stations.map((s) => s.id),
-          ...guide.connections.flatMap((c) => c.stops.flatMap((s) => (s.station ? [s.station] : []))),
-        ]),
-      ],
+      stations: [...new Set([...guide.stations.map((s) => s.id), ...Object.keys(guide.stopPositions)])],
       airlines: [
         ...new Set([
           ...guide.services.map((r) => r.id),
