@@ -36,6 +36,12 @@ export const en = {
   overview: 'Street detail unavailable here',
   tileRetry: 'Retry map tiles',
   transit: {
+    balanced: 'Suggested',
+    untimed: 'Based on stop order and walking links. Check departure times and final connections with the operator.',
+    serviceHours: 'First and last trains',
+    headway: 'Train frequency',
+    predictedGap: 'Gap between next predictions',
+
     footHK: 'Approximate outdoor links only. Check access on site.',
     indoorWalk: 'Walk inside the station',
     insideFrom: 'Starting point',

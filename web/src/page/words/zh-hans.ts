@@ -28,6 +28,12 @@ export const zhHans: Words = {
   overview: '这里暂未覆盖街道详图',
   tileRetry: '重新加载底图',
   transit: {
+    balanced: '推荐',
+    untimed: '按站序和步行连接规划。发车时间及末班换乘请向运营方确认。',
+    serviceHours: '首末班车',
+    headway: '班距',
+    predictedGap: '接下来两班预计间隔',
+
     footHK: '仅估算站外连接，通行以现场为准。',
     indoorWalk: '站内步行',
     insideFrom: '起点',

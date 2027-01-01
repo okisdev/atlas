@@ -261,3 +261,6 @@ header + .rows { margin-block-start: 8px; }
 .floor-items button {padding:6px 9px;background:color-mix(in srgb,currentColor 6%,transparent);border-radius:7px;text-align:start;}
 .floor-items button[aria-pressed=true] {color:white;background:#186bad;}
 .floor summary {font-weight:550;}
+.network-options button {flex-direction:column;align-items:flex-start;text-align:start;gap:3px;overflow-wrap:anywhere;}
+.network-options small {color:var(--color-fg-2);}
+.card:has(.network-options) h1 {white-space:normal;overflow-wrap:anywhere;}

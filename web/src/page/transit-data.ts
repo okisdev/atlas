@@ -1,7 +1,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import type { TransitStatus, TransitNetwork, Viewport, TransitPattern, TransitShapes } from 'atlas-pipeline/formats';
 import { serviceTime } from 'atlas-pipeline/service-day';
-import type { Itinerary } from 'atlas-pipeline/transit';
+import type { Itinerary, NetworkJourney } from 'atlas-pipeline/transit';
 import { request } from '@okisdev/foundation';
 import type { ArrivalBoard } from '../arrivals.ts';
 import { arrivalPattern, cityFiles, titles, transitRegion, tripStops } from '../search/transit.ts';
@@ -10,14 +10,14 @@ import { useAsked } from './address.tsx';
 import type { Route } from './route.ts';
 import type { MapPoint } from './points.ts';
 
-function usePlans(query?: string) {
+function usePlans<T>(query?: string) {
   const [attempt, retry] = useState(0);
-  const [state, set] = useState<{ query: string; result: Itinerary[] | null }>();
+  const [state, set] = useState<{ query: string; result: T[] | null }>();
   useEffect(() => {
     if (!query) return;
     let worker: Worker | undefined;
     let active = true;
-    const finish = (result: Itinerary[] | null) => {
+    const finish = (result: T[] | null) => {
       if (!active) return;
       active = false;
       clearTimeout(timeout);
@@ -145,7 +145,7 @@ function draw(
   patterns: TransitPattern[],
   shapes: TransitShapes | undefined,
   rail: TransitShapes | undefined,
-  trip?: Itinerary,
+  trip?: Itinerary | NetworkJourney,
 ) {
   const features: GeoJSON.Feature[] = [];
   const coords: [number, number][] = [];
@@ -241,12 +241,18 @@ export function useCityTransit(r: Route, view?: Viewport) {
   const liveStop =
     !outside && stop?.road && day === clock.day && !r.to && !r.at && r.layer !== 'volume' ? r.stop : undefined;
   const live = useFeed<ArrivalBoard>(liveStop ? '/transit/sg/arrivals/' + liveStop : undefined, 22000);
-  const plans = usePlans(
+  const plans = usePlans<Itinerary>(
     region === 'sg' && !outside && stop && to
       ? JSON.stringify({ region, from: r.stop, to: r.to, day, minute, sort: r.sort })
       : undefined,
   );
-  const trip = plans.value?.[Number(r.run) || 0] ?? plans.value?.[0];
+  const journeys = usePlans<NetworkJourney>(
+    region === 'hk' && !outside && stop && to
+      ? JSON.stringify({ region, from: r.stop, to: r.to, sort: r.sort })
+      : undefined,
+  );
+  const selected = (region === 'hk' ? journeys : plans).value;
+  const trip = selected?.[Number(r.run) || 0] ?? selected?.[0];
   const patterns = useMemo(() => {
     if (!net || stop) return [];
     if (pattern) return [pattern];
@@ -353,7 +359,9 @@ export function useCityTransit(r: Route, view?: Viewport) {
     walks,
     to,
     plans,
-    trip,
+    journeys,
+    journey: journeys.value?.[Number(r.run) || 0] ?? journeys.value?.[0],
+    trip: plans.value?.[Number(r.run) || 0] ?? plans.value?.[0],
     volume,
     operations,
     drawing,

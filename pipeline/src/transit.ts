@@ -251,3 +251,90 @@ export function plan(
     })
     .slice(0, 4);
 }
+
+export interface NetworkJourney {
+  legs: (Pick<Ride, 'pattern' | 'from' | 'to'> | (Walk & { exit?: string; entry?: string }))[];
+  walking: number;
+  rides: number;
+  stops: number;
+}
+export function networkJourneys(
+  net: TransitNetwork,
+  walks: TransitWalks,
+  from: string,
+  to: string,
+  sort: Preference = 'fast',
+) {
+  if (from === to || ![from, to].every((x) => Object.hasOwn(net.points, x) && !net.points[x].special)) return [];
+  const empty: NetworkJourney = { legs: [], walking: 0, rides: 0, stops: 0 };
+  const score = (r: NetworkJourney) =>
+    r.stops + r.rides * (sort === 'changes' ? 1000 : 3) + r.walking * (sort === 'walk' ? 100 : 1 / 120);
+  let frontier = new Map([[from, empty]]);
+  const best = new Map(frontier);
+  const choices: NetworkJourney[] = [];
+  function put(at: string, route: NetworkJourney, next: Map<string, NetworkJourney>) {
+    if (at === to) {
+      choices.push(route);
+      return;
+    }
+    const current = best.get(at);
+    if (current && score(current) <= score(route)) return;
+    best.set(at, route);
+    next.set(at, route);
+  }
+  function walk(layer: Map<string, NetworkJourney>) {
+    if (sort === 'direct') return;
+    const seeds = new Map(layer);
+    for (const [a, b, metres, exit, entry] of walks.links) {
+      const last = seeds.get(a);
+      if (!last || last.walking + metres > 1000 || !Object.hasOwn(net.points, b)) continue;
+      put(
+        b,
+        { ...last, walking: last.walking + metres, legs: [...last.legs, { from: a, to: b, metres, exit, entry }] },
+        layer,
+      );
+    }
+  }
+  walk(frontier);
+  for (let round = 0; round < (sort === 'direct' ? 1 : 5) && frontier.size; round++) {
+    const next = new Map<string, NetworkJourney>();
+    for (const p of net.patterns) {
+      const loop = p.stops[0] === p.stops.at(-1);
+      const pattern = loop ? { ...p, stops: [...p.stops, ...p.stops.slice(1)] } : p;
+      for (let i = 0; i < p.stops.length - 1; i++) {
+        const prev = frontier.get(p.stops[i]);
+        if (!prev) continue;
+        const last = prev.legs.at(-1);
+        if (last && 'pattern' in last && last.pattern.id === p.id) continue;
+        const limit = loop ? i + p.stops.length - 1 : pattern.stops.length;
+        for (let j = i + 1; j < limit; j++) {
+          const target = pattern.stops[j];
+          if (target === from) break;
+          if (p.line === 'AEL' && ![p.stops[i], target].some((k) => k === 'hk-air' || k === 'hk-awe')) continue;
+          put(
+            target,
+            {
+              legs: [...prev.legs, { pattern, from: i, to: j }],
+              stops: prev.stops + j - i,
+              walking: prev.walking,
+              rides: prev.rides + 1,
+            },
+            next,
+          );
+        }
+      }
+    }
+    walk(next);
+    frontier = next;
+  }
+  const keys = new Set<string>();
+  return choices
+    .sort((a, b) => score(a) - score(b))
+    .filter((r) => {
+      const key = r.legs.map((l) => ('pattern' in l ? l.pattern.line : 'walk')).join('/');
+      if (keys.has(key)) return false;
+      keys.add(key);
+      return true;
+    })
+    .slice(0, 4);
+}
