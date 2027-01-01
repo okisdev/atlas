@@ -6,6 +6,9 @@ settings:
 
 catalogs:
   default:
+    '@okisdev/foundation':
+      specifier: https://github.com/okisdev/foundation/releases/download/v0.0.5/okisdev-foundation-0.0.5.tgz
+      version: https://github.com/okisdev/foundation/releases/download/v0.0.5/okisdev-foundation-0.0.5.tgz
     vite-plus:
       specifier: 1.12.0
       version: 1.12.0
@@ -17,6 +20,9 @@ importers:
 
   .:
     devDependencies:
+      '@okisdev/foundation':
+        specifier: 'catalog:'
+        version: https://github.com/okisdev/foundation/releases/download/v0.0.5/okisdev-foundation-0.0.5.tgz
       typescript:
         specifier: 7.1.2
         version: 7.1.2
@@ -26,6 +32,9 @@ importers:
 
   pipeline:
     dependencies:
+      '@okisdev/foundation':
+        specifier: 'catalog:'
+        version: https://github.com/okisdev/foundation/releases/download/v0.0.5/okisdev-foundation-0.0.5.tgz
       '@resvg/resvg-js':
         specifier: 2.6.2
         version: 2.6.2
@@ -66,6 +75,9 @@ importers:
       '@mokiea/react':
         specifier: 0.0.0-beta.43
         version: 0.0.0-beta.43(react@19.3.1)
+      '@okisdev/foundation':
+        specifier: 'catalog:'
+        version: https://github.com/okisdev/foundation/releases/download/v0.0.5/okisdev-foundation-0.0.5.tgz
       '@resvg/resvg-js':
         specifier: 2.6.2
         version: 2.6.2
@@ -430,6 +442,19 @@ packages:
     engines: {node: '>=22'}
     peerDependencies:
       react: '>=19'
+
+  '@okisdev/foundation@https://github.com/okisdev/foundation/releases/download/v0.0.5/okisdev-foundation-0.0.5.tgz':
+    resolution: {integrity: sha512-lzZuauktfeHqMWYI10F/aOrISA+6jISRKhl3xx4sxRW/xyBXmzWNAnP016EtYGULb6r7VpCPG0jaJjB+NvH6kg==, tarball: https://github.com/okisdev/foundation/releases/download/v0.0.5/okisdev-foundation-0.0.5.tgz}
+    version: 0.0.5
+    engines: {node: '>=24'}
+    peerDependencies:
+      authical: ^0.0.5
+      electron: '>=40'
+    peerDependenciesMeta:
+      authical:
+        optional: true
+      electron:
+        optional: true
 
   '@oxc-project/runtime@0.163.0':
     resolution: {integrity: sha512-g96nmZOYk0xnAgk7qApw880sAFKUqWn5ImOK7yBg/26LLBse9Eh1n3O9c/QZMzcRHCYJsyTDYrouFyejzBnmmA==}
@@ -2010,6 +2035,8 @@ snapshots:
       qrcode-generator: 2.0.4
       react: 19.3.1
       topojson-client: 3.1.0
+
+  '@okisdev/foundation@https://github.com/okisdev/foundation/releases/download/v0.0.5/okisdev-foundation-0.0.5.tgz': {}
 
   '@oxc-project/runtime@0.163.0': {}
 
