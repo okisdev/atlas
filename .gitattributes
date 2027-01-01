@@ -1,2 +1,3 @@
 web/public/ground/** binary linguist-generated
 data/generated/** linguist-generated
+web/public/areas/*.json binary linguist-generated

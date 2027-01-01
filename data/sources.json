@@ -215,7 +215,7 @@
     "name": "Natural Earth",
     "url": "https://www.naturalearthdata.com/about/terms-of-use/",
     "license": "Public domain",
-    "use": "The base map of the page, most of catalog/cities.json with its time zones and population and the states in networks/places/.",
+    "use": "The base map and regional boundaries of the page, most of catalog/cities.json with its time zones and population and the states in networks/places/.",
     "reads": ["https://raw.githubusercontent.com/nvkelso/natural-earth-vector/"]
   },
   {
@@ -224,6 +224,20 @@
     "license": "CC0 1.0",
     "use": "The stores in catalog/stores/, and the hotels in catalog/hotels/, except those of the brands that data/hotels/ holds.",
     "reads": ["https://data.alltheplaces.xyz/runs/", "https://alltheplaces-data.openaddresses.io/runs/"]
+  },
+  {
+    "name": "Overture Maps Foundation, divisions",
+    "url": "https://docs.overturemaps.org/attribution/",
+    "license": "Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+    "use": "District boundaries in the independent /areas/ overlay. Attribution and adaptations appear in /areas/NOTICE.txt.",
+    "reads": []
+  },
+  {
+    "name": "OpenStreetMap contributors, administrative areas",
+    "url": "https://www.openstreetmap.org/copyright",
+    "license": "Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/",
+    "use": "District boundaries and names in the independent /areas/ overlay, including the special wards of Tokyo.",
+    "reads": ["https://www.openstreetmap.org/", "https://overpass-api.de/api/interpreter"]
   },
   {
     "name": "Overture Maps Foundation, places",
