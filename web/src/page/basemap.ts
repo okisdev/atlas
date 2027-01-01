@@ -1,22 +1,87 @@
-import { request } from '@okisdev/foundation';
-import { addProtocol, type ExpressionSpecification, type LayerSpecification } from 'maplibre-gl';
-import { tileAt } from '../tiles.ts';
+import { addProtocol, type Map as World, type ExpressionSpecification, type LayerSpecification } from 'maplibre-gl';
+import { firstZoom, lastZoom, tileAt, tilePath, type Tile } from '../tiles.ts';
+import { detailReader } from './loading.ts';
 import type { Palette } from './style.ts';
 import type { Words } from './words/en.ts';
 
 export function registerBasemap() {
-  addProtocol('atlas', async ({ url }, { signal }) => {
-    const path = url.slice('atlas://map'.length);
-    if (!tileAt(path)) return { data: new ArrayBuffer(0) };
-    const { body } = await request(new URL(path, location.origin), {
-      within: 10_000,
-      signal,
-      attempts: 2,
-      redirects: 'refuse',
-      limit: 1024 * 1024,
-    });
-    return { data: body.slice().buffer };
+  const tiles = detailReader(location.origin);
+  addProtocol('atlas', async ({ url }, { signal }) => ({
+    data: await tiles.load(url.slice('atlas://map'.length), signal),
+  }));
+  return tiles;
+}
+
+export type MapStatus = 'loading' | 'ready' | 'overview' | { retry: () => void };
+
+export function watchBasemap(map: World, notify: (state: MapStatus) => void) {
+  const failed = new Set<string>();
+  let previous = '';
+  const reveal = (value: number) => {
+    if (map.getGlobalState().detail !== value) map.setGlobalStateProperty('detail', value);
+  };
+  const retry = () => {
+    const ids = [...failed];
+    failed.clear();
+    for (const [name, tiles] of coverage()) {
+      const missing = tiles.filter((t) => ids.includes(tilePath(t)));
+      if (missing.length && map.getSource(name)) map.refreshTiles(name, missing);
+    }
+    status();
+  };
+  function coverage() {
+    const ground = map.coveringTiles({ tileSize: 512, maxzoom: 5 }).map((t) => t.canonical);
+    const detail = map
+      .coveringTiles({ tileSize: 512, minzoom: firstZoom, maxzoom: lastZoom })
+      .map((t) => t.canonical)
+      .filter((t) => tileAt(tilePath(t)));
+    return [
+      ['ground', ground],
+      ['detail', detail],
+    ] as const;
+  }
+  function status() {
+    if (!map.getSource('ground') || !map.getSource('detail')) return;
+    const [[, ground], [, detail]] = coverage();
+    const visible = [...ground, ...detail];
+    for (const path of failed) if (!visible.some((t) => tilePath(t) === path)) failed.delete(path);
+    const state = failed.size
+      ? 'failed'
+      : !map.isSourceLoaded('ground') || (detail.length && !map.isSourceLoaded('detail'))
+        ? 'loading'
+        : !detail.length && map.getZoom() >= 10
+          ? 'overview'
+          : 'ready';
+    if (!detail.length) reveal(0);
+    else if (state === 'ready') reveal(1);
+    if (state === previous) return;
+    previous = state;
+    notify(state === 'failed' ? { retry } : state);
+  }
+  map.on('error', (event) => {
+    const { sourceId, tile } = event as typeof event & { sourceId?: string; tile?: { tileID: { canonical: Tile } } };
+    if (!tile || (sourceId !== 'ground' && sourceId !== 'detail')) return;
+    failed.add(tilePath(tile.tileID.canonical));
+    status();
   });
+  map.on('sourcedata', (event) => {
+    if (event.sourceId !== 'detail' && event.sourceId !== 'ground') return;
+    if (event.coord) {
+      const id = event.coord.canonical;
+      failed.delete(tilePath(id));
+      if (event.sourceId === 'detail' && tileAt(tilePath(id))) reveal(1);
+    }
+    if (!map.isMoving()) status();
+  });
+  map.on('sourcedataloading', (e) => {
+    if ((e.sourceId === 'detail' || e.sourceId === 'ground') && !map.isMoving()) status();
+  });
+  map.on('style.load', () => {
+    failed.clear();
+    status();
+  });
+  map.on('moveend', status);
+  map.on('idle', status);
 }
 
 export function localName({ field }: Pick<Words, 'field'>): ExpressionSpecification {
@@ -35,7 +100,8 @@ export function localLayers(colors: Palette, words: Words, water: ExpressionSpec
   const detail: ExpressionSpecification = ['get', 'kind_detail'];
   const text = { 'text-font': words.stack, 'text-field': localName(words), 'text-size': 11, 'text-padding': 4 };
   const paint = { 'text-color': colors.quiet, 'text-halo-color': colors.land, 'text-halo-width': 1.3 };
-  const fade: ExpressionSpecification = ['interpolate', ['linear'], ['zoom'], 6, 0, 9, 1];
+  const opacity: ExpressionSpecification = ['number', ['global-state', 'detail'], 0];
+  const fade: ExpressionSpecification = ['interpolate', ['linear'], ['zoom'], 6, 0, 9, opacity];
   return [
     {
       id: 'terrain',
@@ -72,7 +138,7 @@ export function localLayers(colors: Palette, words: Words, water: ExpressionSpec
       ],
       paint: {
         'fill-color': ['match', kind, 'aerodrome', colors.few, ['hospital', 'university'], edge, green],
-        'fill-opacity': 0.8,
+        'fill-opacity': ['*', 0.8, opacity],
       },
     },
     {
@@ -90,7 +156,11 @@ export function localLayers(colors: Palette, words: Words, water: ExpressionSpec
       type: 'line',
       minzoom: 10,
       filter: ['==', ['geometry-type'], 'LineString'],
-      paint: { 'line-color': water, 'line-width': ['interpolate', ['linear'], ['zoom'], 10, 0.7, 16, 3] },
+      paint: {
+        'line-color': water,
+        'line-opacity': opacity,
+        'line-width': ['interpolate', ['linear'], ['zoom'], 10, 0.7, 16, 3],
+      },
     },
     {
       id: 'blocks',
@@ -101,7 +171,7 @@ export function localLayers(colors: Palette, words: Words, water: ExpressionSpec
       paint: {
         'fill-color': night ? '#45494f' : '#dcdfe4',
         'fill-outline-color': edge,
-        'fill-opacity': ['interpolate', ['linear'], ['zoom'], 13, 0, 15, 0.95],
+        'fill-opacity': ['interpolate', ['linear'], ['zoom'], 13, 0, 15, ['*', 0.95, opacity]],
       },
     },
     {
@@ -113,7 +183,7 @@ export function localLayers(colors: Palette, words: Words, water: ExpressionSpec
       filter: ['match', kind, 'minor_road', true, 'path', ['>=', ['zoom'], 15], false],
       paint: {
         'line-color': road,
-        'line-opacity': 0.85,
+        'line-opacity': ['*', 0.85, opacity],
         'line-width': [
           'interpolate',
           ['exponential', 1.5],
@@ -148,7 +218,7 @@ export function localLayers(colors: Palette, words: Words, water: ExpressionSpec
           16,
           ['+', outline ? 2 : 0, ['match', kind, 'highway', 12, 'aeroway', 5, 8]],
         ],
-        'line-opacity': ['case', ['==', ['get', 'is_tunnel'], true], 0.45, 1],
+        'line-opacity': ['*', opacity, ['case', ['==', ['get', 'is_tunnel'], true], 0.45, 1]],
       },
     })),
     {
@@ -166,7 +236,7 @@ export function localLayers(colors: Palette, words: Words, water: ExpressionSpec
       paint: {
         'line-color': ['case', ['==', detail, 'rail'], colors.quiet, colors.accent],
         'line-width': ['interpolate', ['linear'], ['zoom'], 10, 0.6, 16, 2.3],
-        'line-opacity': 0.65,
+        'line-opacity': ['*', 0.65, opacity],
       },
     },
     {

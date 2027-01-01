@@ -111,6 +111,15 @@ const thin = (features, properties, from) =>
   });
 
 const [units, borders, provinces, lakes, towns, rails] = await Promise.all(Object.keys(SOURCES).map(read));
+const outline = new GeoJSONVT(
+  { type: 'FeatureCollection', features: units },
+  { maxZoom: 1, indexMaxZoom: 0, extent: 1024, tolerance: 2, buffer: 0 },
+).getTile(0, 0, 0);
+const path = outline.features.flatMap(({ geometry }) => geometry.map((ring) => 'M' + ring.join(' ') + 'Z')).join('');
+await replace(
+  fileURLToPath(new URL('./src/page/overview.svg', import.meta.url)),
+  `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024"><path d="${path}"/></svg>\n`,
+);
 /** `from` is the first level of tiles that holds the feature. */
 const layers = {
   territory: thin(

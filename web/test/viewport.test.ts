@@ -117,3 +117,140 @@ test('a view covering too many dense cells falls back before asking for them', a
   assert.equal(await reader()(view, {}, signal), undefined);
   assert.deepEqual(paths, ['index']);
 });
+
+test('a slow cell does not hide the overlap, and a failed cell does not erase its neighbours', async (t) => {
+  const extra = { ...business, id: '0000000000000003' };
+  const late = Promise.withResolvers<Response>();
+  const fresh = Promise.withResolvers<Response>();
+  const arrived = Promise.withResolvers<void>();
+  const batches: string[][] = [];
+  const read = reader();
+  const shop = { ...train, type: 'store', brand: 'tea', id: 'shop' };
+  t.mock.method(globalThis, 'fetch', async ({ url }: Request) => {
+    if (url.includes('index')) return Response.json([landmark, business, extra]);
+    if (url.includes(landmark.id)) return Response.json([train]);
+    if (url.includes(business.id)) return late.promise;
+    return fresh.promise;
+  });
+  await read({ ...view, zoom: 10 }, {}, signal);
+  const pending = read(view, {}, signal, (points) => {
+    batches.push(points.map((p) => p.id));
+    if (points.length === 2) arrived.resolve();
+  });
+  assert.deepEqual(batches, [['hk-1']]);
+  fresh.resolve(Response.json([shop]));
+  await arrived.promise;
+  assert.deepEqual(batches.at(-1), ['hk-1', 'shop']);
+  late.resolve(new Response(null, { status: 404 }));
+  await assert.rejects(pending);
+  assert.deepEqual(batches.at(-1), ['hk-1', 'shop']);
+  assert.deepEqual(await read(view, { station: train.id }, signal), [train]);
+});
+
+test('only a bounded fringe is warmed after visible files, and offscreen rows never enter the results', async (t) => {
+  const edge = [115.1, 115.2, 115.3, 115.6].map((west, i) => ({
+    ...landmark,
+    id: String(i + 3).padStart(16, '0'),
+    west,
+    east: west,
+  }));
+  const ready = Promise.withResolvers<void>();
+  const paths: string[] = [];
+  const read = reader();
+  t.mock.method(globalThis, 'fetch', async ({ url }: Request) => {
+    const key = new URL(url).pathname.split('/').at(-1)!.split('.')[0];
+    paths.push(key);
+    const cell = edge.find((c) => c.id === key);
+    if (cell === edge[1]) ready.resolve();
+    if (cell) return Response.json([{ ...train, id: key, position: [cell.west, 22] }]);
+    return Response.json(key === 'index' ? [landmark, ...edge] : [train]);
+  });
+  assert.deepEqual(await read(view, {}, signal), [train]);
+  await ready.promise;
+  assert.deepEqual(paths, ['index', landmark.id, edge[0].id, edge[1].id]);
+});
+
+test('a constrained connection avoids speculation and uses at most two reads', async (t) => {
+  Object.defineProperty(navigator, 'connection', { value: { saveData: true }, configurable: true });
+  t.after(() => {
+    Reflect.deleteProperty(navigator, 'connection');
+  });
+  const cells = Array.from({ length: 5 }, (_, i) => ({ ...landmark, id: String(i).padStart(16, '0') }));
+  const edge = { ...landmark, id: '0000000000000006', west: 115.1, east: 115.2 };
+  let active = 0,
+    high = 0,
+    requests = 0;
+  t.mock.method(globalThis, 'fetch', async ({ url }: Request) => {
+    if (url.includes('index')) return Response.json([...cells, edge]);
+    ++requests;
+    high = Math.max(high, ++active);
+    await new Promise<void>((resolve) => setImmediate(resolve));
+    --active;
+    return Response.json([train]);
+  });
+  assert.equal((await reader()(view, {}, signal))?.length, 5);
+  assert.equal(high, 2);
+  assert.equal(requests, 5);
+});
+
+test('an interrupted batch never delivers a late file into the next selection', async (t) => {
+  const read = reader();
+  const controller = new AbortController();
+  const entered = Promise.withResolvers<void>();
+  const late = Promise.withResolvers<Response>();
+  const batches: MapPoint[][] = [];
+  t.mock.method(globalThis, 'fetch', async ({ url }: Request) => {
+    if (url.includes('index')) return Response.json([landmark, business]);
+    if (url.includes(landmark.id)) return Response.json([train]);
+    entered.resolve();
+    return late.promise;
+  });
+  await read({ ...view, zoom: 11 }, {}, signal);
+  const pending = read(view, {}, controller.signal, (points) => batches.push(points));
+  await entered.promise;
+  controller.abort();
+  late.resolve(Response.json([{ ...train, id: 'stale' }]));
+  await assert.rejects(pending);
+  assert.deepEqual(batches, [[train]]);
+  assert.deepEqual(await read(view, { place: 'tw', station: 'tw-1' }, signal), []);
+});
+
+test('panning into a pending fringe file reuses the download even after the previous view aborts', async (t) => {
+  const edge = { ...landmark, id: '0000000000000003', west: 115.1, east: 115.2 };
+  const started = Promise.withResolvers<void>();
+  const held = Promise.withResolvers<Response>();
+  let attempts = 0;
+  t.mock.method(globalThis, 'fetch', async ({ url }: Request) => {
+    if (url.includes('index')) return Response.json([landmark, edge]);
+    if (url.includes(landmark.id)) return Response.json([train]);
+    ++attempts;
+    started.resolve();
+    return held.promise;
+  });
+  const old = new AbortController();
+  const read = reader();
+  await read(view, {}, old.signal);
+  await started.promise;
+  old.abort();
+  const next = read({ ...view, west: 115, east: 116 }, {}, signal);
+  held.resolve(Response.json([{ ...train, position: [115.1, 22] }]));
+  assert.equal((await next)?.length, 1);
+  assert.equal(attempts, 1);
+});
+
+test('district queries do not warm adjacent files, and invalid IDs or payloads cannot fill the cache', async (t) => {
+  const edge = { ...landmark, id: '0000000000000003', west: 115.1, east: 115.2 };
+  const files: Record<string, unknown> = { index: [landmark, edge], [landmark.id]: [train] };
+  const paths = serve(t, files);
+  await reader()(view, { area: 'district' }, signal);
+  assert.deepEqual(paths, ['index', landmark.id]);
+  const read = reader();
+  files.index = [{ ...landmark, id: 'invalid' }];
+  await assert.rejects(read(view, {}, signal));
+  assert.equal(paths.length, 3);
+  files.index = [landmark];
+  files[landmark.id] = [{ ...train, position: [null, 'bad'] }];
+  await assert.rejects(read(view, {}, signal));
+  files[landmark.id] = [train];
+  assert.deepEqual(await read(view, {}, signal), [train]);
+});

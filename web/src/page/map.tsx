@@ -4,6 +4,8 @@ import {
   setWorkerUrl,
   type FeatureIdentifier,
   type GeoJSONSource,
+  LngLat,
+  MercatorCoordinate,
   type LngLatBoundsLike,
   type MapMouseEvent,
   type MapGeoJSONFeature,
@@ -12,7 +14,8 @@ import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Airport, Names, PageCity } from 'atlas-pipeline/formats';
 import { placeName, sizeOf } from './directory.ts';
-import { registerBasemap } from './basemap.ts';
+import { canPreload } from './loading.ts';
+import { registerBasemap, watchBasemap, type MapStatus } from './basemap.ts';
 import type { TransitPath } from './transit.ts';
 import { flightsOf } from './flights.ts';
 import { citiesOf, locationsOf, pointKey, type MapPoint, type Viewport } from './points.ts';
@@ -26,7 +29,7 @@ import { DARK, labelsOf, LIGHT, styleOf } from './style.ts';
 import type { Words } from './words/en.ts';
 
 setWorkerUrl(worker);
-registerBasemap();
+const tiles = registerBasemap();
 
 const dark = matchMedia('(prefers-color-scheme: dark)');
 const still = matchMedia('(prefers-reduced-motion: reduce)');
@@ -36,7 +39,7 @@ const byCode = new Map(land.map((place) => [place.code, place]));
 const world = () =>
   narrow.matches
     ? { center: [70, 26] as [number, number], zoom: 0.9 }
-    : { center: [11, 28] as [number, number], zoom: Math.log2(innerWidth / 512) };
+    : { center: [11, 28] as [number, number], zoom: Math.max(0.6, Math.log2(innerWidth / 512)) };
 /** The bar and its card take the bottom of the map. */
 const room = () =>
   narrow.matches
@@ -66,7 +69,7 @@ interface WorldMapProps {
   chosen: string[];
   /** The places to color, which a search moves through without moving the map. */
   lit: string[];
-  airports: Airport[];
+  airports?: Airport[];
   legs?: { from: string; to: string }[];
   transit?: TransitPath;
   onStop: (station: string) => void;
@@ -80,11 +83,12 @@ interface WorldMapProps {
   area?: string;
   onArea: (area: Area) => void;
   onRegion: (region?: string) => void;
-  cities: PageCity[];
+  cities?: PageCity[];
   onCity: (city: PageCity) => void;
   points: MapPoint[];
   onPoint: (point: MapPoint) => void;
-  onViewport?: (view: Viewport) => void;
+  onViewport: (view: Viewport) => void;
+  onStatus: (state: MapStatus) => void;
   layers: Kind['layers'];
   onPlace: (code: string | undefined) => void;
 }
@@ -141,10 +145,13 @@ const spotOf = (spot: Spot | undefined): GeoJSON.FeatureCollection => ({
     : [],
 });
 
+const noAirports: Airport[] = [];
+const noCities: PageCity[] = [];
+
 export default function WorldMap({
   totals,
   counted,
-  airports,
+  airports = noAirports,
   legs,
   transit,
   onStop,
@@ -156,11 +163,12 @@ export default function WorldMap({
   area,
   onArea,
   onRegion,
-  cities,
+  cities = noCities,
   onCity,
   points,
   onPoint,
   onViewport,
+  onStatus,
   spotZoom,
   chosen,
   lit,
@@ -171,6 +179,7 @@ export default function WorldMap({
   const signs = useRef<HTMLDivElement>(null);
   const [choices, setChoices] = useState<MapChoice[]>([]);
   const [map, setMap] = useState<MapLibre>();
+  const [painted, setPainted] = useState(false);
   const [ready, setReady] = useState(0);
   const words = useWords();
   const codes = legs
@@ -202,6 +211,7 @@ export default function WorldMap({
     onCity,
     onPoint,
     onViewport,
+    onStatus,
     onPlace,
   };
   const latest = useRef(current);
@@ -212,9 +222,8 @@ export default function WorldMap({
       styleOf(
         dark.matches ? DARK : LIGHT,
         pointsOf(latest.current.totals, latest.current.counted, latest.current.words),
-        airportsOf(latest.current.airports),
-        citiesOf(latest.current.cities),
         latest.current.words,
+        still.matches,
         latest.current.flights?.data,
       );
     const created = new MapLibre({
@@ -230,6 +239,7 @@ export default function WorldMap({
       fadeDuration: still.matches ? 0 : 260,
       locale: { 'Map.Title': latest.current.words.map },
     });
+    watchBasemap(created, (state) => latest.current.onStatus(state));
     let disposed = false;
     created.setMissingStyleImageResolver(async (id) => {
       const night = dark.matches;
@@ -239,14 +249,16 @@ export default function WorldMap({
     });
     created.touchZoomRotate.disableRotation();
     const report = () => {
+      if (created.isMoving()) return;
       const bounds = created.getBounds();
-      latest.current.onViewport?.({
+      const view = {
         west: bounds.getWest(),
         south: bounds.getSouth(),
         east: bounds.getEast(),
         north: bounds.getNorth(),
         zoom: created.getZoom(),
-      });
+      };
+      latest.current.onViewport(view);
     };
     created.on('idle', () => {
       const at =
@@ -255,7 +267,19 @@ export default function WorldMap({
           : undefined;
       latest.current.onRegion(at?.properties.code);
     });
+    const firstLand = created.on('sourcedata', (event) => {
+      if (event.sourceId !== 'ground' || !event.tile || !event.isSourceLoaded) return;
+      firstLand.unsubscribe();
+      created.once('render', () => setPainted(true));
+    });
+    created.once('load', () => setPainted(true));
     created.on('load', report);
+    created.on('movestart', tiles.cancel);
+    created.on('moveend', () => {
+      created.once('render', () => {
+        if (!created.isMoving()) tiles.land();
+      });
+    });
     created.on('moveend', report);
     created.on('resize', report);
     created.on('style.load', () => setReady((count) => count + 1));
@@ -324,12 +348,14 @@ export default function WorldMap({
         if (cluster_id !== undefined) {
           const center = feature.geometry.coordinates as [number, number];
           const open = () => {
+            const zoom = Math.min(created.getMaxZoom(), Math.floor(created.getZoom()) + 2);
             created.easeTo({
               center,
-              zoom: Math.min(created.getMaxZoom(), Math.floor(created.getZoom()) + 2),
+              zoom,
               padding: room(),
               duration: still.matches ? 0 : 420,
             });
+            if (created.isMoving()) tiles.aim(center, zoom, innerWidth, innerHeight, created.getZoom());
           };
           choices.set(key, { key, type: 'cluster', name: point_count.toLocaleString(words.tag), open });
         } else if (feature.source === 'transit' && latest.current.transit?.stationIds.has(code)) {
@@ -427,10 +453,17 @@ export default function WorldMap({
       dark.removeEventListener('change', flip);
       disposed = true;
       created.getCanvas().removeEventListener('keydown', keyboard);
+      tiles.cancel();
       created.remove();
     };
   }, []);
 
+  useEffect(() => {
+    if (ready) void map?.getSource<GeoJSONSource>('airports')?.setData(airportsOf(airports));
+  }, [map, ready, airports]);
+  useEffect(() => {
+    if (ready) void map?.getSource<GeoJSONSource>('cities')?.setData(citiesOf(cities));
+  }, [map, ready, cities]);
   useEffect(() => {
     if (ready) void map!.getSource<GeoJSONSource>('places')?.setData(pointsOf(totals, counted, words));
   }, [map, ready, totals, counted, words]);
@@ -514,6 +547,22 @@ export default function WorldMap({
   useEffect(() => {
     if (!map) return;
     const motion = { duration: still.matches ? 0 : 900 };
+    const fitTo = (bounds: LngLatBoundsLike, maxZoom: number, padding?: ReturnType<typeof room>) => {
+      const camera = map.cameraForBounds(bounds, { padding, maxZoom });
+      if (!camera) return;
+      map.flyTo({ ...camera, ...motion });
+      if (!camera.center || !camera.zoom || !map.isMoving()) return;
+      const { center, zoom } = camera;
+      tiles.aim(LngLat.convert(center).toArray(), zoom, innerWidth, innerHeight, map.getZoom());
+      if (!spot || zoom < 10 || !canPreload()) return;
+      const { x, y } = MercatorCoordinate.fromLngLat(center);
+      const size = 512 * 2 ** zoom;
+      const dx = innerWidth / (2 * size);
+      const dy = innerHeight / (2 * size);
+      const nw = new MercatorCoordinate(x - dx, y - dy).toLngLat();
+      const se = new MercatorCoordinate(x + dx, y + dy).toLngLat();
+      latest.current.onViewport({ west: nw.lng, north: nw.lat, east: se.lng, south: se.lat, zoom });
+    };
     if (frame) {
       const fit = () => {
         map.setMinZoom(Math.log2(innerWidth / 512));
@@ -525,7 +574,7 @@ export default function WorldMap({
         const width = innerWidth - padding.left - padding.right;
         if (!transit) padding.bottom = Math.max(padding.bottom, innerHeight - padding.top - width);
         padMap(map, padding);
-        map.fitBounds(frame, { maxZoom: transit ? 14 : 8, ...motion });
+        fitTo(frame, transit ? 14 : 8);
       };
       fit();
       const subscription = map.on('resize', fit);
@@ -534,7 +583,7 @@ export default function WorldMap({
     map.setMinZoom(0.6);
     padMap(map, noPadding);
     if (selectedArea && !spot) {
-      map.fitBounds(selectedArea.frame, { padding: room(), maxZoom: 14, ...motion });
+      fitTo(selectedArea.frame, 14, room());
       return;
     }
     const frames = spot
@@ -546,19 +595,28 @@ export default function WorldMap({
     const west = Math.min(...frames.map(([west]) => west));
     const east = Math.max(...frames.map(([, , east]) => east));
     /* A brand on most continents would show them twice. */
-    if (!frames.length || east - west > 270) return void map.flyTo({ ...world(), ...motion, padding: noPadding });
+    if (!frames.length || east - west > 270) {
+      const start = world();
+      if (
+        !map.isMoving() &&
+        map.getCenter().distanceTo(LngLat.convert(start.center)) < 1 &&
+        map.getZoom() === start.zoom
+      )
+        return;
+      return void map.flyTo({ ...start, ...motion, padding: noPadding });
+    }
     const bounds: LngLatBoundsLike = [
       west,
       Math.min(...frames.map(([, south]) => south)),
       east,
       Math.max(...frames.map(([, , , north]) => north)),
     ];
-    map.fitBounds(bounds, { padding: room(), maxZoom: spot ? spotZoom : 8, ...motion });
+    fitTo(bounds, spot ? spotZoom : 8, room());
   }, [map, key, spot, spotZoom, frame, selectedArea, transit]);
 
   return (
     <>
-      <div className="map" ref={element} />
+      <div className="map" data-painted={painted || undefined} ref={element} />
       <div className="map-credit">
         <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
           © OpenStreetMap contributors
