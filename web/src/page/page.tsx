@@ -1,4 +1,4 @@
-import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
+import type { PageDirectory as Directory, Viewport } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { DatabaseIcon, LanguagesIcon, NetworkIcon, SearchIcon, XIcon } from '@mokiea/react/icon';
 import { Kbd, useShortcut } from '@mokiea/react/kbd';
@@ -24,6 +24,10 @@ import { AirportCard, CityCard, Kinds, Listing, Profile } from './panel.tsx';
 import { StationCard } from './stations.tsx';
 import { readFlights, stationsAt } from '../search/read.ts';
 import { connectionOf, networkOf } from './airways.ts';
+import { readAccess } from '../access.ts';
+import { useViewportPoints } from '../search/viewport.ts';
+import { AccessCard, AccessLinks, accessRegion, accessPoints } from './access.tsx';
+import { inArea } from './area-map.ts';
 import { AreaCard, useAreas } from './areas.tsx';
 import { AircraftCard } from './aircraft.tsx';
 import { FlightPanel } from './flight-panel.tsx';
@@ -152,8 +156,36 @@ export function Page() {
     if (organizations.value && set) return organizations.value.map((entry) => ({ ...entry, type: set.part }));
     return stops.value ?? [];
   }, [shops.value, hotels.value, organizations.value, set, stops.value]);
+  const legs = airport && !here.leg && !here.flight ? undefined : network?.legs;
+  const [viewport, setViewport] = useState<Viewport>();
+  const visible =
+    legs?.length || here.area === 'all' || here.model || here.airframe || here.data ? undefined : viewport;
+  const district = areas.value?.features.find(
+    (f) => f.properties.id === here.area && f.properties.level === 'district',
+  );
+  const districtView = useMemo(() => {
+    if (!district) return;
+    const [west, south, east, north] = district.properties.frame;
+    return { west, south, east, north, zoom: 12 };
+  }, [district]);
+  const nearby = useViewportPoints(districtView ?? visible, directory, here);
+  const local = useMemo(
+    () => district && nearby.points?.filter((p) => inArea(district, p.position)),
+    [district, nearby.points],
+  );
+  const accessPlace = accessRegion(here, visible);
+  const access = useAsked(accessPlace, readAccess);
+  const entry = here.access ? access.value?.points.find((p) => p.id === here.access) : undefined;
+  const drawn = useMemo(() => {
+    const extra = accessPoints(accessPlace, access.value, visible);
+    const rows = local ?? nearby.points ?? points;
+    return extra.length
+      ? [...rows, ...extra.filter((p) => p.id !== here.access && (!district || inArea(district, p.position)))]
+      : rows;
+  }, [local, nearby.points, points, accessPlace, access.value, visible, here.access, district]);
   const located = ip ? holder.value : undefined;
   const spot = useMemo(() => {
+    if (entry) return entry;
     const issued = number && origin.value?.place?.city;
     if (issued || organization?.near) {
       const anchor = directory?.cities.find(({ id }) => id === (issued || organization?.city));
@@ -164,7 +196,7 @@ export function Page() {
     if (!place) return;
     const { name, zh, zhHant } = near ?? { name: place.name, zh: place.name, zhHant: place.name };
     return { name, zh, zhHant, position: place.position, approximate: true };
-  }, [directory, hotel, shop, organization, airport, station, city, located, number, origin.value]);
+  }, [directory, hotel, shop, organization, airport, station, city, located, number, origin.value, entry]);
 
   useEffect(() => {
     again(() => import('virtual:directory')).then(
@@ -268,6 +300,8 @@ export function Page() {
     ) : (
       <None>{words.missing}</None>
     )
+  ) : here.access && here.place ? (
+    <AccessCard {...shared} asked={access} point={entry} />
   ) : here.model || here.airframe ? (
     <AircraftCard {...shared} />
   ) : here.data ? (
@@ -287,11 +321,17 @@ export function Page() {
   ) : (airport || airline) && (here.leg || here.flight) ? (
     <FlightPanel {...shared} airport={airport} brand={brand} asked={routes} />
   ) : airport ? (
-    <AirportCard {...shared} airport={airport} network={routes} />
+    <>
+      <AirportCard {...shared} airport={airport} network={routes} />
+      <AccessLinks asked={access} go={visit} region={airport.region} airport={airport.iata} />
+    </>
   ) : here.station && here.place ? (
-    <StationCard {...shared} id={here.station} place={here.place} asked={stops} />
+    <>
+      <StationCard {...shared} id={here.station} place={here.place} asked={stops} />
+      <AccessLinks asked={access} go={visit} region={here.place} station={here.station} />
+    </>
   ) : here.area && here.place ? (
-    <AreaCard {...shared} areas={areas} />
+    <AreaCard {...shared} areas={areas} points={local} />
   ) : city ? (
     <CityCard {...shared} areas={areas} city={city} stops={stops} />
   ) : brand && hotel ? (
@@ -308,6 +348,7 @@ export function Page() {
   const steps = [
     here.place,
     here.area,
+    here.access,
     here.kind,
     here.type,
     here.id,
@@ -349,12 +390,22 @@ export function Page() {
           totals={totals}
           counted={Boolean(kind) && !brand && !here.place}
           airports={directory.airports}
-          legs={airport && !here.leg && !here.flight ? undefined : network?.legs}
+          legs={legs}
           selectedLeg={connectionOf(network, here.leg)?.code}
           onLeg={(leg) => visit({ ...here, leg, day: undefined })}
           spot={spot}
           spotZoom={
-            airport ? 12 : station ? 14 : hotel || shop || (organization && !organization.near) ? 15 : city ? 10 : 8
+            entry
+              ? 16
+              : airport
+                ? 12
+                : station
+                  ? 14
+                  : hotel || shop || (organization && !organization.near)
+                    ? 15
+                    : city
+                      ? 10
+                      : 8
           }
           areas={areas.value}
           area={here.area}
@@ -362,7 +413,8 @@ export function Page() {
           onArea={({ region, id }) => visit({ place: region, area: id })}
           cities={directory.cities}
           onCity={({ region, id }) => visit({ place: region, city: id })}
-          points={points}
+          points={drawn}
+          onViewport={setViewport}
           onPoint={(point) => visit(pointRoute(point))}
           onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
           chosen={chosen}
@@ -370,6 +422,18 @@ export function Page() {
           layers={travel ? TRAVEL.layers : kind?.layers}
           onPlace={(code) => visit(code || here.place ? { place: code, kind: here.kind, type: here.type } : {})}
         />
+      )}
+      {(nearby.failed || (access.failed && !here.access)) && (
+        <button
+          className="nearby-retry"
+          type="button"
+          onClick={() => {
+            if (nearby.failed) nearby.retry();
+            if (access.failed) access.retry();
+          }}
+        >
+          {words.nearbyRetry}
+        </button>
       )}
       <header className="top">
         <strong>atlas</strong>

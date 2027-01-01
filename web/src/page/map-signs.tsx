@@ -1,6 +1,9 @@
 import * as Dialog from '@mokiea/react/dialog';
 import {
   BedIcon,
+  DoorOpenIcon,
+  CircleInfoIcon,
+  TicketIcon,
   GraduationCapIcon,
   HospitalIcon,
   LocomotiveIcon,
@@ -16,7 +19,10 @@ import type { MapPoint } from './points.ts';
 import type { Palette } from './style.ts';
 import { useWords } from './language.ts';
 
-const signs = {
+export const signs = {
+  entrance: DoorOpenIcon,
+  gate: TicketIcon,
+  facility: CircleInfoIcon,
   airport: PlaneIcon,
   railway: LocomotiveIcon,
   metro: SubwayIcon,
@@ -64,6 +70,9 @@ export interface MapChoice {
 export function MapChoices({ items, close }: { items: MapChoice[]; close: () => void }) {
   const words = useWords();
   const labels = {
+    entrance: words.entrances,
+    gate: words.boardingGate,
+    facility: words.guide.facilities,
     airport: words.airports(1),
     city: words.city,
     hotel: words.kind.stay,

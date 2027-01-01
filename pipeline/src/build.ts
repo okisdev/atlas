@@ -6,6 +6,7 @@ import { openTable, type PlaceSnapshot, type Snapshot, type StoreSnapshot } from
 import { data, page, published } from './paths.ts';
 import { organizationFiles } from './organizations.ts';
 import { buildArtifacts } from './publish/artifacts.ts';
+import { mapFiles } from './publish/map.ts';
 import { buildNetworks } from './publish/networks.ts';
 import { buildNumbers } from './publish/numbers.ts';
 import { buildPage } from './publish/page.ts';
@@ -54,6 +55,7 @@ async function build(check: boolean) {
   ]);
   const stores = readStores(store, source.directory.brands, isTerritory);
   const files: Files = new Map([
+    ...mapFiles(source, stores),
     ...storeFiles(stores),
     ...buildArtifacts(source),
     ...buildNumbers(source),

@@ -1,0 +1,11 @@
+Station entrances, boarding gates and airport amenities
+
+© OpenStreetMap contributors. These regional extracts are available under the Open Database License 1.0.
+https://www.openstreetmap.org/copyright
+https://opendatacommons.org/licenses/odbl/1-0/
+
+This database is distributed separately from the Atlas directory. Changes include clipping, classification, translated labels, links to stations and terminal associations. Every record links to the original node. Coordinates are partial and do not establish which side of security a passenger can reach, whether an entrance is open or the assigned gate of a flight.
+
+The query time is pinned in the snapshot field. Rebuild with node web/access.mjs followed by a private download cache directory after building the station and airport catalogs. Keep raw responses outside the repository. Reuse only extracts of the same date and region. Stop on an incomplete response and honor the service's retry guidance. During refresh, verify all five files with node --test web/test/access.test.ts before publishing.
+
+Station links require a single matching Wikidata identifier in a public transport stop area. Airport gates require a mapped reference. An amenity must be inside a uniquely identifiable terminal. A missing link or terminal leaves that association unknown.

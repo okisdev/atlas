@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import test from 'node:test';
 import type { PageCity } from 'atlas-pipeline/formats';
 import type { Area, AreaFile } from '../src/areas.ts';
-import { areasAt, areasForMap, citiesIn, readAreas, regionOf } from '../src/page/area-map.ts';
+import { areasAt, areasForMap, citiesIn, inArea, readAreas, regionOf } from '../src/page/area-map.ts';
 
 const state: Area = {
   id: 'us-ny',
@@ -119,4 +119,19 @@ test('unsupported area requests stay local and a failed shard can be requested a
   await assert.rejects(readAreas('us'), /Invalid area/);
   assert.deepEqual(await readAreas('us'), file(state));
   assert.equal(mock.mock.callCount(), 4);
+});
+
+test('district results respect holes and separate islands inside a shared frame', () => {
+  const area = file(district).features[0];
+  const ring = (left: number, bottom: number, size: number) => [
+    [left, bottom],
+    [left + size, bottom],
+    [left + size, bottom + size],
+    [left, bottom + size],
+    [left, bottom],
+  ];
+  area.geometry = { type: 'MultiPolygon', coordinates: [[ring(-80, 40, 4), ring(-79, 41, 1)], [ring(-74, 40, 1)]] };
+  assert.ok(inArea(area, [-79.5, 40.5]));
+  assert.ok(inArea(area, [-73.5, 40.5]));
+  for (const lon of [-81, -78.5, -75]) assert.equal(inArea(area, [lon, 41.5]), false);
 });

@@ -1,7 +1,8 @@
 import { request } from '@okisdev/foundation';
+import { holds } from 'atlas-pipeline/distance';
 import type { PageCity } from 'atlas-pipeline/formats';
 import type { ExpressionSpecification, LayerSpecification } from 'maplibre-gl';
-import { areaRegions, type Area, type AreaFile } from '../areas.ts';
+import { areaRegions, type Area, type AreaFile, type AreaFeature } from '../areas.ts';
 import type { Palette } from './style.ts';
 import type { Words } from './words/en.ts';
 
@@ -129,3 +130,9 @@ export const areaLayers = (palette: Palette, words: Words): LayerSpecification[]
     ];
   });
 };
+
+export function inArea({ geometry, properties }: AreaFeature, [x, y]: [number, number]) {
+  const [west, south, east, north] = properties.frame;
+  if (x < west || x > east || y < south || y > north) return false;
+  return holds(geometry.type === 'Polygon' ? [geometry.coordinates] : geometry.coordinates, x, y);
+}

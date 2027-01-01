@@ -62,3 +62,9 @@ test('city labels and nearby interchange stops carry stable directory identifier
   );
   for (const station of interchange) assert.equal(pointRoute(station).station, station.id);
 });
+
+test('entrances, gates and facilities keep the source reference in a regional route', () => {
+  for (const type of ['entrance', 'gate', 'facility'] as const) {
+    assert.deepEqual(pointRoute({ ...base, id: 'osm-99', type }), { place: 'hk', access: 'osm-99' });
+  }
+});

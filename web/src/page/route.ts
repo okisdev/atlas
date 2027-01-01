@@ -4,6 +4,7 @@ import { useSyncExternalStore } from 'react';
 export interface Route {
   place?: string;
   area?: string;
+  access?: string;
   kind?: string;
   type?: string;
   id?: string;
@@ -38,6 +39,7 @@ export interface Route {
 const PARTS = [
   'place',
   'area',
+  'access',
   'kind',
   'type',
   'id',
