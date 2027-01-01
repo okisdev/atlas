@@ -24,7 +24,9 @@ const check = (path: string, base = 'rail') => {
   if (!bytes || bytes > 14 * 1024 * 1024 || !readFileSync(join(published, file)).equals(readFileSync(dest)))
     throw new Error('Incomplete or oversized rail asset: ' + file);
 };
-for (const file of readdirSync(join(published, 'catalog/transit/sg'))) check(file.replace(/\.json$/, ''), 'transit/sg');
+for (const region of ['sg', 'hk'])
+  for (const file of readdirSync(join(published, 'catalog/transit', region)))
+    check(file.replace(/\.json$/, ''), 'transit/' + region);
 for (const file of ['editions', 'network', 'overview', 'locations', 'relations', ...net.cells.map((c) => c.file)])
   check(file);
 if (!net.lines.length || !net.cells.length || net.tracks !== net.cells.reduce((a, c) => a + c.total, 0))
