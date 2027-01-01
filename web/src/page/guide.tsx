@@ -328,7 +328,12 @@ export function Guide(props: Props) {
               </p>
               {f.eligibility && (
                 <a href={f.eligibility} target="_blank" rel="noreferrer">
-                  {w.entry}
+                  {f.hours === f.eligibility ? w.entryHours : w.entry}
+                </a>
+              )}
+              {f.hours && f.hours !== f.eligibility && (
+                <a href={f.hours} target="_blank" rel="noreferrer">
+                  {w.hours}
                 </a>
               )}
               <Reference record={f} />

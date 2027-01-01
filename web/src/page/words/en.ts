@@ -116,6 +116,8 @@ export const en = {
     connections: 'Rail and ferry connections',
     facilities: 'Airport facilities',
     entry: 'Entry conditions',
+    entryHours: 'Entry conditions and opening hours',
+    hours: 'Opening hours',
     airside: 'Airside',
     landside: 'Landside',
     both: 'Both sides',

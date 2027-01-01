@@ -102,6 +102,8 @@ export const zhHans: Words = {
     connections: '铁路与渡轮',
     facilities: '机场设施',
     entry: '进入条件',
+    entryHours: '进入条件和开放时间',
+    hours: '开放时间',
     airside: '安检后',
     landside: '安检前',
     both: '安检前后',

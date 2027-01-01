@@ -110,6 +110,8 @@ export const zhHant: Words = {
     connections: '鐵路及渡輪',
     facilities: '機場設施',
     entry: '入場條件',
+    entryHours: '入場條件與開放時間',
+    hours: '開放時間',
     airside: '安檢後',
     landside: '安檢前',
     both: '安檢前後',

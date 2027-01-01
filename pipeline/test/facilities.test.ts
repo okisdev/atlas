@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import test from 'node:test';
 import { data } from '../src/paths.ts';
 import { checkFacilities, type Facility } from '../src/subjects/facilities.ts';
+import type { Terminal } from '../src/subjects/terminals.ts';
 
 const rows: Facility[] = JSON.parse(readFileSync(join(data, 'travel/facilities.json'), 'utf8'));
 const directory = join(data, 'airports');
@@ -35,6 +36,24 @@ test('each hub has a lounge with entry conditions and every facility belongs to 
       'car-hire',
     ]),
   );
+});
+
+test('facilities use the same terminal names as the airport guide where it lists terminals', () => {
+  const terminals: Terminal[] = JSON.parse(readFileSync(join(data, 'travel/terminals.json'), 'utf8'));
+  for (const row of rows) {
+    const here = terminals.filter((t) => t.airport === row.airport);
+    if (row.terminal && here.length)
+      assert.ok(
+        here.some((t) => t.terminal === row.terminal),
+        row.id,
+      );
+  }
+});
+
+test('lounge hours lead to the published source even when access rules are on a separate page', () => {
+  for (const row of rows.filter((f) => f.kind === 'lounge'))
+    assert.ok(row.hours && row.sources.includes(row.hours), row.id);
+  assert.throws(() => checkFacilities([{ ...lounge, hours: 'https://example.com/' }], airports), /hours/);
 });
 
 test('a transfer passenger can distinguish the transit hotel from the public capsule hotel in each Incheon terminal', () => {
