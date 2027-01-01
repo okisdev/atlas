@@ -1,3 +1,6 @@
+import { Failure } from '@okisdev/foundation';
+import { receive } from '@okisdev/foundation/service';
+import { catalog } from '../catalog.ts';
 import type { Cards } from 'atlas-pipeline/formats';
 
 interface Property {
@@ -127,9 +130,9 @@ export async function handleContacts(
   const route = /^\/dav\/([a-z]+)(?:\/(contacts)(?:\/(?:([a-z0-9-]+)\.vcf)?)?)?\/?$/.exec(pathname);
   if (!route) return reply(404, 'Not found');
   const [, name, collection, id] = route;
-  const asset = await assets.fetch(new Request(`${origin}/latest/contacts/cards.json`));
-  if (!asset.ok) return reply(503, 'Contacts are unavailable');
-  const { books, cards } = await asset.json<Cards>();
+  const directory = await catalog<Cards>(origin, 'contacts/cards.json', assets).catch(() => undefined);
+  if (!directory) return reply(503, 'Contacts are unavailable');
+  const { books, cards } = directory;
   if (!Object.hasOwn(books, name)) return reply(404, 'Not found');
   const book = books[name];
   const members = new Set(book.ids);
@@ -144,9 +147,15 @@ export async function handleContacts(
     return reply(200, method === 'HEAD' ? null : card, headers);
   }
 
-  if (Number(request.headers.get('Content-Length') ?? 0) > MAX_BODY) return reply(413, 'Request is too large');
-  const xml = await request.text();
-  if (xml.length > MAX_BODY) return reply(413, 'Request is too large');
+  let xml: string;
+  try {
+    xml = new TextDecoder().decode(await receive(request, { limit: MAX_BODY, within: 10_000, signal: request.signal }));
+  } catch (error) {
+    const { kind } = Failure.from(error);
+    if (kind === 'too_large') return reply(413, 'Request is too large');
+    if (kind === 'timeout') return reply(408, 'Request timed out');
+    return reply(400, 'Invalid request body');
+  }
   const requested = requestedProperties(xml);
 
   if (method === 'REPORT') {

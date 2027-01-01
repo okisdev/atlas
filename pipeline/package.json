@@ -12,6 +12,7 @@
     "./tables": "./src/networks/tables.ts"
   },
   "dependencies": {
+    "@okisdev/foundation": "catalog:",
     "@resvg/resvg-js": "2.6.2",
     "libphonenumber-js": "1.13.19",
     "opencc-js": "1.4.2"

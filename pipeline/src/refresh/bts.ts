@@ -1,7 +1,8 @@
-import { execFileSync } from 'node:child_process';
-import { mkdtempSync, rmSync, writeFileSync } from 'node:fs';
+import { program, replace } from '@okisdev/foundation/node';
+import { mkdtempSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
+import { request } from '@okisdev/foundation';
 import type { Airline, Airport, FlightFeed, Subjects } from '../formats.ts';
 import { readTable } from './airports.ts';
 
@@ -64,31 +65,34 @@ export function flightsOf(csv: string, start: string, airlines: Carrier[], airpo
 export async function refreshUS({ airlines, airports }: Pick<Subjects, 'airlines' | 'airports'>): Promise<FlightFeed> {
   const headers = { 'user-agent': 'Mozilla/5.0' };
   const signal = AbortSignal.timeout(60_000);
-  const page = await fetch(table, { headers, signal });
-  if (!page.ok) throw new Error(`${table}: HTTP ${page.status}`);
-  const { body, start, end } = requestFor(await page.text());
+  const page = await request(table, { headers, signal, within: 60_000, limit: 4 * 1024 * 1024 });
+  const { body, start, end } = requestFor(page.text());
   const cookie = page.headers
     .getSetCookie()
     .map((value) => value.split(';')[0])
     .join('; ');
-  const response = await fetch(table, {
+  const response = await request(table, {
+    within: 60_000,
+    limit: 16 * 1024 * 1024,
+    redirects: 'refuse',
     method: 'POST',
     body,
     headers: { ...headers, cookie, referer: table },
     signal,
   });
-  if (!response.ok || !response.headers.get('content-type')?.includes('application/zip'))
+  if (!response.headers.get('content-type')?.includes('application/zip'))
     throw new Error(`BTS download failed: HTTP ${response.status} ${response.headers.get('content-type')}`);
-  const archive = await response.bytes();
+  const archive = response.body;
   const scratch = mkdtempSync(join(tmpdir(), 'atlas-bts-'));
   try {
-    writeFileSync(join(scratch, 'segments.zip'), archive);
-    const csv = execFileSync('unzip', ['-p', 'segments.zip', 'T_T100I_SEGMENT_ALL_CARRIER.csv'], {
-      cwd: scratch,
-      encoding: 'utf8',
-      maxBuffer: 1 << 24,
-      timeout: 30_000,
-    });
+    await replace(join(scratch, 'segments.zip'), archive);
+    const csv = (
+      await program('unzip', ['-p', 'segments.zip', 'T_T100I_SEGMENT_ALL_CARRIER.csv'], {
+        directory: scratch,
+        limit: 1 << 24,
+        within: 30_000,
+      })
+    ).text();
     const flights = flightsOf(csv, start, airlines, airports);
     if (flights.length < 1000) throw new Error(`${start}: only ${flights.length} BTS segments`);
     return { source: 'us', start, end, flights };

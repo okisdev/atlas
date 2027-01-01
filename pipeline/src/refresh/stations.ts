@@ -1,4 +1,5 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { replace } from '@okisdev/foundation/node';
+import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { isTerritory, readTerritories } from '../directory/territories.ts';
 import { validation } from '../directory/validation.ts';
@@ -303,7 +304,7 @@ if (import.meta.main) {
       .map(([item, entry]) => `  ${JSON.stringify(item.toLowerCase())}: ${JSON.stringify(entry)}`);
     if (!accept && before && Math.abs(lines.length - before) > before * largestChange)
       throw new Error(`${region}: ${before} became ${lines.length}. Pass --accept once that is confirmed.`);
-    writeFileSync(file, `{\n${lines.join(',\n')}\n}\n`);
+    await replace(file, `{\n${lines.join(',\n')}\n}\n`);
     console.log(`${region}: ${found.length} of ${known.length}${whole ? '' : ', metro only'}`);
   }
 }

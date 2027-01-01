@@ -1,9 +1,9 @@
-import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { program, replace } from '@okisdev/foundation/node';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { Converter } from 'opencc-js/cn2t';
-import { download } from '../download.ts';
+import { download, downloadTo } from '../download.ts';
 import type { Names } from '../formats.ts';
 import type { RawNumbers } from '../numbers/load.ts';
 import { data } from '../paths.ts';
@@ -87,8 +87,12 @@ if (import.meta.main) {
   const { tag_name: release }: { tag_name: string } = JSON.parse(String(await download(newest)));
   const folder = mkdtempSync(join(tmpdir(), 'numbers-'));
   try {
-    writeFileSync(join(folder, 'source.tar.gz'), await download(archive(release), 300_000));
-    execFileSync('tar', ['-xzf', 'source.tar.gz', '--strip-components=1'], { cwd: folder });
+    await downloadTo(archive(release), join(folder, 'source.tar.gz'));
+    await program('tar', ['-xzf', 'source.tar.gz', '--strip-components=1'], {
+      directory: folder,
+      within: 120_000,
+      limit: 64 * 1024,
+    });
     const read = (kind: string, language: string, code: string) => {
       const file = join(folder, 'resources', kind, language, `${code}.txt`);
       return existsSync(file) ? readPrefixes(readFileSync(file, 'utf8')) : undefined;
@@ -112,8 +116,8 @@ if (import.meta.main) {
       throw new Error(`${before} starts became ${total}. Pass --accept once that is confirmed.`);
     rmSync(root, { recursive: true, force: true });
     mkdirSync(root, { recursive: true });
-    for (const [code, numbers] of files) writeFileSync(join(root, `${code}.json`), fileText(numbers));
-    writeFileSync(version, `${JSON.stringify({ release, total }, null, 2)}\n`);
+    for (const [code, numbers] of files) await replace(join(root, `${code}.json`), fileText(numbers));
+    await replace(version, `${JSON.stringify({ release, total }, null, 2)}\n`);
     console.log(`${release}: ${files.size} calling codes, ${total} starts`);
   } finally {
     rmSync(folder, { recursive: true, force: true });
