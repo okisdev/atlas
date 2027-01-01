@@ -1,3 +1,4 @@
+import { holds } from '../distance.ts';
 import { plainName } from '../networks/places.ts';
 import { digest } from '../networks/snapshot.ts';
 
@@ -17,18 +18,6 @@ interface Feature {
 export const boundaries =
   'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/ne_10m_admin_1_states_provinces.geojson';
 const reviewed = '22d0e3ad85eb3e27f17cabf8ba2d50e554fbc27a87796ff891d958185da62fb5';
-
-function holds(polygons: Ring[][], x: number, y: number) {
-  return polygons.some((rings) => {
-    let inside = false;
-    for (const ring of rings)
-      for (let i = 0, j = ring.length - 1; i < ring.length; j = i++) {
-        const [[ax, ay], [bx, by]] = [ring[i], ring[j]];
-        if (ay > y !== by > y && x < ((bx - ax) * (y - ay)) / (by - ay) + ax) inside = !inside;
-      }
-    return inside;
-  });
-}
 
 /** Finds the code of ISO 3166-2, without its country, for a point. A point off a simplified coast goes by the name of its state. */
 export function subdivisionReader(features: Feature[]) {

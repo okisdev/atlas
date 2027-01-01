@@ -22,6 +22,7 @@ main :is(a, button):focus-visible { outline: 2px solid color-mix(in srgb, var(--
 .map-choices { max-block-size: 50dvh; overflow-y: auto; padding: 0; list-style: none; }
 .map-choices button { appearance: none; color: inherit; font: inherit; border: 0; background: none; cursor: pointer; }
 .map-choices button:is(:hover, :focus-visible) { background: var(--fill-hover); }
+main .nearby-retry { position: absolute; inset-block-start: 62px; inset-inline-start: 50%; translate: -50% 0; padding: 8px 12px; background: var(--color-surface-float); color: var(--color-fg); box-shadow: var(--shadow); border-radius: 10px; white-space: nowrap; }
 .missing { position: absolute; inset-block-start: 30%; inset-inline: 24px; display: grid; justify-items: center; }
 
 .top { position: absolute; inset-block-start: 0; inset-inline: 0; display: flex; align-items: center; gap: 16px; block-size: 56px; padding-inline: 24px; color: var(--color-fg-3); background: linear-gradient(light-dark(#e9ecef, #101012) 40%, transparent); pointer-events: none; }

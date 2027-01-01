@@ -1,21 +1,12 @@
-import type { Hotel, PageCity, Station } from 'atlas-pipeline/formats';
+import type { MapPoint as DirectoryPoint, PageCity } from 'atlas-pipeline/formats';
+import type { AccessPoint } from '../access.ts';
 import type { Route } from './route.ts';
 
-export interface Viewport {
-  west: number;
-  south: number;
-  east: number;
-  north: number;
-  zoom: number;
-}
-
-export interface MapPoint extends Pick<Hotel, 'id' | 'region' | 'position' | 'name' | 'zh' | 'zhHant'> {
-  type: Station['type'] | 'hotel' | 'store' | 'hospital' | 'university';
-  brand?: string;
-  near?: true;
-}
+export type { Viewport } from 'atlas-pipeline/formats';
+export type MapPoint = Omit<DirectoryPoint, 'type'> & { type: DirectoryPoint['type'] | AccessPoint['kind'] };
 
 export function pointRoute({ type, region, brand, id }: MapPoint): Route {
+  if (type === 'entrance' || type === 'gate' || type === 'facility') return { place: region, access: id };
   if (type === 'hotel' || type === 'store') return { place: region, id: brand, [type]: id };
   if (type === 'hospital' || type === 'university') return { place: region, [type]: id };
   return { place: region, station: id };

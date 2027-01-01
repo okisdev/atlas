@@ -6,14 +6,49 @@ import { placeName } from './directory.ts';
 import { useWords } from './language.ts';
 import { Sign } from './mark.tsx';
 import { None } from './none.tsx';
-import { AreaRow, CityRow, Head, PlaceRow, type Shared } from './panel.tsx';
+import { signs } from './map-signs.tsx';
+import { pointRoute, pointKey, type MapPoint } from './points.ts';
+import { Go, AreaRow, CityRow, Head, PlaceRow, type Shared } from './panel.tsx';
 import { useMore } from './stores.tsx';
 
 export function useAreas(region?: string) {
   return useAsked(region && areaRegions.has(region) ? region : undefined, readAreas);
 }
 
-export function AreaCard({ route, directory, go, areas }: Shared & { areas: Asked<AreaFile> }) {
+function Places({ title, points, go }: Pick<Shared, 'go'> & { title: string; points: MapPoint[] }) {
+  const words = useWords();
+  const { shown, more } = useMore(points.length);
+  return (
+    <details>
+      <summary>
+        {title} · {points.length.toLocaleString(words.tag)}
+      </summary>
+      <ul className="rows">
+        {points.slice(0, shown).map((p) => {
+          const Icon = signs[p.type];
+          return (
+            <li key={pointKey(p)}>
+              <Go go={go} to={pointRoute(p)}>
+                <i aria-hidden>
+                  <Icon />
+                </i>
+                <b>{p[words.field] ?? p.name}</b>
+              </Go>
+            </li>
+          );
+        })}
+        {more && <li>{more}</li>}
+      </ul>
+    </details>
+  );
+}
+export function AreaCard({
+  route,
+  directory,
+  go,
+  areas,
+  points,
+}: Shared & { areas: Asked<AreaFile>; points?: MapPoint[] }) {
   const words = useWords();
   const { place, area } = route;
   const { value } = areas;
@@ -28,6 +63,22 @@ export function AreaCard({ route, directory, go, areas }: Shared & { areas: Aske
   const rows = [...list, ...cities].sort((a, b) => a[words.field].localeCompare(b[words.field], words.tag));
   const { shown, more } = useMore(rows.length);
   const supported = place && areaRegions.has(place);
+  const groups =
+    points &&
+    Map.groupBy(points, ({ type }) => {
+      switch (type) {
+        case 'university':
+          return words.organization.universities;
+        case 'hospital':
+          return words.organization.hospitals;
+        case 'hotel':
+          return words.kind.stay;
+        case 'store':
+          return words.outlets;
+        default:
+          return words.station;
+      }
+    });
   const title = current?.[words.field] ?? (all && value ? (district ? words.districts : words.divisions) : words.areas);
   return (
     <>
@@ -48,6 +99,13 @@ export function AreaCard({ route, directory, go, areas }: Shared & { areas: Aske
         <Waiting {...areas} />
       ) : (
         <>
+          {groups && (
+            <section className="guide">
+              {[...groups].map(([label, items]) => (
+                <Places key={label} title={label} points={items} go={go} />
+              ))}
+            </section>
+          )}
           {!rows.length && <None>{words.empty}</None>}
           <ul className="rows">
             {rows
