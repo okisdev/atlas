@@ -493,3 +493,39 @@ export interface RailSchedule {
   days: RailFeed['days'];
   numbers: Record<string, string[]>;
 }
+export type RailPoint = [number, number];
+export interface RailLine extends Names {
+  id: string;
+  kind: 'high-speed' | 'conventional' | 'intercity' | 'suburban';
+  ref?: string;
+  stops: string[];
+  distance: number;
+}
+export interface RailTrack {
+  id: number;
+  name?: string;
+  kind: RailLine['kind'];
+  lines: string[];
+  service?: string;
+  usage?: string;
+  speed?: string;
+  electrified?: string;
+  nodes: [number, number][];
+  path: RailPoint[];
+}
+export interface RailFacility extends Names {
+  id: number;
+  type: string;
+  code: string;
+  position: RailPoint;
+}
+export interface RailNetwork {
+  source: string;
+  date: string;
+  lines: RailLine[];
+  cells: { file: string; frame: [number, number, number, number]; total: number }[];
+  tracks: number;
+  facilities: number;
+  vertices: number;
+}
+export type RailOverview = [lineId: string, paths: RailPoint[][]][];

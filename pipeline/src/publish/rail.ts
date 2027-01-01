@@ -116,5 +116,12 @@ export function railFiles(directory: Station[], cities: PageCity[]) {
     'catalog/rail/editions.json',
     JSON.stringify({ agency: 'CR', timezone: 'Asia/Shanghai', editions } satisfies RailIndex),
   );
+  const folder = join(data, 'generated', 'rail-network');
+  for (const file of readdirSync(folder).sort()) {
+    if (!/^[a-z]+(-[0-9]+)?\.json\.gz$/.test(file)) throw new Error('Unexpected railway layer file: ' + file);
+    const content = gunzipSync(readFileSync(join(folder, file)), { maxOutputLength: 14 * 1024 * 1024 });
+    files.set('catalog/rail/' + file.slice(0, -3), content.toString());
+  }
+  if (!files.has('catalog/rail/network.json')) throw new Error('Missing railway network');
   return files;
 }

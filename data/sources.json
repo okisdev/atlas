@@ -1,5 +1,12 @@
 [
   {
+    "name": "China rail infrastructure, Geofabrik and OpenStreetMap contributors",
+    "url": "https://www.openstreetmap.org/copyright",
+    "license": "© OpenStreetMap contributors, Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/.",
+    "use": "Independent railway track, infrastructure, line and inferred path data in catalog/rail. Geometry simplified for display. The complete derived track layer and junction references are available as the cells listed in catalog/rail/network.json.",
+    "reads": ["https://download.geofabrik.de/asia/china/"]
+  },
+  {
     "name": "Chinese Railway GTFS, Jeremy Gao (wensimehrp)",
     "url": "https://github.com/wensimehrp/chinese-railway-gtfs/releases",
     "license": "Timetables CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Station positions © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright.",
