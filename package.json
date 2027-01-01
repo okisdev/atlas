@@ -4,6 +4,7 @@
   "type": "module",
   "scripts": {
     "build": "node pipeline/src/build.ts",
+    "check:rail": "node pipeline/src/publish/check-rail.ts",
     "check": "node pipeline/src/build.ts --check",
     "test": "node --test",
     "typecheck": "vp check --no-fmt --no-lint",
@@ -15,6 +16,7 @@
     "refresh:organizations": "node pipeline/src/refresh/organizations.ts",
     "refresh:stations": "node pipeline/src/refresh/stations.ts",
     "refresh:stores": "node pipeline/src/refresh/stores.ts",
+    "refresh:rail:latest": "node pipeline/src/refresh/rail-release.ts",
     "refresh:rail": "node pipeline/src/refresh/rail.ts",
     "refresh:flights": "node pipeline/src/refresh/flights.ts",
     "review:carriers": "node pipeline/src/refresh/carriers.ts",
