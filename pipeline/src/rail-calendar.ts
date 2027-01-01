@@ -1,11 +1,9 @@
+import { serviceDay as railDay } from './service-day.ts';
+export { serviceDay as railDay, serviceClock as railClock } from './service-day.ts';
 import type { RailEdition, RailFeed, RailTrip } from './formats.ts';
 
 type Calendar = Pick<RailFeed, 'trips' | 'days'>;
 const minutesPerDay = 1440;
-
-export function railDay(date: string, offset: number) {
-  return new Date(Date.parse(date) + offset * 86_400_000).toISOString().slice(0, 10);
-}
 
 /** Midnight on the requested date is measured in minutes from the trip's origin day. */
 export function* railRunsOn({ trips, days }: Calendar, date: string) {
@@ -66,16 +64,6 @@ export function railShard(value: string) {
   let n = 0;
   for (const ch of value) n = (31 * n + ch.charCodeAt(0)) >>> 0;
   return String(n % 32);
-}
-
-export function railClock(minutes: number) {
-  const day = Math.floor(minutes / 1440);
-  return (
-    String(Math.floor(minutes / 60) % 24).padStart(2, '0') +
-    ':' +
-    String(minutes % 60).padStart(2, '0') +
-    (day ? ' +' + day : '')
-  );
 }
 
 export function editionOn(editions: RailEdition[], day: string) {
