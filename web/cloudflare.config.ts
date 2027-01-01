@@ -12,6 +12,7 @@ export default defineConfig({
     assets: { runWorkerFirst: ['/latest/*', '/assets/*'] },
     env: {
       ASSETS: bindings.assets(),
+      GROUND: bindings.r2({ name: 'atlas-ground' }),
       /* A phone that reads every card of an address book one by one stays below it. */
       LIMITER: bindings.rateLimit({ namespace: '7301', simple: { limit: 300, period: 60 } }),
     },

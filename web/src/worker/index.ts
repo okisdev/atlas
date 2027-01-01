@@ -5,6 +5,7 @@ import { LICENSE } from './license.ts';
 import { isWithinLimit } from './limit.ts';
 import { handleLookup, isLookupPath } from './lookup.ts';
 import { SECURITY_PATH, securityText } from './security.ts';
+import { handleTile } from './tiles.ts';
 
 type Env = InferEnv<typeof config.worker>;
 
@@ -42,7 +43,7 @@ function errorResponse(method: string, status: keyof typeof MESSAGES): Response 
   return new Response(method === 'HEAD' ? null : MESSAGES[status], { status, headers });
 }
 
-async function answer(request: Request, env: Env): Promise<Response> {
+async function answer(request: Request, env: Env, context: ExecutionContext): Promise<Response> {
   const { method } = request;
   const { pathname } = new URL(request.url);
   const contacts = isContactsPath(request.url);
@@ -51,6 +52,7 @@ async function answer(request: Request, env: Env): Promise<Response> {
   if (contacts) return handleContacts(request, env.ASSETS);
   if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
 
+  if (pathname.startsWith('/tiles/')) return handleTile(request, env.GROUND, context);
   if (isLookupPath(pathname)) return handleLookup(request, env.ASSETS);
   if (pathname === SECURITY_PATH)
     return new Response(method === 'HEAD' ? null : securityText(), {
@@ -84,8 +86,8 @@ async function answer(request: Request, env: Env): Promise<Response> {
 }
 
 export default {
-  async fetch(request, env) {
-    const response = await answer(request, env);
+  async fetch(request, env, context) {
+    const response = await answer(request, env, context);
     response.headers.set('Strict-Transport-Security', 'max-age=31536000');
     response.headers.set('X-Content-Type-Options', 'nosniff');
     return response;
