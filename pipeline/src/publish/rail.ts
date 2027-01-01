@@ -3,7 +3,8 @@ import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { isDate } from '../directory/validation.ts';
 import { railStations } from '../rail-stations.ts';
-import type { RailFeed, Station, PageCity } from '../formats.ts';
+import { railDay, railShard } from '../rail-calendar.ts';
+import type { RailFeed, Station, PageCity, RailStation, RailTrip, RailSchedule, RailIndex } from '../formats.ts';
 import { data } from '../paths.ts';
 
 export function railFeeds() {
@@ -31,9 +32,48 @@ export function railFeeds() {
   });
 }
 
+function timetable(files: Map<string, string>, feed: RailFeed, stations: RailStation[], from: string, until: string) {
+  const dir = 'catalog/rail/' + feed.version + '/';
+  const numbers: Record<string, string[]> = {};
+  const days: RailFeed['days'] = {};
+  for (const [service, values] of Object.entries(feed.days))
+    days[service] = values.filter((d) => d >= from && d <= until);
+  const stationIds = new Map(stations.flatMap((station) => station.codes.map((code) => [code, station.id] as const)));
+  const boards = new Map<string, RailTrip[]>();
+  for (const trip of feed.trips) {
+    for (const name of new Set(trip.numbers)) (numbers[name] ??= []).push(trip.id);
+    const shards = new Set(trip.stops.map(([code]) => railShard(stationIds.get(code)!)));
+    for (const shard of shards) {
+      const group = boards.get(shard) ?? [];
+      group.push(trip);
+      boards.set(shard, group);
+    }
+  }
+  for (const [part, groups] of [
+    ['board', boards],
+    ['train', Map.groupBy(feed.trips, (t) => railShard(t.id))],
+  ] as const) {
+    for (const [name, trips] of groups) files.set(dir + part + '-' + name + '.json', JSON.stringify(trips));
+  }
+  files.set(dir + 'schedule.json', JSON.stringify({ version: feed.version, numbers, days } satisfies RailSchedule));
+}
+
+// The national renumbering took effect before the first January feed was published.
+function begins(feed: RailFeed) {
+  if (feed.version === '2026-12-20') return feed.start;
+  if (feed.version === '2027-01-01') return '2026-12-28';
+  return feed.version;
+}
+
 export function railFiles(directory: Station[], cities: PageCity[]) {
   const files = new Map<string, string>();
-  const editions = railFeeds().map(({ trips, stops, days, rejected, ...source }) => {
+  const feeds = railFeeds();
+  const editions = feeds.map((feed, index) => {
+    const { trips, stops, days, rejected, ...source } = feed;
+    const from = begins(feed);
+    const limit = index ? railDay(begins(feeds[index - 1]), -1) : source.end;
+    const until = limit < source.end ? limit : source.end;
+    if (from > until || from < source.start) throw new Error('Overlapping railway editions');
     const codes = new Set(stops.map((s) => s.code));
     const stations = railStations(stops, directory, cities);
     const published = stations.flatMap((s) => s.codes);
@@ -60,8 +100,11 @@ export function railFiles(directory: Station[], cities: PageCity[]) {
       )
         throw new Error(`Invalid timetable for ${trip.id}`);
     }
+    timetable(files, feed, stations, from, until);
     return {
       ...source,
+      from,
+      until,
       stops: stops.length,
       located: stops.filter((s) => s.position).length,
       trips: trips.length,
@@ -69,6 +112,9 @@ export function railFiles(directory: Station[], cities: PageCity[]) {
       excluded: rejected.length,
     };
   });
-  files.set('catalog/rail/editions.json', JSON.stringify({ agency: 'CR', timezone: 'Asia/Shanghai', editions }));
+  files.set(
+    'catalog/rail/editions.json',
+    JSON.stringify({ agency: 'CR', timezone: 'Asia/Shanghai', editions } satisfies RailIndex),
+  );
   return files;
 }
