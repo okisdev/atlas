@@ -129,7 +129,7 @@ function History({ airframe, directory, go, route }: Shared & { airframe: Airfra
   return (
     <>
       <Head
-        title={airframe.name ?? at.registration ?? airframe.registrations.at(-1)!.registration}
+        title={airframe.name ?? at.registration ?? type?.name ?? airframe.aircraftType}
         mark={
           <Sign>
             <PlaneIcon />

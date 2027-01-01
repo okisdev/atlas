@@ -157,6 +157,9 @@ test('through flights follow stop order in either direction and match leading ze
   );
   assert.equal(connectionOf(find('CX564'), 'KIX-TPE')?.code, 'TPE-KIX');
   assert.equal(connectionOf(find('CX564'), 'TPE-XXX'), undefined);
+  const both = find('CX564');
+  both.pairs.push(...find('CX565').pairs);
+  for (const pair of both.pairs) assert.equal(connectionOf(both, pair.code), pair);
   assert.deepEqual(find('CX8').legs, [{ from: 'HKG', to: 'TPE' }]);
   assert.deepEqual(
     find('JL7054', 'jal').airlines.map((b) => b.id),

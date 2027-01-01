@@ -117,4 +117,4 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
 export type Network = ReturnType<typeof networkOf>;
 
 export const connectionOf = (network: Network | undefined, code: string | undefined) =>
-  network?.pairs.find((p) => p.code === code || p.to.iata + '-' + p.from.iata === code);
+  network?.pairs.find((p) => p.code === code) ?? network?.pairs.find((p) => p.to.iata + '-' + p.from.iata === code);
