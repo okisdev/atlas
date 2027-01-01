@@ -89,6 +89,14 @@ function entrances(region, rows) {
     rows.filter((r) => r.tags?.railway === 'station').map((r) => [r.type + r.id, r.tags.wikidata]),
   );
   const parents = new Map();
+  const stopAreas = new Map(
+    region === 'hk'
+      ? [
+          [13530024, 'hk-suw'],
+          [13530025, 'hk-tkw'],
+        ]
+      : [],
+  );
   for (const area of rows.filter((r) => r.type === 'relation' && r.tags?.public_transport === 'stop_area')) {
     const stations = [area.tags.wikidata, ...area.members.map((m) => claims.get(m.type + m.ref))].flatMap(
       (q) => byQid.get(q) ?? [],
@@ -97,6 +105,8 @@ function entrances(region, rows) {
       if (m.type !== 'node') continue;
       const ids = parents.get(m.ref) ?? new Set();
       for (const s of stations) ids.add(s.id);
+      const named = stopAreas.get(area.id);
+      if (named) ids.add(named);
       parents.set(m.ref, ids);
     }
   }
