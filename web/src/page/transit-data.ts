@@ -214,7 +214,7 @@ export function useCityTransit(r: Route, view?: Viewport) {
   const net = network.value;
   const pattern = net?.patterns.find((p) => p.id === r.pattern);
   const { stop, to } = tripStops(net, r);
-  const exits = useAsked(region === 'sg' && stop && !stop.road ? region : undefined, files.exits);
+  const exits = useAsked(stop && !stop.road ? region : undefined, files.exits);
   const entry = r.exit && exits.value?.find(([id, ref]) => id === r.stop && ref === r.exit);
   const times = useAsked(region === 'sg' && (stop || pattern) ? region : undefined, files.times);
   const volume = useAsked(region === 'sg' && r.layer === 'volume' ? region : undefined, files.volume);

@@ -1,3 +1,4 @@
+import { Indoors } from './indoor.tsx';
 import { HKTrains, RailUpdates } from './hk-trains.tsx';
 import type { TransitNetwork, TransitPattern, TransitTimes, BoardingPoint } from 'atlas-pipeline/formats';
 import { kilometers } from 'atlas-pipeline/distance';
@@ -516,6 +517,9 @@ function Board(props: Props) {
         <Volume {...props} />
       ) : (
         <>
+          {net.region === 'hk' && stop.arrivalCode && /^[A-Z]/.test(stop.arrivalCode) && (
+            <Indoors key={id + route.exit} station={id} exit={route.exit} />
+          )}
           {net.region === 'hk' && <HKTrains key={id} stop={stop} net={net} />}
           {stop.special && <p className="rail-note">{l.special}</p>}{' '}
           {!stop.special && <StationSearch net={net} route={route} go={go} />}

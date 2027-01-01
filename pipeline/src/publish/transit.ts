@@ -3,6 +3,7 @@ import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import type {
   Station,
+  StationPlan,
   TransitNetwork,
   HongKongFares,
   TransitExit,
@@ -210,6 +211,26 @@ function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
     )
       throw new Error('Incomplete fare matrix ' + group);
   }
+  const plans = read<Record<string, StationPlan>>('indoor');
+  if (Object.keys(plans).length !== 98) throw new Error('Incomplete floor plans');
+  for (const [key, plan] of Object.entries(plans)) {
+    if (!/^hk-[a-z]{3}$/.test(key) || !points[key] || plan.station !== key || !plan.floors.length)
+      throw new Error('Invalid plan ' + key);
+    for (const f of plan.floors) {
+      if (
+        !Number.isInteger(f.ordinal) ||
+        !f.rings.length ||
+        [...f.units, ...f.rings].some((r) => r.length < 4 || !r.every(insideHK)) ||
+        f.facilities.some((a) => !insideHK(a.point) || !Number.isFinite(a.point[2]))
+      )
+        throw new Error('Invalid floor ' + key);
+    }
+    save('indoor/' + key, plan);
+  }
+  const exits = read<TransitExit[]>('exits');
+  for (const [id, ref, pos] of exits)
+    if (!Object.hasOwn(plans, id) || !ref || !insideHK(pos)) throw new Error('Unknown exit ' + ref);
+  save('exits', exits);
   save('fares', prices);
   save('rail', rail);
   save('network', net);

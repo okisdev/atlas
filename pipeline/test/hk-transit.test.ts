@@ -47,3 +47,17 @@ test('the public arrival allowlist matches every rail boarding point', () => {
   );
   assert.deepEqual(entries.sort(), JSON.parse(readFileSync(data + '/generated/transit/hk/boards.json', 'utf8')));
 });
+
+test('indoor files keep ground exits separate from same name concourse points', () => {
+  const plans = read<Record<string, import('../src/formats.ts').StationPlan>>('indoor');
+  const exits = read<import('../src/formats.ts').TransitExit[]>('exits');
+  assert.equal(Object.keys(plans).length, 98);
+  assert.equal(Object.values(plans).flatMap((p) => p.floors).length, 678);
+  const suw = plans['hk-suw'];
+  assert.equal(suw.floors.length, 6);
+  const a = suw.floors.flatMap((f) => f.facilities).filter((p) => p.ref === 'A');
+  assert.equal(a.length, 2);
+  const [, , pos] = exits.find(([s, k]) => s === 'hk-suw' && k === 'A')!;
+  assert.deepEqual(pos, a.find((p) => p.point[2] > 0)!.point.slice(0, 2));
+  assert.equal(new Set(exits.map(([s, k]) => s + '/' + k)).size, exits.length);
+});

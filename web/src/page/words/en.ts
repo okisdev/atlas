@@ -36,6 +36,9 @@ export const en = {
   overview: 'Street detail unavailable here',
   tileRetry: 'Retry map tiles',
   transit: {
+    indoor: 'Station map',
+    floor: 'Floor',
+
     fare: 'Station fare',
     baseFare: 'Published base fare. Transfers and discounts may change the amount.',
     noFare: 'No published through fare',

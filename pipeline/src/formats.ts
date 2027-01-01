@@ -639,3 +639,25 @@ export interface TransitStatus {
 }
 export type FareGroup = 'rail' | 'airport' | 'light';
 export type HongKongFares = Record<FareGroup, { pairs: Record<string, number>; rates: (number | null)[][] }>;
+
+export interface IndoorFeature {
+  name: string;
+  zh: string;
+  zhHant: string;
+  kind: string;
+  point: [number, number, number];
+  ref?: string;
+}
+export interface StationPlan {
+  station: string;
+  asOf: string;
+  floors: {
+    name: string;
+    zh: string;
+    zhHant: string;
+    ordinal: number;
+    rings: [number, number][][];
+    units: [number, number][][];
+    facilities: IndoorFeature[];
+  }[];
+}

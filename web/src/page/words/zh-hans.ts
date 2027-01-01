@@ -28,6 +28,9 @@ export const zhHans: Words = {
   overview: '这里暂未覆盖街道详图',
   tileRetry: '重新加载底图',
   transit: {
+    indoor: '站内地图',
+    floor: '楼层',
+
     fare: '站间票价',
     baseFare: '官方基础票价，换乘和优惠可能影响实付金额。',
     noFare: '未提供联程票价',
