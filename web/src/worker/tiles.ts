@@ -1,10 +1,11 @@
-import { call } from '@okisdev/foundation';
+import { streets } from 'atlas-pipeline/tile-archive';
+import { call, request as fetchAsset } from '@okisdev/foundation';
 import { PMTiles, ResolvedValueCache } from 'pmtiles';
 import { tileAt } from '../tiles.ts';
 
 const directories = new ResolvedValueCache(64);
 
-export async function handleTile(request: Request, bucket: R2Bucket, context: ExecutionContext) {
+export async function handleTile(request: Request, bucket: R2Bucket, context: ExecutionContext, assets?: Fetcher) {
   const url = new URL(request.url);
   const tile = tileAt(url.pathname);
   if (!tile) return new Response(null, { status: 404 });
@@ -22,6 +23,32 @@ export async function handleTile(request: Request, bucket: R2Bucket, context: Ex
           async getBytes(offset, length) {
             signal.throwIfAborted();
             if (length > 1024 * 1024) throw new Error('Map range too large');
+            if (key === streets.key) {
+              if (!assets || offset < 0 || offset + length > streets.bytes) throw new Error('Invalid archive range');
+              const data = new Uint8Array(length);
+              let written = 0;
+              while (written < length) {
+                const pos = offset + written;
+                const index = Math.floor(pos / streets.chunk);
+                const part = await fetchAsset(new URL('/latest/' + streets.file(index), url.origin), {
+                  within: 5000,
+                  limit: streets.chunk,
+                  redirects: 'refuse',
+                  signal,
+                  fetch: (req) => assets.fetch(req),
+                });
+                if (
+                  part.status !== 200 ||
+                  part.body.length !== Math.min(streets.chunk, streets.bytes - index * streets.chunk)
+                )
+                  throw new Error('Incomplete street map part');
+                const start = pos % streets.chunk;
+                const slice = part.body.subarray(start, start + length - written);
+                data.set(slice, written);
+                written += slice.length;
+              }
+              return { data: data.buffer, etag: streets.digest };
+            }
             const part = await bucket.get(key, { range: { offset, length } });
             if (!part) throw new Error('Missing regional map');
             const data = await part.arrayBuffer();
