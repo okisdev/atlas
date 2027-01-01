@@ -4,6 +4,7 @@ import type { Hit } from '../search/hit.ts';
 import { createSearch, ranked } from '../search/index.ts';
 import { isAddress, type Live, liveReader } from '../search/live.ts';
 import { institutionsAt, organizationNames, readNumberTable, readTable, stationNames } from '../search/read.ts';
+import { railHits, trainPattern } from '../search/rail.ts';
 import { isQuery } from '../search/text.ts';
 
 export interface Found {
@@ -26,7 +27,7 @@ export function useFound(directory: Directory | undefined, query: string): Found
   const read = useMemo(
     () =>
       directory &&
-      liveReader(directory, { readTable, readNumberTable, institutionsAt, organizationNames, stationNames }),
+      liveReader(directory, { readTable, readNumberTable, institutionsAt, organizationNames, stationNames, railHits }),
     [directory],
   );
   const known = useMemo(() => (search && isQuery(text) ? search(text) : NONE), [search, text]);
@@ -46,13 +47,15 @@ export function useFound(directory: Directory | undefined, query: string): Found
   const settled = !ask || answer?.ask === ask;
   /* An address reads as a name too, `99.9` as one with 99 in it, so nothing stands in for the answer of its file. */
   const address = Boolean(ask) && isAddress(text);
-  const pending = !settled && (!known.length || address);
+  const train = !settled && trainPattern.test(text.trim());
+  const pending = !settled && (!known.length || address || train);
   /* Until then the answer to an earlier text fills in. */
   const live = ask && (settled || pending) ? answer?.live : undefined;
   const hits = useMemo(() => {
+    if (train) return NONE;
     if (Array.isArray(live) && live.length) return ranked([...live, ...known]);
     return address && live !== 'wide' ? NONE : known;
-  }, [live, known, address]);
+  }, [live, known, address, train]);
   if (!directory || !isQuery(text)) return undefined;
   const state = hits.length ? undefined : pending ? 'looking' : typeof live === 'string' ? live : undefined;
   const retry = () => {

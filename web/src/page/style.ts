@@ -1,6 +1,7 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from 'maplibre-gl';
 import { edition, firstZoom, lastZoom } from '../tiles.ts';
 import { localLayers, localName } from './basemap.ts';
+import { railLayers } from './rail-map.ts';
 import { areaLayers } from './area-map.ts';
 import type { Words } from './words/en.ts';
 
@@ -57,6 +58,10 @@ export function labelsOf({ field, stack }: Words): [layer: string, property: 'te
     ['street-name', 'text-font', stack],
     ['neighbourhood', 'text-field', localName({ field })],
     ['neighbourhood', 'text-font', stack],
+    ['rail-hub-name', 'text-field', name],
+    ['rail-hub-name', 'text-font', stack],
+    ['rail-call-name', 'text-field', name],
+    ['rail-call-name', 'text-font', stack],
     ['point-name', 'text-field', name],
     ['point-name', 'text-font', stack],
     ['point-cluster', 'text-font', stack],
@@ -101,6 +106,7 @@ export function styleOf(
   const endpoint: ExpressionSpecification = ['==', ['geometry-type'], 'Point'];
   const water: ExpressionSpecification = ['interpolate', ['linear'], ['zoom'], 5, palette.water, 9, palette.coast];
   const transitColor: ExpressionSpecification = ['coalesce', ['get', 'color'], palette.accent];
+  const rail = railLayers(palette === DARK, words);
   const layers: LayerSpecification[] = [
     { id: 'water', type: 'background', paint: { 'background-color': water } },
     {
@@ -201,6 +207,7 @@ export function styleOf(
         'circle-radius': ['case', state('on'), 4, 1.75],
       },
     },
+    ...rail.filter((l) => 'source' in l && l.source === 'railways'),
     ...areaLayers(palette, words),
     {
       id: 'town',
@@ -434,6 +441,7 @@ export function styleOf(
       },
       paint: { 'text-color': ['case', bright, palette.accent, palette.ink], ...halo },
     },
+    ...rail.filter((l) => 'source' in l && l.source === 'journey'),
   ];
   for (const layer of layers) {
     if (
@@ -468,6 +476,8 @@ export function styleOf(
         maxzoom: 5,
         promoteId: { territory: 'code' },
       },
+      railways: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
+      journey: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       areas: { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, promoteId: 'id' },
       places: { type: 'geojson', data: places, promoteId: 'code' },
       airports: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },

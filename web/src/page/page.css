@@ -191,3 +191,23 @@ header + .rows { margin-block-start: 8px; }
   /* Below the links, which take the whole width here. */
   .ui-toaster[data-y='top'] { margin-block-start: 44px; }
 }
+
+.rail-date, .rail-actions { display: flex; align-items: center; gap: 6px; margin-block: 11px 8px; flex-wrap: wrap; }
+.rail-date button, .rail-actions :is(a,button), .rail-date input, .rail-input { background: var(--fill-soft); display: flex; align-items: center; justify-content:center; min-height: 32px; padding: 5px 9px; border-radius: 8px; color:var(--color-fg); }
+.rail-date input, .rail-input { font:inherit; border:none; box-sizing:border-box; min-width:0; }
+.rail-date input { flex:1; max-width: 170px; font-variant-numeric: tabular-nums; }
+.rail-date button:disabled { opacity:.38; cursor:default; }
+.rail-input { width:100%; margin-block:10px 6px; font-size:16px; }
+.rail-actions, .rail-note, .rail-related { font-size:13px; color:var(--color-fg-2); }
+.rail-actions span { margin-inline-start:auto; }
+.rail-actions [aria-pressed="true"], .rail-filters [data-active] a { color:var(--color-fg); background:var(--fill-active); font-weight:600; }
+.rail-actions button:hover, .rail-date button:enabled:hover, .rail-actions a:hover { background: var(--fill-hover); }
+.rail-related summary { cursor:pointer; margin-block:8px; }
+.card .rail-note { margin-block:8px; }
+.rail-key { display:block; width:17px; height:3px; border-radius:3px; background:light-dark(#416b9c,#86a8d1); }
+.rail-key.high-speed { background:light-dark(#c64420,#f49566); }
+.rail-key.intercity { background:light-dark(#007f63,#61c9a2); }
+.rail-key.suburban { background:light-dark(#7c46ae,#c9a6fb); }
+.rail-gap { color:var(--color-fg-3); font-size:12px; margin-inline-start:10px; padding-inline-start:12px; border-inline-start:1px dashed var(--color-fg-3); }
+.rail-calls span { font-variant-numeric:tabular-nums; color:var(--color-fg-2); }
+@media(max-width:360px){.rail-calls a small {display:none}}
