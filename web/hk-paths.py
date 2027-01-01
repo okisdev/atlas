@@ -48,10 +48,20 @@ routes = {}
 ways = set()
 nodes = set()
 for r in o.FileProcessor(src, o.osm.RELATION).with_filter(
-    o.filter.TagFilter(("route", "subway"), ("route", "light_rail"))
+    o.filter.TagFilter(
+        ("route", "subway"),
+        ("route", "light_rail"),
+        ("route", "tram"),
+        ("route", "funicular"),
+    )
 ):
     ref = r.tags.get("ref")
-    if ref not in refs or "MTR" not in r.tags.get("operator", ""):
+    operator = r.tags.get("operator", "")
+    if "Hongkong Tramways" in operator:
+        ref = "tram"
+    elif "Peak Tramways" in operator:
+        ref = "funicular"
+    elif ref not in refs or "MTR" not in operator:
         continue
     path = [
         x.ref
@@ -134,6 +144,33 @@ for p in patterns:
             curve = path(graph, *ends)
             if curve:
                 shapes[key] = curve
+surface = read("surface")
+points.update(surface["points"])
+patterns.extend(surface["patterns"])
+for p in surface["patterns"]:
+    stops = p["stops"]
+    for mode, ws, ns in routes.values():
+        if mode != p["mode"] or len(stops) != len(ns):
+            continue
+        if (
+            mode == "funicular"
+            and dist(points[stops[0]]["position"], coords[ns[-1]]) < 90
+        ):
+            ns = ns[::-1]
+        gaps = [dist(points[key]["position"], coords[n]) for key, n in zip(stops, ns)]
+        if sum(g < 70 for g in gaps) < 0.8 * len(gaps):
+            continue
+        graph = defaultdict(set)
+        for way in ws:
+            for a, b in pairwise(segments[way]):
+                graph[a].add(b)
+                graph[b].add(a)
+        for i, (a, b) in enumerate(pairwise(ns)):
+            if max(gaps[i : i + 2]) > 90:
+                continue
+            curve = path(graph, a, b)
+            if curve:
+                shapes["/".join((p["line"], stops[i], stops[i + 1]))] = curve
 expected = {
     "/".join((p["line"], a, b)) for p in patterns for a, b in pairwise(p["stops"])
 }

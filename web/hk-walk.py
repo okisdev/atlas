@@ -52,6 +52,7 @@ def blocked(p):
 
 plans = read("indoor")
 points = read("points")
+points.update(read("surface")["points"])
 byname = {norm(p["zhHant"]): key for key, p in points.items() if key in plans}
 features = json.loads((src / "indoor.geojson").read_bytes())["features"]
 terms = {}

@@ -216,7 +216,8 @@ export function useCityTransit(r: Route, view?: Viewport) {
   const { stop, to } = tripStops(net, r);
   const exits = useAsked(stop && !stop.road ? region : undefined, files.exits);
   const entry = r.exit && exits.value?.find(([id, ref]) => id === r.stop && ref === r.exit);
-  const times = useAsked(region === 'sg' && (stop || pattern) ? region : undefined, files.times);
+  const surface = !!pattern?.baseFare || !!r.stop?.startsWith('td-');
+  const times = useAsked((region === 'sg' || surface) && (stop || pattern) ? region : undefined, files.times);
   const volume = useAsked(region === 'sg' && r.layer === 'volume' ? region : undefined, files.volume);
   const walks = useAsked(stop ? region : undefined, files.walk);
   const observations = useOperations(region === 'sg');
@@ -263,7 +264,13 @@ export function useCityTransit(r: Route, view?: Viewport) {
         .flatMap((id) => net.patterns.filter((p) => p.id === id));
     if (net.region === 'sg' && (r.layer === 'volume' || r.layer === 'bus')) return [];
     if (net.region === 'hk')
-      return net.patterns.filter((p) => (r.layer === 'light' ? p.mode === 'light-rail' : p.mode === 'metro'));
+      return net.patterns.filter((p) =>
+        r.layer === 'light'
+          ? p.mode === 'light-rail'
+          : r.layer === 'tram'
+            ? p.mode === 'tram' || p.mode === 'funicular'
+            : p.mode === 'metro',
+      );
     const seen = new Set<string>();
     return net.patterns
       .filter((p) => p.mode !== 'bus')
@@ -356,6 +363,7 @@ export function useCityTransit(r: Route, view?: Viewport) {
     entry,
     shapes,
     times,
+    surface,
     walks,
     to,
     plans,
