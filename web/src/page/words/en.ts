@@ -241,6 +241,7 @@ export const en = {
   data: {
     title: 'Data',
     brands: 'Brands',
+    cardNetworks: 'Card networks',
     carriers: 'Carriers',
     profiles: 'Aircraft and fleets',
     aircraftTypes: 'Aircraft types',

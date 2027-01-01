@@ -1,4 +1,5 @@
-import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { replace } from '@okisdev/foundation/node';
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { download } from '../download.ts';
 import type { Hotel } from '../formats.ts';
@@ -574,8 +575,8 @@ if (import.meta.main) {
   mkdirSync(root, { recursive: true });
   for (const brand of before.keys()) if (!all.has(brand)) rmSync(join(root, `${brand}.json`));
   for (const [brand, entries] of all) {
-    writeFileSync(join(root, `${brand}.json`), fileText(entries));
+    await replace(join(root, `${brand}.json`), fileText(entries));
     console.log(`${brand}: ${entries.length}`);
   }
-  writeFileSync(version, `${JSON.stringify({ crawls }, null, 2)}\n`);
+  await replace(version, `${JSON.stringify({ crawls }, null, 2)}\n`);
 }

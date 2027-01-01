@@ -100,8 +100,9 @@ export function buildArtifacts({
         : name === 'airports'
           ? upstreams.find((source) => source.name.startsWith('airportsdata,'))?.license
           : undefined;
+    const file = name.replace(/[A-Z]/g, (letter) => `-${letter.toLowerCase()}`);
     files.set(
-      `catalog/${name}.json`,
+      `catalog/${file}.json`,
       json({ notice: attribution, ...codes, ...(name === 'airports' ? { metros } : {}), [name]: entries }),
     );
   }

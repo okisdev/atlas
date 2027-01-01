@@ -1,0 +1,14 @@
+{
+  "name": "BANCOMAT",
+  "zh": "BANCOMAT",
+  "zhHant": "BANCOMAT",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "PagoBANCOMAT"
+  ],
+  "domains": [
+    "bancomat.it"
+  ]
+}

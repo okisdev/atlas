@@ -42,6 +42,20 @@
     "reads": ["https://api.gleif.org/"]
   },
   {
+    "name": "Federal Reserve Board, Payment Card Network Survey",
+    "url": "https://www.federalreserve.gov/paymentsystems/regii-average-interchange-fee.htm",
+    "license": "Public domain, work of the United States government",
+    "use": "Debit networks in catalog/card-networks.json.",
+    "reads": []
+  },
+  {
+    "name": "Card network operators, issuing banks and payment authorities",
+    "url": "https://github.com/okisdev/atlas/blob/main/data/card-networks.json",
+    "license": "Individual facts verified against the sources listed with each network. Trademarks belong to their owners.",
+    "use": "Network identities and home markets in catalog/card-networks.json.",
+    "reads": []
+  },
+  {
     "name": "ip-location-db, the user-country and origin-asn tables",
     "url": "https://github.com/sapics/ip-location-db",
     "license": "PDDL 1.0",

@@ -1,0 +1,14 @@
+{
+  "name": "ArCa",
+  "zh": "ArCa",
+  "zhHant": "ArCa",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "Armenian Card"
+  ],
+  "domains": [
+    "arca.am"
+  ]
+}

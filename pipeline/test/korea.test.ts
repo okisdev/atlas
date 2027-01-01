@@ -23,7 +23,7 @@ const domestic = 'KAL,KE1401,ICN,PUS,06:35,07:45,월화수목금토일,2026-03-2
 const international = 'KAL,KE2051,GMP,PEK,09:05,10:25,월화수목금토일,2026-03-29,2026-10-24';
 
 function portal(t: TestContext, rows: string[], license = '이용허락범위 제한 없음') {
-  t.mock.method(globalThis, 'fetch', async (url: string) => {
+  t.mock.method(globalThis, 'fetch', async ({ url }: Request) => {
     const { pathname, searchParams } = new URL(url);
     const identifier = pathname.split('/')[2];
     if (pathname.endsWith('/fileData.do')) {

@@ -238,6 +238,7 @@ export const zhHant: Words = {
     carriers: '營運商',
     profiles: '飛機及機隊',
     aircraftTypes: '機型',
+    cardNetworks: '銀行卡組織',
     flightHistory: '歷史班表',
     flightDays: '計劃出發班次',
     flights: '航段',

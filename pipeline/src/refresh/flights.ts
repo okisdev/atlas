@@ -1,4 +1,5 @@
-import { mkdirSync, existsSync, readFileSync, renameSync, writeFileSync, rmSync } from 'node:fs';
+import { replace } from '@okisdev/foundation/node';
+import { mkdirSync, existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { isDate, validation } from '../directory/validation.ts';
 import { download } from '../download.ts';
@@ -310,7 +311,7 @@ async function lastWeek(subjects: Carriers) {
   return observations(subjects, boards);
 }
 
-export function saveSchedule(
+export async function saveSchedule(
   subjects: FlightDirectory,
   feed: FlightFeed,
   folder = join(data, 'generated/flights'),
@@ -343,23 +344,13 @@ export function saveSchedule(
     mkdirSync(history, { recursive: true });
     const archived = join(history, snapshotName(previous));
     const prior = readFileSync(file, 'utf8');
-    if (!existsSync(archived)) atomicWrite(archived, prior);
+    if (!existsSync(archived)) await replace(archived, prior);
     else if (readFileSync(archived, 'utf8') !== prior) throw new Error('Inconsistent history file');
   }
   const { flights, ...metadata } = next;
   const rows = flights.map((row) => JSON.stringify(row)).join(',\n    ');
-  atomicWrite(file, JSON.stringify(metadata, null, 2).slice(0, -2) + ',\n  "flights": [\n    ' + rows + '\n  ]\n}\n');
+  await replace(file, JSON.stringify(metadata, null, 2).slice(0, -2) + ',\n  "flights": [\n    ' + rows + '\n  ]\n}\n');
 }
-function atomicWrite(file: string, content: string) {
-  const temporary = file + '.' + process.pid + '.tmp';
-  try {
-    writeFileSync(temporary, content);
-    renameSync(temporary, file);
-  } finally {
-    rmSync(temporary, { force: true });
-  }
-}
-
 if (import.meta.main) {
   const { flightDirectory: subjects, aircraft } = loadSource(data);
   const accept = process.argv.includes('--accept');
@@ -394,7 +385,7 @@ if (import.meta.main) {
       if (from && (!input || input.checked > iso(Date.now()) || input.coverage === 'sample'))
         throw new Error(source + ': no verified candidate');
       const feed = input ?? (await jobs[source as keyof typeof jobs]());
-      saveSchedule(subjects, feed, undefined, accept, input?.checked);
+      await saveSchedule(subjects, feed, undefined, accept, input?.checked);
       console.log(source, feed.start, feed.end, feed.flights.length);
     }),
   );

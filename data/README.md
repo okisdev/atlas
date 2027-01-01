@@ -3,7 +3,7 @@
 Everything the project publishes comes from this folder. Run `pnpm build && pnpm test` from the repository root to check it and write the published files to `dist/`. Git ignores the generated files.
 
 - `brands/`, `owners.json`, `types.json` and `trades.json` say who a brand is. `phones/` and `icons/` add to it.
-- `carriers/`, `airlines/`, `airports/` and `banks.json` are subjects. They refer to brands by `id`.
+- `carriers/`, `airlines/`, `airports/`, `banks.json` and `card-networks.json` are subjects. They refer to brands by `id`.
 - `territories.json`, `cities/` and `stations/` are subjects without brands. Airports and stations refer to `cities/`.
 - `routing/` holds the lists and how brands are routed. It reads the brands, and nothing outside it knows about routing.
 - `generated/` is written by commands only. Never edit it.
@@ -59,6 +59,8 @@ Record published dimensions and specifications with units in `travel/models.json
 Keep the IDs in `aircraft-types.json` stable. Use an equipment family when the source does not identify a model. Check each code against the dated sources and carry the attribution notice with every copy.
 
 `banks.json` maps a brand ID to its SWIFT codes of eight characters in `bics`, the ones for money that arrives at its customers. A code that `generated/bics/` does not hold needs the page of the bank that states it as `source` and the date it was `checked`.
+
+`card-networks.json` maps the ID of a `payment` or `bank` brand to a network that carries card payments across merchants. Record its home territory in `regions`, or the member territories of a joint regional scheme. Leave out countries reached only through acceptance agreements. Cite the operator, a participating bank or a payment authority in `sources` and date the check in `checked`. Count a network once, even when it offers several card products. Exclude wallets, single merchant cards, cash withdrawal networks and processors without a card payment network of their own.
 
 ## Sources
 

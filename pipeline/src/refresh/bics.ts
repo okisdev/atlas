@@ -1,8 +1,8 @@
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { execFileSync } from 'node:child_process';
+import { program, replace } from '@okisdev/foundation/node';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
-import { download } from '../download.ts';
+import { download, downloadTo } from '../download.ts';
 import type { Institution } from '../formats.ts';
 import { data } from '../paths.ts';
 import { noticeOf } from '../subjects/bics.ts';
@@ -91,11 +91,11 @@ export function tableOf(rows: { lei: string; bic: string }[], entities: Map<stri
 export const fileOf = (entries: Iterable<[string, Institution]>) =>
   `{\n${[...entries].map(([code, entry]) => `  "${code}": ${JSON.stringify(entry)}`).join(',\n')}\n}\n`;
 
-function unzip(content: Buffer) {
+async function unzip(url: string) {
   const directory = mkdtempSync(join(tmpdir(), 'bics-'));
   try {
-    writeFileSync(join(directory, 'table.zip'), content);
-    return execFileSync('unzip', ['-p', join(directory, 'table.zip')], { encoding: 'utf8', maxBuffer: 1 << 28 });
+    await downloadTo(url, join(directory, 'table.zip'));
+    return (await program('unzip', ['-p', join(directory, 'table.zip')], { within: 60_000, limit: 1 << 28 })).text();
   } finally {
     rmSync(directory, { recursive: true, force: true });
   }
@@ -115,7 +115,7 @@ async function readEntities(leis: string[]) {
 
 if (import.meta.main) {
   const { url, date } = newestFile(String(await download(page)));
-  const rows = unzip(await download(url))
+  const rows = (await unzip(url))
     .split(/\r?\n/)
     .slice(1)
     .filter(Boolean)
@@ -140,7 +140,7 @@ if (import.meta.main) {
 
   mkdirSync(root, { recursive: true });
   for (const file of files) if (!territories.has(file.slice(0, 2))) rmSync(join(root, file));
-  for (const [region, entries] of territories) writeFileSync(join(root, `${region}.json`), fileOf(entries));
-  writeFileSync(join(data, 'generated/bics.json'), `${JSON.stringify({ date, notice: noticeOf(date) }, null, 2)}\n`);
+  for (const [region, entries] of territories) await replace(join(root, `${region}.json`), fileOf(entries));
+  await replace(join(data, 'generated/bics.json'), `${JSON.stringify({ date, notice: noticeOf(date) }, null, 2)}\n`);
   console.log(`${date}: ${total} codes in ${territories.size} territories, ${before} before.`);
 }

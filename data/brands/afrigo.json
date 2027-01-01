@@ -1,0 +1,11 @@
+{
+  "name": "AfriGo",
+  "zh": "AfriGo",
+  "zhHant": "AfriGo",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "afrigopay.com.ng"
+  ]
+}

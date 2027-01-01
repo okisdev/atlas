@@ -1,0 +1,11 @@
+{
+  "name": "DinaCard",
+  "zh": "DinaCard",
+  "zhHant": "DinaCard",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "dinacard.nbs.rs"
+  ]
+}

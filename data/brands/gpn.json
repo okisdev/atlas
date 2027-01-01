@@ -1,0 +1,11 @@
+{
+  "name": "GPN",
+  "zh": "GPN",
+  "zhHant": "GPN",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "Gerbang Pembayaran Nasional"
+  ]
+}

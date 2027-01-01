@@ -188,6 +188,16 @@ The stations come from Wikidata, which is free of copyright. A railway station o
 
 The cities come from Natural Earth and Wikidata, both free of copyright. The list is a selection, so a place that is absent can still be a city.
 
+## Card networks
+
+`catalog/card-networks.json` lists international, regional and domestic payment card networks under `cardNetworks`. Coverage is partial. Each network has one entry.
+
+- `id` joins to `catalog/brands.json` for names, aliases, domains and icons. A brand can operate a network and issue cards, so its type may be `bank` or `payment`.
+- `regions` lists the home market or the member territories of a joint regional network. A card can be issued or accepted elsewhere.
+- `sources` links to evidence for the network. `checked` is the date of the review.
+
+For example, a bank can issue a card that works on both a domestic network and Visa. Look up the two networks separately. Neither entry identifies the issuing bank or guarantees acceptance at a merchant.
+
 ## SWIFT codes
 
 A SWIFT code, or BIC, names a bank or another institution in a transfer. `catalog/bics/<region>.json` lists under `bics` the codes of one territory, which characters 5 and 6 of a code name: `HSBCHKHH` is in `hk.json`.

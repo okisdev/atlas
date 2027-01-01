@@ -1,0 +1,11 @@
+{
+  "name": "Clave",
+  "zh": "Clave",
+  "zhHant": "Clave",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "Sistema Clave"
+  ]
+}

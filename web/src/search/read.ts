@@ -1,3 +1,4 @@
+import { catalog } from '../catalog.ts';
 import type {
   Profiles,
   AirportGuide,
@@ -19,9 +20,7 @@ const kept = new Map<string, Promise<unknown>>();
 function readFile<T>(path: string): Promise<T> {
   const known = kept.get(path) as Promise<T> | undefined;
   if (known) return known;
-  const file = fetch(`/latest/${path}`, { signal: AbortSignal.timeout(10_000) }).then((response): Promise<T> =>
-    response.ok ? response.json() : Promise.reject(new Error(`${path}: HTTP ${response.status}`)),
-  );
+  const file = catalog<T>(location.origin, path);
   kept.set(path, file);
   file.catch(() => kept.delete(path));
   return file;

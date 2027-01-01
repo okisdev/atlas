@@ -60,9 +60,9 @@ export function buildPage(
   const { stations: _, ...shown } = subjects;
   const { cities, ...run } = shown;
   for (const entry of Object.values(run).flat()) {
-    if (!('id' in entry) || !entry.region) continue;
-    const { id, region } = entry;
-    carried.set(id, [...(carried.get(id) ?? []), region]);
+    if (!('id' in entry)) continue;
+    const regions = 'regions' in entry ? entry.regions : entry.region ? [entry.region] : [];
+    carried.set(entry.id, [...(carried.get(entry.id) ?? []), ...regions]);
   }
 
   const stays = Object.fromEntries(

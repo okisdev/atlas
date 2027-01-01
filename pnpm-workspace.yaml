@@ -3,6 +3,7 @@ packages:
   - web
 
 catalog:
+  '@okisdev/foundation': https://github.com/okisdev/foundation/releases/download/v0.0.5/okisdev-foundation-0.0.5.tgz
   vite: npm:@voidzero-dev/vite-plus-core@8.4.5000
   vite-plus: 1.12.0
 

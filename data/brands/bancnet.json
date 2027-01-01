@@ -1,0 +1,11 @@
+{
+  "name": "BancNet",
+  "zh": "BancNet",
+  "zhHant": "BancNet",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "bancnet.com.ph"
+  ]
+}

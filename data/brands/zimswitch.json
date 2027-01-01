@@ -1,0 +1,11 @@
+{
+  "name": "Zimswitch",
+  "zh": "Zimswitch",
+  "zhHant": "Zimswitch",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "zimswitch.co.zw"
+  ]
+}

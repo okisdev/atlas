@@ -1,0 +1,11 @@
+{
+  "name": "Dinelco",
+  "zh": "Dinelco",
+  "zhHant": "Dinelco",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "dinelco.com.py"
+  ]
+}

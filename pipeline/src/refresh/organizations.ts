@@ -1,11 +1,11 @@
-import { execFileSync } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
+import { program, replace } from '@okisdev/foundation/node';
+import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { tmpdir } from 'node:os';
 import { join } from 'node:path';
 import { Converter as Traditional } from 'opencc-js/cn2t';
 import { Converter as Simplified } from 'opencc-js/t2cn';
 import { isTerritory } from '../directory/territories.ts';
-import { download } from '../download.ts';
+import { download, downloadTo } from '../download.ts';
 import { kilometers } from '../distance.ts';
 import { data } from '../paths.ts';
 import type { OrganizationKind } from '../formats.ts';
@@ -201,8 +201,8 @@ if (import.meta.main) {
   const folder = mkdtempSync(join(tmpdir(), 'organizations-'));
   let registry: Registered[];
   try {
-    writeFileSync(join(folder, 'data.zip'), await download(`${dump}${release}`, 300_000));
-    execFileSync('unzip', ['-q', 'data.zip', '*.json'], { cwd: folder });
+    await downloadTo(`${dump}${release}`, join(folder, 'data.zip'));
+    await program('unzip', ['-q', 'data.zip', '*.json'], { directory: folder, within: 120_000, limit: 64 * 1024 });
     registry = JSON.parse(
       readFileSync(
         join(
@@ -235,9 +235,9 @@ if (import.meta.main) {
       const lines = entries
         .sort((a, b) => (a.id < b.id ? -1 : 1))
         .map(({ id, entry }) => `  ${JSON.stringify(id)}: ${JSON.stringify(entry)}`);
-      writeFileSync(join(root, `${region}.json`), `{\n${lines.join(',\n')}\n}\n`);
+      await replace(join(root, `${region}.json`), `{\n${lines.join(',\n')}\n}\n`);
     }
-    writeFileSync(version, `${JSON.stringify({ release, date, total: found.length }, null, 2)}\n`);
+    await replace(version, `${JSON.stringify({ release, date, total: found.length }, null, 2)}\n`);
     console.log(`${name}: ${found.length}`);
   }
 }

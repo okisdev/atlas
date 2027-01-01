@@ -230,6 +230,7 @@ export const zhHans: Words = {
     carriers: '运营商',
     profiles: '飞机与机队',
     aircraftTypes: '机型',
+    cardNetworks: '银行卡组织',
     flightHistory: '历史班表',
     flightDays: '计划出发班次',
     flights: '航段',

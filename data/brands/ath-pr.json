@@ -1,0 +1,14 @@
+{
+  "name": "ATH",
+  "zh": "ATH",
+  "zhHant": "ATH",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "aliases": [
+    "Red ATH"
+  ],
+  "domains": [
+    "ath.com"
+  ]
+}

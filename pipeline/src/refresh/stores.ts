@@ -1,9 +1,10 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { replace } from '@okisdev/foundation/node';
+import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { isTerritory, readTerritories } from '../directory/territories.ts';
 import { validation } from '../directory/validation.ts';
-import { download } from '../download.ts';
+import { download, downloadTo } from '../download.ts';
 import type { City, Store } from '../formats.ts';
 import { kilometers } from '../distance.ts';
 import { cacheFile, digest, type StoreSnapshot } from '../networks/snapshot.ts';
@@ -176,7 +177,7 @@ if (import.meta.main) {
     Array.from({ length: 6 }, async () => {
       for (let spider = queue.shift(); spider; spider = queue.shift()) {
         const file = join(cache, `crawl-${crawls[spider]}-${spider}.geojson`);
-        if (!existsSync(file)) writeFileSync(file, await download(fileOf(crawls[spider], spider), 300_000));
+        if (!existsSync(file)) await downloadTo(fileOf(crawls[spider], spider), file);
         features.set(spider, JSON.parse(readFileSync(file, 'utf8')).features);
       }
     }),
@@ -206,10 +207,10 @@ if (import.meta.main) {
   }
   const content = gzipSync(lines.map((line) => `${JSON.stringify(line)}\n`).join(''), { level: 9 });
   const files = { store: digest(content) };
-  writeFileSync(cacheFile('store', files.store), content);
-  writeFileSync(join(cache, 'store.jsonl.gz'), content);
+  await replace(cacheFile('store', files.store), content);
+  await replace(join(cache, 'store.jsonl.gz'), content);
   const release = `stores-${files.store.slice(0, 12)}`;
-  writeFileSync(version, `${JSON.stringify({ release, crawls, totals, files } satisfies StoreSnapshot, null, 2)}\n`);
+  await replace(version, `${JSON.stringify({ release, crawls, totals, files } satisfies StoreSnapshot, null, 2)}\n`);
   console.log(
     `${Object.values(totals).reduce((sum, total) => sum + total, 0)} stores, ${content.length} bytes, ${release}`,
   );

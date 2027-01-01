@@ -1,8 +1,8 @@
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
-import { download } from '../download.ts';
+import { downloadTo } from '../download.ts';
 import { cache } from '../paths.ts';
 import { parseAddress, type Range } from './ranges.ts';
 
@@ -74,10 +74,8 @@ export async function openTable<Name extends Table>(
   const file = cacheFile(name, files[name]);
   let content = existsSync(file) ? readFileSync(file) : undefined;
   if (!content || digest(content) !== files[name]) {
-    content = await download(`${release}/${tag}/${name}.${extensions[name]}.gz`);
-    if (digest(content) !== files[name]) throw new Error(`${tag}: ${name} does not match its digest`);
-    mkdirSync(cache, { recursive: true });
-    writeFileSync(file, content);
+    await downloadTo(`${release}/${tag}/${name}.${extensions[name]}.gz`, file, files[name]);
+    content = readFileSync(file);
   }
   return gunzipSync(content).toString('utf8');
 }

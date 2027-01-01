@@ -1,7 +1,7 @@
-import { execFileSync } from 'node:child_process';
+import { program } from '@okisdev/foundation/node';
 import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
-import { download } from '../download.ts';
+import { download, ifPublished } from '../download.ts';
 import { loadSource } from '../load.ts';
 import { data } from '../paths.ts';
 
@@ -15,7 +15,6 @@ interface Estimate {
 }
 
 const bulletin = /T-SP-OB\.(\d+)-/;
-const headers = { 'user-agent': 'Mozilla/5.0' };
 const shareWorthListing = 1;
 
 /** The changes to the ITU list of mobile network codes that the text of one Operational Bulletin announces. */
@@ -42,10 +41,8 @@ export function networkCodeChanges(text: string) {
 async function fetchBulletin(number: number, years: number[]) {
   for (const year of years) {
     const url = `https://www.itu.int/dms_pub/itu-t/opb/sp/T-SP-OB.${number}-${year}-OAS-PDF-E.pdf`;
-    const response = await fetch(url, { headers });
-    if (response.status === 404) continue;
-    if (!response.ok) throw new Error(`${url}: HTTP ${response.status}`);
-    return { url, pdf: Buffer.from(await response.arrayBuffer()) };
+    const pdf = await ifPublished(url, 60_000, 32 * 1024 * 1024);
+    if (pdf) return { url, pdf };
   }
 }
 
@@ -62,11 +59,13 @@ async function review(since: number) {
     const found = await fetchBulletin(latest + 1, [year, year - 1]);
     if (!found) break;
     latest += 1;
-    const text = execFileSync('pdftotext', ['-layout', '-', '-'], {
-      input: found.pdf,
-      encoding: 'utf8',
-      maxBuffer: 1 << 26,
-    });
+    const text = (
+      await program('pdftotext', ['-layout', '-', '-'], {
+        input: found.pdf,
+        within: 30_000,
+        limit: 1 << 26,
+      })
+    ).text();
     for (const change of networkCodeChanges(text))
       codes.push({ ...change, carrier: byCode.get(change.plmn) ?? null, source: found.url });
   }

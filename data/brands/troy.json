@@ -1,0 +1,11 @@
+{
+  "name": "TROY",
+  "zh": "TROY",
+  "zhHant": "TROY",
+  "category": "finance",
+  "type": "payment",
+  "about": "银行卡组织",
+  "domains": [
+    "troyodeme.com"
+  ]
+}

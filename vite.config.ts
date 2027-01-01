@@ -1,4 +1,7 @@
-import { defineConfig } from 'vite-plus';
+import foundation from '@okisdev/foundation/oxlint.json' with { type: 'json' };
+import { defineConfig, type UserConfig } from 'vite-plus';
+
+const rules = foundation.rules as NonNullable<NonNullable<UserConfig['lint']>['rules']>;
 
 export default defineConfig({
   fmt: {
@@ -9,6 +12,21 @@ export default defineConfig({
     ignorePatterns: ['data/**', 'web/public/**', 'web/src/page/places.json', '**/*.css', '**/*.md', 'pnpm-lock.yaml'],
   },
   lint: {
+    overrides: [
+      {
+        files: [
+          'pipeline/src/download.ts',
+          'pipeline/src/refresh/*.ts',
+          'pipeline/src/networks/snapshot.ts',
+          'web/src/**/*.ts',
+          'web/ground.mjs',
+        ],
+        rules: {
+          'no-restricted-globals': rules['no-restricted-globals'],
+          'no-restricted-imports': rules['no-restricted-imports'],
+        },
+      },
+    ],
     plugins: ['typescript', 'react', 'import', 'unicorn', 'oxc'],
     jsPlugins: [{ name: 'vite-plus', specifier: 'vite-plus/oxlint-plugin' }],
     categories: { correctness: 'error' },

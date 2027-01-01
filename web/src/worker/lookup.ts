@@ -1,3 +1,4 @@
+import { catalog } from '../catalog.ts';
 import { type Address, readAddress } from '../lookup/address.ts';
 import { holderAt, placeAt } from '../lookup/tables.ts';
 import { LICENSE } from './license.ts';
@@ -28,10 +29,8 @@ export async function handleLookup(request: Request, assets: Fetcher): Promise<R
 
   const tables =
     (folder: string) =>
-    async <T>(name: string) => {
-      const asset = await assets.fetch(new Request(`${origin}/latest/networks/${folder}/${name}.json`));
-      return asset.ok ? asset.json<T>() : undefined;
-    };
+    <T>(name: string) =>
+      catalog<T>(origin, `networks/${folder}/${name}.json`, assets).catch(() => undefined);
   const holder = await holderAt(address, tables('lookup'));
   if (!holder) return reply(503, { error: 'The address tables are not available' });
   const place = await placeAt(address, holder.country, tables('places'));

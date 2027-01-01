@@ -25,6 +25,11 @@ for (const [text, wanted, from, within] of [
   ['460 00', 'brand china-mobile', 3, 5],
   ['AS9808', 'brand china-mobile', 5, 5],
   ['HSBCHKHH', 'brand hsbc-hk', 4, 2],
+  ['RuPay', 'brand rupay', 4, 3],
+  ['银联', 'brand unionpay', 2, 3],
+  ['易辦事', 'brand eps', 3, 3],
+  ['KNET Kuwait', 'brand knet', 8, 1],
+  ['Red ATH', 'brand ath-pr', 7, 1],
   ['cathaypacific.com', 'brand cathay-pacific', 4, 3],
   ['https://www.cathaypacific.com/hk', 'brand cathay-pacific', 16, 3],
   ['榆林', 'city cn-yulin-shaanxi', 2, 3],
@@ -51,6 +56,23 @@ for (const [text, wanted, from, within] of [
     }
   });
 }
+
+test('the page lists every card network in its home markets and omits its evidence', () => {
+  const { cardNetworks } = JSON.parse(
+    readFileSync(new URL('../../dist/latest/catalog/card-networks.json', import.meta.url), 'utf8'),
+  );
+  assert.deepEqual(
+    directory.cardNetworks,
+    cardNetworks.map(({ id, regions }) => ({ id, regions })),
+  );
+  for (const { id, regions } of directory.cardNetworks) {
+    const brand = directory.brands.find((brand) => brand.id === id);
+    assert.ok(
+      regions.every((region) => brand?.regions.includes(region)),
+      id,
+    );
+  }
+});
 
 test('a number shows every way to read it', () => {
   const kinds = new Set(search('86').map(({ subject }) => Object.keys(subject)[0]));
