@@ -54,6 +54,11 @@ export const cityFiles = {
 export const singapore: Route = { place: 'sg', transit: 'sg' };
 export const stopRoute = (stop: string, r?: Route): Route => ({ ...singapore, stop, day: r?.day, at: r?.at });
 export const patternRoute = (pattern: string, r?: Route): Route => ({ ...singapore, pattern, day: r?.day, at: r?.at });
+export function tripStops(net: TransitNetwork | undefined, route: Route) {
+  const point = (id?: string) => (id && net && Object.hasOwn(net.points, id) ? net.points[id] : undefined);
+  const stop = point(route.stop);
+  return { stop, to: stop && point(route.to) };
+}
 export const titles = (p: BoardingPoint) => ({ name: p.name, zh: p.zh ?? p.name, zhHant: p.zhHant ?? p.name });
 export const transitQuery = (text: string) =>
   /^(?:sg\s+|(?:bus|mrt|lrt)(?=\s|\d|$)|singapore (?:bus|transit|mrt)|新加坡(?:公交|巴士|地铁|地鐵|交通)|乌节|烏節|樟宜|orchard\b|changi airport\b|(?:ns|ew|cg|cc|ce|dt|te|ne|bp|se|sw|pe|pw)\d{1,2}$|\d{5}$|\d{1,3}[a-z]?$)/i.test(

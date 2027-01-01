@@ -622,7 +622,7 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
       <Head
         go={go}
         title={head}
-        back={r.to ? stopRoute(r.stop!, r) : home ? { place: 'sg', kind: 'travel' } : singapore}
+        back={r.to && r.stop && stop ? stopRoute(r.stop, r) : home ? { place: 'sg', kind: 'travel' } : singapore}
         note={sub}
         mark={<Sign>{stop && !stop.road ? <SubwayIcon /> : <BusIcon />}</Sign>}
       />

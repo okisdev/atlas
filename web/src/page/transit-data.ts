@@ -4,7 +4,7 @@ import { serviceTime } from 'atlas-pipeline/service-day';
 import type { Itinerary } from 'atlas-pipeline/transit';
 import { request } from '@okisdev/foundation';
 import type { ArrivalBoard } from '../arrivals.ts';
-import { arrivalPattern, cityFiles, titles } from '../search/transit.ts';
+import { arrivalPattern, cityFiles, titles, tripStops } from '../search/transit.ts';
 import { catalog } from '../catalog.ts';
 import { useAsked } from './address.tsx';
 import type { Route } from './route.ts';
@@ -206,8 +206,7 @@ export function useCityTransit(r: Route, view?: Viewport) {
   const network = useAsked(active ? 'sg' : undefined, cityFiles.network);
   const net = network.value;
   const pattern = net?.patterns.find((p) => p.id === r.pattern);
-  const stop = r.stop && net && Object.hasOwn(net.points, r.stop) ? net.points[r.stop] : undefined;
-  const to = r.to && net && Object.hasOwn(net.points, r.to) ? net.points[r.to] : undefined;
+  const { stop, to } = tripStops(net, r);
   const exits = useAsked(stop && !stop.road ? 'sg' : undefined, cityFiles.exits);
   const entry = r.exit && exits.value?.find(([id, ref]) => id === r.stop && ref === r.exit);
   const times = useAsked(stop || pattern ? 'sg' : undefined, cityFiles.times);
