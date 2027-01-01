@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { isRail } from '../src/search/rail.ts';
-import { findLines, findStops, patternRoute, stopRoute, transitQuery } from '../src/search/transit.ts';
+import { findLines, findStops, patternRoute, stopRoute, transitQuery, tripStops } from '../src/search/transit.ts';
 import type { TransitNetwork } from 'atlas-pipeline/formats';
 const network: TransitNetwork = JSON.parse(
   readFileSync(new URL('../../dist/latest/catalog/transit/sg/network.json', import.meta.url), 'utf8'),
@@ -19,6 +19,14 @@ test('stop numbers, named interchanges and letter suffixes resolve within the ri
   assert.equal(isRail(patternRoute('190.1')), false);
   assert.equal(isRail({ ...stopRoute('09023'), line: '190' }), false);
   assert.equal(isRail({ rail: 'cn', line: 'r356778' }), true);
+});
+
+test('a transit link only opens the planner with a valid origin and destination', () => {
+  const route = { ...stopRoute('09023'), to: '44009' };
+  for (const stop of [undefined, '00000', 'constructor'])
+    assert.equal(tripStops(network, { ...route, stop }).to, undefined);
+  assert.equal(tripStops(network, { ...route, to: 'missing' }).to, undefined);
+  assert.deepEqual(tripStops(network, route), { stop: network.points['09023'], to: network.points['44009'] });
 });
 
 test('street numbers and bus identifiers do not take over previously matching phone and airport codes', async (t) => {
