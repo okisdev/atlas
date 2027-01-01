@@ -18,6 +18,7 @@ export interface Route {
   rail?: string;
   train?: string;
   line?: string;
+  lines?: string;
   from?: string;
   to?: string;
   tier?: string;
@@ -62,6 +63,7 @@ const PARTS = [
   'rail',
   'train',
   'line',
+  'lines',
   'from',
   'to',
   'tier',

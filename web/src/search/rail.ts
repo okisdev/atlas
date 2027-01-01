@@ -155,8 +155,13 @@ export async function readRail(key: string): Promise<RailView> {
   const station = find(route.from);
   const to = find(route.to);
   const line = network.lines.find((l) => l.id === route.line);
+  const selected = new Set(route.lines?.split(',').filter(Boolean));
   const lines = network.lines
-    .filter((l) => (!route.tier || l.kind === route.tier) && (!station || l.stops.includes(station.id)))
+    .filter(
+      (l) =>
+        (selected.size ? selected.has(l.id) : !route.tier || l.kind === route.tier) &&
+        (!station || l.stops.includes(station.id)),
+    )
     .sort((a, b) => b.distance - a.distance);
   const view: RailView = {
     day,
