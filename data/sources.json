@@ -1,5 +1,19 @@
 [
   {
+    "name": "MTR Corporation Limited and the Government of the Hong Kong Special Administrative Region, DATA.GOV.HK",
+    "url": "https://data.gov.hk/en-data/dataset/mtr-data-routes-fares-barrier-free-facilities",
+    "license": "MTR Corporation Limited. DATA.GOV.HK terms and conditions, https://data.gov.hk/en/terms-and-conditions",
+    "use": "Hong Kong station identifiers, stop order, fares and accessibility.",
+    "reads": []
+  },
+  {
+    "name": "Hong Kong rail and tram routes, Geofabrik and OpenStreetMap contributors",
+    "url": "https://download.geofabrik.de/asia/china.html",
+    "license": "© OpenStreetMap contributors, Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/.",
+    "use": "Hong Kong railway locations and track geometry.",
+    "reads": []
+  },
+  {
     "name": "Land Transport Authority of Singapore and Ministry of Manpower",
     "url": "https://datamall.lta.gov.sg/",
     "license": "Singapore Open Data Licence 1.0, https://datamall.lta.gov.sg/content/datamall/en/SingaporeOpenDataLicence.html",
