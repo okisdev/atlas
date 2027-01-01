@@ -83,6 +83,15 @@ Check a dated record against the inclusive local dates `start` and `end`. An abs
 
 `catalog/aircraft-types.json` contains a separate `notice` and `aircraftTypes`. Preserve its attribution and license. Use the stable `id` when linking a type, its `name` for display and `manufacturer` for grouping. The optional `icao` designator and optional `iata` list belong to different code systems. Some equipment codes identify only a family. Do not infer a variant, a registration or an actual aircraft from a scheduled type.
 
+## Aircraft and cabins
+
+`catalog/aircraft.json` links to the aircraft type directory by stable ID. Preserve the source notice, evidence and verification dates. Coverage is selective.
+
+- `models` gives dimensions in metres, published range and speed with units, engine options and known milestones. The figures describe particular configurations, not a guarantee of performance. The optional dates retain the precision of the source. Open `views` relative to the published base for an original schematic of the aircraft from above, the side and the front. The views follow overall length, span and height. They approximate component shapes.
+- `fleets` links an airline and a type to alternative cabin versions. Seat pitch, width and bed length are in inches. A range has two endpoints. Missing amenities or bed information are unknown. Check the operator's seat map before selecting a seat. Do not infer a layout from capacity or equipment code alone. A dated fleet total counts aircraft once across all cabin versions.
+- `airframes` identifies individual aircraft by stable ID, with the manufacturer serial number in `msn`. Use a registration, an ICAO hex address or a serial preceded by `MSN` to search. Serial numbers can repeat across types. Preserve all matches and narrow them by type and date.
+- Registration and operator histories track separate facts. Here `start` is inclusive, `end` is exclusive and an absent start does not establish a dated assignment. Do not extend an assignment past `checked`. A registration does not prove operation. Whole years since first flight are available only with a known first flight date. For airframes recorded as retired, preserved, destroyed or scrapped, omit the age beyond the last known registration period.
+
 ## Flight legs
 
 `catalog/flights.json` holds a `notice` to preserve with every copy and a list of `feeds`. Each has a `source`, inclusive `start` and `end` dates and a list of `flights`. Coverage is partial. Check the dates before using a record. Neither a scheduled service nor a past flight guarantees that a route runs today.
@@ -115,7 +124,7 @@ A weekly row groups one airline and region, direction and Monday `start`. It giv
 `catalog/airport-guide.json` joins selected airports, stations and airlines by their directory codes and IDs. Keep its `notice`, per-record notices, verification dates and sources. A missing record means coverage is unknown.
 
 - `terminals` gives usual check-in locations, a terminal map, station IDs and directed transfers. Follow `stationVia` when the station serves the terminal through another building. The small `stations` list names these stations. Walking and transfer minutes exclude time at counters and border checks. Confirm the operating flight before travelling.
-- `facilities` lists passenger services, access sides and locations. Check a lounge's `eligibility` link for its own admission rules.
+- `facilities` lists passenger services, access sides and locations. Check `eligibility` for admission rules and `hours` for opening times and temporary closures. Both links must appear in `sources`.
 - `services` uses the airline brand ID. The optional links in `links` lead to the airline. `apps` holds Apple app IDs and Android package names. Airlines can share a `loyalty` program ID.
 - `connections` lists railway, metro and ferry stops in order. A station ID opens the matching regional station file. A port ID is shared across water routes. An airport can require one change. Follow `interchange` at a stop to another connection ID. Respect suspended and transit only services. A partial line omits some stops, and a conditional stop has limited service.
 - Where published, `trains.forward` follows stop order and `back` runs in reverse. Weekdays are numbered from Monday (1) to Sunday (7), daily when absent. Check public holiday service with the operator. A timetable's effective date and a record's verification date refer to different events.

@@ -54,6 +54,8 @@ Keep metropolitan codes in `travel/metros.json`. Check the city code and each ai
 
 Record verified code changes in `code-history.json` with the local dates on which each holder used the code. Preserve a null ID and a name for an unlisted airport or airline. Keep codes shared by multiple current airlines separate from chronological changes. Use an airline, airport or authority for evidence.
 
+Record published dimensions and specifications with units in `travel/models.json`. Treat each cabin layout in `travel/fleets.json` as a separate version. Verify counts and link to the official seat map. Record only commercial airframes in `travel/airframes.json`. Exclude owner names and personal data. Keep the serial number, registration periods and evidence separate from the scheduled type.
+
 Keep the IDs in `aircraft-types.json` stable. Use an equipment family when the source does not identify a model. Check each code against the dated sources and carry the attribution notice with every copy.
 
 `banks.json` maps a brand ID to its SWIFT codes of eight characters in `bics`, the ones for money that arrives at its customers. A code that `generated/bics/` does not hold needs the page of the bank that states it as `source` and the date it was `checked`.

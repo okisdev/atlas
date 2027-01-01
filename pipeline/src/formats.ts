@@ -362,8 +362,13 @@ export type Evidence = 'sources' | 'checked' | 'wikidata';
 type WithoutEvidence<Entry> = Entry extends unknown ? Omit<Entry, Evidence> : never;
 
 /** What the page loads. It is not published. */
+export type { Profiles } from './subjects/aircraft.ts';
 export type { AirportGuide } from './subjects/guide.ts';
 export interface PageDirectory extends PageSubjects {
+  equipment: Omit<AircraftType, 'sources' | 'checked'>[];
+  registrations: { id: string; aircraftType: string; marks: string[]; msn: string; hex: string[] }[];
+  fleetBrands: string[];
+  aircraftRecords: number;
   guide: { airports: string[]; airlines: string[]; stations: string[]; total: number };
   flightLegs: number;
   flightDays: number;

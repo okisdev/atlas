@@ -25,6 +25,7 @@ export interface Facility extends Names {
   nearGate?: string;
   /** A source that states the conditions of entry. Required for lounges. */
   eligibility?: string;
+  hours?: string;
   sources: string[];
   checked: string;
 }
@@ -41,6 +42,7 @@ const fields = [
   'level',
   'nearGate',
   'eligibility',
+  'hours',
   'sources',
   'checked',
 ];
@@ -68,6 +70,8 @@ export function checkFacilities(rows: Facility[], airports: Set<string>): void {
     if (!isList(sources, isTravelUrl)) fail(`${where}: needs distinct public HTTPS sources`);
     else if ((kind === 'lounge' || eligibility !== undefined) && (!eligibility || !sources.includes(eligibility)))
       fail(`${where}: eligibility must link to one of the sources`);
+    else if (row.hours !== undefined && !sources.includes(row.hours))
+      fail(`${where}: hours must link to one of the sources`);
     if (!isDate(checked)) fail(`${where}: invalid checked date`);
   }
   finish();

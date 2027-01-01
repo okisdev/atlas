@@ -129,3 +129,15 @@ test('airport groups reject unverified, unknown, single or repeated members', ()
     assert.throws(() => load(files), /distinct known airports/);
   }
 });
+
+test('a shared number keeps both sources of a conflict only on dates the number is sold', () => {
+  const shared: Planned = { ...flight, shares: ['AC6544'], source: 'tw', arrival: '15:55' };
+  const rows = scheduleOf([shared, flight, { ...flight, start: '2026-12-16', end: '2026-12-16' }], airports, 'AC6544');
+  assert.deepEqual(
+    rows.map((r) => [r.source, r.ambiguous]),
+    [
+      ['tw', true],
+      ['tpe', true],
+    ],
+  );
+});

@@ -1,3 +1,4 @@
+import { airportRoute } from '../search/names.ts';
 import type { AirportGuide } from 'atlas-pipeline/formats';
 import { readGuide } from '../search/read.ts';
 import { useAsked, Waiting } from './address.tsx';
@@ -8,16 +9,36 @@ type Props = Pick<Shared, 'directory' | 'go'> & { airport?: string; station?: st
 type Terminal = AirportGuide['terminals'][number];
 type Line = AirportGuide['connections'][number];
 
-export function Reference({ record }: { record: { sources: string[]; checked: string } }) {
+export function Reference({ record }: { record: { sources: string[]; checked: string; notice?: string } }) {
   const w = useWords();
   return (
     <small className="credit">
-      {w.checked} {record.checked} ·{' '}
-      <a href={record.sources[0]} target="_blank" rel="noreferrer">
-        {w.guide.source}
+      {w.checked} {record.checked} · {w.guide.source}
+      {record.sources.map((url, i) => (
+        <a
+          key={url}
+          className="evidence"
+          href={url}
+          target="_blank"
+          rel="noreferrer"
+          aria-label={w.guide.source + ' ' + (i + 1) + ' · ' + new URL(url).hostname}
+        >
+          {' '}
+          {new URL(url).hostname === 'sistemas.anac.gov.br' ? 'ANAC' : i + 1}
+        </a>
+      ))}
+      {' · '}
+      <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">
+        {w.data.license}
       </a>
+      {record.notice && <span className="credit">{record.notice}</span>}
     </small>
   );
+}
+
+function destination(directory: Shared['directory'], iata: string) {
+  const a = directory.airports.find((r) => r.iata === iata);
+  return a ? airportRoute(a) : { airport: iata };
 }
 
 function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
@@ -26,11 +47,11 @@ function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
   if (!entries.length) return null;
   return (
     <>
-      <b>{w.typical}</b>
+      {!airline && <b>{w.typical}</b>}
       {entries.map(({ brand, counters, service, wing, floor }, i) => (
         <p key={i}>
           {airline ? (
-            <Go go={go} to={{ airport: t.airport }}>
+            <Go go={go} to={destination(directory, t.airport)}>
               {t.airport} · {t.terminal}
             </Go>
           ) : (
@@ -46,8 +67,39 @@ function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
   );
 }
 
-function LineDetails({ line, guide, go }: Pick<Props, 'go'> & { line: Line; guide: AirportGuide }) {
+function LineDetails({
+  line,
+  guide,
+  go,
+  directory,
+}: Pick<Props, 'go' | 'directory'> & { line: Line; guide: AirportGuide }) {
   const { field, guide: w, tag, comma } = useWords();
+  if (line.mode === 'ferry')
+    return (
+      <div className="access">
+        <b>{line.stops.map((stop) => stop[field]).join(' · ')}</b>
+        <p>
+          {[line.operator[field], line.status && w.suspended, line.transitOnly && w.transit]
+            .filter(Boolean)
+            .join(' · ')}
+        </p>
+        {line.stops.map((s, i) => (
+          <div key={i}>
+            {s.airport && (
+              <Go go={go} to={destination(directory, s.airport)}>
+                {s.airport} {s.terminals?.join(' / ')}
+              </Go>
+            )}
+            {s.interchange?.map((id) => (
+              <p key={id}>
+                {s[field]} · {w.transfer} {guide.connections.find((l) => l.id === id)?.[field]}
+              </p>
+            ))}
+          </div>
+        ))}
+        <Reference record={line} />
+      </div>
+    );
   const weekday = new Intl.DateTimeFormat(tag, { weekday: 'short', timeZone: 'UTC' });
   return (
     <details>
@@ -75,7 +127,7 @@ function LineDetails({ line, guide, go }: Pick<Props, 'go'> & { line: Line; guid
               <>
                 {' '}
                 ·{' '}
-                <Go go={go} to={{ airport: s.airport }}>
+                <Go go={go} to={destination(directory, s.airport)}>
                   {s.airport} {s.terminals?.join(' / ')}
                 </Go>
               </>
@@ -145,7 +197,7 @@ export function Guide(props: Props) {
   );
   const facilities = guide.facilities.filter((f) => f.airport === airport);
   const service = guide.services.find((s) => s.id === airline);
-  const labels = new Map(guide.terminals.map((t) => [t.id, t.terminal]));
+  const targets = new Map(guide.terminals.map((t) => [t.id, t]));
   const apps = service?.apps;
   const loyalty = service?.loyalty;
   const links = service?.links;
@@ -201,7 +253,7 @@ export function Guide(props: Props) {
               {!airline && (
                 <>
                   <b>
-                    <Go go={go} to={{ airport: t.airport }}>
+                    <Go go={go} to={destination(directory, t.airport)}>
                       {t.airport} · {t.terminal}
                     </Go>
                   </b>
@@ -214,19 +266,30 @@ export function Guide(props: Props) {
                             {stop[field]}
                           </Go>
                           {t.walkMinutes && ' · ' + w.walkTime(t.walkMinutes)}
-                          {t.stationVia && ' · ' + w.via(labels.get(t.stationVia)!)}
+                          {t.stationVia && ' · ' + w.via(targets.get(t.stationVia)!.terminal)}
                         </p>
                       )
                     );
                   })}
-                  {t.transfers.map((x, i) => (
-                    <p key={i}>
-                      → {labels.get(x.to)} ·{' '}
-                      {[w[x.mode], w[x.area], x.via, x.minutes && w.minutes(x.minutes, x.maxMinutes)]
-                        .filter(Boolean)
-                        .join(' · ')}
-                    </p>
-                  ))}
+                  {t.transfers.map((x, i) => {
+                    const target = targets.get(x.to)!;
+                    return (
+                      <p key={i}>
+                        →{' '}
+                        {target.airport === t.airport ? (
+                          target.terminal
+                        ) : (
+                          <Go go={go} to={destination(directory, target.airport)}>
+                            {target.airport} · {target.terminal}
+                          </Go>
+                        )}{' '}
+                        ·{' '}
+                        {[w[x.mode], w[x.area], x.via, x.minutes && w.minutes(x.minutes, x.maxMinutes)]
+                          .filter(Boolean)
+                          .join(' · ')}
+                      </p>
+                    );
+                  })}
                 </>
               )}
               <CheckIn {...props} t={t} />
@@ -246,7 +309,7 @@ export function Guide(props: Props) {
             {w.connections} · {lines.length}
           </summary>
           {lines.map((line) => (
-            <LineDetails key={line.id} line={line} guide={guide} go={go} />
+            <LineDetails directory={directory} key={line.id} line={line} guide={guide} go={go} />
           ))}
         </details>
       )}
@@ -265,7 +328,12 @@ export function Guide(props: Props) {
               </p>
               {f.eligibility && (
                 <a href={f.eligibility} target="_blank" rel="noreferrer">
-                  {w.entry}
+                  {f.hours === f.eligibility ? w.entryHours : w.entry}
+                </a>
+              )}
+              {f.hours && f.hours !== f.eligibility && (
+                <a href={f.hours} target="_blank" rel="noreferrer">
+                  {w.hours}
                 </a>
               )}
               <Reference record={f} />

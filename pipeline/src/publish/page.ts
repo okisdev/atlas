@@ -23,7 +23,20 @@ function withoutEvidence<Entry extends object>(entry: Entry) {
 
 /** What the map loads: the directory without its evidence, and how much each published file holds. */
 export function buildPage(
-  { directory, subjects, guide, flights, archive, aircraft, bics, hotels, organizations, stations, routing }: Source,
+  {
+    directory,
+    subjects,
+    guide,
+    profiles,
+    flights,
+    archive,
+    aircraft,
+    bics,
+    hotels,
+    organizations,
+    stations,
+    routing,
+  }: Source,
   stores: Stores,
   files: Map<string, string | Buffer>,
 ): PageDirectory {
@@ -74,6 +87,21 @@ export function buildPage(
   for (const { id, owner } of directory.brands) if (owner && hotels.has(id)) (groups[owner] ??= []).push(id);
 
   return {
+    equipment: aircraft.aircraftTypes.map(withoutEvidence),
+    registrations: profiles.airframes.map(({ id, aircraftType, registrations, msn }) => ({
+      id,
+      aircraftType,
+      msn,
+      marks: registrations.map((r) => r.registration),
+      hex: registrations.flatMap((r) => (r.icaoHex ? [r.icaoHex] : [])),
+    })),
+    fleetBrands: [
+      ...new Set([
+        ...profiles.fleets.map((r) => r.airline),
+        ...profiles.airframes.flatMap((r) => r.operators.map((o) => o.brand)),
+      ]),
+    ],
+    aircraftRecords: profiles.models.length + profiles.fleets.length + profiles.airframes.length,
     guide: {
       airports: [
         ...new Set([

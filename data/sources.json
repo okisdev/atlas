@@ -1,5 +1,19 @@
 [
   {
+    "name": "Brazilian National Civil Aviation Agency (ANAC), Brazilian Aeronautical Registry",
+    "url": "https://sistemas.anac.gov.br/dadosabertos/Aeronaves/RAB/",
+    "license": "Brazilian government open data, credit ANAC. See https://www.gov.br/anac/pt-br/acesso-a-informacao/dados-abertos",
+    "use": "Selected commercial aircraft from the public registry in catalog/aircraft.json. Registration alone does not confirm operations.",
+    "reads": []
+  },
+  {
+    "name": "Aircraft manufacturers, airlines, EUROCONTROL and aviation museums",
+    "url": "https://www.aircraft.airbus.com/en/aircraft/a330/a330-300",
+    "license": "Selected facts with attribution to each source. Website content, seat maps and technical drawings remain the property of their owners.",
+    "use": "Specifications, cabin configurations and aircraft histories in catalog/aircraft.json. The views are original illustrations.",
+    "reads": []
+  },
+  {
     "name": "Airport authorities, facility operators and airlines",
     "url": "https://www.narita-airport.jp/en/access/train/",
     "license": "Individual facts with source links. No license to reproduce maps, branding or website content.",
@@ -201,7 +215,7 @@
     "name": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
     "license": "CC0 1.0",
-    "use": "Chinese names and positions of universities and hospitals, Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/, catalog/stations.json and catalog/stations/, and the emergency numbers, sockets and side of the road in catalog/territories.json.",
+    "use": "Selected aircraft histories in catalog/aircraft.json. Chinese names and positions of universities and hospitals, Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/, catalog/stations.json and catalog/stations/, and the emergency numbers, sockets and side of the road in catalog/territories.json.",
     "reads": ["https://query.wikidata.org/"]
   },
   {
