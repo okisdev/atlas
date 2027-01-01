@@ -49,13 +49,13 @@ async function answer(request: Request, env: Env, context: ExecutionContext): Pr
   const { method } = request;
   const { pathname } = new URL(request.url);
   const contacts = isContactsPath(request.url);
-  const bus = pathname.startsWith('/transit/sg/arrivals/');
-  if ((contacts || bus || isLookupPath(pathname)) && !(await isWithinLimit(request, env.LIMITER)))
+  const board = pathname.startsWith('/transit/');
+  if ((contacts || board || isLookupPath(pathname)) && !(await isWithinLimit(request, env.LIMITER)))
     return errorResponse(method, 429);
   if (contacts) return handleContacts(request, env.ASSETS);
   if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
 
-  if (bus) return arrivals(request, context);
+  if (board) return arrivals(request, context);
   if (pathname.startsWith('/tiles/')) return handleTile(request, env.GROUND, context, env.ASSETS);
   if (isLookupPath(pathname)) return handleLookup(request, env.ASSETS);
   if (pathname === SECURITY_PATH)

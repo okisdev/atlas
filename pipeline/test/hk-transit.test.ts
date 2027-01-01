@@ -36,3 +36,14 @@ test('Hong Kong publishes both east rail branches, asymmetric Light Rail calls a
   }
   assert.ok(paths.every((p) => p.stops.every((s, i) => s !== p.stops[i - 1] && stops[s].fareIds?.[p.line])));
 });
+
+test('the public arrival allowlist matches every rail boarding point', () => {
+  const entries = Object.values(stops).flatMap((p) =>
+    !p.arrivalCode
+      ? []
+      : /^\d+$/.test(p.arrivalCode)
+        ? ['LR-' + p.arrivalCode]
+        : Object.keys(p.fareIds ?? {}).map((line) => line + '-' + p.arrivalCode),
+  );
+  assert.deepEqual(entries.sort(), JSON.parse(readFileSync(data + '/generated/transit/hk/boards.json', 'utf8')));
+});

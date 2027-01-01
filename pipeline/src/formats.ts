@@ -578,6 +578,7 @@ export interface BoardingPoint {
   codes: string[];
   station?: string;
   special?: boolean;
+  arrivalCode?: string;
   fareIds?: Record<string, string>;
   aliases?: string[];
   position: [number, number];

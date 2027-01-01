@@ -28,6 +28,16 @@ export const zhHans: Words = {
   overview: '这里暂未覆盖街道详图',
   tileRetry: '重新加载底图',
   transit: {
+    noNotice: '交通通告暂无相关铁路消息',
+    allDest: '全部终点',
+    via: '经',
+    delay: '列车延误',
+    cars: '辆编组',
+    trainPlatform: '站台',
+    arrive: '到站',
+    leave: '开车',
+    suspended: '暂停服务',
+
     hk: '香港轨道交通',
     light: '轻铁',
     services: '途经线路',

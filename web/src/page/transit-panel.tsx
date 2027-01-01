@@ -1,3 +1,4 @@
+import { HKTrains, RailUpdates } from './hk-trains.tsx';
 import type { TransitNetwork, TransitPattern, TransitTimes, BoardingPoint } from 'atlas-pipeline/formats';
 import { kilometers } from 'atlas-pipeline/distance';
 import { serviceClock as clock } from 'atlas-pipeline/service-day';
@@ -463,6 +464,7 @@ function Board(props: Props) {
         <Volume {...props} />
       ) : (
         <>
+          {net.region === 'hk' && <HKTrains key={id} stop={stop} net={net} />}
           {stop.special && <p className="rail-note">{l.special}</p>}{' '}
           {net.region === 'sg' && <StationSearch net={net} route={route} go={go} />}
           {useLive && (
@@ -687,7 +689,7 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
             <Options {...props} />
           )}
           {view.rail.failed && <Waiting {...view.rail} />}
-          {net?.region === 'sg' && <Alerts view={view} />}
+          {net?.region === 'hk' ? <RailUpdates /> : <Alerts view={view} />}
           <small className="credit">
             {net?.region === 'hk' ? 'HKT' : 'SGT'} ·{' '}
             <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">
