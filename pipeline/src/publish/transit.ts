@@ -138,5 +138,62 @@ export function transitFiles(stations: Station[]) {
     throw new Error('Unexpected Singapore street map');
   for (let start = 0; start < archive.length; start += streets.chunk)
     files.set(streets.file(start / streets.chunk), archive.subarray(start, start + streets.chunk));
+  hongKong(stations, files);
   return files;
+}
+
+function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
+  const dir = join(data, 'generated/transit/hk');
+  const read = <T>(key: string): T =>
+    JSON.parse(gunzipSync(readFileSync(join(dir, key + '.json.gz')), { maxOutputLength: 14 * 1024 * 1024 }).toString());
+  const save = (key: string, value: unknown) => files.set('catalog/transit/hk/' + key + '.json', JSON.stringify(value));
+  const points = read<TransitNetwork['points']>('points');
+  const patterns = read<TransitNetwork['patterns']>('patterns');
+  const version = read<{ version: string }>('release').version;
+  if (!isDate(version)) throw new Error('Invalid MTR edition');
+  const net: TransitNetwork = {
+    region: 'hk',
+    timezone: 'Asia/Hong_Kong',
+    version,
+    start: version,
+    end: version,
+    points,
+    patterns,
+  };
+  const ids = new Set(stations.filter((s) => s.region === 'hk').map((s) => s.id));
+  const codes = new Map<string, string>();
+  const served = new Set<string>();
+  for (const [id, p] of Object.entries(points)) {
+    if (!p.name || !p.codes.length || (p.station && !ids.has(p.station)) || !insideHK(p.position))
+      throw new Error('Invalid Hong Kong stop ' + id);
+    for (const code of p.codes) {
+      if (!code || codes.has(code)) throw new Error('Duplicate transit code ' + code);
+      codes.set(code, id);
+    }
+  }
+  const keys = new Set<string>();
+  for (const p of patterns) {
+    if (
+      !p.id ||
+      keys.has(p.id) ||
+      p.stops.length < 2 ||
+      !p.direction ||
+      !p.line ||
+      !p.operator ||
+      !/^#[0-9a-f]{6}$/i.test(p.color)
+    )
+      throw new Error('Invalid service ' + p.id);
+    keys.add(p.id);
+    for (const [i, key] of p.stops.entries()) {
+      if (!Object.hasOwn(points, key) || key === p.stops[i - 1] || !points[key].fareIds?.[p.line])
+        throw new Error('Invalid call ' + p.id + ' ' + key);
+      served.add(key);
+    }
+  }
+  if (Object.entries(points).some(([id, p]) => !p.special && !served.has(id)))
+    throw new Error('Unserved Hong Kong stop');
+  save('network', net);
+}
+function insideHK([x, y]: number[]) {
+  return x > 113.8 && x < 114.5 && y > 22.1 && y < 22.6;
 }

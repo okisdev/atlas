@@ -577,11 +577,14 @@ export interface BoardingPoint {
   road?: string;
   codes: string[];
   station?: string;
+  special?: boolean;
   fareIds?: Record<string, string>;
   aliases?: string[];
   position: [number, number];
 }
 export interface TransitPattern {
+  zh?: string;
+  zhHant?: string;
   id: string;
   line: string;
   name: string;

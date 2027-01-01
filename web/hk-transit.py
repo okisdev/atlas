@@ -4,6 +4,9 @@ import csv
 import gzip
 import json
 import sys
+from datetime import date
+from itertools import groupby
+from collections import defaultdict
 from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
@@ -83,3 +86,54 @@ points["hk-rac"] = dict(
 if len(points) != 166:
     raise ValueError("Review changed MTR station coverage")
 write("points", points)
+
+
+lines = {
+    "AEL": ("Airport Express", "機場快綫", "机场快线", "#008387"),
+    "TCL": ("Tung Chung Line", "東涌綫", "东涌线", "#bf5c00"),
+    "DRL": ("Disneyland Resort Line", "迪士尼綫", "迪士尼线", "#c42387"),
+    "TWL": ("Tsuen Wan Line", "荃灣綫", "荃湾线", "#df1a2e"),
+    "ISL": ("Island Line", "港島綫", "港岛线", "#0069ac"),
+    "KTL": ("Kwun Tong Line", "觀塘綫", "观塘线", "#168545"),
+    "EAL": ("East Rail Line", "東鐵綫", "东铁线", "#167cb5"),
+    "TKL": ("Tseung Kwan O Line", "將軍澳綫", "将军澳线", "#81459a"),
+    "SIL": ("South Island Line", "南港島綫", "南港岛线", "#708916"),
+    "TML": ("Tuen Ma Line", "屯馬綫", "屯马线", "#984e26"),
+}
+groups = defaultdict(list)
+for lr, table in enumerate((metro, light)):
+    for line, direction, code, num, _, _, order in table:
+        groups[line, direction].append((float(order), station(code, num, lr)))
+for k, group in groups.items():
+    group.sort()
+    if [x[0] for x in group] != list(range(1, len(group) + 1)):
+        raise ValueError(k)
+paths = {k: [s for s, _ in groupby(x[1] for x in g)] for k, g in groups.items()}
+for code in ("705", "706"):
+    a, b = paths.pop((code, "1")), paths.pop((code, "2"))
+    if a[-1] != b[0] or b[-1] != a[0]:
+        raise ValueError(code)
+    paths[code, "loop"] = a + b[1:]
+patterns = []
+for (line, direction), stops in paths.items():
+    light_rail = line[0].isdigit()
+    name, hant, zh, color = lines.get(
+        line, ("Light Rail " + line, "輕鐵 " + line, "轻铁 " + line, "#906712")
+    )
+    patterns.append(
+        dict(
+            id=line + "." + direction,
+            line=line,
+            name=name,
+            zh=zh,
+            zhHant=hant,
+            mode="light-rail" if light_rail else "metro",
+            operator="MTR",
+            color=color,
+            stops=stops,
+            direction=points[stops[-1]]["name"],
+        )
+    )
+write("patterns", patterns)
+print(len(points), "boarding points", len(patterns), "patterns")
+write("release", dict(version=date.fromisoformat(sys.argv[2]).isoformat()))
