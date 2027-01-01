@@ -664,6 +664,11 @@ export interface StationPlan {
   }[];
 }
 
+export interface StationAccess {
+  categories: Record<string, [en: string, zh: string]>;
+  stations: Record<string, [code: string, en: string, zh: string][]>;
+}
+
 export interface IndoorGraph {
   nodes: [number, number, number][];
   links: [from: number, to: number, decimetres: number, kind: number, barrier: number, both: number][];

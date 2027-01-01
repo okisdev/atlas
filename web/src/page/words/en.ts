@@ -36,6 +36,9 @@ export const en = {
   overview: 'Street detail unavailable here',
   tileRetry: 'Retry map tiles',
   transit: {
+    accessGuide: 'Accessibility features',
+    unknownAccess: 'No details listed',
+
     border: 'Approximate walk only. Allow extra time for ticket checks and border clearance.',
     west: 'West Kowloon · High Speed Rail',
     austin: 'Austin',

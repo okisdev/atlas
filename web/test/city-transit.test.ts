@@ -117,7 +117,12 @@ test('fare tables separate airport and ordinary products, split gates and padded
     JSON.parse(
       readFileSync(new URL('../../dist/latest/catalog/transit/hk/' + name + '.json', import.meta.url), 'utf8'),
     );
-  const fares = file('fares');
+  const { gunzipSync } = await import('node:zlib');
+  const fares = JSON.parse(
+    gunzipSync(readFileSync(new URL('../../data/generated/transit/hk/fares.json.gz', import.meta.url))).toString(),
+  );
+  const published = file('fares');
+  assert.ok(published.airport.rates[published.airport.pairs['44:47']][0] > 0);
   const { points } = file('network') as TransitNetwork;
   const query = (a: string, b: string) => hkPrices(fares, points['hk-' + a], points['hk-' + b]);
   assert.deepEqual(query('hok', 'air')[0].prices.slice(0, 5), [12000, 13000, 6000, 6500, null]);

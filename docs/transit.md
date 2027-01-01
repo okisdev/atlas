@@ -39,3 +39,36 @@ Request only the selected stop from the public [ArriveLah](https://github.com/ch
 To supply an authorized local export, use `pnpm refresh:sg-status FILE` before building. The input is a JSON object containing an ISO timestamp in `updated` and one or more original LTA envelopes in `alerts` (TrainServiceAlerts), `crowding` (PCDRealTime) and `lifts` (FacilitiesMaintenance with resolved records). Do not include credentials or signed download links. Keep snapshots younger than ten minutes. Treat an absent or expired status as unknown. Check the [official rail status](https://www.mytransport.sg/trainstatus) before relying on a connection.
 
 Use [adult card fares](https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/) with the [transfer rules](https://www.ptc.gov.sg/fares/distance-fares-and-transfer-rules/). Label results as estimates. The planner uses a four hour horizon, at most four rides, a four minute transfer allowance, public walking paths up to 550 metres per link and 900 metres total. Bus travel time uses stop distances and a dwell allowance. Train fares use estimated distance and may differ from the charged distance. Do not promise a last connection, an accessible walk or concession pricing.
+
+## Hong Kong
+
+Use `catalog/transit/hk/network.json` to resolve MTR, Light Rail, Tramways and Peak Tram services. A stop is local to a network. Resolve the stable directory link with `station`, predictions with `arrivalCode` and fares with the line specific `fareIds`. Treat special stops separately. Keep the two airport products separate even where the station code is shared. A zero or absent price must never imply a free trip.
+
+Use `times.json` for Transport Department frequency windows at tram termini. Respect the service calendar, local midnight and exceptions. Do not generate scheduled MTR departures or vehicle positions from arrival predictions. For current service check the [operator timetable](https://www.mtr.com.hk/en/customer/services/train_service_index.html). For predictions read the [MTR dictionary](https://opendata.mtr.com.hk/doc/Next_Train_DataDictionary_v1.7.pdf) or [Light Rail dictionary](https://opendata.mtr.com.hk/doc/LR_Next_Train_DataDictionary_v1.2.pdf). Retain special routes, diversions and distinct destinations on the same platform. Treat unavailable feeds and expired responses as unknown.
+
+Load `indoor/{station}.json` and `walk/{station}.json` only when requested. A floor record represents one mapped area. Elevation, direction and facility indices must belong to the same release. A matched facility is a nearby graph anchor, not proof of unrestricted access. Check lift service on site. Use the outdoor links for approximate walking distances between entrances. Do not infer a paid transfer from proximity or include immigration procedures in the walk duration. Keep partial track coverage visible as a schematic.
+
+### Validate an update
+
+Run `pnpm refresh:hk` with no argument to retrieve MTR and Transport Department releases, or pass the input folder described below for an offline replay. Retain the current edition when source digests have not changed. Publish only after validating the complete set of generated files. Review changes to stop identities, line membership, transfer topology, coverage or fare pairs before replacing the pinned inputs. Keep the previous deployment if the refresh or any gate fails.
+
+For a structural rebuild, prepare a clean checkout and a private `INPUT` folder.
+
+1. From [MTR open data](https://data.gov.hk/en-data/dataset/mtr-data-routes-fares-barrier-free-facilities) save both station lists, the three fare tables and both accessibility tables by their CSV basenames. Save the Transport Department [traditional Chinese GTFS](https://static.data.gov.hk/td/pt-headway-tc/gtfs.zip) and [tram route files](https://data.gov.hk/en-data/dataset/hk-td-tis_23-routes-fares-geojson) as `gtfs.zip`, `tram.json` and `ptram.json`. Compare the SHA256 digests against `catalog/transit/hk/sources.json`.
+2. Use the Lands Department [indoor map index](https://portal.csdi.gov.hk/csdi-webpage/dataset/landsd_rcd_1671437329821_60808) as `index.geojson`. Save each train station GeoJSON archive under `venues/{Venue_ID}.zip`. Obtain the PedestrianRoute layers of the [indoor network](https://portal.csdi.gov.hk/csdi-webpage/dataset/landsd_rcd_1742809197336_78665) and [pedestrian network](https://portal.csdi.gov.hk/csdi-webpage/dataset/landsd_rcd_1637222018065_52265) as `indoor.geojson` and `outdoor.geojson`. Keep the index out of published files. Retain government, Lands Department and CSDI attribution and follow the [portal terms](https://portal.csdi.gov.hk/csdi-webpage/doc/TNC).
+3. Reuse the matching Geofabrik China snapshot from [the railway procedure](rail.md). Verify its digest before extracting passenger tracks. Keep OpenStreetMap attribution with the derived shapes and preserve the conditions of the [Open Database License](https://opendatacommons.org/licenses/odbl/1-0/).
+4. Set `EDITION` to the reviewed ISO calendar date. Run the following from the repository root. Inspect the resulting names, station links, holiday exceptions, fare changes, floor anchors and missing tracks before publication.
+
+```sh
+python3 web/hk-transit.py "$INPUT" "$EDITION"
+python3 web/hk-trams.py "$INPUT"
+uv run web/hk-paths.py "$INPUT/china.osm.pbf"
+uv run web/hk-indoor.py "$INPUT"
+uv run web/hk-walk.py "$INPUT"
+pnpm refresh:hk "$INPUT"
+pnpm run build
+pnpm exec vp check
+pnpm test
+pnpm --filter atlas-web build
+pnpm check:rail
+```

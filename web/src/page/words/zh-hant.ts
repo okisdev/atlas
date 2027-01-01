@@ -36,6 +36,9 @@ export const zhHant: Words = {
   overview: '這裡暫未提供街道詳圖',
   tileRetry: '重新載入底圖',
   transit: {
+    accessGuide: '無障礙設施',
+    unknownAccess: '暫無設施資料',
+
     border: '只估算步行距離。請預留另行驗票和過關時間。',
     west: '西九龍 · 高鐵',
     austin: '柯士甸',
