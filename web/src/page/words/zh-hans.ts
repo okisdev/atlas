@@ -28,6 +28,16 @@ export const zhHans: Words = {
   overview: '这里暂未覆盖街道详图',
   tileRetry: '重新加载底图',
   transit: {
+    footHK: '仅估算站外连接，通行以现场为准。',
+    indoorWalk: '站内步行',
+    insideFrom: '起点',
+    short: '最短',
+    stepFree: '避开楼梯',
+    outsideGates: '少过闸',
+    staticWalk: '按静态路网估算，请现场确认电梯和闸机。',
+    noFoot: '暂未核实符合条件的路径',
+    walkKinds: ['步行', '电梯', '扶梯', '楼梯', '斜坡', '自动步道', '楼梯升降机'],
+
     indoor: '站内地图',
     floor: '楼层',
 

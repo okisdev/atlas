@@ -4,6 +4,8 @@ import { gunzipSync } from 'node:zlib';
 import type {
   Station,
   StationPlan,
+  IndoorGraph,
+  Interchange,
   TransitNetwork,
   HongKongFares,
   TransitExit,
@@ -230,6 +232,36 @@ function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
   const exits = read<TransitExit[]>('exits');
   for (const [id, ref, pos] of exits)
     if (!Object.hasOwn(plans, id) || !ref || !insideHK(pos)) throw new Error('Unknown exit ' + ref);
+  const graphs = read<Record<string, IndoorGraph>>('pedestrian');
+  for (const [key, plan] of Object.entries(plans)) {
+    const g = graphs[key];
+    const node = (i: number) => Number.isInteger(i) && i >= 0 && i < g.nodes.length;
+    if (
+      !g ||
+      !g.links.length ||
+      !g.nodes.every((p) => insideHK(p) && Number.isFinite(p[2])) ||
+      !g.gates.every(node) ||
+      g.links.some(
+        ([a, b, d, k, w, r]) =>
+          !node(a) || !node(b) || d <= 0 || k < 0 || k > 6 || ![0, 1].includes(w) || ![0, 1].includes(r),
+      )
+    )
+      throw new Error('Invalid indoor link ' + key);
+    for (const [id, i] of Object.entries(g.anchors)) {
+      const [f, j] = id.split('/').map(Number);
+      if (!node(i) || !plan.floors[f]?.facilities[j]) throw new Error('Unknown facility ' + key);
+    }
+    save('walk/' + key, g);
+  }
+  const links = read<Interchange[]>('links');
+  const exists = (id: string) => Object.hasOwn(points, id) || id === 'hk-wek';
+  for (const [a, b, m] of links)
+    if (!exists(a) || !exists(b) || a === b || m <= 0 || m > 750) throw new Error('Bad pedestrian connection ' + a);
+  save('walk', { links: links.filter(([a, b]) => a !== 'hk-wek' && b !== 'hk-wek') });
+  save(
+    'west-kowloon',
+    links.filter(([a, b]) => a === 'hk-wek' || b === 'hk-wek'),
+  );
   save('exits', exits);
   save('fares', prices);
   save('rail', rail);

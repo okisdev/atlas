@@ -36,6 +36,16 @@ export const en = {
   overview: 'Street detail unavailable here',
   tileRetry: 'Retry map tiles',
   transit: {
+    footHK: 'Approximate outdoor links only. Check access on site.',
+    indoorWalk: 'Walk inside the station',
+    insideFrom: 'Starting point',
+    short: 'Shortest',
+    stepFree: 'Avoid steps',
+    outsideGates: 'Avoid gates',
+    staticWalk: 'Mapped paths only. Check lifts and gates on site.',
+    noFoot: 'No verified path for this selection',
+    walkKinds: ['Walk', 'Lift', 'Escalator', 'Stairs', 'Ramp', 'Moving walkway', 'Stairlift'],
+
     indoor: 'Station map',
     floor: 'Floor',
 

@@ -622,7 +622,7 @@ export interface TransitTimes {
   >;
 }
 export interface TransitWalks {
-  links: [from: string, to: string, metres: number][];
+  links: [from: string, to: string, metres: number, exit?: string, entry?: string][];
 }
 
 export type TransitExit = [stop: string, ref: string, position: [number, number]];
@@ -661,3 +661,11 @@ export interface StationPlan {
     facilities: IndoorFeature[];
   }[];
 }
+
+export interface IndoorGraph {
+  nodes: [number, number, number][];
+  links: [from: number, to: number, decimetres: number, kind: number, barrier: number, both: number][];
+  anchors: Record<string, number>;
+  gates: number[];
+}
+export type Interchange = [from: string, to: string, metres: number, exit: string, entry: string];
