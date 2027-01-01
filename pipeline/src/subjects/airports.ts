@@ -1,5 +1,7 @@
 import { isTerritory, readTerritories } from '../directory/territories.ts';
-import { isTimezone, nameError } from '../directory/validation.ts';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { isDate, isList, isOfficialSource, type Checks, isTimezone, nameError } from '../directory/validation.ts';
 import type { Airport, Names } from '../formats.ts';
 import { positionError, type Subject } from './subject.ts';
 
@@ -8,7 +10,7 @@ const icaoCode = /^[A-Z][A-Z0-9]{3}$/;
 const types = ['hub', 'large', 'medium', 'small', 'heliport', 'seaplane'];
 
 /** An airport names its city by its ID, or in full when the directory does not list it. */
-type Entry = Omit<Airport, 'iata' | 'region' | 'city'> & { city: string | Names };
+type Entry = Omit<Airport, 'metro' | 'iata' | 'region' | 'city'> & { city: string | Names };
 
 export const airports: Subject<Airport> = {
   brand: { of: ({ brand }) => brand, types: ['airport'] },
@@ -58,3 +60,39 @@ export const airports: Subject<Airport> = {
     return airports;
   },
 };
+
+interface Metro {
+  code: string;
+  airports: string[];
+  checked: string;
+  sources: string[];
+}
+
+export function loadMetros(directory: string, airports: Airport[], { keys, fail }: Checks) {
+  const file = 'travel/metros.json';
+  const rows: Metro[] = JSON.parse(readFileSync(join(directory, file), 'utf8'));
+  if (!Array.isArray(rows)) {
+    fail(file + ' must be an array');
+    return [];
+  }
+  const seen = new Set<string>();
+  const byCode = new Map(airports.map((a) => [a.iata, a]));
+  for (const row of rows) {
+    if (!keys(row, ['code', 'airports', 'checked', 'sources'], file)) continue;
+    const { code, checked, sources } = row;
+    if (typeof code !== 'string' || !iataCode.test(code) || seen.has(code) || byCode.has(code))
+      fail(file + ' invalid or repeated city code ' + code);
+    seen.add(code);
+    if (!isDate(checked) || !isList(sources, isOfficialSource)) fail(file + ' missing sources or date for ' + code);
+    if (!isList(row.airports, (iata) => typeof iata === 'string' && byCode.has(iata)) || row.airports.length < 2) {
+      fail(file + ' expected distinct known airports for ' + code);
+      continue;
+    }
+    for (const iata of row.airports) {
+      const airport = byCode.get(iata)!;
+      if (airport.metro) fail(file + ' conflicting city groups for ' + iata);
+      else airport.metro = code;
+    }
+  }
+  return rows;
+}

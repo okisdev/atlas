@@ -1,3 +1,4 @@
+import { kilometers } from '../distance.ts';
 import type { City, Place, PlaceChunk, PlaceRow } from '../formats.ts';
 import type { Family, Range } from './ranges.ts';
 import { hex, tableFiles } from './files.ts';
@@ -67,13 +68,6 @@ export function* rawChunks(ranges: Iterable<Range & { place?: RawPlace }>): Gene
 }
 
 const radians = Math.PI / 180;
-export function kilometers([ax, ay]: [number, number], [bx, by]: [number, number]) {
-  const half =
-    Math.sin(((by - ay) * radians) / 2) ** 2 +
-    Math.cos(ay * radians) * Math.cos(by * radians) * Math.sin(((bx - ax) * radians) / 2) ** 2;
-  return 12742 * Math.asin(Math.min(1, Math.sqrt(half)));
-}
-
 /** Finds the city of the directory that a place is, or is part of. A small town elsewhere has none, however near a large city is. */
 export function cityReader(cities: Pick<City, 'id' | 'region' | 'name' | 'position'>[]) {
   const cells = new Map<string, { id: string; name: string; position: [number, number] }[]>();

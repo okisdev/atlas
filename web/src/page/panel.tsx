@@ -1,3 +1,5 @@
+import { FleetLink } from './aircraft.tsx';
+import { Guide } from './guide.tsx';
 import type {
   Airport,
   OrganizationKind,
@@ -591,6 +593,8 @@ export function Profile({
           show={(address) => words.ranges(brand.networks!.find(({ file }) => address.endsWith(file))!.total)}
         />
       </dl>
+      {directory.fleetBrands.includes(brand.id) && <FleetLink directory={directory} go={go} brand={brand.id} />}
+      {flies.length > 0 && <Guide directory={directory} go={go} airline={brand.id} />}
       {airports.length > 0 && (
         <ul className="rows">
           {airports.map((airport) => (
@@ -674,6 +678,7 @@ export function AirportCard({
       <dl className="facts">
         <Fact sign={<ClockIcon />} label={words.localTime} values={local ? [local] : []} />
         <Fact sign={<GlobeIcon />} label={words.timezone} values={airport.timezone ? [airport.timezone] : []} />
+        {airport.metro && <Fact sign={<GlobeIcon />} label={words.metroCode} values={[airport.metro]} />}
         <Fact sign={<BoardingPassIcon />} label={words.airportCode} values={[iata, ...(icao ? [icao] : [])]} />
         <Fact
           sign={<GlobeIcon />}
@@ -688,6 +693,7 @@ export function AirportCard({
           <CityRow city={listed} go={go} />
         </ul>
       )}
+      <Guide directory={directory} go={go} airport={iata} />
       {network.value && <Serving network={network.value} directory={directory} go={go} />}
     </>
   );

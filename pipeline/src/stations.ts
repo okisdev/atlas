@@ -4,7 +4,7 @@ import { isTerritory, readTerritories } from './directory/territories.ts';
 import { type Checks, isText } from './directory/validation.ts';
 import type { City, Station, StationNames } from './formats.ts';
 import { shards, shardsOf } from './names.ts';
-import { kilometers } from './networks/places.ts';
+import { kilometers } from './distance.ts';
 import { stationTypes } from './subjects/stations.ts';
 import { positionError } from './subjects/subject.ts';
 

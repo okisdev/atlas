@@ -23,13 +23,16 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Carriers | `catalog/carriers.json` | Find the operator behind a mobile network code or an AS number |
 | Service networks | `networks/services/telegram.txt` | Read the addresses that a service publishes, one CIDR per line |
 | Airlines | `catalog/airlines.json` | Find an airline by IATA or ICAO code, call sign or ticket prefix |
+| Aircraft | `catalog/aircraft.json` | Compare aircraft specifications, cabin versions, registrations and operator history |
 | Aircraft types | `catalog/aircraft-types.json` | Match equipment codes to aircraft models and families |
 | Flight legs | `catalog/flights.json` | Look up routes by airline or airport, with dated schedules and operating records where available |
+| Departures by date | `catalog/flight-days.json` | Compare local departure dates, scheduled durations and weekly counts by airline and direction |
 | Flight archives | `catalog/flights/history.json` | Find earlier snapshots by source and period |
 | Banks | `catalog/banks.json` | Find the SWIFT codes of a brand |
 | [Card networks](docs/brands.md#card-networks) | `catalog/card-networks.json` | Look up payment networks and their home markets by brand ID |
 | SWIFT codes | `catalog/bics/hk.json` | Find the institution behind a SWIFT code, one file per territory |
-| Airports | `catalog/airports.json` | Find an airport, city, time zone and position by IATA or ICAO code |
+| Airport guide | `catalog/airport-guide.json` | Find terminal access, airline services, airport facilities, rail links and ferries |
+| Airports | `catalog/airports.json` | Look up airports by IATA, ICAO or metropolitan code |
 | Territories | `catalog/territories.json` | Find the currency, emergency numbers, sockets and side of the road of a territory |
 | Stations | `catalog/stations/kr.json` | Find a railway or metro station by its name or code, one file per territory |
 | Cities | `catalog/cities.json` | Find a city, its names and its position |

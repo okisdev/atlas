@@ -6,7 +6,7 @@ import { isTerritory, readTerritories } from '../directory/territories.ts';
 import { validation } from '../directory/validation.ts';
 import { download, downloadTo } from '../download.ts';
 import type { City, Store } from '../formats.ts';
-import { kilometers } from '../networks/places.ts';
+import { kilometers } from '../distance.ts';
 import { cacheFile, digest, type StoreSnapshot } from '../networks/snapshot.ts';
 import { cache, data } from '../paths.ts';
 import type { StoreLine } from '../stores.ts';

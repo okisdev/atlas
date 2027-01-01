@@ -6,7 +6,7 @@ import { Converter as Traditional } from 'opencc-js/cn2t';
 import { Converter as Simplified } from 'opencc-js/t2cn';
 import { isTerritory } from '../directory/territories.ts';
 import { download, downloadTo } from '../download.ts';
-import { kilometers } from '../networks/places.ts';
+import { kilometers } from '../distance.ts';
 import { data } from '../paths.ts';
 import type { OrganizationKind } from '../formats.ts';
 import type { RawOrganization } from '../organizations.ts';

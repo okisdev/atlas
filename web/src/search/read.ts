@@ -1,6 +1,7 @@
 import { catalog } from '../catalog.ts';
 import type {
-  AircraftCatalog,
+  Profiles,
+  AirportGuide,
   FlightCatalog,
   Hotel,
   Institution,
@@ -52,7 +53,8 @@ export const readTable = tableReader('networks/lookup');
 export const readPlaces = tableReader('networks/places');
 export const readNumberTable = tableReader('numbers');
 
-export const readAircraft = () => readFile<AircraftCatalog>('catalog/aircraft-types.json');
+export const readProfiles = () => readFile<Profiles>('catalog/aircraft.json');
+export const readGuide = () => readFile<AirportGuide>('catalog/airport-guide.json');
 export const readFlights = () => readFile<FlightCatalog>('catalog/flights.json');
 
 export const hotelsUnder = (brand: string) =>

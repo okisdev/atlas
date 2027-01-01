@@ -215,3 +215,30 @@ test('a passenger flight number skips the cargo holder while a bare code still l
   assert.ok(keys('QR 4971').includes('brand qatar-airways'));
   assert.ok(keys('DOT 19779').includes('brand cathay-pacific'));
 });
+
+test('a metropolitan code finds its airports while preserving direct airport lookup', () => {
+  for (const [code, members] of [
+    ['TYO', ['HND', 'NRT']],
+    ['NYC', ['JFK', 'EWR', 'LGA']],
+    ['SEL', ['ICN', 'GMP']],
+  ] as const) {
+    for (const airport of members) {
+      const hit = search(code).find((h) => h.to.airport === airport);
+      assert.equal(hit?.evidence?.text, code);
+      assert.ok(keys(airport).includes('airport ' + airport));
+    }
+  }
+});
+
+test('registrations, manufacturer numbers and hex addresses identify the individual aircraft', () => {
+  for (const text of ['ph-bcd', 'PHBCD', 'MSN 42149', '484fde'])
+    assert.equal(search(text).find((h) => h.to.airframe)?.to.airframe, 'boeing-737-800-42149');
+  for (const text of ['A333', 'A330-300', '333']) assert.ok(search(text).some((h) => h.to.model === 'airbus-a330-300'));
+  assert.ok(!search('42149').some((h) => h.to.airframe));
+});
+
+test('manufacturer numbers ignore numeric padding and equipment names do not match arbitrary fragments', () => {
+  for (const code of ['MSN 7484', 'msn07484'])
+    assert.equal(search(code).find((h) => h.to.airframe)?.to.airframe, 'airbus-a320neo-07484');
+  for (const token of ['ORD', 'ING', 'USA', 'ANA']) assert.ok(!search(token).some((h) => h.to.model), token);
+});

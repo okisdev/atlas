@@ -16,6 +16,7 @@ import {
   terminal,
   type FlightDirectory,
 } from '../subjects/flights.ts';
+import { refreshKorea } from './korea.ts';
 import { refreshUS } from './bts.ts';
 import { readTable } from './airports.ts';
 
@@ -360,6 +361,7 @@ if (import.meta.main) {
   const sources = from ? args.slice(2) : args;
   if (accept && sources.length !== 1) throw new Error('Name one verified source with --accept.');
   const jobs = {
+    kr: () => refreshKorea(subjects),
     us: () => refreshUS(subjects),
     hk: () => lastWeek(subjects),
     tw: async () => {
