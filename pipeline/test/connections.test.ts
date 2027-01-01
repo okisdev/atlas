@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import test from 'node:test';
 import { data } from '../src/paths.ts';
 import { checkConnections, type Connection } from '../src/subjects/connections.ts';
+import type { Terminal } from '../src/subjects/terminals.ts';
 
 const read = (path: string) => JSON.parse(readFileSync(join(data, path), 'utf8'));
 const rows: Connection[] = read('travel/connections.json');
@@ -30,7 +31,8 @@ test('every connection refers to published airports and stations', () => {
     rows.map(({ id }) => id).toSorted(),
   );
   const served = new Set(rows.flatMap((row) => row.airports));
-  for (const code of ['HKG', 'MFM', 'NRT', 'TPE', 'ICN', 'SHA', 'PVG', 'KIX']) assert.ok(served.has(code), code);
+  for (const code of ['HKG', 'MFM', 'NRT', 'TPE', 'ICN', 'SHA', 'PVG', 'KIX', 'JFK', 'HND'])
+    assert.ok(served.has(code), code);
 });
 
 test('stations keep the order of the operator', () => {
@@ -41,6 +43,56 @@ test('stations keep the order of the operator', () => {
   assert.equal(stops('shanghai-metro-line-2').length, 31);
   assert.equal(stops('kaohsiung-metro-red-line').length, 25);
   assert.equal(stops('arex-all-stop').length, 14);
+});
+
+test('JFK connects distinct AirTrain platforms with the subway and the Long Island Rail Road', () => {
+  const jamaica = byId.get('airtrain-jfk-jamaica')!;
+  const howard = byId.get('airtrain-jfk-howard-beach')!;
+  assert.deepEqual(jamaica.stops[0].interchange, ['lirr-penn-jamaica', 'lirr-grand-central-jamaica']);
+  assert.deepEqual(howard.stops[0].interchange, ['nyc-subway-a-far-rockaway']);
+  for (const line of [jamaica, howard]) {
+    assert.equal(line.partial, true);
+    assert.deepEqual(
+      line.stops.flatMap((s) => s.terminals ?? []),
+      ['T8', 'T5', 'T6', 'T4'],
+    );
+    for (const id of line.stops[0].interchange!) {
+      const arrival = byId.get(id)!.stops.at(-1)!;
+      assert.notEqual(arrival.station, line.stops[0].station);
+      assert.deepEqual(arrival.interchange, [line.id]);
+    }
+  }
+});
+
+test('Haneda line diagrams reach the right terminals and meet at Tenkubashi', () => {
+  const terminals = (read('travel/terminals.json') as Terminal[]).filter((t) => t.airport === 'HND');
+  const airport = byId.get('keikyu-airport-line')!;
+  const local = byId.get('tokyo-monorail-haneda-local')!;
+  const express = byId.get('tokyo-monorail-haneda-express')!;
+  const listed = read('stations/jp.json');
+  for (const line of [airport, local, express]) {
+    const stops = line.stops.filter((stop) => stop.airport === 'HND');
+    assert.deepEqual(
+      stops.flatMap((stop) => stop.terminals ?? []).sort((a, b) => a.localeCompare(b, 'en')),
+      ['T1', 'T2', 'T3'],
+    );
+    for (const stop of stops) {
+      assert.equal(listed[stop.station!.slice(3)].city, 'jp-tokyo');
+      for (const id of stop.terminals!)
+        assert.ok(terminals.find((t) => t.terminal === id)?.stations.includes(stop.station!), id);
+    }
+  }
+  assert.equal(local.stops.length, 11);
+  assert.deepEqual(
+    express.stops.map((s) => s.station),
+    ['jp-q124863397', 'jp-q5364359', 'jp-q5647752', 'jp-q5647754'],
+  );
+  assert.equal(airport.stops.length, 7);
+  const interchange = (line: Connection) => line.stops.find((s) => s.station === 'jp-q5367248');
+  assert.deepEqual(interchange(local)?.interchange, [airport.id]);
+  assert.deepEqual(interchange(airport)?.interchange, [local.id]);
+  assert.equal(interchange(airport)?.conditional, true);
+  assert.equal(interchange(express), undefined);
 });
 
 test('train numbers run on the days of the timetable', () => {

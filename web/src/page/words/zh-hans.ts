@@ -109,6 +109,8 @@ export const zhHans: Words = {
     access: '航站楼与交通',
     map: '航站楼地图',
     connections: '铁路与渡轮',
+    showLine: '在地图上查看',
+    schematic: '按停靠顺序连接的线路示意图',
     facilities: '机场设施',
     entry: '进入条件',
     entryHours: '进入条件和开放时间',

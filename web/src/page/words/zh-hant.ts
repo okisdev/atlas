@@ -117,6 +117,8 @@ export const zhHant: Words = {
     access: '客運大樓及交通',
     map: '客運大樓地圖',
     connections: '鐵路及渡輪',
+    showLine: '在地圖上查看',
+    schematic: '按停站次序連接的路線示意圖',
     facilities: '機場設施',
     entry: '入場條件',
     entryHours: '入場條件與開放時間',

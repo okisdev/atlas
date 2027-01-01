@@ -13,6 +13,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import type { Airport, Names, PageCity } from 'atlas-pipeline/formats';
 import { placeName, sizeOf } from './directory.ts';
 import { registerBasemap } from './basemap.ts';
+import type { TransitPath } from './transit.ts';
 import { flightsOf } from './flights.ts';
 import { citiesOf, locationsOf, pointKey, type MapPoint, type Viewport } from './points.ts';
 import { imageOf, MapChoices, MapSigns, type MapChoice } from './map-signs.tsx';
@@ -67,6 +68,8 @@ interface WorldMapProps {
   lit: string[];
   airports: Airport[];
   legs?: { from: string; to: string }[];
+  transit?: TransitPath;
+  onStop: (station: string) => void;
   selectedLeg?: string;
   onLeg?: (code: string) => void;
   /** The open point: an airport, a hotel, a city or where an address is. */
@@ -143,6 +146,8 @@ export default function WorldMap({
   counted,
   airports,
   legs,
+  transit,
+  onStop,
   selectedLeg,
   onLeg,
   spot: open,
@@ -175,11 +180,13 @@ export default function WorldMap({
   const flights = useMemo(() => (codes ? flightsOf(airports, codes.split(' ')) : undefined), [airports, codes]);
   const flying = Boolean(flights);
   const focus = selectedLeg && flights?.routes.has(selectedLeg) ? selectedLeg : '';
-  const frame = flights?.routes.get(focus) ?? flights?.bounds;
-  const spot = flying ? undefined : open;
+  const frame = transit?.bounds ?? flights?.routes.get(focus) ?? flights?.bounds;
+  const spot = flying || transit ? undefined : open;
   const pointIndex = useMemo(() => new Map(points.map((point) => [pointKey(point), point])), [points]);
   const selectedArea = areas?.features.find((f) => f.properties.id === area)?.properties;
   const current = {
+    transit,
+    onStop,
     areas,
     onArea,
     onRegion,
@@ -296,13 +303,16 @@ export default function WorldMap({
     };
     const areaUnder = (event: MapMouseEvent) => {
       const { areas } = latest.current;
-      if (!areas || !created.getLayer('district-fill')) return;
+      if (latest.current.transit || !areas || !created.getLayer('district-fill')) return;
       const feature = created.queryRenderedFeatures(event.point, {
         layers: ['district-name', 'district-fill', 'region-name', 'region-fill'],
       })[0];
       if (feature) return areas.features.find((f) => f.properties.id === feature.properties.id)?.properties;
     };
-    const objects = ['point-cluster', 'point', 'point-name', 'airport', 'town'];
+    const objects = () =>
+      latest.current.transit
+        ? ['transit-stop', 'transit-name']
+        : ['point-cluster', 'point', 'point-name', 'airport', 'town'];
     function choicesOf(features: MapGeoJSONFeature[]) {
       const { airports, cities, pointIndex, onAirport, onCity, onPoint, words } = latest.current;
       const choices = new Map<string, MapChoice>();
@@ -322,6 +332,13 @@ export default function WorldMap({
             });
           };
           choices.set(key, { key, type: 'cluster', name: point_count.toLocaleString(words.tag), open });
+        } else if (feature.source === 'transit' && latest.current.transit?.stationIds.has(code)) {
+          choices.set(key, {
+            key,
+            type: 'station',
+            name: feature.properties[words.field] ?? feature.properties.name,
+            open: () => latest.current.onStop(code),
+          });
         } else if (feature.source === 'points') {
           const point = pointIndex.get(code);
           if (point)
@@ -349,13 +366,13 @@ export default function WorldMap({
               [x - 7, y - 7],
               [x + 7, y + 7],
             ],
-            { layers: objects },
+            { layers: objects() },
           )
         : [];
     const keyboard = (event: KeyboardEvent) => {
       if (event.key !== 'Enter' || latest.current.flights || !created.getLayer('town')) return;
       event.preventDefault();
-      setChoices(choicesOf(created.queryRenderedFeatures({ layers: objects })));
+      setChoices(choicesOf(created.queryRenderedFeatures({ layers: objects() })));
     };
     created.getCanvas().setAttribute('aria-keyshortcuts', 'Enter');
     created.getCanvas().addEventListener('keydown', keyboard);
@@ -369,7 +386,7 @@ export default function WorldMap({
       const hit = nearby(event).length > 0;
       const area = !hit && areaUnder(event);
       if (area) return light(area.id, 'areas');
-      light(hit ? undefined : under(event));
+      light(hit || latest.current.transit ? undefined : under(event));
       if (hit) created.getCanvas().style.cursor = 'pointer';
     });
     created.on('mouseout', () => light());
@@ -398,7 +415,7 @@ export default function WorldMap({
       else {
         const area = areaUnder(event);
         if (area) latest.current.onArea(area);
-        else latest.current.onPlace(under(event));
+        else if (!latest.current.transit) latest.current.onPlace(under(event));
       }
     });
     const flip = () => {
@@ -446,8 +463,18 @@ export default function WorldMap({
       ['airport', 'airport'],
     ] as const)
       if (map!.getLayer(layer))
-        map!.setLayoutProperty(layer, 'visibility', !flying && layers?.includes(group) ? 'visible' : 'none');
-  }, [map, ready, layers, flying]);
+        map!.setLayoutProperty(
+          layer,
+          'visibility',
+          !flying && !transit && layers?.includes(group) ? 'visible' : 'none',
+        );
+  }, [map, ready, layers, flying, transit]);
+  useEffect(() => {
+    if (ready)
+      void map
+        ?.getSource<GeoJSONSource>('transit')
+        ?.setData(transit?.data ?? { type: 'FeatureCollection', features: [] });
+  }, [map, ready, transit]);
   useEffect(() => {
     if (!ready || !map) return;
     const source = map.getSource<GeoJSONSource>('flights');
@@ -491,10 +518,14 @@ export default function WorldMap({
       const fit = () => {
         map.setMinZoom(Math.log2(innerWidth / 512));
         const padding = room();
+        if (transit) {
+          padding.top += 24;
+          padding.left = padding.right = Math.min(88, Math.round(innerWidth * 0.18));
+        }
         const width = innerWidth - padding.left - padding.right;
-        padding.bottom = Math.max(padding.bottom, innerHeight - padding.top - width);
+        if (!transit) padding.bottom = Math.max(padding.bottom, innerHeight - padding.top - width);
         padMap(map, padding);
-        map.fitBounds(frame, { maxZoom: 8, ...motion });
+        map.fitBounds(frame, { maxZoom: transit ? 14 : 8, ...motion });
       };
       fit();
       const subscription = map.on('resize', fit);
@@ -523,7 +554,7 @@ export default function WorldMap({
       Math.max(...frames.map(([, , , north]) => north)),
     ];
     map.fitBounds(bounds, { padding: room(), maxZoom: spot ? spotZoom : 8, ...motion });
-  }, [map, key, spot, spotZoom, frame, selectedArea]);
+  }, [map, key, spot, spotZoom, frame, selectedArea, transit]);
 
   return (
     <>

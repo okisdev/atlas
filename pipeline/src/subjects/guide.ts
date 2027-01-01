@@ -24,7 +24,9 @@ export function loadGuide(directory: string, subjects: Subjects, stations: Stati
   const names = stations
     .filter((s) => access.has(s.id))
     .map(({ id, region, name, zh, zhHant }) => ({ id, region, name, zh, zhHant }));
+  const connected = new Set(connections.flatMap((c) => c.stops.flatMap((s) => (s.station ? [s.station] : []))));
+  const stopPositions = Object.fromEntries(stations.filter((s) => connected.has(s.id)).map((s) => [s.id, s.position]));
   const notice = [...new Set(terminals.flatMap((t) => (t.notice ? [t.notice] : [])))].join('\n');
-  return { notice, terminals, connections, facilities, services, stations: names };
+  return { notice, terminals, connections, facilities, services, stations: names, stopPositions };
 }
 export type AirportGuide = ReturnType<typeof loadGuide>;

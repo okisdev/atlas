@@ -29,6 +29,7 @@ import { useViewportPoints } from '../search/viewport.ts';
 import { AccessCard, AccessLinks, accessRegion, accessPoints } from './access.tsx';
 import { inArea } from './area-map.ts';
 import { AreaCard, useAreas } from './areas.tsx';
+import { readTransit, TransitCard } from './guide.tsx';
 import { AircraftCard } from './aircraft.tsx';
 import { FlightPanel } from './flight-panel.tsx';
 import { Failed, Looking, None } from './none.tsx';
@@ -102,7 +103,11 @@ export function Page() {
   const kind = ALL_KINDS.find(({ id }) => id === here.kind);
   const airline =
     brand && directory?.airlines.some((a) => !a.cargo && a.id === brand.id && (!here.place || a.region === here.place));
-  const catalog = useAsked(!here.airframe && !here.model && (airline || airport) ? 'flights' : undefined, readFlights);
+  const transit = useAsked(here.connection, readTransit);
+  const catalog = useAsked(
+    !here.connection && !here.airframe && !here.model && (airline || airport) ? 'flights' : undefined,
+    readFlights,
+  );
   const network = useMemo(
     () =>
       directory && catalog.value
@@ -116,10 +121,11 @@ export function Page() {
     [directory, catalog.value, airport, brand, here.place, here.flight],
   );
   const routes = { ...catalog, value: network };
-  const travel = !here.area && Boolean(here.station || city || airport);
+  const travel = !here.connection && !here.area && Boolean(here.station || city || airport);
   const stationRegion = airport?.region ?? city?.region ?? here.place;
   const stops = useAsked(
-    stationRegion &&
+    !here.connection &&
+      stationRegion &&
       directory?.stations[stationRegion] &&
       (travel || (kind === TRAVEL && !brand && (!here.type || here.type === RAILWAY)))
       ? stationRegion
@@ -159,7 +165,9 @@ export function Page() {
   const legs = airport && !here.leg && !here.flight ? undefined : network?.legs;
   const [viewport, setViewport] = useState<Viewport>();
   const visible =
-    legs?.length || here.area === 'all' || here.model || here.airframe || here.data ? undefined : viewport;
+    legs?.length || here.connection || here.area === 'all' || here.model || here.airframe || here.data
+      ? undefined
+      : viewport;
   const district = areas.value?.features.find(
     (f) => f.properties.id === here.area && f.properties.level === 'district',
   );
@@ -300,6 +308,8 @@ export function Page() {
     ) : (
       <None>{words.missing}</None>
     )
+  ) : here.connection ? (
+    <TransitCard {...shared} asked={transit} />
   ) : here.access && here.place ? (
     <AccessCard {...shared} asked={access} point={entry} />
   ) : here.model || here.airframe ? (
@@ -349,6 +359,7 @@ export function Page() {
     here.place,
     here.area,
     here.access,
+    here.connection,
     here.kind,
     here.type,
     here.id,
@@ -391,6 +402,8 @@ export function Page() {
           counted={Boolean(kind) && !brand && !here.place}
           airports={directory.airports}
           legs={legs}
+          transit={transit.value?.path}
+          onStop={(id) => visit({ station: id, place: id.split('-')[0] })}
           selectedLeg={connectionOf(network, here.leg)?.code}
           onLeg={(leg) => visit({ ...here, leg, day: undefined })}
           spot={spot}
