@@ -119,6 +119,7 @@ function History({ airframe, directory, go, route }: Shared & { airframe: Airfra
   const date = route.day ?? airframe.checked;
   const age = airframeAge(airframe, date);
   const at = airframeAt(airframe, date);
+  const registration = route.day ? at.registration : airframe.registrations.at(-1)?.registration;
   const period = (r: { start?: string; end?: string }) =>
     [r.start && w.since(r.start), r.end && w.before(r.end)].filter(Boolean).join(' · ');
   const operator = (id: string) => (
@@ -129,7 +130,7 @@ function History({ airframe, directory, go, route }: Shared & { airframe: Airfra
   return (
     <>
       <Head
-        title={airframe.name ?? at.registration ?? type?.name ?? airframe.aircraftType}
+        title={airframe.name ?? registration ?? type?.name ?? airframe.aircraftType}
         mark={
           <Sign>
             <PlaneIcon />
