@@ -244,3 +244,28 @@ test('only current tile failures offer retry and recovery keeps the visible base
   fail();
   assert.equal(states.at(-1), 'overview');
 });
+
+test('Singapore street tiles read bounded ranges from bundled assets without an R2 object', async () => {
+  const { readFileSync } = await import('node:fs');
+  let reads = 0;
+  const assets = {
+    fetch: async (req) => {
+      const { pathname } = new URL(req.url);
+      assert.match(pathname, /^\/latest\/catalog\/ground\/sg\/\d+\.bin$/);
+      assert.equal(req.headers.has('range'), false);
+      const bytes = readFileSync(new URL('../../dist' + pathname, import.meta.url));
+      assert.ok(bytes.length <= 262144);
+      reads++;
+      return new Response(bytes);
+    },
+  };
+  const address = destinationTiles([103.83254, 1.30324], 15, 390, 844)[0];
+  assert.ok(address);
+  const req = new Request('https://atlas.harisfox.com' + address);
+  const res = await worker.fetch(req, { ASSETS: assets });
+  assert.equal(res.status, 200);
+  assert.ok((await res.arrayBuffer()).byteLength > 0);
+  assert.ok(reads > 0);
+  const bad = await worker.fetch(req, { ASSETS: { fetch: async () => new Response('incomplete') } });
+  assert.equal(bad.status, 503);
+});

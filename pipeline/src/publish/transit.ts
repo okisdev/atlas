@@ -1,0 +1,142 @@
+import { existsSync, readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import { gunzipSync } from 'node:zlib';
+import type {
+  Station,
+  TransitNetwork,
+  TransitExit,
+  TransitShapes,
+  TransitVolume,
+  TransitTimes,
+  TransitWalks,
+} from '../formats.ts';
+import { isDate, isTimezone } from '../directory/validation.ts';
+import { hash } from 'node:crypto';
+import { streets } from '../tile-archive.ts';
+import { data } from '../paths.ts';
+
+export function transitFiles(stations: Station[]) {
+  const files = new Map<string, string | Buffer>();
+  const region = 'sg';
+  function read<T>(key: string): T {
+    const text = gunzipSync(readFileSync(join(data, 'generated/transit', region, key + '.json.gz')), {
+      maxOutputLength: 14 * 1024 * 1024,
+    }).toString();
+    files.set('catalog/transit/' + region + '/' + key + '.json', text);
+    return JSON.parse(text);
+  }
+  const network = read<TransitNetwork>('network');
+  const times = read<TransitTimes>('times');
+  const { points, patterns } = network;
+  const exists = (id: string) => Object.hasOwn(points, id);
+  const stationIds = new Set(stations.filter((s) => s.region === region).map((s) => s.id));
+  const inside = ([lng, lat]: number[]) => lng >= 103.4 && lng <= 104.3 && lat >= 1.1 && lat <= 1.7;
+  if (
+    network.region !== region ||
+    !isTimezone(network.timezone) ||
+    !isDate(network.version) ||
+    !isDate(network.start) ||
+    !isDate(network.end) ||
+    network.start > network.version ||
+    network.end < network.version ||
+    network.version !== times.version ||
+    !patterns.length ||
+    !times.holidays.every(isDate)
+  )
+    throw new Error('Invalid transit release');
+  const codes = new Set<string>();
+  for (const [id, p] of Object.entries(points)) {
+    if (!p.name || !p.codes.length || !inside(p.position) || (p.station && !stationIds.has(p.station)))
+      throw new Error('Invalid boarding point ' + id);
+    for (const code of p.codes) {
+      if (!code || codes.has(code)) throw new Error('Conflicting transport code ' + code);
+      codes.add(code);
+    }
+  }
+  const allowList = JSON.parse(readFileSync(join(data, 'generated/transit', region, 'bus-codes.json'), 'utf8'));
+  const busIds = Object.keys(points)
+    .filter((id) => points[id].road)
+    .sort();
+  if (
+    !busIds.length ||
+    busIds.some((id) => !/^\d{5}$/.test(id)) ||
+    JSON.stringify(busIds) !== JSON.stringify(allowList)
+  )
+    throw new Error('Inconsistent bus stop list');
+  for (const c of times.calendars)
+    if (
+      !isDate(c.start) ||
+      !isDate(c.end) ||
+      c.start > c.end ||
+      c.days.length !== 7 ||
+      c.days.some((v) => v !== 0 && v !== 1) ||
+      Object.entries(c.exceptions).some(([day, value]) => !isDate(day) || ![1, 2].includes(value))
+    )
+      throw new Error('Invalid service calendar');
+  const keys = new Set<string>();
+  for (const p of patterns) {
+    if (!p.line || !p.direction || !p.operator || keys.has(p.id) || p.stops.length < 2 || !p.stops.every(exists))
+      throw new Error('Invalid transit pattern ' + p.id);
+    keys.add(p.id);
+    const size = p.stops.length;
+    if (p.mode === 'bus') {
+      const rows = times.windows[p.id];
+      if (
+        p.distance?.length !== size ||
+        p.distance.some((d, i, a) => !Number.isFinite(d) || d < (a[i - 1] ?? 0)) ||
+        rows?.length !== size ||
+        rows.some(
+          (r) =>
+            r.length !== 6 ||
+            r.some(
+              (t, i) =>
+                !Number.isInteger(t) ||
+                t < -1 ||
+                t > 2880 ||
+                (i % 2 === 1 && (t < r[i - 1] || (r[i - 1] < 0 && t >= 0))),
+            ),
+        )
+      )
+        throw new Error('Invalid service hours ' + p.id);
+    } else {
+      const service = times.scheduled[p.id];
+      if (
+        !service?.runs.length ||
+        service.profiles.some(
+          (r) => r.length !== 2 * size || r.some((t, i) => !Number.isFinite(t) || (i > 0 && t < r[i - 1])),
+        ) ||
+        service.runs.some(
+          ([time, index, day]) => !service.profiles[index] || !times.calendars[day] || time < 0 || time > 172800,
+        )
+      )
+        throw new Error('Invalid timetable ' + p.id);
+    }
+  }
+  for (const [pair, shape] of Object.entries(read<TransitShapes>('rail'))) {
+    const [line, a, b] = pair.split('/');
+    if (
+      shape.length < 2 ||
+      !shape.every(inside) ||
+      !patterns.some((p) => p.line === line && p.stops.some((key, i) => key === a && p.stops[i + 1] === b))
+    )
+      throw new Error('Invalid track segment ' + pair);
+  }
+  for (const [id, shape] of Object.entries(read<TransitShapes>('shapes')))
+    if (!keys.has(id) || shape.length < 2 || !shape.every(inside)) throw new Error('Invalid transit shape ' + id);
+  for (const [id, ref, position] of read<TransitExit[]>('exits'))
+    if (!exists(id) || !ref || !inside(position)) throw new Error('Invalid exit ' + id);
+  for (const [a, b, m] of read<TransitWalks>('walk').links)
+    if (!exists(a) || !exists(b) || a === b || !(m > 0 && m <= 550)) throw new Error('Invalid footpath ' + a);
+  const volume = read<TransitVolume>('volume');
+  for (const [key, bins] of Object.entries(volume.counts))
+    if (!exists(key) || bins.length !== 48 || bins.some((n) => !Number.isSafeInteger(n) || n < 0))
+      throw new Error('Invalid passenger totals ' + key);
+  const status = join(data, 'generated/transit', region, 'status.json');
+  files.set('catalog/transit/' + region + '/status.json', existsSync(status) ? readFileSync(status, 'utf8') : 'null');
+  const archive = readFileSync(join(data, 'generated/transit', region, 'streets.pmtiles'));
+  if (archive.length !== streets.bytes || hash('sha256', archive) !== streets.digest)
+    throw new Error('Unexpected Singapore street map');
+  for (let start = 0; start < archive.length; start += streets.chunk)
+    files.set(streets.file(start / streets.chunk), archive.subarray(start, start + streets.chunk));
+  return files;
+}

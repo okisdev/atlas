@@ -3,6 +3,7 @@ export const firstZoom = 6;
 export const lastZoom = 15;
 
 export const regions: Record<string, [number, number, number, number]> = {
+  sg: [103.59, 1.19, 104.06, 1.47],
   shanghai: [120.8, 30.62, 122.15, 31.89],
   'hong-kong': [113.8, 22.13, 114.49, 22.59],
   tokyo: [139.42, 35.44, 140.49, 35.91],

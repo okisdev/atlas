@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+import { streets } from '../tile-archive.ts';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -9,15 +11,20 @@ const assets = readdirSync(root, { recursive: true, withFileTypes: true }).filte
 const dir = join(published, 'catalog/rail');
 const read = <T>(path: string): T => JSON.parse(readFileSync(join(dir, path + '.json'), 'utf8'));
 if (assets.length > 20000) throw new Error('Review the public file budget before deployment');
+const assembled = createHash('sha256');
+for (let off = 0; off < streets.bytes; off += streets.chunk)
+  assembled.update(readFileSync(join(root, 'latest', streets.file(off / streets.chunk))));
+if (assembled.digest('hex') !== streets.digest) throw new Error('Incomplete street map');
 const index = read<RailIndex>('editions');
 const net = read<RailNetwork>('network');
-const check = (path: string) => {
-  const file = 'catalog/rail/' + path + '.json';
+const check = (path: string, base = 'rail') => {
+  const file = 'catalog/' + base + '/' + path + '.json';
   const dest = join(root, 'latest', file);
   const bytes = statSync(dest).size;
   if (!bytes || bytes > 14 * 1024 * 1024 || !readFileSync(join(published, file)).equals(readFileSync(dest)))
     throw new Error('Incomplete or oversized rail asset: ' + file);
 };
+for (const file of readdirSync(join(published, 'catalog/transit/sg'))) check(file.replace(/\.json$/, ''), 'transit/sg');
 for (const file of ['editions', 'network', 'overview', 'locations', 'relations', ...net.cells.map((c) => c.file)])
   check(file);
 if (!net.lines.length || !net.cells.length || net.tracks !== net.cells.reduce((a, c) => a + c.total, 0))

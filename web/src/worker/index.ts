@@ -53,7 +53,7 @@ async function answer(request: Request, env: Env, context: ExecutionContext): Pr
   if (contacts) return handleContacts(request, env.ASSETS);
   if (method !== 'GET' && method !== 'HEAD') return errorResponse(method, 405);
 
-  if (pathname.startsWith('/tiles/')) return handleTile(request, env.GROUND, context);
+  if (pathname.startsWith('/tiles/')) return handleTile(request, env.GROUND, context, env.ASSETS);
   if (isLookupPath(pathname)) return handleLookup(request, env.ASSETS);
   if (pathname === SECURITY_PATH)
     return new Response(method === 'HEAD' ? null : securityText(), {

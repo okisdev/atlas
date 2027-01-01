@@ -3,6 +3,7 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./tile-archive": "./src/tile-archive.ts",
     "./service-day": "./src/service-day.ts",
     "./rail-calendar": "./src/rail-calendar.ts",
     "./schedule": "./src/subjects/schedule.ts",

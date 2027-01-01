@@ -36,6 +36,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | Territories | `catalog/territories.json` | Find the currency, emergency numbers, sockets and side of the road of a territory |
 | [Railway network](docs/rail.md) | `catalog/rail/network.json` | Find lines, track cells, junctions and infrastructure in the independent OpenStreetMap layer |
 | [Train services](docs/rail.md) | `catalog/rail/editions.json` | Select a dated China Railway timetable, stop order, station board and estimated path |
+| [Singapore transit](docs/transit.md) | `catalog/transit/sg/network.json` | Find MRT, LRT and bus stops, directions, schedules, walking transfers and historical passenger counts |
 | Stations | `catalog/stations/kr.json` | Find a railway or metro station by its name or code, one file per territory |
 | Cities | `catalog/cities.json` | Find a city, its names and its position |
 | Address places | `networks/places/index.json` | Find the city of an address without sending it, one file per range |
