@@ -1,5 +1,5 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
+import { PlaneIcon, LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { Hit, Subject } from '../search/hit.ts';
 import { isHan } from '../search/text.ts';
@@ -27,6 +27,12 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
       ...aboutOf(brand, directory, words, subject.place),
     };
   }
+  if ('model' in subject)
+    return {
+      icon: <PlaneIcon />,
+      title: subject.mark ?? subject.model,
+      what: subject.mark ? subject.model : words.plane.type,
+    };
   if ('airport' in subject)
     return {
       icon: <AirportIcon airport={subject.airport} />,

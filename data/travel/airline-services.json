@@ -1,0 +1,1032 @@
+[
+  {
+    "id": "air-canada",
+    "links": {
+      "manageBooking": "https://www.aircanada.com/ca/en/aco/home/book/manage-bookings.html",
+      "contact": "https://www.aircanada.com/ca/en/aco/home/fly/customer-support.html"
+    },
+    "apps": {
+      "ios": "326459697",
+      "android": "com.aircanada"
+    },
+    "loyalty": {
+      "id": "aeroplan",
+      "name": "Aeroplan",
+      "currency": "Aeroplan points",
+      "url": "https://www.aircanada.com/ca/en/aco/home/aeroplan.html"
+    },
+    "sources": [
+      "https://www.aircanada.com/ca/en/aco/home/book/manage-bookings.html",
+      "https://www.aircanada.com/ca/en/aco/home/fly/customer-support.html",
+      "https://www.aircanada.com/ca/en/aco/home/aeroplan.html",
+      "https://apps.apple.com/us/app/id326459697",
+      "https://play.google.com/store/apps/details?id=com.aircanada"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-china",
+    "links": {
+      "checkIn": "https://m.airchina.com.cn/ac/c/invoke/SeatcheckIn/qrySeatCheckInsNoLogin@pg",
+      "flightStatus": "https://m.airchina.com.cn/ac/c/invoke/qryFlightDyns@pg"
+    },
+    "apps": {
+      "ios": "361964929",
+      "android": "com.rytong.airchina"
+    },
+    "loyalty": {
+      "id": "phoenixmiles",
+      "name": "PhoenixMiles",
+      "zh": "凤凰知音",
+      "zhHant": "鳳凰知音",
+      "currency": "Kilometers",
+      "url": "https://ffp.airchina.com.cn/"
+    },
+    "sources": [
+      "https://m.airchina.com.cn/",
+      "https://m.airchina.com.cn/ac/c/invoke/SeatcheckIn/qrySeatCheckInsNoLogin@pg",
+      "https://m.airchina.com.cn/ac/c/invoke/qryFlightDyns@pg",
+      "https://ffp.airchina.com.cn/",
+      "https://apps.apple.com/us/app/id361964929",
+      "https://play.google.com/store/apps/details?id=com.rytong.airchina"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-france",
+    "links": {},
+    "apps": {
+      "ios": "391968627",
+      "android": "com.airfrance.android.dinamoprd"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id391968627",
+      "https://play.google.com/store/apps/details?id=com.airfrance.android.dinamoprd"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-india",
+    "links": {},
+    "apps": {
+      "ios": "932302964",
+      "android": "com.bets.airindia.ui"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id932302964",
+      "https://play.google.com/store/apps/details?id=com.bets.airindia.ui"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-new-zealand",
+    "links": {
+      "manageBooking": "https://flightbookings.airnewzealand.co.nz/vmanage/actions/managebookingstart",
+      "checkIn": "https://www.airnewzealand.com/en-nz/my-trip/international-check-in",
+      "flightStatus": "https://www.airnewzealand.com/en-nz/flight-status",
+      "contact": "https://www.airnewzealand.com/en-nz/help-and-contact"
+    },
+    "apps": {
+      "ios": "304851207"
+    },
+    "loyalty": {
+      "id": "koru",
+      "name": "Koru",
+      "currency": "Airpoints",
+      "url": "https://www.airnewzealand.com/en-nz/koru"
+    },
+    "sources": [
+      "https://flightbookings.airnewzealand.co.nz/vmanage/actions/managebookingstart",
+      "https://www.airnewzealand.com/en-nz/my-trip/international-check-in",
+      "https://www.airnewzealand.com/en-nz/flight-status",
+      "https://www.airnewzealand.com/en-nz/help-and-contact",
+      "https://www.airnewzealand.com/en-nz/koru",
+      "https://www.airnewzealand.com/star-alliance-air-new-zealand",
+      "https://apps.apple.com/us/app/id304851207"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airasia",
+    "links": {
+      "checkIn": "https://www.airasia.com/check-in/en/gb",
+      "flightStatus": "https://www.airasia.com/flightstatus/en/gb",
+      "contact": "https://support.airasia.com/s/"
+    },
+    "apps": {
+      "ios": "565050268",
+      "android": "com.airasia.mobile"
+    },
+    "loyalty": {
+      "id": "airasia-rewards",
+      "name": "airasia rewards",
+      "currency": "airasia points",
+      "url": "https://www.airasiarewards.com/"
+    },
+    "sources": [
+      "https://www.airasia.com/check-in/en/gb",
+      "https://www.airasia.com/flightstatus/en/gb",
+      "https://support.airasia.com/s/",
+      "https://www.airasiarewards.com/",
+      "https://apps.apple.com/us/app/id565050268",
+      "https://play.google.com/store/apps/details?id=com.airasia.mobile"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "alaska-airlines",
+    "links": {
+      "manageBooking": "https://www.alaskaair.com/trips",
+      "checkIn": "https://reservations.alaskaair.com/checkin"
+    },
+    "apps": {
+      "ios": "356143077",
+      "android": "com.alaskaairlines.android"
+    },
+    "loyalty": {
+      "id": "atmos-rewards",
+      "name": "Atmos Rewards",
+      "currency": "Points",
+      "url": "https://www.alaskaair.com/atmosrewards"
+    },
+    "sources": [
+      "https://www.alaskaair.com/trips",
+      "https://reservations.alaskaair.com/checkin",
+      "https://www.alaskaair.com/atmosrewards",
+      "https://www.oneworld.com/members/alaska-airlines",
+      "https://apps.apple.com/us/app/id356143077",
+      "https://play.google.com/store/apps/details?id=com.alaskaairlines.android"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "american-airlines",
+    "links": {
+      "contact": "https://www.aa.com/contact/forms"
+    },
+    "apps": {
+      "ios": "382698565",
+      "android": "com.aa.android"
+    },
+    "loyalty": {
+      "id": "aadvantage",
+      "name": "AAdvantage",
+      "currency": "AAdvantage miles",
+      "url": "https://www.aa.com/web/i18n/aadvantage/aadvantage-program.html"
+    },
+    "sources": [
+      "https://www.aa.com/contact/forms",
+      "https://www.aa.com/web/i18n/aadvantage/aadvantage-program.html",
+      "https://www.oneworld.com/members/american-airlines",
+      "https://apps.apple.com/us/app/id382698565",
+      "https://play.google.com/store/apps/details?id=com.aa.android"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "ana",
+    "links": {},
+    "apps": {
+      "ios": "382028327",
+      "android": "jp.co.ana.android.tabidachi"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id382028327",
+      "https://play.google.com/store/apps/details?id=jp.co.ana.android.tabidachi"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "british-airways",
+    "links": {},
+    "apps": {
+      "ios": "284793089",
+      "android": "com.ba.mobile"
+    },
+    "sources": [
+      "https://www.oneworld.com/members/british-airways",
+      "https://apps.apple.com/us/app/id284793089",
+      "https://play.google.com/store/apps/details?id=com.ba.mobile"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "cathay-pacific",
+    "links": {
+      "manageBooking": "https://www.cathaypacific.com/mb/#/en_HK/login",
+      "checkIn": "https://www.cathaypacific.com/mb/#/en_HK/login",
+      "flightStatus": "https://www.cathaypacific.com/cx/en_HK/prepare-trip/flight-status.html",
+      "contact": "https://www.cathaypacific.com/cx/en_HK/contact-us.html"
+    },
+    "apps": {
+      "ios": "305038764"
+    },
+    "loyalty": {
+      "id": "cathay",
+      "name": "Cathay",
+      "zh": "国泰",
+      "zhHant": "國泰",
+      "currency": "Asia Miles",
+      "url": "https://www.cathaypacific.com/cx/en_HK/membership.html"
+    },
+    "sources": [
+      "https://www.cathaypacific.com/mb/#/en_HK/login",
+      "https://www.cathaypacific.com/cx/en_HK/prepare-trip/flight-status.html",
+      "https://www.cathaypacific.com/cx/en_HK/contact-us.html",
+      "https://www.cathaypacific.com/cx/en_HK/membership.html",
+      "https://www.oneworld.com/members/cathay-pacific",
+      "https://apps.apple.com/us/app/id305038764"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "china-airlines",
+    "links": {
+      "manageBooking": "https://booking.china-airlines.com/ManageBookingPortal/BookingInquiry?lang=us-en&country=us&locale=en",
+      "checkIn": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/check-in/online-check-in",
+      "flightStatus": "https://booking.china-airlines.com/FlightStatus/?country=us&locale=en",
+      "contact": "https://www.china-airlines.com/us/en/prepare-for-the-fly/support/contact-us"
+    },
+    "apps": {
+      "ios": "1093021450",
+      "android": "com.chinaairlines.mobile30"
+    },
+    "loyalty": {
+      "id": "dynasty-flyer",
+      "name": "Dynasty Flyer",
+      "zh": "华夏会员",
+      "zhHant": "華夏會員",
+      "currency": "Miles",
+      "url": "https://www.china-airlines.com/us/en/member/planning/introduction"
+    },
+    "sources": [
+      "https://www.china-airlines.com/us/en",
+      "https://booking.china-airlines.com/ManageBookingPortal/BookingInquiry?lang=us-en&country=us&locale=en",
+      "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/check-in/online-check-in",
+      "https://booking.china-airlines.com/FlightStatus/?country=us&locale=en",
+      "https://www.china-airlines.com/us/en/prepare-for-the-fly/support/contact-us",
+      "https://www.china-airlines.com/us/en/member/planning/introduction",
+      "https://news.klm.com/china-airlines-treedt-toe-tot-skyteam-en/",
+      "https://apps.apple.com/us/app/id1093021450",
+      "https://play.google.com/store/apps/details?id=com.chinaairlines.mobile30"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "china-eastern",
+    "links": {},
+    "apps": {
+      "ios": "419275564",
+      "android": "com.ceair.global"
+    },
+    "loyalty": {
+      "id": "eastern-miles",
+      "name": "Eastern Miles",
+      "zh": "东方万里行",
+      "zhHant": "東方萬里行",
+      "currency": "Points",
+      "url": "https://www.ceair.com/easternmiles/zh/index.html"
+    },
+    "sources": [
+      "https://www.ceair.com/easternmiles/zh/index.html",
+      "https://news.klm.com/china-eastern-treedt-toe-tot-skyteam-en/",
+      "https://apps.apple.com/us/app/id419275564",
+      "https://play.google.com/store/apps/details?id=com.ceair.global"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "china-southern",
+    "links": {
+      "manageBooking": "https://extra.csair.com/content/TravelCenter/index.html?lang=en&orderChannel=JPSS-XCFW#/",
+      "contact": "https://www.csair.com/cn/contactus/service/index.shtml"
+    },
+    "apps": {
+      "ios": "460310138"
+    },
+    "loyalty": {
+      "id": "sky-pearl-club",
+      "name": "Sky Pearl Club",
+      "zh": "明珠俱乐部",
+      "zhHant": "明珠俱樂部",
+      "currency": "Kilometers",
+      "url": "https://skypearl.csair.com/skypearl/home.html"
+    },
+    "sources": [
+      "https://www.csair.com/en/",
+      "https://extra.csair.com/content/TravelCenter/index.html?lang=en&orderChannel=JPSS-XCFW#/",
+      "https://www.csair.com/cn/contactus/service/index.shtml",
+      "https://skypearl.csair.com/skypearl/home.html",
+      "https://apps.apple.com/us/app/id460310138"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "delta",
+    "links": {
+      "flightStatus": "https://www.delta.com/flightstatus",
+      "contact": "https://www.delta.com/us/en/need-help/overview"
+    },
+    "apps": {
+      "ios": "388491656",
+      "android": "com.delta.mobile.android"
+    },
+    "loyalty": {
+      "id": "skymiles",
+      "name": "SkyMiles",
+      "currency": "Miles",
+      "url": "https://www.delta.com/myskymiles/overview"
+    },
+    "sources": [
+      "https://www.delta.com/flightstatus",
+      "https://www.delta.com/us/en/need-help/overview",
+      "https://www.delta.com/myskymiles/overview",
+      "https://news.delta.com/delta-korean-air-strengthen-partnerships-westjet",
+      "https://apps.apple.com/us/app/id388491656",
+      "https://play.google.com/store/apps/details?id=com.delta.mobile.android"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "emirates",
+    "links": {},
+    "apps": {
+      "ios": "935307149",
+      "android": "com.emirates.ek.android"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id935307149",
+      "https://play.google.com/store/apps/details?id=com.emirates.ek.android"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "etihad",
+    "links": {},
+    "apps": {
+      "ios": "988860942",
+      "android": "com.mttnow.android.etihad"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id988860942",
+      "https://play.google.com/store/apps/details?id=com.mttnow.android.etihad"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "eva-air",
+    "links": {
+      "manageBooking": "https://www.evaair.com/en-global/manage/manage-your-trip/",
+      "checkIn": "https://www.evaair.com/en-global/manage/manage-your-trip/online-check-in/",
+      "flightStatus": "https://booking.evaair.com/flyeva/EVA/B2C/flight-status.aspx?Company=EVAAIR&lang=en-US",
+      "contact": "https://www.evaair.com/en-global/fly-prepare/at-the-airport/worldwide-airports/"
+    },
+    "apps": {
+      "ios": "443099960",
+      "android": "com.evaair.android"
+    },
+    "loyalty": {
+      "id": "infinity-mileagelands",
+      "name": "Infinity MileageLands",
+      "zh": "无限万哩游",
+      "zhHant": "無限萬哩遊",
+      "currency": "Miles",
+      "url": "https://www.evaair.com/en-global/infinity-mileagelands/about-infinity-mileagelands/"
+    },
+    "sources": [
+      "https://www.airnewzealand.com/star-alliance-eva-air",
+      "https://apps.apple.com/us/app/id443099960",
+      "https://play.google.com/store/apps/details?id=com.evaair.android",
+      "https://www.evaair.com/en-global/",
+      "https://www.evaair.com/en-global/infinity-mileagelands/about-infinity-mileagelands/",
+      "https://www.evaair.com/en-global/manage/manage-your-trip/",
+      "https://www.evaair.com/en-global/manage/manage-your-trip/online-check-in/",
+      "https://booking.evaair.com/flyeva/EVA/B2C/flight-status.aspx?Company=EVAAIR&lang=en-US",
+      "https://www.evaair.com/en-global/fly-prepare/at-the-airport/worldwide-airports/"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "finnair",
+    "links": {
+      "manageBooking": "https://www.finnair.com/en/manage",
+      "checkIn": "https://www.finnair.com/en/check-in",
+      "contact": "https://www.finnair.com/en/customer-care-and-contact-information"
+    },
+    "apps": {
+      "ios": "933867978",
+      "android": "com.finnair"
+    },
+    "loyalty": {
+      "id": "finnair-plus",
+      "name": "Finnair Plus",
+      "currency": "Avios",
+      "url": "https://www.finnair.com/en/finnair-plus"
+    },
+    "sources": [
+      "https://www.finnair.com/en/manage",
+      "https://www.finnair.com/en/check-in",
+      "https://www.finnair.com/en/customer-care-and-contact-information",
+      "https://www.finnair.com/en/finnair-plus",
+      "https://www.oneworld.com/members/finnair",
+      "https://apps.apple.com/us/app/id933867978",
+      "https://play.google.com/store/apps/details?id=com.finnair"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hainan-airlines",
+    "links": {
+      "checkIn": "https://new.hnair.com/hainanair/ibe/profile/cussInput.do",
+      "flightStatus": "https://new.hnair.com/hainanair/ibe/common/flightDynamic.do",
+      "contact": "https://www.hnair.com/guanyuhaihang/lxhh/"
+    },
+    "apps": {
+      "ios": "509139443",
+      "android": "com.rytong.hnair"
+    },
+    "loyalty": {
+      "id": "fortune-wings-club",
+      "name": "Fortune Wings Club",
+      "zh": "金鹏俱乐部",
+      "zhHant": "金鵬俱樂部",
+      "currency": "Points",
+      "url": "https://ffp.hnair.com/FFPClub/cn/home/index.html"
+    },
+    "sources": [
+      "https://www.hnair.com/",
+      "https://new.hnair.com/hainanair/ibe/profile/cussInput.do",
+      "https://new.hnair.com/hainanair/ibe/common/flightDynamic.do",
+      "https://www.hnair.com/guanyuhaihang/lxhh/",
+      "https://ffp.hnair.com/FFPClub/cn/home/index.html",
+      "https://apps.apple.com/us/app/id509139443",
+      "https://play.google.com/store/apps/details?id=com.rytong.hnair"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hk-express",
+    "links": {},
+    "apps": {
+      "ios": "1069758898",
+      "android": "com.hkexpress.android"
+    },
+    "loyalty": {
+      "id": "cathay",
+      "name": "Cathay",
+      "zh": "国泰",
+      "zhHant": "國泰",
+      "currency": "Asia Miles",
+      "url": "https://www.cathaypacific.com/cx/en_HK/membership.html"
+    },
+    "sources": [
+      "https://www.cathaypacific.com/cx/en_HK/membership.html",
+      "https://apps.apple.com/us/app/id1069758898",
+      "https://play.google.com/store/apps/details?id=com.hkexpress.android"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "hong-kong-airlines",
+    "links": {},
+    "apps": {
+      "ios": "768462159"
+    },
+    "loyalty": {
+      "id": "fortune-wings-club",
+      "name": "Fortune Wings Club",
+      "zh": "金鹏俱乐部",
+      "zhHant": "金鵬俱樂部",
+      "currency": "Points",
+      "url": "https://ffp.hnair.com/FFPClub/cn/home/index.html"
+    },
+    "sources": [
+      "https://ffp.hnair.com/FFPClub/cn/home/index.html",
+      "https://apps.apple.com/us/app/id768462159"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "iberia",
+    "links": {},
+    "apps": {
+      "ios": "434825954",
+      "android": "com.iberia.android"
+    },
+    "sources": [
+      "https://www.oneworld.com/members/iberia",
+      "https://apps.apple.com/us/app/id434825954",
+      "https://play.google.com/store/apps/details?id=com.iberia.android"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "ita-airways",
+    "links": {},
+    "apps": {
+      "ios": "1589844779"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id1589844779"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "jal",
+    "links": {},
+    "apps": {
+      "ios": "351785536",
+      "android": "jp.co.jal.dom"
+    },
+    "sources": [
+      "https://www.oneworld.com/members/japan-airlines",
+      "https://apps.apple.com/us/app/id351785536",
+      "https://play.google.com/store/apps/details?id=jp.co.jal.dom"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "jeju-air",
+    "links": {},
+    "apps": {
+      "ios": "373053637",
+      "android": "com.parksmt.jejuair.android16"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id373053637",
+      "https://play.google.com/store/apps/details?id=com.parksmt.jejuair.android16"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "juneyao",
+    "links": {},
+    "apps": {
+      "ios": "639531062"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id639531062"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "klm",
+    "links": {},
+    "apps": {
+      "ios": "391732065",
+      "android": "com.afklm.mobile.android.gomobile.klm"
+    },
+    "sources": [
+      "https://news.klm.com/klm-air-france-and-virgin-atlantic-launch-codeshare-partnership/",
+      "https://apps.apple.com/us/app/id391732065",
+      "https://play.google.com/store/apps/details?id=com.afklm.mobile.android.gomobile.klm"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "korean-air",
+    "links": {},
+    "apps": {
+      "ios": "1512918989",
+      "android": "com.koreanair.passenger"
+    },
+    "sources": [
+      "https://news.koreanair.com/2026%EB%85%84-12%EC%9B%94-17%EC%9D%BC-%ED%86%B5%ED%95%A9-%EB%8C%80%ED%95%9C%ED%95%AD%EA%B3%B5-%EC%B6%9C%EB%B2%94-%EB%8C%80%ED%95%9C%EB%AF%BC%EA%B5%AD-%ED%95%AD%EA%B3%B5%EC%82%B0%EC%97%85/",
+      "https://apps.apple.com/us/app/id1512918989",
+      "https://play.google.com/store/apps/details?id=com.koreanair.passenger"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "lufthansa",
+    "links": {},
+    "apps": {
+      "ios": "299219152",
+      "android": "com.lufthansa.android.lufthansa"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id299219152",
+      "https://play.google.com/store/apps/details?id=com.lufthansa.android.lufthansa"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "malaysia-airlines",
+    "links": {
+      "checkIn": "https://www.malaysiaairlines.com/my/en/travel-info/check-in.html",
+      "contact": "https://www.malaysiaairlines.com/my/en/askmh/contact-details.html"
+    },
+    "apps": {
+      "ios": "1220318722",
+      "android": "aero.sita.lab.resmobileweb.android.mh"
+    },
+    "loyalty": {
+      "id": "enrich",
+      "name": "Enrich",
+      "currency": "Enrich Points",
+      "url": "https://enrich.malaysiaairlines.com/en/enrich.html"
+    },
+    "sources": [
+      "https://www.malaysiaairlines.com/my/en/travel-info/check-in.html",
+      "https://www.malaysiaairlines.com/my/en/askmh/contact-details.html",
+      "https://enrich.malaysiaairlines.com/en/enrich.html",
+      "https://www.oneworld.com/members/malaysia-airlines",
+      "https://apps.apple.com/us/app/id1220318722",
+      "https://play.google.com/store/apps/details?id=aero.sita.lab.resmobileweb.android.mh"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "peach",
+    "links": {},
+    "apps": {
+      "ios": "1235958304",
+      "android": "com.flypeach.flypeach"
+    },
+    "sources": [
+      "https://apps.apple.com/jp/app/id1235958304",
+      "https://play.google.com/store/apps/details?id=com.flypeach.flypeach"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "philippine-airlines",
+    "links": {},
+    "apps": {
+      "ios": "1538570065",
+      "android": "com.pal.dx"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id1538570065",
+      "https://play.google.com/store/apps/details?id=com.pal.dx"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "qantas",
+    "links": {
+      "manageBooking": "https://www.qantas.com/en-au/manage-booking",
+      "checkIn": "https://www.qantas.com/en-au/manage-booking/check-in",
+      "flightStatus": "https://www.qantas.com/en-au/travel-information/flight-status",
+      "contact": "https://www.qantas.com/en-au/help/contact-us"
+    },
+    "apps": {
+      "ios": "640437525",
+      "android": "au.com.qantas.qantas"
+    },
+    "loyalty": {
+      "id": "qantas-frequent-flyer",
+      "name": "Qantas Frequent Flyer",
+      "currency": "Qantas Points",
+      "url": "https://www.qantas.com/en-au/frequent-flyer"
+    },
+    "sources": [
+      "https://www.qantas.com/en-au/manage-booking",
+      "https://www.qantas.com/en-au/manage-booking/check-in",
+      "https://www.qantas.com/en-au/travel-information/flight-status",
+      "https://www.qantas.com/en-au/help/contact-us",
+      "https://www.qantas.com/en-au/frequent-flyer",
+      "https://www.oneworld.com/members/qantas",
+      "https://apps.apple.com/us/app/id640437525",
+      "https://play.google.com/store/apps/details?id=au.com.qantas.qantas"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "qatar-airways",
+    "links": {},
+    "apps": {
+      "ios": "581264644",
+      "android": "com.m.qr"
+    },
+    "sources": [
+      "https://www.oneworld.com/members/qatar-airways",
+      "https://apps.apple.com/us/app/id581264644",
+      "https://play.google.com/store/apps/details?id=com.m.qr"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "sas",
+    "links": {},
+    "apps": {
+      "ios": "605727126",
+      "android": "se.sas.android"
+    },
+    "sources": [
+      "https://www.sasgroup.net/about-sas/",
+      "https://apps.apple.com/us/app/id605727126",
+      "https://play.google.com/store/apps/details?id=se.sas.android"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "scoot",
+    "links": {},
+    "apps": {
+      "ios": "898287610",
+      "android": "com.flyscoot.android"
+    },
+    "sources": [
+      "https://apps.apple.com/us/app/id898287610",
+      "https://play.google.com/store/apps/details?id=com.flyscoot.android"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "shenzhen-airlines",
+    "links": {
+      "manageBooking": "https://www.shenzhenair.com/szair_B2C/uedInitOrderSearchList.action",
+      "checkIn": "https://www.shenzhenair.com/szair_B2C/checkIn/initCheckInTC.action",
+      "flightStatus": "https://www.shenzhenair.com/szair_B2C/initFlightDynamic.action",
+      "contact": "https://www.shenzhenair.com/szair_B2C/staticPage.action?htmlName=lxfs"
+    },
+    "apps": {
+      "ios": "437741433"
+    },
+    "loyalty": {
+      "id": "phoenixmiles",
+      "name": "PhoenixMiles",
+      "zh": "凤凰知音",
+      "zhHant": "鳳凰知音",
+      "currency": "Kilometers",
+      "url": "https://ffp.airchina.com.cn/"
+    },
+    "sources": [
+      "https://www.shenzhenair.com/szair_B2C/",
+      "https://www.shenzhenair.com/szair_B2C/uedInitOrderSearchList.action",
+      "https://www.shenzhenair.com/szair_B2C/checkIn/initCheckInTC.action",
+      "https://www.shenzhenair.com/szair_B2C/initFlightDynamic.action",
+      "https://www.shenzhenair.com/szair_B2C/staticPage.action?htmlName=lxfs",
+      "https://ffp.airchina.com.cn/",
+      "https://www.airnewzealand.com/star-alliance-shenzhen-airlines",
+      "https://apps.apple.com/us/app/id437741433"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "singapore-airlines",
+    "links": {
+      "contact": "https://www.singaporeair.com/en_UK/sg/support/help-centre#contact-us"
+    },
+    "apps": {
+      "ios": "515287841"
+    },
+    "loyalty": {
+      "id": "krisflyer",
+      "name": "KrisFlyer",
+      "currency": "KrisFlyer miles",
+      "url": "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/"
+    },
+    "sources": [
+      "https://www.airnewzealand.com/star-alliance-singapore-airlines",
+      "https://apps.apple.com/us/app/id515287841",
+      "https://www.singaporeair.com/en_UK/sg/home/",
+      "https://www.singaporeair.com/en_UK/sg/ppsclub-krisflyer/",
+      "https://www.singaporeair.com/en_UK/sg/support/help-centre#contact-us"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "southwest",
+    "links": {
+      "manageBooking": "https://www.southwest.com/air/manage-reservation/",
+      "checkIn": "https://www.southwest.com/air/check-in/",
+      "flightStatus": "https://www.southwest.com/air/flight-status/",
+      "contact": "https://support.southwest.com/helpcenter/"
+    },
+    "apps": {
+      "ios": "344542975",
+      "android": "com.southwestairlines.mobile"
+    },
+    "loyalty": {
+      "id": "rapid-rewards",
+      "name": "Rapid Rewards",
+      "currency": "Points",
+      "url": "https://www.southwest.com/rapid-rewards/"
+    },
+    "sources": [
+      "https://www.southwest.com/air/manage-reservation/",
+      "https://www.southwest.com/air/check-in/",
+      "https://www.southwest.com/air/flight-status/",
+      "https://support.southwest.com/helpcenter/",
+      "https://www.southwest.com/rapid-rewards/",
+      "https://apps.apple.com/us/app/id344542975",
+      "https://play.google.com/store/apps/details?id=com.southwestairlines.mobile"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "spring-airlines",
+    "links": {
+      "manageBooking": "https://account.ch.com/en/order/flights",
+      "flightStatus": "https://en.ch.com/flights/flight-info"
+    },
+    "apps": {
+      "ios": "1433872146"
+    },
+    "loyalty": {
+      "id": "springpass",
+      "name": "SpringPass",
+      "zh": "春秋绿翼会员",
+      "zhHant": "春秋綠翼會員",
+      "currency": "Points",
+      "url": "https://account.ch.com/en/springPass-management"
+    },
+    "sources": [
+      "https://en.ch.com/",
+      "https://account.ch.com/en/order/flights",
+      "https://en.ch.com/flights/flight-info",
+      "https://account.ch.com/en/springPass-management",
+      "https://apps.apple.com/us/app/id1433872146"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "starlux",
+    "links": {
+      "manageBooking": "https://www.starlux-airlines.com/en-US/booking/manage-my-trip/manage-my-trip",
+      "checkIn": "https://www.starlux-airlines.com/en-US/check-in-fly/check-in-now/online-check-in",
+      "flightStatus": "https://www.starlux-airlines.com/en-US/flight-status",
+      "contact": "https://www.starlux-airlines.com/en-US/support/contact-us/contact-information"
+    },
+    "apps": {
+      "ios": "1450459916",
+      "android": "com.starlux.cale"
+    },
+    "loyalty": {
+      "id": "cosmile",
+      "name": "COSMILE",
+      "zh": "COSMILE",
+      "zhHant": "COSMILE",
+      "currency": "Miles",
+      "url": "https://www.starlux-airlines.com/en-US/cosmile/about-cosmile"
+    },
+    "sources": [
+      "https://www.starlux-airlines.com/en-US/booking/manage-my-trip/manage-my-trip",
+      "https://www.starlux-airlines.com/en-US/check-in-fly/check-in-now/online-check-in",
+      "https://www.starlux-airlines.com/en-US/flight-status",
+      "https://www.starlux-airlines.com/en-US/support/contact-us/contact-information",
+      "https://www.starlux-airlines.com/en-US/cosmile/about-cosmile",
+      "https://news.alaskaair.com/destinations/alaska-airlines-celebrates-new-flights-between-seattle-and-taipei-on-starlux-airlines/",
+      "https://apps.apple.com/us/app/id1450459916",
+      "https://play.google.com/store/apps/details?id=com.starlux.cale"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "swiss",
+    "links": {},
+    "apps": {
+      "ios": "343038584",
+      "android": "com.yoc.swiss.swiss"
+    },
+    "sources": [
+      "https://www.airnewzealand.com/star-alliance-swiss-international",
+      "https://apps.apple.com/us/app/id343038584",
+      "https://play.google.com/store/apps/details?id=com.yoc.swiss.swiss"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "thai-airways",
+    "links": {},
+    "apps": {
+      "ios": "1393912966",
+      "android": "com.thaiairways.mobile"
+    },
+    "sources": [
+      "https://www.airnewzealand.com/star-alliance-thai-airways-international",
+      "https://apps.apple.com/us/app/id1393912966",
+      "https://play.google.com/store/apps/details?id=com.thaiairways.mobile"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "tigerair-taiwan",
+    "links": {
+      "flightStatus": "https://ec-v2.tigerairtw.com/en/check-flight-status"
+    },
+    "apps": {
+      "ios": "1188608835",
+      "android": "com.tigerair"
+    },
+    "loyalty": {
+      "id": "tigerclub",
+      "name": "tigerclub",
+      "zh": "tigerclub",
+      "zhHant": "tigerclub",
+      "currency": "Points",
+      "url": "https://www.tigerairtw.com/en/support/tigerclub"
+    },
+    "sources": [
+      "https://ec-v2.tigerairtw.com/en/check-flight-status",
+      "https://www.tigerairtw.com/en/support/tigerclub",
+      "https://apps.apple.com/us/app/id1188608835",
+      "https://play.google.com/store/apps/details?id=com.tigerair"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "turkish-airlines",
+    "links": {},
+    "apps": {
+      "ios": "1283414961",
+      "android": "com.turkishairlines.mobile"
+    },
+    "sources": [
+      "https://www.airnewzealand.com/star-alliance-turkish-airlines",
+      "https://apps.apple.com/us/app/id1283414961",
+      "https://play.google.com/store/apps/details?id=com.turkishairlines.mobile"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "united-airlines",
+    "links": {},
+    "apps": {
+      "ios": "449945214",
+      "android": "com.united.mobile.android"
+    },
+    "sources": [
+      "https://www.airnewzealand.com/star-alliance-united",
+      "https://apps.apple.com/us/app/id449945214",
+      "https://play.google.com/store/apps/details?id=com.united.mobile.android"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "vietnam-airlines",
+    "links": {
+      "manageBooking": "https://www.vietnamairlines.com/hk/en/buy-tickets-other-products/booking-and-manage-bookings/reservation-management",
+      "checkIn": "https://www.vietnamairlines.com/hk/en/buy-tickets-other-products/booking-and-manage-bookings/check-in",
+      "contact": "https://www.vietnamairlines.com/hk/en/help-desk"
+    },
+    "apps": {
+      "ios": "1472323081"
+    },
+    "loyalty": {
+      "id": "lotusmiles",
+      "name": "Lotusmiles",
+      "currency": "Miles",
+      "url": "https://www.vietnamairlines.com/hk/en/lotusmiles"
+    },
+    "sources": [
+      "https://www.vietnamairlines.com/hk/en/buy-tickets-other-products/booking-and-manage-bookings/reservation-management",
+      "https://www.vietnamairlines.com/hk/en/buy-tickets-other-products/booking-and-manage-bookings/check-in",
+      "https://www.vietnamairlines.com/hk/en/help-desk",
+      "https://www.vietnamairlines.com/hk/en/lotusmiles",
+      "https://www.vietnamairlines.com/us/en/skyteam",
+      "https://www.sasgroup.net/newsroom/press-releases/2025/scandinavian-airlines-and-vietnam-airlines-enter-codeshare-partnership/",
+      "https://apps.apple.com/us/app/id1472323081"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "virgin-atlantic",
+    "links": {},
+    "apps": {
+      "ios": "6755313143"
+    },
+    "sources": [
+      "https://news.klm.com/klm-air-france-and-virgin-atlantic-launch-codeshare-partnership/",
+      "https://apps.apple.com/gb/app/id6755313143"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "xiamen-air",
+    "links": {
+      "contact": "https://www.xiamenair.com/en-us/article-detail?articleLink=/cms-i18n-ow/cms-en-us/contents/6672.json"
+    },
+    "apps": {
+      "ios": "903408156"
+    },
+    "loyalty": {
+      "id": "egret-miles",
+      "name": "Egret Miles",
+      "zh": "白鹭俱乐部",
+      "zhHant": "白鷺俱樂部",
+      "currency": "Points",
+      "url": "https://ffp.xiamenair.com/en-US/"
+    },
+    "sources": [
+      "https://www.xiamenair.com/en-us/article-detail?articleLink=/cms-i18n-ow/cms-en-us/contents/6672.json",
+      "https://ffp.xiamenair.com/en-US/",
+      "https://news.klm.com/skyteam-welcomes-xiamen-airlines-en/",
+      "https://apps.apple.com/us/app/id903408156"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "zipair",
+    "links": {},
+    "apps": {
+      "ios": "1512911039"
+    },
+    "sources": [
+      "https://apps.apple.com/jp/app/id1512911039"
+    ],
+    "checked": "2026-12-30"
+  }
+]

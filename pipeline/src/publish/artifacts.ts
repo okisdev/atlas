@@ -1,3 +1,4 @@
+import { viewsOf } from './aircraft.ts';
 import { flightDays } from '../subjects/schedule.ts';
 import { renderContacts } from './contacts.ts';
 import { renderNotice } from './notice.ts';
@@ -40,6 +41,8 @@ export function buildArtifacts({
   aircraft,
   assignments,
   metros,
+  guide,
+  profiles,
   bics,
   hotels,
   networks,
@@ -102,6 +105,13 @@ export function buildArtifacts({
       json({ notice: attribution, ...codes, ...(name === 'airports' ? { metros } : {}), [name]: entries }),
     );
   }
+  const aircraftNotice = upstreams
+    .filter((s) => s.use.includes('catalog/aircraft.json'))
+    .map((s) => [s.name, s.url, s.license].join('\n'))
+    .join('\n\n');
+  files.set('catalog/aircraft.json', JSON.stringify({ notice: aircraftNotice, ...profiles }) + '\n');
+  for (const model of profiles.models) files.set(model.views, viewsOf(model));
+  files.set('catalog/airport-guide.json', json(guide));
   files.set('catalog/aircraft-types.json', json(aircraft));
   for (const [region, entries] of territories) {
     files.set(

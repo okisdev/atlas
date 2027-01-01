@@ -13,7 +13,9 @@ Read a whole file once instead of asking for one entry at a time. The files chan
 - [Departures by date](https://atlas.harisfox.com/latest/catalog/flight-days.json) groups matching timetables by local departure day and counts weekly service by direction.
 - [Flight legs](https://atlas.harisfox.com/latest/catalog/flights.json) lists dated schedules, airport records and monthly counts by airline and airport pair. Coverage is partial.
 - [Flight archives](https://atlas.harisfox.com/latest/catalog/flights/history.json) list earlier snapshots with their dates and paths.
+- [Aircraft](https://atlas.harisfox.com/latest/catalog/aircraft.json) links specifications, cabin layouts and dated registrations to aircraft types. Preserve notices and source dates.
 - [Aircraft types](https://atlas.harisfox.com/latest/catalog/aircraft-types.json) lists aircraft models, families and equipment codes under its own license.
+- [Airport guide](https://atlas.harisfox.com/latest/catalog/airport-guide.json) connects terminals, passenger services, facilities, stations, trains and ferries. Check access restrictions and dates.
 - [Airports](https://atlas.harisfox.com/latest/catalog/airports.json) lists current and historical codes, metropolitan airport groups, cities, time zones and positions.
 - [Territories](https://atlas.harisfox.com/latest/catalog/territories.json): currencies, emergency numbers, sockets and the side of the road
 - [Stations of a territory](https://atlas.harisfox.com/latest/catalog/stations/kr.json): its railway, metro and light rail stations, with names, city and position

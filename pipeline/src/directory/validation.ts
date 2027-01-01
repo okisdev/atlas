@@ -74,3 +74,17 @@ export function isTimezone(name: string) {
   }
   return timezones.get(name)!;
 }
+
+export function isTravelUrl(value: unknown): value is string {
+  if (typeof value !== 'string' || !isOfficialSource(value) || !/^https:\/\/[^/]/.test(value) || /\s/.test(value))
+    return false;
+  const { username, password, hostname, searchParams } = new URL(value);
+  return (
+    !username &&
+    !password &&
+    !/(^|\.)iata\.org\.*$/.test(hostname) &&
+    ![...searchParams.keys()].some((name) =>
+      /^(?:key|api[_-]?key|access_token|token|password|secret|signature)$/i.test(name),
+    )
+  );
+}

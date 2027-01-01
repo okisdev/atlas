@@ -1,5 +1,33 @@
 [
   {
+    "name": "Brazilian National Civil Aviation Agency (ANAC), Brazilian Aeronautical Registry",
+    "url": "https://sistemas.anac.gov.br/dadosabertos/Aeronaves/RAB/",
+    "license": "Brazilian government open data, credit ANAC. See https://www.gov.br/anac/pt-br/acesso-a-informacao/dados-abertos",
+    "use": "Selected commercial aircraft from the public registry in catalog/aircraft.json. Registration alone does not confirm operations.",
+    "reads": []
+  },
+  {
+    "name": "Aircraft manufacturers, airlines, EUROCONTROL and aviation museums",
+    "url": "https://www.aircraft.airbus.com/en/aircraft/a330/a330-300",
+    "license": "Selected facts with attribution to each source. Website content, seat maps and technical drawings remain the property of their owners.",
+    "use": "Specifications, cabin configurations and aircraft histories in catalog/aircraft.json. The views are original illustrations.",
+    "reads": []
+  },
+  {
+    "name": "Airport authorities, facility operators and airlines",
+    "url": "https://www.narita-airport.jp/en/access/train/",
+    "license": "Individual facts with source links. No license to reproduce maps, branding or website content.",
+    "use": "Terminal access, check-in, passenger facilities and official service links in catalog/airport-guide.json. Keep each terminal notice, including the Taoyuan International Airport Corporation attribution.",
+    "reads": []
+  },
+  {
+    "name": "Rail and ferry operators, including Taiwan High Speed Rail, Nankai and MTR",
+    "url": "https://www.mtr.com.hk/en/customer/services/timetable_index.html",
+    "license": "Selected facts with links to the operators. Their maps and timetables remain their own.",
+    "use": "Airport connections and selected service numbers in catalog/airport-guide.json. The records cite their operators.",
+    "reads": []
+  },
+  {
     "name": "BIC to LEI mapping table of SWIFT and GLEIF",
     "url": "https://www.gleif.org/en/lei-data/lei-mapping/download-bic-to-lei-relationship-files",
     "license": "BIC/LEI Mapping Table License Agreement",
@@ -187,7 +215,7 @@
     "name": "Wikidata",
     "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
     "license": "CC0 1.0",
-    "use": "Chinese names and positions of universities and hospitals, Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/, catalog/stations.json and catalog/stations/, and the emergency numbers, sockets and side of the road in catalog/territories.json.",
+    "use": "Selected aircraft histories in catalog/aircraft.json. Chinese names and positions of universities and hospitals, Chinese names of airports, corrected by hand, names, positions and items in catalog/cities.json, and some hotels in data/hotels/, catalog/stations.json and catalog/stations/, and the emergency numbers, sockets and side of the road in catalog/territories.json.",
     "reads": ["https://query.wikidata.org/"]
   },
   {

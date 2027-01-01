@@ -23,7 +23,7 @@ function beyond(items: HTMLElement[], from: HTMLElement, key: string): HTMLEleme
 
 /** Moves the focus through the chips and rows of the open card. The field comes after the last one, where it is on the screen. */
 function roam(event: KeyboardEvent, field: HTMLInputElement) {
-  const items = [...document.querySelectorAll<HTMLElement>(ITEMS)];
+  const items = [...document.querySelectorAll<HTMLElement>(ITEMS)].filter((item) => item.getClientRects().length);
   if (!items.length) return;
   const from = items.find((item) => item === document.activeElement);
   const side = event.key === 'ArrowLeft' || event.key === 'ArrowRight';
@@ -50,6 +50,7 @@ export function useKeys(field: { current: HTMLInputElement | null }, search: Sea
       /* An input method uses the same keys to pick a word. */
       if (event.defaultPrevented || event.isComposing || event.keyCode === 229 || event.altKey) return;
       if (target.closest('[role^="menu"], [aria-expanded="true"][aria-haspopup]')) return;
+      if (target !== field.current && target.matches('input,select,textarea')) return;
       const { search, stepBack } = latest.current;
       const free = target === field.current || target === document.body;
       if (event.key === 'Escape') {

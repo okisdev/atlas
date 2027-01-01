@@ -48,9 +48,13 @@ To add another subject, such as railways, add its data, its shape in `pipeline/s
 
 `cities/<region>.json` maps a key to a city, one per line. Its ID is the territory, a hyphen and the key, and it is permanent. The key is the English name, followed by the state or province when the territory has two cities of that name. `subdivision`, `position`, `timezone`, `population` and `wikidata` are described in the [brand directory](../docs/brands.md#cities). Take the position and the names from Natural Earth, Wikidata or an authority. Never copy them from a source that asks for credit, such as GeoNames, and never use the position of an airport for its city.
 
+Use `travel/terminals.json` for usual airline check-in and directed transfers, `travel/facilities.json` for services and access conditions, `travel/connections.json` for ordered stops and selected train numbers, and `travel/airline-services.json` for verified passenger links, app identifiers and loyalty programs. Verify the operator, service and destination of each link. Omit a link if the page has moved or cannot be confirmed. Preserve the facility access side, service restrictions, checked dates and any attribution notices with the data.
+
 Keep metropolitan codes in `travel/metros.json`. Check the city code and each airport against a published city market or an airline directory. Retain the source and verification date. Do not infer membership from proximity or the city name.
 
 Record verified code changes in `code-history.json` with the local dates on which each holder used the code. Preserve a null ID and a name for an unlisted airport or airline. Keep codes shared by multiple current airlines separate from chronological changes. Use an airline, airport or authority for evidence.
+
+Record published dimensions and specifications with units in `travel/models.json`. Treat each cabin layout in `travel/fleets.json` as a separate version. Verify counts and link to the official seat map. Record only commercial airframes in `travel/airframes.json`. Exclude owner names and personal data. Keep the serial number, registration periods and evidence separate from the scheduled type.
 
 Keep the IDs in `aircraft-types.json` stable. Use an equipment family when the source does not identify a model. Check each code against the dated sources and carry the attribution notice with every copy.
 

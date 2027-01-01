@@ -1,3 +1,4 @@
+import { serial } from 'atlas-pipeline/airframes';
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
 import { type Hit, START, WHOLE, WORD } from './hit.ts';
 import { airportKey, airportRoute, airportWeight, brandKey, brandRoute, brandWeight } from './names.ts';
@@ -6,6 +7,7 @@ import { marked } from './text.ts';
 /** Finds the holder of a network code, an AS number, a flight or airport code and a SWIFT code. */
 export function codeReader(directory: Directory) {
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
+  const aircraft = new Map(directory.equipment.map((t) => [t.id, t]));
   const hold = (
     id: string,
     place: string | null,
@@ -34,6 +36,51 @@ export function codeReader(directory: Directory) {
     const query = text.trim().toUpperCase();
     const hits: Hit[] = [];
 
+    const compact = query.replace(/[ -]/g, '');
+    if (compact.length >= 3) {
+      for (const t of directory.equipment) {
+        const code = [t.icao, ...(t.iata ?? [])].find((c) => c === compact);
+        const name = t.name.toUpperCase().replace(/[ -]/g, '');
+        if (
+          !code &&
+          !name.startsWith(compact) &&
+          !t.name
+            .toUpperCase()
+            .split(/[^A-Z0-9-]+/)
+            .some((part) => part.replaceAll('-', '').startsWith(compact))
+        )
+          continue;
+        hits.push({
+          key: 'model ' + t.id,
+          to: { model: t.id },
+          subject: { model: t.name },
+          fit: code || compact === name ? WHOLE : WORD,
+          weight: code ? 310 : 100,
+          evidence: code ? marked(code, 0, code.length) : undefined,
+        });
+      }
+      if (/^[A-Z0-9]{3,16}$/.test(compact))
+        for (const r of directory.registrations) {
+          const reg = r.marks.find((m) => m.replaceAll('-', '') === compact);
+          const label =
+            reg ??
+            (r.hex.includes(compact)
+              ? compact
+              : compact.startsWith('MSN') && serial(compact.slice(3)) === serial(r.msn)
+                ? 'MSN ' + r.msn
+                : undefined);
+          const type = aircraft.get(r.aircraftType);
+          if (type && label)
+            hits.push({
+              key: 'airframe ' + r.id,
+              to: { airframe: r.id },
+              subject: { model: type.name, mark: reg ?? r.marks.at(-1) },
+              fit: WHOLE,
+              weight: 620,
+              evidence: marked(label, 0, label.length),
+            });
+        }
+    }
     const asn = /^AS\s?(\d+)$/.exec(query)?.[1];
     /* A network code is often written with a space after the country: `454 00`. */
     const digits = /^(\d+|\d{3}[ -]\d{0,3})$/.test(query) ? query.replace(/\D/, '') : undefined;
