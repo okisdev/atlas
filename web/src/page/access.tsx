@@ -121,6 +121,13 @@ export function AccessCard({
             {point.level && <Fact sign={<CircleInfoIcon />} label={words.floor} values={point.level.split(';')} />}
             <Fact sign={<MapPinIcon />} label={words.position} values={[point.position.toReversed().join(', ')]} />
           </dl>
+          {place === 'hk' && point.station && point.kind === 'entrance' && (
+            <nav className="chips">
+              <Go go={go} to={{ place, transit: 'hk', stop: point.station, exit: point.ref }}>
+                {words.transit.indoor} · {point.ref}
+              </Go>
+            </nav>
+          )}
           {(airport || point.station) && (
             <ul className="rows">
               <li>

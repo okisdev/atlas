@@ -2,6 +2,7 @@ import { RailPlayer, type Playback } from './rail-player.tsx';
 import type { Viewport } from 'atlas-pipeline/formats';
 import { useMemo, useState } from 'react';
 import { ChevronLeftIcon, ChevronRightIcon, LocomotiveIcon, MapPinIcon } from '@mokiea/react/icon';
+import { Kowloon } from './kowloon.tsx';
 import { railClock, railDay } from 'atlas-pipeline/rail-calendar';
 import type { RailPath, RailStation } from 'atlas-pipeline/formats';
 import {
@@ -240,6 +241,7 @@ function Board(props: Props) {
   if (!station) return null;
   return (
     <>
+      {station.links.includes('hk-wek') && <Kowloon station="hk-wek" go={go} />}
       {station.position || station.links.length || view.lines.length ? (
         <details className="rail-related rail-interchange">
           <summary>

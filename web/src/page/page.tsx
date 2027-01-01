@@ -209,6 +209,7 @@ export function Page() {
   const [playback, display] = useState<Playback>();
   const railway = useRail(here, viewport);
   const urban = useCityTransit(here, viewport);
+  const transitPlace = transitRegion(airport?.region ?? station?.region ?? here.place);
   const visible =
     urban.active ||
     railway.active ||
@@ -603,12 +604,18 @@ export function Page() {
           {!searching &&
             !urban.active &&
             !railway.active &&
-            (airport?.region ?? station?.region ?? here.place) === 'sg' &&
+            transitPlace &&
             (station || airport || hotel || shop || organization) &&
             !here.leg &&
             !here.connection &&
             !(spot && 'approximate' in spot && spot.approximate) && (
-              <TransitLinks go={visit} station={station?.id} position={spot?.position} />
+              <TransitLinks
+                network={transitPlace}
+                airport={airport?.iata}
+                go={visit}
+                station={station?.id}
+                position={spot?.position}
+              />
             )}
         </Fold>
         <form
