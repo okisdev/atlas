@@ -1,6 +1,7 @@
 import type { InferEnv } from 'cf/config';
 import type config from '../../cloudflare.config.ts';
 import { handleContacts, isContactsPath } from './carddav.ts';
+import { iconAsset } from './icons.ts';
 import { LICENSE } from './license.ts';
 import { isWithinLimit } from './limit.ts';
 import { handleLookup, isLookupPath } from './lookup.ts';
@@ -72,11 +73,19 @@ async function answer(request: Request, env: Env, context: ExecutionContext): Pr
   const path = artifactPath(route[1]);
   if (!path) return errorResponse(method, 404);
 
-  const asset = await env.ASSETS.fetch(request);
+  const icon = path.startsWith('icons/');
+  const asset = icon
+    ? await iconAsset(request, env.ASSETS, path.slice('icons/'.length)).catch(() => undefined)
+    : await env.ASSETS.fetch(request);
+  if (!asset)
+    return new Response(null, {
+      status: 503,
+      headers: { 'Cache-Control': 'no-store', 'Access-Control-Allow-Origin': '*' },
+    });
   if (!asset.ok && asset.status !== 304) return errorResponse(method, 404);
   const response = new Response(asset.body, asset);
   response.headers.set('Access-Control-Allow-Origin', '*');
-  response.headers.set('Cache-Control', path.startsWith('icons/') ? 'public, max-age=86400' : 'public, max-age=300');
+  response.headers.set('Cache-Control', icon ? 'public, max-age=86400' : 'public, max-age=300');
   response.headers.set('Content-Type', contentType(path));
   response.headers.set('Link', LICENSE);
   if (path.endsWith('.svg')) {
