@@ -463,3 +463,10 @@ export interface RailFeed {
   days: Record<string, string[]>;
   trips: RailTrip[];
 }
+export interface RailStation extends Names {
+  id: string;
+  codes: string[];
+  position?: [number, number];
+  city?: string;
+  links: string[];
+}
