@@ -57,7 +57,7 @@ async function build(check: boolean) {
   const stores = readStores(store, source.directory.brands, isTerritory);
   const files: Files = new Map([
     ...mapFiles(source, stores),
-    ...railFiles(),
+    ...railFiles(source.stations.all, source.subjects.cities),
     ...storeFiles(stores),
     ...buildArtifacts(source),
     ...buildNumbers(source),

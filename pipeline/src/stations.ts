@@ -23,7 +23,7 @@ export interface Stations {
 
 /** Kilometers around a city within which a station is in it. One of ten million people reaches further than a town. */
 const reach = ({ population = 0 }: City) => Math.min(25, Math.max(5, 8 * Math.sqrt(population / 1e6)));
-function nearestCity(cities: City[], position: Station['position']) {
+export function nearestCity(cities: City[], position: Station['position']) {
   let best: { id: string; away: number } | undefined;
   for (const city of cities) {
     if (Math.abs(city.position[1] - position[1]) > 0.3) continue;

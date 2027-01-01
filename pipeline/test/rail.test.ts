@@ -66,6 +66,6 @@ test('the two sides of the December change never share a G1 or G3 identity', () 
     ['AOH', 808, 808],
   ]);
   assert.equal(current.stops.find((s) => s.code === 'APY')?.position, undefined);
-  const all = JSON.parse(railFiles().get('catalog/rail/editions.json')!).editions;
+  const all = JSON.parse(railFiles([], []).get('catalog/rail/editions.json')!).editions;
   assert.equal(all.find((f: { version: string }) => f.version === '2027-01-01').trips, 14393);
 });

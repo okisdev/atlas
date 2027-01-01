@@ -2,7 +2,8 @@ import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { isDate } from '../directory/validation.ts';
-import type { RailFeed } from '../formats.ts';
+import { railStations } from '../rail-stations.ts';
+import type { RailFeed, Station, PageCity } from '../formats.ts';
 import { data } from '../paths.ts';
 
 export function railFeeds() {
@@ -30,10 +31,20 @@ export function railFeeds() {
   });
 }
 
-export function railFiles() {
+export function railFiles(directory: Station[], cities: PageCity[]) {
   const files = new Map<string, string>();
   const editions = railFeeds().map(({ trips, stops, days, rejected, ...source }) => {
     const codes = new Set(stops.map((s) => s.code));
+    const stations = railStations(stops, directory, cities);
+    const published = stations.flatMap((s) => s.codes);
+    if (
+      published.length !== codes.size ||
+      new Set(published).size !== codes.size ||
+      published.some((code) => !codes.has(code)) ||
+      new Set(stations.map((s) => s.id)).size !== stations.length
+    )
+      throw new Error('Unresolved station identities');
+    files.set(`catalog/rail/${source.version}/stations.json`, JSON.stringify(stations));
     for (const trip of trips) {
       if (
         !days[trip.service]?.length ||
