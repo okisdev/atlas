@@ -10,6 +10,7 @@ import { mapFiles } from './publish/map.ts';
 import { buildNetworks } from './publish/networks.ts';
 import { buildNumbers } from './publish/numbers.ts';
 import { buildPage } from './publish/page.ts';
+import { railFiles } from './publish/rail.ts';
 import { stationFiles } from './stations.ts';
 import { readStores, storeFiles } from './stores.ts';
 
@@ -56,6 +57,7 @@ async function build(check: boolean) {
   const stores = readStores(store, source.directory.brands, isTerritory);
   const files: Files = new Map([
     ...mapFiles(source, stores),
+    ...railFiles(),
     ...storeFiles(stores),
     ...buildArtifacts(source),
     ...buildNumbers(source),

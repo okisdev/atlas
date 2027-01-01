@@ -436,3 +436,30 @@ export interface PageBrand extends Pick<
   /** The files of its address ranges, with how many each holds. */
   networks?: { file: string; total: number }[];
 }
+
+/** Minutes since midnight on the origin service day. Overnight times may exceed 1440. */
+export type RailCall = [code: string, arrival: number, departure: number];
+export interface RailTrip {
+  id: string;
+  numbers: string[];
+  service: string;
+  stops: RailCall[];
+}
+export interface RailStop {
+  code: string;
+  name: string;
+  pinyin?: string;
+  position?: [number, number];
+}
+export interface RailFeed {
+  version: string;
+  tag: string;
+  digest: string;
+  coordinatesDigest: string;
+  rejected: string[];
+  start: string;
+  end: string;
+  stops: RailStop[];
+  days: Record<string, string[]>;
+  trips: RailTrip[];
+}

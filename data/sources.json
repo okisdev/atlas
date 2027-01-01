@@ -1,5 +1,12 @@
 [
   {
+    "name": "Chinese Railway GTFS, Jeremy Gao (wensimehrp)",
+    "url": "https://github.com/wensimehrp/chinese-railway-gtfs/releases",
+    "license": "Timetables CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Station positions © OpenStreetMap contributors, ODbL 1.0, https://www.openstreetmap.org/copyright.",
+    "use": "Dated China Railway train numbers, calendars and ordered calls. Times converted to service minutes. Raw rail positions remain separate from the directory. Estimates are not live train tracking.",
+    "reads": []
+  },
+  {
     "name": "Protomaps, regional basemaps",
     "url": "https://docs.protomaps.com/basemaps/downloads",
     "license": "© OpenStreetMap contributors, Open Database License 1.0, https://www.openstreetmap.org/copyright. Natural Earth is in the public domain.",
