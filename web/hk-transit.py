@@ -146,3 +146,31 @@ boards.add("EAL-RAC")
 (out / "boards.json").write_text(
     json.dumps(sorted(boards), separators=(",", ":")) + "\n"
 )
+
+
+def matrix(file, a, b, order):
+    pairs = {}
+    rates = []
+    for row in rows(file):
+        amounts = [round(100 * float(row[i])) if i is not None else None for i in order]
+        if amounts[0] == 0:
+            continue
+        if amounts not in rates:
+            rates.append(amounts)
+        key = row[a] + ":" + row[b]
+        if key in pairs:
+            raise ValueError(file + " " + key)
+        pairs[key] = rates.index(amounts)
+    return dict(pairs=pairs, rates=rates)
+
+
+write(
+    "fares",
+    dict(
+        rail=matrix("mtr_lines_fares", 1, 3, [4, 7, 8, 11, 5, 9, 12, 10, 6]),
+        airport=matrix(
+            "airport_express_fares", 1, 3, [4, 6, 5, 7, None, None, None, None, None]
+        ),
+        light=matrix("light_rail_fares", 0, 1, [2, 8, 3, 9, 6, 4, 10, 5, 7]),
+    ),
+)

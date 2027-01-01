@@ -1,5 +1,7 @@
 import type {
   BoardingPoint,
+  FareGroup,
+  HongKongFares,
   TransitNetwork,
   TransitRegion,
   TransitPattern,
@@ -14,6 +16,7 @@ import type { Route } from '../page/route.ts';
 import type { Hit } from './hit.ts';
 
 type Files = {
+  fares: HongKongFares;
   network: TransitNetwork;
   times: TransitTimes;
   walk: TransitWalks;
@@ -50,6 +53,7 @@ function file<K extends keyof Files>(region: TransitRegion, name: K) {
 function directory(region: TransitRegion) {
   return {
     network: file(region, 'network'),
+    fares: file(region, 'fares'),
     times: file(region, 'times'),
     exits: file(region, 'exits'),
     walk: file(region, 'walk'),
@@ -180,4 +184,23 @@ export function arrivalPattern(
   const index = order[row.visit - 1];
   if (index === undefined) return;
   return { pattern, index };
+}
+
+export function hkPrices(fares: HongKongFares, a: BoardingPoint, b: BoardingPoint) {
+  const ids = (p: BoardingPoint, group: FareGroup) => [
+    ...new Set(
+      Object.entries(p.fareIds ?? {})
+        .filter(([line]) => (line === 'AEL' ? 'airport' : /^\d/.test(line) ? 'light' : 'rail') === group)
+        .map(([, n]) => n),
+    ),
+  ];
+  return (['rail', 'light', 'airport'] as const).flatMap((group) => {
+    const table = fares[group];
+    for (const from of ids(a, group))
+      for (const to of ids(b, group)) {
+        const key = from + ':' + to;
+        if (Object.hasOwn(table.pairs, key)) return [{ group, prices: table.rates[table.pairs[key]] }];
+      }
+    return [];
+  });
 }

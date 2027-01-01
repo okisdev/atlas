@@ -10,6 +10,7 @@ import {
   cityFiles,
   findLines,
   findStops,
+  hkPrices,
   patternRoute,
   networkRoute,
   stopRoute,
@@ -261,6 +262,57 @@ function StationSearch({ net, route, go }: Pick<Props, 'net' | 'route' | 'go'>) 
   );
 }
 
+function Fares({ view, route, go }: Props) {
+  const { transit: l } = useWords();
+  const [ticket, choose] = useState(0);
+  const fares = useAsked('hk', cityFiles.hk.fares);
+  const options = fares.value ? hkPrices(fares.value, view.stop!, view.to!) : [];
+  const pair = [route.stop!, route.to!].sort((a, b) => a.localeCompare(b)).join(':');
+  return (
+    <>
+      <nav className="rail-actions">
+        <button onClick={() => go({ ...route, stop: route.to, to: route.stop, run: undefined })} aria-label={l.swap}>
+          <ArrowLeftRightIcon size={17} />
+        </button>
+      </nav>
+      <h2>{l.fare}</h2>
+      {!fares.value ? (
+        <Waiting {...fares} />
+      ) : (
+        <>
+          <div className="rail-date">
+            <select value={ticket} onChange={(e) => choose(Number(e.target.value))} aria-label={l.fare}>
+              {l.tickets.map((t, i) => (
+                <option key={t} value={i}>
+                  {t}
+                </option>
+              ))}
+            </select>
+          </div>
+          {!options.length ? (
+            <p className="rail-note">{l.noFare}</p>
+          ) : (
+            <ul className="rows">
+              {options.map(({ group, prices }) => {
+                const cents = prices[ticket];
+                return (
+                  <li key={group}>
+                    <div>
+                      <b>{group === 'rail' ? 'MTR' : group === 'light' ? l.light : 'AEL'}</b>
+                      <small>{cents == null ? l.noFare : 'HK$' + (cents / 100).toFixed(2)}</small>
+                    </div>
+                  </li>
+                );
+              })}
+            </ul>
+          )}
+          <p className="rail-note">{pair === 'hk-ets:hk-tst' ? l.separate : l.baseFare}</p>
+        </>
+      )}
+    </>
+  );
+}
+
 function Trips({ route, view, go, net }: Props) {
   const w = useWords(),
     l = w.transit;
@@ -466,7 +518,7 @@ function Board(props: Props) {
         <>
           {net.region === 'hk' && <HKTrains key={id} stop={stop} net={net} />}
           {stop.special && <p className="rail-note">{l.special}</p>}{' '}
-          {net.region === 'sg' && <StationSearch net={net} route={route} go={go} />}
+          {!stop.special && <StationSearch net={net} route={route} go={go} />}
           {useLive && (
             <>
               <h2>
@@ -677,10 +729,14 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
           )}
           {view.outside ? (
             <None>{l.earlier}</None>
-          ) : (r.stop && !stop) || (r.pattern && !pattern) || (r.to && (!to || net?.region === 'hk')) ? (
+          ) : (r.stop && !stop) || (r.pattern && !pattern) || (r.to && !to) ? (
             <None>{w.missing}</None>
           ) : to ? (
-            <Trips {...props} />
+            net?.region === 'hk' ? (
+              <Fares {...props} />
+            ) : (
+              <Trips {...props} />
+            )
           ) : pattern ? (
             <Line {...props} />
           ) : stop ? (

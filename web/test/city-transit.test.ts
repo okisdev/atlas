@@ -110,3 +110,21 @@ test('the Hong Kong directory distinguishes MTR codes from transit numbers and s
     }
   }
 });
+
+test('fare tables separate airport and ordinary products, split gates and padded Light Rail IDs', async () => {
+  const { hkPrices } = await import('../src/search/transit.ts');
+  const file = (name: string) =>
+    JSON.parse(
+      readFileSync(new URL('../../dist/latest/catalog/transit/hk/' + name + '.json', import.meta.url), 'utf8'),
+    );
+  const fares = file('fares');
+  const { points } = file('network') as TransitNetwork;
+  const query = (a: string, b: string) => hkPrices(fares, points['hk-' + a], points['hk-' + b]);
+  assert.deepEqual(query('hok', 'air')[0].prices.slice(0, 5), [12000, 13000, 6000, 6500, null]);
+  assert.equal(query('hok', 'kow')[0].group, 'rail');
+  assert.equal(query('cen', 'tst')[0].prices[0], 1060);
+  assert.equal(query('001', '600')[0].group, 'light');
+  assert.deepEqual(query('ets', 'tst'), []);
+  assert.deepEqual(query('cen', 'hok'), []);
+  assert.deepEqual(query('001', 'cen'), []);
+});
