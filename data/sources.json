@@ -1,5 +1,26 @@
 [
   {
+    "name": "Land Transport Authority of Singapore and Ministry of Manpower",
+    "url": "https://datamall.lta.gov.sg/",
+    "license": "Singapore Open Data Licence 1.0, https://datamall.lta.gov.sg/content/datamall/en/SingaporeOpenDataLicence.html",
+    "use": "Contains information from Bus Stops, Bus Services, Bus Routes, rail GTFS, station names, locations and exits, October 2026 passenger volumes and Singapore public holidays. Accessed on 2 January 2027 via LTA DataMall, data.gov.sg and the mirrors in docs/transit.md. Estimates are unofficial.",
+    "reads": []
+  },
+  {
+    "name": "Singapore pedestrian links and bus routes, BBBike and OpenStreetMap contributors",
+    "url": "https://download.bbbike.org/osm/bbbike/Singapore/",
+    "license": "© OpenStreetMap contributors, Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/.",
+    "use": "Derived route shapes, supplementary station positions and walking distances in catalog/transit/sg. The extraction method and inputs are listed in docs/transit.md.",
+    "reads": []
+  },
+  {
+    "name": "Public Transport Council, Singapore",
+    "url": "https://www.ptc.gov.sg/fares/public-transport-fares-and-passes/",
+    "license": "© Public Transport Council.",
+    "use": "Reference for adult card fare estimates and transfer rules.",
+    "reads": []
+  },
+  {
     "name": "China rail infrastructure, Geofabrik and OpenStreetMap contributors",
     "url": "https://www.openstreetmap.org/copyright",
     "license": "© OpenStreetMap contributors, Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/.",

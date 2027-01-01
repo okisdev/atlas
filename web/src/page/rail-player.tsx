@@ -1,3 +1,4 @@
+import { serviceTime } from 'atlas-pipeline/service-day';
 import { useEffect, useMemo, useState } from 'react';
 import type {
   RailWindowData,
@@ -153,7 +154,7 @@ export function RailPlayer({
   const [rate, setRate] = useState(300);
   const [category, setCategory] = useState('');
   const [minute, setMinute] = useState(() =>
-    train ? first : day === railToday() ? Math.floor(Date.now() / 60000 + 480) % 1440 : 720,
+    train ? first : day === railToday() ? serviceTime(view.index.timezone).minute : 720,
   );
   const traffic = useTraffic(view, minute, viewport, category, enabled && !train);
   const sampler = useMemo(() => train && railMotion(train, path, view.codes), [train, path, view.codes]);

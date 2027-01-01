@@ -566,3 +566,67 @@ export interface RailWindowData {
   sections: Pick<RailMovement, 'path' | 'lines'>[];
   movements: (Omit<RailMovement, 'path' | 'lines'> & { section: number })[];
 }
+
+export type TransitMode = 'bus' | 'metro' | 'light-rail';
+/** Local identifiers are scoped to a network. Only station refers to the global directory. */
+export interface BoardingPoint {
+  name: string;
+  zh?: string;
+  zhHant?: string;
+  road?: string;
+  codes: string[];
+  station?: string;
+  position: [number, number];
+}
+export interface TransitPattern {
+  id: string;
+  line: string;
+  name: string;
+  mode: TransitMode;
+  operator: string;
+  color: string;
+  stops: string[];
+  distance?: number[];
+  direction: string;
+  category?: string;
+  frequency?: string[];
+}
+export interface TransitNetwork {
+  start: string;
+  end: string;
+  region: string;
+  timezone: string;
+  version: string;
+  points: Record<string, BoardingPoint>;
+  patterns: TransitPattern[];
+}
+export interface TransitTimes {
+  version: string;
+  holidays: string[];
+  /** Local service minutes for weekday, Saturday and Sunday or holiday. Minus one means unavailable. */
+  windows: Record<string, [number, number, number, number, number, number][]>;
+  calendars: { days: number[]; start: string; end: string; exceptions: Record<string, number> }[];
+  scheduled: Record<
+    string,
+    {
+      profiles: number[][];
+      runs: [startSeconds: number, profile: number, calendar: number][];
+    }
+  >;
+}
+export interface TransitWalks {
+  links: [from: string, to: string, metres: number][];
+}
+
+export type TransitExit = [stop: string, ref: string, position: [number, number]];
+export interface TransitVolume {
+  month: string;
+  counts: Record<string, number[]>;
+}
+export type TransitShapes = Record<string, [number, number][]>;
+export interface TransitStatus {
+  updated: number;
+  alerts: { lines: string[]; text: string }[];
+  lifts: { station: string; text: string }[];
+  crowds: { station: string; level: 'low' | 'medium' | 'high'; until: number }[];
+}
