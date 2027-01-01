@@ -54,6 +54,11 @@ export function HKTrains({ stop, net }: { stop: BoardingPoint; net: TransitNetwo
   };
   const options = new Map(value?.rows.map((r) => [r.destination, dest(r.destination, r.zh)]));
   const filter = options.has(target) ? target : '';
+  const times = value?.rows
+    .filter((r) => !r.stopped && r.time && r.destination === filter)
+    .map((r) => r.time!)
+    .sort((a, b) => a - b);
+  const gap = times && times.length > 1 ? Math.round((times[1] - times[0]) / 60000) : 0;
   if (!stop.arrivalCode) return null;
   return (
     <>
@@ -80,6 +85,11 @@ export function HKTrains({ stop, net }: { stop: BoardingPoint; net: TransitNetwo
         <Waiting {...board} />
       ) : (
         <>
+          {gap > 0 && (
+            <p className="rail-note">
+              {l.predictedGap} · {gap} {l.min}
+            </p>
+          )}
           {value.delayed && <p className="rail-note">{l.delay}</p>}
           {value.message ? (
             <p>{value.message}</p>

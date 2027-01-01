@@ -263,6 +263,100 @@ function StationSearch({ net, route, go }: Pick<Props, 'net' | 'route' | 'go'>) 
   );
 }
 
+function HKTrips(props: Props) {
+  const { view, net, go, route } = props,
+    w = useWords(),
+    l = w.transit;
+  const rows = view.journeys.value;
+  const trip = view.journey;
+  return (
+    <>
+      <nav className="rail-actions">
+        {(['fast', 'changes', 'walk', 'direct'] as const).map((t) => (
+          <button
+            key={t}
+            aria-pressed={(route.sort ?? 'fast') === t}
+            onClick={() => go({ ...route, sort: t, run: undefined })}
+          >
+            {t === 'fast' ? l.balanced : t === 'walk' ? l.less : l[t]}
+          </button>
+        ))}
+      </nav>
+      {!rows ? (
+        <Waiting {...view.journeys} />
+      ) : !rows.length ? (
+        <None>{w.missing}</None>
+      ) : (
+        <>
+          <nav className="rail-actions trip-options network-options">
+            {rows.map((r, i) => (
+              <button key={i} aria-pressed={r === trip} onClick={() => go({ ...route, run: String(i) })}>
+                <b>{r.legs.flatMap((leg) => ('pattern' in leg ? [leg.pattern.line] : [])).join(' → ') || l.walkStep}</b>
+                <small>
+                  {r.stops ? r.stops + ' ' + l.stops : ''}
+                  {r.walking ? (r.stops ? ' · ' : '') + r.walking + ' m' : ''}
+                </small>
+              </button>
+            ))}
+          </nav>
+          <ol className="trip-steps">
+            {trip?.legs.map((leg, i) => (
+              <li key={i}>
+                {'pattern' in leg ? (
+                  <Go go={go} to={patternRoute(leg.pattern.id, route)}>
+                    <Badge p={leg.pattern} />
+                    <span>
+                      {title(net.points[leg.pattern.stops[leg.from]], w.field)} →{' '}
+                      {title(net.points[leg.pattern.stops[leg.to]], w.field)}
+                      <small>
+                        {title(net.points[leg.pattern.stops.at(-1)!], w.field)} · {leg.to - leg.from} {l.stops}
+                      </small>
+                    </span>
+                  </Go>
+                ) : (
+                  <Go go={go} to={stopRoute(leg.to, route)}>
+                    {l.walkStep} · {title(net.points[leg.from], w.field)} {leg.exit} · {leg.metres} m →{' '}
+                    {title(net.points[leg.to], w.field)} {leg.entry}
+                  </Go>
+                )}
+              </li>
+            ))}
+          </ol>
+          <p className="rail-note">{l.untimed}</p>
+        </>
+      )}
+      {view.stop && <ServiceHours point={view.stop} />}
+      <Fares {...props} />
+    </>
+  );
+}
+function ServiceHours({ point }: { point: BoardingPoint }) {
+  const { transit: l, field } = useWords();
+  if (!point.arrivalCode) return null;
+  const base = 'https://www.mtr.com.hk/' + (field === 'name' ? 'en' : 'ch') + '/customer/services/';
+  const id = Object.values(point.fareIds ?? {})[0];
+  return (
+    <p className="credit">
+      <a
+        target="_blank"
+        rel="noreferrer"
+        href={
+          base +
+          (/^\d/.test(point.arrivalCode)
+            ? 'schedule_index.html'
+            : 'service_hours_search.php?query_type=search&station=' + id)
+        }
+      >
+        {l.serviceHours} ↗
+      </a>{' '}
+      ·{' '}
+      <a target="_blank" rel="noreferrer" href={base + 'train_service_index.html'}>
+        {l.headway} ↗
+      </a>
+    </p>
+  );
+}
+
 function Fares({ view, route, go }: Props) {
   const { transit: l } = useWords();
   const [ticket, choose] = useState(0);
@@ -521,6 +615,7 @@ function Board(props: Props) {
             <Indoors key={id + route.exit} station={id} exit={route.exit} />
           )}
           {net.region === 'hk' && <HKTrains key={id} stop={stop} net={net} />}
+          {net.region === 'hk' && <ServiceHours point={stop} />}
           {stop.special && <p className="rail-note">{l.special}</p>}{' '}
           {!stop.special && <StationSearch net={net} route={route} go={go} />}
           {useLive && (
@@ -737,7 +832,7 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
             <None>{w.missing}</None>
           ) : to ? (
             net?.region === 'hk' ? (
-              <Fares {...props} />
+              <HKTrips {...props} />
             ) : (
               <Trips {...props} />
             )

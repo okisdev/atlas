@@ -36,6 +36,12 @@ export const zhHant: Words = {
   overview: '這裡暫未提供街道詳圖',
   tileRetry: '重新載入底圖',
   transit: {
+    balanced: '建議',
+    untimed: '按停站次序及步行連接規劃。開車時間及尾班轉乘請向營辦商確認。',
+    serviceHours: '首尾班車',
+    headway: '班次',
+    predictedGap: '隨後兩班預計相隔',
+
     footHK: '只估算站外連接，通行以現場為準。',
     indoorWalk: '站內步行',
     insideFrom: '起點',

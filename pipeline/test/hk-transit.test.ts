@@ -61,3 +61,26 @@ test('indoor files keep ground exits separate from same name concourse points', 
   assert.deepEqual(pos, a.find((p) => p.point[2] > 0)!.point.slice(0, 2));
   assert.equal(new Set(exits.map(([s, k]) => s + '/' + k)).size, exits.length);
 });
+
+test('untimed journeys respect branches, circular services, airport restrictions and walking gates', async () => {
+  const { networkJourneys } = await import('../src/transit.ts');
+  const load = (key: string) =>
+    JSON.parse(readFileSync(new URL('../../dist/latest/catalog/transit/hk/' + key + '.json', import.meta.url), 'utf8'));
+  const net = load('network'),
+    walk = load('walk');
+  const path = (a: string, b: string) => networkJourneys(net, walk, 'hk-' + a, 'hk-' + b, 'direct');
+  assert.equal(path('exh', 'lmc')[0].rides, 1);
+  assert.equal(path('low', 'lmc').length, 0);
+  assert.equal(path('rac', 'adm').length, 0);
+  assert.equal(
+    path('hok', 'kow').some((t) => t.legs.some((l) => 'pattern' in l && l.pattern.line === 'AEL')),
+    false,
+  );
+  assert.equal(path('hok', 'air')[0].stops, 3);
+  assert.ok(path('550', '455').length);
+  assert.equal(networkJourneys(net, walk, 'hk-tst', 'hk-ets')[0].rides, 0);
+  assert.equal(
+    networkJourneys(net, walk, 'hk-exh', 'hk-air')[0].legs.some((l) => 'pattern' in l && l.pattern.line === 'AEL'),
+    true,
+  );
+});
