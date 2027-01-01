@@ -43,11 +43,11 @@ function usePlans(query?: string) {
   const value = state?.query === query ? state?.result : undefined;
   return { value: value ?? undefined, failed: value === null, retry: () => retry((i) => i + 1) };
 }
-function useArrivals(stop?: string) {
+export function useFeed<T>(path: string | undefined, interval: number) {
   const [attempt, retry] = useState(0);
-  const [state, set] = useState<{ stop: string; value?: ArrivalBoard }>();
+  const [state, set] = useState<{ path: string; value?: T }>();
   useEffect(() => {
-    if (!stop) return;
+    if (!path) return;
     let timer: ReturnType<typeof setTimeout> | undefined;
     let current: AbortController | undefined;
     const refresh = async () => {
@@ -57,25 +57,28 @@ function useArrivals(stop?: string) {
       const control = new AbortController();
       current = control;
       try {
-        const r = await request(new URL('/transit/sg/arrivals/' + stop, location.origin), {
+        const r = await request(new URL(path, location.origin), {
           signal: control.signal,
           within: 8000,
           redirects: 'refuse',
           limit: 256 * 1024,
         });
         const value = r.json() as ArrivalBoard;
-        if (
-          value.stop !== stop ||
+        if (r.status !== 200) throw new Error('Feed unavailable');
+        if (path.endsWith('/notices')) {
+          if (!Array.isArray(value)) throw new Error('Unexpected notices');
+        } else if (
+          (path.includes('/sg/') && value.stop !== path.split('/').at(-1)) ||
           !Array.isArray(value.rows) ||
           !Number.isFinite(value.updated) ||
           Math.abs(Date.now() - value.updated) > 45000
         )
           throw new Error('Stale board');
-        if (!control.signal.aborted) set({ stop, value });
+        if (!control.signal.aborted) set({ path, value: value as T });
       } catch {
-        if (!control.signal.aborted) set({ stop });
+        if (!control.signal.aborted) set({ path });
       }
-      if (!control.signal.aborted) timer = setTimeout(() => void refresh(), 22000);
+      if (!control.signal.aborted) timer = setTimeout(() => void refresh(), interval);
     };
     const change = () => {
       set(undefined);
@@ -88,8 +91,8 @@ function useArrivals(stop?: string) {
       current?.abort();
       document.removeEventListener('visibilitychange', change);
     };
-  }, [stop, attempt]);
-  const result = stop && state?.stop === stop ? state : undefined;
+  }, [path, interval, attempt]);
+  const result = path && state?.path === path ? state : undefined;
   return { value: result?.value, failed: !!result && !result.value, retry: () => retry((i) => i + 1) };
 }
 
@@ -237,7 +240,7 @@ export function useCityTransit(r: Route, view?: Viewport) {
       : clock.minute;
   const liveStop =
     !outside && stop?.road && day === clock.day && !r.to && !r.at && r.layer !== 'volume' ? r.stop : undefined;
-  const live = useArrivals(liveStop);
+  const live = useFeed<ArrivalBoard>(liveStop ? '/transit/sg/arrivals/' + liveStop : undefined, 22000);
   const plans = usePlans(
     region === 'sg' && !outside && stop && to
       ? JSON.stringify({ region, from: r.stop, to: r.to, day, minute, sort: r.sort })

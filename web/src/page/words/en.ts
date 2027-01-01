@@ -36,6 +36,16 @@ export const en = {
   overview: 'Street detail unavailable here',
   tileRetry: 'Retry map tiles',
   transit: {
+    noNotice: 'No current rail notices in the transport feed',
+    allDest: 'All destinations',
+    via: 'via',
+    delay: 'Service delayed',
+    cars: 'cars',
+    trainPlatform: 'Platform',
+    arrive: 'Arrival',
+    leave: 'Departure',
+    suspended: 'Suspended',
+
     hk: 'Hong Kong rail',
     light: 'Light Rail',
     services: 'Services',

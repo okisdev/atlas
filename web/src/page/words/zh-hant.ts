@@ -36,6 +36,16 @@ export const zhHant: Words = {
   overview: '這裡暫未提供街道詳圖',
   tileRetry: '重新載入底圖',
   transit: {
+    noNotice: '交通通告暫無相關鐵路消息',
+    allDest: '全部終點',
+    via: '經',
+    delay: '列車延誤',
+    cars: '卡編組',
+    trainPlatform: '月台',
+    arrive: '到站',
+    leave: '開車',
+    suspended: '暫停服務',
+
     hk: '香港軌道交通',
     light: '輕鐵',
     services: '途經路綫',

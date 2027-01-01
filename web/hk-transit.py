@@ -61,6 +61,7 @@ for lr, table in enumerate((metro, light)):
                 zhHant=zh,
                 codes=codes,
                 station=key,
+                arrivalCode=num if lr else code,
                 position=local["position"],
                 fareIds={},
                 aliases=aliases,
@@ -82,6 +83,7 @@ points["hk-rac"] = dict(
     position=race["position"],
     fareIds={"EAL": "70"},
     special=True,
+    arrivalCode="RAC",
 )
 if len(points) != 166:
     raise ValueError("Review changed MTR station coverage")
@@ -137,3 +139,10 @@ for (line, direction), stops in paths.items():
 write("patterns", patterns)
 print(len(points), "boarding points", len(patterns), "patterns")
 write("release", dict(version=date.fromisoformat(sys.argv[2]).isoformat()))
+
+boards = {line + "-" + code for line, _, code, *_ in metro}
+boards.update("LR-" + num for _, _, _, num, *_ in light)
+boards.add("EAL-RAC")
+(out / "boards.json").write_text(
+    json.dumps(sorted(boards), separators=(",", ":")) + "\n"
+)
