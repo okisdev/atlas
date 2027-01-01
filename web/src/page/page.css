@@ -15,8 +15,13 @@ main :where(button:not([class*='ui-'], [class*='maplibre'])) { appearance: none;
 main :where(a) { color: inherit; text-decoration: none; }
 main :is(a, button):focus-visible { outline: 2px solid color-mix(in srgb, var(--color-fg) 55%, transparent); outline-offset: -2px; border-radius: 7px; }
 
+.map-credit { position: absolute; inset-inline-end: 0; inset-block-end: env(safe-area-inset-bottom); padding-inline: 6px; font-size: 11px; line-height: 20px; color: var(--color-fg-2); background: var(--color-surface-float); border-start-start-radius: 6px; }
+.map-credit a:hover { text-decoration: underline; }
 .map { inline-size: 100%; block-size: 100%; }
-.map .maplibregl-canvas { outline: none; }
+.map .maplibregl-canvas:focus-visible { outline: 2px solid var(--color-fg-3); outline-offset: -2px; }
+.map-choices { max-block-size: 50dvh; overflow-y: auto; padding: 0; list-style: none; }
+.map-choices button { appearance: none; color: inherit; font: inherit; border: 0; background: none; cursor: pointer; }
+.map-choices button:is(:hover, :focus-visible) { background: var(--fill-hover); }
 .missing { position: absolute; inset-block-start: 30%; inset-inline: 24px; display: grid; justify-items: center; }
 
 .top { position: absolute; inset-block-start: 0; inset-inline: 0; display: flex; align-items: center; gap: 16px; block-size: 56px; padding-inline: 24px; color: var(--color-fg-3); background: linear-gradient(light-dark(#e9ecef, #101012) 40%, transparent); pointer-events: none; }
@@ -174,7 +179,7 @@ header + .rows { margin-block-start: 8px; }
 }
 @media (max-width: 759px) {
   .top { padding-inline: 16px; }
-  .bar { inset-block-end: max(12px, env(safe-area-inset-bottom)); }
+  .bar { inset-block-end: calc(26px + env(safe-area-inset-bottom)); }
   .bar input { font-size: 16px; }
   .bar .ui-kbd { display: none; }
   /* Below the links, which take the whole width here. */
