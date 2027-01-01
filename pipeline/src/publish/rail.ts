@@ -1,3 +1,4 @@
+import { trafficFiles } from './rail-traffic.ts';
 import { readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
@@ -108,6 +109,7 @@ export function railFiles(directory: Station[], cities: PageCity[]) {
       });
       files.set('catalog/rail/' + source.version + '/' + file, paths.toString());
     }
+    trafficFiles(feed, files);
     return {
       ...source,
       from,

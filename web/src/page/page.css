@@ -211,3 +211,20 @@ header + .rows { margin-block-start: 8px; }
 .rail-gap { color:var(--color-fg-3); font-size:12px; margin-inline-start:10px; padding-inline-start:12px; border-inline-start:1px dashed var(--color-fg-3); }
 .rail-calls span { font-variant-numeric:tabular-nums; color:var(--color-fg-2); }
 @media(max-width:360px){.rail-calls a small {display:none}}
+.rail-replay { margin:8px 0; }
+.rail-replay button { border-radius:8px; padding:6px 12px; background:var(--fill-soft); font-weight:500; }
+.rail-player { margin-block:10px; padding:8px 10px; border-radius:10px; background:var(--fill-soft); }
+.rail-player .rail-actions { margin:0; gap:4px; }
+.rail-player .rail-actions button, .rail-player select { padding:4px 7px; min-height:30px; }
+.rail-player select { border:none; border-radius:6px; font:inherit; color:inherit; background:var(--fill-soft); }
+.rail-player time { font-family:var(--font-mono); font-size:14px; margin-inline:4px; }
+.rail-player input { width:100%; margin:6px 0 0; }
+.rail-ticks, .rail-caption { display:flex; align-items:center; justify-content:space-between; gap:6px; color:var(--color-fg-2); font-size:12px; flex-wrap:wrap; }
+.rail-ticks { font-family:var(--font-mono); font-size:11px; color:var(--color-fg-3); }
+.rail-caption { margin-top:6px; }
+.rail-caption strong { font-weight:500; }
+.rail-option { display:flex; align-items:center; }
+.rail-option a { flex:1; min-width:0; }
+.rows .rail-option > button { inline-size:32px; block-size:32px; justify-content:center; color:var(--color-fg-3); font-size:17px; }
+.rows .rail-option > button[aria-pressed="true"] { background:var(--fill-active); color:var(--color-fg); }
+.rail-picked button { max-width:100%; overflow-wrap:anywhere; }

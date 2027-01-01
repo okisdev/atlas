@@ -1,3 +1,5 @@
+import { RailPlayer, type Playback } from './rail-player.tsx';
+import type { Viewport } from 'atlas-pipeline/formats';
 import { useMemo, useState } from 'react';
 import { ChevronLeftIcon, ChevronRightIcon, LocomotiveIcon, MapPinIcon } from '@mokiea/react/icon';
 import { railClock, railDay } from 'atlas-pipeline/rail-calendar';
@@ -84,19 +86,44 @@ function Lines(props: Props) {
   const { rail: w, field } = useWords();
   const [query, setQuery] = useState('');
   const missingText = useWords().missing;
-  const lines = useMemo(() => lineMatches(view.lines, query), [query, view.lines]);
+  const options = useMemo(
+    () => view.network.lines.filter((l) => !route.tier || l.kind === route.tier),
+    [view.network, route.tier],
+  );
+  const lines = useMemo(() => lineMatches(options, query), [query, options]);
+  const picks = new Set(route.lines?.split(',').filter(Boolean));
+  const toggle = (id: string) => {
+    if (picks.has(id)) picks.delete(id);
+    else picks.add(id);
+    go({ ...route, lines: [...picks].join(',') || undefined });
+  };
   const { shown, more } = useMore(lines.length);
   return (
     <>
       <nav className="chips rail-filters" aria-label={w.filter}>
         {(['all', 'high-speed', 'conventional', 'intercity', 'suburban'] as const).map((kind) => (
           <span key={kind} data-active={(route.tier ?? 'all') === kind || undefined}>
-            <Go to={{ ...national, day: view.day, tier: kind === 'all' ? undefined : kind }} go={go}>
+            <Go
+              to={{ ...national, lines: route.lines, day: view.day, tier: kind === 'all' ? undefined : kind }}
+              go={go}
+            >
               {w[kind]}
             </Go>
           </span>
         ))}
       </nav>
+      {picks.size > 0 && (
+        <div className="rail-actions rail-picked">
+          <button type="button" onClick={() => go({ ...route, lines: undefined })}>
+            {w.clear}
+          </button>
+          {view.lines.map((l) => (
+            <button type="button" key={l.id} onClick={() => toggle(l.id)}>
+              {l[field]} ×
+            </button>
+          ))}
+        </div>
+      )}
       <input
         className="rail-input"
         type="search"
@@ -107,7 +134,15 @@ function Lines(props: Props) {
       />
       <ul className="rows">
         {lines.slice(0, shown).map((l) => (
-          <li key={l.id}>
+          <li className="rail-option" key={l.id}>
+            <button
+              type="button"
+              aria-label={w.pick + ' ' + l[field]}
+              aria-pressed={picks.has(l.id)}
+              onClick={() => toggle(l.id)}
+            >
+              {picks.has(l.id) ? '✓' : '+'}
+            </button>
             <Go to={lineLink(l.id, view.day)} go={go}>
               <i>
                 <span className={'rail-key ' + l.kind} />
@@ -294,9 +329,20 @@ function Board(props: Props) {
 }
 
 function Calls({ view, go, path }: Props & { path: Asked<RailPath> }) {
+  const loading = useWords().looking;
   const { rail: w, field } = useWords();
   const { train, variants, day, codes, runs } = view;
   if (!train) return null;
+
+  const status = !path.value
+    ? loading
+    : !path.value.segments.some(Boolean)
+      ? w.unknown
+      : path.value.segments.some((s) => !s)
+        ? w.gap
+        : path.value.segments.some((s) => s?.confidence === 'inferred')
+          ? w.via
+          : w.osm;
   const lines = new Set(path.value?.segments.flatMap((s) => s?.lines ?? []));
   const connected = view.network.lines.filter((l) => lines.has(l.id));
   return (
@@ -312,18 +358,23 @@ function Calls({ view, go, path }: Props & { path: Asked<RailPath> }) {
       )}
       {!runs && <None>{w.noService}</None>}
       {runs &&
-        (path.value ? (
-          <p className="rail-note">
-            {!path.value.segments.some(Boolean)
-              ? w.unknown
-              : path.value.segments.some((s) => !s)
-                ? w.gap
-                : path.value.segments.some((s) => s?.confidence === 'inferred')
-                  ? w.via
-                  : w.osm}
-          </p>
-        ) : (
+        (path.failed ? (
           <Waiting {...path} />
+        ) : connected.length ? (
+          <details className="rail-related">
+            <summary className="rail-note">
+              {status} · {connected.length}
+            </summary>
+            <nav className="chips">
+              {connected.map((l) => (
+                <Go key={l.id} go={go} to={lineLink(l.id, day)}>
+                  {l[field]}
+                </Go>
+              ))}
+            </nav>
+          </details>
+        ) : (
+          <p className="rail-note">{status}</p>
         ))}
       <ul className="rows rail-calls">
         {train.stops.map(([code, arrival, departure], index) => {
@@ -350,31 +401,24 @@ function Calls({ view, go, path }: Props & { path: Asked<RailPath> }) {
           );
         })}
       </ul>
-      {connected.length > 0 && (
-        <details className="rail-related">
-          <summary>
-            {w.via} · {connected.length}
-          </summary>
-          <nav className="chips">
-            {connected.map((l) => (
-              <Go key={l.id} go={go} to={lineLink(l.id, day)}>
-                {l[field]}
-              </Go>
-            ))}
-          </nav>
-        </details>
-      )}
     </>
   );
 }
 
 export function RailPanel({
   directory,
+  viewport,
+  display,
   asked,
   path,
   route,
   go,
-}: Shared & { asked: Asked<RailView>; path: Asked<RailPath> }) {
+}: Shared & {
+  asked: Asked<RailView>;
+  path: Asked<RailPath>;
+  viewport?: Viewport;
+  display: (v?: Playback) => void;
+}) {
   const words = useWords(),
     { rail: w, field } = words;
   const { value: view } = asked;
@@ -422,6 +466,15 @@ export function RailPanel({
         back={home ? { place: 'cn', kind: 'travel', type: 'railway' } : { ...national, day }}
       />
       <RailDates {...props} />
+      {edition && (home || line || (train && view.runs)) && (
+        <RailPlayer
+          key={day + (line?.id ?? train?.id ?? route.tier ?? 'network')}
+          view={view}
+          path={path.value}
+          viewport={viewport}
+          display={display}
+        />
+      )}
       {!edition ? (
         <>
           <None>{w.dateMissing}</None>

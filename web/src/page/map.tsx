@@ -1,3 +1,4 @@
+import type { Playback } from './rail-player.tsx';
 import 'maplibre-gl/dist/maplibre-gl.css';
 import {
   Map as MapLibre,
@@ -62,6 +63,8 @@ export interface Spot extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> 
 }
 
 interface WorldMapProps {
+  playback?: Playback;
+  onTrain: (number: string, id: string, day: string) => void;
   railway?: GeoJSON.FeatureCollection;
   journey?: GeoJSON.FeatureCollection;
   railBounds?: [number, number, number, number];
@@ -153,6 +156,8 @@ const noAirports: Airport[] = [];
 const noCities: PageCity[] = [];
 
 export default function WorldMap({
+  playback,
+  onTrain,
   railway,
   journey,
   railBounds,
@@ -217,6 +222,7 @@ export default function WorldMap({
     onAirport,
     onLeg,
     onRailLine,
+    onTrain,
     onCity,
     onPoint,
     onViewport,
@@ -433,6 +439,20 @@ export default function WorldMap({
     });
     created.on('click', (event) => {
       const rail = latest.current.onRailLine;
+      if (rail && created.getLayer('train-position')) {
+        const { x, y } = event.point;
+        const vehicle = created.queryRenderedFeatures(
+          [
+            [x - 6, y - 6],
+            [x + 6, y + 6],
+          ],
+          { layers: ['train-position', 'train-label'] },
+        )[0];
+        if (vehicle) {
+          const { number, id, day } = vehicle.properties;
+          return latest.current.onTrain(number, id, day);
+        }
+      }
       if (rail && created.getLayer('rail-hub')) {
         const stop = codeUnder(event, 'rail-hub', 'rail-hub-name');
         if (stop) return latest.current.onStop(stop);
@@ -571,6 +591,25 @@ export default function WorldMap({
     if (ready)
       void map?.getSource<GeoJSONSource>('journey')?.setData(journey ?? { type: 'FeatureCollection', features: [] });
   }, [ready, map, journey]);
+  useEffect(() => {
+    if (!ready || !map) return;
+    void map
+      .getSource<GeoJSONSource>('vehicles')
+      ?.setData(playback?.data ?? { type: 'FeatureCollection', features: [] });
+    if (!playback?.focus || map.isMoving()) return;
+    const p = map.project(playback.focus);
+    if (
+      map.getZoom() < 8 ||
+      Math.abs(p.x - innerWidth / 2) > innerWidth * 0.12 ||
+      Math.abs(p.y - innerHeight * 0.3) > innerHeight * 0.1
+    )
+      map.easeTo({
+        center: playback.focus,
+        zoom: Math.max(8, map.getZoom()),
+        padding: room(),
+        duration: still.matches ? 0 : 350,
+      });
+  }, [ready, map, playback]);
   const colored = lit.join(' ');
   useEffect(() => {
     if (!ready || !map!.getSource('places')) return;

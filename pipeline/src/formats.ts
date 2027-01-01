@@ -545,3 +545,24 @@ export interface RailPathBook {
   segments: RailSegment[];
   trips: Record<string, (number | null)[]>;
 }
+
+export interface RailMovement {
+  id: string;
+  number: string;
+  service: string;
+  start: number;
+  end: number;
+  lines: string[];
+  path: RailPoint[];
+}
+export interface RailWindow {
+  file: string;
+  hour: number;
+  frame: [number, number, number, number];
+  count: number;
+}
+
+export interface RailWindowData {
+  sections: Pick<RailMovement, 'path' | 'lines'>[];
+  movements: (Omit<RailMovement, 'path' | 'lines'> & { section: number })[];
+}

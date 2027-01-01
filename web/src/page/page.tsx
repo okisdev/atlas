@@ -41,6 +41,7 @@ import { LANGUAGES } from './words/index.ts';
 import { pointRoute, type MapPoint } from './points.ts';
 import type { MapStatus } from './basemap.ts';
 import { useRail } from './rail-map.ts';
+import type { Playback } from './rail-player.tsx';
 import { RailPanel } from './rail-panel.tsx';
 import { national, lineLink, boardLink } from '../search/rail.ts';
 import { World } from './world.tsx';
@@ -202,6 +203,7 @@ export function Page() {
   const legs = airport && !here.leg && !here.flight ? undefined : network?.legs;
   const [mapStatus, setMapStatus] = useState<MapStatus>('loading');
   const [viewport, setViewport] = useState<Viewport>();
+  const [playback, display] = useState<Playback>();
   const railway = useRail(here, viewport);
   const visible =
     railway.active || legs?.length || here.connection || here.area === 'all' || here.model || here.airframe || here.data
@@ -348,7 +350,7 @@ export function Page() {
       <None>{words.missing}</None>
     )
   ) : railway.active ? (
-    <RailPanel {...shared} asked={railway.asked} path={railway.path} />
+    <RailPanel {...shared} viewport={viewport} display={display} asked={railway.asked} path={railway.path} />
   ) : here.connection ? (
     <TransitCard {...shared} asked={transit} />
   ) : here.access && here.place ? (
@@ -456,6 +458,8 @@ export function Page() {
         onStop={(id) => visit(railway.active ? boardLink(id, here.day) : { station: id, place: id.split('-')[0] })}
         selectedLeg={connectionOf(network, here.leg)?.code}
         onLeg={(leg) => visit({ ...here, leg, day: undefined })}
+        playback={railway.active ? playback : undefined}
+        onTrain={(train, run, day) => visit({ ...national, train, run, day })}
         railway={railway.tracks}
         journey={railway.journey?.data}
         railBounds={railway.journey?.bounds ?? railway.bounds}
