@@ -192,6 +192,13 @@ function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
   }
   if (Object.entries(points).some(([id, p]) => !p.special && !served.has(id)))
     throw new Error('Unserved Hong Kong stop');
+  const pairs = new Set(patterns.flatMap((p) => p.stops.slice(1).map((b, i) => p.line + '/' + p.stops[i] + '/' + b)));
+  const rail = read<TransitShapes>('rail');
+  for (const [pair, shape] of Object.entries(rail))
+    if (!pairs.has(pair) || shape.length < 2 || !shape.every(insideHK))
+      throw new Error('Invalid Hong Kong track ' + pair);
+  if (Object.keys(rail).length < 576) throw new Error('Review Hong Kong track coverage');
+  save('rail', rail);
   save('network', net);
 }
 function insideHK([x, y]: number[]) {

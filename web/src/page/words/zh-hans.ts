@@ -28,6 +28,10 @@ export const zhHans: Words = {
   overview: '这里暂未覆盖街道详图',
   tileRetry: '重新加载底图',
   transit: {
+    hk: '香港轨道交通',
+    light: '轻铁',
+    services: '途经线路',
+    special: '仅限特别班次',
     stops: '站',
     title: '新加坡公共交通',
     network: '公共交通',

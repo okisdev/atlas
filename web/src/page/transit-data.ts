@@ -151,7 +151,9 @@ function draw(
     const path =
       shape &&
       [0, -1].every(
-        (i) => Math.hypot(shape.at(i)![0] - positions.at(i)![0], shape.at(i)![1] - positions.at(i)![1]) < 0.0025,
+        (i) =>
+          Math.hypot(shape.at(i)![0] - positions.at(i)![0], shape.at(i)![1] - positions.at(i)![1]) <
+          (network.region === 'hk' ? 0.003 : 0.0025),
       )
         ? shape
         : positions;
@@ -202,19 +204,19 @@ function draw(
   return { bounds: coords.length ? bounds : undefined, data: { type: 'FeatureCollection' as const, features } };
 }
 export function useCityTransit(r: Route, view?: Viewport) {
-  const active = r.transit === 'sg';
+  const active = !!transitRegion(r.transit);
   const region = active ? transitRegion(r.transit) : undefined;
   const files = cityFiles[region ?? 'sg'];
   const network = useAsked(region, files.network);
   const net = network.value;
   const pattern = net?.patterns.find((p) => p.id === r.pattern);
   const { stop, to } = tripStops(net, r);
-  const exits = useAsked(stop && !stop.road ? region : undefined, files.exits);
+  const exits = useAsked(region === 'sg' && stop && !stop.road ? region : undefined, files.exits);
   const entry = r.exit && exits.value?.find(([id, ref]) => id === r.stop && ref === r.exit);
-  const times = useAsked(stop || pattern ? region : undefined, files.times);
-  const volume = useAsked(active && r.layer === 'volume' ? region : undefined, files.volume);
-  const walks = useAsked(stop ? region : undefined, files.walk);
-  const observations = useOperations(active);
+  const times = useAsked(region === 'sg' && (stop || pattern) ? region : undefined, files.times);
+  const volume = useAsked(region === 'sg' && r.layer === 'volume' ? region : undefined, files.volume);
+  const walks = useAsked(region === 'sg' && stop ? region : undefined, files.walk);
+  const observations = useOperations(region === 'sg');
   const [now, tick] = useState(Date.now);
   useEffect(() => {
     if (!active) return;
@@ -228,7 +230,7 @@ export function useCityTransit(r: Route, view?: Viewport) {
   const day = r.day && /^\d{4}-\d\d-\d\d$/.test(r.day) && Number.isFinite(Date.parse(r.day)) ? r.day : clock.day;
   const outside =
     (!!r.day && (day !== r.day || new Date(day).toISOString().slice(0, 10) !== day)) ||
-    (!!net && !!(r.stop || r.pattern) && (day < net.start || day > net.end));
+    (net?.region === 'sg' && !!(r.stop || r.pattern) && (day < net.start || day > net.end));
   const minute =
     r.at && /^([01]\d|2[0-3]):[0-5]\d$/.test(r.at)
       ? Number(r.at.slice(0, 2)) * 60 + Number(r.at.slice(3))
@@ -237,7 +239,9 @@ export function useCityTransit(r: Route, view?: Viewport) {
     !outside && stop?.road && day === clock.day && !r.to && !r.at && r.layer !== 'volume' ? r.stop : undefined;
   const live = useArrivals(liveStop);
   const plans = usePlans(
-    !outside && stop && to ? JSON.stringify({ region, from: r.stop, to: r.to, day, minute, sort: r.sort }) : undefined,
+    region === 'sg' && !outside && stop && to
+      ? JSON.stringify({ region, from: r.stop, to: r.to, day, minute, sort: r.sort })
+      : undefined,
   );
   const trip = plans.value?.[Number(r.run) || 0] ?? plans.value?.[0];
   const patterns = useMemo(() => {
@@ -248,7 +252,9 @@ export function useCityTransit(r: Route, view?: Viewport) {
         .split(',')
         .slice(0, 6)
         .flatMap((id) => net.patterns.filter((p) => p.id === id));
-    if (r.layer === 'volume' || r.layer === 'bus') return [];
+    if (net.region === 'sg' && (r.layer === 'volume' || r.layer === 'bus')) return [];
+    if (net.region === 'hk')
+      return net.patterns.filter((p) => (r.layer === 'light' ? p.mode === 'light-rail' : p.mode === 'metro'));
     const seen = new Set<string>();
     return net.patterns
       .filter((p) => p.mode !== 'bus')

@@ -36,6 +36,10 @@ export const zhHant: Words = {
   overview: '這裡暫未提供街道詳圖',
   tileRetry: '重新載入底圖',
   transit: {
+    hk: '香港軌道交通',
+    light: '輕鐵',
+    services: '途經路綫',
+    special: '只限特別班次',
     stops: '站',
     title: '新加坡公共交通',
     network: '公共交通',

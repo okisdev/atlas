@@ -293,7 +293,7 @@ export function Kinds({ directory, route, go }: Shared) {
         />
       )}
       <nav className="chips" aria-label={words.kinds}>
-        {place === 'sg' && (
+        {(place === 'sg' || place === 'hk') && (
           <Go to={{ place, transit: place }} go={go}>
             <BusIcon />
             {words.transit.network}
@@ -477,13 +477,13 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
                   go={go}
                 />
               ))}
-            {id === RAILWAY && place === 'sg' && (
+            {id === RAILWAY && (place === 'sg' || place === 'hk') && (
               <li>
                 <Go go={go} to={{ place, transit: place }}>
                   <i>
                     <BusIcon />
                   </i>
-                  <b>{words.transit.title}</b>
+                  <b>{place === 'hk' ? words.transit.hk : words.transit.title}</b>
                   <ChevronRightIcon />
                 </Go>
               </li>

@@ -22,7 +22,11 @@ export interface Found {
 const NONE: Hit[] = [];
 
 /** Answers the text as it is typed. What needs a file joins the rest when it arrives, and until then the last answer stays. */
-export function useFound(directory: Directory | undefined, query: string, localTransit = false): Found | undefined {
+export function useFound(
+  directory: Directory | undefined,
+  query: string,
+  localTransit?: 'sg' | 'hk',
+): Found | undefined {
   const text = useDeferredValue(query);
   const search = useMemo(() => directory && createSearch(directory), [directory]);
   const read = useMemo(
@@ -35,6 +39,7 @@ export function useFound(directory: Directory | undefined, query: string, localT
         organizationNames,
         stationNames,
         railHits,
+        localTransit: localTransit === 'hk',
         transitHits: (text) => transitHits(text, localTransit),
       }),
     [directory, localTransit],

@@ -31,8 +31,13 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
   if ('transit' in subject)
     return {
       icon: subject.transit === 'metro' ? <SubwayIcon /> : <BusIcon />,
-      title: subject.transit === 'network' ? words.transit.title : (subject[words.field] ?? subject.name),
-      what: words.transit[subject.transit],
+      title:
+        subject.transit === 'network'
+          ? subject.region === 'hk'
+            ? words.transit.hk
+            : words.transit.title
+          : (subject[words.field] ?? subject.name),
+      what: subject.region === 'hk' ? words.transit.hk : words.transit[subject.transit],
       where: subject.code,
     };
   if ('rail' in subject)
