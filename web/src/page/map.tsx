@@ -6,13 +6,16 @@ import {
   type GeoJSONSource,
   type LngLatBoundsLike,
   type MapMouseEvent,
+  type MapGeoJSONFeature,
 } from 'maplibre-gl';
 import worker from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url';
 import { useEffect, useMemo, useRef, useState } from 'react';
-import type { Airport, Names, Station } from 'atlas-pipeline/formats';
+import type { Airport, Names, PageCity } from 'atlas-pipeline/formats';
 import { placeName, sizeOf } from './directory.ts';
+import { registerBasemap } from './basemap.ts';
 import { flightsOf } from './flights.ts';
-import type { Stay } from './hotels.tsx';
+import { citiesOf, locationsOf, pointKey, type MapPoint, type Viewport } from './points.ts';
+import { imageOf, MapChoices, MapSigns, type MapChoice } from './map-signs.tsx';
 import type { Kind } from './kinds.ts';
 import { useWords } from './language.ts';
 import land from './places.json';
@@ -20,6 +23,7 @@ import { DARK, labelsOf, LIGHT, styleOf } from './style.ts';
 import type { Words } from './words/en.ts';
 
 setWorkerUrl(worker);
+registerBasemap();
 
 const dark = matchMedia('(prefers-color-scheme: dark)');
 const still = matchMedia('(prefers-reduced-motion: reduce)');
@@ -48,6 +52,7 @@ function padMap(map: MapLibre, padding: ReturnType<typeof room>) {
 
 export interface Spot extends Pick<Names, 'name'>, Partial<Omit<Names, 'name'>> {
   position: [longitude: number, latitude: number];
+  approximate?: boolean;
 }
 
 interface WorldMapProps {
@@ -64,13 +69,13 @@ interface WorldMapProps {
   onLeg?: (code: string) => void;
   /** The open point: an airport, a hotel, a city or where an address is. */
   spot: Spot | undefined;
+  spotZoom: number;
   onAirport: (airport: Airport) => void;
-  /** The stations of the open place, once they are here. */
-  stations: Station[] | undefined;
-  onStation: (station: Station) => void;
-  /** The hotels of the open brand, once they are here. */
-  hotels: Stay[] | undefined;
-  onHotel: (hotel: Stay) => void;
+  cities: PageCity[];
+  onCity: (city: PageCity) => void;
+  points: MapPoint[];
+  onPoint: (point: MapPoint) => void;
+  onViewport?: (view: Viewport) => void;
   layers: Kind['layers'];
   onPlace: (code: string | undefined) => void;
 }
@@ -114,36 +119,17 @@ const airportsOf = (airports: Airport[]): GeoJSON.FeatureCollection => ({
   }),
 });
 
-const stationsOf = (stations: Station[]): GeoJSON.FeatureCollection => ({
-  type: 'FeatureCollection',
-  features: stations.map(({ id: code, name, zh, zhHant, position }) => ({
-    type: 'Feature',
-    properties: { code, name, zh, zhHant },
-    geometry: { type: 'Point', coordinates: position },
-  })),
-});
-
 const spotOf = (spot: Spot | undefined): GeoJSON.FeatureCollection => ({
   type: 'FeatureCollection',
   features: spot
     ? [
         {
           type: 'Feature',
-          properties: { name: spot.name, zh: spot.zh, zhHant: spot.zhHant },
+          properties: { name: spot.name, zh: spot.zh, zhHant: spot.zhHant, approximate: Boolean(spot.approximate) },
           geometry: { type: 'Point', coordinates: spot.position },
         },
       ]
     : [],
-});
-
-const hotelsOf = (hotels: Stay[]): GeoJSON.FeatureCollection => ({
-  type: 'FeatureCollection',
-  features: hotels.map(({ id: code, name, zh, zhHant, position }) => ({
-    type: 'Feature',
-    /* Eleven hotels need larger dots on a world map than seven thousand. */
-    properties: { code, name, zh, zhHant, dot: hotels.length < 100 ? 4 : hotels.length < 1000 ? 2.5 : 1.5 },
-    geometry: { type: 'Point', coordinates: position },
-  })),
 });
 
 export default function WorldMap({
@@ -155,16 +141,20 @@ export default function WorldMap({
   onLeg,
   spot: open,
   onAirport,
-  stations,
-  onStation,
-  hotels,
-  onHotel,
+  cities,
+  onCity,
+  points,
+  onPoint,
+  onViewport,
+  spotZoom,
   chosen,
   lit,
   layers,
   onPlace,
 }: WorldMapProps) {
   const element = useRef<HTMLDivElement>(null);
+  const signs = useRef<HTMLDivElement>(null);
+  const [choices, setChoices] = useState<MapChoice[]>([]);
   const [map, setMap] = useState<MapLibre>();
   const [ready, setReady] = useState(0);
   const words = useWords();
@@ -177,18 +167,20 @@ export default function WorldMap({
   const focus = selectedLeg && flights?.routes.has(selectedLeg) ? selectedLeg : '';
   const frame = flights?.routes.get(focus) ?? flights?.bounds;
   const spot = flying ? undefined : open;
+  const pointIndex = useMemo(() => new Map(points.map((point) => [pointKey(point), point])), [points]);
   const current = {
     totals,
     counted,
     airports,
     flights,
-    stations,
-    hotels,
+    cities,
+    pointIndex,
     words,
     onAirport,
     onLeg,
-    onStation,
-    onHotel,
+    onCity,
+    onPoint,
+    onViewport,
     onPlace,
   };
   const latest = useRef(current);
@@ -200,7 +192,7 @@ export default function WorldMap({
         dark.matches ? DARK : LIGHT,
         pointsOf(latest.current.totals, latest.current.counted, latest.current.words),
         airportsOf(latest.current.airports),
-        stationsOf(latest.current.stations ?? []),
+        citiesOf(latest.current.cities),
         latest.current.words,
         latest.current.flights?.data,
       );
@@ -213,11 +205,31 @@ export default function WorldMap({
       pitchWithRotate: false,
       maxPitch: 0,
       minZoom: 0.6,
-      maxZoom: 9,
+      maxZoom: 16,
       fadeDuration: still.matches ? 0 : 260,
       locale: { 'Map.Title': latest.current.words.map },
     });
+    let disposed = false;
+    created.setMissingStyleImageResolver(async (id) => {
+      const night = dark.matches;
+      const image = await imageOf(signs.current, id, night ? DARK : LIGHT).catch(() => undefined);
+      if (image && !disposed && night === dark.matches && !created.hasImage(id))
+        created.addImage(id, image, { pixelRatio: 2 });
+    });
     created.touchZoomRotate.disableRotation();
+    const report = () => {
+      const bounds = created.getBounds();
+      latest.current.onViewport?.({
+        west: bounds.getWest(),
+        south: bounds.getSouth(),
+        east: bounds.getEast(),
+        north: bounds.getNorth(),
+        zoom: created.getZoom(),
+      });
+    };
+    created.on('load', report);
+    created.on('moveend', report);
+    created.on('resize', report);
     created.on('style.load', () => setReady((count) => count + 1));
 
     let hover: FeatureIdentifier | undefined;
@@ -262,49 +274,108 @@ export default function WorldMap({
       const code = onLeg && codeUnder(event, 'flight');
       return code && flights?.routes.has(code) ? code : undefined;
     };
-    /** What a press here opens instead of a place. */
-    const pointUnder = (event: MapMouseEvent): (() => void) | undefined => {
-      const { airports, stations, hotels, onAirport, onStation, onHotel } = latest.current;
-      const code = codeUnder(event, 'hotel');
-      const hotel = code && hotels?.find(({ id }) => id === code);
-      if (hotel) return () => onHotel(hotel);
-      const iata = codeUnder(event, 'airport');
-      const airport = iata && airports.find((airport) => airport.iata === iata);
-      if (airport) return () => onAirport(airport);
-      const stop = codeUnder(event, 'station');
-      const station = stop && stations?.find(({ id }) => id === stop);
-      return station ? () => onStation(station) : undefined;
+    const objects = ['point-cluster', 'point', 'point-name', 'airport', 'town'];
+    function choicesOf(features: MapGeoJSONFeature[]) {
+      const { airports, cities, pointIndex, onAirport, onCity, onPoint, words } = latest.current;
+      const choices = new Map<string, MapChoice>();
+      for (const feature of features) {
+        if (feature.geometry.type !== 'Point') continue;
+        const { code, cluster_id, point_count } = feature.properties;
+        const key = feature.source + ':' + (cluster_id ?? code);
+        if (choices.has(key)) continue;
+        if (cluster_id !== undefined) {
+          const center = feature.geometry.coordinates as [number, number];
+          const open = () => {
+            created.easeTo({
+              center,
+              zoom: Math.min(created.getMaxZoom(), Math.floor(created.getZoom()) + 2),
+              padding: room(),
+              duration: still.matches ? 0 : 420,
+            });
+          };
+          choices.set(key, { key, type: 'cluster', name: point_count.toLocaleString(words.tag), open });
+        } else if (feature.source === 'points') {
+          const point = pointIndex.get(code);
+          if (point)
+            choices.set(key, {
+              key,
+              type: point.type,
+              name: point[words.field] ?? point.name,
+              open: () => onPoint(point),
+            });
+        } else if (feature.source === 'airports') {
+          const airport = airports.find((a) => a.iata === code);
+          if (airport)
+            choices.set(key, { key, type: 'airport', name: airport[words.field], open: () => onAirport(airport) });
+        } else if (feature.source === 'cities') {
+          const city = cities.find((c) => c.id === code);
+          if (city) choices.set(key, { key, type: 'city', name: city[words.field], open: () => onCity(city) });
+        }
+      }
+      return [...choices.values()];
+    }
+    const nearby = ({ point: { x, y } }: MapMouseEvent) =>
+      created.getLayer('town')
+        ? created.queryRenderedFeatures(
+            [
+              [x - 7, y - 7],
+              [x + 7, y + 7],
+            ],
+            { layers: objects },
+          )
+        : [];
+    const keyboard = (event: KeyboardEvent) => {
+      if (event.key !== 'Enter' || latest.current.flights || !created.getLayer('town')) return;
+      event.preventDefault();
+      setChoices(choicesOf(created.queryRenderedFeatures({ layers: objects })));
     };
+    created.getCanvas().setAttribute('aria-keyshortcuts', 'Enter');
+    created.getCanvas().addEventListener('keydown', keyboard);
     created.on('mousemove', (event) => {
-      if (latest.current.flights) return light(flightUnder(event));
-      const point = pointUnder(event);
-      light(point ? undefined : under(event));
-      if (point) created.getCanvas().style.cursor = 'pointer';
+      if (latest.current.flights) {
+        const flight = flightUnder(event);
+        light(flight);
+        if (!flight && nearby(event).length) created.getCanvas().style.cursor = 'pointer';
+        return;
+      }
+      const hit = nearby(event).length > 0;
+      light(hit ? undefined : under(event));
+      if (hit) created.getCanvas().style.cursor = 'pointer';
     });
     created.on('mouseout', () => light());
-    created.on('movestart', () => light());
+    created.on('movestart', () => {
+      light();
+      setChoices([]);
+    });
     created.on('click', (event) => {
       const { flights, onLeg, airports, onAirport } = latest.current;
       if (flights) {
         const code = flightUnder(event);
-        if (!code) return;
+        if (!code) {
+          choicesOf(nearby(event))
+            .find((choice) => choice.type === 'city')
+            ?.open();
+          return;
+        }
         if (flights.routes.has(code)) return onLeg?.(code);
         const airport = airports.find(({ iata }) => iata === code);
         if (airport) onAirport(airport);
         return;
       }
-      const point = pointUnder(event);
-      if (point) point();
+      const choices = choicesOf(nearby(event));
+      if (choices.length > 1) setChoices(choices);
+      else if (choices.length === 1) choices[0].open();
       else latest.current.onPlace(under(event));
     });
     const flip = () => {
-      created.setStyle(draw());
-      setReady((count) => count + 1);
+      created.setStyle(draw(), { diff: false });
     };
     dark.addEventListener('change', flip);
     setMap(created);
     return () => {
       dark.removeEventListener('change', flip);
+      disposed = true;
+      created.getCanvas().removeEventListener('keydown', keyboard);
       created.remove();
     };
   }, []);
@@ -338,7 +409,6 @@ export default function WorldMap({
     if (!ready) return;
     for (const [layer, group] of [
       ['rail', 'rail'],
-      ['station', 'rail'],
       ['airport', 'airport'],
     ] as const)
       if (map!.getLayer(layer))
@@ -358,11 +428,9 @@ export default function WorldMap({
     if (ready) void map!.getSource<GeoJSONSource>('open')?.setData(spotOf(spot));
   }, [map, ready, spot]);
   useEffect(() => {
-    if (ready) void map!.getSource<GeoJSONSource>('stations')?.setData(stationsOf(stations ?? []));
-  }, [map, ready, stations]);
-  useEffect(() => {
-    if (ready) void map!.getSource<GeoJSONSource>('hotels')?.setData(hotelsOf(hotels ?? []));
-  }, [map, ready, hotels]);
+    setChoices([]);
+    if (ready) void map!.getSource<GeoJSONSource>('points')?.setData(locationsOf(points));
+  }, [map, ready, points]);
 
   const colored = lit.join(' ');
   useEffect(() => {
@@ -409,8 +477,23 @@ export default function WorldMap({
       east,
       Math.max(...frames.map(([, , , north]) => north)),
     ];
-    map.fitBounds(bounds, { padding: room(), maxZoom: 8, ...motion });
-  }, [map, key, spot, frame]);
+    map.fitBounds(bounds, { padding: room(), maxZoom: spot ? spotZoom : 8, ...motion });
+  }, [map, key, spot, spotZoom, frame]);
 
-  return <div className="map" ref={element} />;
+  return (
+    <>
+      <div className="map" ref={element} />
+      <div className="map-credit">
+        <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noreferrer">
+          © OpenStreetMap contributors
+        </a>
+        {' · '}
+        <a href="https://protomaps.com" target="_blank" rel="noreferrer">
+          Protomaps
+        </a>
+      </div>
+      <MapSigns container={signs} />
+      {choices.length > 0 && <MapChoices items={choices} close={() => setChoices([])} />}
+    </>
+  );
 }

@@ -32,6 +32,7 @@ import { useQuery } from './query.ts';
 import { LIST, placesOf, Results, rowId } from './results.tsx';
 import { hrefOf, push, type Route, useRoute } from './route.ts';
 import { LANGUAGES } from './words/index.ts';
+import { pointRoute, type MapPoint } from './points.ts';
 import { World } from './world.tsx';
 
 function Language() {
@@ -108,11 +109,13 @@ export function Page() {
     [directory, catalog.value, airport, brand, here.place, here.flight],
   );
   const routes = { ...catalog, value: network };
+  const travel = Boolean(here.station || city || airport);
+  const stationRegion = airport?.region ?? city?.region ?? here.place;
   const stops = useAsked(
-    here.place &&
-      directory?.stations[here.place] &&
-      (here.station || here.city || (kind === TRAVEL && !brand && !airport && (!here.type || here.type === RAILWAY)))
-      ? here.place
+    stationRegion &&
+      directory?.stations[stationRegion] &&
+      (travel || (kind === TRAVEL && !brand && (!here.type || here.type === RAILWAY)))
+      ? stationRegion
       : undefined,
     stationsAt,
   );
@@ -130,7 +133,6 @@ export function Page() {
     readShops,
   );
   const shop = here.store ? shops.value?.find(({ id }) => id === here.store) : undefined;
-  const shopPoints = useMemo(() => shops.value?.map(pointOf), [shops.value]);
   /** The universities or hospitals that the reader asked for alone, or one of them. */
   const set = ORGANIZATIONS.find(({ part, type }) =>
     ORGANIZATIONS.some((other) => here[other.part]) ? here[part] : kind === PUBLIC && here.type === type && !brand,
@@ -141,19 +143,24 @@ export function Page() {
     readOrganizations,
   );
   const organization = member ? organizations.value?.find(({ id }) => id === member) : undefined;
-  const sites = useMemo(
-    () => organizations.value?.map((entry) => ({ ...entry, city: entry.place, brand: entry.brand ?? '' })),
-    [organizations.value],
-  );
+  const points = useMemo<MapPoint[]>(() => {
+    if (shops.value) return shops.value.map((entry) => ({ ...pointOf(entry), type: 'store' }));
+    if (hotels.value) return hotels.value.map((entry) => ({ ...entry, type: 'hotel' }));
+    if (organizations.value && set) return organizations.value.map((entry) => ({ ...entry, type: set.part }));
+    return stops.value ?? [];
+  }, [shops.value, hotels.value, organizations.value, set, stops.value]);
   const located = ip ? holder.value : undefined;
   const spot = useMemo(() => {
     const issued = number && origin.value?.place?.city;
-    if (issued) return directory?.cities.find(({ id }) => id === issued);
+    if (issued || organization?.near) {
+      const anchor = directory?.cities.find(({ id }) => id === (issued || organization?.city));
+      return anchor && { ...anchor, approximate: true };
+    }
     if (!located || !directory) return hotel ?? (shop && pointOf(shop)) ?? organization ?? airport ?? station ?? city;
     const { place, city: near } = locate(located, directory);
     if (!place) return;
     const { name, zh, zhHant } = near ?? { name: place.name, zh: place.name, zhHant: place.name };
-    return { name, zh, zhHant, position: place.position };
+    return { name, zh, zhHant, position: place.position, approximate: true };
   }, [directory, hotel, shop, organization, airport, station, city, located, number, origin.value]);
 
   useEffect(() => {
@@ -340,18 +347,17 @@ export function Page() {
           selectedLeg={connectionOf(network, here.leg)?.code}
           onLeg={(leg) => visit({ ...here, leg, day: undefined })}
           spot={spot}
-          stations={stops.value}
-          onStation={({ region, id }) => visit({ place: region, station: id })}
-          hotels={shopPoints ?? hotels.value ?? sites}
-          onHotel={({ region, brand: id, id: code }) =>
-            visit(
-              set ? { place: region, [set.part]: code } : { place: region, id, [shopPoints ? 'store' : 'hotel']: code },
-            )
+          spotZoom={
+            airport ? 12 : station ? 14 : hotel || shop || (organization && !organization.near) ? 15 : city ? 10 : 8
           }
+          cities={directory.cities}
+          onCity={({ region, id }) => visit({ place: region, city: id })}
+          points={points}
+          onPoint={(point) => visit(pointRoute(point))}
           onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
           chosen={chosen}
           lit={hits.length ? placesOf(hits[current]) : chosen}
-          layers={kind?.layers}
+          layers={travel ? TRAVEL.layers : kind?.layers}
           onPlace={(code) => visit(code || here.place ? { place: code, kind: here.kind, type: here.type } : {})}
         />
       )}

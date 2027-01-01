@@ -1,4 +1,6 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from 'maplibre-gl';
+import { edition, firstZoom, lastZoom } from '../tiles.ts';
+import { localLayers, localName } from './basemap.ts';
 import type { Words } from './words/en.ts';
 
 export interface Palette {
@@ -43,6 +45,13 @@ export function labelsOf({ field, stack }: Words): [layer: string, property: 'te
   const name = ['coalesce', ['get', field], ['get', 'name']];
   return [
     ['town', 'text-field', name],
+    ['street-name', 'text-field', localName({ field })],
+    ['street-name', 'text-font', stack],
+    ['neighbourhood', 'text-field', localName({ field })],
+    ['neighbourhood', 'text-font', stack],
+    ['point-name', 'text-field', name],
+    ['point-name', 'text-font', stack],
+    ['point-count', 'text-font', stack],
     [
       'airport',
       'text-field',
@@ -65,7 +74,7 @@ export function styleOf(
   palette: Palette,
   places: GeoJSON.GeoJSON,
   airports: GeoJSON.GeoJSON,
-  stations: GeoJSON.FeatureCollection,
+  cities: GeoJSON.FeatureCollection,
   words: Words,
   flights?: GeoJSON.FeatureCollection,
 ): StyleSpecification {
@@ -144,10 +153,12 @@ export function styleOf(
       id: 'rail',
       type: 'line',
       'source-layer': 'rail',
+      maxzoom: 10,
       minzoom: 3,
       layout: { visibility: 'none' },
       paint: { 'line-color': palette.accent, 'line-opacity': 0.55, 'line-width': wide(3, 0.5, 8, 1.6) },
     },
+    ...localLayers(palette, words),
     {
       id: 'place-spot',
       type: 'circle',
@@ -180,26 +191,28 @@ export function styleOf(
       },
     },
     {
-      ...ground,
       id: 'town',
       type: 'symbol',
-      'source-layer': 'town',
+      source: 'cities',
+      filter: [
+        'step',
+        ['zoom'],
+        ['>=', ['get', 'population'], 500_000],
+        5,
+        ['>=', ['get', 'population'], 100_000],
+        6,
+        ['>=', ['get', 'population'], 25_000],
+        7,
+        true,
+      ],
       minzoom: 4,
-      layout: { ...label('town'), 'text-size': 11.5, 'symbol-sort-key': ['get', 'rank'], 'text-padding': 10 },
-      paint: { 'text-color': palette.quiet, ...halo },
-    },
-    {
-      id: 'station',
-      type: 'circle',
-      source: 'stations',
-      minzoom: 4.5,
-      layout: { visibility: 'none' },
-      paint: {
-        'circle-color': palette.land,
-        'circle-radius': wide(4.5, 1.5, 9, 4),
-        'circle-stroke-color': palette.accent,
-        'circle-stroke-width': wide(4.5, 0.75, 9, 1.5),
+      layout: {
+        ...label('town'),
+        'text-size': wide(4, 11.5, 10, 14),
+        'symbol-sort-key': ['-', 0, ['get', 'population']],
+        'text-padding': 10,
       },
+      paint: { 'text-color': palette.quiet, ...halo },
     },
     {
       id: 'airport',
@@ -217,7 +230,17 @@ export function styleOf(
         7,
         true,
       ],
-      layout: { visibility: 'none', ...label('airport'), 'text-size': 12, 'symbol-sort-key': ['get', 'rank'] },
+      layout: {
+        visibility: 'none',
+        ...label('airport'),
+        'text-size': 12,
+        'symbol-sort-key': ['get', 'rank'],
+        'icon-image': 'airport',
+        'icon-size': wide(3, 0.7, 9, 1),
+        'text-anchor': 'top',
+        'text-offset': [0, 1.1],
+        'text-optional': true,
+      },
       paint: { 'text-color': palette.accent, ...halo },
     },
     {
@@ -255,21 +278,67 @@ export function styleOf(
       paint: { 'text-color': palette.ink, ...halo },
     },
     {
-      id: 'hotel',
+      id: 'point',
       type: 'circle',
-      source: 'hotels',
+      source: 'points',
+      filter: ['!', ['has', 'point_count']],
       paint: {
         'circle-color': palette.accent,
-        'circle-opacity': ['interpolate', ['linear'], ['zoom'], 1, 0.6, 5, 0.9],
-        'circle-radius': wide(1, ['get', 'dot'], 5, ['max', 3.5, ['get', 'dot']], 9, 6),
+        'circle-radius': wide(1, 2, 9, 3.5, 12, 5),
         'circle-stroke-color': palette.land,
-        'circle-stroke-width': ['interpolate', ['linear'], ['zoom'], 1, ['case', ['>', ['get', 'dot'], 3], 1, 0], 5, 1],
+        'circle-stroke-width': 1.5,
       },
+    },
+    {
+      id: 'point-name',
+      type: 'symbol',
+      source: 'points',
+      minzoom: 10,
+      filter: ['!', ['has', 'point_count']],
+      layout: {
+        ...label('point-name'),
+        'icon-image': ['get', 'type'],
+        'icon-size': wide(10, 0.75, 13, 1),
+        'icon-allow-overlap': true,
+        'text-size': 12,
+        'text-anchor': 'top',
+        'text-offset': [0, 1.1],
+        'text-max-width': 11,
+        'text-optional': true,
+        'symbol-sort-key': ['case', ['==', ['get', 'type'], 'railway'], 0, 1],
+      },
+      paint: { 'text-color': palette.ink, ...halo },
+    },
+    {
+      id: 'point-cluster',
+      type: 'circle',
+      source: 'points',
+      filter: ['has', 'point_count'],
+      paint: {
+        'circle-radius': ['step', ['get', 'point_count'], 11, 10, 13, 100, 16, 1000, 19],
+        'circle-color': palette.accent,
+        'circle-stroke-color': palette.land,
+        'circle-stroke-width': 2,
+      },
+    },
+    {
+      id: 'point-count',
+      type: 'symbol',
+      source: 'points',
+      filter: ['has', 'point_count'],
+      layout: {
+        ...label('point-count'),
+        'text-field': ['to-string', ['get', 'point_count_abbreviated']],
+        'text-size': 11.5,
+        'text-allow-overlap': true,
+      },
+      paint: { 'text-color': palette.land },
     },
     {
       id: 'airport-dot',
       type: 'circle',
       source: 'open',
+      filter: ['==', ['get', 'approximate'], false],
       paint: {
         'circle-color': palette.accent,
         'circle-radius': 5,
@@ -285,7 +354,7 @@ export function styleOf(
         ...label('airport-open'),
         'text-size': 13,
         'text-anchor': 'top',
-        'text-offset': [0, 0.8],
+        'text-offset': [0, 1.1],
         'text-allow-overlap': true,
       },
       paint: { 'text-color': palette.ink, ...halo },
@@ -332,7 +401,12 @@ export function styleOf(
     },
   ];
   for (const layer of layers) {
-    if (layer.layout?.visibility || ['land', 'water', 'border', 'lake', 'province'].includes(layer.id)) continue;
+    if (
+      ('source' in layer && layer.source === 'detail') ||
+      layer.layout?.visibility ||
+      ['land', 'water', 'border', 'lake', 'province', 'town'].includes(layer.id)
+    )
+      continue;
     const flight = 'source' in layer && layer.source === 'flights';
     layer.layout ??= {};
     layer.layout.visibility = ['case', ['==', ['global-state', 'flying'], flight], 'visible', 'none'];
@@ -341,6 +415,12 @@ export function styleOf(
     version: 8,
     state: { flying: { default: Boolean(flights) }, leg: { default: '' } },
     sources: {
+      detail: {
+        type: 'vector',
+        tiles: [`atlas://map/tiles/${edition}/{z}/{x}/{y}.mvt`],
+        minzoom: firstZoom,
+        maxzoom: lastZoom,
+      },
       ground: {
         type: 'vector',
         tiles: [`${location.origin}/ground/{z}/{x}/{y}.pbf`],
@@ -349,8 +429,15 @@ export function styleOf(
       },
       places: { type: 'geojson', data: places, promoteId: 'code' },
       airports: { type: 'geojson', data: airports },
-      stations: { type: 'geojson', data: stations },
-      hotels: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
+      cities: { type: 'geojson', data: cities },
+      points: {
+        type: 'geojson',
+        cluster: true,
+        clusterRadius: 30,
+        clusterMaxZoom: 15,
+        maxzoom: 17,
+        data: { type: 'FeatureCollection', features: [] },
+      },
       open: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       flights: { type: 'geojson', data: flights ?? { type: 'FeatureCollection', features: [] }, promoteId: 'code' },
     },
