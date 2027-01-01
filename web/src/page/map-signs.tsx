@@ -54,8 +54,11 @@ export async function imageOf(container: HTMLDivElement | null, type: string, co
   if (!icon) return;
   const ink = type === 'airport' || type === 'railway' ? colors.ink : colors.accent;
   const glyph = new XMLSerializer().serializeToString(icon);
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" color="${ink}"><circle cx="12" cy="12" r="11" fill="${colors.land}" stroke="${ink}" stroke-width="1.25"/><g transform="translate(4 4)">${glyph}</g></svg>`;
-  const image = new Image(48, 48);
+  const svg =
+    type === 'cluster'
+      ? `<svg xmlns="http://www.w3.org/2000/svg" width="84" height="84"><circle cx="42" cy="42" r="39" fill="${colors.accent}" stroke="${colors.land}" stroke-width="5"/></svg>`
+      : `<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 24 24" color="${ink}"><circle cx="12" cy="12" r="11" fill="${colors.land}" stroke="${ink}" stroke-width="1.25"/><g transform="translate(4 4)">${glyph}</g></svg>`;
+  const image = new Image();
   image.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svg);
   await image.decode();
   return image;

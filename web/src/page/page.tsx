@@ -39,6 +39,7 @@ import { LIST, placesOf, Results, rowId } from './results.tsx';
 import { hrefOf, push, type Route, useRoute } from './route.ts';
 import { LANGUAGES } from './words/index.ts';
 import { pointRoute, type MapPoint } from './points.ts';
+import type { MapStatus } from './basemap.ts';
 import { World } from './world.tsx';
 
 function Language() {
@@ -70,6 +71,39 @@ function Language() {
       </Menu.Content>
     </Menu.Root>
   );
+}
+
+function MapNotice({ status, loading, retry }: { status: MapStatus; loading: boolean; retry?: () => void }) {
+  const words = useWords();
+  const pending = loading || status === 'loading';
+  const [delayed, setDelayed] = useState(false);
+  useEffect(() => {
+    if (!pending) {
+      setDelayed(false);
+      return;
+    }
+    const timer = setTimeout(() => setDelayed(true), 450);
+    return () => clearTimeout(timer);
+  }, [pending]);
+  if (typeof status === 'object' || retry)
+    return (
+      <button
+        className="nearby-retry"
+        type="button"
+        onClick={() => {
+          if (typeof status === 'object') status.retry();
+          retry?.();
+        }}
+      >
+        {typeof status === 'object' ? words.tileRetry : words.nearbyRetry}
+      </button>
+    );
+  const message = pending ? delayed && words.mapLoading : status === 'overview' && words.overview;
+  return message ? (
+    <span className="map-status" role="status">
+      {message}
+    </span>
+  ) : null;
 }
 
 export function Page() {
@@ -163,6 +197,7 @@ export function Page() {
     return stops.value ?? [];
   }, [shops.value, hotels.value, organizations.value, set, stops.value]);
   const legs = airport && !here.leg && !here.flight ? undefined : network?.legs;
+  const [mapStatus, setMapStatus] = useState<MapStatus>('loading');
   const [viewport, setViewport] = useState<Viewport>();
   const visible =
     legs?.length || here.connection || here.area === 'all' || here.model || here.airframe || here.data
@@ -396,58 +431,70 @@ export function Page() {
             : (brand?.regions ?? []);
   return (
     <main>
-      {directory && (
-        <World
-          totals={totals}
-          counted={Boolean(kind) && !brand && !here.place}
-          airports={directory.airports}
-          legs={legs}
-          transit={transit.value?.path}
-          onStop={(id) => visit({ station: id, place: id.split('-')[0] })}
-          selectedLeg={connectionOf(network, here.leg)?.code}
-          onLeg={(leg) => visit({ ...here, leg, day: undefined })}
-          spot={spot}
-          spotZoom={
-            entry
-              ? 16
-              : airport
-                ? 12
-                : station
-                  ? 14
-                  : hotel || shop || (organization && !organization.near)
-                    ? 15
-                    : city
-                      ? 10
-                      : 8
+      <World
+        totals={totals}
+        counted={Boolean(kind) && !brand && !here.place}
+        airports={directory?.airports}
+        legs={legs}
+        transit={transit.value?.path}
+        onStop={(id) => visit({ station: id, place: id.split('-')[0] })}
+        selectedLeg={connectionOf(network, here.leg)?.code}
+        onLeg={(leg) => visit({ ...here, leg, day: undefined })}
+        spot={spot}
+        spotZoom={
+          entry
+            ? 16
+            : airport
+              ? 12
+              : station
+                ? 14
+                : hotel || shop || (organization && !organization.near)
+                  ? 15
+                  : city
+                    ? 10
+                    : 8
+        }
+        areas={areas.value}
+        area={here.area}
+        onRegion={setRegion}
+        onArea={({ region, id }) => visit({ place: region, area: id })}
+        cities={directory?.cities}
+        onCity={({ region, id }) => visit({ place: region, city: id })}
+        points={drawn}
+        onViewport={(next) =>
+          setViewport((prev) =>
+            prev &&
+            prev.zoom === next.zoom &&
+            Math.abs(prev.west - next.west) < 1e-7 &&
+            Math.abs(prev.east - next.east) < 1e-7 &&
+            Math.abs(prev.south - next.south) < 1e-7 &&
+            Math.abs(prev.north - next.north) < 1e-7
+              ? prev
+              : next,
+          )
+        }
+        onStatus={setMapStatus}
+        onPoint={(point) => visit(pointRoute(point))}
+        onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
+        chosen={chosen}
+        lit={hits.length ? placesOf(hits[current]) : chosen}
+        layers={travel ? TRAVEL.layers : kind?.layers}
+        onPlace={(code) => visit(code || here.place ? { place: code, kind: here.kind, type: here.type } : {})}
+      >
+        <MapNotice
+          status={mapStatus}
+          loading={(!directory && !failed) || nearby.pending || !!(accessPlace && !access.value && !access.failed)}
+          retry={
+            nearby.failed || (access.failed && !here.access) || (areas.failed && !here.area)
+              ? () => {
+                  if (nearby.failed) nearby.retry();
+                  if (areas.failed) areas.retry();
+                  if (access.failed) access.retry();
+                }
+              : undefined
           }
-          areas={areas.value}
-          area={here.area}
-          onRegion={setRegion}
-          onArea={({ region, id }) => visit({ place: region, area: id })}
-          cities={directory.cities}
-          onCity={({ region, id }) => visit({ place: region, city: id })}
-          points={drawn}
-          onViewport={setViewport}
-          onPoint={(point) => visit(pointRoute(point))}
-          onAirport={({ region, iata }) => visit({ place: region, kind: TRAVEL.id, airport: iata })}
-          chosen={chosen}
-          lit={hits.length ? placesOf(hits[current]) : chosen}
-          layers={travel ? TRAVEL.layers : kind?.layers}
-          onPlace={(code) => visit(code || here.place ? { place: code, kind: here.kind, type: here.type } : {})}
         />
-      )}
-      {(nearby.failed || (access.failed && !here.access)) && (
-        <button
-          className="nearby-retry"
-          type="button"
-          onClick={() => {
-            if (nearby.failed) nearby.retry();
-            if (access.failed) access.retry();
-          }}
-        >
-          {words.nearbyRetry}
-        </button>
-      )}
+      </World>
       <header className="top">
         <strong>atlas</strong>
         {directory && (

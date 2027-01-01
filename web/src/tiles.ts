@@ -30,3 +30,32 @@ export function tileAt(path: string) {
   );
   if (sheet) return { key: `${edition}/${sheet.name}.pmtiles`, z, x, y };
 }
+
+export interface Tile {
+  z: number;
+  x: number;
+  y: number;
+}
+
+export function tilePath({ z, x, y }: Tile) {
+  return `/tiles/${edition}/${z}/${x}/${y}.mvt`;
+}
+
+export function destinationTiles([lng, lat]: number[], zoom: number, width: number, height: number) {
+  const z = Math.min(lastZoom, Math.floor(zoom));
+  if (z < firstZoom) return [];
+  const count = 2 ** z;
+  const cx = (lng / 360 + 0.5) * count;
+  const cy = yOf(lat) * count;
+  const size = 512 * 2 ** (zoom - z);
+  const targets: Tile[] = [];
+  for (let x = Math.floor(cx - width / (2 * size)); x < cx + width / (2 * size); x++)
+    for (let y = Math.floor(cy - height / (2 * size)); y < cy + height / (2 * size); y++) targets.push({ z, x, y });
+  const distance = ({ x, y }: Tile) => (x + 0.5 - cx) ** 2 + (y + 0.5 - cy) ** 2;
+  return targets
+    .sort((a, b) => distance(a) - distance(b))
+    .map(({ x, y }) => ({ z, x: ((x % count) + count) % count, y }))
+    .map(tilePath)
+    .filter((path) => tileAt(path))
+    .slice(0, 4);
+}

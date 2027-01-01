@@ -4,6 +4,26 @@
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="color-scheme" content="light dark" />
+    <style>
+      body {
+        margin: 0;
+        background: light-dark(#e9ecef, #101012);
+      }
+      body::before {
+        content: '';
+        position: fixed;
+        inset: 0;
+        background: light-dark(#fdfdfd, #1f1f22);
+        mask: url('./src/page/overview.svg') repeat-x calc(50vw - 53.056vw) calc(50dvh - 41.893vw) / 100vw 100vw;
+        pointer-events: none;
+      }
+      @media (max-width: 759px) {
+        body::before {
+          mask-size: 955.43px 955.43px;
+          mask-position: calc(50vw - 663.49px) calc(50dvh - 406.21px);
+        }
+      }
+    </style>
     <meta
       name="description"
       content="A map of the brands, carriers, airlines and airports of every country. Look up who a domain, a phone number or a network code belongs to."

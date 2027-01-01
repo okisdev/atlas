@@ -59,7 +59,7 @@ export function labelsOf({ field, stack }: Words): [layer: string, property: 'te
     ['neighbourhood', 'text-font', stack],
     ['point-name', 'text-field', name],
     ['point-name', 'text-font', stack],
-    ['point-count', 'text-font', stack],
+    ['point-cluster', 'text-font', stack],
     ['transit-name', 'text-field', name],
     ['transit-name', 'text-font', stack],
     [
@@ -83,9 +83,8 @@ export function labelsOf({ field, stack }: Words): [layer: string, property: 'te
 export function styleOf(
   palette: Palette,
   places: GeoJSON.GeoJSON,
-  airports: GeoJSON.GeoJSON,
-  cities: GeoJSON.FeatureCollection,
   words: Words,
+  still: boolean,
   flights?: GeoJSON.FeatureCollection,
 ): StyleSpecification {
   const label = (layer: string) =>
@@ -129,7 +128,7 @@ export function styleOf(
           palette.most,
         ],
         'fill-opacity': 0,
-        'fill-opacity-transition': { duration: 420, delay: 0 },
+        'fill-opacity-transition': { duration: still ? 0 : 420, delay: 0 },
         'fill-antialias': false,
       },
     })),
@@ -323,24 +322,15 @@ export function styleOf(
     },
     {
       id: 'point-cluster',
-      type: 'circle',
-      source: 'points',
-      filter: ['has', 'point_count'],
-      paint: {
-        'circle-radius': ['step', ['get', 'point_count'], 11, 10, 13, 100, 16, 1000, 19],
-        'circle-color': palette.accent,
-        'circle-stroke-color': palette.land,
-        'circle-stroke-width': 2,
-      },
-    },
-    {
-      id: 'point-count',
       type: 'symbol',
       source: 'points',
       filter: ['has', 'point_count'],
       layout: {
-        ...label('point-count'),
-        'text-field': ['to-string', ['get', 'point_count_abbreviated']],
+        ...label('point-cluster'),
+        'icon-image': 'cluster',
+        'icon-size': ['step', ['get', 'point_count'], 0.6, 10, 0.7, 100, 0.85, 1000, 1],
+        'icon-allow-overlap': true,
+        'text-field': ['get', 'point_count_abbreviated'],
         'text-size': 11.5,
         'text-allow-overlap': true,
       },
@@ -458,7 +448,13 @@ export function styleOf(
   }
   return {
     version: 8,
-    state: { flying: { default: Boolean(flights) }, leg: { default: '' }, area: { default: '' } },
+    transition: { duration: still ? 0 : 220, delay: 0 },
+    state: {
+      detail: { default: 0 },
+      flying: { default: Boolean(flights) },
+      leg: { default: '' },
+      area: { default: '' },
+    },
     sources: {
       detail: {
         type: 'vector',
@@ -474,8 +470,8 @@ export function styleOf(
       },
       areas: { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, promoteId: 'id' },
       places: { type: 'geojson', data: places, promoteId: 'code' },
-      airports: { type: 'geojson', data: airports },
-      cities: { type: 'geojson', data: cities },
+      airports: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
+      cities: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       points: {
         type: 'geojson',
         cluster: true,

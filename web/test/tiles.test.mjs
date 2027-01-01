@@ -1,7 +1,9 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { zxyToTileId } from 'pmtiles';
-import { edition, tileAt } from '../src/tiles.ts';
+import { watchBasemap } from '../src/page/basemap.ts';
+import { canPreload, detailReader } from '../src/page/loading.ts';
+import { edition, tileAt, destinationTiles } from '../src/tiles.ts';
 import worker from '../src/worker/index.ts';
 
 const path = (address) => `/tiles/${edition}/${address}.mvt`;
@@ -63,4 +65,182 @@ test('a missing or partial archive can recover without retaining the failed requ
   ]);
   assert.equal((await read(address, bucket, { method: 'HEAD' })).body, null);
   assert.equal((await read(path('14/13720/6694'), bucket)).status, 204);
+});
+
+const hongqiao = [121.3161, 31.196];
+test('camera targets use the published zoom, nearest visible tiles and wrapped longitudes', () => {
+  const focus = destinationTiles(hongqiao, 14, 1440, 900);
+  assert.equal(focus.length, 4);
+  assert.equal(focus[0], path('14/13713/6696'));
+  assert.deepEqual(destinationTiles([hongqiao[0] - 360, hongqiao[1]], 14, 1440, 900), focus);
+  assert.deepEqual(destinationTiles(hongqiao, 5, 1440, 900), []);
+  assert.deepEqual(destinationTiles([116.38, 39.9], 14, 1440, 900), []);
+  const deepest = destinationTiles(hongqiao, 16, 390, 844);
+  assert.ok(deepest.length > 0 && deepest.every((url) => tileAt(url).z === 15));
+});
+
+test('a flight warms a parent and the destination once and lets each worker transfer its own copy', async (t) => {
+  const reader = detailReader('https://example.org');
+  const seen = [];
+  t.mock.method(globalThis, 'fetch', async (req) => {
+    seen.push(new URL(req.url).pathname);
+    return new Response(Uint8Array.of(9));
+  });
+  const controller = new AbortController();
+  reader.aim(hongqiao, 14, 1440, 900, 2);
+  const [target] = destinationTiles(hongqiao, 14, 1440, 900);
+  const [first, second] = await Promise.all([
+    reader.load(target, controller.signal),
+    reader.load(target, controller.signal),
+  ]);
+  first.transfer();
+  assert.equal(new Uint8Array(second)[0], 9);
+  assert.equal(seen.length, 5);
+  assert.equal(new Set(seen).size, 5);
+  assert.equal(tileAt(seen[0]).z, 12);
+  const stopped = reader.load(path('7/107/52'), controller.signal);
+  controller.abort();
+  await assert.rejects(stopped, { kind: 'cancelled' });
+  reader.land();
+  assert.equal(seen.length, 5);
+  reader.cancel();
+});
+
+test('a second flight stops old work and a missed arrival cannot stall map loading', async (t) => {
+  t.mock.timers.enable({ apis: ['setTimeout'] });
+  const reader = detailReader('https://example.org');
+  const aborted = [];
+  const waiting = Promise.withResolvers();
+  t.mock.method(globalThis, 'fetch', async (req) => {
+    if (req.url.endsWith('/6/53/26.mvt')) return new Response(Uint8Array.of(2));
+    req.signal.addEventListener('abort', () => aborted.push(req.url));
+    return waiting.promise;
+  });
+  reader.aim(hongqiao, 14, 1440, 900, 12);
+  reader.aim([139.74, 35.68], 13, 390, 844, 12);
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.equal(aborted.length, 4);
+  const blocked = reader.load(path('6/53/26'), new AbortController().signal);
+  t.mock.timers.tick(1500);
+  assert.equal(new Uint8Array(await blocked)[0], 2);
+  reader.cancel();
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.ok(aborted.length > 4);
+});
+test('on a slow connection only the actual visible tiles are fetched', async (t) => {
+  Object.defineProperty(navigator, 'connection', { value: { effectiveType: '3g' }, configurable: true });
+  t.after(() => Reflect.deleteProperty(navigator, 'connection'));
+  const fetch = t.mock.method(globalThis, 'fetch', async () => new Response(Uint8Array.of(7)));
+  const reader = detailReader('https://example.org');
+  reader.aim(hongqiao, 14, 1440, 900, 1);
+  const signal = new AbortController().signal;
+  const pending = reader.load(path('14/13713/6696'), signal);
+  assert.equal(fetch.mock.callCount(), 0);
+  reader.land();
+  await pending;
+  assert.equal((await reader.load(path('6/0/0'), signal)).byteLength, 0);
+  assert.equal(fetch.mock.callCount(), 1);
+  reader.cancel();
+});
+
+test('an aborted visible consumer leaves the shared tile available to its replacement', async (t) => {
+  const reader = detailReader('https://example.org');
+  const [path] = destinationTiles(hongqiao, 14, 32, 32);
+  const held = Promise.withResolvers();
+  const fetch = t.mock.method(globalThis, 'fetch', () => held.promise);
+  reader.aim(hongqiao, 14, 32, 32, 13);
+  const controller = new AbortController();
+  const original = reader.load(path, controller.signal);
+  controller.abort();
+  const outcome = await Promise.race([
+    original.catch((error) => error.kind),
+    new Promise((resolve) => setImmediate(() => resolve('stalled'))),
+  ]);
+  held.resolve(new Response(Uint8Array.of(5)));
+  assert.equal(outcome, 'cancelled');
+  reader.land();
+  assert.equal(new Uint8Array(await reader.load(path, new AbortController().signal))[0], 5);
+  assert.equal(fetch.mock.callCount(), 1);
+  reader.cancel();
+});
+
+test('an unsuccessful preload is discarded before the visible tile is read', async (t) => {
+  const reader = detailReader('https://example.org');
+  let attempts = 0;
+  t.mock.method(globalThis, 'fetch', async () =>
+    ++attempts === 1 ? new Response(null, { status: 404 }) : new Response(Uint8Array.of(3)),
+  );
+  const [url] = destinationTiles(hongqiao, 17, 1, 1);
+  reader.aim(hongqiao, 17, 1, 1, 12);
+  await new Promise((resolve) => setImmediate(resolve));
+  assert.equal(attempts, 1);
+  reader.land();
+  assert.equal(new Uint8Array(await reader.load(url, new AbortController().signal))[0], 3);
+  reader.cancel();
+});
+
+test('the speculation budget follows the browser network hints', (t) => {
+  t.after(() => {
+    Reflect.deleteProperty(navigator, 'connection');
+    Reflect.deleteProperty(navigator, 'onLine');
+  });
+  for (const hint of [{ downlink: 0.7 }, { rtt: 450 }, { effectiveType: 'slow-2g' }, { saveData: true }]) {
+    Object.defineProperty(navigator, 'connection', { value: hint, configurable: true });
+    assert.equal(canPreload(), false);
+  }
+  Object.defineProperty(navigator, 'connection', { value: { effectiveType: '4g', downlink: 2 }, configurable: true });
+  assert.equal(canPreload(), true);
+  Object.defineProperty(navigator, 'onLine', { value: false, configurable: true });
+  assert.equal(canPreload(), false);
+});
+
+test('only current tile failures offer retry and recovery keeps the visible base', () => {
+  const events = new Map();
+  const states = [];
+  const retried = [];
+  const ground = { z: 5, x: 26, y: 13 };
+  const focus = { z: 14, x: 13713, y: 6696 };
+  let visible = [focus];
+  let available = true;
+  let ready = false,
+    detail = 0;
+  watchBasemap(
+    {
+      on: (name, handler) => events.set(name, handler),
+      getZoom: () => 14,
+      getSource: () => available,
+      isMoving: () => false,
+      isSourceLoaded: () => ready,
+      getGlobalState: () => ({ detail }),
+      setGlobalStateProperty: (_, value) => {
+        detail = value;
+      },
+      coveringTiles: ({ maxzoom }) => (maxzoom === 5 ? [ground] : visible).map((canonical) => ({ canonical })),
+      refreshTiles: (name, tiles) => retried.push([name, tiles]),
+    },
+    (state) => states.push(state),
+  );
+  const fail = () => events.get('error')({ sourceId: 'detail', tile: { tileID: { canonical: focus } } });
+  events.get('moveend')();
+  assert.equal(states.at(-1), 'loading');
+  fail();
+  states.at(-1).retry();
+  assert.deepEqual(retried, [['detail', [focus]]]);
+  ready = true;
+  events.get('sourcedata')({ sourceId: 'detail', coord: { canonical: focus } });
+  assert.equal(states.at(-1), 'ready');
+  assert.equal(detail, 1);
+  fail();
+  available = false;
+  states.at(-1).retry();
+  assert.equal(retried.length, 1);
+  available = true;
+  events.get('style.load')();
+  fail();
+  visible = [];
+  events.get('moveend')();
+  assert.equal(states.at(-1), 'overview');
+  assert.equal(detail, 0);
+  fail();
+  assert.equal(states.at(-1), 'overview');
 });

@@ -27,12 +27,13 @@ function Missing() {
 }
 
 /** The map, which the rest of the page works without. */
-export function World(props: ComponentProps<typeof WorldMap>) {
+export function World({ children, ...props }: ComponentProps<typeof WorldMap> & { children: ReactNode }) {
   return (
     <Guard instead={<Missing />}>
       <Suspense>
         <Loaded {...props} />
       </Suspense>
+      {children}
     </Guard>
   );
 }
