@@ -97,6 +97,13 @@ export function TransitCard({
         <None>{missing}</None>
       ) : value ? (
         <section className="guide">
+          {value.line.id === 'hk-airport-express' && (
+            <nav className="chips">
+              <Go go={go} to={{ place: 'hk', transit: 'hk', pattern: 'AEL.DT' }}>
+                MTR · {value.line[field]}
+              </Go>
+            </nav>
+          )}
           <LineDetails line={value.line} guide={value.guide} directory={directory} go={go} from={back} selected />
         </section>
       ) : (

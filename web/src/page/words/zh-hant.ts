@@ -36,6 +36,12 @@ export const zhHant: Words = {
   overview: '這裡暫未提供街道詳圖',
   tileRetry: '重新載入底圖',
   transit: {
+    border: '只估算步行距離。請預留另行驗票和過關時間。',
+    west: '西九龍 · 高鐵',
+    austin: '柯士甸',
+    kowloon: '九龍',
+    airport: '機場及航班',
+
     tram: '電車及纜車',
     posted: '公布全程票價',
     originBands: '總站班距',

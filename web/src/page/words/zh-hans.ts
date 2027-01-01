@@ -28,6 +28,12 @@ export const zhHans: Words = {
   overview: '这里暂未覆盖街道详图',
   tileRetry: '重新加载底图',
   transit: {
+    border: '仅估算步行距离。请另留验票和通关时间。',
+    west: '西九龙 · 高铁',
+    austin: '柯士甸',
+    kowloon: '九龙',
+    airport: '机场及航班',
+
     tram: '电车及缆车',
     posted: '公布全程票价',
     originBands: '起点站班距',

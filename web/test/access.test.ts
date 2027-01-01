@@ -69,3 +69,17 @@ test('regional reads are bounded, reject malformed files and retry after a failu
   assert.deepEqual(await readAccess('hk'), { notice: 'OSM', points: [] });
   assert.equal(mock.mock.callCount(), 4);
 });
+
+test('Hong Kong street entrances resolve to an unambiguous MTR stop and keep the exit code', () => {
+  const { points }: AccessFile = load('../public/access/hk.json');
+  for (const [id, ref] of [
+    ['osm-6132030464', 'B3'],
+    ['osm-6132030465', 'B2'],
+    ['osm-8821676012', 'A'],
+  ]) {
+    const p = points.find((point) => point.id === id);
+    assert.equal(p?.station, 'hk-suw');
+    assert.equal(p?.ref, ref);
+  }
+  assert.ok(points.some((p) => p.kind === 'entrance' && !p.station));
+});

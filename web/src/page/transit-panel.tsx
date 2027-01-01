@@ -1,3 +1,4 @@
+import { Kowloon } from './kowloon.tsx';
 import { Indoors } from './indoor.tsx';
 import { HKTrains, RailUpdates } from './hk-trains.tsx';
 import type { TransitNetwork, TransitPattern, TransitTimes, BoardingPoint } from 'atlas-pipeline/formats';
@@ -655,6 +656,14 @@ function Board(props: Props) {
           )}
           {net.region === 'hk' && stop.arrivalCode && <HKTrains key={id} stop={stop} net={net} />}
           {net.region === 'hk' && <ServiceHours point={stop} />}
+          {net.region === 'hk' && <Kowloon station={id} go={go} />}
+          {id === 'hk-air' && (
+            <nav className="chips">
+              <Go go={go} to={{ place: 'hk', airport: 'HKG' }}>
+                HKG · {l.airport}
+              </Go>
+            </nav>
+          )}
           {stop.special && <p className="rail-note">{l.special}</p>}{' '}
           {!stop.special && <StationSearch net={net} route={route} go={go} />}
           {useLive && (
@@ -901,21 +910,35 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
 }
 
 export function TransitLinks({
+  network,
+  airport,
   position,
   go,
   station,
-}: Pick<Shared, 'go'> & { position?: [number, number]; station?: string }) {
+}: Pick<Shared, 'go'> & { network: 'sg' | 'hk'; airport?: string; position?: [number, number]; station?: string }) {
   const { transit: l, field } = useWords();
-  const requested = useAsked(position || station ? 'sg' : undefined, cityFiles.sg.network);
+  const requested = useAsked(position || station ? network : undefined, cityFiles[network].network);
   if (!requested.value) return requested.failed ? <Waiting {...requested} /> : null;
   const { points, region } = requested.value;
   const route = networkRoute(region);
+  if (network === 'hk' && station === 'hk-wek') return <Kowloon go={go} station={station} />;
+  if (airport === 'HKG')
+    return (
+      <nav className="chips">
+        <Go go={go} to={stopRoute('hk-air', route)}>
+          {l.hk} · AIR
+        </Go>
+        <Go go={go} to={patternRoute('AEL.DT', route)}>
+          AEL · {l.hk}
+        </Go>
+      </nav>
+    );
   if (station && Object.hasOwn(points, station))
     return (
       <nav className="chips rail-link">
         <Go go={go} to={stopRoute(station, route)}>
           <SubwayIcon size={16} />
-          {l.title} · {points[station].codes.join(' · ')}
+          {region === 'hk' ? l.hk : l.title} · {points[station].codes.join(' · ')}
         </Go>
       </nav>
     );
@@ -925,7 +948,7 @@ export function TransitLinks({
     .filter((r) => r.m <= 1200)
     .sort((a, b) => a.m - b.m);
   const show = near.slice(0, 5);
-  const rail = near.find((r) => !r.p.road);
+  const rail = near.find((r) => !r.p.road && (region !== 'hk' || r.p.arrivalCode));
   if (rail && !show.includes(rail)) show.push(rail);
   return !show.length ? null : (
     <details className="transit-details">

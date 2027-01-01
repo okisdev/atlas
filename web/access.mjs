@@ -79,7 +79,17 @@ const open = ({ tags }) =>
   !tags.abandoned &&
   !/closed|停用|关闭|封閉|閉鎖|施工中/i.test([tags.ref, tags.name, tags['name:en'], tags.description].join(' '));
 
+function hkStation(point, exits) {
+  if (!point.ref) return;
+  const [x, y] = point.position;
+  const close = exits.filter(
+    ([, ref, [lng, lat]]) => ref === point.ref && Math.hypot((lng - x) * 103000, (lat - y) * 111000) < 14,
+  );
+  if (close.length === 1) return close[0][0];
+}
 function entrances(region, rows) {
+  const exits =
+    region === 'hk' ? JSON.parse(readFileSync(join(root, 'dist/latest/catalog/transit/hk/exits.json'), 'utf8')) : [];
   const { stations } = JSON.parse(readFileSync(join(root, 'dist/latest/catalog/stations', region + '.json'), 'utf8'));
   const byQid = Map.groupBy(
     stations.filter((s) => s.wikidata),
@@ -129,7 +139,8 @@ function entrances(region, rows) {
       const label = exit ? ['Exit', '出口', '出口'] : ['Metro entrance', '地铁出入口', '地鐵出入口'];
       const names = ref ? label.map((name) => name + ' ' + ref) : label;
       const ids = parents.get(n.id);
-      return { ...point(n, 'entrance', names, ref), station: ids?.size === 1 ? [...ids][0] : undefined };
+      const p = point(n, 'entrance', names, ref);
+      return { ...p, station: ids?.size === 1 ? [...ids][0] : !ids?.size ? hkStation(p, exits) : undefined };
     });
 }
 
@@ -200,7 +211,7 @@ for (const [region, box] of Object.entries(cities)) {
     points.push(...details);
   }
   points.sort((a, b) => a.id.localeCompare(b.id, 'en'));
-  const body = `{"notice":${JSON.stringify(notice)},"snapshot":${JSON.stringify(snapshot)},"points":[\n${points.map((p) => JSON.stringify(p)).join(',\n')}\n]}\n`;
+  const body = `{"notice":${JSON.stringify(region === 'hk' ? notice + ' · Exit associations: Lands Department, Government of the Hong Kong Special Administrative Region, CSDI Portal' : notice)},"snapshot":${JSON.stringify(snapshot)},"points":[\n${points.map((p) => JSON.stringify(p)).join(',\n')}\n]}\n`;
   files.push([join(root, 'web/public/access', region + '.json'), body]);
 }
 for (const [file, body] of files) await replace(file, body);
