@@ -24,14 +24,13 @@ export function localName({ field }: Pick<Words, 'field'>): ExpressionSpecificat
   return ['coalesce', ['get', 'name:' + language], ['get', field === 'name' ? 'name' : 'name:zh'], ['get', 'name'], ''];
 }
 
-export function localLayers(colors: Palette, words: Words): LayerSpecification[] {
+export function localLayers(colors: Palette, words: Words, water: ExpressionSpecification): LayerSpecification[] {
   const night = colors.land === '#1f1f22';
   const source = 'detail';
   const road = night ? '#52555c' : '#ffffff';
   const paving = night ? '#2c2e33' : '#eeeff1';
   const edge = night ? '#3c4049' : '#d7dadd';
   const green = night ? '#203a35' : '#dcebe2';
-  const water = night ? '#142b40' : '#c6deec';
   const kind: ExpressionSpecification = ['get', 'kind'];
   const detail: ExpressionSpecification = ['get', 'kind_detail'];
   const text = { 'text-font': words.stack, 'text-field': localName(words), 'text-size': 11, 'text-padding': 4 };

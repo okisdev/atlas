@@ -3,6 +3,7 @@ import { useSyncExternalStore } from 'react';
 /** Where the reader is. Each part narrows the one before, and any of them can stand alone. */
 export interface Route {
   place?: string;
+  area?: string;
   kind?: string;
   type?: string;
   id?: string;
@@ -36,6 +37,7 @@ export interface Route {
 }
 const PARTS = [
   'place',
+  'area',
   'kind',
   'type',
   'id',

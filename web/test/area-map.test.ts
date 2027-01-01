@@ -1,0 +1,122 @@
+import assert from 'node:assert/strict';
+import test from 'node:test';
+import type { PageCity } from 'atlas-pipeline/formats';
+import type { Area, AreaFile } from '../src/areas.ts';
+import { areasAt, areasForMap, citiesIn, readAreas, regionOf } from '../src/page/area-map.ts';
+
+const state: Area = {
+  id: 'us-ny',
+  region: 'us',
+  subdivision: 'NY',
+  level: 'region',
+  name: 'New York',
+  zh: '纽约州',
+  zhHant: '紐約州',
+  frame: [-80, 40, -72, 45],
+  center: [-75, 43],
+};
+const district: Area = {
+  ...state,
+  id: 'us-new-york-manhattan',
+  city: 'us-new-york',
+  level: 'district',
+  name: 'Manhattan',
+  zh: '曼哈顿',
+  zhHant: '曼克頓',
+};
+const ny: PageCity = {
+  id: 'us-new-york',
+  region: 'us',
+  name: 'New York',
+  zh: '纽约',
+  zhHant: '紐約',
+  subdivision: 'NY',
+  position: [-74, 40.7],
+};
+const file = (...rows: Area[]): AreaFile => ({
+  type: 'FeatureCollection',
+  notice: 'sample',
+  features: rows.map((properties) => ({
+    type: 'Feature',
+    properties,
+    geometry: {
+      type: 'Polygon',
+      coordinates: [
+        [
+          [-80, 40],
+          [-72, 40],
+          [-72, 45],
+          [-80, 45],
+          [-80, 40],
+        ],
+      ],
+    },
+  })),
+});
+
+test('a city joins its parent only by territory and subdivision, a district only by its listed city', () => {
+  const other = { ...ny, id: 'us-buffalo', name: 'Buffalo' };
+  const abroad = { ...ny, id: 'ca-example', region: 'ca' };
+  const unassigned = { ...ny, id: 'us-example', subdivision: undefined };
+  const cities = [ny, other, abroad, unassigned];
+  assert.deepEqual(citiesIn(state, cities), [ny, other]);
+  assert.deepEqual(citiesIn(district, cities), [ny]);
+  assert.deepEqual(citiesIn({ ...state, subdivision: undefined }, cities), []);
+  const data = file(district, state);
+  assert.equal(regionOf(ny, data), state);
+  assert.equal(regionOf(abroad, data), undefined);
+  assert.equal(regionOf(unassigned, data), undefined);
+  assert.deepEqual(areasAt(data), [state]);
+  assert.deepEqual(areasAt(data, ny.id), [district]);
+  assert.deepEqual(areasAt(data, other.id), []);
+  assert.deepEqual(areasAt(file(district)), [district]);
+});
+
+test('a single label uses the reviewed center and names, even for an area with several parts', () => {
+  const areas = file(state);
+  areas.features[0].geometry = {
+    type: 'MultiPolygon',
+    coordinates: [
+      [
+        [
+          [-80, 40],
+          [-72, 40],
+          [-72, 45],
+          [-80, 45],
+          [-80, 40],
+        ],
+      ],
+    ],
+  };
+  const [shape, name] = areasForMap(areas).features;
+  assert.equal(shape.geometry, areas.features[0].geometry);
+  assert.deepEqual(name.geometry, { type: 'Point', coordinates: state.center });
+  assert.equal(name.properties?.id, shape.properties?.id);
+  assert.equal(name.properties?.zhHant, state.zhHant);
+  assert.deepEqual(areasForMap().features, []);
+});
+
+test('unsupported area requests stay local and a failed shard can be requested again', async (t) => {
+  const origin = 'https://example.org';
+  Object.defineProperty(globalThis, 'location', { value: { origin }, configurable: true });
+  t.after(() => {
+    Reflect.deleteProperty(globalThis, 'location');
+  });
+  const responses = [
+    new Response(null, { status: 503 }),
+    Response.json(file({ ...state, region: 'fr' })),
+    Response.json(file({ ...state, zhHant: '' })),
+    Response.json(file(state)),
+  ];
+  const mock = t.mock.method(globalThis, 'fetch', async (req: Request) => {
+    assert.equal(req.url, origin + '/areas/us.json');
+    return responses.shift()!;
+  });
+  await assert.rejects(readAreas('../us'), /Unknown area/);
+  assert.equal(mock.mock.callCount(), 0);
+  await assert.rejects(readAreas('us'), { kind: 'unavailable' });
+  await assert.rejects(readAreas('us'), /Invalid area/);
+  await assert.rejects(readAreas('us'), /Invalid area/);
+  assert.deepEqual(await readAreas('us'), file(state));
+  assert.equal(mock.mock.callCount(), 4);
+});
