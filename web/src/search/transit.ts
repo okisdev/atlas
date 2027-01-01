@@ -1,6 +1,7 @@
 import type {
   BoardingPoint,
   TransitNetwork,
+  TransitRegion,
   TransitPattern,
   TransitTimes,
   TransitExit,
@@ -21,15 +22,19 @@ type Files = {
   exits: TransitExit[];
   volume: TransitVolume;
 };
-function file<K extends keyof Files>(name: K) {
+function file<K extends keyof Files>(region: TransitRegion, name: K) {
   let cached: Promise<Files[K]> | undefined;
   return () => {
-    cached ??= catalog<Files[K]>(location.origin, 'catalog/transit/sg/' + name + '.json')
+    cached ??= catalog<Files[K]>(location.origin, 'catalog/transit/' + region + '/' + name + '.json')
       .then((value) => {
         if (
           !value ||
           typeof value !== 'object' ||
-          (name === 'network' && (!('patterns' in value) || !Array.isArray(value.patterns))) ||
+          (name === 'network' &&
+            (!('region' in value) ||
+              value.region !== region ||
+              !('patterns' in value) ||
+              !Array.isArray(value.patterns))) ||
           (name === 'times' && !('windows' in value))
         )
           throw new Error('Invalid transit data');
@@ -42,18 +47,25 @@ function file<K extends keyof Files>(name: K) {
     return cached;
   };
 }
-export const cityFiles = {
-  network: file('network'),
-  times: file('times'),
-  exits: file('exits'),
-  walk: file('walk'),
-  shapes: file('shapes'),
-  rail: file('rail'),
-  volume: file('volume'),
-};
-export const singapore: Route = { place: 'sg', transit: 'sg' };
-export const stopRoute = (stop: string, r?: Route): Route => ({ ...singapore, stop, day: r?.day, at: r?.at });
-export const patternRoute = (pattern: string, r?: Route): Route => ({ ...singapore, pattern, day: r?.day, at: r?.at });
+function directory(region: TransitRegion) {
+  return {
+    network: file(region, 'network'),
+    times: file(region, 'times'),
+    exits: file(region, 'exits'),
+    walk: file(region, 'walk'),
+    shapes: file(region, 'shapes'),
+    rail: file(region, 'rail'),
+    volume: file(region, 'volume'),
+  };
+}
+
+export const cityFiles = { sg: directory('sg'), hk: directory('hk') };
+export const transitRegion = (value?: string): TransitRegion | undefined =>
+  value === 'sg' || value === 'hk' ? value : undefined;
+export const networkRoute = (region: TransitRegion): Route => ({ place: region, transit: region });
+const base = (r?: Route) => ({ ...networkRoute(transitRegion(r?.transit) ?? 'sg'), day: r?.day, at: r?.at });
+export const stopRoute = (stop: string, r?: Route): Route => ({ ...base(r), stop });
+export const patternRoute = (pattern: string, r?: Route): Route => ({ ...base(r), pattern });
 export function tripStops(net: TransitNetwork | undefined, route: Route) {
   const point = (id?: string) => (id && net && Object.hasOwn(net.points, id) ? net.points[id] : undefined);
   const stop = point(route.stop);
@@ -71,7 +83,9 @@ export function findStops(net: TransitNetwork, term: string) {
   const score = (p: BoardingPoint) =>
     p.codes.some((c) => clean(c) === q) ? 0 : [p.name, p.zh, p.zhHant].some((s) => s && clean(s) === q) ? 1 : 2;
   return Object.entries(net.points)
-    .filter(([, p]) => [...p.codes, p.name, p.zh, p.zhHant, p.road].some((s) => s && clean(s).includes(q)))
+    .filter(([, p]) =>
+      [...p.codes, ...(p.aliases ?? []), p.name, p.zh, p.zhHant, p.road].some((s) => s && clean(s).includes(q)),
+    )
     .sort(([, a], [, b]) => score(a) - score(b) || Number(!!a.road) - Number(!!b.road))
     .slice(0, 12);
 }
@@ -103,12 +117,12 @@ export async function transitHits(text: string, local = false): Promise<Hit[]> {
       {
         key: 'transit sg',
         subject: { transit: 'network', name: 'Singapore' },
-        to: singapore,
+        to: networkRoute('sg'),
         fit: 0,
         weight: scoped ? 16000 : 200,
       },
     ];
-  const net = await cityFiles.network();
+  const net = await cityFiles.sg.network();
   const stops = findStops(net, term).map(([id, p]): Hit => ({
     key: 'stop ' + id,
     to: stopRoute(id),

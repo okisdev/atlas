@@ -567,6 +567,7 @@ export interface RailWindowData {
   movements: (Omit<RailMovement, 'path' | 'lines'> & { section: number })[];
 }
 
+export type TransitRegion = 'sg' | 'hk';
 export type TransitMode = 'bus' | 'metro' | 'light-rail';
 /** Local identifiers are scoped to a network. Only station refers to the global directory. */
 export interface BoardingPoint {
@@ -576,6 +577,8 @@ export interface BoardingPoint {
   road?: string;
   codes: string[];
   station?: string;
+  fareIds?: Record<string, string>;
+  aliases?: string[];
   position: [number, number];
 }
 export interface TransitPattern {
@@ -594,7 +597,7 @@ export interface TransitPattern {
 export interface TransitNetwork {
   start: string;
   end: string;
-  region: string;
+  region: TransitRegion;
   timezone: string;
   version: string;
   points: Record<string, BoardingPoint>;
