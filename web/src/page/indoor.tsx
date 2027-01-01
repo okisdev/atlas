@@ -1,0 +1,129 @@
+import { useState } from 'react';
+import type { StationPlan } from 'atlas-pipeline/formats';
+import { catalog } from '../catalog.ts';
+import { useAsked, Waiting } from './address.tsx';
+import { useWords } from './language.ts';
+
+async function loadPlan(id: string) {
+  const plan = await catalog<StationPlan>(location.origin, 'catalog/transit/hk/indoor/' + id + '.json');
+  if (plan.station !== id || !plan.floors?.length) throw new Error('Invalid floor plan');
+  return plan;
+}
+type XY = [number, number];
+function FloorMap({ plan, exit }: { plan: StationPlan; exit?: string }) {
+  const { transit: l, field } = useWords();
+  const [idx, index] = useState(() => {
+    const i = plan.floors.findIndex((f) =>
+      exit ? f.facilities.some((a) => a.ref === exit) : /concourse/i.test(f.name),
+    );
+    return i < 0 ? 0 : i;
+  });
+  const current = plan.floors[idx];
+  const [item, focus] = useState<string>();
+  const points = current.rings.flat();
+  const lon = points.map((p) => p[0]),
+    lat = points.map((p) => p[1]);
+  const left = Math.min(...lon),
+    top = Math.max(...lat);
+  const w = (Math.max(...lon) - left) * 103000,
+    h = (top - Math.min(...lat)) * 111000;
+  const scale = Math.min(300 / Math.max(1, w), 192 / Math.max(1, h));
+  const xy = ([a, b]: number[]) => [
+    (a - left) * 103000 * scale + (300 - w * scale) / 2 + 10,
+    (top - b) * 111000 * scale + (192 - h * scale) / 2 + 10,
+  ];
+  const path = (rings: XY[][]) =>
+    rings.map((r) => 'M' + r.map((point) => xy(point).join(',')).join('L') + 'Z').join(' ');
+  const groups = Map.groupBy(current.facilities, (f) => f[field] || f.kind);
+  const selected = item ? groups.get(item) : current.facilities.filter((f) => exit && f.ref === exit);
+  return (
+    <>
+      <div className="rail-date">
+        <select
+          aria-label={l.floor}
+          value={idx}
+          onChange={(e) => {
+            index(Number(e.target.value));
+            focus(undefined);
+          }}
+        >
+          {plan.floors.map((f, i) => (
+            <option key={i} value={i}>
+              {f[field]} · {f.ordinal}
+            </option>
+          ))}
+        </select>
+      </div>
+      <svg className="floor-plan" role="img" aria-label={current[field]} viewBox="0 0 320 212">
+        <path
+          d={path(current.rings)}
+          fill="currentColor"
+          fillRule="evenodd"
+          fillOpacity=".09"
+          stroke="currentColor"
+          strokeOpacity=".6"
+        />
+        <path
+          d={path(current.units)}
+          fill="currentColor"
+          fillRule="evenodd"
+          fillOpacity=".14"
+          stroke="currentColor"
+          strokeWidth=".5"
+          strokeOpacity=".36"
+        />
+        {current.facilities.map((f, i) => {
+          const [cx, cy] = xy(f.point);
+          return (
+            <circle
+              key={i}
+              cx={cx}
+              cy={cy}
+              r={f.ref ? 3.2 : 1.8}
+              fill={f.ref ? '#008875' : f.kind === 'elevator' ? '#cb7314' : '#4582c4'}
+              onClick={() => focus(f[field] || f.kind)}
+            >
+              <title>{f[field]}</title>
+            </circle>
+          );
+        })}
+        {selected?.map((point, i) => (
+          <circle
+            key={i}
+            cx={xy(point.point)[0]}
+            cy={xy(point.point)[1]}
+            r="6"
+            stroke="currentColor"
+            fill="none"
+            strokeWidth="2"
+          />
+        ))}
+      </svg>
+      <nav className="floor-items">
+        {[...groups.entries()].map(([label, items]) => (
+          <button key={label} aria-pressed={item === label} onClick={() => focus(label === item ? undefined : label)}>
+            {label}
+            {items.length > 1 ? ' · ' + items.length : ''}
+          </button>
+        ))}
+      </nav>
+      <small className="credit">
+        {plan.asOf.replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3')} ·{' '}
+        <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">
+          Lands Department · CSDI
+        </a>
+      </small>
+    </>
+  );
+}
+export function Indoors({ station, exit }: { station: string; exit?: string }) {
+  const [show, set] = useState(!!exit);
+  const { transit: l } = useWords();
+  const plan = useAsked(show ? station : undefined, loadPlan);
+  return (
+    <details open={show} className="transit-details floor" onToggle={(e) => set(e.currentTarget.open)}>
+      <summary>{l.indoor}</summary>
+      {show && (plan.value ? <FloorMap key={station + exit} plan={plan.value} exit={exit} /> : <Waiting {...plan} />)}
+    </details>
+  );
+}

@@ -1,5 +1,12 @@
 [
   {
+    "name": "Lands Department, Government of the Hong Kong Special Administrative Region and CSDI Portal",
+    "url": "https://portal.csdi.gov.hk/csdi-webpage/dataset/landsd_rcd_1671437329821_60808",
+    "license": "© Government of the Hong Kong Special Administrative Region, Lands Department and contributing organisations. CSDI Portal terms, https://portal.csdi.gov.hk/csdi-webpage/doc/TNC",
+    "use": "Public MTR station floors, facilities and pedestrian networks. Retrieved on 2 January 2027. The source data is provided as available. The Government and contributing organisations retain their intellectual property rights.",
+    "reads": []
+  },
+  {
     "name": "MTR Corporation Limited, Transport Department and the Government of the Hong Kong Special Administrative Region, DATA.GOV.HK",
     "url": "https://data.gov.hk/en-data/dataset/mtr-data-routes-fares-barrier-free-facilities",
     "license": "MTR Corporation Limited. DATA.GOV.HK terms and conditions, https://data.gov.hk/en/terms-and-conditions",

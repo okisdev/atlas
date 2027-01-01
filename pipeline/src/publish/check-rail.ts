@@ -1,7 +1,7 @@
 import { createHash } from 'node:crypto';
 import { streets } from '../tile-archive.ts';
 import { readdirSync, readFileSync, statSync } from 'node:fs';
-import { join } from 'node:path';
+import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { published } from '../paths.ts';
 import type { RailIndex, RailNetwork, RailWindow } from '../formats.ts';
@@ -24,9 +24,16 @@ const check = (path: string, base = 'rail') => {
   if (!bytes || bytes > 14 * 1024 * 1024 || !readFileSync(join(published, file)).equals(readFileSync(dest)))
     throw new Error('Incomplete or oversized rail asset: ' + file);
 };
-for (const region of ['sg', 'hk'])
-  for (const file of readdirSync(join(published, 'catalog/transit', region)))
+for (const region of ['sg', 'hk']) {
+  for (const entry of readdirSync(join(published, 'catalog/transit', region), {
+    recursive: true,
+    withFileTypes: true,
+  })) {
+    if (!entry.isFile()) continue;
+    const file = relative(join(published, 'catalog/transit', region), join(entry.parentPath, entry.name));
     check(file.replace(/\.json$/, ''), 'transit/' + region);
+  }
+}
 for (const file of ['editions', 'network', 'overview', 'locations', 'relations', ...net.cells.map((c) => c.file)])
   check(file);
 if (!net.lines.length || !net.cells.length || net.tracks !== net.cells.reduce((a, c) => a + c.total, 0))

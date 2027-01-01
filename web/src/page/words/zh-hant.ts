@@ -36,6 +36,9 @@ export const zhHant: Words = {
   overview: '這裡暫未提供街道詳圖',
   tileRetry: '重新載入底圖',
   transit: {
+    indoor: '車站地圖',
+    floor: '樓層',
+
     fare: '車站票價',
     baseFare: '公布票價，轉乘及優惠或會影響實付金額。',
     noFare: '未有聯程票價',

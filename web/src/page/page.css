@@ -255,3 +255,9 @@ header + .rows { margin-block-start: 8px; }
 .trip-options button {gap:6px;justify-content:flex-start;padding:6px 8px;min-width:0;}
 .trip-options b {font-weight:500;font-variant-numeric:tabular-nums;}
 .trip-options small {overflow-wrap:anywhere;text-align:start;line-height:1.3;font-size:11px;}
+.floor-plan {display:block;width:100%;height:auto;background:color-mix(in srgb,currentColor 3%,transparent);border-radius:10px;}
+.floor-plan circle {cursor:pointer;}
+.floor-items {display:flex;flex-wrap:wrap;gap:5px;margin-block:10px;max-height:126px;overflow:auto;}
+.floor-items button {padding:6px 9px;background:color-mix(in srgb,currentColor 6%,transparent);border-radius:7px;text-align:start;}
+.floor-items button[aria-pressed=true] {color:white;background:#186bad;}
+.floor summary {font-weight:550;}
