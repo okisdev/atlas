@@ -74,3 +74,12 @@ test('cards can be read but never changed', async () => {
   for (const path of ['/dav/fr/', '/dav/constructor/', '/dav/hk/contacts/icbc.vcf'])
     assert.equal((await send(path, 'PROPFIND')).status, 404);
 });
+
+test('report limits count bytes even without a declared length', async () => {
+  const path = '/dav/all/contacts/';
+  assert.equal((await send(path, 'REPORT', '界'.repeat(350_000))).status, 413);
+  assert.equal((await send(path, 'REPORT', undefined, { 'Content-Length': '1048577' })).status, 413);
+  const request = new Request(origin + path, { method: 'PROPFIND' });
+  const assets = { fetch: async () => new Response('{') };
+  assert.equal((await worker.fetch(request, { ...env, ASSETS: assets })).status, 503);
+});

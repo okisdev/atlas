@@ -3,11 +3,13 @@
  * node web/ground.mjs [download cache directory]
  */
 import { createHash } from 'node:crypto';
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync } from 'node:fs';
 import { join } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { GeoJSONVT } from '@maplibre/geojson-vt';
 import { fromGeojsonVt } from '@maplibre/vt-pbf';
+import { replace } from '@okisdev/foundation/node';
+import { request } from '@okisdev/foundation';
 import { Converter } from 'opencc-js';
 
 const RELEASE = 'https://raw.githubusercontent.com/nvkelso/natural-earth-vector/v5.1.2/geojson/';
@@ -28,7 +30,9 @@ async function read(name) {
   const file = `ne_10m_${name}.geojson`;
   const kept = cache && join(cache, file);
   const text =
-    kept && existsSync(kept) ? readFileSync(kept) : Buffer.from(await (await fetch(RELEASE + file)).arrayBuffer());
+    kept && existsSync(kept)
+      ? readFileSync(kept)
+      : Buffer.from((await request(RELEASE + file, { within: 120_000, limit: 128 * 1024 * 1024 })).body);
   if (createHash('sha256').update(text).digest('hex') !== SOURCES[name])
     throw new Error(`${file} is not the reviewed version`);
   return JSON.parse(text).features;
@@ -168,10 +172,10 @@ for (let z = 0; z <= DEEPEST; z++) {
       }
       const data = fromGeojsonVt(tile, { version: 2 });
       bytes += data.length;
-      writeFileSync(join(OUTPUT, `${z}/${x}/${y}.pbf`), data);
+      await replace(join(OUTPUT, `${z}/${x}/${y}.pbf`), data);
     }
   }
 }
 const places = placesOf(units);
-writeFileSync(PLACES, `[\n${places.map((place) => JSON.stringify(place)).join(',\n')}\n]\n`);
+await replace(PLACES, `[\n${places.map((place) => JSON.stringify(place)).join(',\n')}\n]\n`);
 console.log(`${places.length} territories, ${(bytes / 1e6).toFixed(1)} MB of tiles.`);
