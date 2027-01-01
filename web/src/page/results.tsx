@@ -1,5 +1,14 @@
 import type { PageDirectory as Directory } from 'atlas-pipeline/formats';
-import { LocomotiveIcon, PlaneIcon, LandmarkIcon, MapPinIcon, NetworkIcon, PhoneIcon } from '@mokiea/react/icon';
+import {
+  BusIcon,
+  SubwayIcon,
+  LocomotiveIcon,
+  PlaneIcon,
+  LandmarkIcon,
+  MapPinIcon,
+  NetworkIcon,
+  PhoneIcon,
+} from '@mokiea/react/icon';
 import { useEffect, useRef, type ReactNode } from 'react';
 import type { Hit, Subject } from '../search/hit.ts';
 import { isHan } from '../search/text.ts';
@@ -19,6 +28,13 @@ interface Row extends About {
 
 function rowOf(subject: Subject, directory: Directory, words: Words): Row {
   const place = (code: string | null | undefined) => (code ? placeName(code, words) : undefined);
+  if ('transit' in subject)
+    return {
+      icon: subject.transit === 'metro' ? <SubwayIcon /> : <BusIcon />,
+      title: subject.transit === 'network' ? words.transit.title : (subject[words.field] ?? subject.name),
+      what: words.transit[subject.transit],
+      where: subject.code,
+    };
   if ('rail' in subject)
     return {
       icon: <LocomotiveIcon />,
@@ -116,6 +132,7 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
 
 /** The places a hit is at, to light them up on the map. */
 export function placesOf({ subject }: Hit): string[] {
+  if ('transit' in subject) return ['sg'];
   if ('rail' in subject) return ['cn'];
   if ('brand' in subject) return subject.place ? [subject.place] : subject.brand.regions;
   if ('airport' in subject) return [subject.airport.region];
