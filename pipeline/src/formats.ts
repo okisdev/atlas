@@ -290,6 +290,27 @@ export interface Organization extends Pick<Names, 'name'>, Partial<Omit<Names, '
 }
 
 export type OrganizationKind = 'universities' | 'hospitals';
+
+export interface MapPoint extends Pick<Hotel, 'id' | 'region' | 'position' | 'name' | 'zh' | 'zhHant'> {
+  type: Station['type'] | 'hotel' | 'store' | 'hospital' | 'university';
+  brand?: string;
+  near?: true;
+}
+
+export interface MapBounds {
+  west: number;
+  south: number;
+  east: number;
+  north: number;
+}
+export interface MapCell extends MapBounds {
+  id: string;
+  layer: 'landmarks' | 'businesses';
+}
+export interface Viewport extends MapBounds {
+  zoom: number;
+}
+
 /** What a search needs to know of an organization. */
 export type OrganizationNames = Pick<
   Organization,
