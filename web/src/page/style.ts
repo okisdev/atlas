@@ -60,6 +60,8 @@ export function labelsOf({ field, stack }: Words): [layer: string, property: 'te
     ['point-name', 'text-field', name],
     ['point-name', 'text-font', stack],
     ['point-count', 'text-font', stack],
+    ['transit-name', 'text-field', name],
+    ['transit-name', 'text-font', stack],
     [
       'airport',
       'text-field',
@@ -99,6 +101,7 @@ export function styleOf(
   const bright: ExpressionSpecification = ['any', selected, state('hover')];
   const endpoint: ExpressionSpecification = ['==', ['geometry-type'], 'Point'];
   const water: ExpressionSpecification = ['interpolate', ['linear'], ['zoom'], 5, palette.water, 9, palette.coast];
+  const transitColor: ExpressionSpecification = ['coalesce', ['get', 'color'], palette.accent];
   const layers: LayerSpecification[] = [
     { id: 'water', type: 'background', paint: { 'background-color': water } },
     {
@@ -369,6 +372,39 @@ export function styleOf(
       paint: { 'text-color': palette.ink, ...halo },
     },
     {
+      id: 'transit-line',
+      source: 'transit',
+      type: 'line',
+      filter: ['==', ['geometry-type'], 'LineString'],
+      paint: { 'line-color': transitColor, 'line-width': 3, 'line-dasharray': [2, 1] },
+    },
+    {
+      id: 'transit-stop',
+      source: 'transit',
+      type: 'circle',
+      filter: endpoint,
+      paint: {
+        'circle-color': ['case', ['get', 'transfer'], palette.ink, palette.land],
+        'circle-radius': ['case', ['==', ['get', 'rank'], 2], 3, 5],
+        'circle-stroke-color': transitColor,
+        'circle-stroke-width': 2,
+      },
+    },
+    {
+      id: 'transit-name',
+      source: 'transit',
+      type: 'symbol',
+      filter: endpoint,
+      layout: {
+        ...label('transit-name'),
+        'text-size': 12,
+        'text-variable-anchor': ['top', 'bottom', 'left', 'right'],
+        'text-radial-offset': 0.8,
+        'symbol-sort-key': ['get', 'rank'],
+      },
+      paint: { 'text-color': palette.ink, ...halo },
+    },
+    {
       id: 'flight',
       type: 'line',
       source: 'flights',
@@ -449,6 +485,7 @@ export function styleOf(
         data: { type: 'FeatureCollection', features: [] },
       },
       open: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
+      transit: { type: 'geojson', data: { type: 'FeatureCollection', features: [] } },
       flights: { type: 'geojson', data: flights ?? { type: 'FeatureCollection', features: [] }, promoteId: 'code' },
     },
     layers,

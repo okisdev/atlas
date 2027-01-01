@@ -12,6 +12,7 @@ export interface Route {
   airport?: string;
   model?: string;
   airframe?: string;
+  connection?: string;
   leg?: string;
   flight?: string;
   day?: string;
@@ -46,6 +47,7 @@ const PARTS = [
   'airport',
   'model',
   'airframe',
+  'connection',
   'leg',
   'flight',
   'day',

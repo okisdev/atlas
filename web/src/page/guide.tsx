@@ -1,9 +1,12 @@
 import { airportRoute } from '../search/names.ts';
 import type { AirportGuide } from 'atlas-pipeline/formats';
 import { readGuide } from '../search/read.ts';
-import { useAsked, Waiting } from './address.tsx';
+import { type Asked, useAsked, Waiting } from './address.tsx';
 import { useWords } from './language.ts';
-import { Go, type Shared } from './panel.tsx';
+import { Go, Head, type Shared } from './panel.tsx';
+import { None } from './none.tsx';
+import { transitPath } from './transit.ts';
+import type { Route } from './route.ts';
 
 type Props = Pick<Shared, 'directory' | 'go'> & { airport?: string; station?: string; airline?: string };
 type Terminal = AirportGuide['terminals'][number];
@@ -67,13 +70,71 @@ function CheckIn({ t, airline, directory, go }: Props & { t: Terminal }) {
   );
 }
 
+export async function readTransit(id: string) {
+  const guide = await readGuide();
+  const line = guide.connections.find((c) => c.id === id);
+  return line ? { guide, line, path: transitPath(line, guide.stopPositions) } : null;
+}
+
+export function TransitCard({
+  directory,
+  go,
+  route,
+  asked,
+}: Shared & { asked: Asked<Awaited<ReturnType<typeof readTransit>>> }) {
+  const { field, guide: w, missing } = useWords();
+  const { value } = asked;
+  const airport = route.airport ?? value?.line.airports[0];
+  const back = route.station
+    ? { place: route.station.split('-')[0], station: route.station }
+    : airport
+      ? destination(directory, airport)
+      : {};
+  return (
+    <>
+      <Head title={value?.line[field] ?? w.connections} note={value?.path && w.schematic} back={back} go={go} />
+      {value === null ? (
+        <None>{missing}</None>
+      ) : value ? (
+        <section className="guide">
+          <LineDetails line={value.line} guide={value.guide} directory={directory} go={go} from={back} selected />
+        </section>
+      ) : (
+        <Waiting {...asked} />
+      )}
+    </>
+  );
+}
+
 function LineDetails({
   line,
   guide,
   go,
   directory,
-}: Pick<Props, 'go' | 'directory'> & { line: Line; guide: AirportGuide }) {
+  from,
+  selected,
+}: Pick<Props, 'go' | 'directory'> & { line: Line; guide: AirportGuide; from: Route; selected?: boolean }) {
   const { field, guide: w, tag, comma } = useWords();
+  const transfer = (id: string) => {
+    const next = guide.connections.find((other) => other.id === id);
+    if (!next) return null;
+    return (
+      <span key={id}>
+        {' · '}
+        {w.transfer}{' '}
+        {next.status === 'suspended' ? (
+          <>
+            {next[field]} · {w.suspended}
+          </>
+        ) : (
+          <Go go={go} to={{ ...from, connection: next.id }}>
+            {next[field]}
+          </Go>
+        )}
+        {next.transitOnly && ' · ' + w.transit}
+      </span>
+    );
+  };
   if (line.mode === 'ferry')
     return (
       <div className="access">
@@ -92,7 +153,8 @@ function LineDetails({
             )}
             {s.interchange?.map((id) => (
               <p key={id}>
-                {s[field]} · {w.transfer} {guide.connections.find((l) => l.id === id)?.[field]}
+                {s[field]}
+                {transfer(id)}
               </p>
             ))}
           </div>
@@ -101,18 +163,23 @@ function LineDetails({
       </div>
     );
   const weekday = new Intl.DateTimeFormat(tag, { weekday: 'short', timeZone: 'UTC' });
-  return (
-    <details>
-      <summary>
-        {line.color && <i style={{ backgroundColor: line.color }} />}
-        {line[field]}
-        {line.status && ' · ' + w.suspended}
-        {line.transitOnly && ' · ' + w.transit}
-      </summary>
+  const body = (
+    <>
       <p>
         {w[line.mode]} · {line.operator[field]}
         {line.partial && ' · ' + w.partial}
+        {selected && line.status && ' · ' + w.suspended}
+        {selected && line.transitOnly && ' · ' + w.transit}
       </p>
+      {!selected &&
+        !line.status &&
+        line.stops.filter((s) => s.station && guide.stopPositions?.[s.station]).length >= 2 && (
+          <div className="chips">
+            <Go go={go} to={{ ...from, connection: line.id }}>
+              {w.showLine}
+            </Go>
+          </div>
+        )}
       <ol>
         {line.stops.map((s, i) => (
           <li key={i}>
@@ -133,12 +200,7 @@ function LineDetails({
               </>
             )}
             {s.conditional && ' · ' + w.some}
-            {s.interchange?.map((id) => (
-              <small key={id}>
-                {' '}
-                · {w.transfer} {guide.connections.find((l) => l.id === id)?.[field]}
-              </small>
-            ))}
+            {s.interchange?.map(transfer)}
           </li>
         ))}
       </ol>
@@ -168,6 +230,18 @@ function LineDetails({
         </details>
       )}
       <Reference record={line} />
+    </>
+  );
+  if (selected) return body;
+  return (
+    <details>
+      <summary>
+        {line.color && <i style={{ backgroundColor: line.color }} />}
+        {line[field]}
+        {line.status && ' · ' + w.suspended}
+        {line.transitOnly && ' · ' + w.transit}
+      </summary>
+      {body}
     </details>
   );
 }
@@ -197,6 +271,7 @@ export function Guide(props: Props) {
   );
   const facilities = guide.facilities.filter((f) => f.airport === airport);
   const service = guide.services.find((s) => s.id === airline);
+  const from = airport ? destination(directory, airport) : station ? { place: station.split('-')[0], station } : {};
   const targets = new Map(guide.terminals.map((t) => [t.id, t]));
   const apps = service?.apps;
   const loyalty = service?.loyalty;
@@ -309,7 +384,7 @@ export function Guide(props: Props) {
             {w.connections} · {lines.length}
           </summary>
           {lines.map((line) => (
-            <LineDetails directory={directory} key={line.id} line={line} guide={guide} go={go} />
+            <LineDetails directory={directory} key={line.id} line={line} guide={guide} go={go} from={from} />
           ))}
         </details>
       )}

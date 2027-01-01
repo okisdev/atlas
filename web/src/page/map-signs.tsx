@@ -24,6 +24,7 @@ export const signs = {
   gate: TicketIcon,
   facility: CircleInfoIcon,
   airport: PlaneIcon,
+  station: LocomotiveIcon,
   railway: LocomotiveIcon,
   metro: SubwayIcon,
   'light-rail': TramIcon,
@@ -62,7 +63,7 @@ export async function imageOf(container: HTMLDivElement | null, type: string, co
 
 export interface MapChoice {
   key: string;
-  type: MapPoint['type'] | 'airport' | 'city' | 'cluster';
+  type: MapPoint['type'] | 'airport' | 'city' | 'cluster' | 'station';
   name: string;
   open: () => void;
 }
@@ -79,6 +80,7 @@ export function MapChoices({ items, close }: { items: MapChoice[]; close: () => 
     store: words.kind.shop,
     hospital: words.organization.hospitals,
     university: words.organization.universities,
+    station: words.station,
     railway: words.guide.rail,
     metro: words.guide.metro,
     'light-rail': words.station,

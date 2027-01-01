@@ -123,6 +123,8 @@ export const en = {
     access: 'Terminals and access',
     map: 'Terminal map',
     connections: 'Rail and ferry connections',
+    showLine: 'Show on map',
+    schematic: 'Schematic route between listed stops',
     facilities: 'Airport facilities',
     entry: 'Entry conditions',
     entryHours: 'Entry conditions and opening hours',
