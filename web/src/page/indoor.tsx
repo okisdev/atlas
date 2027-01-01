@@ -1,5 +1,6 @@
+import { indoorPath, type WalkMode } from '../search/indoor.ts';
 import { useState } from 'react';
-import type { StationPlan } from 'atlas-pipeline/formats';
+import type { StationPlan, IndoorGraph } from 'atlas-pipeline/formats';
 import { catalog } from '../catalog.ts';
 import { useAsked, Waiting } from './address.tsx';
 import { useWords } from './language.ts';
@@ -9,6 +10,8 @@ async function loadPlan(id: string) {
   if (plan.station !== id || !plan.floors?.length) throw new Error('Invalid floor plan');
   return plan;
 }
+const loadWalk = (station: string) =>
+  catalog<IndoorGraph>(location.origin, 'catalog/transit/hk/walk/' + station + '.json');
 type XY = [number, number];
 function FloorMap({ plan, exit }: { plan: StationPlan; exit?: string }) {
   const { transit: l, field } = useWords();
@@ -19,6 +22,39 @@ function FloorMap({ plan, exit }: { plan: StationPlan; exit?: string }) {
     return i < 0 ? 0 : i;
   });
   const current = plan.floors[idx];
+  const [walk, setWalk] = useState(false);
+  const graph = useAsked(walk ? plan.station : undefined, loadWalk);
+  const [mode, setMode] = useState<WalkMode>('short');
+  const [start, setStart] = useState('');
+  const [end, setEnd] = useState('');
+  const choices = plan.floors.flatMap((fl, i) =>
+    fl.facilities.flatMap((f, j) => {
+      const key = i + '/' + j;
+      return graph.value &&
+        Object.hasOwn(graph.value.anchors, key) &&
+        ['platform', 'entry', 'faregate', 'information', 'restroom.wheelchair', 'elevator'].includes(f.kind)
+        ? [
+            {
+              key,
+              f,
+              label:
+                fl[field] +
+                ' · ' +
+                (f[field] || f.kind) +
+                (fl.facilities.filter((item) => item[field] === f[field]).length > 1 ? ' · #' + (j + 1) : ''),
+            },
+          ]
+        : [];
+    }),
+  );
+  const from = start || choices.find((c) => c.f.ref && (!exit || c.f.ref === exit))?.key || choices[0]?.key;
+  const to = end || choices.find((c) => c.f.kind === 'platform')?.key || choices.at(-1)?.key;
+  const pathInfo = graph.value && from && to ? indoorPath(graph.value, from, to, mode) : undefined;
+  const height = current.facilities[0]?.point[2];
+  const visible = pathInfo?.steps.filter(
+    (x) => height !== undefined && Math.min(Math.abs(x.from[2] - height), Math.abs(x.to[2] - height)) < 1.5,
+  );
+
   const [item, focus] = useState<string>();
   const points = current.rings.flat();
   const lon = points.map((p) => p[0]),
@@ -72,6 +108,15 @@ function FloorMap({ plan, exit }: { plan: StationPlan; exit?: string }) {
           strokeWidth=".5"
           strokeOpacity=".36"
         />
+        {visible?.map((step, i) => (
+          <path
+            key={'leg' + i}
+            d={'M' + xy(step.from).join(',') + 'L' + xy(step.to).join(',')}
+            stroke="#dc5824"
+            strokeWidth={3}
+            strokeLinecap="round"
+          />
+        ))}
         {current.facilities.map((f, i) => {
           const [cx, cy] = xy(f.point);
           return (
@@ -107,6 +152,54 @@ function FloorMap({ plan, exit }: { plan: StationPlan; exit?: string }) {
           </button>
         ))}
       </nav>
+      <details className="transit-details inside-path" open={walk} onToggle={(e) => setWalk(e.currentTarget.open)}>
+        <summary>{l.indoorWalk}</summary>
+        {!graph.value ? (
+          <Waiting {...graph} />
+        ) : (
+          <>
+            {([from, to] as const).map((value, i) => (
+              <div className="rail-date" key={i}>
+                <select
+                  value={value}
+                  aria-label={i === 0 ? l.insideFrom : l.to}
+                  onChange={(e) => {
+                    const v = e.target.value;
+                    (i ? setEnd : setStart)(v);
+                    index(Number(v.split('/')[0]));
+                    focus(undefined);
+                  }}
+                >
+                  {choices.map((c) => (
+                    <option key={c.key} value={c.key}>
+                      {c.label}
+                    </option>
+                  ))}
+                </select>
+              </div>
+            ))}
+            <nav className="rail-actions">
+              {(['short', 'stepFree', 'outsideGates'] as const).map((m) => (
+                <button key={m} aria-pressed={mode === m} onClick={() => setMode(m)}>
+                  {l[m]}
+                </button>
+              ))}
+            </nav>
+            {pathInfo ? (
+              <p className="inside-result">
+                {pathInfo.metres} m ·{' '}
+                {pathInfo.steps
+                  .filter((s, i, all) => !i || s.kind !== all[i - 1].kind)
+                  .map((s) => l.walkKinds[s.kind])
+                  .join(' → ')}
+              </p>
+            ) : (
+              <p>{l.noFoot}</p>
+            )}
+            <p className="rail-note">{l.staticWalk}</p>
+          </>
+        )}
+      </details>
       <small className="credit">
         {plan.asOf.replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3')} ·{' '}
         <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">

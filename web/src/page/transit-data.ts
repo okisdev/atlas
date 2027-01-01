@@ -218,7 +218,7 @@ export function useCityTransit(r: Route, view?: Viewport) {
   const entry = r.exit && exits.value?.find(([id, ref]) => id === r.stop && ref === r.exit);
   const times = useAsked(region === 'sg' && (stop || pattern) ? region : undefined, files.times);
   const volume = useAsked(region === 'sg' && r.layer === 'volume' ? region : undefined, files.volume);
-  const walks = useAsked(region === 'sg' && stop ? region : undefined, files.walk);
+  const walks = useAsked(stop ? region : undefined, files.walk);
   const observations = useOperations(region === 'sg');
   const [now, tick] = useState(Date.now);
   useEffect(() => {

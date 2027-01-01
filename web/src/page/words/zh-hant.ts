@@ -36,6 +36,16 @@ export const zhHant: Words = {
   overview: '這裡暫未提供街道詳圖',
   tileRetry: '重新載入底圖',
   transit: {
+    footHK: '只估算站外連接，通行以現場為準。',
+    indoorWalk: '站內步行',
+    insideFrom: '起點',
+    short: '最短',
+    stepFree: '避開樓梯',
+    outsideGates: '少過閘',
+    staticWalk: '按靜態路網估算，請在現場確認升降機和閘機。',
+    noFoot: '暫未核實符合條件的路徑',
+    walkKinds: ['步行', '升降機', '扶手電梯', '樓梯', '斜道', '自動行人道', '樓梯升降機'],
+
     indoor: '車站地圖',
     floor: '樓層',
 

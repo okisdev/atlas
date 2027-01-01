@@ -646,18 +646,18 @@ function Board(props: Props) {
             <>
               <h2>{l.walk}</h2>
               <ul className="rows">
-                {walks.map(([, key, m]) => (
+                {walks.map(([, key, m, exit, entry]) => (
                   <li key={key}>
                     <Go go={go} to={stopRoute(key, route)}>
                       <b>{title(net.points[key], w.field)}</b>
                       <small>
-                        {net.points[key].codes[0]} · {m} m
+                        {exit && entry ? exit + ' → ' + entry : net.points[key].codes[0]} · {m} m
                       </small>
                     </Go>
                   </li>
                 ))}
               </ul>
-              <p className="rail-note">{l.foot}</p>
+              <p className="rail-note">{net.region === 'hk' ? l.footHK : l.foot}</p>
             </>
           )}
         </>
