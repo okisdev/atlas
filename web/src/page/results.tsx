@@ -131,8 +131,8 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
 }
 
 /** The places a hit is at, to light them up on the map. */
-export function placesOf({ subject }: Hit): string[] {
-  if ('transit' in subject) return ['sg'];
+export function placesOf({ subject, to }: Hit): string[] {
+  if ('transit' in subject) return to.transit ? [to.transit] : [];
   if ('rail' in subject) return ['cn'];
   if ('brand' in subject) return subject.place ? [subject.place] : subject.brand.regions;
   if ('airport' in subject) return [subject.airport.region];

@@ -2,7 +2,17 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import test from 'node:test';
 import { isRail } from '../src/search/rail.ts';
-import { findLines, findStops, patternRoute, stopRoute, transitQuery, tripStops } from '../src/search/transit.ts';
+import {
+  cityFiles,
+  transitRegion,
+  networkRoute,
+  findLines,
+  findStops,
+  patternRoute,
+  stopRoute,
+  transitQuery,
+  tripStops,
+} from '../src/search/transit.ts';
 import type { TransitNetwork } from 'atlas-pipeline/formats';
 const network: TransitNetwork = JSON.parse(
   readFileSync(new URL('../../dist/latest/catalog/transit/sg/network.json', import.meta.url), 'utf8'),
@@ -54,4 +64,24 @@ test('a live marker and its row select the same direction and the same visit on 
   assert.equal(arrivalPattern(network, '09023', arrival)?.pattern.id, '190.2');
   assert.equal(arrivalPattern(network, '80199', { line: '11', destination: '80009', visit: 2 })?.index, 17);
   assert.equal(arrivalPattern(network, '80199', { line: '11', destination: '80009', visit: 3 }), undefined);
+});
+
+test('transit paths, dates and cache entries stay with the selected network', async (t) => {
+  const route = { ...networkRoute('hk'), day: '2027-01-02', at: '12:04' };
+  assert.deepEqual(stopRoute('hk-hok', patternRoute('AEL.UT', route)), { ...route, stop: 'hk-hok' });
+  assert.equal(transitRegion('constructor'), undefined);
+  Object.defineProperty(globalThis, 'location', { value: { origin: 'https://example.com' }, configurable: true });
+  t.after(() => {
+    Reflect.deleteProperty(globalThis, 'location');
+  });
+  const paths: string[] = [];
+  t.mock.method(globalThis, 'fetch', async (request: Request) => {
+    paths.push(new URL(request.url).pathname);
+    return Response.json({ ...network, region: paths.length === 1 ? 'sg' : 'hk' });
+  });
+  await assert.rejects(cityFiles.hk.network(), /Invalid transit data/);
+  const [a, b] = await Promise.all([cityFiles.hk.network(), cityFiles.hk.network()]);
+  assert.equal(a.region, 'hk');
+  assert.equal(a, b);
+  assert.deepEqual(paths, Array(2).fill('/latest/catalog/transit/hk/network.json'));
 });

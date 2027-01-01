@@ -4,7 +4,7 @@ import { serviceTime } from 'atlas-pipeline/service-day';
 import type { Itinerary } from 'atlas-pipeline/transit';
 import { request } from '@okisdev/foundation';
 import type { ArrivalBoard } from '../arrivals.ts';
-import { arrivalPattern, cityFiles, titles, tripStops } from '../search/transit.ts';
+import { arrivalPattern, cityFiles, titles, transitRegion, tripStops } from '../search/transit.ts';
 import { catalog } from '../catalog.ts';
 import { useAsked } from './address.tsx';
 import type { Route } from './route.ts';
@@ -203,15 +203,17 @@ function draw(
 }
 export function useCityTransit(r: Route, view?: Viewport) {
   const active = r.transit === 'sg';
-  const network = useAsked(active ? 'sg' : undefined, cityFiles.network);
+  const region = active ? transitRegion(r.transit) : undefined;
+  const files = cityFiles[region ?? 'sg'];
+  const network = useAsked(region, files.network);
   const net = network.value;
   const pattern = net?.patterns.find((p) => p.id === r.pattern);
   const { stop, to } = tripStops(net, r);
-  const exits = useAsked(stop && !stop.road ? 'sg' : undefined, cityFiles.exits);
+  const exits = useAsked(stop && !stop.road ? region : undefined, files.exits);
   const entry = r.exit && exits.value?.find(([id, ref]) => id === r.stop && ref === r.exit);
-  const times = useAsked(stop || pattern ? 'sg' : undefined, cityFiles.times);
-  const volume = useAsked(active && r.layer === 'volume' ? 'sg' : undefined, cityFiles.volume);
-  const walks = useAsked(stop ? 'sg' : undefined, cityFiles.walk);
+  const times = useAsked(stop || pattern ? region : undefined, files.times);
+  const volume = useAsked(active && r.layer === 'volume' ? region : undefined, files.volume);
+  const walks = useAsked(stop ? region : undefined, files.walk);
   const observations = useOperations(active);
   const [now, tick] = useState(Date.now);
   useEffect(() => {
@@ -235,7 +237,7 @@ export function useCityTransit(r: Route, view?: Viewport) {
     !outside && stop?.road && day === clock.day && !r.to && !r.at && r.layer !== 'volume' ? r.stop : undefined;
   const live = useArrivals(liveStop);
   const plans = usePlans(
-    !outside && stop && to ? JSON.stringify({ from: r.stop, to: r.to, day, minute, sort: r.sort }) : undefined,
+    !outside && stop && to ? JSON.stringify({ region, from: r.stop, to: r.to, day, minute, sort: r.sort }) : undefined,
   );
   const trip = plans.value?.[Number(r.run) || 0] ?? plans.value?.[0];
   const patterns = useMemo(() => {
@@ -261,11 +263,11 @@ export function useCityTransit(r: Route, view?: Viewport) {
   }, [net, stop, pattern, r.lines, r.layer]);
   const shapes = useAsked(
     patterns.some((p) => p.mode === 'bus') || trip?.legs.some((leg) => 'pattern' in leg && leg.pattern.mode === 'bus')
-      ? 'sg'
+      ? region
       : undefined,
-    cityFiles.shapes,
+    files.shapes,
   );
-  const rail = useAsked(patterns.some((p) => p.mode !== 'bus') || trip ? 'sg' : undefined, cityFiles.rail);
+  const rail = useAsked(patterns.some((p) => p.mode !== 'bus') || trip ? region : undefined, files.rail);
   const drawing = useMemo(
     () => (net ? draw(net, patterns, shapes.value, rail.value, trip) : undefined),
     [net, patterns, shapes.value, rail.value, trip],
@@ -294,11 +296,11 @@ export function useCityTransit(r: Route, view?: Viewport) {
       if (!stop && r.layer !== 'bus' && (!p.road || (view?.zoom ?? 0) < 13)) continue;
       if (r.layer === 'bus' && !p.road) continue;
       if (view && (x < view.west || x > view.east || y < view.south || y > view.north)) continue;
-      list.push({ ...titles(p), id, position: p.position, region: 'sg', type: p.road ? 'bus' : 'metro' });
+      list.push({ ...titles(p), id, position: p.position, region: net.region, type: p.road ? 'bus' : 'metro' });
     }
     for (const [id, ref, position] of exits.value ?? [])
       if (id === r.stop)
-        list.push({ id: ref, position, region: 'sg', type: 'entrance', name: ref, zh: ref, zhHant: ref });
+        list.push({ id: ref, position, region: net.region, type: 'entrance', name: ref, zh: ref, zhHant: ref });
     return list;
   }, [net, stop, r.stop, trip, pattern, r.lines, view, r.layer, exits.value]);
   const spot = useMemo(

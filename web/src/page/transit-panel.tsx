@@ -10,7 +10,7 @@ import {
   findLines,
   findStops,
   patternRoute,
-  singapore,
+  networkRoute,
   stopRoute,
   titles,
 } from '../search/transit.ts';
@@ -61,7 +61,7 @@ function Options({ net, go, route, view }: Props) {
       <nav className="chips rail-filters">
         {(['map', 'bus', 'metro', 'volume'] as const).map((k) => (
           <span key={k} data-active={(route.layer ?? 'map') === k || undefined}>
-            <Go go={go} to={{ ...singapore, layer: k }}>
+            <Go go={go} to={{ ...networkRoute(net.region), layer: k }}>
               {k === 'bus' ? w.guide.bus : l[k]}
             </Go>
           </span>
@@ -92,7 +92,7 @@ function Options({ net, go, route, view }: Props) {
           <ul className="rows">
             {stops.map(([id, p]) => (
               <li key={id}>
-                <Go go={go} to={stopRoute(id)}>
+                <Go go={go} to={stopRoute(id, route)}>
                   <b>{title(p, w.field)}</b>
                   <small>{p.codes.join(' · ')}</small>
                 </Go>
@@ -165,7 +165,7 @@ function Volume({ net, view, route, go }: Props) {
         <ul className="rows volume-rows">
           {top.map(([id, r]) => (
             <li key={id}>
-              <Go go={go} to={stopRoute(id)}>
+              <Go go={go} to={stopRoute(id, route)}>
                 <b>{title(net.points[id], field)}</b>
                 <small>
                   {l.in} {r[hour * 2].toLocaleString(tag)} · {l.out} {r[hour * 2 + 1].toLocaleString(tag)}
@@ -440,7 +440,7 @@ function Board(props: Props) {
     <>
       <nav className="chips">
         {stop.station && (
-          <Go go={go} to={{ place: 'sg', station: stop.station }}>
+          <Go go={go} to={{ place: net.region, station: stop.station }}>
             {w.rail.nearby}
           </Go>
         )}
@@ -622,7 +622,13 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
       <Head
         go={go}
         title={head}
-        back={r.to && r.stop && stop ? stopRoute(r.stop, r) : home ? { place: 'sg', kind: 'travel' } : singapore}
+        back={
+          r.to && r.stop && stop
+            ? stopRoute(r.stop, r)
+            : home
+              ? { place: r.transit, kind: 'travel' }
+              : networkRoute(net?.region ?? 'sg')
+        }
         note={sub}
         mark={<Sign>{stop && !stop.road ? <SubwayIcon /> : <BusIcon />}</Sign>}
       />
@@ -684,13 +690,14 @@ export function TransitLinks({
   station,
 }: Pick<Shared, 'go'> & { position?: [number, number]; station?: string }) {
   const { transit: l, field } = useWords();
-  const requested = useAsked(position || station ? 'sg' : undefined, cityFiles.network);
+  const requested = useAsked(position || station ? 'sg' : undefined, cityFiles.sg.network);
   if (!requested.value) return requested.failed ? <Waiting {...requested} /> : null;
-  const { points } = requested.value;
+  const { points, region } = requested.value;
+  const route = networkRoute(region);
   if (station && Object.hasOwn(points, station))
     return (
       <nav className="chips rail-link">
-        <Go go={go} to={stopRoute(station)}>
+        <Go go={go} to={stopRoute(station, route)}>
           <SubwayIcon size={16} />
           {l.title} · {points[station].codes.join(' · ')}
         </Go>
@@ -712,7 +719,7 @@ export function TransitLinks({
       <ul className="rows">
         {show.map(({ id, p, m }) => (
           <li key={id}>
-            <Go go={go} to={stopRoute(id)}>
+            <Go go={go} to={stopRoute(id, route)}>
               <b>{title(p, field)}</b>
               <small>
                 {p.codes[0]} · {m} m
