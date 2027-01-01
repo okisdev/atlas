@@ -1,0 +1,738 @@
+[
+  {
+    "id": "airbus-a220-100",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 35, "wingspanM": 35.1, "heightM": 11.5, "fuselageWidthM": 3.5},
+    "range": {"value": 6700, "unit": "km"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Pratt & Whitney PW1500G"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "2016"},
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a220/a220-100",
+      "https://mediaassets.airbus.com/pm_38_948_948549-ba8t650gfm.pdf?fileName=a220-aircraft-characteristics-publication-acp-dec-2026.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=BCS1"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a220-300",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 38.7, "wingspanM": 35.1, "heightM": 11.5, "fuselageWidthM": 3.5},
+    "range": {"value": 6300, "unit": "km"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Pratt & Whitney PW1500G"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "2016"},
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a220/a220-300",
+      "https://mediaassets.airbus.com/pm_38_948_948549-ba8t650gfm.pdf?fileName=a220-aircraft-characteristics-publication-acp-dec-2026.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=BCS3"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a319",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 33.84, "wingspanM": 35.8, "heightM": 11.76, "fuselageWidthM": 3.95},
+    "range": {"value": 6950, "unit": "km"},
+    "cruiseSpeed": {"value": 0.79, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM56", "IAE V2500"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "1996"},
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a320-family/a319ceo",
+      "https://mediaassets.airbus.com/pm_38_916_916263-0hxcf0237y.pdf?fileName=aca31901-jul-2026-2.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A319"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a319neo",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 33.84, "wingspanM": 35.8, "heightM": 11.76, "fuselageWidthM": 3.95},
+    "range": {"value": 6850, "unit": "km"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM LEAP-1A", "Pratt & Whitney PW1100G-JM"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "2019-04"},
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a320-family/a319neo",
+      "https://mediaassets.airbus.com/pm_38_916_916263-0hxcf0237y.pdf?fileName=aca31901-jul-2026-2.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A19N"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a320",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 37.57, "wingspanM": 35.8, "heightM": 11.76, "fuselageWidthM": 3.95},
+    "range": {"value": 6200, "unit": "km"},
+    "cruiseSpeed": {"value": 0.79, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM56", "IAE V2500"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "1988"},
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a320-family/a320ceo",
+      "https://mediaassets.airbus.com/pm_38_916_916266-iujedqawwy.pdf?fileName=aca32001-jul-2026-2.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A320"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a320neo",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 37.57, "wingspanM": 35.8, "heightM": 11.76, "fuselageWidthM": 3.95},
+    "range": {"value": 6300, "unit": "km"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM LEAP-1A", "Pratt & Whitney PW1100G-JM"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "2016-01"},
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a320-family/a320neo",
+      "https://mediaassets.airbus.com/pm_38_916_916266-iujedqawwy.pdf?fileName=aca32001-jul-2026-2.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A20N"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a321",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 44.51, "wingspanM": 35.8, "heightM": 11.76, "fuselageWidthM": 3.95},
+    "range": {"value": 5950, "unit": "km"},
+    "cruiseSpeed": {"value": 0.79, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM56", "IAE V2500"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "1994"},
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a320-family/a321ceo",
+      "https://mediaassets.airbus.com/pm_38_916_916230-7u6neg4lfg.pdf?fileName=aca32101-jul-2026.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A321"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a321neo",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 44.51, "wingspanM": 35.8, "heightM": 11.76, "fuselageWidthM": 3.95},
+    "range": {"value": 7400, "unit": "km"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM LEAP-1A", "Pratt & Whitney PW1100G-JM"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "2017"},
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a320-family/a321neo",
+      "https://mediaassets.airbus.com/pm_38_916_916230-7u6neg4lfg.pdf?fileName=aca32101-jul-2026.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A21N"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a330-200",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 58.82, "wingspanM": 60.3, "heightM": 17.39, "fuselageWidthM": 5.64},
+    "range": {"value": 15094, "unit": "km"},
+    "cruiseSpeed": {"value": 0.81, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Rolls-Royce Trent 700", "GE CF6-80E1", "Pratt & Whitney PW4000"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "1998"},
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a330/a330-200",
+      "https://mediaassets.airbus.com/pm_38_947_947445-4pkcw1ooov.pdf?fileName=ac-a330-dec-2026.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A332"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a330-300",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 63.66, "wingspanM": 60.3, "heightM": 16.79, "fuselageWidthM": 5.64},
+    "range": {"value": 11750, "unit": "km"},
+    "cruiseSpeed": {"value": 0.81, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Rolls-Royce Trent 700", "GE CF6-80E1", "Pratt & Whitney PW4000"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a330/a330-300",
+      "https://mediaassets.airbus.com/pm_38_947_947445-4pkcw1ooov.pdf?fileName=ac-a330-dec-2026.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A333"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a330-800neo",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 58.36, "wingspanM": 64, "heightM": 17.39, "fuselageWidthM": 5.64},
+    "range": {"value": 15000, "unit": "km"},
+    "cruiseSpeed": {"value": 0.82, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Rolls-Royce Trent 7000"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a330/a330-800",
+      "https://mediaassets.airbus.com/pm_38_947_947445-4pkcw1ooov.pdf?fileName=ac-a330-dec-2026.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a330-900neo",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 63.69, "wingspanM": 64, "heightM": 16.79, "fuselageWidthM": 5.64},
+    "range": {"value": 13600, "unit": "km"},
+    "cruiseSpeed": {"value": 0.82, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Rolls-Royce Trent 7000"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a330/a330-900",
+      "https://mediaassets.airbus.com/pm_38_947_947445-4pkcw1ooov.pdf?fileName=ac-a330-dec-2026.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a350-1000",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 73.78, "wingspanM": 64.75, "heightM": 17.08, "fuselageWidthM": 5.94},
+    "range": {"value": 16850, "unit": "km"},
+    "cruiseSpeed": {"value": 0.85, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Rolls-Royce Trent XWB-97"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a350/a350-1000",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A35K"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a350-900",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 66.8, "wingspanM": 64.75, "heightM": 17.05, "fuselageWidthM": 5.94},
+    "range": {"value": 15750, "unit": "km"},
+    "cruiseSpeed": {"value": 0.85, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Rolls-Royce Trent XWB-84"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "sources": [
+      "https://www.aircraft.airbus.com/en/aircraft/a350/a350-900",
+      "https://www.aircraft.airbus.com/en/aircraft/a350"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "airbus-a380-800",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 72.73, "wingspanM": 79.75, "heightM": 24.1, "fuselageWidthM": 7.14},
+    "range": {"value": 14800, "unit": "km"},
+    "cruiseSpeed": {"value": 0.85, "unit": "mach"},
+    "engines": {"count": 4, "type": "turbofan", "mount": "underwing", "models": ["Rolls-Royce Trent 900", "Engine Alliance GP7200"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "decks": "double",
+    "dates": {"firstFlight": "2005-04-27", "entryIntoService": "2007-10-25"},
+    "sources": [
+      "https://www.airbus.com/en/products-services/commercial-aircraft/passenger-aircraft/a380",
+      "https://mediaassets.airbus.com/pm_38_947_947448-2ahmdopq8d.pdf?fileName=airbus-commercial-aircraft-ac-a380-dec-2026.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=A388"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "atr-42-600",
+    "category": "turboprop",
+    "dimensions": {"lengthM": 22.67, "wingspanM": 24.57, "heightM": 7.59},
+    "range": {"value": 1383, "unit": "km"},
+    "cruiseSpeed": {"value": 535, "unit": "km/h"},
+    "engines": {"count": 2, "type": "turboprop", "mount": "wing", "models": ["Pratt & Whitney Canada PW127M", "Pratt & Whitney Canada PW127XT-M"]},
+    "wingPosition": "high",
+    "tail": "t-tail",
+    "dates": {"firstFlight": "2010-03-04"},
+    "sources": [
+      "https://www.atr-aircraft.com/regional-mobility/regional-aircraft/atr-42-600/",
+      "https://www.atr-aircraft.com/wp-content/uploads/2023/04/260611-Digital-42_600Brochure3.pdf",
+      "https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_42-600.pdf",
+      "https://www.atr-aircraft.com/innovation/a-history-of-innovation/"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "atr-72-600",
+    "category": "turboprop",
+    "dimensions": {"lengthM": 27.17, "wingspanM": 27.05, "heightM": 7.65},
+    "range": {"value": 1341, "unit": "km"},
+    "cruiseSpeed": {"value": 500, "unit": "km/h"},
+    "engines": {"count": 2, "type": "turboprop", "mount": "wing", "models": ["Pratt & Whitney Canada PW127M", "Pratt & Whitney Canada PW127XT-M"]},
+    "wingPosition": "high",
+    "tail": "t-tail",
+    "dates": {"firstFlight": "2009-07-24"},
+    "sources": [
+      "https://www.atr-aircraft.com/regional-mobility/regional-aircraft/atr-72-600/",
+      "https://www.atr-aircraft.com/wp-content/uploads/2026/11/260611-Digital-72_600Brochure-3.pdf",
+      "https://www.atr-aircraft.com/wp-content/uploads/2020/07/Factsheets_-_ATR_72-600.pdf",
+      "https://www.atr-aircraft.com/innovation/a-history-of-innovation/"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-737-700",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 33.63, "wingspanM": 35.79, "heightM": 12.55, "fuselageWidthM": 3.76},
+    "range": {"value": 5370, "unit": "km"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM56-7B"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "1997-02-09", "entryIntoService": "1997"},
+    "sources": [
+      "https://www.boeing.com/commercial/737ng",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B737"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-737-800",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 39.47, "wingspanM": 35.79, "heightM": 12.55, "fuselageWidthM": 3.76},
+    "range": {"value": 5190, "unit": "km"},
+    "cruiseSpeed": {"value": 0.79, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM56-7B"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "1998"},
+    "sources": [
+      "https://www.boeing.com/commercial/737ng",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B738"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-737-900",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 42.11, "wingspanM": 35.79, "heightM": 12.55, "fuselageWidthM": 3.76},
+    "range": {"value": 5000, "unit": "km"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM56-7B"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "2001"},
+    "sources": [
+      "https://www.boeing.com/commercial/737ng",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737NG_REV_C.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B739"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-737-max-10",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 43.79, "wingspanM": 35.92, "heightM": 12.29, "fuselageWidthM": 3.76},
+    "range": {"value": 5740, "unit": "km"},
+    "cruiseSpeed": {"value": 0.79, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM LEAP-1B"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2021-06-18"},
+    "sources": [
+      "https://www.boeing.com/commercial/737max",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B3XM"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-737-max-7",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 35.56, "wingspanM": 35.92, "heightM": 12.29, "fuselageWidthM": 3.76},
+    "range": {"value": 7040, "unit": "km"},
+    "cruiseSpeed": {"value": 0.79, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM LEAP-1B"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2018-03-16"},
+    "sources": [
+      "https://www.boeing.com/commercial/737max",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B37M"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-737-max-8",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 39.47, "wingspanM": 35.92, "heightM": 12.29, "fuselageWidthM": 3.76},
+    "range": {"value": 6480, "unit": "km"},
+    "cruiseSpeed": {"value": 0.79, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM LEAP-1B"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2016-01-29", "entryIntoService": "2017-05"},
+    "sources": [
+      "https://www.boeing.com/commercial/737max",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B38M"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-737-max-9",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 42.11, "wingspanM": 35.92, "heightM": 12.29, "fuselageWidthM": 3.76},
+    "range": {"value": 6110, "unit": "km"},
+    "cruiseSpeed": {"value": 0.79, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["CFM LEAP-1B"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2017-04-13"},
+    "sources": [
+      "https://www.boeing.com/commercial/737max",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/737MAX_RevK.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B39M"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-747-400",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 70.67, "wingspanM": 64.44, "heightM": 19.4, "fuselageWidthM": 6.5},
+    "range": {"value": 13450, "unit": "km"},
+    "cruiseSpeed": {"value": 0.85, "unit": "mach"},
+    "engines": {"count": 4, "type": "turbofan", "mount": "underwing", "models": ["Pratt & Whitney PW4000", "GE CF6-80C2", "Rolls-Royce RB211-524"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "decks": "partial-double",
+    "dates": {"entryIntoService": "1989"},
+    "sources": [
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-400_Rev_F.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B744"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-747-8",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 76.25, "wingspanM": 68.4, "heightM": 19.4, "fuselageWidthM": 6.5},
+    "range": {"value": 14815, "unit": "km"},
+    "cruiseSpeed": {"value": 0.855, "unit": "mach"},
+    "engines": {"count": 4, "type": "turbofan", "mount": "underwing", "models": ["GE GEnx-2B67"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "decks": "partial-double",
+    "dates": {"firstFlight": "2011-03-20", "entryIntoService": "2012"},
+    "sources": [
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/747-8_Rev_E.pdf",
+      "https://boeing.mediaroom.com/2005-11-14-Boeing-Launches-New-747-8-Family",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B748"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-757-200",
+    "category": "narrow-body",
+    "dimensions": {"lengthM": 47.32, "wingspanM": 38.05, "heightM": 13.56, "fuselageWidthM": 3.76},
+    "range": {"value": 7222, "unit": "km"},
+    "cruiseSpeed": {"value": 0.8, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Rolls-Royce RB211-535", "Pratt & Whitney PW2000"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "1982-02-19", "entryIntoService": "1983"},
+    "sources": [
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/757_Rev_H.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf",
+      "https://www.delta.com/us/en/aircraft/boeing/757-200",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B752"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-767-300",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 54.94, "wingspanM": 47.57, "heightM": 15.85, "fuselageWidthM": 5.03},
+    "range": {"value": 6105, "unit": "nm"},
+    "cruiseSpeed": {"value": 0.8, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE CF6-80C2", "Pratt & Whitney PW4000", "Rolls-Royce RB211-524"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"entryIntoService": "1986"},
+    "sources": [
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/767_REV_K.pdf",
+      "https://www.boeing.com/commercial/767",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B763"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-777-200",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 63.73, "wingspanM": 60.93, "heightM": 18.5, "fuselageWidthM": 6.2},
+    "range": {"value": 13890, "unit": "km"},
+    "cruiseSpeed": {"value": 0.84, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE90", "Pratt & Whitney PW4000", "Rolls-Royce Trent 800"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "1994-06-12", "entryIntoService": "1995-06"},
+    "sources": [
+      "https://www.boeing.com/commercial/777",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200-200ER-300_Rev_E.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-777-200lr",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 63.73, "wingspanM": 64.8, "heightM": 18.6, "fuselageWidthM": 6.2},
+    "range": {"value": 15740, "unit": "km"},
+    "cruiseSpeed": {"value": 0.84, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE90-110B1", "GE90-115B"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2005-03-08", "entryIntoService": "2006"},
+    "sources": [
+      "https://www.boeing.com/commercial/777",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200LR-300ER-F_Rev_G.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=B77L"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-777-300er",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 73.86, "wingspanM": 64.8, "heightM": 18.5, "fuselageWidthM": 6.2},
+    "range": {"value": 13890, "unit": "km"},
+    "cruiseSpeed": {"value": 0.84, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE90-115B"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2003-02-24"},
+    "sources": [
+      "https://www.boeing.com/commercial/777",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/777-200LR-300ER-F_Rev_G.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-787-10",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 68.3, "wingspanM": 60.12, "heightM": 17.02, "fuselageWidthM": 5.77},
+    "range": {"value": 13890, "unit": "km"},
+    "cruiseSpeed": {"value": 0.85, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE GEnx-1B", "Rolls-Royce Trent 1000"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2017-03-31"},
+    "sources": [
+      "https://www.boeing.com/commercial/787",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/787_ACAP_Rev_Q.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-787-8",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 56.72, "wingspanM": 60.12, "heightM": 16.92, "fuselageWidthM": 5.77},
+    "range": {"value": 14820, "unit": "km"},
+    "cruiseSpeed": {"value": 0.85, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE GEnx-1B", "Rolls-Royce Trent 1000"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2009-12-15"},
+    "sources": [
+      "https://www.boeing.com/commercial/787",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/787_ACAP_Rev_Q.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "boeing-787-9",
+    "category": "wide-body",
+    "dimensions": {"lengthM": 62.81, "wingspanM": 60.12, "heightM": 17.02, "fuselageWidthM": 5.77},
+    "range": {"value": 15370, "unit": "km"},
+    "cruiseSpeed": {"value": 0.85, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE GEnx-1B", "Rolls-Royce Trent 1000"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2013-09-17"},
+    "sources": [
+      "https://www.boeing.com/commercial/787",
+      "https://www.boeing.com/content/dam/boeing/v2/airports/acaps/787_ACAP_Rev_Q.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing-Chronology.pdf",
+      "https://www.boeing.com/content/dam/boeing/v2/company/history/pdf/Boeing_Products.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bombardier-crj700",
+    "category": "regional-jet",
+    "dimensions": {"lengthM": 32.3, "wingspanM": 23.24, "heightM": 7.57},
+    "range": {"value": 2593, "unit": "km"},
+    "cruiseSpeed": {"value": 0.77, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "rear", "models": ["GE CF34-8C"]},
+    "wingPosition": "low",
+    "tail": "t-tail",
+    "dates": {"entryIntoService": "2001"},
+    "sources": [
+      "https://www.delta.com/us/en/aircraft/bombardier/crj-700",
+      "https://www.geaerospace.com/commercial/aircraft-engines/cf34",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=CRJ7"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "bombardier-crj900",
+    "category": "regional-jet",
+    "dimensions": {"lengthM": 36.2, "wingspanM": 24.9, "heightM": 7.5},
+    "range": {"value": 2871, "unit": "km"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "rear", "models": ["GE CF34-8C5"]},
+    "wingPosition": "low",
+    "tail": "t-tail",
+    "sources": [
+      "https://www.delta.com/us/en/aircraft/bombardier/crj-900",
+      "https://www.geaerospace.com/commercial/aircraft-engines/cf34",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=CRJ9"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "de-havilland-canada-dash-8-400",
+    "category": "turboprop",
+    "dimensions": {"lengthM": 32.83, "wingspanM": 28.42, "heightM": 8.34},
+    "range": {"value": 1596, "unit": "km"},
+    "cruiseSpeed": {"value": 667, "unit": "km/h"},
+    "engines": {"count": 2, "type": "turboprop", "mount": "wing", "models": ["Pratt & Whitney Canada PW150A"]},
+    "wingPosition": "high",
+    "tail": "t-tail",
+    "sources": [
+      "https://dehavilland.com/wp-content/uploads/2026/07/DHC_Dash8_Spec-Sheet_v11_Digital.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "embraer-e170",
+    "category": "regional-jet",
+    "dimensions": {"lengthM": 29.9, "wingspanM": 26, "heightM": 9.85},
+    "range": {"value": 2100, "unit": "nm"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE CF34-8E"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2002-02-19", "entryIntoService": "2004-03"},
+    "sources": [
+      "https://www.delta.com/us/en/aircraft/embraer/erj-170",
+      "https://www.embraer.com/historical-center-history-of-embraer/en/",
+      "https://www.geaerospace.com/commercial/aircraft-engines/cf34",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=E170"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "embraer-e175-long-wing",
+    "category": "regional-jet",
+    "dimensions": {"lengthM": 31.68, "wingspanM": 28.65, "heightM": 9.83},
+    "range": {"value": 4074, "unit": "km"},
+    "cruiseSpeed": {"value": 0.82, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE CF34-8E"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2003-06-14"},
+    "sources": [
+      "https://www.embraer.com/media/5hun3qcb/e175_spec.pdf",
+      "https://www.delta.com/us/en/aircraft/embraer/erj-175",
+      "https://www.embraer.com/historical-center-history-of-embraer/en/",
+      "https://www.geaerospace.com/commercial/aircraft-engines/cf34"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "embraer-e190",
+    "category": "regional-jet",
+    "dimensions": {"lengthM": 36.2, "wingspanM": 28.7, "heightM": 10.6},
+    "range": {"value": 2400, "unit": "nm"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE CF34-10E"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2004-03-12", "entryIntoService": "2005-11-08"},
+    "sources": [
+      "https://www.embraer.com/historical-center-history-of-embraer/en/",
+      "https://www.geaerospace.com/commercial/aircraft-engines/cf34",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=E190"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "embraer-e190-e2",
+    "category": "regional-jet",
+    "dimensions": {"lengthM": 36.24, "wingspanM": 33.72, "heightM": 10.95, "fuselageWidthM": 3.01},
+    "range": {"value": 5463, "unit": "km"},
+    "cruiseSpeed": {"value": 0.82, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Pratt & Whitney PW1900G"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2016-05-23"},
+    "sources": [
+      "https://www.embraer.com/media/e5whgknk/e190-e2_spec.pdf",
+      "https://www.embraer.com/media/vmsjxvk5/e-jets-e2_apm_e-jetse2.pdf",
+      "https://www.embraer.com/historical-center-history-of-embraer/en/"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "embraer-e195",
+    "category": "regional-jet",
+    "dimensions": {"lengthM": 38.65, "wingspanM": 28.7, "heightM": 10.55},
+    "range": {"value": 2300, "unit": "nm"},
+    "cruiseSpeed": {"value": 0.78, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["GE CF34-10E"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2004-12-07"},
+    "sources": [
+      "https://www.embraer.com/historical-center-history-of-embraer/en/",
+      "https://www.geaerospace.com/commercial/aircraft-engines/cf34",
+      "https://learningzone.eurocontrol.int/ilp/customs/ATCPFDB/details.aspx?ICAO=E195"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "embraer-e195-e2",
+    "category": "regional-jet",
+    "dimensions": {"lengthM": 41.6, "wingspanM": 35.12, "heightM": 10.78, "fuselageWidthM": 3.01},
+    "range": {"value": 5556, "unit": "km"},
+    "cruiseSpeed": {"value": 0.82, "unit": "mach"},
+    "engines": {"count": 2, "type": "turbofan", "mount": "underwing", "models": ["Pratt & Whitney PW1900G"]},
+    "wingPosition": "low",
+    "tail": "conventional",
+    "dates": {"firstFlight": "2017-03-29"},
+    "sources": [
+      "https://www.embraer.com/media/ue1bdfnq/e195-e2-spec-1.pdf",
+      "https://www.embraer.com/media/vmsjxvk5/e-jets-e2_apm_e-jetse2.pdf",
+      "https://www.embraer.com/historical-center-history-of-embraer/en/"
+    ],
+    "checked": "2026-12-30"
+  }
+]

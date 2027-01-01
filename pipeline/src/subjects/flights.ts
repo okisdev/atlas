@@ -25,6 +25,10 @@ const flightKeys = [
 ];
 
 export const flightSources = {
+  kr: {
+    dateBasis: 'departure',
+    sources: ['https://www.data.go.kr/data/15003087/fileData.do', 'https://www.data.go.kr/data/15043890/fileData.do'],
+  },
   hk: { dateBasis: 'airport', airport: 'HKG', sources: ['https://data.gov.hk/en-data/dataset/aahk-team1-flight-info'] },
   tw: { dateBasis: 'departure', sources: ['https://data.gov.tw/dataset/9973'] },
   tpe: { dateBasis: 'departure', sources: ['https://data.gov.tw/dataset/177643', 'https://data.gov.tw/dataset/7869'] },
@@ -53,7 +57,7 @@ export function checkFeed(feed: FlightFeed, source: string, directory: FlightDir
     !keys(feed, ['source', 'start', 'end', 'flights', 'dateBasis', 'airport', 'checked', 'sources', 'coverage'], where)
   )
     return;
-  if (!['hk', 'tw', 'tpe', 'us'].includes(source) || feed.source !== source) fail(`${where}: invalid source`);
+  if (!Object.hasOwn(flightSources, source) || feed.source !== source) fail(`${where}: invalid source`);
   if (!isDate(feed.start) || !isDate(feed.end) || feed.start > feed.end) fail(`${where}: invalid coverage`);
   if (!Array.isArray(feed.flights) || !feed.flights.length) return fail(`${where}: no flights`);
   const holders = new Map(directory?.airlines.map((r) => [r.id + ' ' + r.region, r]));
@@ -61,7 +65,26 @@ export function checkFeed(feed: FlightFeed, source: string, directory: FlightDir
   const seen = new Set<string>();
   for (const [i, item] of feed.flights.entries()) {
     const row = where + ' ' + (i + 1);
-    if (!keys(item, source === 'us' ? [...legKeys, 'count'] : flightKeys, row)) continue;
+    if (
+      !keys(
+        item,
+        source === 'us'
+          ? [
+              ...legKeys,
+              'count',
+              'seats',
+              'departuresScheduled',
+              'passengers',
+              'averageSeats',
+              'averagePassengers',
+              'loadFactor',
+              'aircraftMix',
+            ]
+          : flightKeys,
+        row,
+      )
+    )
+      continue;
     const { from, to, id, region } = item;
     const airline = holders.get(id + ' ' + region);
     if (typeof id !== 'string' || typeof region !== 'string' || (directory && (!airline || airline.cargo)))
@@ -82,6 +105,49 @@ export function checkFeed(feed: FlightFeed, source: string, directory: FlightDir
       fail(row + ': airport code outside its assignment');
     if (source === 'us') {
       if (!('count' in item) || !Number.isSafeInteger(item.count) || item.count < 1) fail(`${row}: invalid count`);
+      else {
+        const {
+          count,
+          departuresScheduled,
+          seats,
+          passengers,
+          loadFactor,
+          averageSeats,
+          averagePassengers,
+          aircraftMix,
+        } = item;
+        for (const value of [seats, departuresScheduled, passengers])
+          if (value !== undefined && (!Number.isSafeInteger(value) || value < 0))
+            fail(row + ': invalid traffic totals');
+        if (seats === 0 || departuresScheduled === 0) fail(row + ': missing capacity');
+        if (
+          loadFactor !== undefined &&
+          (!seats ||
+            passengers === undefined ||
+            passengers > seats ||
+            loadFactor !== Number((passengers / seats).toFixed(4)))
+        )
+          fail(row + ': invalid passenger load factor');
+        if (averageSeats !== undefined && (!seats || averageSeats !== Number((seats / count).toFixed(1))))
+          fail(row + ': invalid average seats');
+        if (
+          averagePassengers !== undefined &&
+          (passengers === undefined || averagePassengers !== Number((passengers / count).toFixed(1)))
+        )
+          fail(row + ': invalid average passengers');
+        if (
+          aircraftMix !== undefined &&
+          (!aircraftMix ||
+            typeof aircraftMix !== 'object' ||
+            Array.isArray(aircraftMix) ||
+            !Object.keys(aircraftMix).length ||
+            Object.entries(aircraftMix).some(
+              ([type, n]) => !/^\d{3}$/.test(type) || type === '000' || !Number.isSafeInteger(n) || n <= 0,
+            ) ||
+            Object.values(aircraftMix).reduce((a, b) => a + b, 0) > count)
+        )
+          fail(row + ': invalid aircraft mix');
+      }
       continue;
     }
     if (!('number' in item)) {

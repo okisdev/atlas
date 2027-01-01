@@ -1,0 +1,807 @@
+[
+  {
+    "id": "air-new-zealand-airbus-a320",
+    "airline": "air-new-zealand",
+    "aircraftType": "airbus-a320",
+    "fleet": {
+      "asOf": "2026-04-30",
+      "total": 17
+    },
+    "versions": [
+      {
+        "name": "Domestic",
+        "seats": 171,
+        "seatMap": "https://www.airnewzealand.com/seat-map-airbus-a320-171d",
+        "cabins": [
+          {"class": "economy", "seats": 171, "layout": "3-3", "pitchInches": [30, 33], "lieFlat": false}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.airnewzealand.com/seat-map-airbus-a320-171d",
+      "https://www.airnewzealand.com/fleet"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-new-zealand-airbus-a320neo",
+    "airline": "air-new-zealand",
+    "aircraftType": "airbus-a320neo",
+    "versions": [
+      {
+        "name": "International",
+        "seats": 165,
+        "seatMap": "https://www.airnewzealand.com/seat-map-airbus-a320neo-165i",
+        "cabins": [
+          {"class": "economy", "seats": 165, "layout": "3-3", "pitchInches": [29, 34], "lieFlat": false, "amenities": ["10″ screen", "USB-C"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.airnewzealand.com/seat-map-airbus-a320neo-165i"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-new-zealand-airbus-a321neo",
+    "airline": "air-new-zealand",
+    "aircraftType": "airbus-a321neo",
+    "versions": [
+      {
+        "name": "International",
+        "seats": 214,
+        "seatMap": "https://www.airnewzealand.com/seat-map-airbus-a321neo-214i",
+        "cabins": [
+          {"class": "economy", "seats": 214, "layout": "3-3", "pitchInches": [29, 33], "lieFlat": false, "amenities": ["10″ screen", "USB-C"]}
+        ]
+      },
+      {
+        "name": "Domestic",
+        "seats": 217,
+        "seatMap": "https://www.airnewzealand.com/seat-map-airbus-a321neo-217d",
+        "cabins": [
+          {"class": "economy", "seats": 217, "layout": "3-3", "pitchInches": [29, 33], "lieFlat": false}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.airnewzealand.com/seat-map-airbus-a321neo-214i",
+      "https://www.airnewzealand.com/seat-map-airbus-a321neo-217d"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-new-zealand-atr-72-600",
+    "airline": "air-new-zealand",
+    "aircraftType": "atr-72-600",
+    "fleet": {
+      "asOf": "2026-04-30",
+      "total": 31,
+      "onOrder": 0
+    },
+    "versions": [
+      {
+        "name": "ATR 72",
+        "seats": 68,
+        "seatMap": "https://www.airnewzealand.com/seat-map-aerospatiale-atr72",
+        "cabins": [
+          {"class": "economy", "seats": 68, "layout": "2-2", "pitchInches": 30, "lieFlat": false}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.airnewzealand.com/seat-map-aerospatiale-atr72",
+      "https://www.airnewzealand.com/fleet"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-new-zealand-boeing-777-300er",
+    "airline": "air-new-zealand",
+    "aircraftType": "boeing-777-300er",
+    "fleet": {
+      "asOf": "2026-04-30",
+      "total": 10
+    },
+    "versions": [
+      {
+        "name": "777-300ER",
+        "seats": 342,
+        "seatMap": "https://www.airnewzealand.com/seat-map-boeing-777-300",
+        "cabins": [
+          {"class": "business", "name": "Business Premier", "seats": 44, "layout": "1-2-1", "lieFlat": true, "amenities": ["11″ screen", "AC power", "USB", "Memory foam mattress"]},
+          {"class": "premium-economy", "seats": 54, "layout": "2-4-2", "pitchInches": [41, 42], "lieFlat": false, "amenities": ["11″ screen", "AC power", "USB", "Adjustable headrest"]},
+          {"class": "economy", "seats": 244, "layout": "3-4-3", "pitchInches": [31, 35], "lieFlat": false, "amenities": ["9″ screen", "AC power", "USB", "Skycouch on selected rows"]}
+        ]
+      },
+      {
+        "name": "777-367ER",
+        "seats": 294,
+        "seatMap": "https://www.airnewzealand.com/seat-map-boeing-777-367",
+        "cabins": [
+          {"class": "business", "name": "Business Premier Preferred", "seats": 6, "layout": "1-1-1", "lieFlat": true, "amenities": ["Guest seat", "AC power", "USB-A"]},
+          {"class": "business", "name": "Business Premier", "seats": 53, "layout": "1-2-1", "lieFlat": true, "amenities": ["Adjustable lumbar support", "AC power", "USB-A"]},
+          {"class": "premium-economy", "seats": 34, "layout": "2-4-2", "pitchInches": [41, 42], "lieFlat": false, "amenities": ["Adjustable headrest", "AC power", "USB-A"]},
+          {"class": "economy", "seats": 201, "layout": "3-4-3", "pitchInches": [31, 32], "lieFlat": false, "amenities": ["11.6″ screen", "Adjustable headrest"]}
+        ]
+      },
+      {
+        "name": "777-367ER V2",
+        "seats": 368,
+        "seatMap": "https://www.airnewzealand.com/seat-map-boeing-777-367-v2",
+        "cabins": [
+          {"class": "business", "name": "Business Premier", "seats": 40, "layout": "1-2-1", "lieFlat": true, "amenities": ["Adjustable lumbar support", "AC power", "USB-A"]},
+          {"class": "premium-economy", "seats": 32, "layout": "2-4-2", "pitchInches": [39, 40], "lieFlat": false, "amenities": ["Adjustable headrest", "AC power", "USB-A"]},
+          {"class": "economy", "seats": 296, "layout": "3-4-3", "pitchInches": [31, 32], "lieFlat": false, "amenities": ["11.6″ screen", "Adjustable headrest"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.airnewzealand.com/seat-map-boeing-777-300",
+      "https://www.airnewzealand.com/seat-map-boeing-777-367",
+      "https://www.airnewzealand.com/seat-map-boeing-777-367-v2",
+      "https://www.airnewzealand.com/fleet",
+      "https://www.airnewzealand.com/long-haul-business-premier",
+      "https://www.airnewzealand.com/long-haul-premium-economy",
+      "https://www.airnewzealand.com/long-haul-economy"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-new-zealand-boeing-787-9",
+    "airline": "air-new-zealand",
+    "aircraftType": "boeing-787-9",
+    "versions": [
+      {
+        "name": "787-9",
+        "seats": 302,
+        "seatMap": "https://www.airnewzealand.com/seat-map-boeing-787-9",
+        "cabins": [
+          {"class": "business", "name": "Business Premier", "seats": 18, "layout": "1-1-1", "lieFlat": true, "amenities": ["11″ screen", "AC power", "USB", "Memory foam mattress"]},
+          {"class": "premium-economy", "seats": 21, "layout": "2-3-2", "pitchInches": 41, "lieFlat": false, "amenities": ["11″ screen", "AC power", "USB", "Adjustable headrest"]},
+          {"class": "economy", "seats": 263, "layout": "3-3-3", "pitchInches": [31, 33], "lieFlat": false, "amenities": ["9″ screen", "AC power", "USB", "Skycouch on selected rows"]}
+        ]
+      },
+      {
+        "name": "787-9 V2",
+        "seats": 275,
+        "seatMap": "https://www.airnewzealand.com/seat-map-boeing-787-9-2",
+        "cabins": [
+          {"class": "business", "name": "Business Premier", "seats": 27, "layout": "1-1-1", "lieFlat": true, "amenities": ["11″ screen", "AC power", "USB", "Memory foam mattress"]},
+          {"class": "premium-economy", "seats": 33, "layout": "2-3-2", "pitchInches": [41, 42], "lieFlat": false, "amenities": ["11″ screen", "AC power", "USB", "Adjustable headrest"]},
+          {"class": "economy", "seats": 215, "layout": "3-3-3", "pitchInches": [31, 33], "lieFlat": false, "amenities": ["9″ screen", "AC power", "USB", "Skycouch on selected rows"]}
+        ]
+      },
+      {
+        "name": "787-9 V3",
+        "seats": 219,
+        "seatMap": "https://www.airnewzealand.com/seat-map-boeing-787-9-3",
+        "cabins": [
+          {"class": "business", "name": "Business Premier Luxe", "seats": 8, "layout": "1-2-1", "lieFlat": true, "amenities": ["Sliding door", "Guest seat", "Wireless charging", "USB-C"]},
+          {"class": "business", "name": "Business Premier", "seats": 34, "layout": "1-2-1", "lieFlat": true, "amenities": ["Wireless charging", "Bluetooth audio", "USB-C", "Memory foam mattress"]},
+          {"class": "premium-economy", "seats": 52, "layout": "2-3-2", "pitchInches": 41, "lieFlat": false, "amenities": ["Fixed shell", "Winged headrest", "AC power", "USB-A"]},
+          {"class": "economy", "seats": 125, "layout": "3-3-3", "pitchInches": [31, 32], "lieFlat": false, "amenities": ["13.3″ screen", "USB-A", "USB-C", "Bluetooth audio", "Skycouch on selected rows"]}
+        ]
+      },
+      {
+        "name": "787-9 V4",
+        "seats": 272,
+        "seatMap": "https://www.airnewzealand.com/seat-map-boeing-787-9-4",
+        "cabins": [
+          {"class": "business", "name": "Business Premier Luxe", "seats": 4, "layout": "1-2-1", "lieFlat": true, "amenities": ["Sliding door", "Guest seat", "Wireless charging", "USB-C"]},
+          {"class": "business", "name": "Business Premier", "seats": 22, "layout": "1-2-1", "lieFlat": true, "amenities": ["Wireless charging", "Bluetooth audio", "USB-C", "Memory foam mattress"]},
+          {"class": "premium-economy", "seats": 33, "layout": "2-3-2", "pitchInches": [41, 42], "widthInches": 18.9, "lieFlat": false, "amenities": ["15.3″ screen", "Bluetooth audio", "USB-A", "USB-C", "AC power", "Leg rest"]},
+          {"class": "economy", "seats": 213, "layout": "3-3-3", "pitchInches": [31, 33], "lieFlat": false, "amenities": ["13.3″ screen", "USB-A", "USB-C", "Bluetooth audio", "Skycouch on selected rows"]}
+        ]
+      },
+      {
+        "name": "787-9 V5",
+        "seats": 214,
+        "seatMap": "https://www.airnewzealand.com/seat-map-boeing-787-9-5",
+        "cabins": [
+          {"class": "business", "name": "Business Premier Luxe", "seats": 8, "layout": "1-2-1", "lieFlat": true, "amenities": ["Sliding door", "Guest seat", "Wireless charging", "USB-C"]},
+          {"class": "business", "name": "Business Premier", "seats": 34, "layout": "1-2-1", "lieFlat": true, "amenities": ["Wireless charging", "Bluetooth audio", "USB-C", "Memory foam mattress"]},
+          {"class": "premium-economy", "seats": 52, "layout": "2-3-2", "pitchInches": 41, "lieFlat": false, "amenities": ["Fixed shell", "Winged headrest", "AC power", "USB-A"]},
+          {"class": "economy", "seats": 120, "layout": "3-3-3", "pitchInches": [31, 32], "lieFlat": false, "amenities": ["13.3″ screen", "USB-A", "USB-C", "Bluetooth audio", "Skycouch on selected rows", "Skynest on selected flights"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.airnewzealand.com/seat-map-boeing-787-9",
+      "https://www.airnewzealand.com/seat-map-boeing-787-9-2",
+      "https://www.airnewzealand.com/seat-map-boeing-787-9-3",
+      "https://www.airnewzealand.com/seat-map-boeing-787-9-4",
+      "https://www.airnewzealand.com/seat-map-boeing-787-9-5",
+      "https://www.airnewzealand.com/long-haul-business-premier",
+      "https://www.airnewzealand.com/long-haul-premium-economy",
+      "https://www.airnewzealand.com/long-haul-economy"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "air-new-zealand-de-havilland-canada-dash-8-300",
+    "airline": "air-new-zealand",
+    "aircraftType": "de-havilland-canada-dash-8-300",
+    "fleet": {
+      "asOf": "2026-04-30",
+      "total": 23
+    },
+    "versions": [
+      {
+        "name": "Q300",
+        "seats": 50,
+        "seatMap": "https://www.airnewzealand.com/seat-map-de-havilland-q300",
+        "cabins": [
+          {"class": "economy", "seats": 50, "layout": "2-2", "pitchInches": [30, 33], "lieFlat": false}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.airnewzealand.com/seat-map-de-havilland-q300",
+      "https://www.airnewzealand.com/fleet"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "cathay-pacific-airbus-a321neo",
+    "airline": "cathay-pacific",
+    "aircraftType": "airbus-a321neo",
+    "fleet": {
+      "asOf": "2026-06-30",
+      "total": 16,
+      "onOrder": 8,
+      "note": "Aircraft on order may be reallocated between Cathay Pacific and HK Express."
+    },
+    "versions": [
+      {
+        "name": "32P",
+        "seats": 195,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-a320/CX-A321neo-32P-fleet.png",
+        "cabins": [
+          {"class": "business", "seats": 12, "layout": "2-2", "lieFlat": false, "amenities": ["15.6″ screen", "Calf rest", "Privacy divider", "Noise cancelling headphones"]},
+          {"class": "economy", "seats": 183, "layout": "3-3", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      },
+      {
+        "name": "32Q",
+        "seats": 202,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-a320/CX-A321neo-32Q-fleet.png",
+        "cabins": [
+          {"class": "business", "seats": 12, "layout": "2-2", "lieFlat": false, "amenities": ["15.6″ screen", "Calf rest", "Privacy divider", "Noise cancelling headphones"]},
+          {"class": "economy", "seats": 190, "layout": "3-3", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.cathaypacific.com/cx/en_HK/flying-with-us/aircraft-and-fleet/airbus-a320/a321neo.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/business-class.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/economy-class.html",
+      "https://www.cathaypacific.com/content/dam/cx/about-us/investor-relations/interim-annual-reports/en/2026_cx_interim_report_en.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "cathay-pacific-airbus-a330-300",
+    "airline": "cathay-pacific",
+    "aircraftType": "airbus-a330-300",
+    "fleet": {
+      "asOf": "2026-06-30",
+      "total": 43,
+      "onOrder": 0
+    },
+    "versions": [
+      {
+        "name": "33K",
+        "seats": 251,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-industrie-330-300--333/CX_A330-300_33K_2026.png",
+        "cabins": [
+          {"class": "business", "seats": 39, "layout": "1-2-1", "lieFlat": true, "amenities": ["Direct aisle access"]},
+          {"class": "premium-economy", "seats": 21, "layout": "2-3-2", "lieFlat": false, "amenities": ["Calf rest", "Footrest", "USB", "Power outlet"]},
+          {"class": "economy", "seats": 191, "layout": "2-4-2", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      },
+      {
+        "name": "33E",
+        "seats": 262,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-industrie-330-300--333/CX_A330_300_33E_2026.png",
+        "cabins": [
+          {"class": "business", "seats": 39, "layout": "1-2-1", "lieFlat": true, "amenities": ["Direct aisle access"]},
+          {"class": "economy", "seats": 223, "layout": "2-4-2", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      },
+      {
+        "name": "33J",
+        "seats": 293,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-industrie-330-300--333/CX-A330-300-33J-2026.png",
+        "cabins": [
+          {"class": "business", "seats": 28, "layout": "1-2-1", "lieFlat": true, "amenities": ["Direct aisle access"]},
+          {"class": "economy", "seats": 265, "layout": "2-4-2", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      },
+      {
+        "name": "33P",
+        "seats": 317,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-industrie-330-300--333/CX_A330_300_33P_type_2_2026.png",
+        "cabins": [
+          {"class": "business", "seats": 24, "layout": "2-2-2", "lieFlat": false},
+          {"class": "economy", "seats": 293, "layout": "2-4-2", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      },
+      {
+        "name": "33B",
+        "seats": 307,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-industrie-330-300--333/CX_A330_300_33B_2026.png",
+        "cabins": [
+          {"class": "business", "seats": 42, "layout": "2-2-2", "lieFlat": false},
+          {"class": "economy", "seats": 265, "layout": "2-4-2", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      },
+      {
+        "name": "33A",
+        "seats": 280,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-industrie-330-300--333/CX_A330_300_33A_2026.png",
+        "cabins": [
+          {"class": "business", "name": "Business flat beds", "seats": 8, "layout": "1-2-1", "lieFlat": true, "amenities": ["Direct aisle access"]},
+          {"class": "business", "name": "Business recliners", "seats": 42, "layout": "2-2-2", "lieFlat": false},
+          {"class": "economy", "seats": 230, "layout": "2-4-2", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.cathaypacific.com/cx/en_HK/flying-with-us/aircraft-and-fleet/airbus-a330/a330.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/premium-economy-class.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/economy-class.html",
+      "https://www.cathaypacific.com/content/dam/cx/about-us/investor-relations/interim-annual-reports/en/2026_cx_interim_report_en.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "cathay-pacific-airbus-a350-900",
+    "airline": "cathay-pacific",
+    "aircraftType": "airbus-a350-900",
+    "fleet": {
+      "asOf": "2026-06-30",
+      "total": 30,
+      "onOrder": 0
+    },
+    "versions": [
+      {
+        "name": "35G",
+        "seats": 280,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-350-900/CX_A350_900_35G_2026.png",
+        "cabins": [
+          {"class": "business", "seats": 38, "layout": "1-2-1", "lieFlat": true, "amenities": ["Adjustable lighting", "Power outlet"]},
+          {"class": "premium-economy", "seats": 28, "layout": "2-4-2", "lieFlat": false, "amenities": ["Calf rest", "Footrest", "USB", "Power outlet"]},
+          {"class": "economy", "seats": 214, "layout": "3-3-3", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.cathaypacific.com/cx/en_HK/flying-with-us/aircraft-and-fleet/airbus-a350/900.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/business-class.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/premium-economy-class.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/economy-class.html",
+      "https://www.cathaypacific.com/content/dam/cx/about-us/investor-relations/interim-annual-reports/en/2026_cx_interim_report_en.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "cathay-pacific-airbus-a350-1000",
+    "airline": "cathay-pacific",
+    "aircraftType": "airbus-a350-1000",
+    "fleet": {
+      "asOf": "2026-06-30",
+      "total": 18,
+      "onOrder": 0
+    },
+    "versions": [
+      {
+        "name": "35J",
+        "seats": 334,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/airbus-a350-1000/seatmap-a350-1000-35J_2026.png",
+        "cabins": [
+          {"class": "business", "seats": 46, "layout": "1-2-1", "lieFlat": true, "amenities": ["Adjustable lighting", "Power outlet"]},
+          {"class": "premium-economy", "seats": 32, "layout": "2-4-2", "lieFlat": false, "amenities": ["Calf rest", "Footrest", "USB", "Power outlet"]},
+          {"class": "economy", "seats": 256, "layout": "3-3-3", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.cathaypacific.com/cx/en_HK/flying-with-us/aircraft-and-fleet/airbus-a350/1000.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/business-class.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/premium-economy-class.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/economy-class.html",
+      "https://www.cathaypacific.com/content/dam/cx/about-us/investor-relations/interim-annual-reports/en/2026_cx_interim_report_en.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "cathay-pacific-boeing-777-300",
+    "airline": "cathay-pacific",
+    "aircraftType": "boeing-777-300",
+    "fleet": {
+      "asOf": "2026-06-30",
+      "total": 17,
+      "onOrder": 0
+    },
+    "versions": [
+      {
+        "name": "77P",
+        "seats": 438,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/boeing-777-300--77W-773/CX_777_300_77P_2026.png",
+        "cabins": [
+          {"class": "business", "seats": 42, "layout": "2-3-2", "lieFlat": false},
+          {"class": "economy", "seats": 396, "layout": "3-4-3", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.cathaypacific.com/cx/en_HK/flying-with-us/aircraft-and-fleet/boeing-777/300.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/economy-class.html",
+      "https://www.cathaypacific.com/content/dam/cx/about-us/investor-relations/interim-annual-reports/en/2026_cx_interim_report_en.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "cathay-pacific-boeing-777-300er",
+    "airline": "cathay-pacific",
+    "aircraftType": "boeing-777-300er",
+    "fleet": {
+      "asOf": "2026-06-30",
+      "total": 35,
+      "onOrder": 0
+    },
+    "versions": [
+      {
+        "name": "77K",
+        "seats": 368,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/boeing-777-300--77W-773/CX_777_300ER_77K_2026.png",
+        "cabins": [
+          {"class": "business", "seats": 40, "layout": "1-2-1", "lieFlat": true, "amenities": ["Adjustable lighting", "Power outlet"]},
+          {"class": "premium-economy", "seats": 32, "layout": "2-4-2", "lieFlat": false, "amenities": ["Calf rest", "Footrest", "USB", "Power outlet"]},
+          {"class": "economy", "seats": 296, "layout": "3-4-3", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      },
+      {
+        "name": "77A",
+        "seats": 294,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/boeing-777-300--77W-773/CX_777_300ER_77A_2026-v2.png",
+        "cabins": [
+          {"class": "first", "seats": 6, "layout": "1-1-1", "lieFlat": true, "amenities": ["Direct aisle access"]},
+          {"class": "business", "seats": 53, "layout": "1-2-1", "lieFlat": true, "amenities": ["Adjustable lighting", "Power outlet"]},
+          {"class": "premium-economy", "seats": 34, "layout": "2-4-2", "lieFlat": false, "amenities": ["Calf rest", "Footrest", "USB", "Power outlet"]},
+          {"class": "economy", "seats": 201, "layout": "3-4-3", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      },
+      {
+        "name": "77J",
+        "seats": 361,
+        "seatMap": "https://www.cathaypacific.com/content/dam/cx/aircraft/boeing-777-300--77W-773/CX_777_300ER_77J_2026.png",
+        "cabins": [
+          {"class": "business", "name": "Aria Suite", "seats": 45, "layout": "1-2-1", "lieFlat": true, "amenities": ["Privacy door", "24″ screen", "Sliding partition"]},
+          {"class": "premium-economy", "seats": 48, "layout": "2-4-2", "lieFlat": false, "amenities": ["Calf rest", "Footrest", "USB", "Power outlet"]},
+          {"class": "economy", "seats": 268, "layout": "3-4-3", "lieFlat": false, "amenities": ["USB", "Power outlet"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.cathaypacific.com/cx/en_HK/flying-with-us/aircraft-and-fleet/boeing-777/300.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/business-class.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/premium-economy-class.html",
+      "https://flights.cathaypacific.com/en_HK/flying-with-us/cabin-classes/economy-class.html",
+      "https://www.cathaypacific.com/content/dam/cx/about-us/investor-relations/interim-annual-reports/en/2026_cx_interim_report_en.pdf"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "china-airlines-airbus-a321neo",
+    "airline": "china-airlines",
+    "aircraftType": "airbus-a321neo",
+    "versions": [
+      {
+        "name": "32Q",
+        "seats": 180,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/32Q_20260820_tcm517-67239.jpg",
+        "cabins": [
+          {"class": "business", "name": "Premium Business", "seats": 12, "layout": "2-2", "pitchInches": 61, "lieFlat": true, "bedLengthInches": 78, "amenities": ["15.6″ touchscreen", "AC power", "USB", "Bluetooth audio", "Wireless charging", "Wi-Fi"]},
+          {"class": "economy", "seats": 168, "layout": "3-3", "pitchInches": 31, "lieFlat": false, "amenities": ["13.3″ touchscreen", "USB", "Bluetooth audio", "Wi-Fi"]}
+        ]
+      },
+      {
+        "name": "32C",
+        "seats": 235,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/32C-20260820_tcm517-77993.jpg",
+        "cabins": [
+          {"class": "premium-economy", "seats": 8, "layout": "2-2", "pitchInches": 35, "lieFlat": false},
+          {"class": "economy", "seats": 227, "layout": "3-3", "pitchInches": [28, 29], "lieFlat": false}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.china-airlines.com/us/en/prepare-for-the-fly/cabin/seat-map",
+      "https://prd-api.china-airlines.com/us/en/Images/32Q_20260820_tcm517-67239.jpg",
+      "https://prd-api.china-airlines.com/us/en/Images/32C-20260820_tcm517-77993.jpg"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "china-airlines-airbus-a330-300",
+    "airline": "china-airlines",
+    "aircraftType": "airbus-a330-300",
+    "versions": [
+      {
+        "name": "30 business seats",
+        "seats": 307,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/A330-300_20260820_tcm517-67241.jpg",
+        "cabins": [
+          {"class": "business", "seats": 30, "layout": "2-2-2", "pitchInches": [62, 63], "lieFlat": false},
+          {"class": "economy", "seats": 277, "layout": "2-4-2", "pitchInches": [31, 32], "lieFlat": false}
+        ]
+      },
+      {
+        "name": "36 business seats",
+        "seats": 313,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/A330-300_20260820_tcm517-67241.jpg",
+        "cabins": [
+          {"class": "business", "seats": 36, "layout": "2-2-2", "pitchInches": 52, "lieFlat": false},
+          {"class": "economy", "seats": 277, "layout": "2-4-2", "pitchInches": [31, 32], "lieFlat": false}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.china-airlines.com/us/en/prepare-for-the-fly/cabin/seat-map",
+      "https://prd-api.china-airlines.com/us/en/Images/A330-300_20260820_tcm517-67241.jpg"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "china-airlines-airbus-a350-900",
+    "airline": "china-airlines",
+    "aircraftType": "airbus-a350-900",
+    "versions": [
+      {
+        "name": "A350-900",
+        "seats": 306,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/A350-900_20260820_tcm517-67242.jpg",
+        "cabins": [
+          {"class": "business", "name": "Premium Business", "seats": 32, "layout": "1-2-1", "lieFlat": true, "bedLengthInches": 78, "amenities": ["18″ touchscreen", "AC power", "USB", "Wi-Fi"]},
+          {"class": "premium-economy", "seats": 31, "layout": "2-3-2", "pitchInches": 39, "lieFlat": false, "amenities": ["12.1″ touchscreen", "AC power", "USB", "Wi-Fi"]},
+          {"class": "economy", "seats": 243, "layout": "3-3-3", "pitchInches": [31, 32], "lieFlat": false, "amenities": ["11.1″ touchscreen", "AC power", "USB", "Wi-Fi"]}
+        ]
+      },
+      {
+        "name": "B-18919",
+        "seats": 300,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/A35C_20260820_tcm517-67243.jpg",
+        "cabins": [
+          {"class": "business", "name": "Premium Business", "seats": 40, "layout": "1-2-1", "lieFlat": true, "bedLengthInches": 78, "amenities": ["18″ touchscreen", "AC power", "USB", "Wi-Fi"]},
+          {"class": "premium-economy", "seats": 32, "layout": "2-4-2", "pitchInches": 38, "lieFlat": false, "amenities": ["13.3″ touchscreen", "AC power", "USB", "Wi-Fi"]},
+          {"class": "economy", "seats": 228, "layout": "3-3-3", "pitchInches": [30, 31], "lieFlat": false, "amenities": ["11.6″ touchscreen", "USB", "Wi-Fi"]}
+        ]
+      },
+      {
+        "name": "B-18920, B-18922, B-18923",
+        "seats": 331,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/A35D_A35G_20261216_tcm517-79788.jpg",
+        "cabins": [
+          {"class": "business", "name": "Premium Business", "seats": 28, "layout": "1-2-1", "lieFlat": true, "bedLengthInches": 75, "amenities": ["15.4″ touchscreen", "AC power", "USB"]},
+          {"class": "economy", "seats": 303, "layout": "3-3-3", "pitchInches": [31, 32], "lieFlat": false, "amenities": ["10.6″ touchscreen", "AC power", "USB"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.china-airlines.com/us/en/prepare-for-the-fly/cabin/seat-map",
+      "https://prd-api.china-airlines.com/us/en/Images/A350-900_20260820_tcm517-67242.jpg",
+      "https://prd-api.china-airlines.com/us/en/Images/A35C_20260820_tcm517-67243.jpg",
+      "https://prd-api.china-airlines.com/us/en/Images/A35D_A35G_20261216_tcm517-79788.jpg"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "china-airlines-boeing-737-800",
+    "airline": "china-airlines",
+    "aircraftType": "boeing-737-800",
+    "versions": [
+      {
+        "name": "158 seats",
+        "seats": 158,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/B737-800_20260820_tcm517-67244.jpg",
+        "cabins": [
+          {"class": "business", "seats": 8, "layout": "2-2", "pitchInches": [38, 40], "lieFlat": false},
+          {"class": "economy", "seats": 150, "layout": "3-3", "pitchInches": 31, "lieFlat": false}
+        ]
+      },
+      {
+        "name": "161 seats",
+        "seats": 161,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/B737-800_20260820_tcm517-67244.jpg",
+        "cabins": [
+          {"class": "business", "seats": 8, "layout": "2-2", "pitchInches": 40, "lieFlat": false},
+          {"class": "economy", "seats": 153, "layout": "3-3", "pitchInches": 31, "lieFlat": false}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.china-airlines.com/us/en/prepare-for-the-fly/cabin/seat-map",
+      "https://prd-api.china-airlines.com/us/en/Images/B737-800_20260820_tcm517-67244.jpg"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "china-airlines-boeing-777-300er",
+    "airline": "china-airlines",
+    "aircraftType": "boeing-777-300er",
+    "versions": [
+      {
+        "name": "777-300ER",
+        "seats": 358,
+        "seatMap": "https://prd-api.china-airlines.com/us/en/Images/B777-300ER_20260820_tcm517-67240.jpg",
+        "cabins": [
+          {"class": "business", "name": "Premium Business", "seats": 40, "layout": "1-2-1", "lieFlat": true, "bedLengthInches": 78, "amenities": ["18″ touchscreen", "AC power", "USB", "Wi-Fi"]},
+          {"class": "premium-economy", "seats": 62, "layout": "2-4-2", "pitchInches": 39, "lieFlat": false, "amenities": ["12.1″ touchscreen", "AC power", "USB", "Wi-Fi"]},
+          {"class": "economy", "seats": 256, "layout": "3-4-3", "pitchInches": [31, 32], "lieFlat": false, "amenities": ["11.1″ touchscreen", "AC power", "USB", "Wi-Fi"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.china-airlines.com/us/en/prepare-for-the-fly/cabin/seat-map",
+      "https://prd-api.china-airlines.com/us/en/Images/B777-300ER_20260820_tcm517-67240.jpg"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "eva-air-airbus-a330-300",
+    "airline": "eva-air",
+    "aircraftType": "airbus-a330-300",
+    "versions": [
+      {
+        "name": "Premium Laurel",
+        "seats": 309,
+        "seatMap": "https://www.evaair.com/en-global/fly-prepare/our-fleets/passenger-airplanes/A330-300/",
+        "cabins": [
+          {
+            "name": "Premium Laurel",
+            "seats": 30,
+            "layout": "2-2-2",
+            "pitchInches": 62,
+            "class": "business"
+          },
+          {
+            "seats": 279,
+            "layout": "2-4-2",
+            "pitchInches": [
+              31,
+              32
+            ],
+            "class": "economy"
+          }
+        ]
+      },
+      {
+        "name": "New Premium Laurel",
+        "seats": 309,
+        "seatMap": "https://www.evaair.com/en-global/fly-prepare/our-fleets/passenger-airplanes/A330-300/",
+        "cabins": [
+          {
+            "name": "New Premium Laurel",
+            "seats": 30,
+            "layout": "2-2-2",
+            "pitchInches": 60,
+            "class": "business"
+          },
+          {
+            "seats": 279,
+            "layout": "2-4-2",
+            "pitchInches": [
+              31,
+              32
+            ],
+            "class": "economy"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.evaair.com/en-global/fly-prepare/our-fleets/passenger-airplanes/A330-300/"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "finnair-airbus-a330-300",
+    "airline": "finnair",
+    "aircraftType": "airbus-a330-300",
+    "fleet": {
+      "asOf": "2026-09-30",
+      "total": 7,
+      "onOrder": 0,
+      "note": "Includes two aircraft leased to other operators."
+    },
+    "versions": [
+      {
+        "name": "279 seats",
+        "seats": 279,
+        "seatMap": "https://cms.finnair.com/resource/blob/2938272/016e1a5e1a0b6ee495236bcd613e2339/A330_new_cabin",
+        "cabins": [
+          {"class": "business", "name": "AirLounge", "seats": 26, "layout": "1-2-1", "lieFlat": true, "amenities": ["18″ screen", "USB-A", "USB-C", "AC power", "Wireless charging", "Mattress pad"]},
+          {"class": "premium-economy", "seats": 21, "layout": "2-3-2", "pitchInches": 38, "widthInches": 18, "lieFlat": false, "amenities": ["Leg rest", "USB-A", "AC power", "Personal screen"]},
+          {"class": "economy", "seats": 232, "layout": "2-4-2", "pitchInches": [30, 31], "widthInches": 18, "lieFlat": false, "amenities": ["USB-A", "Personal screen", "Memory foam cushion", "USB-C"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.finnair.com/us-en/flight-information/finnair-fleet",
+      "https://www.finnair.com/us-en/finnair-cabins/long-haul-cabin",
+      "https://www.finnair.com/us-en/finnair-travel-classes/finnair-business-class",
+      "https://www.finnair.com/us-en/finnair-travel-classes/finnair-premium-economy",
+      "https://www.finnair.com/us-en/finnair-travel-classes/finnair-economy-class",
+      "https://ir-cdn.inderes.com/assets/finnair/calendar-event-attachments/ea86159d-9ad2-491e-9c21-3b0bab4653b3/4339918.pdf",
+      "https://cms.finnair.com/resource/blob/2938272/016e1a5e1a0b6ee495236bcd613e2339/A330_new_cabin"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "finnair-airbus-a350-900",
+    "airline": "finnair",
+    "aircraftType": "airbus-a350-900",
+    "fleet": {
+      "asOf": "2026-09-30",
+      "total": 18,
+      "onOrder": 1
+    },
+    "versions": [
+      {
+        "name": "278 seats",
+        "seats": 278,
+        "seatMap": "https://cms.finnair.com/resource/blob/2938278/612514d4cf799ae11c800bca2cf447db/A350_278_seats",
+        "cabins": [
+          {"class": "business", "name": "AirLounge", "seats": 43, "layout": "1-2-1", "lieFlat": true, "amenities": ["18″ screen", "USB-A", "USB-C", "AC power", "Wireless charging", "Mattress pad"]},
+          {"class": "premium-economy", "seats": 24, "layout": "2-4-2", "pitchInches": 38, "widthInches": 18, "lieFlat": false, "amenities": ["Leg rest", "USB-A", "AC power", "Personal screen"]},
+          {"class": "economy", "seats": 211, "layout": "3-3-3", "pitchInches": 31, "widthInches": 18, "lieFlat": false, "amenities": ["USB-A", "Personal screen", "Memory foam cushion"]}
+        ]
+      },
+      {
+        "name": "321 seats",
+        "seats": 321,
+        "seatMap": "https://cms.finnair.com/resource/blob/2938304/1992efcbf391904c3d5e15f9278d04bc/A350_321_seats",
+        "cabins": [
+          {"class": "business", "name": "AirLounge", "seats": 30, "layout": "1-2-1", "lieFlat": true, "amenities": ["18″ screen", "USB-A", "USB-C", "AC power", "Wireless charging", "Mattress pad"]},
+          {"class": "premium-economy", "seats": 26, "layout": "2-4-2", "pitchInches": 38, "widthInches": 18, "lieFlat": false, "amenities": ["Leg rest", "USB-A", "AC power", "Personal screen"]},
+          {"class": "economy", "seats": 265, "layout": "3-3-3", "pitchInches": 31, "widthInches": 18, "lieFlat": false, "amenities": ["USB-A", "Personal screen", "Memory foam cushion"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.finnair.com/us-en/flight-information/finnair-fleet",
+      "https://www.finnair.com/us-en/finnair-cabins/long-haul-cabin",
+      "https://www.finnair.com/us-en/finnair-travel-classes/finnair-business-class",
+      "https://www.finnair.com/us-en/finnair-travel-classes/finnair-premium-economy",
+      "https://www.finnair.com/us-en/finnair-travel-classes/finnair-economy-class",
+      "https://ir-cdn.inderes.com/assets/finnair/calendar-event-attachments/ea86159d-9ad2-491e-9c21-3b0bab4653b3/4339918.pdf",
+      "https://cms.finnair.com/resource/blob/2938278/612514d4cf799ae11c800bca2cf447db/A350_278_seats",
+      "https://cms.finnair.com/resource/blob/2938304/1992efcbf391904c3d5e15f9278d04bc/A350_321_seats"
+    ],
+    "checked": "2026-12-30"
+  },
+  {
+    "id": "westjet-boeing-787-9",
+    "airline": "westjet",
+    "aircraftType": "boeing-787-9",
+    "versions": [
+      {
+        "name": "Dreamliner",
+        "seats": 320,
+        "seatMap": "https://www.westjet.com/en-ca/aircraft/boeing-787-9-dreamliner",
+        "cabins": [
+          {"class": "business", "seats": 16, "layout": "1-2-1", "pitchInches": 46, "widthInches": 22, "lieFlat": true, "amenities": ["Touchscreen", "AC power", "USB-A"]},
+          {"class": "premium-economy", "name": "Premium", "seats": 28, "layout": "2-3-2", "pitchInches": 38, "widthInches": 19, "lieFlat": false, "amenities": ["Touchscreen", "AC power", "USB-A"]},
+          {"class": "economy", "seats": 276, "layout": "3-3-3", "pitchInches": [31, 35], "widthInches": 17, "lieFlat": false, "amenities": ["Touchscreen", "AC power", "USB-A", "Extended Comfort on selected rows"]}
+        ]
+      }
+    ],
+    "sources": [
+      "https://www.westjet.com/en-ca/aircraft/boeing-787-9-dreamliner",
+      "https://www.aerolopa.com/ws-789"
+    ],
+    "checked": "2026-12-30"
+  }
+]

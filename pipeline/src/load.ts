@@ -10,6 +10,8 @@ import { loadRouting } from './routing/load.ts';
 import { loadUpstreams } from './sources.ts';
 import { loadStations } from './stations.ts';
 import { loadSubjects } from './subjects/index.ts';
+import { loadProfiles } from './subjects/aircraft.ts';
+import { loadGuide } from './subjects/guide.ts';
 import { loadMetros } from './subjects/airports.ts';
 import { loadFlights } from './subjects/flights.ts';
 import { loadAircraftTypes } from './subjects/aircraft-types.ts';
@@ -41,6 +43,8 @@ export function loadSource(data: string) {
     ]),
   ) as Record<OrganizationKind, ReturnType<typeof loadOrganizations>>;
   const stations = loadStations(data, subjects.stations, subjects.cities, checks);
+  const profiles = loadProfiles(data, new Set(subjects.airlines.map((a) => a.id)), flightDirectory.equipment);
+  const guide = loadGuide(data, subjects, stations.all);
   const ids = new Set(directory.brands.map(({ id }) => id));
   for (const path of networks.keys()) {
     const [kind, id] = path.split('/');
@@ -59,6 +63,8 @@ export function loadSource(data: string) {
     aircraft,
     assignments,
     metros,
+    profiles,
+    guide,
     flightDirectory,
     bics,
     hotels,

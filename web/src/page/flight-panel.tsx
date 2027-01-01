@@ -1,12 +1,11 @@
 import { useMemo } from 'react';
 import { kilometers } from 'atlas-pipeline/distance';
-import { flightKey, monday, scheduleOf, type Departure } from 'atlas-pipeline/schedule';
+import { monday, scheduleOf, type Departure } from 'atlas-pipeline/schedule';
 import { BoardingPassIcon, ChevronRightIcon, GlobeIcon, PlaneIcon, RadioTowerIcon } from '@mokiea/react/icon';
 import type { Airport, PageBrand } from 'atlas-pipeline/formats';
 import { airportRoute } from '../search/names.ts';
 import type { Asked } from './address.tsx';
-import { readAircraft } from '../search/read.ts';
-import { useAsked, Waiting } from './address.tsx';
+import { Waiting } from './address.tsx';
 import { connectionOf, type Connection, type Network } from './airways.ts';
 import { Flag } from './icons.tsx';
 import { useWords } from './language.ts';
@@ -17,7 +16,7 @@ import type { Words } from './words/en.ts';
 
 export type Routes = Asked<Network>;
 
-const sourceNames = { hk: 'HKIA', tw: 'CAA', tpe: 'TPE', us: 'BTS' };
+const sourceNames = { kr: 'KAC', hk: 'HKIA', tw: 'CAA', tpe: 'TPE', us: 'BTS' };
 const alliances = { star: 'Star Alliance', skyteam: 'SkyTeam', oneworld: 'oneworld' };
 
 export function AirlineFacts({ directory, route: { id, place }, go }: Shared) {
@@ -84,7 +83,7 @@ function scopeOf(network: Network, words: Words) {
   );
 }
 
-function Coverage({ network, detail }: { network: Network; detail: boolean }) {
+function Coverage({ network }: { network: Network }) {
   const words = useWords();
   return (
     <small className="credit">
@@ -92,22 +91,20 @@ function Coverage({ network, detail }: { network: Network; detail: boolean }) {
       <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">
         {words.data.license}
       </a>
-      {!detail &&
-        network.coverage.map((feed) => (
-          <span key={feed.source}>
-            {' '}
-            ·{' '}
-            {feed.sources?.[0] ? (
-              <a href={feed.sources[0]} target="_blank" rel="noreferrer">
-                {sourceNames[feed.source]}
-              </a>
-            ) : (
-              sourceNames[feed.source]
-            )}{' '}
-            {period(feed, words)} {feed.coverage === 'sample' && words.sample}{' '}
-            {feed.checked && words.checked + ' ' + feed.checked}
-          </span>
-        ))}
+      {network.coverage.map((feed) => (
+        <span key={feed.source}>
+          {' · '}
+          {feed.sources.map((url, i) => (
+            <a key={url} href={url} target="_blank" rel="noreferrer">
+              {i > 0 ? ' / ' : ''}
+              {sourceNames[feed.source]}
+              {feed.sources.length > 1 ? ' ' + (i + 1) : ''}
+            </a>
+          ))}{' '}
+          {period(feed, words)} {feed.coverage === 'sample' && words.sample}{' '}
+          {feed.checked && words.checked + ' ' + feed.checked}
+        </span>
+      ))}
     </small>
   );
 }
@@ -158,22 +155,11 @@ function daysOf(days: string, words: Words) {
   return Array.from(days, (n) => day.format(Date.UTC(2024, 0, Number(n)))).join(words.comma);
 }
 
-function Details({
-  connection,
-  network,
-  go,
-  route,
-}: Pick<Shared, 'go' | 'route'> & { connection: Connection; network: Network }) {
+function Details({ directory, connection, network, go, route }: Shared & { connection: Connection; network: Network }) {
   const words = useWords();
   const { from, to } = connection;
   const daily = useMemo(
-    () =>
-      scheduleOf(connection.planned, [connection.from, connection.to]).filter(
-        (r) =>
-          !network.wanted ||
-          flightKey(r.number) === network.wanted ||
-          r.shares?.some((n) => flightKey(n) === network.wanted),
-      ),
+    () => scheduleOf(connection.planned, [connection.from, connection.to], network.wanted),
     [connection, network.wanted],
   );
   const days = [...new Set(daily.map((r) => r.start))];
@@ -182,10 +168,6 @@ function Details({
   const week = date && monday(date);
   const dates = new Intl.DateTimeFormat(words.tag, { dateStyle: 'medium', timeZone: 'UTC' });
   const km = Math.round(kilometers(from.position, to.position));
-  const aircraft = useAsked(
-    services.some((s) => 'number' in s && s.aircraftType) ? 'aircraft' : undefined,
-    readAircraft,
-  );
   const station = (s?: string) => (s ? ' · ' + words.terminal + ' ' + s : '');
 
   return (
@@ -266,6 +248,29 @@ function Details({
                       <ChevronRightIcon />
                     </Go>
                     <div>
+                      {'count' in s && (
+                        <>
+                          {s.seats !== undefined && <p>{words.seats(s.seats)}</p>}
+                          {s.passengers !== undefined && <p>{words.passengers(s.passengers)}</p>}
+                          {s.loadFactor !== undefined && (
+                            <p>
+                              {words.occupancy(
+                                new Intl.NumberFormat(words.tag, { style: 'percent', maximumFractionDigits: 1 }).format(
+                                  s.loadFactor,
+                                ),
+                              )}
+                            </p>
+                          )}
+                          {s.aircraftMix && (
+                            <p>
+                              {words.equipment} ·{' '}
+                              {Object.entries(s.aircraftMix)
+                                .map(([code, n]) => code + ' × ' + n)
+                                .join(words.comma)}
+                            </p>
+                          )}
+                        </>
+                      )}
                       {hours && (
                         <p>
                           {hours}
@@ -279,8 +284,9 @@ function Details({
                       {info?.aircraftType && (
                         <p>
                           {words.aircraft}{' '}
-                          {aircraft.value?.aircraftTypes.find((a) => a.id === info.aircraftType)?.name ??
-                            info.aircraftType}
+                          <Go go={go} to={{ model: info.aircraftType, id: s.id }}>
+                            {directory.equipment.find((a) => a.id === info.aircraftType)?.name ?? info.aircraftType}
+                          </Go>
                         </p>
                       )}
                       {info?.shares && (
@@ -314,12 +320,13 @@ function Details({
 }
 
 export function FlightPanel({
+  directory,
   route,
   go,
   brand,
   airport,
   asked,
-}: Pick<Shared, 'route' | 'go'> & { brand?: PageBrand; airport?: Airport; asked: Routes }) {
+}: Shared & { brand?: PageBrand; airport?: Airport; asked: Routes }) {
   const words = useWords();
   const { value: network } = asked;
   const { leg, flight, day: _, ...base } = route;
@@ -353,7 +360,7 @@ export function FlightPanel({
       ) : (
         <>
           {selected ? (
-            <Details route={route} connection={selected} network={network} go={go} />
+            <Details directory={directory} route={route} connection={selected} network={network} go={go} />
           ) : list && network.pairs.length ? (
             <>
               <section>
@@ -395,7 +402,7 @@ export function FlightPanel({
           ) : (
             <p className="credit">{words.noRoutes}</p>
           )}
-          <Coverage network={network} detail={!!selected} />
+          <Coverage network={network} />
         </>
       )}
     </>

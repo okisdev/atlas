@@ -24,6 +24,7 @@ import { AirportCard, CityCard, Kinds, Listing, Profile } from './panel.tsx';
 import { StationCard } from './stations.tsx';
 import { readFlights, stationsAt } from '../search/read.ts';
 import { connectionOf, networkOf } from './airways.ts';
+import { AircraftCard } from './aircraft.tsx';
 import { FlightPanel } from './flight-panel.tsx';
 import { Failed, Looking, None } from './none.tsx';
 import { pointOf, readShops, StoreCard } from './stores.tsx';
@@ -93,7 +94,7 @@ export function Page() {
   const kind = ALL_KINDS.find(({ id }) => id === here.kind);
   const airline =
     brand && directory?.airlines.some((a) => !a.cargo && a.id === brand.id && (!here.place || a.region === here.place));
-  const catalog = useAsked(airline || airport ? 'flights' : undefined, readFlights);
+  const catalog = useAsked(!here.airframe && !here.model && (airline || airport) ? 'flights' : undefined, readFlights);
   const network = useMemo(
     () =>
       directory && catalog.value
@@ -257,6 +258,8 @@ export function Page() {
     ) : (
       <None>{words.missing}</None>
     )
+  ) : here.model || here.airframe ? (
+    <AircraftCard {...shared} />
   ) : here.data ? (
     here.data === 'contacts' ? (
       <Contacts {...shared} />
@@ -296,6 +299,8 @@ export function Page() {
     here.type,
     here.id,
     here.airport,
+    here.model,
+    here.airframe,
     here.flight,
     here.leg,
     here.city,

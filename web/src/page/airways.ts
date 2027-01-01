@@ -1,5 +1,5 @@
 import type { Airport, FlightCatalog, FlightFeed, PageDirectory } from 'atlas-pipeline/formats';
-import { flightKey, type Planned } from 'atlas-pipeline/schedule';
+import { flightKey, scheduleOf, type Planned } from 'atlas-pipeline/schedule';
 import type { Route } from './route.ts';
 
 type Service = Pick<FlightFeed, 'start' | 'end' | 'source'> & { sample: boolean } & FlightFeed['flights'][number];
@@ -83,6 +83,10 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
         const pair = byLeg.get([row.from, row.to, row.id, row.region, flightKey(row.number)].join(' '));
         if (pair) pair.planned.push({ ...row, source: feed.source, sample: feed.coverage === 'sample' });
       }
+  if (wanted)
+    for (const pair of connections.values()) {
+      for (const row of scheduleOf(pair.planned, [], wanted)) for (const source of row.evidence) sources.add(source);
+    }
   const pairs = [...connections.values()].sort(
     (a, b) => Number(hubs.has(b.from.iata)) - Number(hubs.has(a.from.iata)) || a.code.localeCompare(b.code, 'en'),
   );
@@ -113,4 +117,4 @@ export function networkOf(directory: PageDirectory, catalog: FlightCatalog, { ai
 export type Network = ReturnType<typeof networkOf>;
 
 export const connectionOf = (network: Network | undefined, code: string | undefined) =>
-  network?.pairs.find((p) => p.code === code || p.to.iata + '-' + p.from.iata === code);
+  network?.pairs.find((p) => p.code === code) ?? network?.pairs.find((p) => p.to.iata + '-' + p.from.iata === code);

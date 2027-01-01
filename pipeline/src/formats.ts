@@ -123,9 +123,20 @@ export interface Flight extends Leg {
   days?: string;
 }
 
+export interface USFlight extends Leg {
+  count: number;
+  departuresScheduled?: number;
+  seats?: number;
+  passengers?: number;
+  loadFactor?: number;
+  averageSeats?: number;
+  averagePassengers?: number;
+  aircraftMix?: Record<string, number>;
+}
+
 export type FlightFeed = { start: string; end: string } & (
-  | { source: 'hk' | 'tw' | 'tpe'; flights: Flight[] }
-  | { source: 'us'; flights: (Leg & { count: number })[] }
+  | { source: 'hk' | 'tw' | 'tpe' | 'kr'; flights: Flight[] }
+  | { source: 'us'; flights: USFlight[] }
 );
 
 export type FlightSnapshot = FlightFeed & {
@@ -134,7 +145,7 @@ export type FlightSnapshot = FlightFeed & {
   coverage: 'partial' | 'sample';
 } & (
     | { source: 'hk'; dateBasis: 'airport'; airport: 'HKG' }
-    | { source: 'tw' | 'tpe'; dateBasis: 'departure' }
+    | { source: 'tw' | 'tpe' | 'kr'; dateBasis: 'departure' }
     | { source: 'us'; dateBasis: 'month' }
   );
 export interface FlightCatalog {
@@ -351,7 +362,14 @@ export type Evidence = 'sources' | 'checked' | 'wikidata';
 type WithoutEvidence<Entry> = Entry extends unknown ? Omit<Entry, Evidence> : never;
 
 /** What the page loads. It is not published. */
+export type { Profiles } from './subjects/aircraft.ts';
+export type { AirportGuide } from './subjects/guide.ts';
 export interface PageDirectory extends PageSubjects {
+  equipment: Omit<AircraftType, 'sources' | 'checked'>[];
+  registrations: { id: string; aircraftType: string; marks: string[]; msn: string; hex: string[] }[];
+  fleetBrands: string[];
+  aircraftRecords: number;
+  guide: { airports: string[]; airlines: string[]; stations: string[]; total: number };
   flightLegs: number;
   flightDays: number;
   aircraftTypes: number;
