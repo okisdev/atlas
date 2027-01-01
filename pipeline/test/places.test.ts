@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import test from 'node:test';
 import { cityReader, placeFiles, type RawPlace, rawChunks } from '../src/networks/places.ts';
-import { cellsOf, placeReader } from '../src/refresh/places.ts';
+import { cellsOf, newest, placeReader } from '../src/refresh/places.ts';
 import { subdivisionReader } from '../src/refresh/subdivisions.ts';
 
 const taipei: RawPlace = ['tw', 'TPE', 'Taipei', 121.56, 25.05];
@@ -118,4 +118,20 @@ test('a line of the source becomes a range with a place', () => {
     '1.0.0.0,1.0.0.1,OC,AU,Q,X,1,2,3',
   ])
     assert.throws(() => read(line), /Not a range/, line);
+});
+
+test('only a missing release falls back to the previous month', async (t) => {
+  const requests: string[] = [];
+  const mock = t.mock.method(globalThis, 'fetch', async (input: Request) => {
+    requests.push(input.url);
+    return requests.length === 1 ? new Response(null, { status: 404 }) : new Response('older');
+  });
+  const found = await newest();
+  assert.equal(found.content.toString(), 'older');
+  assert.equal(requests.length, 2);
+  assert.notEqual(requests[0], requests[1]);
+  assert.ok(requests[1].includes(found.month));
+  mock.mock.mockImplementation(async () => new Response('HTTP 404', { status: 503 }));
+  await assert.rejects(newest(), { kind: 'unavailable' });
+  assert.equal(mock.mock.callCount(), 3);
 });

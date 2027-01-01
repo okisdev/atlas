@@ -1,10 +1,11 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { replace } from '@okisdev/foundation/node';
+import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { createInterface } from 'node:readline';
 import { Readable } from 'node:stream';
 import { createGunzip, gzipSync } from 'node:zlib';
 import { isTerritory } from '../directory/territories.ts';
-import { download } from '../download.ts';
+import { download, ifPublished } from '../download.ts';
 import { type RawPlace, rawChunks } from '../networks/places.ts';
 import { type Family, parseAddress, type Range } from '../networks/ranges.ts';
 import { cacheFile, digest, type PlaceSnapshot } from '../networks/snapshot.ts';
@@ -56,17 +57,14 @@ export function placeReader(subdivisionAt: SubdivisionAt) {
 }
 
 /** The newest release, which appears in the first days of a month. */
-async function newest() {
+export async function newest() {
   const now = new Date();
   const months = [0, 1].map((back) =>
     new Date(Date.UTC(now.getUTCFullYear(), now.getUTCMonth() - back, 1)).toISOString().slice(0, 7),
   );
-  try {
-    return { month: months[0], content: await download(source(months[0]), patience) };
-  } catch (error) {
-    if (!(error as Error).message.endsWith('HTTP 404')) throw error;
-    return { month: months[1], content: await download(source(months[1]), patience) };
-  }
+  const content = await ifPublished(source(months[0]), patience);
+  if (content) return { month: months[0], content };
+  return { month: months[1], content: await download(source(months[1]), patience) };
 }
 
 async function refresh(accept: boolean) {
@@ -105,9 +103,9 @@ async function refresh(accept: boolean) {
   const packed = gzipSync(lines.join(''), { level: 9 });
   const snapshot: PlaceSnapshot = { release: `places-${month}`, rows, files: { place: digest(packed) } };
   mkdirSync(cache, { recursive: true });
-  writeFileSync(join(cache, 'place.jsonl.gz'), packed);
-  writeFileSync(cacheFile('place', snapshot.files.place), packed);
-  writeFileSync(file, `${JSON.stringify(snapshot, null, 2)}\n`);
+  await replace(join(cache, 'place.jsonl.gz'), packed);
+  await replace(cacheFile('place', snapshot.files.place), packed);
+  await replace(file, `${JSON.stringify(snapshot, null, 2)}\n`);
 }
 
 if (import.meta.main) {

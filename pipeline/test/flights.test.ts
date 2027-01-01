@@ -90,11 +90,11 @@ test('the dated Taoyuan table supplies both airports without guessing from a fli
   assert.throws(() => timetable(subjects, 'tpe', csv.replace('KIX', 'XXX')), /no matching/);
 });
 
-test('a failed refresh leaves the last valid file intact', () => {
+test('a failed refresh leaves the last valid file intact', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'atlas-flights-'));
   try {
     const feed = observations(subjects, [board]);
-    saveSchedule(subjects, feed, dir);
+    await saveSchedule(subjects, feed, dir);
     const prev = readFileSync(join(dir, 'hk.json'), 'utf8');
     for (const change of [
       { from: 'KIX' },
@@ -106,13 +106,13 @@ test('a failed refresh leaves the last valid file intact', () => {
       { days: '8' },
       { itinerary: ['KIX', 'TPE', 'HKG'] },
     ]) {
-      assert.throws(
+      await assert.rejects(
         () => saveSchedule(subjects, { ...feed, flights: [{ ...feed.flights[0], ...change }] }, dir),
         /flights\/hk/,
       );
     }
-    assert.throws(() => saveSchedule(subjects, { ...feed, flights: [] }, dir), /no flights/);
-    assert.throws(
+    await assert.rejects(() => saveSchedule(subjects, { ...feed, flights: [] }, dir), /no flights/);
+    await assert.rejects(
       () => saveSchedule(subjects, observations(subjects, [{ ...board, date: '2025-01-01' }]), dir),
       /older/,
     );
@@ -196,23 +196,23 @@ test('missing flight data cannot create spurious legs or codeshares', () => {
     assert.throws(() => withWeekdays(schedule, invalid), /incomplete/);
 });
 
-test('only a confirmed change in schedule coverage can replace a larger period', () => {
+test('only a confirmed change in schedule coverage can replace a larger period', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'flights-'));
   try {
     const csv =
       'Airline,FlightNumber,CodeShareInfo,DepartureAirport,DepartureDateTime,ArrivalAirport,ArrivalDateTime,ScheduleStartDate,ScheduleEndDate,WeekDay\nCX,CX564,,HKG,0830,TPE,1010,2026/12/14,2026/12/20,1234567';
     const before = timetable(subjects, 'tw', csv);
     const change = timetable(subjects, 'tw', csv.replace('12/20', '12/19'));
-    saveSchedule(subjects, before, dir, false, '2026-12-14');
-    assert.throws(() => saveSchedule(subjects, change, dir), /--accept/);
-    saveSchedule(subjects, change, dir, true, '2026-12-15');
-    assert.throws(() => saveSchedule(subjects, { ...change, flights: [] }, dir, true), /no flights/);
+    await saveSchedule(subjects, before, dir, false, '2026-12-14');
+    await assert.rejects(() => saveSchedule(subjects, change, dir), /--accept/);
+    await saveSchedule(subjects, change, dir, true, '2026-12-15');
+    await assert.rejects(() => saveSchedule(subjects, { ...change, flights: [] }, dir, true), /no flights/);
     const current = snapshotOf(change, '2026-12-15');
     const prior = snapshotOf(before, '2026-12-14');
     assert.deepEqual(JSON.parse(readFileSync(join(dir, 'tw.json'), 'utf8')), current);
     const archived = join(dir, 'history', snapshotName(prior));
     assert.deepEqual(JSON.parse(readFileSync(archived, 'utf8')), prior);
-    saveSchedule(subjects, change, dir, false, '2026-12-16');
+    await saveSchedule(subjects, change, dir, false, '2026-12-16');
     assert.equal(readdirSync(join(dir, 'history')).length, 1);
     assert.deepEqual(JSON.parse(readFileSync(join(dir, 'tw.json'), 'utf8')), current);
   } finally {

@@ -1,4 +1,5 @@
-import { existsSync, mkdirSync, readFileSync, writeFileSync } from 'node:fs';
+import { replace } from '@okisdev/foundation/node';
+import { existsSync, mkdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gzipSync } from 'node:zlib';
 import { download } from '../download.ts';
@@ -225,12 +226,12 @@ async function refreshSnapshot(accept: string[]) {
   for (const name of ['country', 'network', 'holder'] as const) {
     const packed = gzipSync(contents[name], { level: 9 });
     files[name] = digest(packed);
-    writeFileSync(join(cache, `${name}.csv.gz`), packed);
-    writeFileSync(cacheFile(name, files[name]), packed);
+    await replace(join(cache, `${name}.csv.gz`), packed);
+    await replace(cacheFile(name, files[name]), packed);
   }
-  writeFileSync(file, networkFile(toNetworks(ranges)));
+  await replace(file, networkFile(toNetworks(ranges)));
   const day = new Date().toISOString().slice(0, 10);
-  writeFileSync(join(root, 'snapshot.json'), `${JSON.stringify({ release: `networks-${day}`, files }, null, 2)}\n`);
+  await replace(join(root, 'snapshot.json'), `${JSON.stringify({ release: `networks-${day}`, files }, null, 2)}\n`);
 }
 
 async function refreshService(id: string, { urls, except = [], read }: Publisher, accept: string[]) {
@@ -244,7 +245,7 @@ async function refreshService(id: string, { urls, except = [], read }: Publisher
   const file = join(root, 'services', `${id}.txt`);
   if (!accept.includes(id) && existsSync(file))
     checkChange(rangesOf(lines(readFileSync(file, 'utf8')), file), ranges, id);
-  writeFileSync(file, networkFile(toNetworks(ranges)));
+  await replace(file, networkFile(toNetworks(ranges)));
 }
 
 if (import.meta.main) {
