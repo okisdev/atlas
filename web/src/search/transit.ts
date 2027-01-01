@@ -72,7 +72,10 @@ export function tripStops(net: TransitNetwork | undefined, route: Route) {
   return { stop, to: stop && point(route.to) };
 }
 export const titles = (p: BoardingPoint) => ({ name: p.name, zh: p.zh ?? p.name, zhHant: p.zhHant ?? p.name });
+const hkTerm =
+  /^(?:hk\s|hong kong (?:rail|transit|mtr)|mtr(?:\s|$)|港[铁鐵]|香港(?:交通|公共交通|[轻輕][鐵铁])|(?:AEL|TML|TKL|EAL|KTL|TWL|DRL|SIL|TCL|ISL|EXC|SUW|TKW|HOK|CEN|ADM|TKO|TST|ETS|614P|615P|761P|705|706)$)/i;
 export const transitQuery = (text: string) =>
+  hkTerm.test(text.trim()) ||
   /^(?:sg\s+|(?:bus|mrt|lrt)(?=\s|\d|$)|singapore (?:bus|transit|mrt)|新加坡(?:公交|巴士|地铁|地鐵|交通)|乌节|烏節|樟宜|orchard\b|changi airport\b|(?:ns|ew|cg|cc|ce|dt|te|ne|bp|se|sw|pe|pw)\d{1,2}$|\d{5}$|\d{1,3}[a-z]?$)/i.test(
     text.trim(),
   );
@@ -95,7 +98,7 @@ export function findLines(net: TransitNetwork, term: string) {
   for (const p of net.patterns)
     if (
       (!lines.has(p.line) || (p.mode !== 'bus' && p.stops.length > lines.get(p.line)!.stops.length)) &&
-      (!q || clean(p.line).includes(q) || clean(p.name).includes(q))
+      (!q || clean(p.line).includes(q) || [p.name, p.zh, p.zhHant].some((name) => name && clean(name).includes(q)))
     )
       lines.set(p.line, p);
   return [...lines.values()].sort(
@@ -104,29 +107,36 @@ export function findLines(net: TransitNetwork, term: string) {
       a.line.localeCompare(b.line, 'en', { numeric: true }),
   );
 }
-export async function transitHits(text: string, local = false): Promise<Hit[]> {
-  const scoped = local || /^(?:sg\s|singapore\s|新加坡|(?:bus|mrt|lrt|巴士|公交)\s*\d)/i.test(text);
+export async function transitHits(text: string, local: boolean | TransitRegion = false): Promise<Hit[]> {
+  const hk = hkTerm.test(text.trim()) || (local === 'hk' && !/^(?:sg\s|singapore |新加坡)/i.test(text));
+  const region = hk ? 'hk' : 'sg';
+  const home = networkRoute(region);
+  const label = hk ? 'Hong Kong' : 'Singapore';
+  const scoped =
+    !!local ||
+    /^(?:hk\s|hong kong (?:rail|transit)|mtr\b|港[鐵铁]|香港交通)/i.test(text) ||
+    /^(?:sg\s|singapore\s|新加坡|(?:bus|mrt|lrt|巴士|公交)\s*\d)/i.test(text);
   const airport = !scoped && /^(?:changi airport|樟宜机[场場]|樟宜機場)$/i.test(text);
   const term = text
     .trim()
-    .replace(/^(?:singapore |sg\s+|新加坡)/i, '')
-    .replace(/^(?:mrt|lrt|bus|公交|巴士|地铁|地鐵|交通)\s*/i, '')
+    .replace(/^(?:hong kong |hk\s+|香港(?=交通|公共交通|輕鐵|轻铁)|singapore |sg\s+|新加坡)/i, '')
+    .replace(/^(?:mtr|mrt|lrt|bus|公交|巴士|地铁|地鐵|港鐵|港铁|公共交通|交通)\s*/i, '')
     .replace(/\s*(?:mrt|lrt|station|站)$/i, '');
   if (!term || clean(term) === 'transit')
     return [
       {
-        key: 'transit sg',
-        subject: { transit: 'network', name: 'Singapore' },
-        to: networkRoute('sg'),
+        key: 'transit ' + region,
+        subject: { transit: 'network', name: label, region },
+        to: home,
         fit: 0,
         weight: scoped ? 16000 : 200,
       },
     ];
-  const net = await cityFiles.sg.network();
+  const net = await cityFiles[region].network();
   const stops = findStops(net, term).map(([id, p]): Hit => ({
-    key: 'stop ' + id,
-    to: stopRoute(id),
-    subject: { transit: p.road ? 'bus' : 'metro', ...titles(p), code: p.codes.join(' · ') },
+    key: 'stop ' + region + ' ' + id,
+    to: stopRoute(id, home),
+    subject: { region, transit: p.road ? 'bus' : 'metro', ...titles(p), code: p.codes.join(' · ') },
     fit: airport
       ? 3
       : p.codes.some((c) => clean(c) === clean(term)) ||
@@ -138,9 +148,16 @@ export async function transitHits(text: string, local = false): Promise<Hit[]> {
   const lines = findLines(net, term)
     .slice(0, 3)
     .map((p): Hit => ({
-      key: 'service ' + p.line,
-      to: patternRoute(p.id),
-      subject: { transit: 'line', name: p.name, code: p.line === p.name ? 'Singapore' : p.line },
+      key: 'service ' + region + ' ' + p.line,
+      to: patternRoute(p.id, home),
+      subject: {
+        region,
+        transit: 'line',
+        name: p.name,
+        zh: p.zh,
+        zhHant: p.zhHant,
+        code: p.line === p.name ? label : p.line,
+      },
       fit: clean(p.line) === clean(term) ? 0 : 2,
       weight: scoped ? 17000 : 310,
     }));

@@ -1,6 +1,6 @@
 import { TransitPanel, TransitLinks } from './transit-panel.tsx';
 import { useCityTransit } from './transit-data.ts';
-import { stopRoute, patternRoute } from '../search/transit.ts';
+import { stopRoute, patternRoute, transitRegion } from '../search/transit.ts';
 import type { PageDirectory as Directory, Viewport } from 'atlas-pipeline/formats';
 import { IconButton } from '@mokiea/react/button';
 import { DatabaseIcon, LanguagesIcon, NetworkIcon, SearchIcon, XIcon } from '@mokiea/react/icon';
@@ -126,7 +126,7 @@ export function Page() {
   const [under, setUnder] = useState<Route>(route.q ? {} : route);
   if (!route.q && hrefOf(route) !== hrefOf(under)) setUnder(route);
   const here = route.q ? under : route;
-  const found = useFound(directory, query, here.place === 'sg' || here.transit === 'sg');
+  const found = useFound(directory, query, transitRegion(here.transit ?? here.place));
   const brand = useMemo(
     () => (here.id ? directory?.brands.find(({ id }) => id === here.id) : undefined),
     [directory, here.id],

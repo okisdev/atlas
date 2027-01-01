@@ -85,3 +85,28 @@ test('transit paths, dates and cache entries stay with the selected network', as
   assert.equal(a, b);
   assert.deepEqual(paths, Array(2).fill('/latest/catalog/transit/hk/network.json'));
 });
+
+test('the Hong Kong directory distinguishes MTR codes from transit numbers and serves connected track shapes', async () => {
+  const read = (file: string) =>
+    JSON.parse(
+      readFileSync(new URL('../../dist/latest/catalog/transit/hk/' + file + '.json', import.meta.url), 'utf8'),
+    );
+  const net: TransitNetwork = read('network');
+  for (const q of ['EXC', 'EXH', '會展', '会展']) assert.equal(findStops(net, q)[0][0], 'hk-exh');
+  assert.equal(findStops(net, '屯門泳池')[0][0], 'hk-250');
+  assert.equal(findLines(net, '東鐵')[0].line, 'EAL');
+  assert.equal(findLines(net, '614P')[0].line, '614P');
+  assert.equal(transitQuery('MTR EXC'), true);
+  const rail = read('rail');
+  assert.ok(rail['AEL/hk-kow/hk-tsy'].length > 4);
+  assert.ok(rail['EAL/hk-shs/hk-lmc'].length > 4);
+  assert.ok(rail['EAL/hk-shs/hk-low'].length > 4);
+  assert.equal(rail['614P/hk-240/hk-001'], undefined);
+  for (const [pair, line] of Object.entries(rail as Record<string, number[][]>)) {
+    for (const [i, s] of pair.split('/').slice(1).entries()) {
+      const [x, y] = net.points[s].position;
+      const [lng, lat] = line.at(-i)!;
+      assert.ok(Math.hypot(lng - x, lat - y) < 0.003, pair);
+    }
+  }
+});

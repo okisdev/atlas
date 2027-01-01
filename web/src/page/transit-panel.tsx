@@ -45,9 +45,17 @@ function Options({ net, go, route, view }: Props) {
   const w = useWords(),
     l = w.transit;
   const [q, set] = useState('');
-  const stops = q.trim() && !/^\d{1,3}[a-z]?$/i.test(q.trim()) ? findStops(net, q) : [];
+  const stops = q.trim() && (net.region === 'hk' || !/^\d{1,3}[a-z]?$/i.test(q.trim())) ? findStops(net, q) : [];
   const lines = findLines(net, q).filter((p) =>
-    route.layer === 'bus' ? p.mode === 'bus' : route.layer === 'metro' ? p.mode !== 'bus' : true,
+    net.region === 'hk' && !q.trim() && (route.layer ?? 'map') === 'map'
+      ? p.mode === 'metro'
+      : route.layer === 'light'
+        ? p.mode === 'light-rail'
+        : route.layer === 'bus'
+          ? p.mode === 'bus'
+          : route.layer === 'metro'
+            ? p.mode !== 'bus'
+            : true,
   );
   const selected = route.lines?.split(',') ?? [];
   const toggle = (id: string) =>
@@ -59,7 +67,7 @@ function Options({ net, go, route, view }: Props) {
   return (
     <>
       <nav className="chips rail-filters">
-        {(['map', 'bus', 'metro', 'volume'] as const).map((k) => (
+        {(net.region === 'hk' ? (['map', 'light'] as const) : (['map', 'bus', 'metro', 'volume'] as const)).map((k) => (
           <span key={k} data-active={(route.layer ?? 'map') === k || undefined}>
             <Go go={go} to={{ ...networkRoute(net.region), layer: k }}>
               {k === 'bus' ? w.guide.bus : l[k]}
@@ -67,7 +75,7 @@ function Options({ net, go, route, view }: Props) {
           </span>
         ))}
       </nav>
-      {route.layer === 'volume' ? (
+      {net.region === 'sg' && route.layer === 'volume' ? (
         <Volume view={view} net={net} go={go} route={route} />
       ) : (
         <>
@@ -111,7 +119,7 @@ function Options({ net, go, route, view }: Props) {
                 </button>
                 <Go go={go} to={patternRoute(p.id, route)}>
                   <Badge p={p} />
-                  <b>{p.mode === 'bus' ? net.points[p.stops[0]].name + ' → ' + p.direction : p.name}</b>
+                  <b>{p.mode === 'bus' ? net.points[p.stops[0]].name + ' → ' + p.direction : (p[w.field] ?? p.name)}</b>
                 </Go>
               </li>
             ))}
@@ -345,7 +353,8 @@ function Line({ route, view, net, go }: Props) {
           <select aria-label={l.direction} value={p.id} onChange={(e) => go(patternRoute(e.target.value, route))}>
             {others.map((a) => (
               <option key={a.id} value={a.id}>
-                {title(net.points[a.stops[0]], w.field)} → {a.direction} ({a.stops.length})
+                {title(net.points[a.stops[0]], w.field)} →{' '}
+                {net.region === 'hk' ? title(net.points[a.stops.at(-1)!], w.field) : a.direction} ({a.stops.length})
               </option>
             ))}
           </select>
@@ -371,8 +380,8 @@ function Line({ route, view, net, go }: Props) {
         </details>
       )}
       {view.shapes.failed && <Waiting {...view.shapes} />}
-      <h2>{l.times}</h2>
-      {!times && <Waiting {...view.times} />}
+      <h2>{net.region === 'hk' ? l.services : l.times}</h2>
+      {net.region === 'sg' && !times && <Waiting {...view.times} />}
       <ol className="rows rail-calls">
         {p.stops.map((k, i) => (
           <li key={i}>
@@ -444,15 +453,18 @@ function Board(props: Props) {
             {w.rail.nearby}
           </Go>
         )}
-        <Go go={go} to={{ ...stopRoute(id, route), layer: route.layer === 'volume' ? undefined : 'volume' }}>
-          {route.layer === 'volume' ? l.times : l.volume}
-        </Go>
+        {net.region === 'sg' && (
+          <Go go={go} to={{ ...stopRoute(id, route), layer: route.layer === 'volume' ? undefined : 'volume' }}>
+            {route.layer === 'volume' ? l.times : l.volume}
+          </Go>
+        )}
       </nav>
-      {route.layer === 'volume' ? (
+      {net.region === 'sg' && route.layer === 'volume' ? (
         <Volume {...props} />
       ) : (
         <>
-          <StationSearch net={net} route={route} go={go} />
+          {stop.special && <p className="rail-note">{l.special}</p>}{' '}
+          {net.region === 'sg' && <StationSearch net={net} route={route} go={go} />}
           {useLive && (
             <>
               <h2>
@@ -545,8 +557,8 @@ function Board(props: Props) {
               </nav>
             </>
           )}
-          <h2>{l.times}</h2>
-          {!times ? (
+          <h2>{net.region === 'hk' ? l.services : l.times}</h2>
+          {net.region === 'sg' && !times ? (
             <Waiting {...view.times} />
           ) : (
             <ul className="rows connections">
@@ -555,7 +567,7 @@ function Board(props: Props) {
                   <Go to={patternRoute(p.id, route)} go={go}>
                     <Badge p={p} />
                     <b>
-                      {p.direction}
+                      {net.region === 'hk' ? title(net.points[p.stops.at(-1)!], w.field) : p.direction}
                       <em>
                         {i + 1} · {l.point} {title(net.points[p.stops[i + 1]], w.field)}
                       </em>
@@ -563,7 +575,7 @@ function Board(props: Props) {
                     {minutes.length ? (
                       <small>{clock(Math.min(...minutes)) + ' · ' + clock(Math.max(...minutes))}</small>
                     ) : (
-                      <Timings p={p} i={i} times={times} day={view.day} />
+                      times && <Timings p={p} i={i} times={times} day={view.day} />
                     )}
                   </Go>
                 </li>
@@ -605,14 +617,20 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
   const head = stop
     ? title(stop, w.field) + (to ? ' → ' + title(to, w.field) : '')
     : pattern
-      ? pattern.line + ' → ' + pattern.direction
-      : l.title;
+      ? pattern.line +
+        ' → ' +
+        (net?.region === 'hk' ? title(net.points[pattern.stops.at(-1)!], w.field) : pattern.direction)
+      : r.transit === 'hk'
+        ? l.hk
+        : l.title;
   const sub = stop
     ? [stop.codes.join(' · '), stop.road, r.exit].filter(Boolean).join(' · ')
     : pattern
-      ? net?.points[pattern.stops[0]].name
+      ? title(net?.points[pattern.stops[0]], w.field)
       : net
-        ? 'MRT · LRT · ' + w.guide.bus
+        ? net.region === 'hk'
+          ? 'MTR · ' + l.light
+          : 'MRT · LRT · ' + w.guide.bus
         : undefined;
   const home = !r.stop && !r.pattern;
   const date = (day?: string, at?: string) => go({ ...r, day, at, run: undefined });
@@ -630,13 +648,13 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
               : networkRoute(net?.region ?? 'sg')
         }
         note={sub}
-        mark={<Sign>{stop && !stop.road ? <SubwayIcon /> : <BusIcon />}</Sign>}
+        mark={<Sign>{r.transit === 'hk' || (stop && !stop.road) ? <SubwayIcon /> : <BusIcon />}</Sign>}
       />
       {!props ? (
         <Waiting {...network} />
       ) : (
         <>
-          {!home && (
+          {net?.region === 'sg' && !home && (
             <div className="rail-date transit-date">
               <input
                 aria-label={w.rail.date}
@@ -657,7 +675,7 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
           )}
           {view.outside ? (
             <None>{l.earlier}</None>
-          ) : (r.stop && !stop) || (r.pattern && !pattern) || (r.to && !to) ? (
+          ) : (r.stop && !stop) || (r.pattern && !pattern) || (r.to && (!to || net?.region === 'hk')) ? (
             <None>{w.missing}</None>
           ) : to ? (
             <Trips {...props} />
@@ -669,11 +687,11 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
             <Options {...props} />
           )}
           {view.rail.failed && <Waiting {...view.rail} />}
-          <Alerts view={view} />
+          {net?.region === 'sg' && <Alerts view={view} />}
           <small className="credit">
-            SGT ·{' '}
+            {net?.region === 'hk' ? 'HKT' : 'SGT'} ·{' '}
             <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">
-              LTA DataMall
+              {net?.region === 'hk' ? 'MTR · DATA.GOV.HK' : 'LTA DataMall'}
             </a>{' '}
             · {net?.version}
             {stop?.road && ' · ArriveLah'}

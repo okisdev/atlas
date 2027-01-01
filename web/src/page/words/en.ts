@@ -36,6 +36,10 @@ export const en = {
   overview: 'Street detail unavailable here',
   tileRetry: 'Retry map tiles',
   transit: {
+    hk: 'Hong Kong rail',
+    light: 'Light Rail',
+    services: 'Services',
+    special: 'Special services only',
     stops: 'stops',
     title: 'Singapore transit',
     network: 'Public transport',
