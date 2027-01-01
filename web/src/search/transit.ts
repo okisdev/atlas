@@ -1,0 +1,147 @@
+import type {
+  BoardingPoint,
+  TransitNetwork,
+  TransitPattern,
+  TransitTimes,
+  TransitExit,
+  TransitWalks,
+  TransitShapes,
+  TransitVolume,
+} from 'atlas-pipeline/formats';
+import { catalog } from '../catalog.ts';
+import type { Route } from '../page/route.ts';
+import type { Hit } from './hit.ts';
+
+type Files = {
+  network: TransitNetwork;
+  times: TransitTimes;
+  walk: TransitWalks;
+  shapes: TransitShapes;
+  rail: TransitShapes;
+  exits: TransitExit[];
+  volume: TransitVolume;
+};
+function file<K extends keyof Files>(name: K) {
+  let cached: Promise<Files[K]> | undefined;
+  return () => {
+    cached ??= catalog<Files[K]>(location.origin, 'catalog/transit/sg/' + name + '.json')
+      .then((value) => {
+        if (
+          !value ||
+          typeof value !== 'object' ||
+          (name === 'network' && (!('patterns' in value) || !Array.isArray(value.patterns))) ||
+          (name === 'times' && !('windows' in value))
+        )
+          throw new Error('Invalid transit data');
+        return value;
+      })
+      .catch((e) => {
+        cached = undefined;
+        throw e;
+      });
+    return cached;
+  };
+}
+export const cityFiles = {
+  network: file('network'),
+  times: file('times'),
+  exits: file('exits'),
+  walk: file('walk'),
+  shapes: file('shapes'),
+  rail: file('rail'),
+  volume: file('volume'),
+};
+export const singapore: Route = { place: 'sg', transit: 'sg' };
+export const stopRoute = (stop: string, r?: Route): Route => ({ ...singapore, stop, day: r?.day, at: r?.at });
+export const patternRoute = (pattern: string, r?: Route): Route => ({ ...singapore, pattern, day: r?.day, at: r?.at });
+export const titles = (p: BoardingPoint) => ({ name: p.name, zh: p.zh ?? p.name, zhHant: p.zhHant ?? p.name });
+export const transitQuery = (text: string) =>
+  /^(?:sg\s+|(?:bus|mrt|lrt)(?=\s|\d|$)|singapore (?:bus|transit|mrt)|新加坡(?:公交|巴士|地铁|地鐵|交通)|乌节|烏節|樟宜|orchard\b|changi airport\b|(?:ns|ew|cg|cc|ce|dt|te|ne|bp|se|sw|pe|pw)\d{1,2}$|\d{5}$|\d{1,3}[a-z]?$)/i.test(
+    text.trim(),
+  );
+const clean = (s: string) => s.trim().toLowerCase().replace(/\s+/g, '');
+export function findStops(net: TransitNetwork, term: string) {
+  const q = clean(term);
+  if (!q) return [];
+  const score = (p: BoardingPoint) =>
+    p.codes.some((c) => clean(c) === q) ? 0 : [p.name, p.zh, p.zhHant].some((s) => s && clean(s) === q) ? 1 : 2;
+  return Object.entries(net.points)
+    .filter(([, p]) => [...p.codes, p.name, p.zh, p.zhHant, p.road].some((s) => s && clean(s).includes(q)))
+    .sort(([, a], [, b]) => score(a) - score(b) || Number(!!a.road) - Number(!!b.road))
+    .slice(0, 12);
+}
+export function findLines(net: TransitNetwork, term: string) {
+  const q = clean(term);
+  const lines = new Map<string, TransitPattern>();
+  for (const p of net.patterns)
+    if (
+      (!lines.has(p.line) || (p.mode !== 'bus' && p.stops.length > lines.get(p.line)!.stops.length)) &&
+      (!q || clean(p.line).includes(q) || clean(p.name).includes(q))
+    )
+      lines.set(p.line, p);
+  return [...lines.values()].sort(
+    (a, b) =>
+      Number(clean(b.line) === q) - Number(clean(a.line) === q) ||
+      a.line.localeCompare(b.line, 'en', { numeric: true }),
+  );
+}
+export async function transitHits(text: string, local = false): Promise<Hit[]> {
+  const scoped = local || /^(?:sg\s|singapore\s|新加坡|(?:bus|mrt|lrt|巴士|公交)\s*\d)/i.test(text);
+  const airport = !scoped && /^(?:changi airport|樟宜机[场場]|樟宜機場)$/i.test(text);
+  const term = text
+    .trim()
+    .replace(/^(?:singapore |sg\s+|新加坡)/i, '')
+    .replace(/^(?:mrt|lrt|bus|公交|巴士|地铁|地鐵|交通)\s*/i, '')
+    .replace(/\s*(?:mrt|lrt|station|站)$/i, '');
+  if (!term || clean(term) === 'transit')
+    return [
+      {
+        key: 'transit sg',
+        subject: { transit: 'network', name: 'Singapore' },
+        to: singapore,
+        fit: 0,
+        weight: scoped ? 16000 : 200,
+      },
+    ];
+  const net = await cityFiles.network();
+  const stops = findStops(net, term).map(([id, p]): Hit => ({
+    key: 'stop ' + id,
+    to: stopRoute(id),
+    subject: { transit: p.road ? 'bus' : 'metro', ...titles(p), code: p.codes.join(' · ') },
+    fit: airport
+      ? 3
+      : p.codes.some((c) => clean(c) === clean(term)) ||
+          [p.name, p.zh, p.zhHant].some((s) => s && clean(s) === clean(term))
+        ? 0
+        : 2,
+    weight: scoped ? 15000 : 300,
+  }));
+  const lines = findLines(net, term)
+    .slice(0, 3)
+    .map((p): Hit => ({
+      key: 'service ' + p.line,
+      to: patternRoute(p.id),
+      subject: { transit: 'line', name: p.name, code: p.line === p.name ? 'Singapore' : p.line },
+      fit: clean(p.line) === clean(term) ? 0 : 2,
+      weight: scoped ? 17000 : 310,
+    }));
+  return [...lines, ...stops].slice(0, 9);
+}
+
+export function arrivalPattern(
+  net: TransitNetwork,
+  stop: string,
+  row: { line: string; destination: string; visit: number },
+) {
+  const possible = net.patterns.filter(
+    (p) => p.mode === 'bus' && p.line.toLowerCase() === row.line.toLowerCase() && p.stops.slice(0, -1).includes(stop),
+  );
+  const exact = possible.filter((p) => p.stops.at(-1) === row.destination);
+  const matches = exact.length ? exact : possible;
+  if (matches.length !== 1) return;
+  const pattern = matches[0];
+  const order = pattern.stops.flatMap((id, i) => (id === stop && i < pattern.stops.length - 1 ? [i] : []));
+  const index = order[row.visit - 1];
+  if (index === undefined) return;
+  return { pattern, index };
+}

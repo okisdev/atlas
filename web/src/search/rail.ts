@@ -1,3 +1,4 @@
+import { serviceTime } from 'atlas-pipeline/service-day';
 import type {
   RailEdition,
   RailIndex,
@@ -31,13 +32,13 @@ export function railFile<T>(path: string) {
   });
   return read;
 }
-export const railToday = () => new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10);
+export const railToday = () => serviceTime('Asia/Shanghai').day;
 
 export const national: Route = { rail: 'cn', place: 'cn' };
 export const lineLink = (line: string, day?: string): Route => ({ ...national, line, day });
 export const boardLink = (from: string, day?: string, to?: string): Route => ({ ...national, from, day, to });
 export const trainLink = (t: RailTrip, day: string): Route => ({ ...national, train: t.numbers[0], run: t.id, day });
-export const isRail = (route: Route) => !!(route.rail === 'cn' || route.train || route.line);
+export const isRail = (route: Route) => !route.transit && !!(route.rail === 'cn' || route.train || route.line);
 
 const normalize = (text: string) =>
   text

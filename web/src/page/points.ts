@@ -3,9 +3,10 @@ import type { AccessPoint } from '../access.ts';
 import type { Route } from './route.ts';
 
 export type { Viewport } from 'atlas-pipeline/formats';
-export type MapPoint = Omit<DirectoryPoint, 'type'> & { type: DirectoryPoint['type'] | AccessPoint['kind'] };
+export type MapPoint = Omit<DirectoryPoint, 'type'> & { type: DirectoryPoint['type'] | AccessPoint['kind'] | 'bus' };
 
 export function pointRoute({ type, region, brand, id }: MapPoint): Route {
+  if (type === 'bus') return { place: region, transit: region, stop: id };
   if (type === 'entrance' || type === 'gate' || type === 'facility') return { place: region, access: id };
   if (type === 'hotel' || type === 'store') return { place: region, id: brand, [type]: id };
   if (type === 'hospital' || type === 'university') return { place: region, [type]: id };

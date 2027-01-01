@@ -15,6 +15,13 @@ export interface Route {
   connection?: string;
   leg?: string;
   flight?: string;
+  transit?: string;
+  stop?: string;
+  pattern?: string;
+  at?: string;
+  layer?: string;
+  sort?: string;
+  exit?: string;
   rail?: string;
   train?: string;
   line?: string;
@@ -60,6 +67,13 @@ const PARTS = [
   'connection',
   'leg',
   'flight',
+  'transit',
+  'stop',
+  'pattern',
+  'at',
+  'layer',
+  'sort',
+  'exit',
   'rail',
   'train',
   'line',

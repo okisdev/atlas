@@ -350,7 +350,7 @@ export default function WorldMap({
     };
     const objects = () =>
       latest.current.onRailLine
-        ? ['point-cluster', 'point', 'point-name']
+        ? ['point-cluster', 'point', 'point-name', 'urban-name', 'urban-stop', 'tap-volume']
         : latest.current.transit
           ? ['transit-stop', 'transit-name']
           : ['point-cluster', 'point', 'point-name', 'airport', 'town'];
@@ -376,6 +376,13 @@ export default function WorldMap({
           };
           choices.set(key, { key, type: 'cluster', name: point_count.toLocaleString(words.tag), open });
         } else if (feature.source === 'transit' && latest.current.transit?.stationIds.has(code)) {
+          choices.set(key, {
+            key,
+            type: 'station',
+            name: feature.properties[words.field] ?? feature.properties.name,
+            open: () => latest.current.onStop(code),
+          });
+        } else if (feature.source === 'railways' && feature.properties.urban) {
           choices.set(key, {
             key,
             type: 'station',
@@ -454,7 +461,7 @@ export default function WorldMap({
         }
       }
       if (rail && created.getLayer('rail-hub')) {
-        const stop = codeUnder(event, 'rail-hub', 'rail-hub-name');
+        const stop = codeUnder(event, 'rail-hub', 'rail-hub-name', 'urban-stop', 'urban-name', 'tap-volume');
         if (stop) return latest.current.onStop(stop);
       }
       if (rail && !nearby(event).some((item) => item.source === 'points')) {
@@ -465,7 +472,7 @@ export default function WorldMap({
               [x - 6, y - 6],
               [x + 6, y + 6],
             ],
-            { layers: ['rail-tracks'] },
+            { layers: ['rail-tracks', 'transit-sketch'] },
           )
           .find((item) => item.properties.line);
         if (line) rail(line.properties.line);

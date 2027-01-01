@@ -12,6 +12,7 @@ import type { Route } from '../page/route.ts';
 
 /** What a hit is about. A row names it, and the route opens it. */
 export type Subject =
+  | { transit: 'network' | 'bus' | 'metro' | 'line'; name: string; zh?: string; zhHant?: string; code?: string }
   | { brand: Brand; place?: string }
   | { airport: Airport }
   | { model: string; mark?: string }

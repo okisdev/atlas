@@ -1,0 +1,49 @@
+import assert from 'node:assert/strict';
+import { readFileSync } from 'node:fs';
+import test from 'node:test';
+import { isRail } from '../src/search/rail.ts';
+import { findLines, findStops, patternRoute, stopRoute, transitQuery } from '../src/search/transit.ts';
+import type { TransitNetwork } from 'atlas-pipeline/formats';
+const network: TransitNetwork = JSON.parse(
+  readFileSync(new URL('../../dist/latest/catalog/transit/sg/network.json', import.meta.url), 'utf8'),
+);
+test('stop numbers, named interchanges and letter suffixes resolve within the right network', () => {
+  for (const q of ['09023', 'SG 09023', 'NS22', 'TE14', '乌节站', '190', 'bus 14e', '新加坡交通'])
+    assert.ok(transitQuery(q), q);
+  for (const q of ['G3', 'Business', '+6512345678', '123456', 'abc.com']) assert.equal(transitQuery(q), false, q);
+  for (const q of ['Orchard', 'NS22', 'TE14', '乌节', '烏節']) assert.equal(findStops(network, q)[0][0], 'sg-q2641398');
+  assert.equal(findStops(network, '09023')[0][0], '09023');
+  assert.equal(findLines(network, '190')[0].id, '190.1');
+  assert.equal(findLines(network, '14E')[0].id, '14e.1');
+  assert.ok(findLines(network, 'NS')[0].stops.length >= 27);
+  assert.equal(isRail(patternRoute('190.1')), false);
+  assert.equal(isRail({ ...stopRoute('09023'), line: '190' }), false);
+  assert.equal(isRail({ rail: 'cn', line: 'r356778' }), true);
+});
+
+test('street numbers and bus identifiers do not take over previously matching phone and airport codes', async (t) => {
+  const { createSearch, ranked } = await import('../src/search/index.ts');
+  const { transitHits } = await import('../src/search/transit.ts');
+  const search = createSearch(JSON.parse(readFileSync(new URL('../../dist/page.json', import.meta.url), 'utf8')));
+  Object.defineProperty(globalThis, 'location', { value: { origin: 'https://example.com' }, configurable: true });
+  t.after(() => {
+    Reflect.deleteProperty(globalThis, 'location');
+  });
+  t.mock.method(globalThis, 'fetch', async () => Response.json(network));
+  for (const q of ['65', '86', '120', '190', 'BUS', '44009', 'Changi Airport']) {
+    const before = search(q);
+    const after = ranked([...before, ...(await transitHits(q))]);
+    assert.equal(after[0].key, before[0].key, q);
+    assert.ok(after.some((x) => 'transit' in x.subject));
+  }
+  for (const q of ['190', 'NS22', '44009'])
+    assert.ok('transit' in ranked([...search(q), ...(await transitHits(q, true))])[0].subject);
+});
+
+test('a live marker and its row select the same direction and the same visit on a loop', async () => {
+  const { arrivalPattern } = await import('../src/search/transit.ts');
+  const arrival = { line: '190', destination: '44009', visit: 1 };
+  assert.equal(arrivalPattern(network, '09023', arrival)?.pattern.id, '190.2');
+  assert.equal(arrivalPattern(network, '80199', { line: '11', destination: '80009', visit: 2 })?.index, 17);
+  assert.equal(arrivalPattern(network, '80199', { line: '11', destination: '80009', visit: 3 }), undefined);
+});
