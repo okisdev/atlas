@@ -1,3 +1,5 @@
+import { areaRegions, type Area, type AreaFile } from '../areas.ts';
+import { areasAt, regionOf } from './area-map.ts';
 import { FleetLink } from './aircraft.tsx';
 import { Guide } from './guide.tsx';
 import type {
@@ -20,6 +22,7 @@ import {
   EllipsisIcon,
   GlobeIcon,
   LandmarkIcon,
+  MapIcon,
   MapPinIcon,
   NetworkIcon,
   PhoneIcon,
@@ -128,6 +131,21 @@ export function BrandRow({
     </li>
   );
 }
+export function AreaRow({ area, go }: { area: Area; go: Shared['go'] }) {
+  const words = useWords();
+  return (
+    <li>
+      <Go to={{ place: area.region, area: area.id }} go={go}>
+        <i aria-hidden>
+          <MapIcon />
+        </i>
+        <b>{area[words.field]}</b>
+        {area.level === 'region' && area.subdivision && <small>{area.subdivision}</small>}
+      </Go>
+    </li>
+  );
+}
+
 export function PlaceRow({ place, go }: Pick<Shared, 'go'> & { place: string }) {
   const words = useWords();
   return (
@@ -281,6 +299,11 @@ export function Kinds({ directory, route, go }: Shared) {
             {place && <span>{counts.get(kind)}</span>}
           </Go>
         ))}
+        {place && areaRegions.has(place) && (
+          <Go style={turn(ALL_KINDS.length)} to={{ place, area: 'all' }} go={go}>
+            <MapIcon /> {words.areas}
+          </Go>
+        )}
       </nav>
       {!counts.size && <None>{words.empty}</None>}
       {place && <Basics directory={directory} place={place} />}
@@ -719,9 +742,12 @@ export function CityCard({
   go,
   city,
   stops,
-}: Pick<Shared, 'directory' | 'go'> & { city: City; stops: Asked<Station[]> }) {
+  areas,
+}: Pick<Shared, 'directory' | 'go'> & { city: City; stops: Asked<Station[]>; areas?: Asked<AreaFile> }) {
   const words = useWords();
   const { region, position, timezone, population } = city;
+  const parent = regionOf(city, areas?.value);
+  const districts = areas?.value && areasAt(areas.value, city.id);
   const time = useClock(timezone, words.tag);
   const title = city[words.field];
   const airports = directory.airports
@@ -741,9 +767,25 @@ export function CityCard({
         note={[city.name !== title && city.name, cityMark(city, directory, words), placeName(region, words)]
           .filter(Boolean)
           .join(' · ')}
-        back={{ place: region }}
+        back={{ place: region, area: parent?.id }}
         go={go}
       />
+      {(parent || Boolean(districts?.length)) && (
+        <ul className="rows" aria-label={words.areas}>
+          {parent && <AreaRow area={parent} go={go} />}
+          {districts && districts.length > 0 && (
+            <li>
+              <Go to={{ place: region, area: 'all', city: city.id }} go={go}>
+                <i aria-hidden>
+                  <MapIcon />
+                </i>
+                <b>{words.districts}</b>
+                <small>{districts.length}</small>
+              </Go>
+            </li>
+          )}
+        </ul>
+      )}
       <dl className="facts">
         <Fact sign={<ClockIcon />} label={words.localTime} values={time ? [time] : []} />
         <Fact sign={<UsersIcon />} label={words.population} values={population ? [words.about(population)] : []} />

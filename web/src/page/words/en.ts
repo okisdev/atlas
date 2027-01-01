@@ -42,6 +42,9 @@ export const en = {
   /** An address that is too short to list its networks. */
   wide: 'Many networks start like this. Keep typing.',
   region: 'Country or region',
+  areas: 'Administrative areas',
+  divisions: 'States and regions',
+  districts: 'Districts',
   brands: (total: number) => count(total, 'brand', 'brands'),
   airports: (total: number) => count(total, 'airport', 'airports'),
   station: 'Station',

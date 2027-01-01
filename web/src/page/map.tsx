@@ -16,6 +16,8 @@ import { registerBasemap } from './basemap.ts';
 import { flightsOf } from './flights.ts';
 import { citiesOf, locationsOf, pointKey, type MapPoint, type Viewport } from './points.ts';
 import { imageOf, MapChoices, MapSigns, type MapChoice } from './map-signs.tsx';
+import type { Area, AreaFile } from '../areas.ts';
+import { areasForMap } from './area-map.ts';
 import type { Kind } from './kinds.ts';
 import { useWords } from './language.ts';
 import land from './places.json';
@@ -71,6 +73,10 @@ interface WorldMapProps {
   spot: Spot | undefined;
   spotZoom: number;
   onAirport: (airport: Airport) => void;
+  areas?: AreaFile;
+  area?: string;
+  onArea: (area: Area) => void;
+  onRegion: (region?: string) => void;
   cities: PageCity[];
   onCity: (city: PageCity) => void;
   points: MapPoint[];
@@ -141,6 +147,10 @@ export default function WorldMap({
   onLeg,
   spot: open,
   onAirport,
+  areas,
+  area,
+  onArea,
+  onRegion,
   cities,
   onCity,
   points,
@@ -168,7 +178,11 @@ export default function WorldMap({
   const frame = flights?.routes.get(focus) ?? flights?.bounds;
   const spot = flying ? undefined : open;
   const pointIndex = useMemo(() => new Map(points.map((point) => [pointKey(point), point])), [points]);
+  const selectedArea = areas?.features.find((f) => f.properties.id === area)?.properties;
   const current = {
+    areas,
+    onArea,
+    onRegion,
     totals,
     counted,
     airports,
@@ -227,14 +241,20 @@ export default function WorldMap({
         zoom: created.getZoom(),
       });
     };
+    created.on('idle', () => {
+      const at =
+        created.getZoom() >= 3.5 && !latest.current.flights
+          ? created.queryRenderedFeatures(created.project(created.getCenter()), { layers: ['territory'] })[0]
+          : undefined;
+      latest.current.onRegion(at?.properties.code);
+    });
     created.on('load', report);
     created.on('moveend', report);
     created.on('resize', report);
     created.on('style.load', () => setReady((count) => count + 1));
 
     let hover: FeatureIdentifier | undefined;
-    const light = (code?: string) => {
-      const source = latest.current.flights ? 'flights' : 'ground';
+    const light = (code?: string, source = latest.current.flights ? 'flights' : 'ground') => {
       if (hover && (hover.id !== code || hover.source !== source)) {
         created.setFeatureState(hover, { hover: false });
         hover = undefined;
@@ -273,6 +293,14 @@ export default function WorldMap({
       if (stop && flights?.stops.has(stop)) return stop;
       const code = onLeg && codeUnder(event, 'flight');
       return code && flights?.routes.has(code) ? code : undefined;
+    };
+    const areaUnder = (event: MapMouseEvent) => {
+      const { areas } = latest.current;
+      if (!areas || !created.getLayer('district-fill')) return;
+      const feature = created.queryRenderedFeatures(event.point, {
+        layers: ['district-name', 'district-fill', 'region-name', 'region-fill'],
+      })[0];
+      if (feature) return areas.features.find((f) => f.properties.id === feature.properties.id)?.properties;
     };
     const objects = ['point-cluster', 'point', 'point-name', 'airport', 'town'];
     function choicesOf(features: MapGeoJSONFeature[]) {
@@ -339,6 +367,8 @@ export default function WorldMap({
         return;
       }
       const hit = nearby(event).length > 0;
+      const area = !hit && areaUnder(event);
+      if (area) return light(area.id, 'areas');
       light(hit ? undefined : under(event));
       if (hit) created.getCanvas().style.cursor = 'pointer';
     });
@@ -365,7 +395,11 @@ export default function WorldMap({
       const choices = choicesOf(nearby(event));
       if (choices.length > 1) setChoices(choices);
       else if (choices.length === 1) choices[0].open();
-      else latest.current.onPlace(under(event));
+      else {
+        const area = areaUnder(event);
+        if (area) latest.current.onArea(area);
+        else latest.current.onPlace(under(event));
+      }
     });
     const flip = () => {
       created.setStyle(draw(), { diff: false });
@@ -432,6 +466,13 @@ export default function WorldMap({
     if (ready) void map!.getSource<GeoJSONSource>('points')?.setData(locationsOf(points));
   }, [map, ready, points]);
 
+  useEffect(() => {
+    if (ready) void map?.getSource<GeoJSONSource>('areas')?.setData(areasForMap(areas));
+  }, [map, ready, areas]);
+  useEffect(() => {
+    if (ready && map?.getSource('areas')) map.setGlobalStateProperty('area', area ?? '');
+  }, [map, ready, area]);
+
   const colored = lit.join(' ');
   useEffect(() => {
     if (!ready || !map!.getSource('places')) return;
@@ -461,6 +502,10 @@ export default function WorldMap({
     }
     map.setMinZoom(0.6);
     padMap(map, noPadding);
+    if (selectedArea && !spot) {
+      map.fitBounds(selectedArea.frame, { padding: room(), maxZoom: 14, ...motion });
+      return;
+    }
     const frames = spot
       ? [[...spot.position, ...spot.position]]
       : key
@@ -478,7 +523,7 @@ export default function WorldMap({
       Math.max(...frames.map(([, , , north]) => north)),
     ];
     map.fitBounds(bounds, { padding: room(), maxZoom: spot ? spotZoom : 8, ...motion });
-  }, [map, key, spot, spotZoom, frame]);
+  }, [map, key, spot, spotZoom, frame, selectedArea]);
 
   return (
     <>
@@ -491,6 +536,14 @@ export default function WorldMap({
         <a href="https://protomaps.com" target="_blank" rel="noreferrer">
           Protomaps
         </a>
+        {areas && (
+          <>
+            {' · '}
+            <a href="/areas/NOTICE.txt" target="_blank" rel="noreferrer">
+              {words.areas}
+            </a>
+          </>
+        )}
       </div>
       <MapSigns container={signs} />
       {choices.length > 0 && <MapChoices items={choices} close={() => setChoices([])} />}

@@ -1,10 +1,12 @@
 import type { ExpressionSpecification, LayerSpecification, StyleSpecification } from 'maplibre-gl';
 import { edition, firstZoom, lastZoom } from '../tiles.ts';
 import { localLayers, localName } from './basemap.ts';
+import { areaLayers } from './area-map.ts';
 import type { Words } from './words/en.ts';
 
 export interface Palette {
   water: string;
+  coast: string;
   land: string;
   line: string;
   ink: string;
@@ -16,6 +18,7 @@ export interface Palette {
 }
 export const LIGHT: Palette = {
   water: '#e9ecef',
+  coast: '#c6deec',
   land: '#fdfdfd',
   line: '#ccd0d5',
   ink: '#1c1c1e',
@@ -26,6 +29,7 @@ export const LIGHT: Palette = {
 };
 export const DARK: Palette = {
   water: '#101012',
+  coast: '#142b40',
   land: '#1f1f22',
   line: '#46464a',
   ink: '#ececee',
@@ -44,6 +48,10 @@ const state = (name: string): ExpressionSpecification => ['boolean', ['feature-s
 export function labelsOf({ field, stack }: Words): [layer: string, property: 'text-field' | 'text-font', value: any][] {
   const name = ['coalesce', ['get', field], ['get', 'name']];
   return [
+    ['region-name', 'text-field', name],
+    ['district-name', 'text-field', name],
+    ['region-name', 'text-font', stack],
+    ['district-name', 'text-font', stack],
     ['town', 'text-field', name],
     ['street-name', 'text-field', localName({ field })],
     ['street-name', 'text-font', stack],
@@ -90,8 +98,9 @@ export function styleOf(
   const selected: ExpressionSpecification = ['in', ['get', 'code'], leg];
   const bright: ExpressionSpecification = ['any', selected, state('hover')];
   const endpoint: ExpressionSpecification = ['==', ['geometry-type'], 'Point'];
+  const water: ExpressionSpecification = ['interpolate', ['linear'], ['zoom'], 5, palette.water, 9, palette.coast];
   const layers: LayerSpecification[] = [
-    { id: 'water', type: 'background', paint: { 'background-color': palette.water } },
+    { id: 'water', type: 'background', paint: { 'background-color': water } },
     {
       ...ground,
       id: 'land',
@@ -132,7 +141,7 @@ export function styleOf(
         'fill-antialias': false,
       },
     },
-    { ...ground, id: 'lake', type: 'fill', 'source-layer': 'lake', paint: { 'fill-color': palette.water } },
+    { ...ground, id: 'lake', type: 'fill', 'source-layer': 'lake', paint: { 'fill-color': water } },
     {
       ...ground,
       id: 'province',
@@ -158,7 +167,7 @@ export function styleOf(
       layout: { visibility: 'none' },
       paint: { 'line-color': palette.accent, 'line-opacity': 0.55, 'line-width': wide(3, 0.5, 8, 1.6) },
     },
-    ...localLayers(palette, words),
+    ...localLayers(palette, words, water),
     {
       id: 'place-spot',
       type: 'circle',
@@ -190,6 +199,7 @@ export function styleOf(
         'circle-radius': ['case', state('on'), 4, 1.75],
       },
     },
+    ...areaLayers(palette, words),
     {
       id: 'town',
       type: 'symbol',
@@ -413,7 +423,7 @@ export function styleOf(
   }
   return {
     version: 8,
-    state: { flying: { default: Boolean(flights) }, leg: { default: '' } },
+    state: { flying: { default: Boolean(flights) }, leg: { default: '' }, area: { default: '' } },
     sources: {
       detail: {
         type: 'vector',
@@ -427,6 +437,7 @@ export function styleOf(
         maxzoom: 5,
         promoteId: { territory: 'code' },
       },
+      areas: { type: 'geojson', data: { type: 'FeatureCollection', features: [] }, promoteId: 'id' },
       places: { type: 'geojson', data: places, promoteId: 'code' },
       airports: { type: 'geojson', data: airports },
       cities: { type: 'geojson', data: cities },

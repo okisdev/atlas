@@ -24,6 +24,7 @@ import { AirportCard, CityCard, Kinds, Listing, Profile } from './panel.tsx';
 import { StationCard } from './stations.tsx';
 import { readFlights, stationsAt } from '../search/read.ts';
 import { connectionOf, networkOf } from './airways.ts';
+import { AreaCard, useAreas } from './areas.tsx';
 import { AircraftCard } from './aircraft.tsx';
 import { FlightPanel } from './flight-panel.tsx';
 import { Failed, Looking, None } from './none.tsx';
@@ -92,6 +93,8 @@ export function Page() {
     () => (here.city ? directory?.cities.find(({ id }) => id === here.city) : undefined),
     [directory, here.city],
   );
+  const [region, setRegion] = useState<string>();
+  const areas = useAreas(here.place ?? airport?.region ?? city?.region ?? region);
   const kind = ALL_KINDS.find(({ id }) => id === here.kind);
   const airline =
     brand && directory?.airlines.some((a) => !a.cargo && a.id === brand.id && (!here.place || a.region === here.place));
@@ -109,7 +112,7 @@ export function Page() {
     [directory, catalog.value, airport, brand, here.place, here.flight],
   );
   const routes = { ...catalog, value: network };
-  const travel = Boolean(here.station || city || airport);
+  const travel = !here.area && Boolean(here.station || city || airport);
   const stationRegion = airport?.region ?? city?.region ?? here.place;
   const stops = useAsked(
     stationRegion &&
@@ -287,8 +290,10 @@ export function Page() {
     <AirportCard {...shared} airport={airport} network={routes} />
   ) : here.station && here.place ? (
     <StationCard {...shared} id={here.station} place={here.place} asked={stops} />
+  ) : here.area && here.place ? (
+    <AreaCard {...shared} areas={areas} />
   ) : city ? (
-    <CityCard {...shared} city={city} stops={stops} />
+    <CityCard {...shared} areas={areas} city={city} stops={stops} />
   ) : brand && hotel ? (
     <HotelCard {...shared} brand={brand} hotel={hotel} />
   ) : brand && shop ? (
@@ -302,6 +307,7 @@ export function Page() {
   );
   const steps = [
     here.place,
+    here.area,
     here.kind,
     here.type,
     here.id,
@@ -350,6 +356,10 @@ export function Page() {
           spotZoom={
             airport ? 12 : station ? 14 : hotel || shop || (organization && !organization.near) ? 15 : city ? 10 : 8
           }
+          areas={areas.value}
+          area={here.area}
+          onRegion={setRegion}
+          onArea={({ region, id }) => visit({ place: region, area: id })}
           cities={directory.cities}
           onCity={({ region, id }) => visit({ place: region, city: id })}
           points={points}
