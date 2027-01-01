@@ -101,6 +101,13 @@ export function railFiles(directory: Station[], cities: PageCity[]) {
         throw new Error(`Invalid timetable for ${trip.id}`);
     }
     timetable(files, feed, stations, from, until);
+    for (const prefix of ['coverage', ...Array.from({ length: 32 }, (_, i) => 'paths-' + i)]) {
+      const file = prefix + '.json';
+      const paths = gunzipSync(readFileSync(join(data, 'generated/rail-paths', source.version, file + '.gz')), {
+        maxOutputLength: 14 * 1024 * 1024,
+      });
+      files.set('catalog/rail/' + source.version + '/' + file, paths.toString());
+    }
     return {
       ...source,
       from,

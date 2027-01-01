@@ -529,3 +529,19 @@ export interface RailNetwork {
   vertices: number;
 }
 export type RailOverview = [lineId: string, paths: RailPoint[][]][];
+
+export interface RailSegment {
+  from: string;
+  to: string;
+  lines: string[];
+  path: RailPoint[];
+  confidence: 'relation' | 'inferred';
+}
+export interface RailPath {
+  id: string;
+  segments: (RailSegment | null)[];
+}
+export interface RailPathBook {
+  segments: RailSegment[];
+  trips: Record<string, (number | null)[]>;
+}
