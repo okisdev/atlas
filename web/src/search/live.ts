@@ -15,9 +15,11 @@ import { brandKey, brandRoute, placeKey } from './names.ts';
 import { isNamed, organizationHits } from './organizations.ts';
 import type { Entry } from './read.ts';
 import { shardsIn, stationHits } from './stations.ts';
+import { transitQuery } from './transit.ts';
 import { marked } from './text.ts';
 
 export interface Files {
+  transitHits?: (text: string) => Promise<Hit[]>;
   railHits?: (text: string) => Promise<Hit[]>;
   readTable: ReadTable;
   readNumberTable: ReadTable;
@@ -58,7 +60,7 @@ export const isAddress = (text: string) => Boolean(readAddress(bare(text)) ?? re
 /** Answers that need a file: who has an address or a part of one, and who holds a SWIFT code that no brand has. */
 export function liveReader(
   directory: Directory,
-  { readTable, readNumberTable, institutionsAt, organizationNames, stationNames, railHits }: Files,
+  { readTable, readNumberTable, institutionsAt, organizationNames, stationNames, railHits, transitHits }: Files,
 ) {
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
   const behind = ({ service, carrier }: Holder) =>
@@ -174,7 +176,8 @@ export function liveReader(
         /railway|station|high.speed/i.test(query))
         ? () => railHits(query)
         : undefined;
-    const asked = [holders, ...named, railway].filter((read) => read !== undefined);
+    const city = transitHits && transitQuery(query) ? () => transitHits(query) : undefined;
+    const asked = [holders, ...named, railway, city].filter((read) => read !== undefined);
     if (asked.length)
       return async () => {
         const answers = await Promise.allSettled(asked.map((read) => read()));

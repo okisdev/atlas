@@ -13,6 +13,7 @@ import type {
 import { IconButton } from '@mokiea/react/button';
 import { CopyButton } from '@mokiea/react/copy-field';
 import {
+  BusIcon,
   BanknoteIcon,
   BoardingPassIcon,
   CarIcon,
@@ -292,6 +293,12 @@ export function Kinds({ directory, route, go }: Shared) {
         />
       )}
       <nav className="chips" aria-label={words.kinds}>
+        {place === 'sg' && (
+          <Go to={{ place, transit: place }} go={go}>
+            <BusIcon />
+            {words.transit.network}
+          </Go>
+        )}
         {ALL_KINDS.filter((kind) => counts.has(kind)).map((kind, index) => (
           <Go key={kind.id} style={turn(index)} to={{ place, kind: kind.id }} go={go}>
             <KindIcon kind={kind.id} />
@@ -470,6 +477,17 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
                   go={go}
                 />
               ))}
+            {id === RAILWAY && place === 'sg' && (
+              <li>
+                <Go go={go} to={{ place, transit: place }}>
+                  <i>
+                    <BusIcon />
+                  </i>
+                  <b>{words.transit.title}</b>
+                  <ChevronRightIcon />
+                </Go>
+              </li>
+            )}
             {id === RAILWAY && (place === 'cn' || place === 'hk') && (
               <li>
                 <Go go={go} to={{ rail: 'cn', place: 'cn' }}>
