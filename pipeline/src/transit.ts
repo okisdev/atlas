@@ -338,3 +338,8 @@ export function networkJourneys(
     })
     .slice(0, 4);
 }
+
+export function serviceBands(times: TransitTimes, pattern: string, day: string) {
+  const [{ active }] = operating(times, day, [0]);
+  return (times.frequencies?.[pattern] ?? []).filter(([i]) => active[i]).sort((a, b) => a[1] - b[1]);
+}

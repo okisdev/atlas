@@ -155,6 +155,31 @@ function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
   const patterns = read<TransitNetwork['patterns']>('patterns');
   const version = read<{ version: string }>('release').version;
   if (!isDate(version)) throw new Error('Invalid MTR edition');
+  const surface = read<
+    Pick<TransitNetwork, 'points' | 'patterns'> & Required<Pick<TransitTimes, 'calendars' | 'frequencies'>>
+  >('surface');
+  if (surface.patterns.length !== 14 || Object.keys(surface.points).length !== 123)
+    throw new Error('Incomplete tram release');
+  for (const pattern of surface.patterns) {
+    const rows = surface.frequencies[pattern.id];
+    if (
+      !rows?.length ||
+      rows.some(
+        ([i, start, end, seconds]) => !surface.calendars[i] || start < 0 || end <= start || end > 2880 || seconds <= 0,
+      )
+    )
+      throw new Error('Invalid frequency ' + pattern.id);
+  }
+  Object.assign(points, surface.points);
+  patterns.push(...surface.patterns);
+  save('times', {
+    version,
+    windows: {},
+    scheduled: {},
+    holidays: [],
+    calendars: surface.calendars,
+    frequencies: surface.frequencies,
+  } satisfies TransitTimes);
   const net: TransitNetwork = {
     region: 'hk',
     timezone: 'Asia/Hong_Kong',
@@ -189,7 +214,11 @@ function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
       throw new Error('Invalid service ' + p.id);
     keys.add(p.id);
     for (const [i, key] of p.stops.entries()) {
-      if (!Object.hasOwn(points, key) || key === p.stops[i - 1] || !points[key].fareIds?.[p.line])
+      if (
+        !Object.hasOwn(points, key) ||
+        key === p.stops[i - 1] ||
+        (p.mode !== 'tram' && p.mode !== 'funicular' && !points[key].fareIds?.[p.line])
+      )
         throw new Error('Invalid call ' + p.id + ' ' + key);
       served.add(key);
     }
@@ -201,7 +230,7 @@ function hongKong(stations: Station[], files: Map<string, string | Buffer>) {
   for (const [pair, shape] of Object.entries(rail))
     if (!pairs.has(pair) || shape.length < 2 || !shape.every(insideHK))
       throw new Error('Invalid Hong Kong track ' + pair);
-  if (Object.keys(rail).length < 576) throw new Error('Review Hong Kong track coverage');
+  if (Object.keys(rail).length < 971) throw new Error('Review Hong Kong track coverage');
   const prices = read<HongKongFares>('fares');
   for (const group of ['airport', 'light', 'rail'] as const) {
     const { pairs, rates } = prices[group];

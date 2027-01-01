@@ -36,6 +36,11 @@ export const zhHant: Words = {
   overview: '這裡暫未提供街道詳圖',
   tileRetry: '重新載入底圖',
   transit: {
+    tram: '電車及纜車',
+    posted: '公布全程票價',
+    originBands: '總站班距',
+    noBand: '當日未有班次資料',
+
     balanced: '建議',
     untimed: '按停站次序及步行連接規劃。開車時間及尾班轉乘請向營辦商確認。',
     serviceHours: '首尾班車',

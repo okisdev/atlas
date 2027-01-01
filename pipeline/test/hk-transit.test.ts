@@ -84,3 +84,18 @@ test('untimed journeys respect branches, circular services, airport restrictions
     true,
   );
 });
+
+test('Hong Kong Tramways and Peak Tram publish directional calls and dated departure bands only', async () => {
+  const { serviceBands } = await import('../src/transit.ts');
+  const load = (key: string) =>
+    JSON.parse(readFileSync(new URL('../../dist/latest/catalog/transit/hk/' + key + '.json', import.meta.url), 'utf8'));
+  const data = load('network') as import('../src/formats.ts').TransitNetwork;
+  const times = load('times');
+  assert.equal(data.patterns.filter((p) => p.mode === 'tram').length, 12);
+  assert.equal(data.patterns.filter((p) => p.mode === 'funicular').length, 2);
+  assert.equal(data.patterns.find((p) => p.id === '4001.2')!.stops.length, 41);
+  assert.equal(data.points['td-99801'].name, 'Garden Road Peak Tram Terminal');
+  assert.equal(serviceBands(times, '5001.1', '2027-01-02')[0][3], 900);
+  assert.equal(serviceBands(times, '4001.1', '2027-01-02').length > 5, true);
+  assert.ok(!times.scheduled['4001.1']);
+});

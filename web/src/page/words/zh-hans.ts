@@ -28,6 +28,11 @@ export const zhHans: Words = {
   overview: '这里暂未覆盖街道详图',
   tileRetry: '重新加载底图',
   transit: {
+    tram: '电车及缆车',
+    posted: '公布全程票价',
+    originBands: '起点站班距',
+    noBand: '当日无班距资料',
+
     balanced: '推荐',
     untimed: '按站序和步行连接规划。发车时间及末班换乘请向运营方确认。',
     serviceHours: '首末班车',

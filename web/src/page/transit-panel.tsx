@@ -3,7 +3,7 @@ import { HKTrains, RailUpdates } from './hk-trains.tsx';
 import type { TransitNetwork, TransitPattern, TransitTimes, BoardingPoint } from 'atlas-pipeline/formats';
 import { kilometers } from 'atlas-pipeline/distance';
 import { serviceClock as clock } from 'atlas-pipeline/service-day';
-import { departures, serviceDepartures, callsAt, serviceWindow } from 'atlas-pipeline/transit';
+import { serviceBands, departures, serviceDepartures, callsAt, serviceWindow } from 'atlas-pipeline/transit';
 import { BusIcon, SubwayIcon, ArrowLeftRightIcon } from '@mokiea/react/icon';
 import { useMemo, useState } from 'react';
 import {
@@ -37,6 +37,14 @@ function Badge({ p }: { p: TransitPattern }) {
   );
 }
 function Timings({ p, i, times, day }: { p: TransitPattern; i: number; times: TransitTimes; day: string }) {
+  if (p.baseFare) {
+    const bands = serviceBands(times, p.id, day);
+    return i === 0 && bands.length ? (
+      <small>
+        {clock(bands[0][1])} · {clock(bands.at(-1)![2])}
+      </small>
+    ) : null;
+  }
   if (p.mode === 'bus') {
     const w = serviceWindow(times, p.id, i, day);
     return <small>{w ? clock(w.first) + ' · ' + clock(w.last) : '—'}</small>;
@@ -52,13 +60,15 @@ function Options({ net, go, route, view }: Props) {
   const lines = findLines(net, q).filter((p) =>
     net.region === 'hk' && !q.trim() && (route.layer ?? 'map') === 'map'
       ? p.mode === 'metro'
-      : route.layer === 'light'
-        ? p.mode === 'light-rail'
-        : route.layer === 'bus'
-          ? p.mode === 'bus'
-          : route.layer === 'metro'
-            ? p.mode !== 'bus'
-            : true,
+      : route.layer === 'tram'
+        ? p.mode === 'tram' || p.mode === 'funicular'
+        : route.layer === 'light'
+          ? p.mode === 'light-rail'
+          : route.layer === 'bus'
+            ? p.mode === 'bus'
+            : route.layer === 'metro'
+              ? p.mode !== 'bus'
+              : true,
   );
   const selected = route.lines?.split(',') ?? [];
   const toggle = (id: string) =>
@@ -70,13 +80,15 @@ function Options({ net, go, route, view }: Props) {
   return (
     <>
       <nav className="chips rail-filters">
-        {(net.region === 'hk' ? (['map', 'light'] as const) : (['map', 'bus', 'metro', 'volume'] as const)).map((k) => (
-          <span key={k} data-active={(route.layer ?? 'map') === k || undefined}>
-            <Go go={go} to={{ ...networkRoute(net.region), layer: k }}>
-              {k === 'bus' ? w.guide.bus : l[k]}
-            </Go>
-          </span>
-        ))}
+        {(net.region === 'hk' ? (['map', 'light', 'tram'] as const) : (['map', 'bus', 'metro', 'volume'] as const)).map(
+          (k) => (
+            <span key={k} data-active={(route.layer ?? 'map') === k || undefined}>
+              <Go go={go} to={{ ...networkRoute(net.region), layer: k }}>
+                {k === 'bus' ? w.guide.bus : l[k]}
+              </Go>
+            </span>
+          ),
+        )}
       </nav>
       {net.region === 'sg' && route.layer === 'volume' ? (
         <Volume view={view} net={net} go={go} route={route} />
@@ -488,6 +500,27 @@ function Trips({ route, view, go, net }: Props) {
     </>
   );
 }
+function Bands({ times, pattern, day }: { times: TransitTimes; pattern: string; day: string }) {
+  const { transit: l } = useWords();
+  const rows = serviceBands(times, pattern, day);
+  if (!rows.length) return <p className="rail-note">{l.noBand}</p>;
+  const mins = rows.map((r) => r[3] / 60);
+  return (
+    <details className="transit-details bands">
+      <summary>
+        {l.originBands} · {Math.min(...mins)}
+        {Math.max(...mins) !== Math.min(...mins) ? '–' + Math.max(...mins) : ''} {l.min}
+      </summary>
+      <ol className="floor-items">
+        {rows.map(([, a, b, n], i) => (
+          <li key={i}>
+            {clock(a)} – {clock(b)} · {n / 60} {l.min}
+          </li>
+        ))}
+      </ol>
+    </details>
+  );
+}
 function Line({ route, view, net, go }: Props) {
   const p = view.pattern!,
     w = useWords(),
@@ -519,6 +552,12 @@ function Line({ route, view, net, go }: Props) {
           ? ' · ' + l.stopOrder
           : ''}
       </p>
+      {p.baseFare && (
+        <p className="rail-note">
+          {l.posted} · HK${(p.baseFare / 100).toFixed(2)}
+        </p>
+      )}
+      {p.baseFare && times && <Bands times={times} pattern={p.id} day={view.day} />}
       {p.frequency && (
         <details className="transit-details">
           <summary>
@@ -528,8 +567,8 @@ function Line({ route, view, net, go }: Props) {
         </details>
       )}
       {view.shapes.failed && <Waiting {...view.shapes} />}
-      <h2>{net.region === 'hk' ? l.services : l.times}</h2>
-      {net.region === 'sg' && !times && <Waiting {...view.times} />}
+      <h2>{net.region === 'hk' ? (view.surface ? l.tram : l.services) : l.times}</h2>
+      {(net.region === 'sg' || view.surface) && !times && <Waiting {...view.times} />}
       <ol className="rows rail-calls">
         {p.stops.map((k, i) => (
           <li key={i}>
@@ -614,7 +653,7 @@ function Board(props: Props) {
           {net.region === 'hk' && stop.arrivalCode && /^[A-Z]/.test(stop.arrivalCode) && (
             <Indoors key={id + route.exit} station={id} exit={route.exit} />
           )}
-          {net.region === 'hk' && <HKTrains key={id} stop={stop} net={net} />}
+          {net.region === 'hk' && stop.arrivalCode && <HKTrains key={id} stop={stop} net={net} />}
           {net.region === 'hk' && <ServiceHours point={stop} />}
           {stop.special && <p className="rail-note">{l.special}</p>}{' '}
           {!stop.special && <StationSearch net={net} route={route} go={go} />}
@@ -710,8 +749,8 @@ function Board(props: Props) {
               </nav>
             </>
           )}
-          <h2>{net.region === 'hk' ? l.services : l.times}</h2>
-          {net.region === 'sg' && !times ? (
+          <h2>{net.region === 'hk' ? (view.surface ? l.tram : l.services) : l.times}</h2>
+          {(net.region === 'sg' || view.surface) && !times ? (
             <Waiting {...view.times} />
           ) : (
             <ul className="rows connections">
@@ -782,7 +821,7 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
       ? title(net?.points[pattern.stops[0]], w.field)
       : net
         ? net.region === 'hk'
-          ? 'MTR · ' + l.light
+          ? 'MTR · ' + l.light + ' · ' + l.tram
           : 'MRT · LRT · ' + w.guide.bus
         : undefined;
   const home = !r.stop && !r.pattern;
@@ -807,7 +846,7 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
         <Waiting {...network} />
       ) : (
         <>
-          {net?.region === 'sg' && !home && (
+          {(net?.region === 'sg' || view.surface) && !home && (
             <div className="rail-date transit-date">
               <input
                 aria-label={w.rail.date}
@@ -817,12 +856,14 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
                 value={view.day}
                 onChange={(e) => date(e.target.value, r.at)}
               />
-              <input
-                aria-label={l.depart}
-                type="time"
-                value={clock(view.minute)}
-                onChange={(e) => date(view.day, e.target.value)}
-              />
+              {!view.surface && (
+                <input
+                  aria-label={l.depart}
+                  type="time"
+                  value={clock(view.minute)}
+                  onChange={(e) => date(view.day, e.target.value)}
+                />
+              )}
               {(r.at || r.day) && <button onClick={() => date()}>{l.now}</button>}
             </div>
           )}
@@ -848,7 +889,7 @@ export function TransitPanel({ view, ...shared }: Shared & { view: CityTransit }
           <small className="credit">
             {net?.region === 'hk' ? 'HKT' : 'SGT'} ·{' '}
             <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">
-              {net?.region === 'hk' ? 'MTR · DATA.GOV.HK' : 'LTA DataMall'}
+              {net?.region === 'hk' ? (view.surface ? 'TD · DATA.GOV.HK' : 'MTR · DATA.GOV.HK') : 'LTA DataMall'}
             </a>{' '}
             · {net?.version}
             {stop?.road && ' · ArriveLah'}

@@ -568,7 +568,7 @@ export interface RailWindowData {
 }
 
 export type TransitRegion = 'sg' | 'hk';
-export type TransitMode = 'bus' | 'metro' | 'light-rail';
+export type TransitMode = 'bus' | 'metro' | 'light-rail' | 'tram' | 'funicular';
 /** Local identifiers are scoped to a network. Only station refers to the global directory. */
 export interface BoardingPoint {
   name: string;
@@ -584,6 +584,7 @@ export interface BoardingPoint {
   position: [number, number];
 }
 export interface TransitPattern {
+  baseFare?: number;
   zh?: string;
   zhHant?: string;
   id: string;
@@ -608,6 +609,7 @@ export interface TransitNetwork {
   patterns: TransitPattern[];
 }
 export interface TransitTimes {
+  frequencies?: Record<string, [calendar: number, start: number, end: number, seconds: number][]>;
   version: string;
   holidays: string[];
   /** Local service minutes for weekday, Saturday and Sunday or holiday. Minus one means unavailable. */

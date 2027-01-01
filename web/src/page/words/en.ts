@@ -36,6 +36,11 @@ export const en = {
   overview: 'Street detail unavailable here',
   tileRetry: 'Retry map tiles',
   transit: {
+    tram: 'Trams',
+    posted: 'Published full fare',
+    originBands: 'Intervals from terminus',
+    noBand: 'No frequency listed for this date',
+
     balanced: 'Suggested',
     untimed: 'Based on stop order and walking links. Check departure times and final connections with the operator.',
     serviceHours: 'First and last trains',

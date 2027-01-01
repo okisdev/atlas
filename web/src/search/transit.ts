@@ -77,7 +77,7 @@ export function tripStops(net: TransitNetwork | undefined, route: Route) {
 }
 export const titles = (p: BoardingPoint) => ({ name: p.name, zh: p.zh ?? p.name, zhHant: p.zhHant ?? p.name });
 const hkTerm =
-  /^(?:hk\s|hong kong (?:rail|transit|mtr)|mtr(?:\s|$)|港[铁鐵]|香港(?:交通|公共交通|[轻輕][鐵铁])|(?:AEL|TML|TKL|EAL|KTL|TWL|DRL|SIL|TCL|ISL|EXC|SUW|TKW|HOK|CEN|ADM|TKO|TST|ETS|614P|615P|761P|705|706)$)/i;
+  /^(?:hk\s|hong kong (?:rail|transit|mtr|tram)|mtr(?:\s|$)|港[铁鐵]|香港(?:交通|公共交通|[轻輕][鐵铁])|(?:AEL|TML|TKL|EAL|KTL|TWL|DRL|SIL|TCL|ISL|EXC|SUW|TKW|HOK|CEN|ADM|TKO|TST|ETS|614P|615P|761P|705|706|5001|400[1-57]|peak tram|山頂纜車|山顶缆车)$)/i;
 export const transitQuery = (text: string) =>
   hkTerm.test(text.trim()) ||
   /^(?:sg\s+|(?:bus|mrt|lrt)(?=\s|\d|$)|singapore (?:bus|transit|mrt)|新加坡(?:公交|巴士|地铁|地鐵|交通)|乌节|烏節|樟宜|orchard\b|changi airport\b|(?:ns|ew|cg|cc|ce|dt|te|ne|bp|se|sw|pe|pw)\d{1,2}$|\d{5}$|\d{1,3}[a-z]?$)/i.test(
