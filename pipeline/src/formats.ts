@@ -470,3 +470,26 @@ export interface RailStation extends Names {
   city?: string;
   links: string[];
 }
+
+export interface RailEdition extends Pick<
+  RailFeed,
+  'version' | 'tag' | 'digest' | 'coordinatesDigest' | 'start' | 'end'
+> {
+  stops: number;
+  located: number;
+  trips: number;
+  calls: number;
+  excluded: number;
+  from: string;
+  until: string;
+}
+export interface RailIndex {
+  agency: string;
+  timezone: string;
+  editions: RailEdition[];
+}
+export interface RailSchedule {
+  version: string;
+  days: RailFeed['days'];
+  numbers: Record<string, string[]>;
+}
