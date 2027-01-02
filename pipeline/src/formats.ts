@@ -783,10 +783,86 @@ export interface JpRailIndex {
     withRidership: number;
     services?: number;
     tracks?: number;
+    cells?: number;
+    stationCodes?: number;
+    stationKana?: number;
+    throughLinks?: number;
     scheduledFeeds?: number;
     liveLines?: number;
     walks?: number;
     indoorHubs?: number;
   };
   prefectures: Record<string, { stations: number; operators: number }>;
+}
+
+export interface JpRailTrack {
+  id: number;
+  mode: JpRailMode;
+  services: string[];
+  path: RailPoint[];
+  nodes: [number, number][];
+  name?: string;
+  operator?: string;
+  service?: string;
+  usage?: string;
+  gauge?: string;
+  electrified?: string;
+  voltage?: string;
+  frequency?: string;
+  speed?: string;
+  tunnel?: true;
+  bridge?: true;
+}
+
+export interface JpRailNetwork {
+  source: string;
+  date: string;
+  sha256: string;
+  license: string;
+  tracks: number;
+  vertices: number;
+  gauges: Record<string, number>;
+  electrifications: Record<string, number>;
+  cells: { file: string; frame: [number, number, number, number]; total: number }[];
+}
+
+export type JpRailOverview = [id: string, color: string, mode: JpRailMode, paths: RailPoint[][]][];
+
+export interface JpStoppingTier extends Names {
+  id: string;
+  local: string;
+  color?: string;
+  stops: string[];
+}
+
+export interface JpThroughCorridor extends Names {
+  id: string;
+  local: string;
+  operators: string[];
+  services: string[];
+  junctions: string[];
+  note: string;
+}
+
+export interface JpServiceLine extends Names {
+  id: string;
+  operator: string;
+  operators?: string[];
+  code?: string;
+  local: string;
+  mode: JpRailMode;
+  color: string;
+  statutoryLines: string[];
+  stops: string[];
+  tiers?: JpStoppingTier[];
+  through?: string[];
+  distanceKm: number;
+  shapeShard: number;
+  osmIds: number[];
+}
+
+export interface JpStationMeta {
+  kana?: string;
+  codes?: string[];
+  osmId?: number;
 }

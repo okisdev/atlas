@@ -1,19 +1,27 @@
-import { readFileSync } from 'node:fs';
+import { existsSync, readdirSync, readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { isDate, isTimezone } from '../directory/validation.ts';
-import type { JpRailDirectory, JpRailIndex, Station } from '../formats.ts';
+import type {
+  JpRailDirectory,
+  JpRailIndex,
+  JpRailNetwork,
+  JpServiceLine,
+  JpStationMeta,
+  JpThroughCorridor,
+  Station,
+} from '../formats.ts';
 import { data } from '../paths.ts';
 
 const insideJapan = ([lng, lat]: [number, number]) => lng >= 122 && lng <= 154 && lat >= 20 && lat <= 46;
 
+function readGz<T>(filePath: string): T {
+  return JSON.parse(gunzipSync(readFileSync(filePath), { maxOutputLength: 14 * 1024 * 1024 }).toString()) as T;
+}
+
 export function jpRailFiles(stations: Station[]) {
   const files = new Map<string, string>();
-  const dir: JpRailDirectory = JSON.parse(
-    gunzipSync(readFileSync(join(data, 'generated/jp-rail/directory.json.gz')), {
-      maxOutputLength: 14 * 1024 * 1024,
-    }).toString(),
-  );
+  const dir = readGz<JpRailDirectory>(join(data, 'generated/jp-rail/directory.json.gz'));
 
   if (
     !isDate(dir.version) ||
@@ -95,18 +103,85 @@ export function jpRailFiles(stations: Station[]) {
     hubIds.add(hub.id);
   }
 
+  const sources = [...dir.sources];
+  const counts: JpRailIndex['counts'] = {
+    operators: dir.operators.length,
+    lines: dir.lines.length,
+    stations: dir.stations.length,
+    hubs: dir.hubs.length,
+    matchedDirectory,
+    withRidership,
+  };
+
+  // Independent ODbL 1.0 physical track, service, through-running & station-meta layer
+  const netDir = join(data, 'generated/jp-rail/network');
+  if (existsSync(join(netDir, 'network.json.gz'))) {
+    const net = readGz<JpRailNetwork>(join(netDir, 'network.json.gz'));
+    const services = readGz<JpServiceLine[]>(join(netDir, 'services.json.gz'));
+    const through = readGz<JpThroughCorridor[]>(join(netDir, 'through.json.gz'));
+    const meta = readGz<Record<string, JpStationMeta>>(join(netDir, 'station-meta.json.gz'));
+
+    if (
+      !isDate(net.date) ||
+      !/^[a-f0-9]{64}$/.test(net.sha256) ||
+      !net.cells.length ||
+      net.tracks !== net.cells.reduce((sum, cell) => sum + cell.total, 0) ||
+      net.tracks < 80000
+    )
+      throw new Error('Invalid Japan rail physical network');
+
+    const serviceIds = new Set<string>();
+    for (const s of services) {
+      if (
+        !s.id ||
+        serviceIds.has(s.id) ||
+        !operatorIds.has(s.operator) ||
+        s.stops.length < 2 ||
+        s.stops.some((id) => !stationIds.has(id)) ||
+        s.statutoryLines.some((id) => !lineIds.has(id)) ||
+        s.shapeShard < 0 ||
+        s.shapeShard > 15
+      )
+        throw new Error('Invalid Japan passenger service ' + s.id);
+      serviceIds.add(s.id);
+    }
+    for (const corr of through) {
+      if (
+        !corr.id ||
+        corr.operators.some((id) => !operatorIds.has(id)) ||
+        corr.services.some((id) => !serviceIds.has(id))
+      )
+        throw new Error('Invalid Japan through-running corridor ' + corr.id);
+    }
+    for (const sid of Object.keys(meta)) {
+      if (!stationIds.has(sid)) throw new Error('Unknown station in Japan station-meta ' + sid);
+    }
+
+    for (const entry of readdirSync(netDir).sort()) {
+      if (!/^[a-z]+(-[a-z0-9]+)*\.json\.gz$/.test(entry)) throw new Error('Unexpected Japan network file ' + entry);
+      const raw = gunzipSync(readFileSync(join(netDir, entry)), { maxOutputLength: 14 * 1024 * 1024 }).toString();
+      files.set('catalog/jp-rail/network/' + entry.slice(0, -3), raw);
+    }
+
+    sources.push({
+      name: 'Geofabrik Japan OpenStreetMap Extract',
+      edition: net.date,
+      sha256: net.sha256,
+      license: 'ODbL 1.0 (separate derived database in catalog/jp-rail/network)',
+    });
+    counts.services = services.length;
+    counts.tracks = net.tracks;
+    counts.cells = net.cells.length;
+    counts.stationCodes = Object.values(meta).filter((m) => m.codes?.length).length;
+    counts.stationKana = Object.values(meta).filter((m) => Boolean(m.kana)).length;
+    counts.throughLinks = through.length;
+  }
+
   const index: JpRailIndex = {
     version: dir.version,
     timezone: dir.timezone,
-    sources: dir.sources,
-    counts: {
-      operators: dir.operators.length,
-      lines: dir.lines.length,
-      stations: dir.stations.length,
-      hubs: dir.hubs.length,
-      matchedDirectory,
-      withRidership,
-    },
+    sources,
+    counts,
     prefectures: Object.fromEntries(
       [...prefStats.entries()]
         .sort(([a], [b]) => a.localeCompare(b))
