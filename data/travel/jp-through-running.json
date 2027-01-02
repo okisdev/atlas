@@ -1,0 +1,211 @@
+[
+  {
+    "id": "fukutoshin-toyoko-minatomirai",
+    "name": "Tobu / Seibu – Fukutoshin – Tokyu Toyoko – Minatomirai",
+    "zh": "东武/西武－副都心线－东急东横线－港未来线直通",
+    "zhHant": "東武/西武－副都心線－東急東橫線－港未來線直通",
+    "local": "東武東上線・西武池袋線－東京メトロ副都心線－東急東横線－みなとみらい線",
+    "operators": ["tobu", "seibu", "tokyo-metro", "tokyu", "minatomirai", "sotetsu"],
+    "keywords": ["副都心線", "Fukutoshin", "東横線", "みなとみらい線", "東上線", "西武有楽町線", "西武池袋線", "東急新横浜線", "相鉄新横浜線"],
+    "junctions": ["和光市", "小竹向原", "渋谷", "日吉", "横浜"],
+    "note": "Up to five operators share continuous through-running trains between Saitama, central Tokyo, Yokohama and Kanagawa; train types (e.g. F-Liner) change rules at operator boundaries."
+  },
+  {
+    "id": "keikyu-asakusa-keisei",
+    "name": "Keikyu – Toei Asakusa – Keisei / Hokuso (Airport Link)",
+    "zh": "京急－都营浅草线－京成/北总（羽田－成田直通）",
+    "zhHant": "京急－都營淺草線－京成/北總（羽田－成田直通）",
+    "local": "京急本線・空港線－都営浅草線－京成押上線・成田スカイアクセス線・北総線",
+    "operators": ["keikyu", "toei", "keisei", "hokuso", "shibayama"],
+    "keywords": ["浅草線", "京急本線", "京急空港線", "京成押上線", "成田空港線", "北総線", "京成本線"],
+    "junctions": ["泉岳寺", "押上", "京成高砂"],
+    "note": "Direct 1435 mm standard-gauge through-running connecting Haneda Airport, central Tokyo and Narita Airport across Keikyu, Toei Asakusa, Keisei and Hokuso."
+  },
+  {
+    "id": "keio-shinjuku",
+    "name": "Keio New Line – Toei Shinjuku Line",
+    "zh": "京王新线－都营新宿线直通",
+    "zhHant": "京王新線－都營新宿線直通",
+    "local": "京王線・京王新線－都営新宿線",
+    "operators": ["keio", "toei"],
+    "keywords": ["京王線", "京王新線", "相模原線", "都営新宿線"],
+    "junctions": ["新宿", "笹塚"],
+    "note": "1372 mm Scotch-gauge through service linking Hashimoto and Takaosanguchi with Motoyawata."
+  },
+  {
+    "id": "odakyu-chiyoda-joban",
+    "name": "Odakyu – Tokyo Metro Chiyoda – JR Joban Local",
+    "zh": "小田急－千代田线－JR常磐缓行线直通",
+    "zhHant": "小田急－千代田線－JR常磐緩行線直通",
+    "local": "小田急小田原線・多摩線－東京メトロ千代田線－JR常磐線各駅停車",
+    "operators": ["odakyu", "tokyo-metro", "jr-east"],
+    "keywords": ["千代田線", "小田原線", "常磐線"],
+    "junctions": ["代々木上原", "綾瀬"],
+    "note": "Three-operator through service linking Odakyu Odawara/Tama lines through central Tokyo to JR East Joban Local."
+  },
+  {
+    "id": "tobu-hanzomon-denentoshi",
+    "name": "Tobu Skytree – Hanzomon – Tokyu Den-en-toshi",
+    "zh": "东武晴空塔线－半藏门线－东急田园都市线直通",
+    "zhHant": "東武晴空塔線－半藏門線－東急田園都市線直通",
+    "local": "東武スカイツリーライン－東京メトロ半蔵門線－東急田園都市線",
+    "operators": ["tobu", "tokyo-metro", "tokyu"],
+    "keywords": ["半蔵門線", "田園都市線", "スカイツリーライン", "伊勢崎線", "日光線"],
+    "junctions": ["押上", "渋谷"],
+    "note": "Continuous northeast-to-southwest through service between Chuo-Rinkan, Shibuya, Oshiage and Kuki/Minami-Kurihashi."
+  },
+  {
+    "id": "chuo-tozai-toyo",
+    "name": "JR Chuo-Sobu – Tokyo Metro Tozai – Toyo Rapid",
+    "zh": "JR中央总武缓行线－东西线－东叶高速线直通",
+    "zhHant": "JR中央總武緩行線－東西線－東葉高速線直通",
+    "local": "JR中央・総武緩行線－東京メトロ東西線－東葉高速線",
+    "operators": ["jr-east", "tokyo-metro", "toyo-rapid"],
+    "keywords": ["東西線", "東葉高速線", "中央・総武"],
+    "junctions": ["中野", "西船橋"],
+    "note": "East-west commuter corridor linking Mitaka, Nakano, Nishi-Funabashi, Tsudanuma and Toyo-Katsutadai."
+  },
+  {
+    "id": "mita-namboku-meguro-sotetsu",
+    "name": "Toei Mita / Namboku / Saitama – Tokyu Meguro – Sotetsu",
+    "zh": "都营三田线/南北线/埼玉高速－东急目黑线－相铁直通",
+    "zhHant": "都營三田線/南北線/埼玉高速－東急目黑線－相鐵直通",
+    "local": "都営三田線・東京メトロ南北線・埼玉高速鉄道線－東急目黒線・新横浜線－相鉄線",
+    "operators": ["toei", "tokyo-metro", "saitama-railway", "tokyu", "sotetsu"],
+    "keywords": ["三田線", "南北線", "埼玉高速鉄道", "目黒線", "東急新横浜線", "相鉄新横浜線", "相鉄本線", "いずみ野線"],
+    "junctions": ["赤羽岩淵", "白金高輪", "目黒", "日吉", "新横浜", "羽沢横浜国大"],
+    "note": "Five-operator network sharing Shirokane-Takanawa – Meguro – Hiyoshi – Shin-Yokohama tracks into Sotetsu lines."
+  },
+  {
+    "id": "saikyo-rinkai-sotetsu",
+    "name": "JR Saikyo – Rinkai Line / Sotetsu Direct",
+    "zh": "JR埼京线－临海线／相铁直通",
+    "zhHant": "JR埼京線－臨海線／相鐵直通",
+    "local": "JR埼京線・川越線－りんかい線／相鉄・JR直通線",
+    "operators": ["jr-east", "rinkai", "sotetsu"],
+    "keywords": ["埼京線", "りんかい線", "相鉄", "川越線"],
+    "junctions": ["大崎", "羽沢横浜国大"],
+    "note": "JR East Saikyo Line branches south from Osaki to both Rinkai Line (Shin-Kiba) and Sotetsu Main Line (Ebina)."
+  },
+  {
+    "id": "shonan-shinjuku-ueno-tokyo",
+    "name": "Shonan-Shinjuku & Ueno-Tokyo Trunk Systems",
+    "zh": "湘南新宿线与上野东京线纵贯系统",
+    "zhHant": "湘南新宿線與上野東京線縱貫系統",
+    "local": "湘南新宿ライン・上野東京ライン（宇都宮線・高崎線・常磐線・東海道線・横須賀線）",
+    "operators": ["jr-east"],
+    "keywords": ["湘南新宿ライン", "上野東京ライン", "宇都宮線", "高崎線", "東海道線", "横須賀線"],
+    "junctions": ["大宮", "上野", "東京", "新宿", "大崎", "大船"],
+    "note": "Passenger operation systems running continuously across multiple statutory JR East main and freight lines."
+  },
+  {
+    "id": "sanyo-hanshin-kintetsu",
+    "name": "Sanyo Electric – Hanshin – Kintetsu Nara Line",
+    "zh": "山阳电铁－阪神本线/难波线－近铁奈良线直通",
+    "zhHant": "山陽電鐵－阪神本線/難波線－近鐵奈良線直通",
+    "local": "山陽電鉄本線－阪神本線・阪神なんば線－近鉄奈良線",
+    "operators": ["sanyo-electric", "hanshin", "kintetsu"],
+    "keywords": ["山陽電鉄", "阪神本線", "阪神なんば線", "近鉄奈良線"],
+    "junctions": ["西代", "神戸三宮", "尼崎", "大阪難波"],
+    "note": "1435 mm standard-gauge Kansai east-west corridor linking Himeji, Kobe-Sannomiya, Osaka-Namba and Kintetsu-Nara."
+  },
+  {
+    "id": "hankyu-sakaisuji",
+    "name": "Hankyu Kyoto / Senri – Osaka Metro Sakaisuji Line",
+    "zh": "阪急京都/千里线－大阪地铁堺筋线直通",
+    "zhHant": "阪急京都/千里線－大阪地鐵堺筋線直通",
+    "local": "阪急京都本線・千里線－Osaka Metro堺筋線",
+    "operators": ["hankyu", "osaka-metro"],
+    "keywords": ["堺筋線", "阪急京都", "阪急千里"],
+    "junctions": ["天神橋筋六丁目", "淡路"],
+    "note": "Through service between Tengachaya, central Osaka, Kita-Senri and Kyoto-Kawaramachi."
+  },
+  {
+    "id": "osaka-midosuji-kitakyu",
+    "name": "Osaka Metro Midosuji – Kita-Osaka Kyuko",
+    "zh": "大阪地铁御堂筋线－北大阪急行直通",
+    "zhHant": "大阪地鐵御堂筋線－北大阪急行直通",
+    "local": "Osaka Metro御堂筋線－北大阪急行南北線",
+    "operators": ["osaka-metro", "kita-osaka-kyuko"],
+    "keywords": ["御堂筋線", "北大阪急行"],
+    "junctions": ["江坂"],
+    "note": "Continuous north-south backbone from Nakamozu through Namba, Umeda and Shin-Osaka to Minoh-Kayano."
+  },
+  {
+    "id": "osaka-chuo-keihanna",
+    "name": "Osaka Metro Chuo – Kintetsu Keihanna Line",
+    "zh": "大阪地铁中央线－近铁京阪奈线直通",
+    "zhHant": "大阪地鐵中央線－近鐵京阪奈線直通",
+    "local": "Osaka Metro中央線－近鉄けいはんな線",
+    "operators": ["osaka-metro", "kintetsu"],
+    "keywords": ["中央線", "けいはんな線"],
+    "junctions": ["長田"],
+    "note": "750 V third-rail through service from Yumeshima/Cosmosquare to Gakken Nara-Tomigaoka."
+  },
+  {
+    "id": "kyoto-karasuma-kintetsu",
+    "name": "Kyoto Subway Karasuma – Kintetsu Kyoto Line",
+    "zh": "京都市营乌丸线－近铁京都线直通",
+    "zhHant": "京都市營烏丸線－近鐵京都線直通",
+    "local": "京都市営地下鉄烏丸線－近鉄京都線",
+    "operators": ["kyoto-municipal", "kintetsu"],
+    "keywords": ["烏丸線", "近鉄京都線"],
+    "junctions": ["竹田"],
+    "note": "Through-running between Kokusaikaikan, Kyoto Station, Takeda and Kintetsu-Nara."
+  },
+  {
+    "id": "kyoto-tozai-keihan-keishin",
+    "name": "Kyoto Subway Tozai – Keihan Keishin Line",
+    "zh": "京都市营东西线－京阪京津线直通",
+    "zhHant": "京都市營東西線－京阪京津線直通",
+    "local": "京都市営地下鉄東西線－京阪京津線",
+    "operators": ["kyoto-municipal", "keihan"],
+    "keywords": ["東西線", "京津線"],
+    "junctions": ["御陵"],
+    "note": "Unique subway-to-street-running through service linking Uzumasa Tenjingawa and Biwako-Hamaotsu."
+  },
+  {
+    "id": "nagoya-tsurumai-meitetsu",
+    "name": "Nagoya Subway Tsurumai – Meitetsu Inuyama / Toyota",
+    "zh": "名古屋地铁鹤舞线－名铁犬山/丰田线直通",
+    "zhHant": "名古屋地鐵鶴舞線－名鐵犬山/豐田線直通",
+    "local": "名古屋市営地下鉄鶴舞線－名鉄犬山線・豊田線",
+    "operators": ["nagoya-municipal", "meitetsu"],
+    "keywords": ["鶴舞線", "犬山線", "豊田線"],
+    "junctions": ["上小田井", "赤池"],
+    "note": "1067 mm overhead-catenary subway through-running into Meitetsu lines at both ends."
+  },
+  {
+    "id": "fukuoka-airport-chikuhi",
+    "name": "Fukuoka Subway Airport Line – JR Chikuhi Line",
+    "zh": "福冈地铁机场线－JR筑肥线直通",
+    "zhHant": "福岡地鐵機場線－JR筑肥線直通",
+    "local": "福岡市地下鉄空港線－JR筑肥線",
+    "operators": ["fukuoka-municipal", "jr-kyushu"],
+    "keywords": ["空港線", "筑肥線"],
+    "junctions": ["姪浜"],
+    "note": "Direct airport-to-suburb through service linking Fukuoka Airport, Hakata, Tenjin, Meinohama and Karatsu."
+  },
+  {
+    "id": "tohoku-akita-yamagata-shinkansen",
+    "name": "Tohoku / Hokkaido / Akita / Yamagata Shinkansen Coupling",
+    "zh": "东北・北海道・秋田・山形新干线分割并合",
+    "zhHant": "東北・北海道・秋田・山形新幹線分割併合",
+    "local": "東北新幹線・北海道新幹線・秋田新幹線・山形新幹線",
+    "operators": ["jr-east", "jr-hokkaido"],
+    "keywords": ["東北新幹線", "北海道新幹線", "秋田新幹線", "山形新幹線"],
+    "junctions": ["福島", "盛岡", "新青森"],
+    "note": "Hayabusa + Komachi couple between Tokyo and Morioka; Yamabiko + Tsubasa couple between Tokyo and Fukushima; Hayabusa runs through onto JR Hokkaido Shinkansen at Shin-Aomori."
+  },
+  {
+    "id": "tokaido-sanyo-kyushu-shinkansen",
+    "name": "Tokaido – Sanyo – Kyushu Shinkansen Through Corridor",
+    "zh": "东海道－山阳－九州新干线贯通走廊",
+    "zhHant": "東海道－山陽－九州新幹線貫通走廊",
+    "local": "東海道新幹線・山陽新幹線・九州新幹線",
+    "operators": ["jr-central", "jr-west", "jr-kyushu"],
+    "keywords": ["東海道新幹線", "山陽新幹線", "九州新幹線"],
+    "junctions": ["新大阪", "博多"],
+    "note": "Nozomi/Hikari run through across JR Central and JR West at Shin-Osaka; Mizuho/Sakura run through across JR West and JR Kyushu at Hakata."
+  }
+]

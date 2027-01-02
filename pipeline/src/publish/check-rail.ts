@@ -35,8 +35,14 @@ for (const region of ['sg', 'hk']) {
   }
 }
 const jpIndex = JSON.parse(readFileSync(join(published, 'catalog/jp-rail/index.json'), 'utf8')) as JpRailIndex;
-if (jpIndex.counts.operators < 150 || jpIndex.counts.stations < 9000 || Object.keys(jpIndex.prefectures).length !== 47)
-  throw new Error('Incomplete Japan rail directory');
+if (
+  jpIndex.counts.operators < 150 ||
+  jpIndex.counts.stations < 9000 ||
+  Object.keys(jpIndex.prefectures).length !== 47 ||
+  (jpIndex.counts.tracks ?? 0) < 80000 ||
+  (jpIndex.counts.services ?? 0) < 400
+)
+  throw new Error('Incomplete Japan rail catalog');
 for (const entry of readdirSync(join(published, 'catalog/jp-rail'), { recursive: true, withFileTypes: true })) {
   if (!entry.isFile()) continue;
   const file = relative(join(published, 'catalog/jp-rail'), join(entry.parentPath, entry.name));

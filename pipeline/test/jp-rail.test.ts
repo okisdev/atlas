@@ -3,7 +3,16 @@ import { readFileSync } from 'node:fs';
 import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import test from 'node:test';
-import type { JpRailDirectory, JpRailIndex } from '../src/formats.ts';
+import type {
+  JpRailDirectory,
+  JpRailIndex,
+  JpRailNetwork,
+  JpRailOverview,
+  JpRailTrack,
+  JpServiceLine,
+  JpStationMeta,
+  JpThroughCorridor,
+} from '../src/formats.ts';
 import { data, published } from '../src/paths.ts';
 
 const directory: JpRailDirectory = JSON.parse(
@@ -97,5 +106,67 @@ test('published Japan rail index matches built artifacts', () => {
   assert.equal(index.counts.hubs, directory.hubs.length);
   assert.ok(index.counts.matchedDirectory > 8500);
   assert.ok(index.counts.withRidership > 8000);
+  assert.ok((index.counts.tracks ?? 0) > 100000);
+  assert.ok((index.counts.services ?? 0) > 800);
+  assert.ok((index.counts.stationCodes ?? 0) > 3000);
+  assert.ok((index.counts.stationKana ?? 0) > 3000);
   assert.equal(Object.keys(index.prefectures).length, 47);
+});
+
+test('Japan physical track network captures gauges, electrifications, services, tiers and through-running', () => {
+  const readNet = <T>(name: string): T =>
+    JSON.parse(
+      gunzipSync(readFileSync(join(data, 'generated/jp-rail/network', name + '.json.gz')), {
+        maxOutputLength: 14 * 1024 * 1024,
+      }).toString(),
+    );
+  const net = readNet<JpRailNetwork>('network');
+  const overview = readNet<JpRailOverview>('overview');
+  const services = readNet<JpServiceLine[]>('services');
+  const through = readNet<JpThroughCorridor[]>('through');
+  const meta = readNet<Record<string, JpStationMeta>>('station-meta');
+
+  assert.equal(
+    net.tracks,
+    net.cells.reduce((sum, cell) => sum + cell.total, 0),
+  );
+  assert.ok(net.tracks > 130000);
+  assert.ok(
+    net.gauges['1067'] > 90000 && net.gauges['1435'] > 20000 && net.gauges['1372'] > 500 && net.gauges['762'] > 200,
+  );
+  assert.ok(net.electrifications['1500V DC'] > 50000 && net.electrifications['25000V 60Hz'] > 8000);
+  assert.ok(overview.length > 500);
+
+  // Sample first and last KD-tree cells for frame containment and valid junction nodes.
+  for (const cell of [net.cells[0], net.cells.at(-1)!]) {
+    const tracks = readNet<JpRailTrack[]>(cell.file);
+    assert.equal(tracks.length, cell.total);
+    const [w, s, e, n] = cell.frame;
+    for (const tr of tracks) {
+      assert.ok(tr.path.length >= 2);
+      assert.ok(tr.path.every(([x, y]) => x >= w && x <= e && y >= s && y <= n));
+      assert.equal(tr.nodes[0][0], 0);
+      assert.equal(tr.nodes.at(-1)?.[0], tr.path.length - 1);
+    }
+  }
+
+  // Passenger operation systems distinct from statutory lines must be present.
+  assert.ok(services.some((s) => s.local.includes('京浜東北') && (s.tiers?.length ?? 0) >= 2));
+  assert.ok(services.some((s) => s.local.includes('湘南新宿ライン')));
+  assert.ok(services.some((s) => s.local.includes('上野東京ライン')));
+  assert.ok(services.some((s) => s.local.includes('JR神戸線') && (s.tiers?.length ?? 0) >= 3));
+  assert.ok(services.some((s) => s.operator === 'tokyo-metro' && s.code === 'F'));
+  assert.ok(services.some((s) => s.operator === 'osaka-metro' && s.code === 'M'));
+  assert.ok(services.some((s) => s.operator === 'yui-rail' && s.mode === 'monorail'));
+  assert.ok(services.some((s) => s.operator === 'takao-cable' && s.mode === 'funicular'));
+
+  // Through-running corridors link multi-operator services cleanly.
+  const fukutoshin = through.find((c) => c.id === 'fukutoshin-toyoko-minatomirai')!;
+  assert.ok(fukutoshin.services.some((id) => id === 'jp-svc-tokyo-metro-m8026161'));
+  const airport = through.find((c) => c.id === 'keikyu-asakusa-keisei')!;
+  assert.ok(airport.services.length >= 5);
+
+  // Station numbering and kana readings enriched via separate ODbL layer.
+  assert.ok(Object.values(meta).some((m) => m.codes?.includes('JY01')));
+  assert.ok(Object.values(meta).some((m) => m.kana === 'にっぽり'));
 });
