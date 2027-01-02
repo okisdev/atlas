@@ -37,6 +37,7 @@ Read `manifest.json` at the base URL. Its ordered `lists` array gives each routi
 | [Railway network](docs/rail.md) | `catalog/rail/network.json` | Find lines, track cells, junctions and infrastructure in the independent OpenStreetMap layer |
 | [Train services](docs/rail.md) | `catalog/rail/editions.json` | Select a dated China Railway timetable, stop order, station board and estimated path |
 | [Hong Kong rail](docs/transit.md#hong-kong) | `catalog/transit/hk/network.json` | Find MTR, Light Rail, tram and funicular services, fares, exits and indoor paths |
+| [Japan rail](docs/japan-rail.md) | `catalog/jp-rail/index.json` | Explore all 176 Japanese rail operators, physical tracks, services, open schedules, fares, exits and hub indoor maps |
 | [Singapore transit](docs/transit.md) | `catalog/transit/sg/network.json` | Find MRT, LRT and bus stops, directions, schedules, walking transfers and historical passenger counts |
 | Stations | `catalog/stations/kr.json` | Find a railway or metro station by its name or code, one file per territory |
 | Cities | `catalog/cities.json` | Find a city, its names and its position |

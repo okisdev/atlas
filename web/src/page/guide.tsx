@@ -82,7 +82,7 @@ export function TransitCard({
   route,
   asked,
 }: Shared & { asked: Asked<Awaited<ReturnType<typeof readTransit>>> }) {
-  const { field, guide: w, missing } = useWords();
+  const { field, guide: w, jpRail, missing } = useWords();
   const { value } = asked;
   const airport = route.airport ?? value?.line.airports[0];
   const back = route.station
@@ -90,6 +90,7 @@ export function TransitCard({
     : airport
       ? destination(directory, airport)
       : {};
+  const firstJpStop = value?.line.stops.find((s) => s.station?.startsWith('jp-'))?.station;
   return (
     <>
       <Head title={value?.line[field] ?? w.connections} note={value?.path && w.schematic} back={back} go={go} />
@@ -101,6 +102,13 @@ export function TransitCard({
             <nav className="chips">
               <Go go={go} to={{ place: 'hk', transit: 'hk', pattern: 'AEL.DT' }}>
                 MTR · {value.line[field]}
+              </Go>
+            </nav>
+          )}
+          {firstJpStop && (
+            <nav className="chips">
+              <Go go={go} to={{ place: 'jp', rail: 'jp', station: firstJpStop }}>
+                {jpRail.title} · {value.line[field]}
               </Go>
             </nav>
           )}

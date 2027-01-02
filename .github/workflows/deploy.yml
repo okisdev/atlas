@@ -45,6 +45,10 @@ jobs:
         if: github.ref == 'refs/heads/main'
         timeout-minutes: 4
         run: pnpm refresh:hk
+      - name: Validate Japan open rail feeds
+        if: github.ref == 'refs/heads/main'
+        timeout-minutes: 4
+        run: pnpm refresh:jp-rail --check-only
       - run: pnpm run build
       - run: pnpm exec vp check
       - run: pnpm test
