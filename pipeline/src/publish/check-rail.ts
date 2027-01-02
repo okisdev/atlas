@@ -4,7 +4,7 @@ import { readdirSync, readFileSync, statSync } from 'node:fs';
 import { join, relative } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { published } from '../paths.ts';
-import type { RailIndex, RailNetwork, RailWindow } from '../formats.ts';
+import type { JpRailIndex, RailIndex, RailNetwork, RailWindow } from '../formats.ts';
 
 const root = fileURLToPath(new URL('../../../web/.cloudflare/output/v1/workers/default/assets/', import.meta.url));
 const assets = readdirSync(root, { recursive: true, withFileTypes: true }).filter((f) => f.isFile());
@@ -33,6 +33,14 @@ for (const region of ['sg', 'hk']) {
     const file = relative(join(published, 'catalog/transit', region), join(entry.parentPath, entry.name));
     check(file.replace(/\.json$/, ''), 'transit/' + region);
   }
+}
+const jpIndex = JSON.parse(readFileSync(join(published, 'catalog/jp-rail/index.json'), 'utf8')) as JpRailIndex;
+if (jpIndex.counts.operators < 150 || jpIndex.counts.stations < 9000 || Object.keys(jpIndex.prefectures).length !== 47)
+  throw new Error('Incomplete Japan rail directory');
+for (const entry of readdirSync(join(published, 'catalog/jp-rail'), { recursive: true, withFileTypes: true })) {
+  if (!entry.isFile()) continue;
+  const file = relative(join(published, 'catalog/jp-rail'), join(entry.parentPath, entry.name));
+  check(file.replace(/\.json$/, ''), 'jp-rail');
 }
 for (const file of ['editions', 'network', 'overview', 'locations', 'relations', ...net.cells.map((c) => c.file)])
   check(file);

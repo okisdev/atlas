@@ -1,5 +1,12 @@
 [
   {
+    "name": "Ministry of Land, Infrastructure, Transport and Tourism (MLIT), National Land Numerical Information (N02-25 & S12-25)",
+    "url": "https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N02-2025.html",
+    "license": "Government of Japan Standard Terms of Use (Version 2.0), compatible with CC BY 4.0, https://nlftp.mlit.go.jp/ksj/other/agreement.html",
+    "use": "Japan nationwide passenger railway and tramway operators, statutory lines, station codes, 300 m station groups (N02-25) and annual daily station ridership (S12-25) in catalog/jp-rail. Retrieved on 2 January 2027.",
+    "reads": []
+  },
+  {
     "name": "Lands Department, Government of the Hong Kong Special Administrative Region and CSDI Portal",
     "url": "https://portal.csdi.gov.hk/csdi-webpage/dataset/landsd_rcd_1671437329821_60808",
     "license": "© Government of the Hong Kong Special Administrative Region, Lands Department and contributing organisations. CSDI Portal terms, https://portal.csdi.gov.hk/csdi-webpage/doc/TNC",
