@@ -676,3 +676,117 @@ export interface IndoorGraph {
   gates: number[];
 }
 export type Interchange = [from: string, to: string, metres: number, exit: string, entry: string];
+
+export type JpRailMode = 'shinkansen' | 'rail' | 'subway' | 'tram' | 'monorail' | 'agt' | 'maglev' | 'funicular';
+export type JpOperatorClass =
+  | 'jr'
+  | 'major-private'
+  | 'subway'
+  | 'regional-private'
+  | 'third-sector'
+  | 'tram'
+  | 'monorail'
+  | 'funicular';
+export type JpEvidenceTier = 'live' | 'schedule' | 'topology';
+
+export interface JpOperator extends Names {
+  id: string;
+  local: string;
+  class: JpOperatorClass;
+  modes: JpRailMode[];
+  color: string;
+  url?: string;
+  statusUrl?: string;
+  prefectures: string[];
+  evidence: JpEvidenceTier;
+  lines: number;
+  stations: number;
+}
+
+export interface JpStatutoryLine extends Names {
+  id: string;
+  operator: string;
+  local: string;
+  mode: JpRailMode;
+  n02Type: string;
+  n02Class: string;
+  color: string;
+  lengthKm: number;
+  stations: string[];
+}
+
+export interface JpStationLineRef {
+  line: string;
+  operator: string;
+  n02: string;
+  code?: string;
+}
+
+export interface JpRailStation extends Names {
+  id: string;
+  operator: string;
+  local: string;
+  kana?: string;
+  n02Group: string;
+  n02Codes: string[];
+  prefecture: string;
+  city?: string;
+  position: [longitude: number, latitude: number];
+  hub?: string;
+  modes: JpRailMode[];
+  lines: JpStationLineRef[];
+  ridership?: number;
+  ridershipYear?: number;
+  directoryId?: string;
+  directoryLinks?: string[];
+}
+
+export interface JpHub extends Names {
+  id: string;
+  local: string;
+  prefecture: string;
+  position: [longitude: number, latitude: number];
+  stations: string[];
+  operators: string[];
+  ridership?: number;
+  crossName?: true;
+  note?: string;
+}
+
+export interface JpRailSourceDigest {
+  name: string;
+  edition: string;
+  sha256: string;
+  license: string;
+}
+
+export interface JpRailDirectory {
+  version: string;
+  timezone: string;
+  sources: JpRailSourceDigest[];
+  operators: JpOperator[];
+  lines: JpStatutoryLine[];
+  stations: JpRailStation[];
+  hubs: JpHub[];
+}
+
+export interface JpRailIndex {
+  version: string;
+  timezone: string;
+  sources: JpRailSourceDigest[];
+  counts: {
+    operators: number;
+    lines: number;
+    stations: number;
+    hubs: number;
+    matchedDirectory: number;
+    withRidership: number;
+    services?: number;
+    tracks?: number;
+    scheduledFeeds?: number;
+    liveLines?: number;
+    walks?: number;
+    indoorHubs?: number;
+  };
+  prefectures: Record<string, { stations: number; operators: number }>;
+}

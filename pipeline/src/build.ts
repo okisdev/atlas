@@ -12,6 +12,7 @@ import { buildNumbers } from './publish/numbers.ts';
 import { buildPage } from './publish/page.ts';
 import { transitFiles } from './publish/transit.ts';
 import { railFiles } from './publish/rail.ts';
+import { jpRailFiles } from './publish/jp-rail.ts';
 import { stationFiles } from './stations.ts';
 import { readStores, storeFiles } from './stores.ts';
 
@@ -60,6 +61,7 @@ async function build(check: boolean) {
     ...mapFiles(source, stores),
     ...transitFiles(source.stations.all),
     ...railFiles(source.stations.all, source.subjects.cities),
+    ...jpRailFiles(source.stations.all),
     ...storeFiles(stores),
     ...buildArtifacts(source),
     ...buildNumbers(source),
