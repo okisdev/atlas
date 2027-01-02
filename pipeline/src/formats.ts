@@ -788,6 +788,10 @@ export interface JpRailIndex {
     stationKana?: number;
     throughLinks?: number;
     scheduledFeeds?: number;
+    scheduledStations?: number;
+    scheduledTrips?: number;
+    fareFeeds?: number;
+    farePairs?: number;
     liveLines?: number;
     walks?: number;
     indoorHubs?: number;
@@ -865,4 +869,106 @@ export interface JpStationMeta {
   kana?: string;
   codes?: string[];
   osmId?: number;
+}
+
+export interface JpScheduleFeedMeta {
+  id: string;
+  operator: string;
+  name: string;
+  local: string;
+  source: 'odpt' | 'gtfs-jp';
+  license: string;
+  url: string;
+  version: string;
+  start?: string;
+  end?: string;
+  sha256: string;
+  file: string;
+  fareFile?: string;
+  routes: number;
+  stops: number;
+  matchedStations: number;
+  trips: number;
+  calls: number;
+  fares: number;
+}
+
+export interface JpScheduleIndex {
+  version: string;
+  timezone: 'Asia/Tokyo';
+  feeds: JpScheduleFeedMeta[];
+  byStation: Record<string, string[]>;
+  byOperator: Record<string, string[]>;
+}
+
+export interface JpScheduleCalendar {
+  id: string;
+  label: string;
+  local: string;
+  days?: number[];
+  start?: string;
+  end?: string;
+  exceptions?: Record<string, number>;
+}
+
+export interface JpScheduleStop {
+  name: string;
+  local: string;
+  code?: string;
+  station?: string;
+  position?: [number, number];
+  road?: true;
+}
+
+export interface JpScheduleRoute {
+  id: string;
+  name: string;
+  local: string;
+  code?: string;
+  color?: string;
+  service?: string;
+  statutoryLine?: string;
+  odptRailway?: string;
+}
+
+export interface JpScheduleFeed {
+  id: string;
+  operator: string;
+  source: 'odpt' | 'gtfs-jp';
+  license: string;
+  version: string;
+  start?: string;
+  end?: string;
+  sha256: string;
+  calendars: JpScheduleCalendar[];
+  trainTypes: Record<string, { name: string; local: string }>;
+  stops: Record<string, JpScheduleStop>;
+  externalDestinations?: Record<string, { name: string; local: string; station?: string }>;
+  routes: JpScheduleRoute[];
+  /** Each profile is an ordered call list: [stopId, arrOffsetMin, depOffsetMin]. */
+  profiles: [stopId: string, arrOffset: number, depOffset: number][][];
+  /** Each run is [routeIdx, calIdx, profileIdx, startMin, typeKey, destStopId, trainNo?]. */
+  runs: [
+    routeIdx: number,
+    calIdx: number,
+    profileIdx: number,
+    startMin: number,
+    typeKey: string,
+    destStopId: string,
+    trainNo?: string,
+  ][];
+}
+
+export type JpFarePrice = [ticket: number, ic?: number, childTicket?: number, childIc?: number];
+
+export interface JpFareTable {
+  feed: string;
+  operator: string;
+  currency: 'JPY';
+  license: string;
+  issued?: string;
+  flat?: JpFarePrice;
+  keys: string[];
+  stopZones?: Record<string, number>;
+  pairs: Record<number, [to: number, ticket: number, ic?: number, childTicket?: number, childIc?: number][]>;
 }

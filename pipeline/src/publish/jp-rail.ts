@@ -3,9 +3,12 @@ import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { isDate, isTimezone } from '../directory/validation.ts';
 import type {
+  JpFareTable,
   JpRailDirectory,
   JpRailIndex,
   JpRailNetwork,
+  JpScheduleFeed,
+  JpScheduleIndex,
   JpServiceLine,
   JpStationMeta,
   JpThroughCorridor,
@@ -175,6 +178,77 @@ export function jpRailFiles(stations: Station[]) {
     counts.stationCodes = Object.values(meta).filter((m) => m.codes?.length).length;
     counts.stationKana = Object.values(meta).filter((m) => Boolean(m.kana)).length;
     counts.throughLinks = through.length;
+  }
+
+  // Open CC BY / CC0 schedules & fares (Toei ODPT + verified GTFS-JP rail/tram/DMV feeds)
+  const schedDir = join(data, 'generated/jp-rail/schedules');
+  const fareDir = join(data, 'generated/jp-rail/fares');
+  if (existsSync(join(schedDir, 'index.json.gz'))) {
+    const schedIndex = readGz<JpScheduleIndex>(join(schedDir, 'index.json.gz'));
+    if (
+      !isDate(schedIndex.version) ||
+      !isTimezone(schedIndex.timezone) ||
+      !schedIndex.feeds.length ||
+      schedIndex.feeds.some((f) => !operatorIds.has(f.operator) || !/^[a-f0-9]{64}$/.test(f.sha256) || f.trips < 1)
+    )
+      throw new Error('Invalid Japan rail schedule index');
+
+    for (const sid of Object.keys(schedIndex.byStation)) {
+      if (!stationIds.has(sid)) throw new Error('Unknown station in Japan schedule index ' + sid);
+    }
+    for (const opId of Object.keys(schedIndex.byOperator)) {
+      if (!operatorIds.has(opId)) throw new Error('Unknown operator in Japan schedule index ' + opId);
+    }
+
+    let totalTrips = 0;
+    let fareFeeds = 0;
+    let farePairs = 0;
+    for (const meta of schedIndex.feeds) {
+      const feedPath = join(schedDir, meta.file + '.gz');
+      if (!existsSync(feedPath)) throw new Error('Missing Japan schedule feed ' + meta.file);
+      const feedRaw = gunzipSync(readFileSync(feedPath), { maxOutputLength: 14 * 1024 * 1024 }).toString();
+      const feed = JSON.parse(feedRaw) as JpScheduleFeed;
+      if (
+        feed.id !== meta.id ||
+        feed.operator !== meta.operator ||
+        feed.runs.length !== meta.trips ||
+        !feed.calendars.length ||
+        !feed.routes.length ||
+        !feed.profiles.length
+      )
+        throw new Error('Invalid Japan schedule feed ' + meta.id);
+      for (const st of Object.values(feed.stops)) {
+        if (st.station && !stationIds.has(st.station))
+          throw new Error('Unknown station in Japan schedule feed ' + meta.id + ': ' + st.station);
+      }
+      files.set('catalog/jp-rail/schedules/' + meta.file, feedRaw);
+      totalTrips += feed.runs.length;
+
+      if (meta.fareFile) {
+        const farePath = join(fareDir, meta.fareFile + '.gz');
+        if (!existsSync(farePath)) throw new Error('Missing Japan fare file ' + meta.fareFile);
+        const fareRaw = gunzipSync(readFileSync(farePath), { maxOutputLength: 14 * 1024 * 1024 }).toString();
+        const fares = JSON.parse(fareRaw) as JpFareTable;
+        if (fares.feed !== meta.id || fares.operator !== meta.operator || fares.currency !== 'JPY')
+          throw new Error('Invalid Japan fare table ' + meta.id);
+        files.set('catalog/jp-rail/fares/' + meta.fareFile, fareRaw);
+        fareFeeds++;
+        farePairs += meta.fares;
+      }
+    }
+
+    files.set('catalog/jp-rail/schedules/index.json', JSON.stringify(schedIndex));
+    sources.push({
+      name: 'ODPT Toei Public API & GTFS Data Repository Japan Open Rail Feeds',
+      edition: schedIndex.version,
+      sha256: schedIndex.feeds[0].sha256,
+      license: 'Per-feed open licenses (CC BY 4.0 / CC0 1.0 / CC BY 2.1 JP) in catalog/jp-rail/schedules/index.json',
+    });
+    counts.scheduledFeeds = schedIndex.feeds.length;
+    counts.scheduledStations = Object.keys(schedIndex.byStation).length;
+    counts.scheduledTrips = totalTrips;
+    counts.fareFeeds = fareFeeds;
+    counts.farePairs = farePairs;
   }
 
   const index: JpRailIndex = {

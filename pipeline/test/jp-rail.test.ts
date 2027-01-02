@@ -4,11 +4,14 @@ import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import test from 'node:test';
 import type {
+  JpFareTable,
   JpRailDirectory,
   JpRailIndex,
   JpRailNetwork,
   JpRailOverview,
   JpRailTrack,
+  JpScheduleFeed,
+  JpScheduleIndex,
   JpServiceLine,
   JpStationMeta,
   JpThroughCorridor,
@@ -110,6 +113,11 @@ test('published Japan rail index matches built artifacts', () => {
   assert.ok((index.counts.services ?? 0) > 800);
   assert.ok((index.counts.stationCodes ?? 0) > 3000);
   assert.ok((index.counts.stationKana ?? 0) > 3000);
+  assert.equal(index.counts.scheduledFeeds, 10);
+  assert.ok((index.counts.scheduledStations ?? 0) > 350);
+  assert.ok((index.counts.scheduledTrips ?? 0) > 9000);
+  assert.equal(index.counts.fareFeeds, 9);
+  assert.ok((index.counts.farePairs ?? 0) > 13000);
   assert.equal(Object.keys(index.prefectures).length, 47);
 });
 
@@ -169,4 +177,49 @@ test('Japan physical track network captures gauges, electrifications, services, 
   // Station numbering and kana readings enriched via separate ODbL layer.
   assert.ok(Object.values(meta).some((m) => m.codes?.includes('JY01')));
   assert.ok(Object.values(meta).some((m) => m.kana === 'にっぽり'));
+});
+
+test('Japan open schedules and fares cover Toei ODPT and 9 open GTFS-JP rail/tram/DMV feeds', () => {
+  const schedIndex = JSON.parse(
+    readFileSync(join(published, 'catalog/jp-rail/schedules/index.json'), 'utf8'),
+  ) as JpScheduleIndex;
+  assert.equal(schedIndex.feeds.length, 10);
+  assert.ok(Object.keys(schedIndex.byStation).length >= 370);
+  assert.deepEqual(schedIndex.byOperator.toei, ['toei']);
+
+  const toei = JSON.parse(
+    readFileSync(join(published, 'catalog/jp-rail/schedules/toei.json'), 'utf8'),
+  ) as JpScheduleFeed;
+  assert.equal(toei.routes.length, 6);
+  assert.equal(toei.runs.length, 5600);
+  assert.equal(Object.keys(toei.stops).length, 149);
+  assert.ok(toei.stops['Asakusa.Shimbashi']?.code === 'A-10');
+  assert.ok(toei.externalDestinations?.['ext:Keikyu.Airport.HanedaAirportTerminal1and2']?.name.includes('Haneda'));
+  assert.ok(toei.runs.some((r) => r[4] === 'AirportRapidLimitedExpress'));
+  for (const profile of toei.profiles) {
+    assert.ok(profile.length >= 2);
+    for (let i = 1; i < profile.length; i++) {
+      assert.ok(profile[i][1] >= profile[i - 1][1] && profile[i][2] >= profile[i][1]);
+    }
+  }
+
+  const toeiFares = JSON.parse(readFileSync(join(published, 'catalog/jp-rail/fares/toei.json'), 'utf8')) as JpFareTable;
+  assert.equal(toeiFares.currency, 'JPY');
+  const fromIdx = toeiFares.keys.indexOf('Asakusa.Shimbashi');
+  const toIdx = toeiFares.keys.indexOf('Asakusa.Asakusa');
+  assert.ok(fromIdx >= 0 && toIdx >= 0);
+  const fareRow = toeiFares.pairs[fromIdx]?.find(([t]) => t === toIdx);
+  assert.ok(fareRow && fareRow[1] >= 180 && (fareRow[2] ?? 0) >= 170);
+
+  // Flat-fare Kumamoto City Tram and rail+road Asa Coast DMV feeds
+  const kumaFare = JSON.parse(
+    readFileSync(join(published, 'catalog/jp-rail/fares/gtfs-kumamoto-tram.json'), 'utf8'),
+  ) as JpFareTable;
+  assert.equal(kumaFare.flat?.[0], 200);
+
+  const asa = JSON.parse(
+    readFileSync(join(published, 'catalog/jp-rail/schedules/gtfs-asa-dmv.json'), 'utf8'),
+  ) as JpScheduleFeed;
+  assert.ok(Object.values(asa.stops).some((s) => s.station && !s.road));
+  assert.ok(Object.values(asa.stops).some((s) => s.road && !s.station));
 });

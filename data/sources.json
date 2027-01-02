@@ -1,5 +1,19 @@
 [
   {
+    "name": "Public Transportation Open Data Center (ODPT), Tokyo Metropolitan Bureau of Transportation (Toei)",
+    "url": "https://www.odpt.org/",
+    "license": "CC BY 4.0, https://creativecommons.org/licenses/by/4.0/. Based on open data provided by the Tokyo Metropolitan Bureau of Transportation via ODPT. Accuracy and completeness are not guaranteed.",
+    "use": "Toei Subway, Tokyo Sakura Tram and Nippori-Toneri Liner open schedules, fares, station codes and live train status in catalog/jp-rail/schedules, catalog/jp-rail/fares and /transit/jp/.",
+    "reads": ["https://api-public.odpt.org/api/v4/"]
+  },
+  {
+    "name": "GTFS Data Repository Japan (open rail, tram and DMV feeds)",
+    "url": "https://gtfs-data.jp/",
+    "license": "Per-feed open licenses: CC BY 4.0 (Konan Railway, Yamagata Railway, Akechi Railway, Ise Railway, Asa Coast Railway DMV, Tosaden Traffic), CC0 1.0 (Toyama Chiho Railway City Tram, Kumamoto Electric Railway) and CC BY 2.1 JP (Kumamoto City Tram).",
+    "use": "Open GTFS-JP rail, tram and DMV timetables and fares in catalog/jp-rail/schedules and catalog/jp-rail/fares, preserving each feed's individual license and digest.",
+    "reads": ["https://api.gtfs-data.jp/v2/"]
+  },
+  {
     "name": "Japan rail tracks, services and station numbers, Geofabrik and OpenStreetMap contributors",
     "url": "https://download.geofabrik.de/asia/japan.html",
     "license": "© OpenStreetMap contributors, Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/.",
