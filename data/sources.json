@@ -17,7 +17,7 @@
     "name": "Japan rail tracks, services and station numbers, Geofabrik and OpenStreetMap contributors",
     "url": "https://download.geofabrik.de/asia/japan.html",
     "license": "© OpenStreetMap contributors, Open Database License 1.0, https://opendatacommons.org/licenses/odbl/1-0/.",
-    "use": "Independent Japan physical railway, subway, tram, monorail and funicular track geometry, gauge and electrification metadata, passenger service relations, station numbering and kana readings in catalog/jp-rail/network.",
+    "use": "Independent Japan physical railway, subway, tram, monorail and funicular track geometry, gauge and electrification metadata, passenger service relations, station numbering, kana readings, station exits, hub transfer walks and station indoor maps in catalog/jp-rail/network and catalog/jp-rail/access.",
     "reads": ["https://download.geofabrik.de/asia/japan/"]
   },
   {

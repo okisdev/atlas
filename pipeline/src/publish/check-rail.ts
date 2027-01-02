@@ -43,7 +43,10 @@ if (
   (jpIndex.counts.services ?? 0) < 400 ||
   (jpIndex.counts.scheduledFeeds ?? 0) < 10 ||
   (jpIndex.counts.scheduledTrips ?? 0) < 8000 ||
-  (jpIndex.counts.farePairs ?? 0) < 12000
+  (jpIndex.counts.farePairs ?? 0) < 12000 ||
+  (jpIndex.counts.exits ?? 0) < 4000 ||
+  (jpIndex.counts.walks ?? 0) < 400 ||
+  (jpIndex.counts.indoorHubs ?? 0) < 20
 )
   throw new Error('Incomplete Japan rail catalog');
 for (const entry of readdirSync(join(published, 'catalog/jp-rail'), { recursive: true, withFileTypes: true })) {

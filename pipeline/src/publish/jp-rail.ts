@@ -3,7 +3,11 @@ import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import { isDate, isTimezone } from '../directory/validation.ts';
 import type {
+  IndoorGraph,
+  JpAccessIndex,
+  JpExit,
   JpFareTable,
+  JpHubWalk,
   JpRailDirectory,
   JpRailIndex,
   JpRailNetwork,
@@ -13,6 +17,7 @@ import type {
   JpStationMeta,
   JpThroughCorridor,
   Station,
+  StationPlan,
 } from '../formats.ts';
 import { data } from '../paths.ts';
 
@@ -250,6 +255,50 @@ export function jpRailFiles(stations: Station[]) {
     counts.fareFeeds = fareFeeds;
     counts.farePairs = farePairs;
     counts.liveLines = schedIndex.feeds.some((f) => f.id === 'toei') ? 6 : 0;
+  }
+
+  // Independent ODbL 1.0 nationwide exits, 401-hub transfer walks & mega-hub indoor maps
+  const accessDir = join(data, 'generated/jp-rail/access');
+  if (existsSync(join(accessDir, 'index.json.gz'))) {
+    const access = readGz<JpAccessIndex>(join(accessDir, 'index.json.gz'));
+    const exits = readGz<Record<string, JpExit[]>>(join(accessDir, 'exits.json.gz'));
+    const walks = readGz<JpHubWalk[]>(join(accessDir, 'walks.json.gz'));
+    if (!isDate(access.date) || !/^[a-f0-9]{64}$/.test(access.sha256) || access.exits < 4000 || access.walks < 400)
+      throw new Error('Invalid Japan rail access index');
+
+    for (const sid of Object.keys(exits)) {
+      if (!stationIds.has(sid)) throw new Error('Unknown station in Japan rail exits ' + sid);
+    }
+    for (const w of walks) {
+      if (!stationIds.has(w.from) || !stationIds.has(w.to) || !hubIds.has(w.hub) || w.metres < 1)
+        throw new Error('Invalid Japan hub walk ' + w.hub);
+    }
+    for (const hid of access.indoorHubs) {
+      if (!hubIds.has(hid)) throw new Error('Unknown indoor hub ' + hid);
+      const raw = gunzipSync(readFileSync(join(accessDir, 'indoor', hid + '.json.gz')), {
+        maxOutputLength: 14 * 1024 * 1024,
+      }).toString();
+      const plan = JSON.parse(raw) as StationPlan;
+      if (plan.station !== hid || !plan.floors.length) throw new Error('Invalid Japan indoor plan ' + hid);
+      files.set('catalog/jp-rail/access/indoor/' + hid + '.json', raw);
+    }
+    for (const hid of access.walkGraphHubs) {
+      if (!hubIds.has(hid)) throw new Error('Unknown walk graph hub ' + hid);
+      const raw = gunzipSync(readFileSync(join(accessDir, 'walk', hid + '.json.gz')), {
+        maxOutputLength: 14 * 1024 * 1024,
+      }).toString();
+      const graph = JSON.parse(raw) as IndoorGraph;
+      if (!graph.nodes.length || !graph.links.length) throw new Error('Invalid Japan indoor walk graph ' + hid);
+      files.set('catalog/jp-rail/access/walk/' + hid + '.json', raw);
+    }
+
+    files.set('catalog/jp-rail/access/index.json', JSON.stringify(access));
+    files.set('catalog/jp-rail/access/exits.json', JSON.stringify(exits));
+    files.set('catalog/jp-rail/access/walks.json', JSON.stringify(walks));
+    counts.exits = access.exits;
+    counts.exitStations = access.exitStations;
+    counts.walks = access.walks;
+    counts.indoorHubs = access.indoorHubs.length;
   }
 
   const index: JpRailIndex = {

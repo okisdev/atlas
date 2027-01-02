@@ -4,7 +4,11 @@ import { join } from 'node:path';
 import { gunzipSync } from 'node:zlib';
 import test from 'node:test';
 import type {
+  IndoorGraph,
+  JpAccessIndex,
+  JpExit,
   JpFareTable,
+  JpHubWalk,
   JpRailDirectory,
   JpRailIndex,
   JpRailNetwork,
@@ -15,6 +19,7 @@ import type {
   JpServiceLine,
   JpStationMeta,
   JpThroughCorridor,
+  StationPlan,
 } from '../src/formats.ts';
 import { data, published } from '../src/paths.ts';
 
@@ -119,6 +124,10 @@ test('published Japan rail index matches built artifacts', () => {
   assert.equal(index.counts.fareFeeds, 9);
   assert.ok((index.counts.farePairs ?? 0) > 13000);
   assert.equal(index.counts.liveLines, 6);
+  assert.ok((index.counts.exits ?? 0) > 8000);
+  assert.ok((index.counts.exitStations ?? 0) > 2500);
+  assert.ok((index.counts.walks ?? 0) > 700);
+  assert.equal(index.counts.indoorHubs, 30);
   assert.equal(Object.keys(index.prefectures).length, 47);
 });
 
@@ -223,4 +232,48 @@ test('Japan open schedules and fares cover Toei ODPT and 9 open GTFS-JP rail/tra
   ) as JpScheduleFeed;
   assert.ok(Object.values(asa.stops).some((s) => s.station && !s.road));
   assert.ok(Object.values(asa.stops).some((s) => s.road && !s.station));
+});
+
+test('Japan access layer provides nationwide exits, hub transfer walks and 30 mega-hub indoor plans', () => {
+  const access = JSON.parse(
+    readFileSync(join(published, 'catalog/jp-rail/access/index.json'), 'utf8'),
+  ) as JpAccessIndex;
+  const exits = JSON.parse(readFileSync(join(published, 'catalog/jp-rail/access/exits.json'), 'utf8')) as Record<
+    string,
+    JpExit[]
+  >;
+  const walks = JSON.parse(readFileSync(join(published, 'catalog/jp-rail/access/walks.json'), 'utf8')) as JpHubWalk[];
+
+  assert.ok(access.exits > 8000);
+  assert.ok(access.exitStations > 2500);
+  assert.equal(access.walkHubs, directory.hubs.length);
+  assert.ok(walks.filter((w) => w.source === 'osm').length > 600);
+  assert.equal(access.indoorHubs.length, 30);
+  assert.equal(access.walkGraphHubs.length, 30);
+
+  // Check exits exist outside Tokyo as well (e.g. Osaka Metro & Sapporo)
+  const osakaExitStations = Object.keys(exits).filter((id) => stationsById.get(id)?.operator === 'osaka-metro');
+  const sapporoExitStations = Object.keys(exits).filter((id) => stationsById.get(id)?.operator === 'sapporo-municipal');
+  assert.ok(osakaExitStations.length > 50);
+  assert.ok(sapporoExitStations.length > 20);
+
+  // Check cross-operator hub walks at Shinjuku and Osaka-Umeda
+  const umedaWalks = walks.filter((w) => w.hub === 'jp-hub-osaka-umeda');
+  assert.ok(umedaWalks.length >= 15);
+  assert.ok(umedaWalks.every((w) => w.metres >= 15 && w.minutes >= 1));
+
+  // Verify multi-level indoor plan and walk graph at Shinjuku, Tokyo and Osaka-Umeda
+  for (const hubId of ['jp-hub-shinjuku', 'jp-hub-tokyo', 'jp-hub-osaka-umeda']) {
+    const plan = JSON.parse(
+      readFileSync(join(published, 'catalog/jp-rail/access/indoor', hubId + '.json'), 'utf8'),
+    ) as StationPlan;
+    const graph = JSON.parse(
+      readFileSync(join(published, 'catalog/jp-rail/access/walk', hubId + '.json'), 'utf8'),
+    ) as IndoorGraph;
+    assert.equal(plan.station, hubId);
+    assert.ok(plan.floors.length >= 2);
+    assert.ok(plan.floors.every((f) => f.rings.length > 0 && f.facilities.length > 0));
+    assert.ok(graph.nodes.length >= 50 && graph.links.length >= 50);
+    assert.ok(Object.keys(graph.anchors).length >= 5);
+  }
 });
