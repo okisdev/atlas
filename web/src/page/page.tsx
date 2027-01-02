@@ -575,7 +575,10 @@ export function Page() {
         />
       </World>
       <header className="top">
-        <strong>atlas</strong>
+        <strong>
+          <img src="/atlas.svg" width="20" height="20" alt="" />
+          atlas
+        </strong>
         {directory && (
           <button type="button" onClick={() => visit({ data: 'files' })}>
             <DatabaseIcon />
