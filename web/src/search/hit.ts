@@ -30,6 +30,12 @@ export type Subject =
       label: { name: string; zh: string; zhHant: string };
       code?: string;
     }
+  | {
+      jpRail: 'network' | 'operator' | 'service' | 'hub' | 'station';
+      label: { name: string; zh: string; zhHant: string };
+      code?: string;
+      local?: string;
+    }
   | { place: string }
   | { kind: string; type?: string }
   /** An address, or the first of a network among those that an unfinished one can still become. */

@@ -16,12 +16,15 @@ import { isNamed, organizationHits } from './organizations.ts';
 import type { Entry } from './read.ts';
 import { shardsIn, stationHits } from './stations.ts';
 import { transitQuery } from './transit.ts';
+import { jpQuery } from './jp-rail.ts';
 import { marked } from './text.ts';
 
 export interface Files {
   localTransit?: boolean;
+  localJpRail?: boolean;
   transitHits?: (text: string) => Promise<Hit[]>;
   railHits?: (text: string) => Promise<Hit[]>;
+  jpRailHits?: (text: string) => Promise<Hit[]>;
   readTable: ReadTable;
   readNumberTable: ReadTable;
   institutionsAt: (place: string) => Promise<Entry[]>;
@@ -69,7 +72,9 @@ export function liveReader(
     stationNames,
     railHits,
     localTransit,
+    localJpRail,
     transitHits,
+    jpRailHits,
   }: Files,
 ) {
   const brands = new Map(directory.brands.map((brand) => [brand.id, brand]));
@@ -187,7 +192,8 @@ export function liveReader(
         ? () => railHits(query)
         : undefined;
     const city = transitHits && (localTransit || transitQuery(query)) ? () => transitHits(query) : undefined;
-    const asked = [holders, ...named, railway, city].filter((read) => read !== undefined);
+    const jpRail = jpRailHits && (localJpRail || jpQuery(query)) ? () => jpRailHits(query) : undefined;
+    const asked = [holders, ...named, railway, city, jpRail].filter((read) => read !== undefined);
     if (asked.length)
       return async () => {
         const answers = await Promise.allSettled(asked.map((read) => read()));
