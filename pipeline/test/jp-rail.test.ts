@@ -118,6 +118,7 @@ test('published Japan rail index matches built artifacts', () => {
   assert.ok((index.counts.scheduledTrips ?? 0) > 9000);
   assert.equal(index.counts.fareFeeds, 9);
   assert.ok((index.counts.farePairs ?? 0) > 13000);
+  assert.equal(index.counts.liveLines, 6);
   assert.equal(Object.keys(index.prefectures).length, 47);
 });
 
