@@ -299,6 +299,12 @@ export function Kinds({ directory, route, go }: Shared) {
             {words.transit.network}
           </Go>
         )}
+        {place === 'jp' && (
+          <Go to={{ place: 'jp', rail: 'jp' }} go={go}>
+            <KindIcon kind="travel" type="railway" />
+            {words.jpRail.title}
+          </Go>
+        )}
         {ALL_KINDS.filter((kind) => counts.has(kind)).map((kind, index) => (
           <Go key={kind.id} style={turn(index)} to={{ place, kind: kind.id }} go={go}>
             <KindIcon kind={kind.id} />
@@ -484,6 +490,18 @@ export function Listing({ directory, route, go, kind, stops }: Shared & { kind: 
                     <BusIcon />
                   </i>
                   <b>{place === 'hk' ? words.transit.hk : words.transit.title}</b>
+                  <ChevronRightIcon />
+                </Go>
+              </li>
+            )}
+            {id === RAILWAY && place === 'jp' && (
+              <li>
+                <Go go={go} to={{ rail: 'jp', place: 'jp' }}>
+                  <i>
+                    <KindIcon kind="travel" type="railway" />
+                  </i>
+                  <b>{words.jpRail.title}</b>
+                  <small>{words.jpRail.subtitle}</small>
                   <ChevronRightIcon />
                 </Go>
               </li>

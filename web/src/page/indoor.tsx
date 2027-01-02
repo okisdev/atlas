@@ -5,15 +5,22 @@ import { catalog } from '../catalog.ts';
 import { useAsked, Waiting } from './address.tsx';
 import { useWords } from './language.ts';
 
-async function loadPlan(id: string) {
-  const plan = await catalog<StationPlan>(location.origin, 'catalog/transit/hk/indoor/' + id + '.json');
+async function loadPlan(key: string) {
+  const [base, id] = key.split(':');
+  const path =
+    base === 'jp' ? 'catalog/jp-rail/access/indoor/' + id + '.json' : 'catalog/transit/hk/indoor/' + id + '.json';
+  const plan = await catalog<StationPlan>(location.origin, path);
   if (plan.station !== id || !plan.floors?.length) throw new Error('Invalid floor plan');
   return plan;
 }
-const loadWalk = (station: string) =>
-  catalog<IndoorGraph>(location.origin, 'catalog/transit/hk/walk/' + station + '.json');
+const loadWalk = (key: string) => {
+  const [base, station] = key.split(':');
+  const path =
+    base === 'jp' ? 'catalog/jp-rail/access/walk/' + station + '.json' : 'catalog/transit/hk/walk/' + station + '.json';
+  return catalog<IndoorGraph>(location.origin, path);
+};
 type XY = [number, number];
-function FloorMap({ plan, exit }: { plan: StationPlan; exit?: string }) {
+function FloorMap({ plan, exit, base = 'hk' }: { plan: StationPlan; exit?: string; base?: 'hk' | 'jp' }) {
   const { transit: l, field } = useWords();
   const [idx, index] = useState(() => {
     const i = plan.floors.findIndex((f) =>
@@ -23,7 +30,7 @@ function FloorMap({ plan, exit }: { plan: StationPlan; exit?: string }) {
   });
   const current = plan.floors[idx];
   const [walk, setWalk] = useState(false);
-  const graph = useAsked(walk ? plan.station : undefined, loadWalk);
+  const graph = useAsked(walk ? base + ':' + plan.station : undefined, loadWalk);
   const [mode, setMode] = useState<WalkMode>('short');
   const [start, setStart] = useState('');
   const [end, setEnd] = useState('');
@@ -203,20 +210,25 @@ function FloorMap({ plan, exit }: { plan: StationPlan; exit?: string }) {
       <small className="credit">
         {plan.asOf.replace(/^(\d{4})(\d{2})(\d{2})$/, '$1-$2-$3')} ·{' '}
         <a href="/latest/NOTICE.txt" target="_blank" rel="noreferrer">
-          Lands Department · CSDI
+          {base === 'jp' ? 'OpenStreetMap · ODbL 1.0' : 'Lands Department · CSDI'}
         </a>
       </small>
     </>
   );
 }
-export function Indoors({ station, exit }: { station: string; exit?: string }) {
+export function Indoors({ station, exit, base = 'hk' }: { station: string; exit?: string; base?: 'hk' | 'jp' }) {
   const [show, set] = useState(!!exit);
   const { transit: l } = useWords();
-  const plan = useAsked(show ? station : undefined, loadPlan);
+  const plan = useAsked(show ? base + ':' + station : undefined, loadPlan);
   return (
     <details open={show} className="transit-details floor" onToggle={(e) => set(e.currentTarget.open)}>
       <summary>{l.indoor}</summary>
-      {show && (plan.value ? <FloorMap key={station + exit} plan={plan.value} exit={exit} /> : <Waiting {...plan} />)}
+      {show &&
+        (plan.value ? (
+          <FloorMap key={base + station + exit} plan={plan.value} exit={exit} base={base} />
+        ) : (
+          <Waiting {...plan} />
+        ))}
     </details>
   );
 }

@@ -23,6 +23,8 @@ export interface Route {
   sort?: string;
   exit?: string;
   rail?: string;
+  operator?: string;
+  hub?: string;
   train?: string;
   line?: string;
   lines?: string;
@@ -75,6 +77,8 @@ const PARTS = [
   'sort',
   'exit',
   'rail',
+  'operator',
+  'hub',
   'train',
   'line',
   'lines',

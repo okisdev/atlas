@@ -47,6 +47,13 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
       what: words.rail[subject.rail],
       where: subject.code,
     };
+  if ('jpRail' in subject)
+    return {
+      icon: subject.jpRail === 'hub' || subject.jpRail === 'service' ? <SubwayIcon /> : <LocomotiveIcon />,
+      title: subject.label[words.field],
+      what: words.jpRail[subject.jpRail],
+      where: subject.code ?? subject.local,
+    };
   if ('brand' in subject) {
     const { brand } = subject;
     return {
@@ -139,6 +146,7 @@ function rowOf(subject: Subject, directory: Directory, words: Words): Row {
 export function placesOf({ subject, to }: Hit): string[] {
   if ('transit' in subject) return to.transit ? [to.transit] : [];
   if ('rail' in subject) return ['cn'];
+  if ('jpRail' in subject) return ['jp'];
   if ('brand' in subject) return subject.place ? [subject.place] : subject.brand.regions;
   if ('airport' in subject) return [subject.airport.region];
   if ('city' in subject) return [subject.city.region];

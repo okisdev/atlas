@@ -6,6 +6,7 @@ import { isAddress, type Live, liveReader } from '../search/live.ts';
 import { institutionsAt, organizationNames, readNumberTable, readTable, stationNames } from '../search/read.ts';
 import { transitHits, transitQuery } from '../search/transit.ts';
 import { railHits, trainPattern } from '../search/rail.ts';
+import { jpQuery, jpRailHits } from '../search/jp-rail.ts';
 import { isQuery } from '../search/text.ts';
 
 export interface Found {
@@ -26,6 +27,7 @@ export function useFound(
   directory: Directory | undefined,
   query: string,
   localTransit?: 'sg' | 'hk',
+  localJpRail?: boolean,
 ): Found | undefined {
   const text = useDeferredValue(query);
   const search = useMemo(() => directory && createSearch(directory), [directory]);
@@ -41,8 +43,10 @@ export function useFound(
         railHits,
         localTransit: localTransit === 'hk',
         transitHits: (text) => transitHits(text, localTransit),
+        localJpRail,
+        jpRailHits,
       }),
-    [directory, localTransit],
+    [directory, localTransit, localJpRail],
   );
   const known = useMemo(() => (search && isQuery(text) ? search(text) : NONE), [search, text]);
   const ask = useMemo(() => (isQuery(text) ? read?.(text) : undefined), [read, text]);
@@ -61,7 +65,7 @@ export function useFound(
   const settled = !ask || answer?.ask === ask;
   /* An address reads as a name too, `99.9` as one with 99 in it, so nothing stands in for the answer of its file. */
   const address = Boolean(ask) && isAddress(text);
-  const train = !settled && (trainPattern.test(text.trim()) || transitQuery(text));
+  const train = !settled && (trainPattern.test(text.trim()) || transitQuery(text) || jpQuery(text));
   const pending = !settled && (!known.length || address || train);
   /* Until then the answer to an earlier text fills in. */
   const live = ask && (settled || pending) ? answer?.live : undefined;
