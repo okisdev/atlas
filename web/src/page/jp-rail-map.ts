@@ -22,6 +22,7 @@ import {
   jpTrackCell,
   jpWalks,
   planJpJourney,
+  resolveJpStation,
   toeiLiveLineOf,
   type JpCore,
   type JpRoutePlan,
@@ -123,7 +124,7 @@ export function useJpRail(route: Route, viewport?: Viewport): JpRailView {
   const operator = data && route.operator ? data.operatorById.get(route.operator) : undefined;
   const service = data && route.line ? data.serviceById.get(route.line) : undefined;
   const hub = data && route.hub ? data.hubById.get(route.hub) : undefined;
-  const station = data && route.station ? data.stationById.get(route.station) : undefined;
+  const station = data ? resolveJpStation(data, route.station) : undefined;
 
   const shapes = useAsked(service ? String(service.shapeShard) : undefined, loadShapesKey);
   const liveLine = service ? toeiLiveLineOf(service) : undefined;

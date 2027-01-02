@@ -12,6 +12,7 @@ import {
   jpStationDepartures,
   normalizeJp,
   planJpJourney,
+  resolveJpStation,
   searchJpRail,
 } from '../src/search/jp-rail.ts';
 
@@ -93,4 +94,12 @@ test('Evidence-aware multi-operator journey planner routes across Japan with sur
   const urban = planJpJourney(core, walks, shinjukuJr.id, asakusaToei.id);
   assert.ok(urban && urban.legs.length >= 2);
   assert.ok(urban.separateGateCount >= 1);
+});
+
+test('Legacy Atlas jp-* station and airport connection directory IDs resolve to Japan rail stations', () => {
+  for (const legacyId of ['jp-tokyo', 'jp-kyoto', 'jp-q843397', 'jp-q906745', 'jp-q844023']) {
+    const resolved = resolveJpStation(core, legacyId);
+    assert.ok(resolved, 'Expected legacy station ID to resolve: ' + legacyId);
+    assert.ok(resolved.id.startsWith('jp-s-'));
+  }
 });

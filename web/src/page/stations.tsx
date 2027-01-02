@@ -116,6 +116,15 @@ export function StationCard({
           </Go>
         </nav>
       )}
+      {station && station.region === 'jp' && (
+        <nav className="chips rail-link">
+          <Go to={{ place: 'jp', rail: 'jp', station: station.id }} go={go}>
+            <StationIcon station={station} />
+            {words.jpRail.title}
+            <ChevronRightIcon />
+          </Go>
+        </nav>
+      )}
       {station && <Guide directory={directory} go={go} station={station.id} />}
       {city && !isTerritoryItself(city) && (
         <ul className="rows">

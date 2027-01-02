@@ -18,6 +18,7 @@
     "refresh:stores": "node pipeline/src/refresh/stores.ts",
     "refresh:rail:latest": "node pipeline/src/refresh/rail-release.ts",
     "refresh:hk": "uv run --no-project --python '>=3.11' web/hk-release.py",
+    "refresh:jp-rail": "uv run --no-project --python '>=3.11' web/jp-rail-release.py",
     "refresh:sg-status": "node pipeline/src/refresh/sg-status.ts",
     "refresh:rail": "node pipeline/src/refresh/rail.ts",
     "refresh:flights": "node pipeline/src/refresh/flights.ts",

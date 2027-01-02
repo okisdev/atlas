@@ -111,6 +111,7 @@ export interface JpCore {
   operatorById: Map<string, JpOperator>;
   lineById: Map<string, JpStatutoryLine>;
   stationById: Map<string, JpRailStation>;
+  stationByDirectoryId: Map<string, JpRailStation>;
   hubById: Map<string, JpHub>;
   serviceById: Map<string, JpServiceLine>;
   servicesByStation: Map<string, JpServiceLine[]>;
@@ -148,6 +149,18 @@ export function buildJpCore(parts: {
   const operatorById = new Map(parts.operators.map((o) => [o.id, o]));
   const lineById = new Map(parts.lines.map((l) => [l.id, l]));
   const stationById = new Map(parts.stations.map((s) => [s.id, s]));
+  const stationByDirectoryId = new Map<string, JpRailStation>();
+  for (const st of parts.stations) {
+    if (st.directoryId) {
+      const prev = stationByDirectoryId.get(st.directoryId);
+      if (!prev || (st.ridership ?? 0) > (prev.ridership ?? 0)) stationByDirectoryId.set(st.directoryId, st);
+    }
+    if (st.directoryLinks) {
+      for (const link of st.directoryLinks) {
+        if (!stationByDirectoryId.has(link)) stationByDirectoryId.set(link, st);
+      }
+    }
+  }
   const hubById = new Map(parts.hubs.map((h) => [h.id, h]));
   const serviceById = new Map(parts.services.map((s) => [s.id, s]));
   const servicesByStation = new Map<string, JpServiceLine[]>();
@@ -171,12 +184,18 @@ export function buildJpCore(parts: {
     operatorById,
     lineById,
     stationById,
+    stationByDirectoryId,
     hubById,
     serviceById,
     servicesByStation,
     throughByService,
     indoorHubSet: new Set(parts.access.indoorHubs),
   };
+}
+
+export function resolveJpStation(core: JpCore, id?: string): JpRailStation | undefined {
+  if (!id) return undefined;
+  return core.stationById.get(id) ?? core.stationByDirectoryId.get(id);
 }
 
 export function jpCore(): Promise<JpCore> {
