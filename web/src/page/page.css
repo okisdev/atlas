@@ -30,11 +30,11 @@ main .nearby-retry, .map-status { position: absolute; inset-block-start: 62px; i
 .map-status { pointer-events: none; font-size: 12px; padding: 5px 10px; color: var(--color-fg-2); }
 .missing { position: absolute; inset-block-start: 30%; inset-inline: 24px; display: grid; justify-items: center; }
 
-.top { position: absolute; inset-block-start: 0; inset-inline: 0; display: flex; align-items: center; gap: 16px; block-size: 56px; padding-inline: 24px; color: var(--color-fg-3); background: linear-gradient(light-dark(#e9ecef, #101012) 40%, transparent); pointer-events: none; }
+.top { position: absolute; inset-block-start: 0; inset-inline: 0; display: flex; align-items: center; gap: 16px; block-size: 56px; padding-inline: 24px; color: var(--color-fg-3); background: linear-gradient(light-dark(#e9ecef, #101012) 38px, transparent); pointer-events: none; }
 .top > * { pointer-events: auto; }
-.top :is(a, button) { display: flex; align-items: center; gap: 6px; }
+.top :is(strong, a, button) { display: flex; align-items: center; gap: 6px; }
 .github { inline-size: 14px; block-size: 14px; background: currentColor; mask: url(/latest/icons/github.mono.svg) center / contain no-repeat; }
-.top strong { margin-inline-end: auto; color: var(--color-fg); font-family: var(--font-mono); font-size: 15px; font-weight: 600; }
+.top strong { margin-inline-end: auto; color: var(--color-fg); font-size: 15px; font-weight: 600; }
 
 /* One object at the foot of the map. It is a search field until there is something to show. */
 .bar { position: absolute; inset-block-end: 24px; inset-inline-start: 50%; translate: -50% 0; inline-size: min(400px, 100vw - 24px); overflow: clip; border-radius: 14px; background: var(--color-surface-float); box-shadow: var(--shadow); }
@@ -190,6 +190,9 @@ header + .rows { margin-block-start: 8px; }
   .bar .ui-kbd { display: none; }
   /* Below the links, which take the whole width here. */
   .ui-toaster[data-y='top'] { margin-block-start: 44px; }
+}
+@media (max-width: 359px) {
+  .top { gap: 8px; }
 }
 
 .rail-date, .rail-actions { display: flex; align-items: center; gap: 6px; margin-block: 11px 8px; flex-wrap: wrap; }
