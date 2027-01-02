@@ -793,6 +793,8 @@ export interface JpRailIndex {
     fareFeeds?: number;
     farePairs?: number;
     liveLines?: number;
+    exits?: number;
+    exitStations?: number;
     walks?: number;
     indoorHubs?: number;
   };
@@ -971,4 +973,40 @@ export interface JpFareTable {
   keys: string[];
   stopZones?: Record<string, number>;
   pairs: Record<number, [to: number, ticket: number, ic?: number, childTicket?: number, childIc?: number][]>;
+}
+
+export interface JpExit {
+  id: number;
+  ref?: string;
+  name?: string;
+  local?: string;
+  position: [number, number];
+  wheelchair?: boolean;
+  elevator?: boolean;
+  level?: string;
+}
+
+export interface JpHubWalk {
+  from: string;
+  to: string;
+  hub: string;
+  metres: number;
+  minutes: number;
+  source: 'osm' | 'estimate';
+  stepFree?: boolean;
+  indoor?: boolean;
+  separateGates: boolean;
+}
+
+export interface JpAccessIndex {
+  source: string;
+  date: string;
+  sha256: string;
+  license: string;
+  exits: number;
+  exitStations: number;
+  walks: number;
+  walkHubs: number;
+  indoorHubs: string[];
+  walkGraphHubs: string[];
 }
