@@ -249,6 +249,7 @@ export function jpRailFiles(stations: Station[]) {
     counts.scheduledTrips = totalTrips;
     counts.fareFeeds = fareFeeds;
     counts.farePairs = farePairs;
+    counts.liveLines = schedIndex.feeds.some((f) => f.id === 'toei') ? 6 : 0;
   }
 
   const index: JpRailIndex = {
